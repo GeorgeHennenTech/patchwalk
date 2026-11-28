@@ -689,3 +689,6 @@ then **animated counting lessons with responsive sound**. Built-in Splice kits a
 files could not be pushed and sit ignored in `src/assets/kits/` of the build session only; the owner has to choose
 how they reach the site. **Next step:** the counting lessons' first screen (two pulses, tap along), and the
 looping-length clip.
+
+## 28 Nov 2026: UK funky
+Four "UK funky: ..." starting patterns were added to `GENRE_STARTERS` (78 now), under Clips in the Studio browser. Written from memory, not heard. The Splice kit sounds are still only in the build session (`src/assets/kits/` is git-ignored): the session's safety check refused the push twice, and the owner has to allow it.

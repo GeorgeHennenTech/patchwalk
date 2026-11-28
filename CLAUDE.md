@@ -2167,6 +2167,10 @@ FX rack order, module index-to-name labels, every display conversion. FX paramet
   only. Known: the funk and breakbeat rides are the same file, as are the liquid and halftime DnB hats; the Eastern
   "dum" was chosen by its name ("base hard"); some files are 96 kHz or mono. Waiting on the owner's choice of how
   the files reach the site.
+- **UK funky patterns (28 Nov 2026, owner's request).** Four more `GENRE_STARTERS` (78 now), "UK funky: ...": four
+  on the floor with an off-beat snare, a broken kick, snare rolls, and hand drums (the toms stand in for congas so
+  they fit a new rack's pads). Common shapes written for this page from the assistant's memory, with no text in the
+  library behind them; nobody has heard them.
 - **Long pages are searched in parts (16 Nov 2026).** `splitText` in `src/library/search.ts` cuts a page over
   2,400 characters into overlapping parts of about 1,500 (ids `book#page~1`, `~2`, with `of` naming the
   page); `pageOf` and `cite` count parts of one page as one source, and `search` takes at most two parts of

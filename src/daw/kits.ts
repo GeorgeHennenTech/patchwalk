@@ -15,3 +15,14 @@ export const KITS: DrumKit[] = Object.values(manifests).filter((k) => k && typeo
 export const kitFile = async (kit: DrumKit, slot: KitSlot): Promise<string | undefined> => files[`../assets/kits/${kit.id}/${slot.file}`]?.();
 /** The slots of a kit in the order a rack keeps its pads. */
 export const kitSlots = (kit: DrumKit): [Voice, KitSlot][] => (Object.entries(kit.slots) as [Voice, KitSlot][]).filter(([, s]) => s && typeof s.file === "string");
+
+/** Which kit suits a starting pattern, read from the style at the front of its name ("Jungle: amen shape" is the jungle kit). Our own pairing. */
+const STYLE_KITS: [string, string][] = [
+  ["boom bap", "boom-bap"], ["trip-hop", "trip-hop"], ["breaks", "breakbeat"], ["breakbeat", "breakbeat"], ["big beat", "big-beat"],
+  ["jungle", "jungle"], ["drum and bass", "jungle"], ["liquid dnb", "liquid-dnb"], ["halftime dnb", "halftime-dnb"], ["half-time", "halftime-dnb"],
+  ["glitch", "glitch-hop"], ["dubstep", "dubstep"], ["uk garage", "uk-garage"], ["two-step garage", "uk-garage"], ["uk funky", "uk-garage"],
+  ["footwork", "footwork"], ["juke", "footwork"], ["club pop", "club-pop"], ["psydub", "psydub"], ["reggae", "dub-reggae"], ["dub", "dub-reggae"],
+  ["eastern", "eastern"], ["electro", "electro"], ["funk", "funk"], ["jazz", "jazz"],
+];
+export const kitIdFor = (patternName: string): string | undefined => { const head = patternName.split(":")[0]!.trim().toLowerCase(); return STYLE_KITS.find(([style]) => head === style || head.startsWith(`${style} `) || (style === "glitch" && head.startsWith("glitch")))?.[1]; };
+export const kitFor = (patternName: string): DrumKit | undefined => { const id = kitIdFor(patternName); return id ? KITS.find((k) => k.id === id) : undefined; };

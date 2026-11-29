@@ -23,3 +23,6 @@ Code and methods that are not our own, with their licences. Keep this up to date
 
 ## Looked at and not used
 GPL, AGPL and LGPL code is not copied in (Rubber Band, Surge XT, Essentia.js, PyMuPDF, SoundTouch, lamejs).
+
+## Drum kit sounds (Splice)
+`src/assets/kits/`: 91 one-shot drum sounds in 18 kits, downloaded from Splice with the owner's account and credits (26 to 27 Nov 2026). Each `kit.json` records the sound's own file name, pack and id. Splice licenses its sounds to the account holder for use in music; they are not ours to pass on. Private repo and password-protected site only.

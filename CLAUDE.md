@@ -2171,6 +2171,20 @@ FX rack order, module index-to-name labels, every display conversion. FX paramet
   on the floor with an off-beat snare, a broken kick, snare rolls, and hand drums (the toms stand in for congas so
   they fit a new rack's pads). Common shapes written for this page from the assistant's memory, with no text in the
   library behind them; nobody has heard them.
+- **The Splice kits are in the repo, and a pattern brings its style's kit (29 Nov 2026, owner: "use all of the samples
+  that we downloaded... all of the breaks are using the same samples"). This replaces the "not shipped" notes in the
+  two kit entries above.** `src/assets/kits/` (18 kits, 91 WAVs, 14 MB) is committed and no longer git-ignored; the
+  owner asked for it three times and was told that Splice licenses sounds to the account holder. **Keep the repo
+  private; never put these files anywhere public.** `kitIdFor` / `kitFor` in `kits.ts` pair a starting pattern with a
+  kit by the style at the front of its name (`STYLE_KITS`, our own pairing: UK funky and two-step use the UK garage
+  kit, drum and bass the jungle kit, juke the footwork kit; the basic patterns and "Threes: ..." have none).
+  Double-clicking a starting pattern under Clips fills the clip and puts that kit on the track (`fillStyled`), unless
+  "Use each style's own kit" (a tick box above the list, `patchwalk.stylekit.v1`, on to start with) is off. **A track
+  has one rack, so every clip on that track then plays the new kit; two styles at once need two drum tracks**, and
+  the status line says so. Kit sounds are kept in the browser like uploaded ones but are not sent to the shared
+  library (`addSample(file, have, false)`), so a song using a kit, opened in a browser that never loaded that kit,
+  plays the built-in drums until the kit is loaded there. `e2e/stylekit.e2e.ts` checks it on the real page (it skips
+  when the files are absent). Nobody has heard the kits; the sounds were picked by name, tags and length only.
 - **Long pages are searched in parts (16 Nov 2026).** `splitText` in `src/library/search.ts` cuts a page over
   2,400 characters into overlapping parts of about 1,500 (ids `book#page~1`, `~2`, with `of` naming the
   page); `pageOf` and `cite` count parts of one page as one source, and `search` takes at most two parts of

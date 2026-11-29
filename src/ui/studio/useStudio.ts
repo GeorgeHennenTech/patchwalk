@@ -123,7 +123,7 @@ export function useStudio() {
     return () => { live = false; };
   }, [loaded, wanted]);
   /** Take in a sound file. Throws an Error whose message can be shown. */
-  const addSample = useCallback(async (file: File, have: number): Promise<SampleInfo & { /** what became of saving it to the library, as a line to show */ shared: Promise<string> }> => {
+  const addSample = useCallback(async (file: File, have: number, /** false for the site's own kit sounds: every browser can fetch those from the site, so they are not sent to the library */ share = true): Promise<SampleInfo & { /** what became of saving it to the library, as a line to show */ shared: Promise<string> }> => {
     const no = checkFile(file.name, file.type, file.size, have);
     if (no) throw new Error(no);
     const bytes = await file.arrayBuffer(), id = await soundHash(bytes);
@@ -131,7 +131,7 @@ export function useStudio() {
     const info = { id, name: sampleName(file.name) };
     try { await putSample({ ...info, bytes, added: Date.now() }); } catch { transport.current!.forget(id); throw new Error("The browser would not store the file (its storage may be full or switched off)."); }
     setSamples((list) => (list.some((s) => s.id === id) ? list : [...list, info]));
-    return { ...info, shared: shareSound(info.name, bytes) };
+    return { ...info, shared: share ? shareSound(info.name, bytes) : Promise.resolve("") };
   }, []);
   /**
    * A copy of a stored sound, stretched so that it lasts a whole number of beats at the song's tempo (its

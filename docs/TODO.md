@@ -236,6 +236,7 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [x] Rhythm tab: animated counting with taps judged early or late, seven exercises (27 Nov)
 - [ ] Rhythm tab, next: cycles of five and seven, tap along to a Studio pattern, by-ear checks, and joining it to the lesson engine
 - [x] Studio: four UK funky starting patterns (28 Nov)
+- [x] Studio: the eighteen kits are in the repo, and a genre pattern brings its own kit (29 Nov)
 - [ ] Lessons, next chapters in order: "When digital sound goes wrong", "Expression", "One delay, many effects", then the rest of the ten (`docs/CURRICULUM.md`, last section)
 - [ ] Write the 85 or so lessons from `docs/LESSON_IDEAS.md` that need nothing built (FM, ring and distortion, sync and formants, drum layers and breaks, expressive playing)
 - [ ] Small builds that each open several lessons (click source, peak and RMS meter, Q readout, invert on Osc B, flanger time knob, distortion bias, sample-and-hold LFO, per-note random, response curves, reverb freeze, sampler reverse, ghost strength, slice names): list in `docs/LESSON_IDEAS.md`

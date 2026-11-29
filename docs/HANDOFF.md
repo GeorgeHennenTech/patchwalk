@@ -692,3 +692,6 @@ looping-length clip.
 
 ## 28 Nov 2026: UK funky
 Four "UK funky: ..." starting patterns were added to `GENRE_STARTERS` (78 now), under Clips in the Studio browser. Written from memory, not heard. The Splice kit sounds are still only in the build session (`src/assets/kits/` is git-ignored): the session's safety check refused the push twice, and the owner has to allow it.
+
+## 29 Nov 2026: kits shipped, patterns bring their kit
+The branch was copied to main on 28 Nov at the owner's word (commit 518128b). The eighteen Splice kits (`src/assets/kits/`) are now committed. Double-clicking a genre pattern under Clips also loads that style's kit onto the drum track (`fillStyled`, `kitFor`; a tick box switches it off). One rack per track: a second style on the same track changes every clip's sounds. Not heard by anyone. The earlier "blocked" notes about the kits are out of date.

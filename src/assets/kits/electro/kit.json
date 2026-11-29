@@ -1,0 +1,41 @@
+{
+  "id": "electro",
+  "name": "Electro",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "MARS_VDM_kick_one_shot_808_standard_short.wav",
+      "pack": "Samples From Mars",
+      "uuid": "fa99558b-2836-4c5a-bd4f-a4eccda308c1",
+      "seconds": 0.24
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "MARS_VDM_snare_one_shot_808_standard.wav",
+      "pack": "Samples From Mars",
+      "uuid": "21e1bbdc-51f5-4d20-bd23-bbfa1246baf1",
+      "seconds": 0.2
+    },
+    "clap": {
+      "file": "clap.wav",
+      "splice": "TSP_CADM_808_clap.wav",
+      "pack": "Test Press",
+      "uuid": "b15db840-9e4e-43f5-ad2e-0d4f3a3c2e4d",
+      "seconds": 0.65
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "MARS_VDM_closed_hat_one_shot_808_standard.wav",
+      "pack": "Samples From Mars",
+      "uuid": "065249bc-b532-47a2-b061-954064d1ff14",
+      "seconds": 0.32
+    },
+    "openhat": {
+      "file": "openhat.wav",
+      "splice": "MARS_VDM_open_hat_one_shot_808_standard.wav",
+      "pack": "Samples From Mars",
+      "uuid": "134c4ae2-53c5-40ab-a6f6-20cc23d496d4",
+      "seconds": 0.36
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "jungle",
+  "name": "Jungle",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "TS_VB_kick_jungle_tight.wav",
+      "pack": "That Sound",
+      "uuid": "f64e4e6a-6b91-4c78-aa91-4577d488e499",
+      "seconds": 0.35
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "tp_nh_cjb_snare_one_shot_wood_hi_pitch_tight_jungle.wav",
+      "pack": "Test Press",
+      "uuid": "fde4cf84-bee1-4000-b2ed-ea928af090a8",
+      "seconds": 0.16
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "cj_hat_closed_one_shot_live_tight.wav",
+      "pack": "Sample Magic",
+      "uuid": "51c40ab6-8476-4dd2-9fa3-e866bf079c19",
+      "seconds": 0.12
+    },
+    "openhat": {
+      "file": "openhat.wav",
+      "splice": "tp_nh_cjb_hat_one_shot_18inch_open.wav",
+      "pack": "Test Press",
+      "uuid": "a8e008ee-af08-40c0-86f3-f3144e782d5c",
+      "seconds": 0.43
+    },
+    "ride": {
+      "file": "ride.wav",
+      "splice": "TS_MJ_cymbal_dry_ride.wav",
+      "pack": "That Sound",
+      "uuid": "cad08918-a59a-4534-8577-dcae84ab3691",
+      "seconds": 1.84
+    }
+  }
+}

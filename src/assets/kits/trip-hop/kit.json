@@ -1,0 +1,41 @@
+{
+  "id": "trip-hop",
+  "name": "Trip-hop",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "AB_DL_Toby_Schay_Kick_One_Shot_Floor_Shaker.wav",
+      "pack": "AudeoBox",
+      "uuid": "9a2679d7-b6aa-479e-87e4-cb515e4192a0",
+      "seconds": 0.57
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "AB_DL_Toby_Schay_Snare_One_Shot_Zero.wav",
+      "pack": "AudeoBox",
+      "uuid": "db8e3e97-b280-4409-aa8b-8f27ce771071",
+      "seconds": 0.76
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "BOS_MWLF_Hat_Closed_One_Shot_Drive.wav",
+      "pack": "Black Octopus",
+      "uuid": "3bfac203-9726-4cae-ba68-b9b3a2aa96c1",
+      "seconds": 0.38
+    },
+    "openhat": {
+      "file": "openhat.wav",
+      "splice": "AB_DL3_Toby_Schay_Hat_One_Shot_Open_Casket.wav",
+      "pack": "AudeoBox",
+      "uuid": "b3fbce97-8791-4f61-a5ae-57ffc63d086e",
+      "seconds": 0.81
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "MARS_CASS_rim_cassette_tape_metal.wav",
+      "pack": "Samples From Mars",
+      "uuid": "94003ef7-d6c5-4918-b002-697f7814e3de",
+      "seconds": 0.32
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "breakbeat",
+  "name": "Breakbeat",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "adt_kick_raw.wav",
+      "pack": "Sample Magic",
+      "uuid": "d6015003-d084-4cbe-bdf8-685d0d54b347",
+      "seconds": 0.62
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "BO_FAF_Drum_Snare_One_Shot_Long.wav",
+      "pack": "Black Octopus",
+      "uuid": "7525c962-2860-4b1f-8418-c643faacd0ab",
+      "seconds": 0.9
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "ZEN_ROK_hi_hat_closed_one_shot_acoustic.wav",
+      "pack": "Zenhiser",
+      "uuid": "f3b72944-eeec-49ea-9353-5be924404039",
+      "seconds": 0.46
+    },
+    "openhat": {
+      "file": "openhat.wav",
+      "splice": "ZEN_THT_hi_hat_open_one_shot_acoustic.wav",
+      "pack": "Zenhiser",
+      "uuid": "7fb49910-4afa-40cd-9cc0-7bd02618ddca",
+      "seconds": 0.74
+    },
+    "ride": {
+      "file": "ride.wav",
+      "splice": "DD_GCJB_cymbal_one_shot_ride_med.wav",
+      "pack": "Drumdrops",
+      "uuid": "b51109a0-fcd2-46ba-95dc-3f3bbcbadf66",
+      "seconds": 2.64
+    }
+  }
+}

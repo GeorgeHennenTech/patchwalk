@@ -1,0 +1,41 @@
+{
+  "id": "dubstep",
+  "name": "Dubstep",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "DS_DSP_kick_one_shot_subby.wav",
+      "pack": "Disciple Samples",
+      "uuid": "2896af6f-0235-49c7-b005-48216539cfcf",
+      "seconds": 0.8
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "DS_DSP_snare_one_shot_big.wav",
+      "pack": "Disciple Samples",
+      "uuid": "7b2800db-0957-4aa3-9d8a-4fa948edc007",
+      "seconds": 0.86
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "001_Hi_Hat_Closed_-_DDH_Zenhiser.wav",
+      "pack": "Zenhiser",
+      "uuid": "5bef2c38-8bbd-4ba9-a78c-3b070971aca3",
+      "seconds": 0.4
+    },
+    "openhat": {
+      "file": "openhat.wav",
+      "splice": "BOS_DBC_Drum_Hat_Open_One_Shot_Classic.wav",
+      "pack": "Black Octopus",
+      "uuid": "2f1ab544-c041-4415-a284-fd72fc196d15",
+      "seconds": 0.49
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "DS_DSP_percussion_one_shot_rim.wav",
+      "pack": "Disciple Samples",
+      "uuid": "20fb4936-8d2e-496a-9096-550b022f3973",
+      "seconds": 0.15
+    }
+  }
+}

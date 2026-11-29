@@ -1,0 +1,48 @@
+{
+  "id": "boom-bap",
+  "name": "Boom bap",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "TS_BOOM_BAP_kick_drum_one_shot.wav",
+      "pack": "That Sound",
+      "uuid": "f88d7a9f-cc1b-4fa6-8bde-50d69c71bc04",
+      "seconds": 0.43
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "OS_OGV_Snare_20.wav",
+      "pack": "Origin Sound",
+      "uuid": "83e10230-3ba3-4056-9409-150428345f9a",
+      "seconds": 0.62
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "PL_TP_Hi_Hat_One_Shot_RainJazz.wav",
+      "pack": "Prime Loops",
+      "uuid": "4904ff79-7ac2-4e70-82b1-e5e5c3d73ef9",
+      "seconds": 0.31
+    },
+    "openhat": {
+      "file": "openhat.wav",
+      "splice": "PL_SC_Open_Hi_Hat_One_Shot_Illustrious.wav",
+      "pack": "Prime Loops",
+      "uuid": "69270c1e-ad68-4dd7-8dc8-4573e87782b1",
+      "seconds": 0.71
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "TS_BOOM_BAP_snare_one_shot_rim_3.wav",
+      "pack": "That Sound",
+      "uuid": "f199be21-3df9-4b3e-8cbb-0aa11a1df26a",
+      "seconds": 0.21
+    },
+    "clap": {
+      "file": "clap.wav",
+      "splice": "lkh_clap_one_shot_dusty.wav",
+      "pack": "Sample Magic",
+      "uuid": "e9d11adf-2f54-41fd-a411-ec944333481a",
+      "seconds": 0.55
+    }
+  }
+}

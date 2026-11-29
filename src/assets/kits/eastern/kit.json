@@ -1,0 +1,41 @@
+{
+  "id": "eastern",
+  "name": "Eastern hand drums",
+  "slots": {
+    "tomlow": {
+      "file": "tomlow.wav",
+      "splice": "GIO_MEP_darbuka_hit_base_hard.wav",
+      "pack": "Gio Israel",
+      "uuid": "ae51476c-781d-4fbd-a095-c5f682730319",
+      "seconds": 0.52
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "GIO_MEP_darbuka_hit_tak_high.wav",
+      "pack": "Gio Israel",
+      "uuid": "8cd6cf2a-eb73-4611-9031-a79e578f5582",
+      "seconds": 0.41
+    },
+    "tomhigh": {
+      "file": "tomhigh.wav",
+      "splice": "GIO_DPG_perc_darbuka_single_hit_slap.wav",
+      "pack": "Gio Israel",
+      "uuid": "85e416f7-d241-4415-9f28-22f04db816f0",
+      "seconds": 0.32
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "ESM_OD_perc_one_shot_middle_eastern_riq_slap_quick_dry.wav",
+      "pack": "Epic Stock Media",
+      "uuid": "5fbd0a8d-6878-4fd2-b949-0654af20a63e",
+      "seconds": 0.96
+    },
+    "kick": {
+      "file": "kick.wav",
+      "splice": "GIO_AR_dahola_hit_dum.wav",
+      "pack": "Gio Israel",
+      "uuid": "89cd0995-c9cc-4a4a-bdef-9b1c6403e5d1",
+      "seconds": 0.32
+    }
+  }
+}

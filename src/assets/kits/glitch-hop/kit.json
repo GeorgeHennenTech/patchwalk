@@ -1,0 +1,41 @@
+{
+  "id": "glitch-hop",
+  "name": "Glitch-hop",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "BOS_GGH_Kick_One_Shot_Behemoth_F#.wav",
+      "pack": "Black Octopus",
+      "uuid": "5aa07e65-1e56-4c8d-b34b-ffba39d1331b",
+      "seconds": 0.67
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "BOS_GGH_Snare_One_Shot_Hardrocks.wav",
+      "pack": "Black Octopus",
+      "uuid": "94992060-0d21-4622-8c28-164298509113",
+      "seconds": 0.67
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "BOS_IEM_Hi_Hat_Closed_One_Shot_Crisp.wav",
+      "pack": "Black Octopus",
+      "uuid": "b06268d2-03c3-4cf0-82f6-370240cf3e33",
+      "seconds": 0.12
+    },
+    "clap": {
+      "file": "clap.wav",
+      "splice": "BOS_GGH_Clap_One_Shot_Flaka.wav",
+      "pack": "Black Octopus",
+      "uuid": "95404944-ddf7-4333-8b5e-29eaf582e238",
+      "seconds": 0.67
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "PL_CHH_Drum_One_Shot_Rimshot_01.wav",
+      "pack": "Prime Loops",
+      "uuid": "152f3d8b-08d9-4407-a391-9f550e457f39",
+      "seconds": 0.35
+    }
+  }
+}

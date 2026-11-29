@@ -1,0 +1,41 @@
+{
+  "id": "dub-reggae",
+  "name": "Dub and reggae",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "KRS_kick_reggae_carlton22.wav",
+      "pack": "One Stop Shop",
+      "uuid": "2932b2c6-a440-47d8-8f5b-5093b7601bed",
+      "seconds": 0.33
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "KRS_snare_reggae_classic.wav",
+      "pack": "One Stop Shop",
+      "uuid": "91399954-db62-48d9-8d8b-2cb903a1b8c3",
+      "seconds": 0.2
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "OSS_DPG1_RIM_ONE_SHOT_ANCIENT.wav",
+      "pack": "One Stop Shop",
+      "uuid": "2e2d63ac-14da-4e28-8cd4-c7003b66296c",
+      "seconds": 0.27
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "FL_RPS_KIT04_Hat.wav",
+      "pack": "Function Loops",
+      "uuid": "8e15e5a9-bbeb-4622-b560-837bfdce30e2",
+      "seconds": 0.19
+    },
+    "openhat": {
+      "file": "openhat.wav",
+      "splice": "BULLYFINGER_hi_hat_open_one_shot_vintage.wav",
+      "pack": "Bullyfinger",
+      "uuid": "e086b1ea-19bf-4f61-a4e9-02926e52d97e",
+      "seconds": 0.6
+    }
+  }
+}

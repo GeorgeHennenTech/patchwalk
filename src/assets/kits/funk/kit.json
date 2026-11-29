@@ -1,0 +1,41 @@
+{
+  "id": "funk",
+  "name": "Funk",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "SOULSURPLUS_darklight_one_shot_kick_drum_acoustic_dry.wav",
+      "pack": "Soul Surplus",
+      "uuid": "6dad842e-ad6d-46d5-9109-af866ce05473",
+      "seconds": 0.55
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "SOULSURPLUS_deeproots_one_shot_snare_acoustic_dry_tight.wav",
+      "pack": "Soul Surplus",
+      "uuid": "4af5d45a-b206-4044-a612-ac6b96e5e65e",
+      "seconds": 0.55
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "SOULSURPLUS_deeproots_one_shot_hi_hat_medium_closed_dry.wav",
+      "pack": "Soul Surplus",
+      "uuid": "deb9075a-2f85-47f5-9db0-04da712ead97",
+      "seconds": 0.47
+    },
+    "openhat": {
+      "file": "openhat.wav",
+      "splice": "BULLYFINGER_hi_hat_open_one_shot_bliss.wav",
+      "pack": "Bullyfinger",
+      "uuid": "fafe2a1e-499b-4cd3-81fc-f58135ae89b5",
+      "seconds": 0.9
+    },
+    "ride": {
+      "file": "ride.wav",
+      "splice": "DD_GCJB_cymbal_one_shot_ride_med.wav",
+      "pack": "Drumdrops",
+      "uuid": "b51109a0-fcd2-46ba-95dc-3f3bbcbadf66",
+      "seconds": 2.64
+    }
+  }
+}

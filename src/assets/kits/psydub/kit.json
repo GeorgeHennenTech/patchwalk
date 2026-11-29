@@ -1,0 +1,41 @@
+{
+  "id": "psydub",
+  "name": "Psydub",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "FSS_KADTH_kick_one_shot_warm.wav",
+      "pack": "Freshly Squeezed Samples",
+      "uuid": "0599519a-c481-4dc3-9ae1-196b7cf52e93",
+      "seconds": 0.5
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "snare_one_shot_warm_dry_layered_soft.wav",
+      "pack": "Billegal Sounds",
+      "uuid": "4dcb58b3-0281-402d-b106-17a4357938a8",
+      "seconds": 0.57
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "thdt_hat_closed_dry_hi.wav",
+      "pack": "Sample Magic",
+      "uuid": "0d2077dd-8f4f-4c01-9113-89352980b7ba",
+      "seconds": 0.25
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "aoe_percussion_one_shot_woodblock_low_hollow_organic.wav",
+      "pack": "Sample Magic",
+      "uuid": "bea9cbcd-d446-4d17-87ae-250baf80a6a7",
+      "seconds": 0.6
+    },
+    "tomlow": {
+      "file": "tomlow.wav",
+      "splice": "WCP2_Djembe_Low_Hit_6.wav",
+      "pack": "Dome of Doom",
+      "uuid": "4c92226b-a1a6-42ea-98f2-5490428f01ea",
+      "seconds": 0.75
+    }
+  }
+}

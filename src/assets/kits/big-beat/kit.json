@@ -1,0 +1,41 @@
+{
+  "id": "big-beat",
+  "name": "Big beat",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "ZEN_ROK_kick_one_shot_slammed.wav",
+      "pack": "Zenhiser",
+      "uuid": "85daac00-0992-4e12-a690-80404898901c",
+      "seconds": 0.46
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "ZEN_ROK_snare_one_shot_overprocessed.wav",
+      "pack": "Zenhiser",
+      "uuid": "0e01c3fd-80b4-44a0-b6bd-d9b1d57f8712",
+      "seconds": 0.46
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "ZEN_CRHH_hi_hat_closed_one_shot_switch.wav",
+      "pack": "Zenhiser",
+      "uuid": "4a14911a-0bd4-416e-8606-499e49856bee",
+      "seconds": 0.27
+    },
+    "openhat": {
+      "file": "openhat.wav",
+      "splice": "ZEN_CRHH_hi_hat_open_one_shot_angry.wav",
+      "pack": "Zenhiser",
+      "uuid": "cbbb8735-60f7-42e9-b9b8-adcbdb1660ec",
+      "seconds": 0.37
+    },
+    "clap": {
+      "file": "clap.wav",
+      "splice": "TS_VIRGO_clap_one_shot_clapptrapp_crunch.wav",
+      "pack": "That Sound",
+      "uuid": "4052a284-c242-4245-aa85-4b9e5b9bc6cd",
+      "seconds": 0.62
+    }
+  }
+}

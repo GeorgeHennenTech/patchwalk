@@ -1,0 +1,41 @@
+{
+  "id": "liquid-dnb",
+  "name": "Liquid DnB",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "HSP_LIQUID_kick_Clean.wav",
+      "pack": "Hospital Records",
+      "uuid": "ae5b6b4b-a45a-44c5-ae56-7a1d5ff39f60",
+      "seconds": 0.22
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "ZEN_ADB_snare_one_shot_clean.wav",
+      "pack": "Zenhiser",
+      "uuid": "3bc18cab-1acc-4eae-9a0a-33f535447ab1",
+      "seconds": 0.16
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "ZEN_PDB_hi_hat_closed_one_shot_tight.wav",
+      "pack": "Zenhiser",
+      "uuid": "06bc8388-10c3-4ddf-abc5-3852cd78f3a1",
+      "seconds": 0.34
+    },
+    "ride": {
+      "file": "ride.wav",
+      "splice": "VOX_DOT_cymbal_ride.wav",
+      "pack": "VOX",
+      "uuid": "2e0bc0d7-5543-455b-a283-cdce61e93fc9",
+      "seconds": 1.45
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "BOS_DBK_Snare_One_Shot_Rimshot.wav",
+      "pack": "Black Octopus",
+      "uuid": "be10c6c1-2b60-4be9-8967-a4ab86baaeb0",
+      "seconds": 0.26
+    }
+  }
+}

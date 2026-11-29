@@ -1,0 +1,41 @@
+{
+  "id": "jazz",
+  "name": "Jazz",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "DD_BWJAZZ_kick_one_shot_soft.wav",
+      "pack": "Drumdrops",
+      "uuid": "bd3f556e-594e-479e-b2bc-4955a7fcb487",
+      "seconds": 1.41
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "DD_BWJAZZ_snare_one_shot_centre_medium.wav",
+      "pack": "Drumdrops",
+      "uuid": "30698cc3-b6c6-4e7a-9408-f91a44bf0e4a",
+      "seconds": 1.36
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "DD_BWJAZZ_hi_hat_one_shot_pedal_soft.wav",
+      "pack": "Drumdrops",
+      "uuid": "5d50cf3b-e9a4-47a0-a43e-62b91f4a72c3",
+      "seconds": 0.53
+    },
+    "ride": {
+      "file": "ride.wav",
+      "splice": "jh_cymbal_ride_one_shot_high_attack_nori.wav",
+      "pack": "Sample Magic",
+      "uuid": "aedef612-93f5-4415-bca8-7302853fc6d1",
+      "seconds": 1.99
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "DD_BWJAZZ_snare_one_shot_side_stick_medium.wav",
+      "pack": "Drumdrops",
+      "uuid": "2e858912-64b1-4795-bd48-58417c9ac142",
+      "seconds": 1.07
+    }
+  }
+}

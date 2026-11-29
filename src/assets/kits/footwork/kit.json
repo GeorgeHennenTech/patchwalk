@@ -1,0 +1,41 @@
+{
+  "id": "footwork",
+  "name": "Footwork",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "BULLYFINGER_kick_one_shot_808_boss_sp202_long_lofi_nosnap.wav",
+      "pack": "Bullyfinger",
+      "uuid": "be2e250f-2b64-4a4e-82af-252fcfc750cc",
+      "seconds": 2.2
+    },
+    "clap": {
+      "file": "clap.wav",
+      "splice": "BULLYFINGER_clap_one_shot_808_gemini_ds_1224_lofi.wav",
+      "pack": "Bullyfinger",
+      "uuid": "f294bd03-1121-42ef-829b-5c922eb140c4",
+      "seconds": 0.55
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "Closed_Hi_Hat_808_PL.wav",
+      "pack": "Prime Loops",
+      "uuid": "cacdc8c9-d91b-4929-a350-d086938ce2cb",
+      "seconds": 0.1
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "BULLYFINGER_rimshot_one_shot_808_cassette_tape.wav",
+      "pack": "Bullyfinger",
+      "uuid": "5c4ff074-3328-482b-94a0-c6db9a689fbd",
+      "seconds": 0.07
+    },
+    "tomhigh": {
+      "file": "tomhigh.wav",
+      "splice": "SHOFFY_tom_one_shot_808_high.wav",
+      "pack": "Splice",
+      "uuid": "15c5a704-90f9-4159-adff-75672826d2ec",
+      "seconds": 0.72
+    }
+  }
+}

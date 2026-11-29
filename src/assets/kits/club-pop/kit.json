@@ -1,0 +1,41 @@
+{
+  "id": "club-pop",
+  "name": "Club pop",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "SPINNIN_EH_kick_punchy.wav",
+      "pack": "Spinnin' Records",
+      "uuid": "b6d23f3c-27f5-4965-b255-f56edb218e6d",
+      "seconds": 0.25
+    },
+    "clap": {
+      "file": "clap.wav",
+      "splice": "BOS_BRTH_Drum_Clap_One_Shot_Clear.wav",
+      "pack": "Black Octopus",
+      "uuid": "c6f6b93f-dbc8-4025-ad61-942718d8b6c7",
+      "seconds": 0.48
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "hi_hat_closed_one_shot_bright.wav",
+      "pack": "Zenhiser",
+      "uuid": "7ce338b7-483f-427c-bda9-1c9bc0b3a2a6",
+      "seconds": 0.23
+    },
+    "openhat": {
+      "file": "openhat.wav",
+      "splice": "ZEN_SHAV_hi_hat_open_one_shot_bright.wav",
+      "pack": "Zenhiser",
+      "uuid": "4d99e746-1d6d-496f-a3f1-aef505bc4d3b",
+      "seconds": 0.5
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "PEH_Drum_Shot_Snare_16.wav",
+      "pack": "Sample Tools by Cr2",
+      "uuid": "40577e7d-501e-4eba-85a4-f31c8aef57e3",
+      "seconds": 0.47
+    }
+  }
+}

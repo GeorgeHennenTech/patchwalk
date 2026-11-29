@@ -1,0 +1,41 @@
+{
+  "id": "uk-garage",
+  "name": "UK garage",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "SHADOW_UKSG_kick_Tight_Slam.wav",
+      "pack": "Shadow Samples",
+      "uuid": "7ca8da37-e813-4e81-b43c-ba7abdc4d99d",
+      "seconds": 0.38
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "DS_VUKG_drum_snare_one_shot_foot.wav",
+      "pack": "Dropgun Samples",
+      "uuid": "3bcc37df-a504-4750-b36c-215e0ac5159d",
+      "seconds": 0.25
+    },
+    "clap": {
+      "file": "clap.wav",
+      "splice": "KMRBI_UKG_clap_one_shot_perfect.wav",
+      "pack": "Komorebi Audio",
+      "uuid": "7a02f34f-0bd9-4a18-b4ba-fb8938d4c284",
+      "seconds": 0.33
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "DS_VUKG_drum_hat_closed_one_shot_crack.wav",
+      "pack": "Dropgun Samples",
+      "uuid": "b45397b0-394a-44f0-b9ba-0d09a5295253",
+      "seconds": 0.09
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "ukgn_rimshot_command.wav",
+      "pack": "Sample Magic",
+      "uuid": "aa0f6947-0012-4a0d-9392-f71f899a57ed",
+      "seconds": 0.23
+    }
+  }
+}

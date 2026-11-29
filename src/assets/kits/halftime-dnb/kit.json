@@ -1,0 +1,41 @@
+{
+  "id": "halftime-dnb",
+  "name": "Halftime DnB",
+  "slots": {
+    "kick": {
+      "file": "kick.wav",
+      "splice": "ZEN_PDB_kick_one_shot_deep.wav",
+      "pack": "Zenhiser",
+      "uuid": "12972b18-926e-4af8-8a0b-a1e62e122e4c",
+      "seconds": 0.35
+    },
+    "snare": {
+      "file": "snare.wav",
+      "splice": "BOS_HLF_Snare_One_Shot_Thick.wav",
+      "pack": "Black Octopus",
+      "uuid": "33480b2f-6cff-4ffe-a310-1cd62c007da7",
+      "seconds": 0.35
+    },
+    "hat": {
+      "file": "hat.wav",
+      "splice": "ZEN_PDB_hi_hat_closed_one_shot_tight.wav",
+      "pack": "Zenhiser",
+      "uuid": "06bc8388-10c3-4ddf-abc5-3852cd78f3a1",
+      "seconds": 0.34
+    },
+    "rim": {
+      "file": "rim.wav",
+      "splice": "BOS_FDB_Percussion_Rimshot_One_Shot_Strident.wav",
+      "pack": "Black Octopus",
+      "uuid": "6dfc98a0-221a-4be4-8459-3a91e90bf618",
+      "seconds": 0.26
+    },
+    "tomlow": {
+      "file": "tomlow.wav",
+      "splice": "BOS_FRZN_Tom_One_Shot_Low.wav",
+      "pack": "Black Octopus",
+      "uuid": "9ebfa920-1da4-4719-af4f-3e0fe4bb92c3",
+      "seconds": 0.86
+    }
+  }
+}

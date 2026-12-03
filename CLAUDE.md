@@ -2185,6 +2185,12 @@ FX rack order, module index-to-name labels, every display conversion. FX paramet
   library (`addSample(file, have, false)`), so a song using a kit, opened in a browser that never loaded that kit,
   plays the built-in drums until the kit is loaded there. `e2e/stylekit.e2e.ts` checks it on the real page (it skips
   when the files are absent). Nobody has heard the kits; the sounds were picked by name, tags and length only.
+- **Universal sounds, track U (3 Dec 2026, owner's request; planned, nothing built).** The owner wants lessons on
+  sounds every producer knows by name, each in levels, kept only where the sound teaches a synth concept that
+  carries over, judged against the owner's own music (psychedelic bass music). 28 sounds survived a brainstorm of
+  about 130; the table, what was dropped and why, the upgrades needed and the order are at the end of
+  `docs/CURRICULUM.md` ("Track U"). Nothing about these sounds is in the library, so lessons state facts about our
+  own synth and mark the rest as unsourced.
 - **Long pages are searched in parts (16 Nov 2026).** `splitText` in `src/library/search.ts` cuts a page over
   2,400 characters into overlapping parts of about 1,500 (ids `book#page~1`, `~2`, with `of` naming the
   page); `pageOf` and `cite` count parts of one page as one source, and `search` takes at most two parts of

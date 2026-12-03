@@ -698,3 +698,6 @@ The branch was copied to main on 28 Nov at the owner's word (commit 518128b). Th
 
 ## 29 Nov 2026: "Rebuild in our synth", half built
 Owner approved a button that sets a decoded Serum 2 preset up on our own synth, with a report of what carried over. `src/rebuild/rebuild.ts` (pure: `rebuild(modules)` gives `state`, `lines` marked exact / approx / missing, and the wavetables it needs) and `tests/rebuild.test.ts` exist and pass on the five fixtures. **Not built yet: the page** (a tab beside "Lesson" in "Rebuild a patch": the report, save to My patches as "Rebuilt: name", embedded wavetables put into the browser with `holdTable`, a drop box for the owner's own copy of a Serum table file, a download). Step two after that: A/B against a WAV bounced from Serum. Every conversion in it is a guess and says so. Also on 29 Nov the owner called the Splice kit sounds "absolutely horrid" and asked for the list of styles to pick sounds for themselves: the kits need replacing with the owner's picks.
+
+## 3 Dec 2026: track U planned
+The owner trimmed a brainstorm of universal sounds to 28 that each teach a transferable concept for psychedelic bass music ("Track U" at the end of `docs/CURRICULUM.md`). Nothing built. Still parked: the Rebuild page and the owner's own kit sounds.

@@ -984,3 +984,63 @@ their manuals) · Rift (its manual is in) · stock devices against third-party o
 
 **Counts:** ten milestones, ten finishing lessons and about 86 lesson outlines across nine new tracks. About
 half are marked "now".
+
+## Track U: Universal sounds (owner, 3 Dec 2026; planned, nothing built)
+
+The owner asked for lessons on sounds every producer knows by name (a reese, an 808, a wobble), each taught in
+levels. From a brainstorm of about 130 sounds the owner kept only what **teaches a synth concept that carries
+over to other sounds**, judged against the music the owner wants to make (psychedelic bass music: psydub,
+glitch-hop and the like). One sound per concept: where two sounds teach the same thing, the one closer to the
+owner's music was kept. Sounds tied to one genre the owner does not make are dropped unless they are the
+clearest way to teach a concept. Names here are genre names, not anyone's recipe: no lesson may say how a named
+artist made a sound. Nothing about these sounds is in the library yet, so a lesson states facts about our own
+synth (measured) and marks anything else as general knowledge, not sourced.
+
+Each sound is a ladder of short playable lessons, ending in a saved sound. A † needs a synth upgrade first.
+
+| # | Sound | The concept it teaches | Levels (outline) |
+|---|---|---|---|
+| U1 | Sub | Pure low end; mono; harmonics that make a sub heard on small speakers | sine sub · octave and tuning to the key · a little drive or a square's edge · checking it on the meter |
+| U2 | Layered bass | Splitting a bass into jobs: clean sub, moving mid | sub alone · mid layer filtered above it · keeping the two in phase and mono below a frequency |
+| U3 | Reese | Detune and beating; unison voices and stereo spread | two saws detuned · more voices, beat rate · filter and movement · drive, width, sub split off · moving the detune, flanger and comb †, resampling |
+| U4 | Pluck | A filter envelope: brightness that falls | short decay on cutoff · resonance · envelope amount against velocity · delay to fill the gaps |
+| U5 | Acid squelch | Resonance, accent and glide working together | resonant low-pass · envelope on cutoff · glide between notes · accents from velocity |
+| U6 | Wobble | An LFO synced to tempo, and rhythm made by modulation | LFO on cutoff · synced divisions · shape of the LFO · changing the rate with a macro or automation · the same movement on volume (a gate) |
+| U7 | Morphing bass | Moving the waveform itself: wavetable position, warp, pulse width | an envelope on table position · an LFO on warp · pulse width moving · our own table from the editor |
+| U8 | FM bass | Frequency modulation in the low register: metallic to vocal | ratio 1:1 · FM amount on an envelope · ratios that stay in tune · FM plus filter |
+| U9 | Talking bass † | Vowels from a formant filter: growl and "yoi" | a slow vowel sweep · the growl's fast irregular movement · on a macro · with distortion |
+| U10 | Neuro † | Layering, comb filtering, distortion and resampling into a new sound | layers · comb filter · distortion chains · resampling and re-pitching the result |
+| U11 | 808-style bass | A long pitch-dropping sine that holds a note; slides; saturation | the hit and the drop · length and tuning · glide between notes · saturation for small speakers |
+| U12 | Synth kick | A pitch envelope makes a drum | sine with a fast pitch drop · click at the front · short psy-style kick · layering |
+| U13 | Zap | A very fast pitch envelope as an effect | fall time and depth · on noise · zaps in rhythm |
+| U14 | Snare and hats | Tone plus noise; metallic noise from mismatched tones | tone and noise snare · filtered noise hats · open and closed |
+| U15 | Sync screech | Hard sync, and screeching leads | sync amount · sweeping it · distortion on top |
+| U16 | Glide lead | Portamento and legato phrasing | mono and legato · glide time · glide only on overlapped notes |
+| U17 | Bell and metal | Inharmonic overtones: FM ratios that do not line up, ring modulation | FM bell · ring-mod metal · decay per overtone · struck-metal textures |
+| U18 | Breathy lead | Expression: noise, vibrato and the mod wheel | noise in the tone · delayed vibrato · the wheel for intensity |
+| U19 | Evolving pad and drone | Slow modulation of several targets at once | slow envelopes · LFOs on table, filter and pan · a drone that never repeats |
+| U20 | Dub chord | Delay feedback with a filter inside the loop | a short chord · echoes · filtering the echoes · throwing the delay |
+| U21 | Dub siren | An LFO on pitch, played live, into delay | LFO on pitch · rate by hand · the siren into echoes |
+| U22 | Riser and impact | Sweeps of pitch, filter and noise; a hit after | noise riser · pitch rise · downlifter and sub drop · the impact |
+| U23 | Shepard tone † | An auditory illusion: a rise that never ends | the trick (stacked octaves, fading ends) · in a build |
+| U24 | Glitch stutter | Very short repeats, cuts and bit reduction | beat repeat · gating · bit crush · stutter on a macro |
+| U25 | Tape stop and reverse † | Pitch and time together; sound played backwards | tape stop · reverse swell into a hit |
+| U26 | Water and bubbles | Resonant filters struck by random events | random pitch blips · resonance · in echoes |
+| U27 | Noise landscapes | Shaping noise into wind, sea and rain | filtered noise · slow sweeps · gusts from an LFO |
+| U28 | Granular texture † | Clouds of tiny grains | grain size · spray · pitch · a texture from a recording |
+
+**Dropped as repeats** (their concept is taught above): donk (pitch envelope: U11, U13), supersaw and string pad
+(detune: U3), hoover (detune and glide: U3, U16), riddim and tearout (distortion: U10), funk, analogue, deep-house
+and garage-organ basses (filter envelope: U4), formant lead and choir pad (U9), trance gate (U6), square sub (U1),
+electric piano (U8, U17), trance and tropical plucks (U4), whoosh, filter sweep, vinyl stop, alarm (U22, U25, U21),
+cowbell and woodblock (U17), screech as its own lesson (U15), crackle and static (U27).
+**Dropped as off the owner's path:** rolling and offbeat trance bass, rave and house stabs, organ, chiptune and its
+arps, synthwave lead and pad, minimal blip, harp, music box, airhorn, UFO wobble, hardstyle and gabber kicks,
+hardstyle reverse bass, lo-fi keys, Detroit strings, brass lead.
+
+**Upgrades the † sounds need:** a formant filter (U9), a comb filter (U3 level 5, U10), sound played backwards
+and a tape-stop effect (U25), stacked octaves that fade (U23; may be buildable with our tables), a granular
+oscillator (U28). More oscillators and LFOs help U2 and U10.
+
+**Suggested order:** U1, U4, U3, U6, U5, U11, U12, U13, U7, U8, U17, U15, U20, U21, U22, U24 (all buildable now),
+then the formant and comb filters, then U9 and U10.

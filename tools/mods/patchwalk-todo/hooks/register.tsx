@@ -122,15 +122,24 @@ export const register: Register = on => {
     const hiding = await read($, isHidingDone)
     const items = list.filter(one => one.kind === 'item')
     const done = items.filter(one => one.isDone).length
+    const pct = items.length === 0 ? 0 : Math.round((done / items.length) * 100)
     const groups = sections(list)
+    const upNext = items.find(one => !one.isDone)
+
+    // A bar drawn as two fills: the done part in green, the rest a faint track.
+    const meter = (share: number, color: string) => (
+      <Box height={1} width="100%" backgroundColor="#ffffff14">
+        <Box height={1} width={`${Math.max(0, Math.min(100, share))}%`} backgroundColor={color} />
+      </Box>
+    )
 
     // Minimised on the desktop app: just the score and what is next.
     if (e.props.placement === 'widget') {
-      const [full, empty] = bar(done, items.length, 12)
       return (
-        <Box flexDirection="column">
-          <Text><Text color={GREEN}>{full}</Text><Text dimColor>{empty}</Text> <Text bold>{done}/{items.length}</Text></Text>
-          {items.filter(one => !one.isDone).slice(0, 3).map(one => <Text dimColor>○ {one.text}</Text>)}
+        <Box flexDirection="column" gap="xs">
+          <Text><Text color={PINK} bold>{pct}%</Text><Text dimColor>  {done}/{items.length} done</Text></Text>
+          {meter(pct, GREEN)}
+          {items.filter(one => !one.isDone).slice(0, 3).map(one => <Text dimColor wrap="truncate-end">○ {one.text}</Text>)}
         </Box>
       )
     }
@@ -143,33 +152,60 @@ export const register: Register = on => {
       await $.fs.write(FILE, rows.join('\n'))
       await load($)
     }
-    const width = Math.max(10, Math.min(30, (e.props.bodyColumns ?? 40) - 12))
-    const [full, empty] = bar(done, items.length, width)
 
     return (
-      <Box flexDirection="column">
+      <Box flexDirection="column" gap="sm">
+        {/* The heading, with a pink glow behind it */}
+        <Box height={2} width="100%">
+          <Box position="absolute" blur={2} width="60%" height={2} backgroundColor="#ff4fa84d" />
+          <Box position="absolute" flexDirection="column">
+            <Text color={PINK} size="title" weight="bold">PATCHWALK TO-DO</Text>
+          </Box>
+        </Box>
+
         {items.length === 0 && <Text dimColor>No to-do list yet (docs/TODO.md).</Text>}
         {items.length > 0 && (
-          <Box flexDirection="column">
-            <Text><Text color={GREEN}>{full}</Text><Text dimColor>{empty}</Text> <Text bold>{done}</Text><Text dimColor> of {items.length} done</Text></Text>
-            <Button key="hide-done" label={hiding ? 'Show finished items' : 'Hide finished items'} onPress={() => void update($, isHidingDone, now => !now)} />
+          <Box flexDirection="column" gap="xs" borderStyle="round" borderColor={GREEN} paddingX={1} paddingY={0}>
+            <Text>
+              <Text color={GREEN} size="heading" weight="bold">{pct}%</Text>
+              <Text dimColor>  {done} of {items.length} done · {items.length - done} to go</Text>
+            </Text>
+            {meter(pct, GREEN)}
           </Box>
         )}
+
+        {upNext && (
+          <Box flexDirection="column" borderStyle="round" borderColor={PINK} backgroundColor="#ff4fa814" paddingX={1}>
+            <Text color={PINK} size="caption" weight="bold">UP NEXT</Text>
+            <Button key="up-next" onPress={() => void toggle(upNext)}>
+              <Text><Text color={PINK}>▶</Text> {upNext.text}</Text>
+            </Button>
+          </Box>
+        )}
+
+        {items.length > 0 && (
+          <Button key="hide-done" label={hiding ? 'Show finished items' : 'Hide finished items'} onPress={() => void update($, isHidingDone, now => !now)} />
+        )}
+
         {groups.map((group, index) => {
           const finished = group.items.filter(one => one.isDone).length
-          const color = NEONS[index % NEONS.length]
+          const share = Math.round((finished / group.items.length) * 100)
+          const color = NEONS[index % NEONS.length] ?? PINK
           const shown = hiding ? group.items.filter(one => !one.isDone) : group.items
+          const complete = finished === group.items.length
           return (
-            <Box flexDirection="column">
-              <Text> </Text>
-              <Text>
-                <Text color={color} bold>▍{group.title.toUpperCase()}</Text>
-                <Text dimColor>  {finished}/{group.items.length}{finished === group.items.length ? '  all done' : ''}</Text>
-              </Text>
+            <Box key={`sec-${index}`} flexDirection="column" gap="xs" borderStyle="round" borderColor={color} borderDimColor={complete} paddingX={1}
+              hover={{ backgroundColor: '#ffffff0a' }}>
+              <Box flexDirection="row" justifyContent="space-between">
+                <Text color={color} weight="bold" wrap="truncate-end">▍{group.title.toUpperCase()}</Text>
+                <Text dimColor>{complete ? '✓ all done' : `${finished}/${group.items.length}`}</Text>
+              </Box>
+              {meter(share, color)}
+              {shown.length === 0 && <Text dimColor italic>Finished items hidden</Text>}
               {shown.map(one => (
                 <Button key={`row-${one.line}`} onPress={() => void toggle(one)}>
                   {one.isDone
-                    ? <Text dimColor><Text color={GREEN}>✓</Text> {one.text}</Text>
+                    ? <Text dimColor strikethrough><Text color={GREEN}>✓</Text> {one.text}</Text>
                     : <Text><Text color={color}>○</Text> {one.text}</Text>}
                 </Button>
               ))}

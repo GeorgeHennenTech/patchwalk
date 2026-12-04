@@ -1552,7 +1552,9 @@ FX rack order, module index-to-name labels, every display conversion. FX paramet
   behind):** `docs/TODO.md` (what the `/todo` pane in Claude Code reads) and the owner's "Patchwalk To-Do"
   page (https://claude.ai/artifact/7sHF6r2vvBuxa8DSkcfcPz, rows in its `todos` collection, written with
   `ArtifactData`). They are not copies of each other: the page also holds the owner's own tasks and the
-  literature lists, so their counts differ. After a push: tick or add the line in `docs/TODO.md`, and add a
+  literature lists, so their counts differ. **On 4 Dec 2026 the owner chose the page as the list they use**
+  (the `/todo` pane is secondary); the page was brought up to date with every open item of `docs/TODO.md` the
+  same day. After a push: tick or add the line in `docs/TODO.md`, and add a
   done row (or update the open row) in the page's matching section.
 - **"Walk me through it" (16 Nov 2026, owner's go-ahead with two rules of their own).** A second mode on the
   Ask tab (a switch, remembered): a how-to question becomes a walkthrough of steps shown one at a time.

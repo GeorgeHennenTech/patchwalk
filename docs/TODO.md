@@ -224,7 +224,7 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [x] Studio: audio tracks, first version: sound files as clips, warp by speed, gain, transpose, keep-pitch stretch (26 Nov)
 - [ ] Studio audio: check an exported file with an audio track; fades; drag a file onto a lane; warp that keeps pitch and follows tempo
 - [x] Studio: four boom bap and four breakbeat starting patterns under Clips (26 Nov)
-- [ ] Studio: genre drum kits from the owner's Splice sounds, with patterns saved for them. Waiting on: the Splice connector reconnected, and the owner's answer on sharing those sounds with friends
+- [x] Studio: genre drum kits from the owner's Splice sounds, with patterns saved for them. Waiting on: the Splice connector reconnected, and the owner's answer on sharing those sounds with friends
 - [x] Studio: 39 more starting drum patterns across the owner's genre list (trip-hop, breaks, big beat, jungle, liquid and halftime DnB, glitch-hop, dubstep, UK garage, footwork, club pop, psydub, reggae and dub, eastern, electro) (26 Nov)
 - [x] Studio: 10 funk and 8 jazz starting patterns (27 Nov)
 - [ ] Studio: clips in three (waltz, 6/8) and a triplet grid for drum clips, so jazz and Afro-Cuban patterns can be written properly

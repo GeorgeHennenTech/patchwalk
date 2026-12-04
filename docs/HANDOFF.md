@@ -701,3 +701,6 @@ Owner approved a button that sets a decoded Serum 2 preset up on our own synth, 
 
 ## 3 Dec 2026: track U planned
 The owner trimmed a brainstorm of universal sounds to 28 that each teach a transferable concept for psychedelic bass music ("Track U" at the end of `docs/CURRICULUM.md`). Nothing built. Still parked: the Rebuild page and the owner's own kit sounds.
+
+## 4 Dec 2026: priorities from the owner
+The owner named three goals: get the rest of the literature in, lessons built from real Serum presets broken down by the analyser, and finishing the lessons. Added to `docs/TODO.md` with a "sound and feeling" literature search and an owner listening pass. The probe presets in `docs/PROBES.md` are the blocker for preset lessons: no reading of a stored value is verified.

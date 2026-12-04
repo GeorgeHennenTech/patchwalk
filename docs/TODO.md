@@ -238,6 +238,9 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [x] Studio: four UK funky starting patterns (28 Nov)
 - [x] Studio: the eighteen kits are in the repo, and a genre pattern brings its own kit (29 Nov)
 - [ ] Universal sounds (track U, `docs/CURRICULUM.md`): 28 ladders, start with sub, pluck, reese, wobble
+- [ ] Lessons from real presets (owner, 4 Dec 2026): the owner downloads Serum 2 presets of sounds worth learning; the patch analyser breaks each down and a step-by-step lesson is written from it (why it sounds as it does). Needs first: the probe presets (`docs/PROBES.md`) so the readings are right, and the Rebuild page. Preset files are not committed unless the owner made them.
+- [ ] Sound and feeling (owner, 4 Dec 2026): search PubMed and the research search tool for texts on sound, emotion and brain responses; list free and paid; then outline the track (about 30-40 lessons, experiments the learner runs, only what studies measured)
+- [ ] Owner's listening pass: nobody has heard the synth, the effects, the modelled drums, the demo songs or the new wavetables; a short listening checklist for the owner
 - [ ] Lessons, next chapters in order: "When digital sound goes wrong", "Expression", "One delay, many effects", then the rest of the ten (`docs/CURRICULUM.md`, last section)
 - [ ] Write the 85 or so lessons from `docs/LESSON_IDEAS.md` that need nothing built (FM, ring and distortion, sync and formants, drum layers and breaks, expressive playing)
 - [ ] Small builds that each open several lessons (click source, peak and RMS meter, Q readout, invert on Osc B, flanger time knob, distortion bias, sample-and-hold LFO, per-note random, response curves, reverb freeze, sampler reverse, ghost strength, slice names): list in `docs/LESSON_IDEAS.md`

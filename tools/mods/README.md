@@ -1,6 +1,6 @@
 # The owner's Claude Code widgets ("mods")
 
-Two small panes the owner uses beside the chat in Claude Code. They live only in a session's own folder, so a
+Two small panes the owner used beside the chat in Claude Code. **On 7 Dec 2026 the owner asked for the to-do widget to be removed: do not put it back unless they ask; the To-Do page is their list.** They live only in a session's own folder, so a
 new session does not have them. These are the source files, kept here so they can be put back.
 
 - `patchwalk-todo`: a pane showing `docs/TODO.md` with boxes you can tick (the `/todo` pane).

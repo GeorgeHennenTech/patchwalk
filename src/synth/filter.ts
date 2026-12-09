@@ -56,12 +56,20 @@ function stageFor(kind: FilterType, hz: number, resonance: number, q = resonance
 }
 
 /**
+ * A stage that changes nothing at all: a peak of no height. (An all-pass stage also keeps every level, but
+ * it shifts each harmonic's timing by a different amount, which bent the flat parts of a saw or square
+ * even with the filter switched off.)
+ */
+export const throughStage = (hz: number): Stage => ({ type: "peaking", hz, q: FLAT_Q, gainDb: 0 });
+export const isThrough = (stage: Stage) => stage.type === "allpass" || (stage.type === "peaking" && !stage.gainDb);
+
+/**
  * The filter as two stages in a row. Each stage is 12 dB per octave. The gentle slope uses one and leaves the
  * other as a pass-everything stage; the steep slope uses both. A switched-off filter is two pass-everything stages.
  */
 export function filterStages(s: SynthState, note: number | null, sampleRate = 48000): [Stage, Stage] {
   const hz = effectiveCutoff(s, note, sampleRate);
-  const through: Stage = { type: "allpass", hz, q: FLAT_Q };
+  const through = throughStage(hz);
   if (!s.filterOn || isVowel(s.filterType)) return [through, through];
   const stage = stageFor(s.filterType, hz, s.resonance);
   if (s.slope === "12") return [stage, through];
@@ -73,7 +81,7 @@ export function filterStages(s: SynthState, note: number | null, sampleRate = 48
 /** The second filter: one stage, its own type, cutoff and resonance. Pass-everything when it is off. */
 export function filter2Stage(s: SynthState, sampleRate = 48000): Stage {
   const hz = Math.min(Math.min(20000, sampleRate * 0.45), Math.max(20, s.cutoff2));
-  return s.filter2On ? stageFor(s.filter2Type, hz, s.resonance2) : { type: "allpass", hz, q: FLAT_Q };
+  return s.filter2On ? stageFor(s.filter2Type, hz, s.resonance2) : throughStage(hz);
 }
 
 // ---- Vowel types: a bank of three peaks side by side ------------------------------------------------------
@@ -224,7 +232,7 @@ const toDb = (power: number) => (power > 1e-12 ? 10 * Math.log10(power) : -120);
 
 /** How much one stage lets through at frequency `f`, in dB. */
 export function stageDb(stage: Stage, f: number, sampleRate = 48000): number {
-  if (stage.type === "allpass") return 0;
+  if (isThrough(stage)) return 0;
   const [re, im] = stageResponse(stage, f, sampleRate);
   return toDb(re * re + im * im);
 }
@@ -256,7 +264,7 @@ export function filterResponseDb(s: SynthState, f: number, note: number | null, 
     }
   }
   const second = stageResponse(three, f, sampleRate);
-  const [re, im] = sideBySide(s) ? [first[0] + second[0], first[1] + second[1]] : three.type === "allpass" ? first : mul(first, second);
+  const [re, im] = sideBySide(s) ? [first[0] + second[0], first[1] + second[1]] : isThrough(three) ? first : mul(first, second);
   return toDb(re * re + im * im);
 }
 

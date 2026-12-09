@@ -722,3 +722,14 @@ within 0.11 dB of its drawn curve; Growl adds harmonics with under 3 dB of level
 looked for the vowel papers (Peterson and Barney 1952, Hillenbrand 1995): when they arrive, check `VOWELS` in
 `src/synth/filter.ts` against them and take the "from memory" wording out of the caption in `Views.tsx`. Left of the ten
 designs: nasal, choir, modelled tract, animal throats. Not on main yet (nor are Osc C and the first vowel types).
+
+## 9 Dec 2026: a cleaner output (seven fixes), and Osc C and the vowel filters are live
+
+Osc C and the three vowel filter types were copied to main (commit 830ea5e). After that, on the working branch
+only: the guard compressor became a true limiter (-1 dB ceiling); a "Quality: high" switch runs the audio at
+96,000 a second; knobs moved by code update 100 times a second; wave changes crossfade between two oscillators
+kept in step (built only where a wave will move); a note's level takes at least 1 ms to rise; wavetables are
+evened out in loudness (`waveTrim`); and the bent saw and square were traced to all-pass "pass everything"
+filter stages and fixed. Numbers and limits are in CLAUDE.md under "A cleaner output". Tests: `e2e/clean.e2e.ts`
+and `tests/clean.test.ts`. **Not on main yet: the owner has not said "yes copy" for this part.** Still to do from
+it: reword the "Reading your tools" lesson that says the scope bends flat parts; a listening pass by the owner.

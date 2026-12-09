@@ -281,14 +281,14 @@ describe("chapter 1 lessons", () => {
 });
 
 import { CHAPTER_2 } from "../src/course/lessons/chapter2";
-import { driveCurve, effectiveCutoff, filterResponseDb, filterStages, peakAboveBodyDb, resonanceQ, resonanceTrim } from "../src/synth/filter";
+import { driveCurve, effectiveCutoff, filterResponseDb, filterStages, isThrough, peakAboveBodyDb, resonanceQ, resonanceTrim } from "../src/synth/filter";
 
 describe("filter maths", () => {
   const on = (over: Partial<SynthState> = {}): SynthState => ({ ...INITIAL, filterOn: true, cutoff: 1000, ...over });
   const at = (s: SynthState, f: number, note: number | null = null) => filterResponseDb(s, f, note);
   it("a switched-off filter lets everything through unchanged", () => {
     for (const f of [50, 1000, 15000]) expect(at({ ...INITIAL, cutoff: 300, resonance: 80 }, f)).toBeCloseTo(0, 9);
-    expect(filterStages(INITIAL, 60).map((x) => x.type)).toEqual(["allpass", "allpass"]);
+    expect(filterStages(INITIAL, 60).every(isThrough)).toBe(true);
     expect(resonanceTrim({ ...INITIAL, resonance: 100 })).toBe(1);
   });
   it("low-pass: flat below, 3 dB down at the cutoff, then 12 or 24 dB per octave", () => {

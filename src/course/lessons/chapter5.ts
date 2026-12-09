@@ -145,7 +145,7 @@ export const CHAPTER_5: PlayableLesson[] = [
     demo: { caption: "A bass whose resonance pulses, then whose sync tears open and shut by itself, then both with the tearing speeding up and slowing down.", tones: patches([{ ...BASS, resonance: 30, lfo1Dest: "resonance", lfo1Amount: 100, lfo1Rate: 2 }, { ...BASS, warp: "sync", warpAmount: 40, lfo2Dest: "warpAmount", lfo2Amount: 80, lfo2Rate: 1 }, { ...BASS, warp: "sync", warpAmount: 40, lfo2Dest: "warpAmount", lfo2Amount: 80, lfo2Rate: 1, lfo3Dest: "lfo2Rate", lfo3Amount: 60, lfo3Rate: 0.4, lfo3Shape: "sine" }], 2.2) },
     idea: [
       "Every source’s “sends to” menu lists every knob on the synth, grouped by the panel it lives on: oscillator settings such as warp, filter settings such as resonance, the envelopes’ times, the other sources’ rates and amounts, and the effects. If it is a knob, something can move it.",
-      "One difference is worth knowing. The destinations at the top of the menu, marked Smoothest, are moved inside the sound itself, separately for every note, and stay perfectly smooth at any speed. The rest are moved about fifty times a second and follow the note you played last. That is ample for slow and medium movement, but a very fast LFO on one of them will sound grainy.",
+      "One difference is worth knowing. The destinations at the top of the menu, marked Smoothest, are moved inside the sound itself, separately for every note, and stay perfectly smooth at any speed. The rest are moved about a hundred times a second and follow the note you played last. That is ample for slow and medium movement, but a very fast LFO on one of them will sound grainy.",
     ],
     steps: [
       { do: "Switch on Hold and play a low note.", show: [...K, "curve", "spectrum"], hear: "A steady bass with a little sync edge.", target: "A note held", check: (s) => s.held.length >= 1 },
@@ -155,7 +155,7 @@ export const CHAPTER_5: PlayableLesson[] = [
         remark: (s) => `Your routes: ${routes(s.state).map((r) => `${r.source.name} to ${destName(r.dest).toLowerCase()} at ${r.amount}%`).join("; ")}.` },
       { do: "Last, an effect. Send Envelope 2 to Distortion drive (under Distortion), amount about 100%, then strike a new key.", show: [...K, "env2Dest", "env2Amount", "env2D", "distDrive"], hear: "Each note starts dirty and cleans up as the envelope falls. The effect is shared by all notes, so it follows the last note you played.", target: "Envelope 2 sent to Distortion drive, amount 80% or more, a note played", check: (s) => s.state.env2Dest === "distDrive" && s.state.env2Amount >= 80 && struck(s) >= 1 },
     ],
-    recap: ["Any knob can be a destination: oscillator, filter, envelopes, other sources, effects.", "Destinations marked Smoothest are moved inside the sound; the rest about fifty times a second.", "Effects are shared by all notes, so a source on an effect follows the last note played."],
+    recap: ["Any knob can be a destination: oscillator, filter, envelopes, other sources, effects.", "Destinations marked Smoothest are moved inside the sound; the rest about a hundred times a second.", "Effects are shared by all notes, so a source on an effect follows the last note played."],
     inSerum: "In Serum, nearly every knob can be a destination: drag a source’s tile onto the knob, or pick the destination on the MATRIX tab. Details of each are not confirmed here, so nothing is checked.",
   },
   {

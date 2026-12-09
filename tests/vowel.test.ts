@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { filterKnobUsed, filterResponseDb, filterStages, formants, growlOf, plainLevel, throat, vowelDry, vowelPlaces, VOWEL_LINE } from "../src/synth/filter";
+import { filterKnobUsed, filterResponseDb, filterStages, formants, growlOf, isThrough, plainLevel, throat, vowelDry, vowelPlaces, VOWEL_LINE } from "../src/synth/filter";
 import { INITIAL, type SynthState } from "../src/synth/params";
 
 const on = (more: Partial<SynthState> = {}): SynthState => ({ ...INITIAL, filterOn: true, filterType: "vowel", resonance: 20, ...more });
@@ -38,7 +38,7 @@ describe("vowel filter", () => {
   it("the peaks do not follow the key", () => {
     const s = on({ keyTrack: 100 });
     expect(filterResponseDb(s, 730, 36)).toBeCloseTo(filterResponseDb(s, 730, 84), 9);
-    expect(filterStages(s, 60).every((st) => st.type === "allpass")).toBe(true);
+    expect(filterStages(s, 60).every(isThrough)).toBe(true);
   });
 
   it("peak shift moves all three by the same interval", () => {

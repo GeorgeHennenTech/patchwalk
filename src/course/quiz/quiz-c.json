@@ -929,13 +929,13 @@
   {
    "q": "A very fast LFO sounds grainy on one destination. Why?",
    "options": [
-    "That destination is moved only about fifty times a second",
+    "That destination is moved only about a hundred times a second",
     "That destination is one of those marked Smoothest",
     "That destination is moved separately for every note",
     "That destination already has a source on it"
    ],
    "answer": 0,
-   "why": "Destinations not marked Smoothest are moved about fifty times a second, which a very fast LFO outruns.",
+   "why": "Destinations not marked Smoothest are moved about a hundred times a second, which a very fast LFO outruns.",
    "point": 1
   },
   {

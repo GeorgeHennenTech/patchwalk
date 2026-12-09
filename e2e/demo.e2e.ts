@@ -14,8 +14,10 @@ test("the demo song opens from the Studio's Songs list and plays with sound on t
   await page.keyboard.press("Escape"); await page.keyboard.press("Space");
   type T = { levels(): { left: number; right: number }; trackLevel(id: string): number; position(): number };
   const loudest: Record<string, number> = {}; let master = -200;
-  for (let i = 0; i < 26; i++) {
+  // listen until the song is past bar 6 (a slow test machine plays slower than real time), a minute at most
+  for (let i = 0; i < 120; i++) {
     await page.waitForTimeout(500);
+    if (await page.evaluate(() => (window as unknown as { __patchwalkTransport: T }).__patchwalkTransport.position()) > 100) break;
     const r = await page.evaluate((ids: string[]) => { const t = (window as unknown as { __patchwalkTransport: T }).__patchwalkTransport; return { m: Math.max(t.levels().left, t.levels().right), tracks: ids.map((id) => t.trackLevel(id)) }; }, song.tracks.map((t: { id: string }) => t.id));
     master = Math.max(master, r.m);
     song.tracks.forEach((t: { name: string }, k: number) => { loudest[t.name] = Math.max(loudest[t.name] ?? -200, r.tracks[k]!); });

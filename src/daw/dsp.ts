@@ -70,7 +70,7 @@ export const LIMIT_LOOK_MS = 1.5;
  */
 export class LimiterDsp implements Dsp {
   private readonly n: number; private readonly need: Float32Array; private readonly low: Float32Array; private readonly dl: Float32Array; private readonly dr: Float32Array;
-  private at = 0; private r = 1; private sum = 0; private worst = 0;
+  private at = 0; private r = 1; private sum = 0; private worst = 0; private min = 1; private minAt = 0;
   private p = { drive: 1, ceiling: 1, rel: 1 };
   constructor(private readonly sampleRate: number) {
     this.n = Math.max(2, Math.round((LIMIT_LOOK_MS / 1000) * sampleRate));
@@ -86,8 +86,12 @@ export class LimiterDsp implements Dsp {
     for (let i = 0; i < inL.length; i++) {
       const l = inL[i]! * p.drive, rr = inR[i]! * p.drive, a = Math.max(Math.abs(l), Math.abs(rr)), g = a > p.ceiling ? p.ceiling / a : 1;
       r = Math.min(g, r + (1 - r) * p.rel);                       // down at once, back up over the release time
-      need[at] = r;
-      let m = 1; for (let k = 0; k < n; k++) if (need[k]! < m) m = need[k]!;       // the lowest gain needed in the window
+      // the lowest gain needed in the window. It is kept from sample to sample: a new value at or under it
+      // takes its place, and the window is only searched again when the lowest one is the one being replaced.
+      if (r <= this.min) { this.min = r; this.minAt = at; need[at] = r; }
+      else if (at === this.minAt) { need[at] = r; let m = 1, k0 = at; for (let k = 0; k < n; k++) if (need[k]! <= m) { m = need[k]!; k0 = k; } this.min = m; this.minAt = k0; }
+      else need[at] = r;
+      const m = this.min;
       sum += m - low[at]!; low[at] = m;                           // ...averaged over a window of the same length
       const next = (at + 1) % n, gain = Math.min(1, sum / n);
       if (gain < worst) worst = gain;

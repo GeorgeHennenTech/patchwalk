@@ -6,6 +6,7 @@ import { Kit } from "./kit";
 import { audibleOf, stepSeconds, stepTime, type Pad } from "./drums";
 import { chainShape, type Device } from "./devices";
 import { chainReady, devicesSettled, prepareDevices } from "./fxnodes";
+import { newContext } from "../synth/quality";
 import { buildDevice, type LiveDevice } from "./fxnodes";
 import { faderGain, masterGain, sendGain, songEvents, type Song } from "./song";
 import { automate, hasAutomation } from "./automation";
@@ -57,7 +58,7 @@ export class Transport {
   get playing(): boolean { return this.timer !== undefined; }
   private boot(): void {
     if (this.ctx) return;
-    this.ctx = (this.given ?? new AudioContext()) as AudioContext;
+    this.ctx = (this.given ?? newContext()) as AudioContext;
     this.master = this.ctx.createGain(); this.master.gain.value = 0.9; this.master.connect(this.ctx.destination);
     const split = this.ctx.createChannelSplitter(2);
     this.meterL = this.ctx.createAnalyser(); this.meterR = this.ctx.createAnalyser();

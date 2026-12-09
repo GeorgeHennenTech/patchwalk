@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { HIGH_RATE, quality, setQuality } from "../synth/quality";
 import { CHAPTER_ORDER, CHAPTERS, chapterOf, LESSONS, placeOf } from "../course/lessons";
 import { allMatch, compareToTarget, type MatchVerdict } from "../course/match";
 import { ago, focusOn, loadPlace, minutesLeft, savePlace, setFocus, stopNote, unitsIn, type Place } from "../course/focus";
@@ -57,6 +58,7 @@ export function SynthPanel({ synth, show, lesson, all, lastNote, extra = [], onE
   // Views are opened by the step or from the Show row; the whole synth does not open them all by itself.
   const view = (p: Panel) => show.includes(p) || extra.includes(p);
   // The skin moves: its glow breathes with how loud the sound is, and its fabric drifts. "Motion" switches that off.
+  const [high, setHigh] = useState(() => quality() === "high");
   const [still, setStill] = useState(() => { try { return localStorage.getItem(MOTION_KEY) === "off"; } catch { return false; } });
   const root = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -100,6 +102,7 @@ export function SynthPanel({ synth, show, lesson, all, lastNote, extra = [], onE
             })}
             {onSkin && <button className="skin-toggle" aria-pressed={!plain} onClick={onSkin} title="Switch the synth's velvet-and-neon look on or off">Skin: {plain ? "off" : "on"}</button>}
             {onSkin && !plain && <button className="skin-toggle" aria-pressed={!still} onClick={() => setStill((v) => { try { localStorage.setItem(MOTION_KEY, v ? "on" : "off"); } catch { /* not remembered */ } return !v; })} title="Switch the skin's movement on or off: the glow that follows the sound, and the drifting fabric">Motion: {still ? "off" : "on"}</button>}
+            {onSkin && <button className="skin-toggle" aria-pressed={high} onClick={() => { const next = high ? "standard" : "high"; setQuality(next); setHigh(!high); }} title="High works the sound out 96,000 times a second instead of the usual rate: cleaner FM, ring, drive and distortion, for about twice the processor. It takes effect when the page is loaded again.">Quality: {high ? "high" : "standard"}{high !== (synth.engine.current ? synth.engine.current.ctx.sampleRate >= HIGH_RATE : high) ? " (reload the page to apply)" : ""}</button>}
           </div>
         )}
         {(on("volumeDb") || on("meter") || on("bpm") || on("clickOn")) && (

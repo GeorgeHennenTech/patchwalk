@@ -245,6 +245,8 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [x] Vowel filters, first engine: Vowel and Vowel pad types on filter 1 (peak shift, sharpness, mix). 9 Dec 2026.
 - [x] Vowel filters: Throat type (peaks in a row) with Growl. 9 Dec 2026.
 - [ ] Vowel filters, the rest: check the peak places against Peterson and Barney 1952 (owner is finding it); nasal; choir; modelled tract and animal throats (with physical modelling); lessons.
+- [x] Cleaner synth output, seven fixes (9 Dec 2026): true limiter, 96 kHz quality switch, 100-a-second knob updates, crossfaded wave changes, click guard, even wavetable loudness, bent saw and square fixed
+- [ ] Reword the "Reading your tools" lesson that says the scope bends flat parts of a wave (fixed 9 Dec 2026)
 - [ ] Lessons, next chapters in order: "When digital sound goes wrong", "Expression", "One delay, many effects", then the rest of the ten (`docs/CURRICULUM.md`, last section)
 - [ ] Write the 85 or so lessons from `docs/LESSON_IDEAS.md` that need nothing built (FM, ring and distortion, sync and formants, drum layers and breaks, expressive playing)
 - [ ] Small builds that each open several lessons (click source, peak and RMS meter, Q readout, invert on Osc B, flanger time knob, distortion bias, sample-and-hold LFO, per-note random, response curves, reverb freeze, sampler reverse, ghost strength, slice names): list in `docs/LESSON_IDEAS.md`

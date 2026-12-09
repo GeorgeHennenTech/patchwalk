@@ -72,7 +72,7 @@ const SLOPES = ["12", "24"] as const;
 /**
  * Two kinds of destination. The ones listed here are moved inside the audio itself, smoothly and separately
  * for every note. Every other knob can be a destination too (see SLOW_DESTS further down): those are moved
- * by code about fifty times a second, following the most recent note.
+ * by code about a hundred times a second, following the most recent note.
  */
 export const FAST_DESTS = ["none", "cutoff", "fine", "bFine", "aLevelDb", "bLevelDb", "subLevelDb", "noiseLevelDb", "lfo1Rate", "noteLevel", "fmAmount", "aPitchWide", "cFine", "cLevelDb"] as const;
 /** Every destination, fast ones first. Filled in below, once the knobs themselves are defined. */
@@ -471,7 +471,7 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
 
 /**
  * Knobs that cannot be destinations: the main volume and tempo; random phase and reverb size, because
- * changing them rebuilds something too heavy to do fifty times a second.
+ * changing them rebuilds something too heavy to do a hundred times a second.
  */
 const NOT_DESTS = ["volumeDb", "bpm", "freeHz", "randomPhase", "reverbSize", "glide", "wheel", "bendRange", "arpOctaves", "arpGate"];
 /** Whole-step settings shown as number boxes. A macro cannot move these. */
@@ -938,4 +938,64 @@ export function spectrumA(state: Pick<SynthState, "shape" | "table" | "position"
   if (warpCache.size > 600) warpCache.clear();
   warpCache.set(key, { sin, cos });
   return { sin, cos };
+}
+
+// ---- Even loudness between waves ---------------------------------------------------------------------------
+//
+// The browser plays every wave at the same peak height. A spiky wave (an impulse train, a bright wavetable
+// frame) then has far less in it than a saw of the same height and sounds much quieter; choosing another
+// table, or sweeping one, jumped in volume by up to 18 dB. `waveTrim` is the gain that puts a wave's average
+// level where its reference's is: a saw for a wavetable, and for a basic shape being warped, that shape
+// unwarped (so a basic shape with no warp is never touched, and choosing a warp mode does not jump).
+// It is kept inside limits: a spiky wave is brought up by at most 9 dB, because its peaks rise by the same
+// amount, and a full one is brought down by at most 3.
+
+type WaveOf = Pick<SynthState, "shape" | "table" | "position" | "warp" | "warpAmount">;
+export const waveOf = (s: SynthState, which: "a" | "b" | "c"): WaveOf =>
+  which === "a" ? s : which === "b" ? { shape: s.bShape, table: s.bTable, position: s.bPosition, warp: s.bWarp, warpAmount: s.bWarpAmount }
+    : { shape: s.cShape, table: s.cTable, position: s.cPosition, warp: s.cWarp, warpAmount: s.cWarpAmount };
+
+const measured = new WeakMap<Float32Array, Map<number, { peak: number; rms: number }>>();
+/** The peak and the average (RMS) level of a wave drawn from its first `limit` harmonics. */
+function sizeOf(wave: Spectrum, limit: number): { peak: number; rms: number } {
+  let byLimit = measured.get(wave.sin);
+  if (!byLimit) { byLimit = new Map(); measured.set(wave.sin, byLimit); }
+  const known = byLimit.get(limit);
+  if (known) return known;
+  const y = drawCycle(wave.sin.subarray(0, limit + 1), wave.cos?.subarray(0, limit + 1), 4096);
+  let peak = 0, sum = 0;
+  for (const v of y) { peak = Math.max(peak, Math.abs(v)); sum += v * v; }
+  const out = { peak, rms: Math.sqrt(sum / y.length) };
+  byLimit.set(limit, out);
+  return out;
+}
+/**
+ * How a wave is heard on one note, against the height the browser plays every wave at: its average level
+ * and its peak. The browser sets the height from all the wave's harmonics, but a note only plays the ones
+ * under half the sample rate (`limit` of them), so a wave whose strength is in its top harmonics is quieter
+ * still on a high note.
+ */
+export function heard(wave: Spectrum, limit = HARMONICS): { rms: number; peak: number } {
+  const full = sizeOf(wave, HARMONICS);
+  if (full.peak <= 1e-9) return { rms: 1, peak: 1 };
+  if (limit >= HARMONICS) return { rms: 1 * full.rms / full.peak, peak: 1 };
+  // The browser keeps its waves in steps of a third of an octave and plays a mix of the two nearest, so the
+  // number of harmonics really played lies between `limit` and about four fifths of it: the higher peak of
+  // the two is taken (to stay on the safe side) and the average of their levels.
+  const top = sizeOf(wave, Math.max(1, limit)), low = sizeOf(wave, Math.max(1, Math.round(limit * 0.79)));
+  return { rms: (top.rms + low.rms) / 2 / full.peak, peak: Math.max(top.peak, low.peak) / full.peak };
+}
+export const TRIM_DOWN_DB = 3, TRIM_UP_DB = 9;
+/**
+ * The gain that evens out this wave's loudness (see above), for a note that can play `limit` harmonics.
+ * Exactly 1 for a basic shape with no warp. The wave's peak ends up at most `TRIM_UP_DB` above a basic shape's.
+ */
+export function waveTrim(w: WaveOf, limit = HARMONICS): number {
+  const warped = w.warp !== "none" && w.warpAmount > 0;
+  if (w.table === "none" && !warped) return 1;
+  const reference = w.table === "none" ? spectrumA({ ...w, warp: "none", warpAmount: 0 }) : spectrumA({ shape: "saw", table: "none", position: 0, warp: "none", warpAmount: 0 });
+  const now = heard(spectrumA(w), limit);
+  if (now.rms < 1e-9) return 1;
+  const gain = heard(reference, limit).rms / now.rms;
+  return Math.max(10 ** (-TRIM_DOWN_DB / 20), Math.min(10 ** (TRIM_UP_DB / 20) / Math.max(now.peak, 1e-6), gain));
 }

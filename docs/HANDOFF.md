@@ -707,3 +707,11 @@ The owner named three goals: get the rest of the literature in, lessons built fr
 
 ## 9 Dec 2026: working down the "Do first" list
 The owner asked to knock out the To-Do page's "Do first" list in order (rank field on the page's rows). Done: #1, Osc C and pan on the sub and noise (see `CLAUDE.md`). Next: #2, more filter types (comb, flanger, phaser, formant, more slopes), then #3 the next lesson chapters, then #4 the "put it together" milestones W1 to W4. The owner is still gathering papers to upload.
+
+## 9 Dec 2026: vowel filters (first engine)
+Filter 1 gained the types Vowel and Vowel pad: three band-pass peaks side by side (`src/synth/filter.ts`, `engine.ts`), with
+Vowel, Mouth open, Peak shift, Vowel mix, and Resonance as sharpness. Measured within 0.07 dB of the drawn curve. The peak
+places are from memory of Peterson and Barney 1952 and must be checked when the owner supplies the paper (and Hillenbrand
+1995 if found). Ten designs were given to the owner; built so far: vowel morph, vowel pad, size (Peak shift) and narrow
+(Resonance). Next of those: nasal, choir, then the in-a-row engine (throat, growl); the modelled tract waits for physical
+modelling. On the working branch only; not copied to main (nor is Osc C).

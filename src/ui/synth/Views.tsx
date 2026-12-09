@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { effectiveCutoff, filterResponseDb } from "../../synth/filter";
+import { effectiveCutoff, filterResponseDb, formants, isVowel } from "../../synth/filter";
 import { macroSlots, slotPush } from "../../synth/macros";
 import { adsr, ENV1_COLOR, fallShape, routes, SOURCES } from "../../synth/mod";
 import { MATRIX_MAX, PARAMS, type MatrixRow, type SynthState } from "../../synth/params";
@@ -199,14 +199,18 @@ export function FilterCurve({ synth, note, spot, compact }: { synth: Synth; note
       x === 0 ? g.moveTo(x, y) : g.lineTo(x, y);
     }
     g.stroke();
-    if (s.filterOn) {
+    if (s.filterOn && isVowel(playing.filterType)) {
+      // a dot on each of the three peaks; they are moved by the knobs, not by dragging
+      g.fillStyle = line;
+      for (const p of formants(playing, rate)) { g.beginPath(); g.arc(curveX(p.hz) * w, curveY(filterResponseDb(playing, p.hz, note, rate)) * h, 4.5, 0, 2 * Math.PI); g.fill(); }
+    } else if (s.filterOn) {
       const hz = effectiveCutoff(playing, note, rate);
       g.fillStyle = line; g.beginPath(); g.arc(curveX(hz) * w, curveY(filterResponseDb(playing, hz, note, rate)) * h, 7, 0, 2 * Math.PI); g.fill();
       g.strokeStyle = "#fff"; g.lineWidth = 2; g.stroke();
     }
   }, true);
   const move = (e: React.PointerEvent<HTMLCanvasElement>) => {
-    if (!drag.current || !s.filterOn) return;
+    if (!drag.current || !s.filterOn || isVowel(s.filterType)) return;
     const box = e.currentTarget.getBoundingClientRect();
     // Undo key tracking so the dot, which is drawn at the tracked cutoff, stays under the pointer.
     const follow = effectiveCutoff({ cutoff: 1000, keyTrack: s.keyTrack }, note) / 1000;
@@ -218,9 +222,9 @@ export function FilterCurve({ synth, note, spot, compact }: { synth: Synth; note
   return (
     <figure className={`view curve${spot ? " spot" : ""}${compact ? " compact" : ""}`}>
       <canvas ref={ref} role="img" aria-label="Filter curve. Drag the dot sideways to move the cutoff and up or down to change the resonance."
-        onPointerDown={(e) => { if (!s.filterOn) return; e.currentTarget.setPointerCapture(e.pointerId); drag.current = { y: e.clientY, resonance: s.resonance }; synth.flag("curve"); move(e); }}
+        onPointerDown={(e) => { if (!s.filterOn || isVowel(s.filterType)) return; e.currentTarget.setPointerCapture(e.pointerId); drag.current = { y: e.clientY, resonance: s.resonance }; synth.flag("curve"); move(e); }}
         onPointerMove={move} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }} />
-      {!compact && <figcaption>{s.filterOn ? "Filter curve: how much gets through at each frequency. Drag the dot: sideways moves the cutoff, up and down sets the resonance. The faint shape is the live sound." : "Filter curve: flat, because the filter is off and everything gets through."}</figcaption>}
+      {!compact && <figcaption>{s.filterOn && isVowel(s.filterType) ? "Filter curve: three peaks, placed where a voice has them for this vowel. Each dot is one peak. Vowel moves them, Resonance sharpens them, Peak shift slides all three. The peak places are from memory of a 1952 study and not yet checked against it." : s.filterOn ? "Filter curve: how much gets through at each frequency. Drag the dot: sideways moves the cutoff, up and down sets the resonance. The faint shape is the live sound." : "Filter curve: flat, because the filter is off and everything gets through."}</figcaption>}
     </figure>
   );
 }

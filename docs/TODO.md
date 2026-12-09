@@ -242,6 +242,8 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Sound and feeling (owner, 4 Dec 2026): search PubMed and the research search tool for texts on sound, emotion and brain responses; list free and paid; then outline the track (about 30-40 lessons, experiments the learner runs, only what studies measured)
 - [ ] Owner's listening pass: nobody has heard the synth, the effects, the modelled drums, the demo songs or the new wavetables; a short listening checklist for the owner
 - [x] Osc C, and pan on the sub and noise (9 Dec)
+- [x] Vowel filters, first engine: Vowel and Vowel pad types on filter 1 (peak shift, sharpness, mix). 9 Dec 2026.
+- [ ] Vowel filters, the rest: check the peak places against Peterson and Barney 1952 (owner is finding it); nasal; choir; the in-a-row engine (throat, growl); modelled tract (with physical modelling); lessons.
 - [ ] Lessons, next chapters in order: "When digital sound goes wrong", "Expression", "One delay, many effects", then the rest of the ten (`docs/CURRICULUM.md`, last section)
 - [ ] Write the 85 or so lessons from `docs/LESSON_IDEAS.md` that need nothing built (FM, ring and distortion, sync and formants, drum layers and breaks, expressive playing)
 - [ ] Small builds that each open several lessons (click source, peak and RMS meter, Q readout, invert on Osc B, flanger time knob, distortion bias, sample-and-hold LFO, per-note random, response curves, reverb freeze, sampler reverse, ghost strength, slice names): list in `docs/LESSON_IDEAS.md`

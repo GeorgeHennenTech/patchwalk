@@ -2,7 +2,9 @@
 // filter-curve drawing is computed from the same stages, so what is drawn is what is heard.
 import type { SynthState } from "./params";
 
-export type FilterType = SynthState["filterType"];
+/** The types that work on one cutoff. Filter 1 also has the vowel types (further down). */
+export type FilterType = SynthState["filter2Type"];
+export const isVowel = (type: SynthState["filterType"]): type is "vowel" | "vowelpad" => type === "vowel" || type === "vowelpad";
 
 /** Key tracking pivots on middle C: that key always gets exactly the set cutoff. */
 export const KEYTRACK_NOTE = 60;
@@ -57,7 +59,7 @@ function stageFor(kind: FilterType, hz: number, resonance: number, q = resonance
 export function filterStages(s: SynthState, note: number | null, sampleRate = 48000): [Stage, Stage] {
   const hz = effectiveCutoff(s, note, sampleRate);
   const through: Stage = { type: "allpass", hz, q: FLAT_Q };
-  if (!s.filterOn) return [through, through];
+  if (!s.filterOn || isVowel(s.filterType)) return [through, through];
   const stage = stageFor(s.filterType, hz, s.resonance);
   if (s.slope === "12") return [stage, through];
   // Steep: for low-pass and high-pass the first stage stays flat and the second carries the resonance.
@@ -69,6 +71,74 @@ export function filterStages(s: SynthState, note: number | null, sampleRate = 48
 export function filter2Stage(s: SynthState, sampleRate = 48000): Stage {
   const hz = Math.min(Math.min(20000, sampleRate * 0.45), Math.max(20, s.cutoff2));
   return s.filter2On ? stageFor(s.filter2Type, hz, s.resonance2) : { type: "allpass", hz, q: FLAT_Q };
+}
+
+// ---- Vowel types: a bank of three peaks side by side ------------------------------------------------------
+//
+// A vowel is told apart mostly by where its first three peaks ("formants") sit. The places below are the
+// averages for men's voices from Peterson and Barney, "Control Methods Used in a Study of the Vowels" (1952),
+// WRITTEN FROM MEMORY: the paper is not in the library yet, so they are unverified until checked against it.
+// Everything else here is our own choice, not from a source: how wide each peak is, how loud each is, that
+// the middle peak is turned over so the three do not cancel between them, and the make-up level.
+const VOWELS = {
+  A: [730, 1090, 2440], // as in "hod"
+  E: [530, 1840, 2480], // "head"
+  I: [270, 2290, 3010], // "heed"
+  O: [570, 840, 2410], // "hawed"
+  U: [300, 870, 2240], // "who'd"
+  AE: [660, 1720, 2410], // "had": the open, front corner of the vowel pad
+} as const;
+/** The Vowel type's line, left to right. */
+export const VOWEL_LINE = ["A", "E", "I", "O", "U"] as const;
+/** Each peak's width in Hz with Resonance at 20% (ours), and its level and sign (ours). */
+const PEAK_WIDTH = [70, 100, 150], PEAK_GAIN = [1, -0.6, 0.35];
+/** Louder by this much, because three narrow peaks let far less through than the whole sound (ours). */
+const VOWEL_MAKEUP = 4;
+
+const between = (a: readonly number[], b: readonly number[], t: number) => a.map((x, i) => x * (b[i]! / x) ** t);
+/** The three peak places for the settings, before the shift. Places are blended as ratios (musical distance). */
+export function vowelPlaces(s: Pick<SynthState, "filterType" | "vowel" | "vowelY">): number[] {
+  const x = Math.min(100, Math.max(0, s.vowel)) / 100;
+  if (s.filterType === "vowelpad") {
+    // Back to front along the bottom of each pair; closed mouth (U, I) to open mouth (A, AE).
+    const y = Math.min(100, Math.max(0, s.vowelY)) / 100;
+    return between(between(VOWELS.U, VOWELS.I, x), between(VOWELS.A, VOWELS.AE, x), y);
+  }
+  const at = x * (VOWEL_LINE.length - 1), i = Math.min(VOWEL_LINE.length - 2, Math.floor(at));
+  return between(VOWELS[VOWEL_LINE[i]!], VOWELS[VOWEL_LINE[i + 1]!], at - i);
+}
+
+/** Resonance on a vowel type is sharpness: 0% gives peaks twice as wide as at 20%, 100% sixteen times narrower. */
+const sharpness = (resonance: number) => 2 ** (1 - Math.min(100, Math.max(0, resonance)) / 20);
+
+export interface Formant { hz: number; q: number; /** Level, negative when the peak is turned over. */ gain: number }
+/**
+ * The bank of peaks: always three, each a band-pass. With the filter off, or on another type, their levels
+ * are zero. Key tracking does not apply: the peaks stay put whatever the note, which is what makes a vowel.
+ */
+export function formants(s: SynthState, sampleRate = 48000): Formant[] {
+  const on = s.filterOn && isVowel(s.filterType), shift = 2 ** (s.formantShift / 12), wide = sharpness(s.resonance);
+  const mix = Math.min(100, Math.max(0, s.vowelMix)) / 100;
+  return vowelPlaces(s).map((place, i) => {
+    const hz = Math.min(sampleRate * 0.45, Math.max(40, place * shift));
+    // the width moves with the shift, so a shifted vowel keeps its shape
+    return { hz, q: hz / (PEAK_WIDTH[i]! * shift * wide), gain: on ? PEAK_GAIN[i]! * VOWEL_MAKEUP * mix : 0 };
+  });
+}
+/** Vowel types: how much of the untouched sound passes beside the peaks. Zero on every other type. */
+export const vowelDry = (s: SynthState) => (s.filterOn && isVowel(s.filterType) ? 1 - Math.min(100, Math.max(0, s.vowelMix)) / 100 : 0);
+/** How much the ordinary two stages pass: everything, except on a vowel type, where the peaks take over. */
+export const plainLevel = (s: SynthState) => (s.filterOn && isVowel(s.filterType) ? 0 : 1);
+
+/**
+ * Whether a filter control does anything on the chosen type: the vowel knobs only on a vowel type, and on a
+ * vowel type no cutoff, slope or key tracking (the peaks do not follow one cutoff or the key).
+ */
+export function filterKnobUsed(id: string, type: SynthState["filterType"]): boolean {
+  if (id === "vowel" || id === "formantShift" || id === "vowelMix") return isVowel(type);
+  if (id === "vowelY") return type === "vowelpad";
+  if (id === "cutoff" || id === "slope" || id === "keyTrack") return !isVowel(type);
+  return true;
 }
 
 /** True when the two filters sit side by side (each hears the sources, and their outputs are added). */
@@ -123,10 +193,21 @@ export function stageDb(stage: Stage, f: number, sampleRate = 48000): number {
  */
 export function filterResponseDb(s: SynthState, f: number, note: number | null, sampleRate = 48000): number {
   const [one, two] = filterStages(s, note, sampleRate), three = filter2Stage(s, sampleRate), trim = resonanceTrim(s);
-  if (!sideBySide(s)) return 20 * Math.log10(trim) + stageDb(one, f, sampleRate) + stageDb(two, f, sampleRate) + stageDb(three, f, sampleRate);
   const mul = (x: [number, number], y: [number, number]): [number, number] => [x[0] * y[0] - x[1] * y[1], x[0] * y[1] + x[1] * y[0]];
-  const first = mul(stageResponse(one, f, sampleRate), stageResponse(two, f, sampleRate)), second = stageResponse(three, f, sampleRate);
-  const re = trim * first[0] + second[0], im = trim * first[1] + second[1];
+  // Filter 1: the two stages in a row, or on a vowel type the peaks (and any untouched sound) added together.
+  let first: [number, number];
+  if (plainLevel(s) === 1) {
+    const both = mul(stageResponse(one, f, sampleRate), stageResponse(two, f, sampleRate));
+    first = [trim * both[0], trim * both[1]];
+  } else {
+    first = [vowelDry(s), 0];
+    for (const p of formants(s, sampleRate)) {
+      const [re, im] = stageResponse({ type: "bandpass", hz: p.hz, q: p.q }, f, sampleRate);
+      first = [first[0] + p.gain * re, first[1] + p.gain * im];
+    }
+  }
+  const second = stageResponse(three, f, sampleRate);
+  const [re, im] = sideBySide(s) ? [first[0] + second[0], first[1] + second[1]] : three.type === "allpass" ? first : mul(first, second);
   return toDb(re * re + im * im);
 }
 

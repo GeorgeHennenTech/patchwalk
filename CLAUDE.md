@@ -2205,6 +2205,23 @@ FX rack order, module index-to-name labels, every display conversion. FX paramet
   read 438.7 Hz for 440 (the analyser's bin), a fifth up 328.4 for 329.6; C, the sub and the noise each hard to one
   side left the other side silent (-180 dB). Nobody has heard it. Not built: C as an FM or ring source, C in
   lessons.
+- **Vowel filters, first engine (9 Dec 2026, owner: "design a bunch of different types of formant/vowel filters", then "go"; part of "Do first" item 2).**
+  Filter 1 has two more types, **Vowel** and **Vowel pad** (`FILTER1_TYPES`; filter 2 keeps the six plain types). Both are a bank
+  of three band-pass peaks side by side, always in every note's path and silent on other types, so switching never restarts
+  notes (`formants`, `vowelPlaces`, `vowelDry`, `plainLevel`, `filterKnobUsed`, `isVowel` in `filter.ts`; `vox`, `plain`, `dry` on
+  a voice's filter in `engine.ts`). Knobs: `vowel` (Vowel: along A, E, I, O, U; pad: back to front), `vowelY` ("Mouth open", pad
+  only: corners U, I, A and the vowel of "had"), `formantShift` ("Peak shift", -24 to 24 semitones, all three peaks together),
+  `vowelMix`, and Resonance, which on these types is sharpness (0% twice as wide as at 20%, 100% sixteen times narrower: narrow
+  enough to pick out single harmonics). Cutoff, slope and key tracking are hidden on a vowel type and the vowel knobs on the
+  others; the peaks do not follow the key. All the new knobs are ordinary (slow) destinations and macro destinations.
+  `filterResponseDb` adds the peaks as complex numbers, so the drawn curve (now with a dot on each peak, not draggable) is what
+  is heard. **The peak places are Peterson and Barney's 1952 averages for men WRITTEN FROM MEMORY: unverified until the owner
+  supplies the paper (they said they would find it). Widths, levels, the middle peak being turned over (so the peaks do not
+  cancel between them) and the make-up level (4 times) are our own.** Measured through the engine on a 55 Hz saw
+  (`e2e/vowel.e2e.ts`): 80 harmonics within 0.07 dB of the drawn curve for A, I, a sharp U, E shifted up a fifth, and the pad at
+  half mix. `tests/vowel.test.ts`. Nobody has heard it. Not built: the other designs given to the owner (nasal, choir, the
+  in-a-row "throat" and "growl" engine, the modelled tract), vowel types on filter 2, a fast (in-audio) vowel destination (an LFO
+  on Vowel steps every 20 ms), lessons, and the Rebuild code does not map Serum's formant filters onto it.
 - **Long pages are searched in parts (16 Nov 2026).** `splitText` in `src/library/search.ts` cuts a page over
   2,400 characters into overlapping parts of about 1,500 (ids `book#page~1`, `~2`, with `of` naming the
   page); `pageOf` and `cite` count parts of one page as one source, and `search` takes at most two parts of

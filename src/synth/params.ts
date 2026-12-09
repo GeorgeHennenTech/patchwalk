@@ -62,8 +62,11 @@ export const isUserTable = (t: string): t is UserTableId => t.startsWith("u:");
 export const NOISES = ["white", "pink"] as const;
 // Kept here (not in filter.ts) so this file stays free of imports from the modules that depend on it.
 const FILTER_TYPES = ["low", "high", "band", "notch", "peak", "shelf"] as const;
+/** Filter 1 also has the vowel types: a bank of peaks instead of one cutoff (see filter.ts). */
+const FILTER1_TYPES = [...FILTER_TYPES, "vowel", "vowelpad"] as const;
 const FILTER_ROUTES = ["series", "parallel"] as const;
 const FILTER_NAMES = { low: "Low-pass", high: "High-pass", band: "Band-pass", notch: "Notch", peak: "Peak", shelf: "Shelf" };
+const FILTER1_NAMES = { ...FILTER_NAMES, vowel: "Vowel", vowelpad: "Vowel pad" };
 const SLOPES = ["12", "24"] as const;
 /** Settings an envelope or LFO can move. "none" means it is not connected. */
 /**
@@ -170,7 +173,15 @@ export interface SynthState {
   noiseLevelDb: number;
   // ---- filter (see filter.ts for the maths)
   filterOn: boolean;
-  filterType: (typeof FILTER_TYPES)[number];
+  filterType: (typeof FILTER1_TYPES)[number];
+  /** Vowel types. Vowel: 0..100 along A, E, I, O, U. Vowel pad: 0 is the back of the mouth, 100 the front. */
+  vowel: number;
+  /** Vowel pad only: 0 is a closed mouth, 100 an open one. */
+  vowelY: number;
+  /** Vowel types: every peak moved up or down together, in semitones (a smaller or a bigger throat). */
+  formantShift: number;
+  /** Vowel types: how much of the sound goes through the peaks (the rest passes untouched). */
+  vowelMix: number;
   /** The second filter: one gentle stage with its own type, cutoff and resonance. */
   filter2On: boolean;
   filter2Type: (typeof FILTER_TYPES)[number];
@@ -270,7 +281,7 @@ export const INITIAL: SynthState = {
   cOn: false, cShape: "saw", cTable: "none", cPosition: 0, cWarp: "none", cWarpAmount: 0, cVoices: 1, cDetune: 0,
   cPan: 0, cOctave: 0, cSemitone: 0, cFine: 0, cPhase: 0, cLevelDb: 0, subPan: 0, noisePan: 0,
   subOn: false, subOctave: -1, subLevelDb: -6, noiseOn: false, noiseType: "white", noiseLevelDb: -18,
-  filterOn: false, filterType: "low", cutoff: 20000, resonance: 0, slope: "12", drive: 0, keyTrack: 0,
+  filterOn: false, filterType: "low", vowel: 0, vowelY: 50, formantShift: 0, vowelMix: 100, cutoff: 20000, resonance: 0, slope: "12", drive: 0, keyTrack: 0,
   filter2On: false, filter2Type: "high", cutoff2: 200, resonance2: 0, filterRoute: "series",
   envA: 5, envD: 300, envS: 100, envR: 30, envH: 0, env2H: 0, envBend: "eased", env2Bend: "eased",
   env2A: 5, env2D: 400, env2S: 0, env2R: 100, env2Dest: "none", env2Amount: 50,
@@ -382,7 +393,11 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
   noiseType: { id: "noiseType", label: "Noise type", group: "Noise", kind: "choice", choices: NOISES, names: { white: "White", pink: "Pink" } },
   noiseLevelDb: { id: "noiseLevelDb", label: "Noise level", group: "Noise", kind: "range", min: -48, max: 0, step: 1, unit: "dB" },
   filterOn: { id: "filterOn", label: "Filter", group: "Filter", kind: "toggle" },
-  filterType: { id: "filterType", label: "Filter type", group: "Filter", kind: "choice", choices: FILTER_TYPES, names: FILTER_NAMES },
+  filterType: { id: "filterType", label: "Filter type", group: "Filter", kind: "choice", choices: FILTER1_TYPES, names: FILTER1_NAMES },
+  vowel: { id: "vowel", label: "Vowel", group: "Filter", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
+  vowelY: { id: "vowelY", label: "Mouth open", group: "Filter", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
+  formantShift: { id: "formantShift", label: "Peak shift", group: "Filter", kind: "range", min: -24, max: 24, step: 1, unit: "st" },
+  vowelMix: { id: "vowelMix", label: "Vowel mix", group: "Filter", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
   cutoff: { id: "cutoff", label: "Cutoff", group: "Filter", kind: "range", min: 20, max: 20000, step: 1, log: true, unit: "Hz" },
   resonance: { id: "resonance", label: "Resonance", group: "Filter", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
   slope: { id: "slope", label: "Slope", group: "Filter", kind: "choice", choices: SLOPES, names: { "12": "Gentle (12)", "24": "Steep (24)" } },

@@ -7,6 +7,7 @@ import { dragColor, dragName, endDrag, startDrag, type Draggable } from "../../s
 import { MACRO_COLORS } from "../../synth/macros";
 import { FX_NAMES, FX_ORDER, fxOrderOf, moveFx, type FxId } from "../../synth/fx";
 import { adsr, ENV1_COLOR, envLevel, lfoHz, lfoStartPhase, lfoValue, routes, SOURCES, type Adsr, type ModSource } from "../../synth/mod";
+import { filterKnobUsed } from "../../synth/filter";
 import { isDrawn, isUserTable, tablesRevision, TABLE_NOTES, type BuiltInTable, type Table, spectrumA, LFO_STEPS, MACRO_SLOTS, MACROS, PARAMS, type Group, type SynthState, spectrumB, spectrumC } from "../../synth/params";
 import { createPortal } from "react-dom";
 import { TableEditor } from "./TableEditor";
@@ -165,7 +166,7 @@ export function Rack({ synth, show, all, lesson, note }: { synth: Synth; show: P
   const idle = (m: Module) => !!m.source && s[`${m.source}Dest`] === "none";
   /** How long one turn of an LFO takes, for the skin: a connected LFO's panel pulses at the LFO's own speed. */
   const period = (m: Module) => (m.source?.startsWith("lfo") ? `${Math.min(20, Math.max(0.08, 1 / lfoHz(s, m.source as "lfo1"))).toFixed(3)}s` : undefined);
-  const idsOf = (m: Module) => (Object.keys(PARAMS) as (keyof SynthState)[]).filter((id) => m.groups.includes(PARAMS[id]!.group) && id !== m.toggle && on(id) && (id !== "freeHz" || s.freeHz !== null));
+  const idsOf = (m: Module) => (Object.keys(PARAMS) as (keyof SynthState)[]).filter((id) => m.groups.includes(PARAMS[id]!.group) && id !== m.toggle && on(id) && (id !== "freeHz" || s.freeHz !== null) && (show.includes(id) || filterKnobUsed(id, s.filterType)));
   /** A module's picture and controls: menus, choices, number boxes, then knobs. */
   const body = (m: Module, ids: (keyof SynthState)[], curve: boolean) => {
     const kind = (k: string) => ids.filter((id) => (k === "box" ? PARAMS[id]!.kind === "range" && isBox(id) : k === "knob" ? PARAMS[id]!.kind === "range" && !isBox(id) : PARAMS[id]!.kind === k));

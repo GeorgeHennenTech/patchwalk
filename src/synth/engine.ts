@@ -6,7 +6,7 @@ import { adsr, fallConstant, isLevel, keyValue, lfoCoefficients, lfoHz, lfoStart
 import { FxChain } from "./fx";
 import { devicesReady, prepareDevices } from "../daw/fxnodes";
 import { newContext } from "./quality";
-import { DRIVE_RANGE, driveCurve, filter2Stage, filterStages, formants, growlCurve, growlOf, plainLevel, resonanceTrim, sideBySide, type Stage, throat, vowelDry } from "./filter";
+import { DRIVE_RANGE, driveCurve, filter2Stage, filterStages, formants, growlCurve, growlOf, PEAKS, plainLevel, resonanceTrim, sideBySide, type Stage, throat, vowelDry } from "./filter";
 import { dbToGain, isDrawn, fmIndex, FM_MAX_INDEX, harmonic, spectrumA, waveOf, waveTrim, HARMONICS, playedHz, playedHzB, playedHzC, spectrumC, subHz, unisonOffsets, unisonPans, type Shape, type SynthState, spectrumB } from "./params";
 
 const RAMP = 0.012; // seconds; short ramps avoid clicks when a value jumps
@@ -251,7 +251,7 @@ export class Engine {
     this.setStage(f.two, two, t, jump);
     if (jump) f.trim.gain.setValueAtTime(resonanceTrim(s), t);
     else f.trim.gain.setTargetAtTime(resonanceTrim(s), t, RAMP);
-    // The vowel types: three peaks side by side, always in the path, silent on every other type.
+    // The vowel types: a bank of peaks side by side, always in the path, silent on every other type.
     const set = (p: AudioParam, value: number) => { if (jump) p.setValueAtTime(value, t); else p.setTargetAtTime(value, t, RAMP); };
     set(f.plain.gain, plainLevel(s));
     set(f.dry.gain, vowelDry(s));
@@ -514,7 +514,7 @@ export class Engine {
     out.gain.value = noteLevelBase(s);
     amp.connect(out).connect(this.fx.input);
     const filter = { mix: this.ctx.createGain(), shaper: this.ctx.createWaveShaper(), one: this.ctx.createBiquadFilter(), two: this.ctx.createBiquadFilter(), trim: this.ctx.createGain(), three: this.ctx.createBiquadFilter(), after: this.ctx.createGain(), beside: this.ctx.createGain(), past: this.ctx.createGain(), drive: -1,
-      plain: this.ctx.createGain(), dry: this.ctx.createGain(), vox: [0, 1, 2].map(() => ({ band: this.ctx.createBiquadFilter(), level: this.ctx.createGain() })),
+      plain: this.ctx.createGain(), dry: this.ctx.createGain(), vox: Array.from({ length: PEAKS }, () => ({ band: this.ctx.createBiquadFilter(), level: this.ctx.createGain() })),
       throat: { into: this.ctx.createGain(), stages: [0, 1, 2].map(() => this.ctx.createBiquadFilter()), clips: [0, 1].map(() => this.ctx.createWaveShaper()), growl: -1 } };
     filter.mix.gain.value = 1 / DRIVE_RANGE; // the shaper's curve covers inputs of -1..1
     filter.mix.connect(filter.shaper).connect(filter.one).connect(filter.two).connect(filter.plain).connect(filter.trim);

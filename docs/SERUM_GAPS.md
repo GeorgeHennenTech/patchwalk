@@ -850,3 +850,5 @@ Ranked by how much each gap would add to *learning sound design on this synth* c
 **Closed 9 Dec 2026:** a third oscillator (Osc C, wavetable with warp and unison, heard only) and pan on the sub and noise.
 
 **9 Dec 2026:** formant filters are part-closed: filter 1 has Vowel and Vowel pad types with a peak shift (our own design; not claimed to match Formant-I/II/III).
+
+**9 Dec 2026 (later):** the vowel types also have Throat with Growl, a choice of voice (man, woman, child), two measured vowel sets (ten and twelve vowels) and a fourth peak. Still our own design, not Formant-I/II/III.

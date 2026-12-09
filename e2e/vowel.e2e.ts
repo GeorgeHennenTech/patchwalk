@@ -36,7 +36,7 @@ test("the vowel filter lets through what its drawn curve says", async ({ page })
   test.setTimeout(120_000);
   const errors = watchErrors(page);
   await openLesson(page, "Wavetables");
-  const base = { aOn: true, shape: "saw", table: "none", voices: 1, bOn: false, cOn: false, subOn: false, noiseOn: false, volumeDb: -24, randomPhase: 0, vowel: 0, vowelY: 50, formantShift: 0, vowelMix: 100, resonance: 0, growl: 0 };
+  const base = { aOn: true, shape: "saw", table: "none", voices: 1, bOn: false, cOn: false, subOn: false, noiseOn: false, volumeDb: -24, randomPhase: 0, vowel: 0, vowelY: 50, formantShift: 0, vowelMix: 100, voiceType: "man", vowelStudy: "1952", vowelLine: "five", resonance: 0, growl: 0 };
   const dry = await harmonics(page, { ...base, filterOn: false });
   const cases: [string, Partial<SynthState>][] = [
     ["A", { filterType: "vowel", vowel: 0, resonance: 20 }],
@@ -44,6 +44,11 @@ test("the vowel filter lets through what its drawn curve says", async ({ page })
     ["U sharp", { filterType: "vowel", vowel: 100, resonance: 60 }],
     ["E shifted up 7", { filterType: "vowel", vowel: 25, resonance: 20, formantShift: 7 }],
     ["pad middle, half mix", { filterType: "vowelpad", vowel: 50, vowelY: 50, resonance: 30, vowelMix: 50 }],
+    ["woman, 1952, head", { filterType: "vowel", vowel: 25, resonance: 20, voiceType: "woman" }],
+    ["child, 1995 (four peaks), heed", { filterType: "vowel", vowel: 50, resonance: 30, voiceType: "child", vowelStudy: "1995" }],
+    ["man, 1995, every vowel, between two", { filterType: "vowel", vowel: 41, resonance: 20, vowelStudy: "1995", vowelLine: "all" }],
+    ["pad, woman, 1995", { filterType: "vowelpad", vowel: 70, vowelY: 80, resonance: 20, voiceType: "woman", vowelStudy: "1995" }],
+    ["throat, child, 1995", { filterType: "throat", vowel: 0, resonance: 20, voiceType: "child", vowelStudy: "1995" }],
     ["throat A", { filterType: "throat", vowel: 0, resonance: 20 }],
     ["throat I, sharp, shifted down 5", { filterType: "throat", vowel: 50, resonance: 50, formantShift: -5 }],
     ["throat O, mix 60", { filterType: "throat", vowel: 75, resonance: 20, vowelMix: 60 }],

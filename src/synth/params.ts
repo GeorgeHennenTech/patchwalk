@@ -2,6 +2,7 @@
 // engine renders it, the controls edit it, and lessons check it. Units are exact (Hz, dB, cents, degrees)
 // because this is our own instrument.
 import { fft, harmonicsOf, type Morph } from "./wtedit";
+import { LINE_NAMES, STUDY_NAMES, VOICE_NAMES, VOICES, VOWEL_LINES, VOWEL_STUDIES, type Voice, type VowelLine, type VowelStudy } from "./vowels";
 
 export const SHAPES = ["sine", "triangle", "square", "saw"] as const;
 export type Shape = (typeof SHAPES)[number];
@@ -182,6 +183,12 @@ export interface SynthState {
   formantShift: number;
   /** Vowel types: how much of the sound goes through the peaks (the rest passes untouched). */
   vowelMix: number;
+  /** Vowel types: whose voice the peaks are measured from. */
+  voiceType: Voice;
+  /** Vowel types: which study's measurements are used (they differ; see `vowels.ts`). */
+  vowelStudy: VowelStudy;
+  /** Vowel and Throat: whether the Vowel knob walks A E I O U or every vowel the study measured. */
+  vowelLine: VowelLine;
   /** Throat type only: how hard the sound is pushed into a soft clip between the three peaks. */
   growl: number;
   /** The second filter: one gentle stage with its own type, cutoff and resonance. */
@@ -283,7 +290,7 @@ export const INITIAL: SynthState = {
   cOn: false, cShape: "saw", cTable: "none", cPosition: 0, cWarp: "none", cWarpAmount: 0, cVoices: 1, cDetune: 0,
   cPan: 0, cOctave: 0, cSemitone: 0, cFine: 0, cPhase: 0, cLevelDb: 0, subPan: 0, noisePan: 0,
   subOn: false, subOctave: -1, subLevelDb: -6, noiseOn: false, noiseType: "white", noiseLevelDb: -18,
-  filterOn: false, filterType: "low", vowel: 0, vowelY: 50, formantShift: 0, vowelMix: 100, growl: 0, cutoff: 20000, resonance: 0, slope: "12", drive: 0, keyTrack: 0,
+  filterOn: false, filterType: "low", vowel: 0, vowelY: 50, formantShift: 0, vowelMix: 100, voiceType: "man", vowelStudy: "1952", vowelLine: "five", growl: 0, cutoff: 20000, resonance: 0, slope: "12", drive: 0, keyTrack: 0,
   filter2On: false, filter2Type: "high", cutoff2: 200, resonance2: 0, filterRoute: "series",
   envA: 5, envD: 300, envS: 100, envR: 30, envH: 0, env2H: 0, envBend: "eased", env2Bend: "eased",
   env2A: 5, env2D: 400, env2S: 0, env2R: 100, env2Dest: "none", env2Amount: 50,
@@ -400,6 +407,9 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
   vowelY: { id: "vowelY", label: "Mouth open", group: "Filter", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
   formantShift: { id: "formantShift", label: "Peak shift", group: "Filter", kind: "range", min: -24, max: 24, step: 1, unit: "st" },
   vowelMix: { id: "vowelMix", label: "Vowel mix", group: "Filter", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
+  voiceType: { id: "voiceType", label: "Voice", group: "Filter", kind: "choice", choices: VOICES, names: VOICE_NAMES },
+  vowelStudy: { id: "vowelStudy", label: "Measured in", group: "Filter", kind: "choice", choices: VOWEL_STUDIES, names: STUDY_NAMES },
+  vowelLine: { id: "vowelLine", label: "Vowels on the knob", group: "Filter", kind: "choice", choices: VOWEL_LINES, names: LINE_NAMES },
   growl: { id: "growl", label: "Growl", group: "Filter", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
   cutoff: { id: "cutoff", label: "Cutoff", group: "Filter", kind: "range", min: 20, max: 20000, step: 1, log: true, unit: "Hz" },
   resonance: { id: "resonance", label: "Resonance", group: "Filter", kind: "range", min: 0, max: 100, step: 1, unit: "%" },

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { filterKnobUsed, filterResponseDb, filterStages, formants, growlOf, isThrough, plainLevel, throat, vowelDry, vowelPlaces, VOWEL_LINE } from "../src/synth/filter";
+import { filterKnobUsed, filterResponseDb, filterStages, formants, growlOf, isThrough, plainLevel, throat, vowelDry, vowelBlend, vowelLevelsDb, vowelLineOf, vowelPlaces, vowelWord } from "../src/synth/filter";
+import { peakGainsDb, VOICES, vowelPeaks, vowelsOf, VOWEL_STUDIES } from "../src/synth/vowels";
 import { INITIAL, type SynthState } from "../src/synth/params";
 
 const on = (more: Partial<SynthState> = {}): SynthState => ({ ...INITIAL, filterOn: true, filterType: "vowel", resonance: 20, ...more });
@@ -21,7 +22,7 @@ describe("vowel filter", () => {
   });
 
   it("puts a peak at each of the vowel's three places", () => {
-    for (const [i, name] of VOWEL_LINE.entries()) {
+    for (const [i, name] of vowelLineOf(on()).entries()) {
       const s = on({ vowel: i * 25 });
       const places = vowelPlaces(s);
       for (const place of places) expect(Math.abs(1200 * Math.log2(peakNear(s, place) / place)), `${name} ${place}`).toBeLessThan(60);
@@ -84,6 +85,84 @@ describe("vowel filter", () => {
     expect(filterKnobUsed("vowelY", "vowel")).toBe(false);
     expect(filterKnobUsed("vowelY", "vowelpad")).toBe(true);
     expect(filterKnobUsed("resonance", "vowel")).toBe(true);
+  });
+
+  describe("measured voices", () => {
+    it("holds the tables as printed: spot checks against both papers", () => {
+      // Peterson and Barney 1952, Table II
+      expect(vowelPeaks("1952", "man", "heed")).toEqual([270, 2290, 3010]);
+      expect(vowelPeaks("1952", "woman", "had")).toEqual([860, 2050, 2850]);
+      expect(vowelPeaks("1952", "child", "heard")).toEqual([560, 1820, 2160]);
+      expect(vowelPeaks("1952", "woman", "who'd")).toEqual([370, 950, 2670]);
+      // Hillenbrand and others 1995, Table V
+      expect(vowelPeaks("1995", "man", "heed")).toEqual([342, 2322, 3000, 3657]);
+      expect(vowelPeaks("1995", "woman", "hod")).toEqual([936, 1551, 2815, 4299]);
+      expect(vowelPeaks("1995", "child", "hoed")).toEqual([597, 1137, 2987, 4167]);
+      expect(vowelPeaks("1995", "man", "heard")).toEqual([474, 1379, 1710, 3334]);
+      expect(vowelsOf("1952")).toHaveLength(10);
+      expect(vowelsOf("1995")).toHaveLength(12);
+      expect(() => vowelPeaks("1952", "man", "hayed")).toThrow();
+    });
+    it("every vowel of every voice has rising peaks in a sane range", () => {
+      for (const study of VOWEL_STUDIES) for (const voice of VOICES) for (const id of vowelsOf(study)) {
+        const p = vowelPeaks(study, voice, id);
+        expect(p).toHaveLength(study === "1952" ? 3 : 4);
+        p.forEach((hz, k) => { expect(hz).toBeGreaterThan(k ? p[k - 1]! : 200); expect(hz).toBeLessThan(5000); });
+        const g = peakGainsDb(study, voice, id);
+        expect(g[0]).toBe(0);
+        g.forEach((v) => { expect(v).toBeLessThanOrEqual(6); expect(v).toBeGreaterThan(-40); });
+      }
+    });
+    it("a woman's and a child's peaks sit higher than a man's", () => {
+      for (const study of VOWEL_STUDIES) {
+        const first = (voiceType: SynthState["voiceType"]) => vowelPlaces(on({ vowelStudy: study, voiceType, vowel: 50 }));
+        expect(first("woman")[1]!).toBeGreaterThan(first("man")[1]!);
+        expect(first("child")[1]!).toBeGreaterThan(first("woman")[1]!);
+      }
+    });
+    it("the 1995 study gives a fourth peak, the 1952 one leaves it silent", () => {
+      expect(formants(on())).toHaveLength(4);
+      expect(formants(on())[3]!.gain).toBe(0);
+      const four = formants(on({ vowelStudy: "1995" }));
+      expect(four[3]!.gain).not.toBe(0);
+      expect(four[3]!.hz).toBeCloseTo(3687, 6);
+      expect(vowelPlaces(on({ vowelStudy: "1995" }))).toHaveLength(4);
+    });
+    it("every vowel is on the knob when asked, in the table's order", () => {
+      const all = on({ vowelLine: "all" });
+      expect(vowelLineOf(all)).toEqual(vowelsOf("1952"));
+      expect(vowelPlaces({ ...all, vowel: 0 })).toEqual([270, 2290, 3010]);
+      vowelPlaces({ ...all, vowel: 100 }).forEach((v, i) => expect(v).toBeCloseTo([490, 1350, 1690][i]!, 6));
+      // ten vowels: the knob at one ninth is the second
+      vowelPlaces({ ...all, vowel: 100 / 9 }).forEach((v, i) => expect(v).toBeCloseTo([390, 1990, 2550][i]!, 4));
+      expect(vowelLineOf(on({ vowelLine: "all", vowelStudy: "1995" }))).toHaveLength(12);
+    });
+    it("shares always add up to one, and the word names where the knob is", () => {
+      for (const vowel of [0, 13, 50, 77, 100]) for (const filterType of ["vowel", "vowelpad"] as const)
+        expect(vowelBlend(on({ filterType, vowel, vowelY: 30 })).reduce((sum, v) => sum + v.share, 0)).toBeCloseTo(1, 9);
+      expect(vowelWord(on({ vowel: 25 }))).toBe('"head"');
+      expect(vowelWord(on({ vowel: 37.5 }))).toBe('between "head" and "heed"');
+      expect(vowelWord(on({ vowel: 37.5 }))).toContain("heed");
+    });
+    it("peak levels follow the measurement: a saw through the bank comes out with the measured levels", () => {
+      // "hod", men: the second peak was measured 4 dB under the first and the third 27 dB under it.
+      // A saw falls 6 dB each time the frequency doubles, so the filter gives that much back.
+      const levels = vowelLevelsDb(on({ vowel: 0 }));
+      const saw = (k: number) => levels[k]! - 20 * Math.log10(vowelPlaces(on({ vowel: 0 }))[k]! / 730);
+      expect(saw(1)).toBeCloseTo(-4, 6);
+      expect(saw(2)).toBeCloseTo(-27, 6);
+      // "who'd" has a far weaker third peak than "heed"
+      expect(vowelLevelsDb(on({ vowel: 100 }))[2]!).toBeLessThan(vowelLevelsDb(on({ vowel: 50 }))[2]! - 10);
+    });
+    it("the new settings show on the vowel types only", () => {
+      for (const id of ["voiceType", "vowelStudy"] as const) {
+        expect(filterKnobUsed(id, "vowel")).toBe(true); expect(filterKnobUsed(id, "vowelpad")).toBe(true);
+        expect(filterKnobUsed(id, "throat")).toBe(true); expect(filterKnobUsed(id, "low")).toBe(false);
+      }
+      expect(filterKnobUsed("vowelLine", "vowel")).toBe(true);
+      expect(filterKnobUsed("vowelLine", "vowelpad")).toBe(false);
+      expect(filterKnobUsed("vowelLine", "low")).toBe(false);
+    });
   });
 
   describe("throat: the peaks in a row", () => {

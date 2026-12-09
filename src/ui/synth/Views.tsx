@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { effectiveCutoff, filterResponseDb, formants, isVowel, throat } from "../../synth/filter";
+import { effectiveCutoff, filterResponseDb, formants, isVowel, throat, vowelWord } from "../../synth/filter";
 import { macroSlots, slotPush } from "../../synth/macros";
 import { adsr, ENV1_COLOR, fallShape, routes, SOURCES } from "../../synth/mod";
 import { MATRIX_MAX, PARAMS, type MatrixRow, type SynthState } from "../../synth/params";
@@ -168,6 +168,13 @@ const curveY = (db: number) => 1 - (Math.min(CURVE.top, Math.max(CURVE.bottom, d
  * sound), with the live spectrum faintly behind it. The dot can be dragged: sideways for cutoff, up and down
  * for resonance.
  */
+/** Where the vowel peaks on screen come from, in words: the vowel, the voice and the study. */
+function vowelSource(s: SynthState): string {
+  const who = { man: "men's", woman: "women's", child: "children's" }[s.voiceType];
+  const study = s.vowelStudy === "1995" ? "Hillenbrand and others in 1995 (four peaks)" : "Peterson and Barney in 1952 (three peaks)";
+  return `This is the vowel of ${vowelWord(s)}: the average for ${who} voices measured by ${study}.`;
+}
+
 export function FilterCurve({ synth, note, spot, compact }: { synth: Synth; note: number | null; spot?: boolean; compact?: boolean }) {
   const ref = useRef<HTMLCanvasElement>(null);
   const buf = useRef(new Float32Array(2048));
@@ -200,9 +207,9 @@ export function FilterCurve({ synth, note, spot, compact }: { synth: Synth; note
     }
     g.stroke();
     if (s.filterOn && isVowel(playing.filterType)) {
-      // a dot on each of the three peaks; they are moved by the knobs, not by dragging
+      // a dot on each peak; they are moved by the knobs, not by dragging
       g.fillStyle = line;
-      const peaks = playing.filterType === "throat" ? throat(playing, rate).stages : formants(playing, rate);
+      const peaks = playing.filterType === "throat" ? throat(playing, rate).stages : formants(playing, rate).filter((p) => p.gain !== 0);
       for (const p of peaks) { g.beginPath(); g.arc(curveX(p.hz) * w, curveY(filterResponseDb(playing, p.hz, note, rate)) * h, 4.5, 0, 2 * Math.PI); g.fill(); }
     } else if (s.filterOn) {
       const hz = effectiveCutoff(playing, note, rate);
@@ -225,7 +232,7 @@ export function FilterCurve({ synth, note, spot, compact }: { synth: Synth; note
       <canvas ref={ref} role="img" aria-label="Filter curve. Drag the dot sideways to move the cutoff and up or down to change the resonance."
         onPointerDown={(e) => { if (!s.filterOn || isVowel(s.filterType)) return; e.currentTarget.setPointerCapture(e.pointerId); drag.current = { y: e.clientY, resonance: s.resonance }; synth.flag("curve"); move(e); }}
         onPointerMove={move} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }} />
-      {!compact && <figcaption>{s.filterOn && s.filterType === "throat" ? "Filter curve: the three vowel peaks one after another. Everything under the first peak passes and the top falls away. Growl bends the wave between the peaks, which adds harmonics the curve does not show. The peak places are the averages for men's voices measured by Peterson and Barney in 1952." : s.filterOn && isVowel(s.filterType) ? "Filter curve: three peaks, placed where a voice has them for this vowel. Each dot is one peak. Vowel moves them, Resonance sharpens them, Peak shift slides all three. The peak places are the averages for men's voices measured by Peterson and Barney in 1952." : s.filterOn ? "Filter curve: how much gets through at each frequency. Drag the dot: sideways moves the cutoff, up and down sets the resonance. The faint shape is the live sound." : "Filter curve: flat, because the filter is off and everything gets through."}</figcaption>}
+      {!compact && <figcaption>{s.filterOn && s.filterType === "throat" ? "Filter curve: the first three vowel peaks one after another. Everything under the first peak passes and the top falls away. Growl bends the wave between the peaks, which adds harmonics the curve does not show. " + vowelSource(s) : s.filterOn && isVowel(s.filterType) ? "Filter curve: peaks placed where a voice has them for this vowel. Each dot is one peak. Vowel moves them, Resonance sharpens them, Peak shift slides them all. " + vowelSource(s) : s.filterOn ? "Filter curve: how much gets through at each frequency. Drag the dot: sideways moves the cutoff, up and down sets the resonance. The faint shape is the live sound." : "Filter curve: flat, because the filter is off and everything gets through."}</figcaption>}
     </figure>
   );
 }

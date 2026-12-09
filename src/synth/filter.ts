@@ -1,6 +1,7 @@
 // The practice synth's filter, as pure maths. The audio engine builds its filter from `filterStages`, and the
 // filter-curve drawing is computed from the same stages, so what is drawn is what is heard.
 import type { SynthState } from "./params";
+import { FIVE, PAD, peakGainsDb, vowelPeaks, vowelsOf, type VowelId, type VowelStudy } from "./vowels";
 
 /** The types that work on one cutoff. Filter 1 also has the vowel types (further down). */
 export type FilterType = SynthState["filter2Type"];
@@ -84,41 +85,56 @@ export function filter2Stage(s: SynthState, sampleRate = 48000): Stage {
   return s.filter2On ? stageFor(s.filter2Type, hz, s.resonance2) : throughStage(hz);
 }
 
-// ---- Vowel types: a bank of three peaks side by side ------------------------------------------------------
+// ---- Vowel types: a bank of peaks side by side ------------------------------------------------------------
 //
-// A vowel is told apart mostly by where its first three peaks ("formants") sit. The places below are the
-// averages for men's voices from Peterson and Barney, "Control Methods Used in a Study of the Vowels" (1952),
-// Table II (library id `peterson-barney-vowels`, page 183), checked against the page on 9 Dec 2026: all six match.
-// The paper's vowels are those of "father" (A), "head" (E), "heed" (I), "hawed" (O), "who'd" (U) and "had" (AE).
-// The same table gives each peak's loudness; we do not use those (see below).
-// Everything else here is our own choice, not from a source: how wide each peak is, how loud each is, that
-// the middle peak is turned over so the three do not cancel between them, and the make-up level.
-const VOWELS = {
-  A: [730, 1090, 2440], // as in "hod"
-  E: [530, 1840, 2480], // "head"
-  I: [270, 2290, 3010], // "heed"
-  O: [570, 840, 2410], // "hawed"
-  U: [300, 870, 2240], // "who'd"
-  AE: [660, 1720, 2410], // "had": the open, front corner of the vowel pad
-} as const;
-/** The Vowel type's line, left to right. */
-export const VOWEL_LINE = ["A", "E", "I", "O", "U"] as const;
-/** Each peak's width in Hz with Resonance at 20% (ours), and its level and sign (ours). */
-const PEAK_WIDTH = [70, 100, 150], PEAK_GAIN = [1, -0.6, 0.35];
-/** Louder by this much, because three narrow peaks let far less through than the whole sound (ours). */
+// A vowel is told apart mostly by where its first peaks ("formants") sit. The places, and how loud each peak
+// is, are measurements from two studies in the library (see `vowels.ts`, where they were checked against the
+// pages). The learner chooses the study, the voice (man, woman, child) and how many vowels the knob walks.
+// Our own choices, not from a source: how wide each peak is, that neighbouring peaks are turned over, the
+// make-up level, and the level of a fourth peak.
+/** Each peak's width in Hz with Resonance at 20% (ours). */
+const PEAK_WIDTH = [70, 100, 150, 200];
+/** Neighbouring peaks are turned over in turn, so that they do not cancel in the gaps between them (ours). */
+const PEAK_SIGN = [1, -1, 1, -1];
+/** Louder by this much, because a few narrow peaks let far less through than the whole sound (ours). */
 const VOWEL_MAKEUP = 4;
+/** The bank always has this many peaks; a vowel measured with fewer leaves the rest silent. */
+export const PEAKS = 4;
 
-const between = (a: readonly number[], b: readonly number[], t: number) => a.map((x, i) => x * (b[i]! / x) ** t);
-/** The three peak places for the settings, before the shift. Places are blended as ratios (musical distance). */
-export function vowelPlaces(s: Pick<SynthState, "filterType" | "vowel" | "vowelY">): number[] {
+type VowelSettings = Pick<SynthState, "filterType" | "vowel" | "vowelY"> & Partial<Pick<SynthState, "voiceType" | "vowelStudy" | "vowelLine">>;
+const studyOf = (s: VowelSettings): VowelStudy => s.vowelStudy ?? "1952";
+/** The line the Vowel knob walks: A E I O U, or every vowel the chosen study measured, in its table's order. */
+export const vowelLineOf = (s: VowelSettings): readonly VowelId[] => (s.vowelLine === "all" ? vowelsOf(studyOf(s)) : FIVE);
+/** Which measured vowels the settings sit between, and how much of each (the shares add up to 1). */
+export function vowelBlend(s: VowelSettings): { id: VowelId; share: number }[] {
   const x = Math.min(100, Math.max(0, s.vowel)) / 100;
   if (s.filterType === "vowelpad") {
-    // Back to front along the bottom of each pair; closed mouth (U, I) to open mouth (A, AE).
+    // Back to front along the bottom of each pair; closed mouth ("who'd", "heed") to open mouth ("hod", "had").
     const y = Math.min(100, Math.max(0, s.vowelY)) / 100;
-    return between(between(VOWELS.U, VOWELS.I, x), between(VOWELS.A, VOWELS.AE, x), y);
+    return [{ id: PAD.closedBack, share: (1 - x) * (1 - y) }, { id: PAD.closedFront, share: x * (1 - y) }, { id: PAD.openBack, share: (1 - x) * y }, { id: PAD.openFront, share: x * y }];
   }
-  const at = x * (VOWEL_LINE.length - 1), i = Math.min(VOWEL_LINE.length - 2, Math.floor(at));
-  return between(VOWELS[VOWEL_LINE[i]!], VOWELS[VOWEL_LINE[i + 1]!], at - i);
+  const line = vowelLineOf(s), at = x * (line.length - 1), i = Math.min(line.length - 2, Math.floor(at));
+  return [{ id: line[i]!, share: 1 - (at - i) }, { id: line[i + 1]!, share: at - i }];
+}
+/** The vowel the settings are on ("head"), or the two they are between ("between head and heed"). */
+export function vowelWord(s: VowelSettings): string {
+  const [a, b] = vowelBlend(s).filter((v) => v.share > 0.005).sort((p, q) => q.share - p.share);
+  return !a ? "" : !b || a.share >= 0.8 ? `"${a.id}"` : `between "${a.id}" and "${b.id}"`;
+}
+/** The peak places for the settings, before the shift: three or four. Places are blended as ratios (musical distance). */
+export function vowelPlaces(s: VowelSettings): number[] {
+  const study = studyOf(s), voice = s.voiceType ?? "man", blend = vowelBlend(s);
+  const count = vowelPeaks(study, voice, blend[0]!.id).length;
+  // exactly on a measured vowel: the table's own numbers, with no rounding from the blend
+  const whole = blend.find((v) => v.share > 1 - 1e-9);
+  if (whole) return [...vowelPeaks(study, voice, whole.id)];
+  return Array.from({ length: count }, (_, k) => Math.exp(blend.reduce((sum, v) => sum + v.share * Math.log(vowelPeaks(study, voice, v.id)[k]!), 0)));
+}
+/** Each peak's level for the settings, in dB against the first (see `peakGainsDb`), blended like the places. */
+export function vowelLevelsDb(s: VowelSettings): number[] {
+  const study = studyOf(s), voice = s.voiceType ?? "man", blend = vowelBlend(s);
+  const count = vowelPeaks(study, voice, blend[0]!.id).length;
+  return Array.from({ length: count }, (_, k) => blend.reduce((sum, v) => sum + v.share * peakGainsDb(study, voice, v.id)[k]!, 0));
 }
 
 /** Resonance on a vowel type is sharpness: 0% gives peaks twice as wide as at 20%, 100% sixteen times narrower. */
@@ -126,16 +142,17 @@ const sharpness = (resonance: number) => 2 ** (1 - Math.min(100, Math.max(0, res
 
 export interface Formant { hz: number; q: number; /** Level, negative when the peak is turned over. */ gain: number }
 /**
- * The bank of peaks: always three, each a band-pass. With the filter off, or on another type, their levels
- * are zero. Key tracking does not apply: the peaks stay put whatever the note, which is what makes a vowel.
+ * The bank of peaks: always four, each a band-pass. With the filter off, or on another type, their levels
+ * are zero, and so is the fourth's when the vowel was measured with three. Key tracking does not apply: the
+ * peaks stay put whatever the note, which is what makes a vowel.
  */
 export function formants(s: SynthState, sampleRate = 48000): Formant[] {
   const on = s.filterOn && isBank(s.filterType), shift = 2 ** (s.formantShift / 12), wide = sharpness(s.resonance);
-  const mix = Math.min(100, Math.max(0, s.vowelMix)) / 100;
-  return vowelPlaces(s).map((place, i) => {
-    const hz = Math.min(sampleRate * 0.45, Math.max(40, place * shift));
+  const mix = Math.min(100, Math.max(0, s.vowelMix)) / 100, places = vowelPlaces(s), levels = vowelLevelsDb(s);
+  return Array.from({ length: PEAKS }, (_, i) => {
+    const hz = Math.min(sampleRate * 0.45, Math.max(40, (places[i] ?? places[places.length - 1]! * 1.4) * shift));
     // the width moves with the shift, so a shifted vowel keeps its shape
-    return { hz, q: hz / (PEAK_WIDTH[i]! * shift * wide), gain: on ? PEAK_GAIN[i]! * VOWEL_MAKEUP * mix : 0 };
+    return { hz, q: hz / (PEAK_WIDTH[i]! * shift * wide), gain: on && i < places.length ? PEAK_SIGN[i]! * 10 ** (levels[i]! / 20) * VOWEL_MAKEUP * mix : 0 };
   });
 }
 // ---- Throat: the same three peaks one after another ------------------------------------------------------
@@ -151,7 +168,7 @@ const THROAT_PEAK = 2;
 export function throat(s: SynthState, sampleRate = 48000): { stages: [Stage, Stage, Stage]; level: number } {
   const on = s.filterOn && s.filterType === "throat", shift = 2 ** (s.formantShift / 12), wide = sharpness(s.resonance);
   const mix = Math.min(100, Math.max(0, s.vowelMix)) / 100;
-  const stages = vowelPlaces(s).map((place, i): Stage => {
+  const stages = vowelPlaces(s).slice(0, 3).map((place, i): Stage => {
     const hz = Math.min(sampleRate * 0.45, Math.max(40, place * shift));
     return { type: "lowpass", hz, q: Math.max(FLAT_Q, hz / (PEAK_WIDTH[i]! * shift * wide)) };
   }) as [Stage, Stage, Stage];
@@ -187,7 +204,8 @@ export const plainLevel = (s: SynthState) => (s.filterOn && isVowel(s.filterType
  * vowel type no cutoff, slope or key tracking (the peaks do not follow one cutoff or the key).
  */
 export function filterKnobUsed(id: string, type: SynthState["filterType"]): boolean {
-  if (id === "vowel" || id === "formantShift" || id === "vowelMix") return isVowel(type);
+  if (id === "vowel" || id === "formantShift" || id === "vowelMix" || id === "voiceType" || id === "vowelStudy") return isVowel(type);
+  if (id === "vowelLine") return type === "vowel" || type === "throat";
   if (id === "growl") return type === "throat";
   if (id === "vowelY") return type === "vowelpad";
   if (id === "cutoff" || id === "slope" || id === "keyTrack") return !isVowel(type);

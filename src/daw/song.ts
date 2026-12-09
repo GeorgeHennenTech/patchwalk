@@ -114,6 +114,8 @@ export function moveTrack(s: Song, id: string, to: number): Song {
   tracks.splice(at, 0, s.tracks[from]!);
   return { ...s, tracks };
 }
+/** A track emptied to start it again: its clips and automation go; its sound, effects, level and name stay. */
+export const clearTrack = (s: Song, id: string): Song => ({ ...s, tracks: s.tracks.map((t) => (t.id === id ? ({ ...t, clips: [], auto: [] } as Track) : t)) });
 export const removeTrack = (s: Song, id: string): Song => ({ ...s, tracks: s.tracks.filter((t) => t.id !== id) });
 export const setTrack = (s: Song, id: string, change: Partial<Pick<TrackBase, "name" | "level" | "pan" | "mute" | "solo">>): Song =>
   withTrack(s, id, (t) => ({ ...t, ...change, ...(change.name !== undefined ? { name: change.name.slice(0, 24) } : {}), ...(change.level !== undefined ? { level: clamp(change.level, 0, 100) } : {}) }));

@@ -823,3 +823,16 @@ tr.dim td { opacity: 0.6; }
 .daw2 .br-fav { font-size: 11px; padding: 1px 6px; margin: 2px 0 4px; border: 1px solid #3a3a3a; background: #b5b5b5; color: #111; }
 .daw2 .br-fav.on, .daw2 .daw-keep button.on { background: var(--on); }
 .daw2 .rack-pads .pad.lit { transition: none; } .daw2 .rack-pads .pad { transition: background 0.18s; }
+
+/* Studio: the "Clear…" box (type confirm to empty the song or a track) */
+.daw2 .daw-clear { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: rgba(0, 0, 0, 0.45); }
+.daw2 .daw-clear form { width: min(460px, calc(100vw - 32px)); background: #d6d6d6; color: #111; border: 1px solid #555; padding: 16px; display: grid; gap: 10px; font-size: 13px; }
+.daw2 .daw-clear h3 { margin: 0; font-size: 15px; }
+.daw2 .daw-clear label { display: flex; gap: 8px; align-items: flex-start; line-height: 1.35; }
+.daw2 .daw-clear label.off { opacity: 0.5; }
+.daw2 .daw-clear p { margin: 0; }
+.daw2 .daw-clear input[type="text"] { font: inherit; padding: 6px 8px; border: 1px solid #555; background: #fff; color: #111; }
+.daw2 .daw-clear-row { display: flex; justify-content: flex-end; gap: 8px; }
+.daw2 .daw-clear-row button { font: inherit; padding: 5px 14px; border: 1px solid #555; background: #bdbdbd; color: #111; cursor: pointer; }
+.daw2 .daw-clear-row button.danger { background: #c8321e; color: #fff; border-color: #7a1c0f; }
+.daw2 .daw-clear-row button:disabled { opacity: 0.45; cursor: default; }

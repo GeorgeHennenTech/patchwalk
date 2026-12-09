@@ -183,6 +183,16 @@ export function newDevice(kind: string, taken: readonly string[] = []): Device |
   const spec = specOf(kind);
   return spec ? { id: freeId(taken), kind, on: true, p: Object.fromEntries(spec.params.map((s) => [s.id, s.def])) } : undefined;
 }
+/** Add a saved chain's devices, with their settings, to the end of a chain: as many as there is room for. */
+export function appendChain(chain: Device[], saved: readonly Device[]): Device[] {
+  let out = chain;
+  for (const d of saved) {
+    if (out.length >= MAX_DEVICES) break;
+    const fresh = newDevice(d.kind, out.map((x) => x.id));
+    if (fresh) out = [...out, { ...fresh, on: d.on, p: { ...fresh.p, ...d.p } }];
+  }
+  return out;
+}
 /** Add a device to the end of a chain. Nothing happens when the kind is unknown or the chain is full. */
 export function addDevice(chain: Device[], kind: string): Device[] {
   const d = chain.length < MAX_DEVICES ? newDevice(kind, chain.map((x) => x.id)) : undefined;

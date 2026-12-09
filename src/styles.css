@@ -816,3 +816,10 @@ tr.dim td { opacity: 0.6; }
 .daw2 .trk-grip { cursor: grab; color: #2a2a2a; font-size: 13px; line-height: 1; padding: 2px 3px; user-select: none; border-radius: 2px; }
 .daw2 .trk-grip:hover, .daw2 .trk-grip:focus-visible { background: #8f8f8f; outline: none; }
 .daw2 .arr-side.drop { box-shadow: inset 0 3px 0 #ff9a2e; }
+
+/* Studio browser: favorites, and the Hot-Swap switch */
+.daw2 .br-star { color: #8a8a8a; font-size: 12px; } .daw2 .br-star.on { color: #e8a200; }
+.daw2 li:not(:hover) > .br-star:not(.on) { visibility: hidden; }
+.daw2 .br-fav { font-size: 11px; padding: 1px 6px; margin: 2px 0 4px; border: 1px solid #3a3a3a; background: #b5b5b5; color: #111; }
+.daw2 .br-fav.on, .daw2 .daw-keep button.on { background: var(--on); }
+.daw2 .rack-pads .pad.lit { transition: none; } .daw2 .rack-pads .pad { transition: background 0.18s; }

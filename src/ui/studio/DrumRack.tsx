@@ -15,7 +15,7 @@ export function Wave({ peaks, start, length, fade, seconds }: { peaks: number[];
   );
 }
 
-export function DrumRack({ pattern, onChange, studio, trackId, picked, onPick, step, onStrike }: { /** a pad was struck by hand (for recording) */ onStrike?: (lane: number) => void; pattern: Pattern; onChange: (p: Pattern) => void; studio: Studio; trackId: string; picked: number; onPick: (lane: number) => void; step: number }) {
+export function DrumRack({ pattern, onChange, studio, trackId, picked, onPick, lit, onStrike }: { /** a pad was struck by hand (for recording) */ onStrike?: (lane: number) => void; pattern: Pattern; onChange: (p: Pattern) => void; studio: Studio; trackId: string; picked: number; onPick: (lane: number) => void; /** for each pad, whether the song is striking it now */ lit?: boolean[] }) {
   const [note, setNote] = useState("");
   const [over, setOver] = useState(-1);
   const picker = useRef<HTMLInputElement>(null);
@@ -44,7 +44,7 @@ export function DrumRack({ pattern, onChange, studio, trackId, picked, onPick, s
     <div className="drack">
       <div className="rack-pads" role="group" aria-label="Pads">
         {pattern.lanes.map((l, i) => (
-          <button key={l.id} className={`pad${i === picked ? " picked" : ""}${step >= 0 && on[i] && (l.steps[step] ?? 0) > 0 ? " lit" : ""}${l.mute ? " muted" : ""}${over === i ? " over" : ""}`} aria-pressed={i === picked} aria-label={`Pad ${l.name}`}
+          <button key={l.id} className={`pad${i === picked ? " picked" : ""}${on[i] && lit?.[i] ? " lit" : ""}${l.mute ? " muted" : ""}${over === i ? " over" : ""}`} aria-pressed={i === picked} aria-label={`Pad ${l.name}`}
             onMouseDown={() => { onPick(i); hear(i); onStrike?.(i); }}
             onKeyDown={(e) => { if (e.key === "Enter") { onPick(i); hear(i); } }}
             onDragOver={(e) => { if (e.dataTransfer.types.includes("Files")) { e.preventDefault(); setOver(i); } }} onDragLeave={() => setOver(-1)}

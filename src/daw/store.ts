@@ -21,6 +21,7 @@ export const storeSaved = (list: Pattern[]): void => write(SAVED, list);
 
 // Songs: the one being worked on, and the ones saved under a name.
 import { tidySong, type Song } from "./song";
+import { tidyDevices, type Device } from "./devices";
 const SONG = "patchwalk.song.v1", SONGS = "patchwalk.songs.v1", MOST_SONGS = 20;
 export const loadSong = (): Song | undefined => tidySong(read(SONG));
 export const saveSong = (s: Song): void => write(SONG, s);
@@ -37,7 +38,7 @@ export const storeSongs = (list: Song[]): void => write(SONGS, list);
 
 // Saved breaks (a drum clip's rows, with the pad names they were written for) and saved racks (the pads).
 import { tidyPads, tidySteps, type Hit, type Pad } from "./drums";
-export interface Break { name: string; /** 1 to 4 */ bars: number; bpm: number; swing: number; /** one row per pad, in pad order */ rows: Hit[][]; /** the pads' names when it was saved */ pads: string[]; /** steps in a bar when it is not 16 (a break written in threes) */ grid?: 12 | 24 }
+export interface Break { name: string; /** 1 to 4 */ bars: number; bpm: number; swing: number; /** one row per pad, in pad order */ rows: Hit[][]; /** the pads' names when it was saved */ pads: string[]; /** steps in a bar when it is not 16 (a break written in threes) */ grid?: 12 | 24; /** the rack it was saved with: loading the clip brings its sounds, as a Live Clip brings its devices */ rack?: Pad[] }
 export interface Rack { name: string; pads: Pad[] }
 const BREAKS = "patchwalk.breaks.v1", RACKS = "patchwalk.racks.v1", MOST_KEPT = 60;
 export function tidyBreak(raw: unknown): Break | undefined {
@@ -45,7 +46,7 @@ export function tidyBreak(raw: unknown): Break | undefined {
   const r = raw as Partial<Break>, bars = Math.min(4, Math.max(0.25, Math.round((Number(r.bars) || 1) * 4) / 4));
   if (!Array.isArray(r.rows) || !r.rows.length) return undefined;
   return { name: typeof r.name === "string" && r.name.trim() ? r.name.trim().slice(0, 40) : "Break", bars, bpm: Math.min(200, Math.max(60, Math.round(Number(r.bpm) || 120))), swing: Math.min(75, Math.max(0, Math.round(Number(r.swing) || 0))),
-    rows: r.rows.slice(0, 16).map((row) => tidySteps(row, Math.round(bars * (r.grid === 12 || r.grid === 24 ? r.grid : 16)))), pads: (Array.isArray(r.pads) ? r.pads : []).slice(0, 16).map((p) => String(p).slice(0, 24)), ...(r.grid === 12 || r.grid === 24 ? { grid: r.grid } : {}) };
+    rows: r.rows.slice(0, 16).map((row) => tidySteps(row, Math.round(bars * (r.grid === 12 || r.grid === 24 ? r.grid : 16)))), pads: (Array.isArray(r.pads) ? r.pads : []).slice(0, 16).map((p) => String(p).slice(0, 24)), ...(r.grid === 12 || r.grid === 24 ? { grid: r.grid } : {}), ...(tidyPads(r.rack).length ? { rack: tidyPads(r.rack) } : {}) };
 }
 export function tidyRack(raw: unknown): Rack | undefined {
   if (!raw || typeof raw !== "object") return undefined;
@@ -64,3 +65,26 @@ export function rackOnto(now: Pad[], rack: Rack): Pad[] {
   const taken = now.map((p) => p.id);
   return rack.pads.map((p, i) => { const id = now[i]?.id ?? (() => { let n = 1; while (taken.includes(`pad${n}`)) n++; taken.push(`pad${n}`); return `pad${n}`; })(); return { ...p, id }; });
 }
+
+// Saved effect chains: a row of effects with their settings, to drop on any track.
+export interface Chain { name: string; devices: Device[] }
+const CHAINS = "patchwalk.chains.v1";
+export function tidyChain(raw: unknown): Chain | undefined {
+  if (!raw || typeof raw !== "object") return undefined;
+  const r = raw as Partial<Chain>, devices = tidyDevices(r.devices);
+  return devices.length ? { name: typeof r.name === "string" && r.name.trim() ? r.name.trim().slice(0, 40) : "Chain", devices } : undefined;
+}
+export const loadChains = (): Chain[] => list(CHAINS, tidyChain);
+export const storeChains = (all: Chain[]): void => write(CHAINS, all);
+
+// Template songs (a song to start new ones from) and the default song (what "new song" opens).
+const TEMPLATES = "patchwalk.templates.v1", DEFAULT_SONG = "patchwalk.defaultsong.v1";
+export const loadTemplates = (): Song[] => list(TEMPLATES, tidySong).slice(0, MOST_SONGS);
+export const storeTemplates = (all: Song[]): void => write(TEMPLATES, all.slice(0, MOST_SONGS));
+export const loadDefaultSong = (): Song | undefined => tidySong(read(DEFAULT_SONG));
+export const saveDefaultSong = (s: Song | undefined): void => { if (s) write(DEFAULT_SONG, s); else { try { localStorage.removeItem(DEFAULT_SONG); } catch { /* nothing kept */ } } };
+
+// Favorites: rows of the browser the learner has starred, as "<category>:<name>".
+const FAVS = "patchwalk.favs.v1";
+export const loadFavs = (): string[] => { const raw = read(FAVS); return Array.isArray(raw) ? raw.filter((x): x is string => typeof x === "string").slice(0, 500) : []; };
+export const storeFavs = (all: string[]): void => write(FAVS, all.slice(0, 500));

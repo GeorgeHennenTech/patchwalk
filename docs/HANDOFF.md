@@ -746,3 +746,7 @@ the reworded captions.
 Built and pushed to the working branch; **not on main yet** (nor are the two vowel papers and the reworded captions from earlier the same day). `src/synth/vowels.ts` has both studies' tables; the vowel types gained Voice (man, woman, child), Measured in (1952 or 1995) and Vowels on the knob (five or every vowel); the bank has four peaks; peak loudness follows the 1952 measurement. Measured within 0.2 dB of the drawn curve. Nobody has heard it. "Vowels that move" could not be built: the paper gives the movement only as a picture. Next: level 2 (smooth in-audio peak movement, each peak as its own destination, a tempo-synced vowel path), or the remaining designs (nasal, choir), as the owner chooses. See the CLAUDE.md entry of the same date for the details and what is our own choice.
 
 **Standing instruction (9 Dec 2026):** finished, tested work goes to `main` without asking; say which version stamp to look for. Level 1 of the vowel filters, the two vowel papers and the reworded captions went live that day.
+
+## 9 Dec 2026: folders for sound files in the Studio
+
+Built, tested and live. The Samples list in the Studio's browser has folders (make, rename, remove, fold, upload into, move by menu or by dragging); kept per browser in `patchwalk.samplefolders.v1`; `src/daw/folders.ts` holds the rules. A kit's sounds file themselves under "Kit: <name>". Dragging was not tried. See the CLAUDE.md entry of the same date.

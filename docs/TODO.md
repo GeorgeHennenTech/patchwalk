@@ -251,6 +251,8 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [x] Vowel filters, level 1: voice type (man, woman, child), both studies' full vowel sets, measured peak loudness, a fourth peak (9 Dec 2026).
 - [ ] Vowel filters, level 2: smooth in-audio peak movement, each peak as its own destination, a tempo-synced vowel path, capture a vowel from a recording.
 - [ ] Vowel filters: vowels that move (needs numbers; the 1995 paper shows the movement only as a figure).
+- [x] Studio: folders for sound files in the browser's Samples list (9 Dec 2026).
+- [ ] Studio: sample folders stored with the account (per browser today); folders inside folders; moving several sounds at once.
 - [ ] Lessons, next chapters in order: "When digital sound goes wrong", "Expression", "One delay, many effects", then the rest of the ten (`docs/CURRICULUM.md`, last section)
 - [ ] Write the 85 or so lessons from `docs/LESSON_IDEAS.md` that need nothing built (FM, ring and distortion, sync and formants, drum layers and breaks, expressive playing)
 - [ ] Small builds that each open several lessons (click source, peak and RMS meter, Q readout, invert on Osc B, flanger time knob, distortion bias, sample-and-hold LFO, per-note random, response curves, reverb freeze, sampler reverse, ghost strength, slice names): list in `docs/LESSON_IDEAS.md`

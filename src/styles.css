@@ -799,3 +799,15 @@ tr.dim td { opacity: 0.6; }
 .rhythm-sum, .rhythm-note { margin: 0; max-width: 70ch; } .rhythm-note { margin-top: 12px; opacity: 0.85; }
 .rhythm-lag p { max-width: 60ch; }
 .rhythm-list.panel { margin-top: 16px; padding: 12px; }
+
+/* Studio browser: folders for sound files */
+.daw2 .br-folder { border-top: 1px solid rgba(0,0,0,.18); }
+.daw2 .br-folder.over { outline: 2px solid #ff8a00; outline-offset: -2px; background: rgba(255,138,0,.12); }
+.daw2 .br-fhead { display: flex; align-items: center; background: rgba(0,0,0,.08); }
+.daw2 .br-fname { flex: 1; min-width: 0; text-align: left; background: none; border: 0; padding: 3px 8px; font-size: 12px; font-weight: 700; color: inherit; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.daw2 .br-fname small { font-weight: 400; opacity: .65; margin-left: 4px; }
+.daw2 .br-folder ul { margin: 0; }
+.daw2 .br-folder:not(.loose) ul li > button:first-child { padding-left: 20px; }
+.daw2 .br-folder .br-none { margin: 3px 8px 5px 20px; }
+.daw2 .br-move { width: 26px; flex: none; border: 0; background: none; color: inherit; opacity: .6; font-size: 12px; padding: 0 2px; cursor: pointer; appearance: none; text-align: center; }
+.daw2 .br-move:hover, .daw2 .br-move:focus { opacity: 1; }

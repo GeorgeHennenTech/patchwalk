@@ -253,6 +253,7 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Vowel filters: vowels that move (needs numbers; the 1995 paper shows the movement only as a figure).
 - [x] Studio: folders for sound files in the browser's Samples list (9 Dec 2026).
 - [ ] Studio: sample folders stored with the account (per browser today); folders inside folders; moving several sounds at once.
+- [x] Studio: move a track up or down the list (drag its grip, or arrow keys) (9 Dec 2026)
 - [ ] Lessons, next chapters in order: "When digital sound goes wrong", "Expression", "One delay, many effects", then the rest of the ten (`docs/CURRICULUM.md`, last section)
 - [ ] Write the 85 or so lessons from `docs/LESSON_IDEAS.md` that need nothing built (FM, ring and distortion, sync and formants, drum layers and breaks, expressive playing)
 - [ ] Small builds that each open several lessons (click source, peak and RMS meter, Q readout, invert on Osc B, flanger time knob, distortion bias, sample-and-hold LFO, per-note random, response curves, reverb freeze, sampler reverse, ghost strength, slice names): list in `docs/LESSON_IDEAS.md`

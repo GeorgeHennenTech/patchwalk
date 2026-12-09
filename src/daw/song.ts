@@ -104,6 +104,16 @@ export function addTrack(s: Song, kind: Track["kind"], sound = "Soft pad"): Song
   const id = freeId(s.tracks.map((t) => t.id), "t"), t = track(id, kind, kind === "drums" ? "Drums" : kind === "audio" ? "Audio" : sound);
   return { ...s, tracks: [...s.tracks, t.kind === "synth" ? { ...t, patch: { ...soundPatch(sound), bpm: s.bpm } } : t] };
 }
+/** Move a track to another place in the list (0 is the top). Everything that names a track goes by its id, so nothing else changes. */
+export function moveTrack(s: Song, id: string, to: number): Song {
+  const from = s.tracks.findIndex((t) => t.id === id);
+  if (from < 0) return s;
+  const at = Math.max(0, Math.min(s.tracks.length - 1, Math.round(to)));
+  if (at === from) return s;
+  const tracks = s.tracks.filter((t) => t.id !== id);
+  tracks.splice(at, 0, s.tracks[from]!);
+  return { ...s, tracks };
+}
 export const removeTrack = (s: Song, id: string): Song => ({ ...s, tracks: s.tracks.filter((t) => t.id !== id) });
 export const setTrack = (s: Song, id: string, change: Partial<Pick<TrackBase, "name" | "level" | "pan" | "mute" | "solo">>): Song =>
   withTrack(s, id, (t) => ({ ...t, ...change, ...(change.name !== undefined ? { name: change.name.slice(0, 24) } : {}), ...(change.level !== undefined ? { level: clamp(change.level, 0, 100) } : {}) }));

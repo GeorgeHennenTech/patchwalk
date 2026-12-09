@@ -2,10 +2,13 @@
 // mixer controls at the right-hand end of its lane (where Ableton's Arrangement View keeps them).
 import { Fragment, useEffect, useRef, useState } from "react";
 import { STEPS_PER_BAR } from "../../daw/drums";
-import { audioRate, faderText, BEAT, CLIP_BARS, MASTER_START, placeName, clipAt, placeClip, removeReturn, setAuto, setReturn, setSend, setTrack, soloOnly, removeTrack, type Clip, type Song, type Track } from "../../daw/song";
+import { audioRate, faderText, BEAT, CLIP_BARS, MASTER_START, placeName, clipAt, placeClip, removeReturn, setAuto, setReturn, setSend, setTrack, soloOnly, removeTrack, moveTrack, type Clip, type Song, type Track } from "../../daw/song";
 import { SHAPES, drawShape, type Shape, MAX_LANES, addLane, bendPoint, lanePath, overKey, dropPoint, fromUnit, movePoint, putPoint, removeLane, retargetLane, targetsOf, type AutoLane, type AutoTarget } from "../../daw/automation";
 
 /** A colour for each track, by its place in the list. */
+/** What a dragged track header carries: the track's id. */
+const DRAG_TRACK = "application/x-patchwalk-track";
+
 export const TRACK_COLORS = ["#ffb347", "#5fe0ff", "#b6f36a", "#ff8fc2", "#c9a2ff", "#ffe66b", "#7dffb0", "#ff9a7a"];
 
 function ClipPicture({ track, clip, peaksOf, bpm }: { track: Track; clip: Clip; peaksOf?: (sample: string) => number[]; bpm: number }) {
@@ -112,6 +115,7 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
     window.addEventListener("mousemove", move); window.addEventListener("mouseup", up);
     return () => { window.removeEventListener("mousemove", move); window.removeEventListener("mouseup", up); };
   });
+  const [over, setOver] = useState("");
   const [open, setOpen] = useState<Set<string>>(() => new Set(song.tracks.filter((t) => t.auto.some((l) => l.points.length)).map((t) => t.id)));
   const head = step >= 0 ? `${(step / (song.bars * STEPS_PER_BAR)) * 100}%` : undefined;
   // Zoom: how wide a bar is drawn. 0 fits the whole song in the window; the others scroll sideways.
@@ -176,7 +180,12 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
             {mark !== undefined && <div className="arr-cut" style={{ left: `${(mark / song.bars) * 100}%` }} />}
             {head && <div className="arr-now" style={{ left: head }} />}
           </div>
-          <div className="arr-side" onMouseDown={() => { if (picked.track !== t.id) onPick(t.id); }}>
+          <div className={`arr-side${over === t.id ? " drop" : ""}`} onMouseDown={() => { if (picked.track !== t.id) onPick(t.id); }}
+            onDragOver={(e) => { if (e.dataTransfer.types.includes(DRAG_TRACK)) { e.preventDefault(); setOver(t.id); } }} onDragLeave={() => setOver((o) => (o === t.id ? "" : o))}
+            onDrop={(e) => { const id = e.dataTransfer.getData(DRAG_TRACK); setOver(""); if (id && id !== t.id) { e.preventDefault(); onChange((s) => moveTrack(s, id, ti)); } }}>
+            {song.tracks.length > 1 && <span className="trk-grip" role="button" tabIndex={0} draggable aria-label={`Move track ${t.name}: drag it onto another track, or press the up and down arrows`} title="Drag onto another track to move this one there. Or click it and press the up and down arrows."
+              onDragStart={(e) => { e.dataTransfer.setData(DRAG_TRACK, t.id); e.dataTransfer.effectAllowed = "move"; }} onDragEnd={() => setOver("")}
+              onKeyDown={(e) => { if (e.key === "ArrowUp" || e.key === "ArrowDown") { e.preventDefault(); e.stopPropagation(); onChange((s) => moveTrack(s, t.id, ti + (e.key === "ArrowUp" ? -1 : 1))); } }}>⠿</span>}
             <input type="text" className="arr-name" value={t.name} maxLength={24} aria-label="Track name" onDoubleClick={() => onOpen?.("device")} ref={(el) => { if (el && renaming === t.id && document.activeElement !== el) { el.focus(); el.select(); } }} onChange={(e) => onChange((s) => setTrack(s, t.id, { name: e.target.value }))} onKeyDown={(e) => { if (e.key === "Enter" || e.key === "Escape") (e.target as HTMLInputElement).blur(); }} />
             <button className={`trk-on${t.mute ? "" : " on"}`} aria-pressed={!t.mute} aria-label={`${t.name} on`} title="Track on or off (0)" onClick={() => onChange((s) => setTrack(s, t.id, { mute: !t.mute }))}>{ti + 1}</button>
             <button className={`trk-solo${t.solo ? " on" : ""}`} aria-pressed={t.solo} aria-label={`Solo ${t.name}`} title="Solo: hear only this track (S). Hold Ctrl or Cmd to solo several." onClick={(e) => onChange((s) => (e.ctrlKey || e.metaKey ? setTrack(s, t.id, { solo: !t.solo }) : soloOnly(s, t.id)))}>S</button>

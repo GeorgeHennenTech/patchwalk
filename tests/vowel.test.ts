@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { filterKnobUsed, filterResponseDb, filterStages, formants, plainLevel, vowelDry, vowelPlaces, VOWEL_LINE } from "../src/synth/filter";
+import { filterKnobUsed, filterResponseDb, filterStages, formants, growlOf, plainLevel, throat, vowelDry, vowelPlaces, VOWEL_LINE } from "../src/synth/filter";
 import { INITIAL, type SynthState } from "../src/synth/params";
 
 const on = (more: Partial<SynthState> = {}): SynthState => ({ ...INITIAL, filterOn: true, filterType: "vowel", resonance: 20, ...more });
@@ -84,5 +84,45 @@ describe("vowel filter", () => {
     expect(filterKnobUsed("vowelY", "vowel")).toBe(false);
     expect(filterKnobUsed("vowelY", "vowelpad")).toBe(true);
     expect(filterKnobUsed("resonance", "vowel")).toBe(true);
+  });
+
+  describe("throat: the peaks in a row", () => {
+    const th = (more: Partial<SynthState> = {}) => on({ filterType: "throat", ...more });
+    it("is silent on other types and takes over on its own", () => {
+      expect(throat(on()).level).toBe(0);
+      expect(throat(INITIAL).level).toBe(0);
+      expect(throat(th()).level).toBeGreaterThan(0);
+      expect(formants(th()).every((p) => p.gain === 0)).toBe(true);
+      expect(plainLevel(th())).toBe(0);
+    });
+    it("passes what lies under the first peak, and lets the top fall away steeply", () => {
+      const low = db(th(), 100), top = db(th(), 12000);
+      // the body sits under the first peak by the peak's own height
+      expect(db(th(), 730) - low).toBeGreaterThan(15);
+      expect(top).toBeLessThan(low - 60);
+      // the side-by-side bank does the opposite at the bottom: almost nothing under the first peak
+      expect(db(on(), 100)).toBeLessThan(db(on(), 730) - 15);
+    });
+    it("has a peak at each of the three places, each lower than the last", () => {
+      const s = th(), [a, b, c] = vowelPlaces(s);
+      for (const place of [a!, b!, c!]) expect(Math.abs(1200 * Math.log2(peakNear(s, place) / place))).toBeLessThan(60);
+      expect(db(s, a!)).toBeGreaterThan(db(s, b!));
+      expect(db(s, b!)).toBeGreaterThan(db(s, c!));
+    });
+    it("keeps the first peak at the same height however sharp", () => {
+      const top = (res: number) => db(th({ resonance: res }), 730);
+      expect(Math.abs(top(20) - top(60))).toBeLessThan(1.5);
+      expect(top(20)).toBeGreaterThan(3);
+      expect(top(20)).toBeLessThan(14);
+    });
+    it("growl belongs to the throat type only", () => {
+      expect(growlOf(th({ growl: 60 }))).toBe(60);
+      expect(growlOf(on({ growl: 60 }))).toBe(0);
+      expect(growlOf({ ...INITIAL, filterType: "throat", growl: 60 })).toBe(0);
+      expect(filterKnobUsed("growl", "throat")).toBe(true);
+      expect(filterKnobUsed("growl", "vowel")).toBe(false);
+      expect(filterKnobUsed("cutoff", "throat")).toBe(false);
+      expect(filterKnobUsed("vowelY", "throat")).toBe(false);
+    });
   });
 });

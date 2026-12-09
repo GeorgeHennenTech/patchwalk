@@ -4,7 +4,7 @@
 import { applyMacros } from "./macros";
 import { adsr, fallConstant, isLevel, keyValue, lfoCoefficients, lfoHz, lfoStartPhase, modDepth, noteLevelBase, routeLayout, routes, slowModulate, velocityValue, type Adsr, type Route } from "./mod";
 import { FxChain } from "./fx";
-import { DRIVE_RANGE, driveCurve, filter2Stage, filterStages, formants, plainLevel, resonanceTrim, sideBySide, type Stage, vowelDry } from "./filter";
+import { DRIVE_RANGE, driveCurve, filter2Stage, filterStages, formants, growlCurve, growlOf, plainLevel, resonanceTrim, sideBySide, type Stage, throat, vowelDry } from "./filter";
 import { dbToGain, isDrawn, fmIndex, FM_MAX_INDEX, harmonic, spectrumA, HARMONICS, playedHz, playedHzB, playedHzC, spectrumC, subHz, unisonOffsets, unisonPans, type Shape, type SynthState, spectrumB } from "./params";
 
 const RAMP = 0.012; // seconds; short ramps avoid clicks when a value jumps
@@ -37,7 +37,7 @@ interface Voice {
   /** Every source feeds `mix`, then drive, then the two filter stages, then the resonance level trim. */
   /** One entry per connected envelope or LFO: its signal, and a depth control feeding the destination. */
   mods: { route: Route; src: OscillatorNode | ConstantSourceNode; depth: GainNode; bias: ConstantSourceNode; fade: GainNode; phase: number; /** where it leaves from: `fade`, or the gate of a scaling source */ out: GainNode; aux?: { src: OscillatorNode | ConstantSourceNode; phase: number; gate: GainNode } }[];
-  filter: { mix: GainNode; shaper: WaveShaperNode; one: BiquadFilterNode; two: BiquadFilterNode; trim: GainNode; drive: number; three: BiquadFilterNode; after: GainNode; beside: GainNode; past: GainNode; plain: GainNode; dry: GainNode; vox: { band: BiquadFilterNode; level: GainNode }[] };
+  filter: { mix: GainNode; shaper: WaveShaperNode; one: BiquadFilterNode; two: BiquadFilterNode; trim: GainNode; drive: number; three: BiquadFilterNode; after: GainNode; beside: GainNode; past: GainNode; plain: GainNode; dry: GainNode; vox: { band: BiquadFilterNode; level: GainNode }[]; throat: { into: GainNode; stages: BiquadFilterNode[]; clips: WaveShaperNode[]; growl: number } };
   amp: GainNode;
   /** A pitch offset in cents that every oscillator of the note follows: it starts at the distance from the previous note and runs down to nothing, which is the slide. */
   glide: ConstantSourceNode;
@@ -154,6 +154,7 @@ export class Engine {
   }
 
   /** The drive curve for these settings. Drive belongs to the filter: with the filter off it does nothing. */
+  private growlCurve: { drive: number; data: Float32Array<ArrayBuffer> } | null = null;
   private driveFor(s: SynthState): { drive: number; data: Float32Array<ArrayBuffer> } {
     const drive = s.filterOn ? s.drive : 0;
     if (this.curve?.drive !== drive) this.curve = { drive, data: driveCurve(drive) };
@@ -192,6 +193,16 @@ export class Engine {
       const peak = f.vox[i]!;
       set(peak.band.frequency, p.hz); set(peak.band.Q, p.q); set(peak.level.gain, p.gain);
     });
+    // Throat: the three peaks in a row, with a soft clip between them. Silent on every other type.
+    const th = throat(s, this.ctx.sampleRate);
+    set(f.throat.into.gain, th.level);
+    th.stages.forEach((st, i) => this.setStage(f.throat.stages[i]!, st, t, jump));
+    const growl = growlOf(s);
+    if (f.throat.growl !== growl) {
+      f.throat.growl = growl;
+      if (this.growlCurve?.drive !== growl) this.growlCurve = { drive: growl, data: growlCurve(growl) };
+      for (const clip of f.throat.clips) { clip.curve = null; clip.curve = this.growlCurve.data; clip.oversample = growl > 0 ? "2x" : "none"; }
+    }
     // Filter 2 is always in the path. After filter 1: filter 1 feeds it. Beside: the sources feed it too, and
     // filter 1 also goes straight on. Three gains crossfade between the two, so nothing restarts.
     this.setStage(f.three, filter2Stage(s, this.ctx.sampleRate), t, jump);
@@ -384,10 +395,20 @@ export class Engine {
     out.gain.value = noteLevelBase(s);
     amp.connect(out).connect(this.fx.input);
     const filter = { mix: this.ctx.createGain(), shaper: this.ctx.createWaveShaper(), one: this.ctx.createBiquadFilter(), two: this.ctx.createBiquadFilter(), trim: this.ctx.createGain(), three: this.ctx.createBiquadFilter(), after: this.ctx.createGain(), beside: this.ctx.createGain(), past: this.ctx.createGain(), drive: -1,
-      plain: this.ctx.createGain(), dry: this.ctx.createGain(), vox: [0, 1, 2].map(() => ({ band: this.ctx.createBiquadFilter(), level: this.ctx.createGain() })) };
+      plain: this.ctx.createGain(), dry: this.ctx.createGain(), vox: [0, 1, 2].map(() => ({ band: this.ctx.createBiquadFilter(), level: this.ctx.createGain() })),
+      throat: { into: this.ctx.createGain(), stages: [0, 1, 2].map(() => this.ctx.createBiquadFilter()), clips: [0, 1].map(() => this.ctx.createWaveShaper()), growl: -1 } };
     filter.mix.gain.value = 1 / DRIVE_RANGE; // the shaper's curve covers inputs of -1..1
     filter.mix.connect(filter.shaper).connect(filter.one).connect(filter.two).connect(filter.plain).connect(filter.trim);
     filter.shaper.connect(filter.dry).connect(filter.trim);
+    // throat: stage, clip, stage, clip, stage. A clip's curve covers inputs of -1..1, so each has a gain before it.
+    let link: AudioNode = filter.shaper.connect(filter.throat.into);
+    filter.throat.into.gain.value = 0;
+    filter.throat.stages.forEach((stage, i) => {
+      link = link.connect(stage);
+      const clip = filter.throat.clips[i];
+      if (clip) { const down = this.ctx.createGain(); down.gain.value = 1 / DRIVE_RANGE; link = link.connect(down).connect(clip); }
+    });
+    link.connect(filter.trim);
     for (const peak of filter.vox) { peak.band.type = "bandpass"; filter.shaper.connect(peak.band).connect(peak.level).connect(filter.trim); }
     filter.trim.connect(filter.after).connect(filter.three).connect(amp);
     filter.shaper.connect(filter.beside).connect(filter.three);

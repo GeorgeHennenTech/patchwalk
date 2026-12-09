@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { effectiveCutoff, filterResponseDb, formants, isVowel } from "../../synth/filter";
+import { effectiveCutoff, filterResponseDb, formants, isVowel, throat } from "../../synth/filter";
 import { macroSlots, slotPush } from "../../synth/macros";
 import { adsr, ENV1_COLOR, fallShape, routes, SOURCES } from "../../synth/mod";
 import { MATRIX_MAX, PARAMS, type MatrixRow, type SynthState } from "../../synth/params";
@@ -202,7 +202,8 @@ export function FilterCurve({ synth, note, spot, compact }: { synth: Synth; note
     if (s.filterOn && isVowel(playing.filterType)) {
       // a dot on each of the three peaks; they are moved by the knobs, not by dragging
       g.fillStyle = line;
-      for (const p of formants(playing, rate)) { g.beginPath(); g.arc(curveX(p.hz) * w, curveY(filterResponseDb(playing, p.hz, note, rate)) * h, 4.5, 0, 2 * Math.PI); g.fill(); }
+      const peaks = playing.filterType === "throat" ? throat(playing, rate).stages : formants(playing, rate);
+      for (const p of peaks) { g.beginPath(); g.arc(curveX(p.hz) * w, curveY(filterResponseDb(playing, p.hz, note, rate)) * h, 4.5, 0, 2 * Math.PI); g.fill(); }
     } else if (s.filterOn) {
       const hz = effectiveCutoff(playing, note, rate);
       g.fillStyle = line; g.beginPath(); g.arc(curveX(hz) * w, curveY(filterResponseDb(playing, hz, note, rate)) * h, 7, 0, 2 * Math.PI); g.fill();
@@ -224,7 +225,7 @@ export function FilterCurve({ synth, note, spot, compact }: { synth: Synth; note
       <canvas ref={ref} role="img" aria-label="Filter curve. Drag the dot sideways to move the cutoff and up or down to change the resonance."
         onPointerDown={(e) => { if (!s.filterOn || isVowel(s.filterType)) return; e.currentTarget.setPointerCapture(e.pointerId); drag.current = { y: e.clientY, resonance: s.resonance }; synth.flag("curve"); move(e); }}
         onPointerMove={move} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }} />
-      {!compact && <figcaption>{s.filterOn && isVowel(s.filterType) ? "Filter curve: three peaks, placed where a voice has them for this vowel. Each dot is one peak. Vowel moves them, Resonance sharpens them, Peak shift slides all three. The peak places are from memory of a 1952 study and not yet checked against it." : s.filterOn ? "Filter curve: how much gets through at each frequency. Drag the dot: sideways moves the cutoff, up and down sets the resonance. The faint shape is the live sound." : "Filter curve: flat, because the filter is off and everything gets through."}</figcaption>}
+      {!compact && <figcaption>{s.filterOn && s.filterType === "throat" ? "Filter curve: the three vowel peaks one after another. Everything under the first peak passes and the top falls away. Growl bends the wave between the peaks, which adds harmonics the curve does not show. The peak places are from memory of a 1952 study and not yet checked against it." : s.filterOn && isVowel(s.filterType) ? "Filter curve: three peaks, placed where a voice has them for this vowel. Each dot is one peak. Vowel moves them, Resonance sharpens them, Peak shift slides all three. The peak places are from memory of a 1952 study and not yet checked against it." : s.filterOn ? "Filter curve: how much gets through at each frequency. Drag the dot: sideways moves the cutoff, up and down sets the resonance. The faint shape is the live sound." : "Filter curve: flat, because the filter is off and everything gets through."}</figcaption>}
     </figure>
   );
 }

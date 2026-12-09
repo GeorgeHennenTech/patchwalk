@@ -2222,6 +2222,18 @@ FX rack order, module index-to-name labels, every display conversion. FX paramet
   half mix. `tests/vowel.test.ts`. Nobody has heard it. Not built: the other designs given to the owner (nasal, choir, the
   in-a-row "throat" and "growl" engine, the modelled tract), vowel types on filter 2, a fast (in-audio) vowel destination (an LFO
   on Vowel steps every 20 ms), lessons, and the Rebuild code does not map Serum's formant filters onto it.
+- **Throat and Growl (9 Dec 2026, later; the owner said to build unattended for twenty minutes).** A third vowel type on
+  filter 1, **Throat**: the same three peaks one after another (three resonant low-pass stages in a row, the "cascade"
+  arrangement; `throat` in `filter.ts`, `throat` on a voice's filter in `engine.ts`). Everything under the first peak passes and
+  the top falls away steeply, where the side-by-side bank passes almost nothing under its first peak. Its level goes in at
+  `THROAT_PEAK / q1`, so the first peak keeps its height whatever the sharpness. **Growl** (`growl`, shown on Throat only) is a
+  soft clip between the stages (`growlCurve`: up to `GROWL_MAX_DB` = 54 dB of push shared by the two clips, `GROWL_BACK` of it
+  taken back so the tone changes more than the level; both ours, set by measuring). `isVowel` now covers all three types (it
+  hides cutoff, slope and key tracking); Throat uses Vowel, Peak shift, Resonance (sharpness) and Vowel mix, not Mouth open.
+  The drawn curve leaves Growl out and the caption says so. Measured (`e2e/vowel.e2e.ts`): Throat within 0.11 dB of the drawn
+  curve at three settings; Growl at 70 on a sine brought the third harmonic from absent to 27 dB under the first; on a saw the
+  level moved 2.2, 2.7 and 0.3 dB at Growl 35, 70 and 100. Nobody has heard it. Six of the ten designs are built; left: nasal,
+  choir, the modelled tract and animal throats.
 - **Long pages are searched in parts (16 Nov 2026).** `splitText` in `src/library/search.ts` cuts a page over
   2,400 characters into overlapping parts of about 1,500 (ids `book#page~1`, `~2`, with `of` naming the
   page); `pageOf` and `cite` count parts of one page as one source, and `search` takes at most two parts of

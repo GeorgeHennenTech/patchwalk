@@ -36,7 +36,7 @@ test("the vowel filter lets through what its drawn curve says", async ({ page })
   test.setTimeout(120_000);
   const errors = watchErrors(page);
   await openLesson(page, "Wavetables");
-  const base = { aOn: true, shape: "saw", table: "none", voices: 1, bOn: false, cOn: false, subOn: false, noiseOn: false, volumeDb: -24, randomPhase: 0, vowel: 0, vowelY: 50, formantShift: 0, vowelMix: 100, resonance: 0 };
+  const base = { aOn: true, shape: "saw", table: "none", voices: 1, bOn: false, cOn: false, subOn: false, noiseOn: false, volumeDb: -24, randomPhase: 0, vowel: 0, vowelY: 50, formantShift: 0, vowelMix: 100, resonance: 0, growl: 0 };
   const dry = await harmonics(page, { ...base, filterOn: false });
   const cases: [string, Partial<SynthState>][] = [
     ["A", { filterType: "vowel", vowel: 0, resonance: 20 }],
@@ -44,6 +44,9 @@ test("the vowel filter lets through what its drawn curve says", async ({ page })
     ["U sharp", { filterType: "vowel", vowel: 100, resonance: 60 }],
     ["E shifted up 7", { filterType: "vowel", vowel: 25, resonance: 20, formantShift: 7 }],
     ["pad middle, half mix", { filterType: "vowelpad", vowel: 50, vowelY: 50, resonance: 30, vowelMix: 50 }],
+    ["throat A", { filterType: "throat", vowel: 0, resonance: 20 }],
+    ["throat I, sharp, shifted down 5", { filterType: "throat", vowel: 50, resonance: 50, formantShift: -5 }],
+    ["throat O, mix 60", { filterType: "throat", vowel: 75, resonance: 20, vowelMix: 60 }],
   ];
   const report: Record<string, unknown> = {};
   for (const [name, set] of cases) {
@@ -59,6 +62,17 @@ test("the vowel filter lets through what its drawn curve says", async ({ page })
     expect(checked, name).toBeGreaterThan(30);
     expect(worst, name).toBeLessThan(1.5);
   }
+  // Growl adds harmonics: a sine has none of its own, so anything at three times the note is the clip's.
+  const sine = { ...base, shape: "sine", filterOn: true, filterType: "throat", vowel: 0, resonance: 20 };
+  const clean = await harmonics(page, { ...sine, growl: 0 }), dirty = await harmonics(page, { ...sine, growl: 70 });
+  report.growl = { thirdClean: +(clean.db[3]! - clean.db[1]!).toFixed(1), thirdGrowl: +(dirty.db[3]! - dirty.db[1]!).toFixed(1), level: +(dirty.rms - clean.rms).toFixed(1) };
+  expect(clean.db[3]! - clean.db[1]!).toBeLessThan(-60);
+  expect(dirty.db[3]! - dirty.db[1]!).toBeGreaterThan(-30);
+  const saw = { ...base, filterOn: true, filterType: "throat", vowel: 0, resonance: 20 };
+  const s0 = await harmonics(page, { ...saw, growl: 0 });
+  const levels: number[] = [];
+  for (const g of [35, 70, 100]) levels.push(+((await harmonics(page, { ...saw, growl: g })).rms - s0.rms).toFixed(1));
+  report.growlLevelOnSaw = levels;
   console.log(JSON.stringify(report));
   // the whole synth shows the vowel knobs and hides the cutoff
   await page.evaluate(() => { const e = (window as unknown as { __patchwalkEngine: E }).__patchwalkEngine; e.update({ ...e.state, filterOn: false }); });

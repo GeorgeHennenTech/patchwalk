@@ -4,7 +4,10 @@ import type { SynthState } from "./params";
 
 /** The types that work on one cutoff. Filter 1 also has the vowel types (further down). */
 export type FilterType = SynthState["filter2Type"];
-export const isVowel = (type: SynthState["filterType"]): type is "vowel" | "vowelpad" => type === "vowel" || type === "vowelpad";
+/** The vowel family: three peaks placed for a vowel, in place of one cutoff. */
+export const isVowel = (type: SynthState["filterType"]): type is "vowel" | "vowelpad" | "throat" => type === "vowel" || type === "vowelpad" || type === "throat";
+/** The two of them whose peaks sit side by side (Throat's are one after another). */
+const isBank = (type: SynthState["filterType"]) => type === "vowel" || type === "vowelpad";
 
 /** Key tracking pivots on middle C: that key always gets exactly the set cutoff. */
 export const KEYTRACK_NOTE = 60;
@@ -117,7 +120,7 @@ export interface Formant { hz: number; q: number; /** Level, negative when the p
  * are zero. Key tracking does not apply: the peaks stay put whatever the note, which is what makes a vowel.
  */
 export function formants(s: SynthState, sampleRate = 48000): Formant[] {
-  const on = s.filterOn && isVowel(s.filterType), shift = 2 ** (s.formantShift / 12), wide = sharpness(s.resonance);
+  const on = s.filterOn && isBank(s.filterType), shift = 2 ** (s.formantShift / 12), wide = sharpness(s.resonance);
   const mix = Math.min(100, Math.max(0, s.vowelMix)) / 100;
   return vowelPlaces(s).map((place, i) => {
     const hz = Math.min(sampleRate * 0.45, Math.max(40, place * shift));
@@ -125,6 +128,45 @@ export function formants(s: SynthState, sampleRate = 48000): Formant[] {
     return { hz, q: hz / (PEAK_WIDTH[i]! * shift * wide), gain: on ? PEAK_GAIN[i]! * VOWEL_MAKEUP * mix : 0 };
   });
 }
+// ---- Throat: the same three peaks one after another ------------------------------------------------------
+//
+// Each peak is a resonant low-pass and the sound goes through all three in a row, the arrangement a "cascade"
+// formant synthesiser uses. Unlike the side-by-side bank, everything under the first peak passes, each
+// peak's height comes out of the chain by itself, and the top falls away steeply. Between the stages sits a
+// soft clip (Growl), so a peak made by one stage is bent before the next stage shapes it again. The
+// arrangement is the standard one; the widths, the level and the clip are our own.
+/** The first peak is brought down to this height above the body, whatever the sharpness (ours). */
+const THROAT_PEAK = 2;
+/** The three stages of the Throat type, and the level the sound goes in at. Level 0 on every other type. */
+export function throat(s: SynthState, sampleRate = 48000): { stages: [Stage, Stage, Stage]; level: number } {
+  const on = s.filterOn && s.filterType === "throat", shift = 2 ** (s.formantShift / 12), wide = sharpness(s.resonance);
+  const mix = Math.min(100, Math.max(0, s.vowelMix)) / 100;
+  const stages = vowelPlaces(s).map((place, i): Stage => {
+    const hz = Math.min(sampleRate * 0.45, Math.max(40, place * shift));
+    return { type: "lowpass", hz, q: Math.max(FLAT_Q, hz / (PEAK_WIDTH[i]! * shift * wide)) };
+  }) as [Stage, Stage, Stage];
+  return { stages, level: on ? (THROAT_PEAK / stages[0].q) * mix : 0 };
+}
+/** Growl pushes the sound up to this many dB into the clip (ours). */
+const GROWL_MAX_DB = 54;
+/** How much of that push is taken back afterwards, so that turning Growl up changes the tone more than the level (ours, set by measuring). */
+const GROWL_BACK = 0.85;
+/**
+ * The clip between the Throat's stages, as a curve for inputs from -DRIVE_RANGE to +DRIVE_RANGE. A straight
+ * line at 0. Each of the two clips takes half the push, since the sound meets both.
+ */
+export function growlCurve(growl: number, points = 2049): Float32Array<ArrayBuffer> {
+  const out = new Float32Array(points);
+  const gain = 10 ** (((Math.min(100, Math.max(0, growl)) / 100) * GROWL_MAX_DB) / 2 / 20);
+  for (let i = 0; i < points; i++) {
+    const u = ((i / (points - 1)) * 2 - 1) * DRIVE_RANGE;
+    out[i] = growl <= 0 ? u : Math.tanh(gain * u) / gain ** GROWL_BACK;
+  }
+  return out;
+}
+/** Growl as a setting of the clip between the stages: 0 when the type is not Throat or the filter is off. */
+export const growlOf = (s: SynthState) => (s.filterOn && s.filterType === "throat" ? Math.min(100, Math.max(0, s.growl)) : 0);
+
 /** Vowel types: how much of the untouched sound passes beside the peaks. Zero on every other type. */
 export const vowelDry = (s: SynthState) => (s.filterOn && isVowel(s.filterType) ? 1 - Math.min(100, Math.max(0, s.vowelMix)) / 100 : 0);
 /** How much the ordinary two stages pass: everything, except on a vowel type, where the peaks take over. */
@@ -136,6 +178,7 @@ export const plainLevel = (s: SynthState) => (s.filterOn && isVowel(s.filterType
  */
 export function filterKnobUsed(id: string, type: SynthState["filterType"]): boolean {
   if (id === "vowel" || id === "formantShift" || id === "vowelMix") return isVowel(type);
+  if (id === "growl") return type === "throat";
   if (id === "vowelY") return type === "vowelpad";
   if (id === "cutoff" || id === "slope" || id === "keyTrack") return !isVowel(type);
   return true;
@@ -201,6 +244,12 @@ export function filterResponseDb(s: SynthState, f: number, note: number | null, 
     first = [trim * both[0], trim * both[1]];
   } else {
     first = [vowelDry(s), 0];
+    if (s.filterType === "throat") {
+      // one after another: the three stages multiply (drawn without the growl, which bends the wave)
+      const t = throat(s, sampleRate);
+      const all = t.stages.map((st) => stageResponse(st, f, sampleRate)).reduce(mul);
+      first = [first[0] + t.level * all[0], first[1] + t.level * all[1]];
+    }
     for (const p of formants(s, sampleRate)) {
       const [re, im] = stageResponse({ type: "bandpass", hz: p.hz, q: p.q }, f, sampleRate);
       first = [first[0] + p.gain * re, first[1] + p.gain * im];

@@ -715,3 +715,10 @@ places are from memory of Peterson and Barney 1952 and must be checked when the 
 1995 if found). Ten designs were given to the owner; built so far: vowel morph, vowel pad, size (Peak shift) and narrow
 (Resonance). Next of those: nasal, choir, then the in-a-row engine (throat, growl); the modelled tract waits for physical
 modelling. On the working branch only; not copied to main (nor is Osc C).
+
+## 9 Dec 2026, later: Throat and Growl
+Third vowel type on filter 1: Throat (the three peaks in a row) with a Growl knob (a soft clip between the stages). Measured
+within 0.11 dB of its drawn curve; Growl adds harmonics with under 3 dB of level change. Built unattended while the owner
+looked for the vowel papers (Peterson and Barney 1952, Hillenbrand 1995): when they arrive, check `VOWELS` in
+`src/synth/filter.ts` against them and take the "from memory" wording out of the caption in `Views.tsx`. Left of the ten
+designs: nasal, choir, modelled tract, animal throats. Not on main yet (nor are Osc C and the first vowel types).

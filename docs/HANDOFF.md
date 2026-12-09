@@ -733,3 +733,10 @@ evened out in loudness (`waveTrim`); and the bent saw and square were traced to 
 filter stages and fixed. Numbers and limits are in CLAUDE.md under "A cleaner output". Tests: `e2e/clean.e2e.ts`
 and `tests/clean.test.ts`. **Not on main yet: the owner has not said "yes copy" for this part.** Still to do from
 it: reword the "Reading your tools" lesson that says the scope bends flat parts; a listening pass by the owner.
+
+## 9 Dec 2026 (later): the cleaner output is live, and the vowel papers are in
+
+The seven output fixes were copied to main (commit d823c61). The owner uploaded Peterson and Barney 1952 and
+Hillenbrand 1995: both are in the library, and the vowel filters' peak places were checked against Table II of
+the first (page 183) and match exactly, so they are no longer "from memory". Not on main yet: the papers and
+the reworded captions.

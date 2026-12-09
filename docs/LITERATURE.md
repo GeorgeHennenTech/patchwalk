@@ -388,3 +388,8 @@ Music* (2019); Marcus, *Music in Egypt* (2007).
 
 Thin or nothing found: Miami bass and electro-funk programming (one thesis), trap hat and 808 programming (trade
 tutorials only), drill'n'bass and IDM (one thesis chapter), Motown drumming (one method book), the ayoub rhythm.
+
+## Taken in on 9 Dec 2026 (vowels)
+
+- `peterson-barney-vowels`: Peterson and Barney, "Control Methods Used in a Study of the Vowels", JASA 24 (1952), pages 175 to 184. Supplied by the owner. A scan read by machine. Table II (page 183) is the source of the vowel filters' peak places.
+- `hillenbrand-vowels`: Hillenbrand, Getty, Clark and Wheeler, "Acoustic Characteristics of American English Vowels", JASA 97 (1995), pages 3099 to 3111. Supplied by the owner. A scan read by machine. Not used by any code yet.

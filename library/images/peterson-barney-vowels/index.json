@@ -1,0 +1,102 @@
+{
+"source": "Control Methods Used in a Study of the Vowels",
+"note": "Images embedded in the PDF, one file per image, named p<page>-<n>.webp. 'captions_on_page' lists short title-like lines found on the same page; they are candidates, not matched to a specific image. Private reference material: same rules as library text. Entries marked whole_page are the whole page rendered as a picture, because its figures are drawn as lines and are not embedded pictures.",
+"images": [
+{
+"file": "p175-1.webp",
+"page": 175,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 861,
+"height": 1163,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p176-1.webp",
+"page": 176,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 428,
+"height": 1160,
+"captions_on_page": []
+},
+{
+"file": "p176-2.webp",
+"page": 176,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 413,
+"height": 1157,
+"captions_on_page": []
+},
+{
+"file": "p177-1.webp",
+"page": 177,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 861,
+"height": 1160,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p178-1.webp",
+"page": 178,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 861,
+"height": 1159,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p179-1.webp",
+"page": 179,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 861,
+"height": 1162,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p180-1.webp",
+"page": 180,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 861,
+"height": 1162,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p181-1.webp",
+"page": 181,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 434,
+"height": 1044,
+"captions_on_page": []
+},
+{
+"file": "p182-1.webp",
+"page": 182,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 861,
+"height": 1162,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p183-1.webp",
+"page": 183,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 861,
+"height": 1163,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p184-1.webp",
+"page": 184,
+"chapter": "Control Methods Used in a Study of the Vowels",
+"width": 861,
+"height": 1165,
+"captions_on_page": [],
+"whole_page": true
+}
+]
+}

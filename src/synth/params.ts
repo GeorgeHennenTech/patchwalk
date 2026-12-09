@@ -45,7 +45,7 @@ export const TABLE_NOTES: Partial<Record<(typeof TABLES)[number], string>> = {
   fm2: "The same with the shaking sine an octave above: only odd harmonics appear, as Chowning's paper says for this ratio.",
   fm3: "The same with the shaking sine three times the pitch: every third harmonic is missing.",
   sinefold: "A sine turned up until it folds back on itself, again and again. Each fold adds higher harmonics.",
-  vowels: "A saw with three lifted bands placed for five vowels. The band places are approximate figures for a low voice, chosen by us with no source in the library, and they are right only near a low A: higher notes shift the vowel.",
+  vowels: "A saw with three lifted bands placed for five vowels. The band places are the averages for men's voices measured by Peterson and Barney in 1952, and they are right only near a low A: higher notes shift the vowel.",
   band: "A narrow group of harmonics that climbs from the bottom to the top, with everything else turned down.",
   gap: "A saw with a hole in it. The hole climbs through the harmonics as the position rises.",
   stack: "A saw, then the same saw with copies added an octave up, an octave and a fifth up, and two octaves up.",
@@ -676,7 +676,7 @@ export function fixedRandom(count: number, seed: number): number[] {
 }
 /** A saw with lifted bands centred on the harmonic numbers given. */
 const bands = (peaks: number[], lift = 5) => (n: number) => (1 / n) * (1 + peaks.reduce((sum, p) => sum + lift * Math.exp(-((n - p) ** 2) / (2 * (0.8 + p / 10) ** 2)), 0));
-/** Vowel band places as harmonic numbers of a 110 Hz note (approximate figures for a low voice; our choice, unsourced). */
+/** Vowel band places as harmonic numbers of a 110 Hz note: Peterson and Barney's 1952 averages for men (Table II, library page 183) divided by 110. */
 export const VOWEL_BANDS: Record<string, number[]> = { A: [6.6, 9.9, 22], E: [4.8, 16.7, 22.5], I: [2.5, 20.8, 27.4], O: [5.2, 7.6, 21.9], U: [2.7, 7.9, 20.4] };
 /** Frequency modulation of a sine by a sine `ratio` times its pitch, with index `index` (Chowning 1973). */
 export const fmWave = (x: number, ratio: number, index: number) => Math.sin(2 * Math.PI * x + index * Math.sin(2 * Math.PI * ratio * x));

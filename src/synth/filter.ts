@@ -88,7 +88,9 @@ export function filter2Stage(s: SynthState, sampleRate = 48000): Stage {
 //
 // A vowel is told apart mostly by where its first three peaks ("formants") sit. The places below are the
 // averages for men's voices from Peterson and Barney, "Control Methods Used in a Study of the Vowels" (1952),
-// WRITTEN FROM MEMORY: the paper is not in the library yet, so they are unverified until checked against it.
+// Table II (library id `peterson-barney-vowels`, page 183), checked against the page on 9 Dec 2026: all six match.
+// The paper's vowels are those of "father" (A), "head" (E), "heed" (I), "hawed" (O), "who'd" (U) and "had" (AE).
+// The same table gives each peak's loudness; we do not use those (see below).
 // Everything else here is our own choice, not from a source: how wide each peak is, how loud each is, that
 // the middle peak is turned over so the three do not cancel between them, and the make-up level.
 const VOWELS = {

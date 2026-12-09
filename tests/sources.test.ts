@@ -16,7 +16,7 @@ describe("the catalogue of sources", () => {
     for (const [id, m] of Object.entries(SOURCES)) {
       expect(m.by.length, id).toBeGreaterThan(2); expect(m.year, id).toBeGreaterThan(1900); expect(m.year, id).toBeLessThanOrEqual(2026);
       expect(Object.keys(KIND_NAMES), id).toContain(m.kind); expect(TOPICS as readonly string[], id).toContain(m.topic);
-      expect(m.about.length, id).toBeGreaterThan(40); expect(m.about.length, id).toBeLessThan(260); expect(m.added, id).toMatch(/^2026-11-\d\d$/);
+      expect(m.about.length, id).toBeGreaterThan(40); expect(m.about.length, id).toBeLessThan(260); expect(m.added, id).toMatch(/^2026-1[12]-\d\d$/);
       expect(m.about, id).not.toMatch(/—|amazing|revolutionary|brain/i);
     }
   });

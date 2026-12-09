@@ -1,0 +1,123 @@
+{
+"source": "Acoustic Characteristics of American English Vowels",
+"note": "Images embedded in the PDF, one file per image, named p<page>-<n>.webp. 'captions_on_page' lists short title-like lines found on the same page; they are candidates, not matched to a specific image. Private reference material: same rules as library text. Entries marked whole_page are the whole page rendered as a picture, because its figures are drawn as lines and are not embedded pictures.",
+"images": [
+{
+"file": "p3099-1.webp",
+"page": 3099,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 864,
+"height": 1238,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3100-1.webp",
+"page": 3100,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 880,
+"height": 1233,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3101-1.webp",
+"page": 3101,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 864,
+"height": 1233,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3102-1.webp",
+"page": 3102,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 879,
+"height": 1232,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3103-1.webp",
+"page": 3103,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 864,
+"height": 1236,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3104-1.webp",
+"page": 3104,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 871,
+"height": 1229,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3105-1.webp",
+"page": 3105,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 864,
+"height": 1236,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3106-1.webp",
+"page": 3106,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 877,
+"height": 1235,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3107-1.webp",
+"page": 3107,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 864,
+"height": 1238,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3108-1.webp",
+"page": 3108,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 884,
+"height": 1236,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3109-1.webp",
+"page": 3109,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 870,
+"height": 1240,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3110-1.webp",
+"page": 3110,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 884,
+"height": 1238,
+"captions_on_page": [],
+"whole_page": true
+},
+{
+"file": "p3111-1.webp",
+"page": 3111,
+"chapter": "Acoustic Characteristics of American English Vowels",
+"width": 870,
+"height": 1238,
+"captions_on_page": [],
+"whole_page": true
+}
+]
+}

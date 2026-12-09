@@ -71,7 +71,7 @@ const SLOPES = ["12", "24"] as const;
  * for every note. Every other knob can be a destination too (see SLOW_DESTS further down): those are moved
  * by code about fifty times a second, following the most recent note.
  */
-export const FAST_DESTS = ["none", "cutoff", "fine", "bFine", "aLevelDb", "bLevelDb", "subLevelDb", "noiseLevelDb", "lfo1Rate", "noteLevel", "fmAmount", "aPitchWide"] as const;
+export const FAST_DESTS = ["none", "cutoff", "fine", "bFine", "aLevelDb", "bLevelDb", "subLevelDb", "noiseLevelDb", "lfo1Rate", "noteLevel", "fmAmount", "aPitchWide", "cFine", "cLevelDb"] as const;
 /** Every destination, fast ones first. Filled in below, once the knobs themselves are defined. */
 export const MOD_DESTS: string[] = [...FAST_DESTS];
 /** Ways of reshaping oscillator A's wave by reading it at an uneven speed. "none" leaves it alone. */
@@ -94,7 +94,7 @@ const DELAY_SYNCS = ["ms", "beat"] as const;
 const TRIGS = ["retrig", "free"] as const;
 export const BENDS = ["straight", "eased", "sharp"] as const;
 export type Dest = string;
-export const DEST_NAMES: Record<string, string> = { none: "Nothing", cutoff: "Filter cutoff", fine: "Osc A pitch", bFine: "Osc B pitch", aLevelDb: "Osc A level", bLevelDb: "Osc B level", subLevelDb: "Sub level", noiseLevelDb: "Noise level", lfo1Rate: "LFO 1 rate", noteLevel: "Note level", fmAmount: "FM from B", aPitchWide: "Osc A pitch, wide" };
+export const DEST_NAMES: Record<string, string> = { none: "Nothing", cutoff: "Filter cutoff", fine: "Osc A pitch", bFine: "Osc B pitch", cFine: "Osc C pitch", aLevelDb: "Osc A level", bLevelDb: "Osc B level", cLevelDb: "Osc C level", subLevelDb: "Sub level", noiseLevelDb: "Noise level", lfo1Rate: "LFO 1 rate", noteLevel: "Note level", fmAmount: "FM from B", aPitchWide: "Osc A pitch, wide" };
 
 /** One extra connection made in the matrix: a source, what it moves, how far, and (for an LFO) which way. */
 export interface MatrixRow { source: "env2" | "lfo1" | "lfo2" | "lfo3" | "vel" | "key" | "wheel"; dest: Dest; amount: number; way: "both" | "up"; /** A second source that scales this row: at its lowest the row does nothing, at its highest the row has its full amount. */ aux?: "env2" | "lfo1" | "lfo2" | "lfo3" | "vel" | "key" | "wheel" }
@@ -154,6 +154,12 @@ export interface SynthState {
   bPhase: number;
   /** Level of oscillator B relative to A, in dB. */
   bLevelDb: number;
+  // ---- oscillator C: a third oscillator, heard only (it does not shake A the way B does)
+  cOn: boolean; cShape: Shape; cTable: Table; cPosition: number;
+  cWarp: Warp; cWarpAmount: number; cVoices: number; cDetune: number;
+  cPan: number; cOctave: number; cSemitone: number; cFine: number; cPhase: number; cLevelDb: number;
+  /** Where the sub and the noise sit between the speakers, -100 to 100. */
+  subPan: number; noisePan: number;
   // ---- sub and noise
   subOn: boolean;
   /** Octaves below the played note: -1 or -2. */
@@ -261,6 +267,8 @@ export const INITIAL: SynthState = {
   voices: 1, detune: 0, spread: 0,
   bWarp: "none", bWarpAmount: 0, bVoices: 1, bDetune: 0,
   bOn: false, bShape: "saw", bTable: "none", bPosition: 0, aPan: 0, bPan: 0, bOctave: 0, bSemitone: 0, bFine: 0, bPhase: 0, bLevelDb: 0,
+  cOn: false, cShape: "saw", cTable: "none", cPosition: 0, cWarp: "none", cWarpAmount: 0, cVoices: 1, cDetune: 0,
+  cPan: 0, cOctave: 0, cSemitone: 0, cFine: 0, cPhase: 0, cLevelDb: 0, subPan: 0, noisePan: 0,
   subOn: false, subOctave: -1, subLevelDb: -6, noiseOn: false, noiseType: "white", noiseLevelDb: -18,
   filterOn: false, filterType: "low", cutoff: 20000, resonance: 0, slope: "12", drive: 0, keyTrack: 0,
   filter2On: false, filter2Type: "high", cutoff2: 200, resonance2: 0, filterRoute: "series",
@@ -293,7 +301,7 @@ export const INITIAL: SynthState = {
   macro4: 0, macro4Name: "Macro 4", macro4Dest1: "none", macro4Amt1: 50, macro4Dest2: "none", macro4Amt2: 50, macro4Dest3: "none", macro4Amt3: 50,
 };
 
-export type Group = "Master" | "Oscillator A" | "Unison" | "Oscillator B" | "Sub" | "Noise" | "Filter" | "Filter 2" | "Envelope 1" | "Envelope 2" | "LFO 1" | "LFO 2" | "LFO 3" | "Velocity" | "Mod wheel" | "Key position" | "Voicing" | "Distortion" | "EQ" | "Compressor" | "Chorus" | "Flanger" | "Phaser" | "Delay" | "Reverb" | "Macro 1" | "Macro 2" | "Macro 3" | "Macro 4";
+export type Group = "Master" | "Oscillator A" | "Unison" | "Oscillator B" | "Oscillator C" | "Sub" | "Noise" | "Filter" | "Filter 2" | "Envelope 1" | "Envelope 2" | "LFO 1" | "LFO 2" | "LFO 3" | "Velocity" | "Mod wheel" | "Key position" | "Voicing" | "Distortion" | "EQ" | "Compressor" | "Chorus" | "Flanger" | "Phaser" | "Delay" | "Reverb" | "Macro 1" | "Macro 2" | "Macro 3" | "Macro 4";
 
 export interface ParamSpec {
   id: keyof SynthState;
@@ -351,7 +359,23 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
   bFine: { id: "bFine", label: "B fine", group: "Oscillator B", kind: "range", min: -100, max: 100, step: 1, unit: "cents" },
   bPhase: { id: "bPhase", label: "B phase", group: "Oscillator B", kind: "range", min: 0, max: 360, step: 5, unit: "°" },
   bLevelDb: { id: "bLevelDb", label: "B level", group: "Oscillator B", kind: "range", min: -36, max: 0, step: 1, unit: "dB" },
+  cOn: { id: "cOn", label: "Osc C", group: "Oscillator C", kind: "toggle" },
+  cShape: { id: "cShape", label: "C shape", group: "Oscillator C", kind: "choice", choices: SHAPES, names: SHAPE_NAMES },
+  cOctave: { id: "cOctave", label: "C octave", group: "Oscillator C", kind: "range", min: -3, max: 3, step: 1, unit: "oct" },
+  cSemitone: { id: "cSemitone", label: "C semitone", group: "Oscillator C", kind: "range", min: -12, max: 12, step: 1, unit: "st" },
+  cTable: { id: "cTable", label: "C wavetable", group: "Oscillator C", kind: "menu", choices: TABLES, names: TABLE_NAMES },
+  cPosition: { id: "cPosition", label: "C position", group: "Oscillator C", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
+  cWarp: { id: "cWarp", label: "C warp", group: "Oscillator C", kind: "menu", choices: WARPS, names: WARP_NAMES },
+  cWarpAmount: { id: "cWarpAmount", label: "C warp amount", group: "Oscillator C", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
+  cVoices: { id: "cVoices", label: "C voices", group: "Oscillator C", kind: "range", min: 1, max: 7, step: 1, unit: "" },
+  cDetune: { id: "cDetune", label: "C detune", group: "Oscillator C", kind: "range", min: 0, max: 100, step: 1, unit: "cents" },
+  cPan: { id: "cPan", label: "C pan", group: "Oscillator C", kind: "range", min: -100, max: 100, step: 1, unit: "" },
+  cFine: { id: "cFine", label: "C fine", group: "Oscillator C", kind: "range", min: -100, max: 100, step: 1, unit: "cents" },
+  cPhase: { id: "cPhase", label: "C phase", group: "Oscillator C", kind: "range", min: 0, max: 360, step: 5, unit: "°" },
+  cLevelDb: { id: "cLevelDb", label: "C level", group: "Oscillator C", kind: "range", min: -36, max: 0, step: 1, unit: "dB" },
   subOn: { id: "subOn", label: "Sub", group: "Sub", kind: "toggle" },
+  subPan: { id: "subPan", label: "Sub pan", group: "Sub", kind: "range", min: -100, max: 100, step: 1, unit: "" },
+  noisePan: { id: "noisePan", label: "Noise pan", group: "Noise", kind: "range", min: -100, max: 100, step: 1, unit: "" },
   subOctave: { id: "subOctave", label: "Sub octave", group: "Sub", kind: "range", min: -2, max: -1, step: 1, unit: "oct" },
   subLevelDb: { id: "subLevelDb", label: "Sub level", group: "Sub", kind: "range", min: -36, max: 0, step: 1, unit: "dB" },
   noiseOn: { id: "noiseOn", label: "Noise", group: "Noise", kind: "toggle" },
@@ -433,7 +457,7 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
  */
 const NOT_DESTS = ["volumeDb", "bpm", "freeHz", "randomPhase", "reverbSize", "glide", "wheel", "bendRange", "arpOctaves", "arpGate"];
 /** Whole-step settings shown as number boxes. A macro cannot move these. */
-export const BOX_IDS = ["octave", "semitone", "bOctave", "bSemitone", "voices", "bVoices", "subOctave", "bendRange", "arpOctaves"] as const;
+export const BOX_IDS = ["octave", "semitone", "bOctave", "bSemitone", "cOctave", "cSemitone", "voices", "bVoices", "cVoices", "subOctave", "bendRange", "arpOctaves"] as const;
 /** Every knob a macro can be sent to: all the continuous settings. "none" means the slot is empty. */
 export const MACRO_DESTS: string[] = ["none", ...Object.values(BASE_PARAMS).filter((p) => p.kind === "range" && !(BOX_IDS as readonly string[]).includes(p.id) && p.id !== "freeHz").map((p) => p.id as string)];
 /** Destinations moved at control rate: every continuous knob that is not already a fast destination. */
@@ -513,6 +537,7 @@ export function playedHz(state: SynthState, note: number): number {
 }
 /** The frequency oscillator B plays for a given key. */
 export const playedHzB = (state: SynthState, note: number) => noteToHz(note + state.bOctave * 12 + state.bSemitone) * 2 ** (state.bFine / 1200);
+export const playedHzC = (state: SynthState, note: number) => noteToHz(note + state.cOctave * 12 + state.cSemitone) * 2 ** (state.cFine / 1200);
 export const subHz = (state: SynthState, note: number) => noteToHz(note + state.subOctave * 12);
 
 /** How many times a second oscillators A and B swell against each other on this key. 0 when B is off. */
@@ -741,6 +766,7 @@ export function tableSamples(table: Table, shape: Shape = "saw", size = 2048): F
 /** Oscillator B's harmonics: its basic shape, or its own wavetable read at its own position. */
 export const harmonicsB = (s: Pick<SynthState, "bShape" | "bTable" | "bPosition">): Float32Array => harmonicsA({ shape: s.bShape, table: s.bTable, position: s.bPosition });
 /** Oscillator B's harmonics after its own warp: the same working as oscillator A's. */
+export const spectrumC = (s: Pick<SynthState, "cShape" | "cTable" | "cPosition" | "cWarp" | "cWarpAmount">): Spectrum => spectrumA({ shape: s.cShape, table: s.cTable, position: s.cPosition, warp: s.cWarp, warpAmount: s.cWarpAmount });
 export const spectrumB = (s: Pick<SynthState, "bShape" | "bTable" | "bPosition" | "bWarp" | "bWarpAmount">): Spectrum => spectrumA({ shape: s.bShape, table: s.bTable, position: s.bPosition, warp: s.bWarp, warpAmount: s.bWarpAmount });
 
 const blend = (state: Pick<SynthState, "shape" | "table" | "position">, part: "sin" | "cos"): Float32Array => {

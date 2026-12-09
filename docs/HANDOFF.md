@@ -704,3 +704,6 @@ The owner trimmed a brainstorm of universal sounds to 28 that each teach a trans
 
 ## 4 Dec 2026: priorities from the owner
 The owner named three goals: get the rest of the literature in, lessons built from real Serum presets broken down by the analyser, and finishing the lessons. Added to `docs/TODO.md` with a "sound and feeling" literature search and an owner listening pass. The probe presets in `docs/PROBES.md` are the blocker for preset lessons: no reading of a stored value is verified.
+
+## 9 Dec 2026: working down the "Do first" list
+The owner asked to knock out the To-Do page's "Do first" list in order (rank field on the page's rows). Done: #1, Osc C and pan on the sub and noise (see `CLAUDE.md`). Next: #2, more filter types (comb, flanger, phaser, formant, more slopes), then #3 the next lesson chapters, then #4 the "put it together" milestones W1 to W4. The owner is still gathering papers to upload.

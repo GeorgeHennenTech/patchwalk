@@ -2193,6 +2193,18 @@ FX rack order, module index-to-name labels, every display conversion. FX paramet
   about 130; the table, what was dropped and why, the upgrades needed and the order are at the end of
   `docs/CURRICULUM.md` ("Track U"). Nothing about these sounds is in the library, so lessons state facts about our
   own synth and mark the rest as unsourced.
+- **Osc C, and pan on the sub and noise (9 Dec 2026; first item of the owner's "Do first" list on the To-Do page).**
+  A third oscillator built like Osc B (`cOn`, `cShape`, `cTable`, `cPosition`, `cWarp`, `cWarpAmount`, `cVoices`,
+  `cDetune`, `cPan`, `cOctave`, `cSemitone`, `cFine`, `cPhase`, `cLevelDb`; `playedHzC`, `spectrumC`; group
+  "Oscillator C"; panel "Osc C" between Osc B and Noise, with its own picture and wavetable editor). **It is heard
+  only: unlike B it does not drive FM or ring on A.** `cFine` and `cLevelDb` are fast destinations (smooth at any
+  speed); the rest are moved at control rate like other knobs. `subPan` and `noisePan` (-100 to 100) put a panner
+  after the sub and the noise. The Rebuild code (`src/rebuild/rebuild.ts`) now maps a preset's Oscillator2 onto
+  Osc C (and its matrix routes), and sub and noise pan, instead of reporting them missing. The two demo songs were
+  rewritten only to add the new switched-off fields. Measured in a browser (`e2e/oscc.e2e.ts`): C an octave up
+  read 438.7 Hz for 440 (the analyser's bin), a fifth up 328.4 for 329.6; C, the sub and the noise each hard to one
+  side left the other side silent (-180 dB). Nobody has heard it. Not built: C as an FM or ring source, C in
+  lessons.
 - **Long pages are searched in parts (16 Nov 2026).** `splitText` in `src/library/search.ts` cuts a page over
   2,400 characters into overlapping parts of about 1,500 (ids `book#page~1`, `~2`, with `of` naming the
   page); `pageOf` and `cite` count parts of one page as one source, and `search` takes at most two parts of

@@ -15,7 +15,7 @@ import { INITIAL, LFO_STEPS, MOD_DESTS, type MatrixRow, type SynthState } from "
 export type How = "exact" | "approx" | "missing";
 export interface Line { area: string; how: How; say: string }
 /** A wavetable the rebuilt sound needs. `frames` are there when the wave data is inside the preset. */
-export interface TableNeed { osc: "A" | "B"; name: string; path?: string; frames?: Float32Array[] }
+export interface TableNeed { osc: "A" | "B" | "C"; name: string; path?: string; frames?: Float32Array[] }
 export interface Rebuilt { state: SynthState; lines: Line[]; tables: TableNeed[]; counts: Record<How, number> }
 
 const FRAME = 2048;
@@ -90,8 +90,8 @@ export function rebuild(modules: ModuleNode[]): Rebuilt {
   if (num(g.kParamMasterVolume) !== undefined) say("Global", "missing", "The preset's master volume was not copied: ours stays where it was, so compare loudness by ear or by the meter, not by the knob.");
 
   // ---- oscillators A and B
-  const pitch = (p: Record<string, ParamValue>, pre: "" | "b", area: string) => {
-    const k = (id: string) => (pre ? `b${id[0]!.toUpperCase()}${id.slice(1)}` : id);
+  const pitch = (p: Record<string, ParamValue>, pre: "" | "b" | "c", area: string) => {
+    const k = (id: string) => (pre ? `${pre}${id[0]!.toUpperCase()}${id.slice(1)}` : id);
     let oct = Math.round(num(p.kParamOctave) ?? 0), semi = Math.round(num(p.kParamPitch) ?? 0) + shift;
     oct += Math.trunc(semi / 12); semi %= 12;
     if (Math.abs(oct) > 3) { say(area, "approx", `Octave ${oct} is outside ours (3 either way): set to ${clamp(oct, -3, 3)}.`); oct = clamp(oct, -3, 3); }
@@ -99,8 +99,9 @@ export function rebuild(modules: ModuleNode[]): Rebuilt {
     if (num(p.kParamOctave) !== undefined || num(p.kParamPitch) !== undefined) say(area, "exact", `Pitch: octave ${oct}, semitone ${semi}.`);
     if (num(p.kParamFine) !== undefined) { s[k("fine")] = round(clamp(num(p.kParamFine)!, -100, 100)); say(area, "approx", `Fine tune ${s[k("fine")] as number} cents (the stored number read as cents).`); }
   };
-  const table = (wt: ModuleNode | undefined, osc: "A" | "B", area: string) => {
-    const tableKey = osc === "A" ? "table" : "bTable", posKey = osc === "A" ? "position" : "bPosition", shapeKey = osc === "A" ? "shape" : "bShape";
+  const table = (wt: ModuleNode | undefined, osc: "A" | "B" | "C", area: string) => {
+    const pre = osc === "A" ? "" : osc.toLowerCase(), K = (id: string) => (pre ? `${pre}${id[0]!.toUpperCase()}${id.slice(1)}` : id);
+    const tableKey = K("table"), posKey = K("position"), shapeKey = K("shape");
     const path = typeof wt?.extras.relativePathToWT === "string" ? fileName(wt.extras.relativePathToWT) : undefined;
     const shown = typeof wt?.extras.tableDisplayName === "string" ? wt.extras.tableDisplayName : path?.split("/").pop()?.replace(/\.wav$/i, "");
     const frames = embeddedFrames(wt?.extras.embeddedWTData);
@@ -118,9 +119,9 @@ export function rebuild(modules: ModuleNode[]): Rebuilt {
     }
     if (pos !== undefined) say(area, "approx", `Table position ${s[posKey] as number}% (the stored ${round(pos, 1)} read as a percentage of the way through the table).`);
   };
-  const warp = (wt: ModuleNode | undefined, osc: "A" | "B", area: string) => {
+  const warp = (wt: ModuleNode | undefined, osc: "A" | "B" | "C", area: string) => {
     const p = wt?.params ?? {}, token = typeof p.kParamWarpMenu === "string" ? p.kParamWarpMenu : undefined;
-    const kind = osc === "A" ? "warp" : "bWarp", amt = osc === "A" ? "warpAmount" : "bWarpAmount";
+    const kind = osc === "A" ? "warp" : `${osc.toLowerCase()}Warp`, amt = osc === "A" ? "warpAmount" : `${osc.toLowerCase()}WarpAmount`;
     if (token) {
       const ours = /PD_OSC|FM|AM|RM/i.test(token) ? undefined : WARPS.find(([re]) => re.test(token))?.[1];
       if (ours) { s[kind] = ours; if (num(p.kParamWarp) !== undefined) s[amt] = round(percent(num(p.kParamWarp)!)); say(area, "approx", `Warp “${token}” set to our ${ours === "pd" ? "Squeeze" : ours[0]!.toUpperCase() + ours.slice(1)}${num(p.kParamWarp) !== undefined ? ` at ${s[amt] as number}%` : ""}. Matched by name only: ours is not Serum's formula.`); }
@@ -155,7 +156,16 @@ export function rebuild(modules: ModuleNode[]): Rebuilt {
     if (shift) pitch({}, "b", "Osc B");
     if (oscB && Object.keys(oscB.params).length > 0) say("Osc B", "approx", "Osc B has settings in the preset but no stored on-switch, which this app reads as off. That rule is inferred, not confirmed: if the preset plays two oscillators in Serum, switch our Osc B on.");
   }
-  if (oscC && isEnabled(oscC)) say("Osc C", "missing", "Osc C is on in the preset. Our synth has two oscillators, so its part of the sound is not here.");
+  if (oscC && isEnabled(oscC)) {
+    const p = oscC.params; s.cOn = true; say("Osc C", "exact", "Osc C is on.");
+    pitch(p, "c", "Osc C");
+    if (num(p.kParamVolume) !== undefined) { s.cLevelDb = levelDb(num(p.kParamVolume)!); say("Osc C", "approx", `Level ${s.cLevelDb as number} dB (stored ${round(num(p.kParamVolume)!, 3)} read as plain gain).`); }
+    if (num(p.kParamUnison) !== undefined) { const v = Math.round(num(p.kParamUnison)!); s.cVoices = clamp(v, 1, 7); say("Osc C", v <= 7 ? "exact" : "approx", `Unison: ${v} voices${v > 7 ? "; ours stops at 7" : ""}.`); }
+    if (num(p.kParamDetune) !== undefined) { s.cDetune = round(percent(num(p.kParamDetune)!)); say("Osc C", "approx", `Unison detune ${s.cDetune as number}.`); }
+    if (num(p.kParamPan) !== undefined) { s.cPan = round(clamp(num(p.kParamPan)! <= 1 ? num(p.kParamPan)! * 200 - 100 : num(p.kParamPan)!, -100, 100)); say("Osc C", "approx", `Pan ${s.cPan as number}.`); }
+    const wt = get("Oscillator2.WTOsc2");
+    table(wt, "C", "Osc C"); warp(wt, "C", "Osc C");
+  } else if (shift) pitch({}, "c", "Osc C");
   for (const [i, name] of [[0, "A"], [1, "B"], [2, "C"]] as const) {
     for (const kind of ["SampleOsc", "MultiSampleOsc", "GranularOsc", "SpectralOsc"]) {
       const m = get(`Oscillator${i}.${kind}${i}`), osc = get(`Oscillator${i}`);
@@ -169,13 +179,15 @@ export function rebuild(modules: ModuleNode[]): Rebuilt {
     const sample = typeof n?.extras.relativePathToNoiseSample === "string" ? n.extras.relativePathToNoiseSample : undefined;
     if (num(noise.params.kParamVolume) !== undefined) s.noiseLevelDb = levelDb(num(noise.params.kParamVolume)!);
     say("Noise", sample ? "missing" : "approx", sample ? `Noise is on, playing the Serum sample “${sample}”. Ours is plain white noise at ${s.noiseLevelDb as number} dB in its place.` : `Noise is on: white, at ${s.noiseLevelDb as number} dB${num(noise.params.kParamVolume) === 0 ? " (stored level 0: silent until something raises it)" : ""}.`);
+    if (num(noise.params.kParamPan) !== undefined) { s.noisePan = round(clamp(num(noise.params.kParamPan)! <= 1 ? num(noise.params.kParamPan)! * 200 - 100 : num(noise.params.kParamPan)!, -100, 100)); say("Noise", "approx", `Pan ${s.noisePan as number}.`); }
     if (num(n?.params.kParamColor) !== undefined) say("Noise", "missing", "Noise colour: ours has white or pink, no colour knob.");
   }
   if (sub && isEnabled(sub)) {
     s.subOn = true;
     const oct = Math.round(num(sub.params.kParamOctave) ?? -1); s.subOctave = clamp(oct, -2, -1);
     if (num(sub.params.kParamVolume) !== undefined) s.subLevelDb = levelDb(num(sub.params.kParamVolume)!);
-    say("Sub", oct === s.subOctave ? "approx" : "approx", `Sub is on, ${Math.abs(s.subOctave as number)} octave${s.subOctave === -2 ? "s" : ""} down at ${s.subLevelDb as number} dB. Ours is always a sine; the preset's sub shape is not read.`);
+    if (num(sub.params.kParamPan) !== undefined) { s.subPan = round(clamp(num(sub.params.kParamPan)! <= 1 ? num(sub.params.kParamPan)! * 200 - 100 : num(sub.params.kParamPan)!, -100, 100)); say("Sub", "approx", `Pan ${s.subPan as number}.`); }
+    say("Sub", "approx", `Sub is on, ${Math.abs(s.subOctave as number)} octave${s.subOctave === -2 ? "s" : ""} down at ${s.subLevelDb as number} dB. Ours is always a sine; the preset's sub shape is not read.`);
   }
 
   // ---- filters
@@ -262,9 +274,10 @@ export function rebuild(modules: ModuleNode[]): Rebuilt {
       if (index === 1) { const m: Record<string, { id: string; scale?: number }> = { kParamVolume: { id: "bLevelDb" }, kParamOctave: { id: "bFine", scale: 8 }, kParamPitch: { id: "bFine", scale: 2 }, kParamFine: { id: "bFine", scale: 1 / 6 }, kParamDetune: { id: "bDetune" }, kParamPan: { id: "bPan" } }; return m[param] ?? {}; }
       if (index === 3 && param === "kParamVolume") return { id: "noiseLevelDb" };
       if (index === 4 && param === "kParamVolume") return { id: "subLevelDb" };
-      return index === 2 ? { why: "Osc C" } : {};
+      if (index === 2) { const m: Record<string, { id: string; scale?: number }> = { kParamVolume: { id: "cLevelDb" }, kParamOctave: { id: "cFine", scale: 8 }, kParamPitch: { id: "cFine", scale: 2 }, kParamFine: { id: "cFine", scale: 1 / 6 }, kParamDetune: { id: "cDetune" }, kParamPan: { id: "cPan" } }; return m[param] ?? {}; }
+      return {};
     }
-    if (type === "WTOsc") { const id = ({ kParamTablePos: ["position", "bPosition"], kParamWarp: ["warpAmount", "bWarpAmount"] } as Record<string, string[]>)[param]?.[index]; return id ? { id } : index === 2 ? { why: "Osc C" } : {}; }
+    if (type === "WTOsc") { const id = ({ kParamTablePos: ["position", "bPosition", "cPosition"], kParamWarp: ["warpAmount", "bWarpAmount", "cWarpAmount"] } as Record<string, string[]>)[param]?.[index]; return id ? { id } : {}; }
     if (type === "LFO" && param === "kParamRate" && index < 3) return { id: `lfo${index + 1}Rate` };
     if (type.startsWith("FX")) {
       const m = fxAt.get(index), ours = m && m.type === type ? FX_OURS[type] : undefined; if (!ours) return {};

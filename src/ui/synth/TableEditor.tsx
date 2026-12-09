@@ -36,8 +36,8 @@ function Thumb({ wave }: { wave: Wave }) {
   return <canvas ref={ref} width={64} height={34} />;
 }
 
-export function TableEditor({ synth, osc, onClose }: { synth: Synth; osc: "a" | "b"; onClose: () => void }) {
-  const key = osc === "a" ? "table" : "bTable", posKey = osc === "a" ? "position" : "bPosition", shapeKey = osc === "a" ? "shape" : "bShape";
+export function TableEditor({ synth, osc, onClose }: { synth: Synth; osc: "a" | "b" | "c"; onClose: () => void }) {
+  const key = osc === "a" ? "table" : osc === "b" ? "bTable" : "cTable", posKey = osc === "a" ? "position" : osc === "b" ? "bPosition" : "cPosition", shapeKey = osc === "a" ? "shape" : osc === "b" ? "bShape" : "cShape";
   const first = useMemo<{ id: UserTableId | null; doc: Doc }>(() => {
     const t = synth.state[key], held = isUserTable(t) ? heldTable(t) : undefined;
     if (isUserTable(t) && held) return { id: t, doc: { name: held.name, morph: held.morph, frames: held.frames } };

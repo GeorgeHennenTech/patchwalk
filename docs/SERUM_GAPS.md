@@ -845,3 +845,6 @@ Ranked by how much each gap would add to *learning sound design on this synth* c
   the manual.
 - **Pages 3-12** (contents) are not in the library file by design. Drawn menus and screenshots were not
   read for this list; anything that appears only in a picture may be missing here.
+
+
+**Closed 9 Dec 2026:** a third oscillator (Osc C, wavetable with warp and unison, heard only) and pan on the sub and noise.

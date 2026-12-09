@@ -72,7 +72,7 @@ export const isLevel = (dest: ModDest) => dest.endsWith("LevelDb");
 export function modDepth(dest: ModDest, amount: number): number {
   const a = amount / 100;
   if (dest === "cutoff") return a * CUTOFF_OCTAVES * 1200;
-  if (dest === "fine" || dest === "bFine") return a * PITCH_SEMITONES * 100;
+  if (dest === "fine" || dest === "bFine" || dest === "cFine") return a * PITCH_SEMITONES * 100;
   if (dest === "aPitchWide") return a * WIDE_SEMITONES * 100;
   if (dest === "lfo1Rate") return a * RATE_OCTAVES * 1200;
   // half the FM knob's travel, like every ring: the engine turns it into a swing of oscillator A's frequency

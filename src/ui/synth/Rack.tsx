@@ -7,7 +7,7 @@ import { dragColor, dragName, endDrag, startDrag, type Draggable } from "../../s
 import { MACRO_COLORS } from "../../synth/macros";
 import { FX_NAMES, FX_ORDER, fxOrderOf, moveFx, type FxId } from "../../synth/fx";
 import { adsr, ENV1_COLOR, envLevel, lfoHz, lfoStartPhase, lfoValue, routes, SOURCES, type Adsr, type ModSource } from "../../synth/mod";
-import { isDrawn, isUserTable, tablesRevision, TABLE_NOTES, type BuiltInTable, type Table, spectrumA, LFO_STEPS, MACRO_SLOTS, MACROS, PARAMS, type Group, type SynthState, spectrumB } from "../../synth/params";
+import { isDrawn, isUserTable, tablesRevision, TABLE_NOTES, type BuiltInTable, type Table, spectrumA, LFO_STEPS, MACRO_SLOTS, MACROS, PARAMS, type Group, type SynthState, spectrumB, spectrumC } from "../../synth/params";
 import { createPortal } from "react-dom";
 import { TableEditor } from "./TableEditor";
 import type { Synth } from "../../synth/useSynth";
@@ -19,6 +19,7 @@ export const MODULES: Module[] = [
   { id: "sub", name: "Sub", groups: ["Sub"], toggle: "subOn" },
   { id: "a", name: "Osc A", groups: ["Oscillator A", "Unison"], toggle: "aOn" },
   { id: "b", name: "Osc B", groups: ["Oscillator B"], toggle: "bOn" },
+  { id: "c", name: "Osc C", groups: ["Oscillator C"], toggle: "cOn" },
   { id: "noise", name: "Noise", groups: ["Noise"], toggle: "noiseOn" },
   { id: "filter", name: "Filter", groups: ["Filter"], toggle: "filterOn" },
   { id: "filter2", name: "Filter 2", groups: ["Filter 2"], toggle: "filter2On" },
@@ -70,19 +71,20 @@ function Display({ module, synth, note }: { module: Module; synth: Synth; note: 
   const d = useMemo(() => {
     if (module.id === "a") { const sp = spectrumA(s); return wavePath(sp.sin, s.phase / 360, sp.cos); }
     if (module.id === "b") { const sp = spectrumB(s); return wavePath(sp.sin, s.bPhase / 360, sp.cos); }
+    if (module.id === "c") { const sp = spectrumC(s); return wavePath(sp.sin, s.cPhase / 360, sp.cos); }
     if (module.id === "sub") return wavePath(SINE, 0);
     if (module.id === "env1") return envPath(adsr(s, 1));
     if (module.id === "env2") return envPath(adsr(s, 2));
     if (module.source === "vel" || module.source === "key" || module.source === "wheel" || module.id.startsWith("fx-") || module.id === "voice") return "";
     if (module.source) return lfoPath(s[`${module.source as "lfo1"}Shape`], s[`${module.source as "lfo1"}Way`] === "up", s[`${module.source as "lfo1"}Steps`]);
     return NOISE_PATH;
-  }, [tablesRevision(), module, s.shape, s.table, s.position, s.phase, s.warp, s.warpAmount, s.bShape, s.bTable, s.bPosition, s.bPhase, s.envA, s.envD, s.envS, s.envR, s.env2A, s.env2D, s.env2S, s.env2R, s.lfo1Shape, s.lfo2Shape, s.lfo3Shape, s.lfo1Way, s.lfo2Way, s.lfo3Way, s.lfo1Steps, s.lfo2Steps, s.lfo3Steps]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [tablesRevision(), module, s.shape, s.table, s.position, s.phase, s.warp, s.warpAmount, s.bShape, s.bTable, s.bPosition, s.bPhase, s.bWarp, s.bWarpAmount, s.cShape, s.cTable, s.cPosition, s.cPhase, s.cWarp, s.cWarpAmount, s.envA, s.envD, s.envS, s.envR, s.env2A, s.env2D, s.env2S, s.env2R, s.lfo1Shape, s.lfo2Shape, s.lfo3Shape, s.lfo1Way, s.lfo2Way, s.lfo3Way, s.lfo1Steps, s.lfo2Steps, s.lfo3Steps]); // eslint-disable-line react-hooks/exhaustive-deps
   // While a note sounds, an oscillator's picture follows whatever is moving its wave (position, warp,
   // phase, shape), drawn straight onto the page each frame; it returns to the settings when the note stops.
   const wave = useRef<SVGPathElement>(null);
   const latest = useRef({ synth, d });
   latest.current = { synth, d };
-  const moving = module.id === "a" || module.id === "b";
+  const moving = module.id === "a" || module.id === "b" || module.id === "c";
   useEffect(() => {
     if (!moving) return;
     let frame = 0, shown = "", lastRest = "";
@@ -91,12 +93,13 @@ function Display({ module, synth, note }: { module: Module; synth: Synth; note: 
       if (rest !== lastRest) { lastRest = rest; shown = "?"; } // the settings changed: draw afresh
       if (el) {
         const l = sy.engine.current?.liveNote ? sy.live() : null;
-        const key = !l ? "" : module.id === "a" ? `${l.shape}|${l.table}|${l.position.toFixed(1)}|${l.phase.toFixed(0)}|${l.warp}|${l.warpAmount.toFixed(1)}` : `${l.bShape}|${l.bTable}|${l.bPosition.toFixed(1)}|${l.bPhase.toFixed(0)}`;
+        const key = !l ? "" : module.id === "a" ? `${l.shape}|${l.table}|${l.position.toFixed(1)}|${l.phase.toFixed(0)}|${l.warp}|${l.warpAmount.toFixed(1)}` : module.id === "b" ? `${l.bShape}|${l.bTable}|${l.bPosition.toFixed(1)}|${l.bPhase.toFixed(0)}|${l.bWarp}|${l.bWarpAmount.toFixed(1)}` : `${l.cShape}|${l.cTable}|${l.cPosition.toFixed(1)}|${l.cPhase.toFixed(0)}|${l.cWarp}|${l.cWarpAmount.toFixed(1)}`;
         if (key !== shown) {
           shown = key;
           if (!l) el.setAttribute("d", rest);
           else if (module.id === "a") { const sp = spectrumA(l); el.setAttribute("d", wavePath(sp.sin, l.phase / 360, sp.cos)); }
-          else { const sp = spectrumB(l); el.setAttribute("d", wavePath(sp.sin, l.bPhase / 360, sp.cos)); }
+          else if (module.id === "b") { const sp = spectrumB(l); el.setAttribute("d", wavePath(sp.sin, l.bPhase / 360, sp.cos)); }
+          else { const sp = spectrumC(l); el.setAttribute("d", wavePath(sp.sin, l.cPhase / 360, sp.cos)); }
         }
       }
       frame = requestAnimationFrame(loop);
@@ -153,7 +156,9 @@ export function Rack({ synth, show, all, lesson, note }: { synth: Synth; show: P
   const on = (p: Panel) => all || show.includes(p);
   const s = synth.state;
   const [page, setPage] = useState<"synth" | "fx" | "matrix">("synth");
-  const [editing, setEditing] = useState<"a" | "b" | null>(null);
+  const [editing, setEditing] = useState<"a" | "b" | "c" | null>(null);
+  const tableKey = (id: string) => (id === "a" ? "table" : id === "b" ? "bTable" : "cTable") as "table" | "bTable" | "cTable";
+  const isOsc = (id: string) => id === "a" || id === "b" || id === "c";
   const noteOf = (t: Table): string | undefined => (isUserTable(t) ? "A table you made in the wavetable editor." : TABLE_NOTES[t as BuiltInTable]);
   const [tabs, setTabs] = useState<Record<string, string>>({ env: "env1", lfo: "lfo1", note: "vel" });
   /** A source that is not sent anywhere yet. */
@@ -168,10 +173,10 @@ export function Rack({ synth, show, all, lesson, note }: { synth: Synth; show: P
       <div className="mod-body">
         {/* an LFO's shape is shown whenever its controls are, so a lesson can point at it */}
         {(all || m.source?.startsWith("lfo")) && <Display module={m} synth={synth} note={note} />}
-        {(m.id === "a" || m.id === "b") && noteOf(s[m.id === "a" ? "table" : "bTable"]) && (all || show.includes(m.id === "a" ? "table" : "bTable")) && (
-          <p className="table-note">{noteOf(s[m.id === "a" ? "table" : "bTable"])}</p>
+        {isOsc(m.id) && noteOf(s[tableKey(m.id)]) && (all || show.includes(tableKey(m.id))) && (
+          <p className="table-note">{noteOf(s[tableKey(m.id)])}</p>
         )}
-        {(m.id === "a" || m.id === "b") && all && <button className="link edit-table" onClick={() => setEditing(m.id as "a" | "b")}>Wavetable editor</button>}
+        {isOsc(m.id) && all && <button className="link edit-table" onClick={() => setEditing(m.id as "a" | "b" | "c")}>Wavetable editor</button>}
         {m.source?.startsWith("lfo") && !isDrawn(s[`${m.source as "lfo1"}Shape`]) && (all || show.includes(`${m.source}Shape` as Panel)) && (
           <button className="link draw-own" title="Turns the current shape into sixteen bars you can drag to any height" onClick={() => {
             const id = m.source as "lfo1", shape = s[`${id}Shape`];

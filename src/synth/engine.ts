@@ -5,7 +5,7 @@ import { applyMacros } from "./macros";
 import { adsr, fallConstant, isLevel, keyValue, lfoCoefficients, lfoHz, lfoStartPhase, modDepth, noteLevelBase, routeLayout, routes, slowModulate, velocityValue, type Adsr, type Route } from "./mod";
 import { FxChain } from "./fx";
 import { DRIVE_RANGE, driveCurve, filter2Stage, filterStages, resonanceTrim, sideBySide, type Stage } from "./filter";
-import { dbToGain, isDrawn, fmIndex, FM_MAX_INDEX, harmonic, spectrumA, HARMONICS, playedHz, playedHzB, subHz, unisonOffsets, unisonPans, type Shape, type SynthState, spectrumB } from "./params";
+import { dbToGain, isDrawn, fmIndex, FM_MAX_INDEX, harmonic, spectrumA, HARMONICS, playedHz, playedHzB, playedHzC, spectrumC, subHz, unisonOffsets, unisonPans, type Shape, type SynthState, spectrumB } from "./params";
 
 const RAMP = 0.012; // seconds; short ramps avoid clicks when a value jumps
 const OSC_GAIN = 0.4;
@@ -30,8 +30,10 @@ interface Voice {
    * swing of A's frequency; `wet` is A multiplied by it (ring modulation) and `dry` is A left alone.
    */
   modB: { osc: OscillatorNode; fm: GainNode; dry: GainNode; wet: GainNode };
-  sub?: { osc: OscillatorNode; gain: GainNode };
-  noise?: { src: AudioBufferSourceNode; gain: GainNode };
+  /** Oscillator C's voices, built like B's but heard only. */
+  c?: { osc: OscillatorNode; gain: GainNode; pan: StereoPannerNode }[];
+  sub?: { osc: OscillatorNode; gain: GainNode; pan: StereoPannerNode };
+  noise?: { src: AudioBufferSourceNode; gain: GainNode; pan: StereoPannerNode };
   /** Every source feeds `mix`, then drive, then the two filter stages, then the resonance level trim. */
   /** One entry per connected envelope or LFO: its signal, and a depth control feeding the destination. */
   mods: { route: Route; src: OscillatorNode | ConstantSourceNode; depth: GainNode; bias: ConstantSourceNode; fade: GainNode; phase: number; /** where it leaves from: `fade`, or the gate of a scaling source */ out: GainNode; aux?: { src: OscillatorNode | ConstantSourceNode; phase: number; gate: GainNode } }[];
@@ -42,7 +44,7 @@ interface Voice {
 }
 
 /** Settings whose change means rebuilding the sounding notes (the set of sound sources changes). */
-const STRUCTURAL: (keyof SynthState)[] = ["voiceMode", "voices", "bVoices", "bOn", "subOn", "noiseOn", "noiseType", "randomPhase", "env2Dest", "lfo1Dest", "lfo2Dest", "lfo3Dest", "velDest", "keyDest", "wheelDest", "lfo1Trig", "lfo2Trig", "lfo3Trig"];
+const STRUCTURAL: (keyof SynthState)[] = ["voiceMode", "voices", "bVoices", "bOn", "cVoices", "cOn", "subOn", "noiseOn", "noiseType", "randomPhase", "env2Dest", "lfo1Dest", "lfo2Dest", "lfo3Dest", "velDest", "keyDest", "wheelDest", "lfo1Trig", "lfo2Trig", "lfo3Trig"];
 /** Stop changing a value from `t` on, keeping whatever it has reached (older browsers: drop what was planned). */
 /** Cancel a slide: the pitch goes straight to the note. */
 const holdAtZero = (p: AudioParam, t: number) => { p.cancelScheduledValues(t); p.setValueAtTime(0, t); };
@@ -216,13 +218,15 @@ export class Engine {
 
   /** Each of oscillator B's voices' level: several voices share the level of one. */
   private bGain(s: SynthState): number { return (OSC_GAIN / Math.sqrt(s.bVoices)) * dbToGain(s.bLevelDb); }
+  /** Each of oscillator C's voices' level, as for B. */
+  private cGain(s: SynthState): number { return (OSC_GAIN / Math.sqrt(s.cVoices)) * dbToGain(s.cLevelDb); }
   /** Each of oscillator A's voices' level: nothing when A is switched off. */
   private levelA(s: SynthState): number {
     return s.aOn ? (OSC_GAIN / Math.sqrt(s.voices)) * dbToGain(s.aLevelDb) : 0;
   }
   /** The level that a route's destination is set to, for scaling level modulation. */
   private baseLevel(s: SynthState, dest: Route["dest"]): number {
-    return dest === "aLevelDb" ? this.levelA(s) : dest === "bLevelDb" ? OSC_GAIN * dbToGain(s.bLevelDb)
+    return dest === "aLevelDb" ? this.levelA(s) : dest === "bLevelDb" ? OSC_GAIN * dbToGain(s.bLevelDb) : dest === "cLevelDb" ? OSC_GAIN * dbToGain(s.cLevelDb)
       : dest === "subLevelDb" ? OSC_GAIN * dbToGain(s.subLevelDb) : dest === "noiseLevelDb" ? dbToGain(s.noiseLevelDb) : 1;
   }
   private depthOf(s: SynthState, r: Route, note: number): number {
@@ -237,6 +241,8 @@ export class Engine {
       case "fmAmount": return [v.modB.fm.gain];
       case "aLevelDb": return v.a.map((x) => x.gain.gain);
       case "bLevelDb": return (v.b ?? []).map((x) => x.gain.gain);
+      case "cFine": return (v.c ?? []).map((x) => x.osc.detune);
+      case "cLevelDb": return (v.c ?? []).map((x) => x.gain.gain);
       case "subLevelDb": return v.sub ? [v.sub.gain.gain] : [];
       case "noiseLevelDb": return v.noise ? [v.noise.gain.gain] : [];
       // an LFO's speed, moved in octaves through its detune setting
@@ -346,6 +352,7 @@ export class Engine {
     for (const m of v.mods) if (m.route.aux?.kind === "env" && m.aux?.src instanceof ConstantSourceNode) this.scheduleRelease(m.aux.src.offset, adsr(s, 2), t);
     for (const x of v.a) x.osc.stop(stopAt);
     v.b?.forEach((x) => x.osc.stop(stopAt));
+    v.c?.forEach((x) => x.osc.stop(stopAt));
     v.modB.osc.stop(stopAt);
     v.glide.stop(stopAt);
     v.sub?.osc.stop(stopAt);
@@ -432,16 +439,34 @@ export class Engine {
         return { osc, gain, pan };
       });
     }
+    if (s.cOn) {
+      const off = unisonOffsets(s.cVoices, s.cDetune), cPans = unisonPans(s.cVoices, B_SPREAD), hz = playedHzC(s, note), hC = spectrumC(s);
+      voice.c = off.map((cents, i) => {
+        const osc = this.ctx.createOscillator();
+        osc.setPeriodicWave(this.wave(hC.sin, s.cPhase / 360 + bStart(i, s.cVoices), hC.cos));
+        osc.frequency.value = hz * 2 ** (cents / 1200);
+        const gain = this.ctx.createGain();
+        gain.gain.value = this.cGain(s);
+        const pan = this.ctx.createStereoPanner();
+        pan.pan.value = panOf(cPans[i]!, s.cPan);
+        osc.connect(gain).connect(pan).connect(into);
+        glide.connect(osc.detune); this.bendSource().connect(osc.detune);
+        together.push(osc);
+        return { osc, gain, pan };
+      });
+    }
     if (s.subOn) {
       const osc = this.ctx.createOscillator();
       osc.type = "sine";
       osc.frequency.value = subHz(s, note);
       const gain = this.ctx.createGain();
       gain.gain.value = OSC_GAIN * dbToGain(s.subLevelDb);
-      osc.connect(gain).connect(into);
+      const pan = this.ctx.createStereoPanner();
+      pan.pan.value = s.subPan / 100;
+      osc.connect(gain).connect(pan).connect(into);
       glide.connect(osc.detune); this.bendSource().connect(osc.detune);
       together.push(osc);
-      voice.sub = { osc, gain };
+      voice.sub = { osc, gain, pan };
     }
     if (s.noiseOn) {
       const src = this.ctx.createBufferSource();
@@ -449,9 +474,11 @@ export class Engine {
       src.loop = true;
       const gain = this.ctx.createGain();
       gain.gain.value = dbToGain(s.noiseLevelDb);
-      src.connect(gain).connect(into);
+      const pan = this.ctx.createStereoPanner();
+      pan.pan.value = s.noisePan / 100;
+      src.connect(gain).connect(pan).connect(into);
       src.start(t, Math.random());
-      voice.noise = { src, gain };
+      voice.noise = { src, gain, pan };
     }
     this.buildMods(voice, s, t);
     // Start them all at one instant a few milliseconds ahead. A start time that is still to come is exact to the
@@ -519,8 +546,8 @@ export class Engine {
 
   /** A learner's wavetable was edited: give every sounding note its waves afresh, though no setting changed. */
   refreshWaves(): void {
-    const now = this.state, before = { ...now, table: "none", bTable: "none" } as SynthState;
-    if (now.table === "none" && now.bTable === "none") return;
+    const now = this.state, before = { ...now, table: "none", bTable: "none", cTable: "none" } as SynthState;
+    if (now.table === "none" && now.bTable === "none" && now.cTable === "none") return;
     for (const v of this.voices) this.applyVoice(v, now, before);
   }
 
@@ -581,11 +608,23 @@ export class Engine {
         x.pan.pan.setTargetAtTime(panOf(bPans[i] ?? 0, next.bPan), t, RAMP);
       });
     }
+    if (v.c) {
+      const waveC = next.cShape !== prev.cShape || next.cPhase !== prev.cPhase || next.cTable !== prev.cTable || next.cPosition !== prev.cPosition || next.cWarp !== prev.cWarp || next.cWarpAmount !== prev.cWarpAmount;
+      const hC = waveC ? spectrumC(next) : undefined;
+      const off = unisonOffsets(next.cVoices, next.cDetune), cPans = unisonPans(next.cVoices, B_SPREAD), hz = playedHzC(next, v.note);
+      v.c.forEach((x, i) => {
+        if (hC) x.osc.setPeriodicWave(this.wave(hC.sin, next.cPhase / 360 + bStart(i, next.cVoices), hC.cos));
+        x.osc.frequency.setTargetAtTime(hz * 2 ** ((off[i] ?? 0) / 1200), t, RAMP);
+        x.gain.gain.setTargetAtTime(this.cGain(next), t, RAMP);
+        x.pan.pan.setTargetAtTime(panOf(cPans[i] ?? 0, next.cPan), t, RAMP);
+      });
+    }
     if (v.sub) {
       v.sub.osc.frequency.setTargetAtTime(subHz(next, v.note), t, RAMP);
       v.sub.gain.gain.setTargetAtTime(OSC_GAIN * dbToGain(next.subLevelDb), t, RAMP);
+      v.sub.pan.pan.setTargetAtTime(next.subPan / 100, t, RAMP);
     }
-    if (v.noise) v.noise.gain.gain.setTargetAtTime(dbToGain(next.noiseLevelDb), t, RAMP);
+    if (v.noise) { v.noise.gain.gain.setTargetAtTime(dbToGain(next.noiseLevelDb), t, RAMP); v.noise.pan.pan.setTargetAtTime(next.noisePan / 100, t, RAMP); }
   }
 
   private startPhase(): number {
@@ -624,6 +663,7 @@ export class Engine {
     v.modB.osc.frequency.setValueAtTime(playedHzB(s, note), t);
     v.modB.fm.gain.setValueAtTime(fmIndex(s.fmAmount) * playedHzB(s, note), t);
     { const off = unisonOffsets(s.bVoices, s.bDetune); v.b?.forEach((x, i) => x.osc.frequency.setValueAtTime(playedHzB(s, note) * 2 ** ((off[i] ?? 0) / 1200), t)); }
+    { const off = unisonOffsets(s.cVoices, s.cDetune); v.c?.forEach((x, i) => x.osc.frequency.setValueAtTime(playedHzC(s, note) * 2 ** ((off[i] ?? 0) / 1200), t)); }
     v.sub?.osc.frequency.setValueAtTime(subHz(s, note), t);
     this.applyFilter(v, s, true, t);
     // wherever the slide had got to, plus the new distance

@@ -79,10 +79,15 @@ interface Voice {
   mods: { route: Route; src: OscillatorNode | ConstantSourceNode; depth: GainNode; bias: ConstantSourceNode; fade: GainNode; phase: number; /** where it leaves from: `fade`, or the gate of a scaling source */ out: GainNode; aux?: { src: OscillatorNode | ConstantSourceNode; phase: number; gate: GainNode } }[];
   filter: { mix: GainNode; shaper: WaveShaperNode; one: BiquadFilterNode; two: BiquadFilterNode; trim: GainNode; drive: number; three: BiquadFilterNode; after: GainNode; beside: GainNode; past: GainNode; plain: GainNode; dry: GainNode; vox: { band: BiquadFilterNode; level: GainNode }[]; throat: { into: GainNode; stages: BiquadFilterNode[]; clips: WaveShaperNode[]; growl: number } };
   amp: GainNode;
+  /** Per source: a way into the filter and a way straight past it. One is open, the other shut; switching crossfades, so nothing restarts. */
+  ways: Partial<Record<Source, Way>>;
   /** A pitch offset in cents that every oscillator of the note follows: it starts at the distance from the previous note and runs down to nothing, which is the slide. */
   glide: ConstantSourceNode;
 }
 
+type Source = "a" | "b" | "c" | "sub" | "noise";
+interface Way { f: GainNode; d: GainNode }
+const SOURCES_OF: Source[] = ["a", "b", "c", "sub", "noise"];
 /** Settings whose change means rebuilding the sounding notes (the set of sound sources changes). */
 const STRUCTURAL: (keyof SynthState)[] = ["voiceMode", "voices", "bVoices", "bOn", "cVoices", "cOn", "subOn", "noiseOn", "noiseType", "randomPhase", "env2Dest", "lfo1Dest", "lfo2Dest", "lfo3Dest", "velDest", "keyDest", "wheelDest", "lfo1Trig", "lfo2Trig", "lfo3Trig"];
 /** Stop changing a value from `t` on, keeping whatever it has reached (older browsers: drop what was planned). */
@@ -538,7 +543,16 @@ export class Engine {
     filter.trim.connect(filter.after).connect(filter.three).connect(amp);
     filter.shaper.connect(filter.beside).connect(filter.three);
     filter.trim.connect(filter.past).connect(amp);
-    const into = filter.mix;
+    const ways: Partial<Record<Source, Way>> = {};
+    // each source's own door: into the filter, or straight past it to the note's level
+    const door = (of: Source): GainNode => {
+      const bus = this.ctx.createGain(), f = this.ctx.createGain(), d = this.ctx.createGain(), through = s[`${of}Filter`];
+      f.gain.value = through ? 1 : 0; d.gain.value = through ? 0 : 1;
+      bus.connect(f).connect(filter.mix); bus.connect(d).connect(amp);
+      ways[of] = { f, d };
+      return bus;
+    };
+    const into = door("a");
 
     const offsets = unisonOffsets(s.voices, s.detune), pans = unisonPans(s.voices, s.spread);
     const base = playedHz(s, note), hA = spectrumA(s), trimA = waveTrim(waveOf(s, "a"), this.playable(playedHz(s, note)));
@@ -569,21 +583,21 @@ export class Engine {
       return x;
     });
 
-    const voice: Voice = { note, phaseA, velocity, startedAt: t, out, a, modB, mods: [], filter, amp, glide };
+    const voice: Voice = { note, phaseA, velocity, startedAt: t, out, a, modB, mods: [], filter, amp, glide, ways };
     this.applyFilter(voice, s, true, t);
     if (s.bOn) {
-      const off = unisonOffsets(s.bVoices, s.bDetune), bPans = unisonPans(s.bVoices, B_SPREAD), hz = playedHzB(s, note), trimB = waveTrim(waveOf(s, "b"), this.playable(playedHzB(s, note)));
+      const off = unisonOffsets(s.bVoices, s.bDetune), bPans = unisonPans(s.bVoices, B_SPREAD), hz = playedHzB(s, note), trimB = waveTrim(waveOf(s, "b"), this.playable(playedHzB(s, note))), busB = door("b");
       voice.b = off.map((cents, i) => {
         const x = this.slot("b", s, this.wave(hB.sin, s.bPhase / 360 + bStart(i, s.bVoices), hB.cos), trimB, hz * 2 ** (cents / 1200), this.bGain(s), panOf(bPans[i]!, s.bPan), glide, together);
-        x.pan.connect(into);
+        x.pan.connect(busB);
         return x;
       });
     }
     if (s.cOn) {
-      const off = unisonOffsets(s.cVoices, s.cDetune), cPans = unisonPans(s.cVoices, B_SPREAD), hz = playedHzC(s, note), hC = spectrumC(s), trimC = waveTrim(waveOf(s, "c"), this.playable(playedHzC(s, note)));
+      const off = unisonOffsets(s.cVoices, s.cDetune), cPans = unisonPans(s.cVoices, B_SPREAD), hz = playedHzC(s, note), hC = spectrumC(s), trimC = waveTrim(waveOf(s, "c"), this.playable(playedHzC(s, note))), busC = door("c");
       voice.c = off.map((cents, i) => {
         const x = this.slot("c", s, this.wave(hC.sin, s.cPhase / 360 + bStart(i, s.cVoices), hC.cos), trimC, hz * 2 ** (cents / 1200), this.cGain(s), panOf(cPans[i]!, s.cPan), glide, together);
-        x.pan.connect(into);
+        x.pan.connect(busC);
         return x;
       });
     }
@@ -595,7 +609,7 @@ export class Engine {
       gain.gain.value = OSC_GAIN * dbToGain(s.subLevelDb);
       const pan = this.ctx.createStereoPanner();
       pan.pan.value = s.subPan / 100;
-      osc.connect(gain).connect(pan).connect(into);
+      osc.connect(gain).connect(pan).connect(door("sub"));
       glide.connect(osc.detune); this.bendSource().connect(osc.detune);
       together.push(osc);
       voice.sub = { osc, gain, pan };
@@ -608,7 +622,7 @@ export class Engine {
       gain.gain.value = dbToGain(s.noiseLevelDb);
       const pan = this.ctx.createStereoPanner();
       pan.pan.value = s.noisePan / 100;
-      src.connect(gain).connect(pan).connect(into);
+      src.connect(gain).connect(pan).connect(door("noise"));
       src.start(t, Math.random());
       voice.noise = { src, gain, pan };
     }
@@ -692,6 +706,11 @@ export class Engine {
     const hA = waveA ? spectrumA(next) : undefined;
     const offsets = unisonOffsets(next.voices, next.detune), pans = unisonPans(next.voices, next.spread);
     this.applyFilter(v, next, false);
+    for (const of of SOURCES_OF) {
+      const w = v.ways[of], through = next[`${of}Filter`];
+      if (!w || through === prev[`${of}Filter`]) continue;
+      w.f.gain.setTargetAtTime(through ? 1 : 0, t, RAMP); w.d.gain.setTargetAtTime(through ? 0 : 1, t, RAMP);
+    }
     v.out.gain.setTargetAtTime(noteLevelBase(next), t, RAMP);
     for (const m of v.mods) {
       // amounts and LFO settings follow the controls; a changed destination rebuilds the note (see STRUCTURAL)

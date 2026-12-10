@@ -91,7 +91,13 @@ export const isDrawn = (shape: string) => shape === "drawn" || shape === "curve"
 export type LfoShape = (typeof LFO_SHAPES)[number];
 export const LFO_STEPS = 16;
 /** An LFO synced to the tempo repeats once every this many beats. */
-export const DIVISIONS = ["4", "2", "1", "1/2", "1/3", "1/4"] as const;
+/**
+ * Lengths a tempo-synced LFO can repeat at, longest first. Each is a number of beats (a quarter note is one beat),
+ * written whole or as a fraction: "3/4" is a dotted eighth note, "2/3" a quarter-note triplet.
+ */
+export const DIVISIONS = ["32", "16", "8", "4", "3", "2", "3/2", "4/3", "1", "3/4", "2/3", "1/2", "3/8", "1/3", "1/4", "1/6", "1/8", "1/12", "1/16"] as const;
+/** The lengths a delay can be set to (it cannot hold more than a bar). */
+export const DELAY_DIVISIONS = ["4", "2", "1", "1/2", "1/3", "1/4"] as const;
 const SYNCS = ["hz", "beat"] as const;
 export const DIST_TYPES = ["soft", "hard", "fold", "crush"] as const;
 const DELAY_SYNCS = ["ms", "beat"] as const;
@@ -164,6 +170,8 @@ export interface SynthState {
   cPan: number; cOctave: number; cSemitone: number; cFine: number; cPhase: number; cLevelDb: number;
   /** Where the sub and the noise sit between the speakers, -100 to 100. */
   subPan: number; noisePan: number;
+  /** Whether each source goes through the filters (true) or straight past them to the note's level (false). */
+  aFilter: boolean; bFilter: boolean; cFilter: boolean; subFilter: boolean; noiseFilter: boolean;
   // ---- sub and noise
   subOn: boolean;
   /** Octaves below the played note: -1 or -2. */
@@ -266,7 +274,7 @@ export interface SynthState {
   flangerOn: boolean; flangerRate: number; flangerDepth: number; flangerFeedback: number; flangerMix: number;
   phaserOn: boolean; phaserRate: number; phaserDepth: number; phaserCentre: number; phaserMix: number;
   /** Delay: echo spacing in ms or in beats, how much of each echo is fed back (0..95%), and the echo level. */
-  delayOn: boolean; delaySync: (typeof DELAY_SYNCS)[number]; delayDiv: (typeof DIVISIONS)[number]; delayTime: number; delayFeedback: number; delayMix: number;
+  delayOn: boolean; delaySync: (typeof DELAY_SYNCS)[number]; delayDiv: (typeof DELAY_DIVISIONS)[number]; delayTime: number; delayFeedback: number; delayMix: number;
   /** Reverb: how long the tail takes to die away, in seconds, and its level. */
   reverbOn: boolean; reverbSize: number; reverbMix: number;
   // ---- four macros: one knob each (0..100), a name, and three slots that each move another control.
@@ -288,7 +296,7 @@ export const INITIAL: SynthState = {
   bWarp: "none", bWarpAmount: 0, bVoices: 1, bDetune: 0,
   bOn: false, bShape: "saw", bTable: "none", bPosition: 0, aPan: 0, bPan: 0, bOctave: 0, bSemitone: 0, bFine: 0, bPhase: 0, bLevelDb: 0,
   cOn: false, cShape: "saw", cTable: "none", cPosition: 0, cWarp: "none", cWarpAmount: 0, cVoices: 1, cDetune: 0,
-  cPan: 0, cOctave: 0, cSemitone: 0, cFine: 0, cPhase: 0, cLevelDb: 0, subPan: 0, noisePan: 0,
+  cPan: 0, cOctave: 0, cSemitone: 0, cFine: 0, cPhase: 0, cLevelDb: 0, subPan: 0, noisePan: 0, aFilter: true, bFilter: true, cFilter: true, subFilter: true, noiseFilter: true,
   subOn: false, subOctave: -1, subLevelDb: -6, noiseOn: false, noiseType: "white", noiseLevelDb: -18,
   filterOn: false, filterType: "low", vowel: 0, vowelY: 50, formantShift: 0, vowelMix: 100, voiceType: "man", vowelStudy: "1952", vowelLine: "five", growl: 0, cutoff: 20000, resonance: 0, slope: "12", drive: 0, keyTrack: 0,
   filter2On: false, filter2Type: "high", cutoff2: 200, resonance2: 0, filterRoute: "series",
@@ -339,7 +347,13 @@ export interface ParamSpec {
   names?: Record<string, string>;
 }
 
-const DIVISION_NAMES = { "4": "4 beats (a bar)", "2": "2 beats", "1": "1 beat", "1/2": "Half a beat", "1/3": "A third of a beat", "1/4": "A quarter of a beat" };
+const DIVISION_NAMES: Record<(typeof DIVISIONS)[number], string> = {
+  "32": "8 bars", "16": "4 bars", "8": "2 bars", "4": "4 beats (a bar)", "3": "3 beats (dotted 1/2 note)", "2": "2 beats (1/2 note)",
+  "3/2": "1½ beats (dotted 1/4 note)", "4/3": "1⅓ beats (1/2-note triplet)", "1": "1 beat (1/4 note)", "3/4": "¾ of a beat (dotted 1/8 note)",
+  "2/3": "⅔ of a beat (1/4-note triplet)", "1/2": "Half a beat (1/8 note)", "3/8": "⅜ of a beat (dotted 1/16 note)", "1/3": "A third of a beat (1/8-note triplet)",
+  "1/4": "A quarter of a beat (1/16 note)", "1/6": "A sixth of a beat (1/16-note triplet)", "1/8": "An eighth of a beat (1/32 note)",
+  "1/12": "A twelfth of a beat (1/32-note triplet)", "1/16": "A sixteenth of a beat (1/64 note)",
+};
 const SHAPE_NAMES = { sine: "Sine", triangle: "Triangle", square: "Square", saw: "Saw" };
 
 const BASE_PARAMS: Record<string, ParamSpec> = {
@@ -350,6 +364,7 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
   shape: { id: "shape", label: "Wave shape", group: "Oscillator A", kind: "choice", choices: SHAPES, names: SHAPE_NAMES },
   table: { id: "table", label: "Wavetable", group: "Oscillator A", kind: "menu", choices: TABLES, names: TABLE_NAMES },
   aPan: { id: "aPan", label: "A pan", group: "Oscillator A", kind: "range", min: -100, max: 100, step: 1, unit: "" },
+  aFilter: { id: "aFilter", label: "A through the filter", group: "Oscillator A", kind: "toggle" },
   position: { id: "position", label: "Position", group: "Oscillator A", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
   octave: { id: "octave", label: "Octave", group: "Oscillator A", kind: "range", min: -3, max: 3, step: 1, unit: "oct" },
   semitone: { id: "semitone", label: "Semitone", group: "Oscillator A", kind: "range", min: -12, max: 12, step: 1, unit: "st" },
@@ -376,6 +391,7 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
   bVoices: { id: "bVoices", label: "B voices", group: "Oscillator B", kind: "range", min: 1, max: 7, step: 1, unit: "" },
   bDetune: { id: "bDetune", label: "B detune", group: "Oscillator B", kind: "range", min: 0, max: 100, step: 1, unit: "cents" },
   bPan: { id: "bPan", label: "B pan", group: "Oscillator B", kind: "range", min: -100, max: 100, step: 1, unit: "" },
+  bFilter: { id: "bFilter", label: "B through the filter", group: "Oscillator B", kind: "toggle" },
   bFine: { id: "bFine", label: "B fine", group: "Oscillator B", kind: "range", min: -100, max: 100, step: 1, unit: "cents" },
   bPhase: { id: "bPhase", label: "B phase", group: "Oscillator B", kind: "range", min: 0, max: 360, step: 5, unit: "°" },
   bLevelDb: { id: "bLevelDb", label: "B level", group: "Oscillator B", kind: "range", min: -48, max: 0, step: 1, unit: "dB" },
@@ -390,12 +406,15 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
   cVoices: { id: "cVoices", label: "C voices", group: "Oscillator C", kind: "range", min: 1, max: 7, step: 1, unit: "" },
   cDetune: { id: "cDetune", label: "C detune", group: "Oscillator C", kind: "range", min: 0, max: 100, step: 1, unit: "cents" },
   cPan: { id: "cPan", label: "C pan", group: "Oscillator C", kind: "range", min: -100, max: 100, step: 1, unit: "" },
+  cFilter: { id: "cFilter", label: "C through the filter", group: "Oscillator C", kind: "toggle" },
   cFine: { id: "cFine", label: "C fine", group: "Oscillator C", kind: "range", min: -100, max: 100, step: 1, unit: "cents" },
   cPhase: { id: "cPhase", label: "C phase", group: "Oscillator C", kind: "range", min: 0, max: 360, step: 5, unit: "°" },
   cLevelDb: { id: "cLevelDb", label: "C level", group: "Oscillator C", kind: "range", min: -48, max: 0, step: 1, unit: "dB" },
   subOn: { id: "subOn", label: "Sub", group: "Sub", kind: "toggle" },
   subPan: { id: "subPan", label: "Sub pan", group: "Sub", kind: "range", min: -100, max: 100, step: 1, unit: "" },
+  subFilter: { id: "subFilter", label: "Sub through the filter", group: "Sub", kind: "toggle" },
   noisePan: { id: "noisePan", label: "Noise pan", group: "Noise", kind: "range", min: -100, max: 100, step: 1, unit: "" },
+  noiseFilter: { id: "noiseFilter", label: "Noise through the filter", group: "Noise", kind: "toggle" },
   subOctave: { id: "subOctave", label: "Sub octave", group: "Sub", kind: "range", min: -2, max: -1, step: 1, unit: "oct" },
   subLevelDb: { id: "subLevelDb", label: "Sub level", group: "Sub", kind: "range", min: -48, max: 0, step: 1, unit: "dB" },
   noiseOn: { id: "noiseOn", label: "Noise", group: "Noise", kind: "toggle" },
@@ -470,7 +489,7 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
   phaserMix: { id: "phaserMix", label: "Phaser mix", group: "Phaser", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
   delayOn: { id: "delayOn", label: "Delay", group: "Delay", kind: "toggle" },
   delaySync: { id: "delaySync", label: "Delay time in", group: "Delay", kind: "choice", choices: DELAY_SYNCS, names: { ms: "ms", beat: "Beats" } },
-  delayDiv: { id: "delayDiv", label: "Delay repeats every", group: "Delay", kind: "menu", choices: DIVISIONS, names: DIVISION_NAMES },
+  delayDiv: { id: "delayDiv", label: "Delay repeats every", group: "Delay", kind: "menu", choices: DELAY_DIVISIONS, names: DIVISION_NAMES },
   delayTime: { id: "delayTime", label: "Delay time", group: "Delay", kind: "range", min: 20, max: 1000, step: 1, log: true, unit: "ms" },
   delayFeedback: { id: "delayFeedback", label: "Delay feedback", group: "Delay", kind: "range", min: 0, max: 95, step: 1, unit: "%" },
   delayMix: { id: "delayMix", label: "Delay mix", group: "Delay", kind: "range", min: 0, max: 100, step: 1, unit: "%" },
@@ -544,7 +563,7 @@ function lfo(n: 1 | 2 | 3): Record<string, ParamSpec> {
   const prefix = `lfo${n}` as const, group = `LFO ${n}` as Group, name = `LFO ${n}`;
   return {
     [`${prefix}Shape`]: { id: `${prefix}Shape`, label: `${name} shape`, group, kind: "choice", choices: LFO_SHAPES, names: { ...SHAPE_NAMES, drawn: "Drawn", curve: "Drawn, smooth" } },
-    [`${prefix}Sync`]: { id: `${prefix}Sync`, label: `${name} speed in`, group, kind: "choice", choices: SYNCS, names: { hz: "Hz", beat: "Beats" } },
+    [`${prefix}Sync`]: { id: `${prefix}Sync`, label: `${name} speed in`, group, kind: "choice", choices: SYNCS, names: { hz: "Hz", beat: "Beats" } }, // Serum calls the second one BPM: the rate is then a note length
     [`${prefix}Div`]: { id: `${prefix}Div`, label: `${name} repeats every`, group, kind: "menu", choices: DIVISIONS, names: DIVISION_NAMES },
     [`${prefix}Trig`]: { id: `${prefix}Trig`, label: `${name} start`, group, kind: "choice", choices: TRIGS, names: { retrig: "Restart", free: "Free" } },
     [`${prefix}Rise`]: { id: `${prefix}Rise`, label: `${name} rise`, group, kind: "range", min: 0, max: 3000, step: 10, unit: "ms" },

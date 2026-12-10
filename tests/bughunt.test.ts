@@ -87,3 +87,35 @@ describe("wavetable editor faults", () => {
     expect(withRouteAmount(INITIAL, "lfo1", NaN)).toEqual({ lfo1Amount: 0 });
   });
 });
+
+import { beatsOf, lfoHz } from "../src/synth/mod";
+import { DIVISIONS } from "../src/synth/params";
+describe("an LFO's speed as a note length", () => {
+  it("every length is a number of beats, longest first, with a name", () => {
+    const beats = DIVISIONS.map((d) => beatsOf(d));
+    expect(beats.every((b) => Number.isFinite(b) && b > 0)).toBe(true);
+    expect([...beats].sort((a, b) => b - a)).toEqual(beats);
+    expect(beatsOf("3/4")).toBe(0.75); expect(beatsOf("2/3")).toBeCloseTo(2 / 3, 9); expect(beatsOf("32")).toBe(32); expect(beatsOf("1/16")).toBe(1 / 16);
+    for (const d of DIVISIONS) expect(PARAMS.lfo1Div!.names![d], d).toBeTruthy();
+  });
+  it("gives the right speed at a tempo", () => {
+    const at = (lfo1Div: (typeof DIVISIONS)[number]) => lfoHz({ ...INITIAL, bpm: 120, lfo1Sync: "beat", lfo1Div }, "lfo1");
+    expect(at("1")).toBeCloseTo(2, 9); expect(at("3/4")).toBeCloseTo(2 / 0.75, 9); expect(at("1/3")).toBeCloseTo(6, 9); expect(at("16")).toBeCloseTo(0.125, 9);
+  });
+});
+
+describe("through the filter, per source", () => {
+  it("every source has the switch, on to start with, and a loaded sound keeps it", async () => {
+    const { INITIAL, PARAMS } = await import("../src/synth/params");
+    const { clean } = await import("../src/synth/patches");
+    for (const id of ["aFilter", "bFilter", "cFilter", "subFilter", "noiseFilter"] as const) {
+      expect(INITIAL[id]).toBe(true);
+      expect(PARAMS[id]!.kind).toBe("toggle");
+      expect(clean({ ...INITIAL, [id]: false })[id]).toBe(false);
+      expect(clean({ ...INITIAL, [id]: "no" })[id]).toBe(true);
+    }
+    // a sound saved before the switch existed goes through the filter, as it always did
+    const old = { ...INITIAL } as Record<string, unknown>; delete old.aFilter;
+    expect(clean(old).aFilter).toBe(true);
+  });
+});

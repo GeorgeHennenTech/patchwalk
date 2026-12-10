@@ -121,7 +121,7 @@ export function envLevel(e: Adsr, t: number, held: number): number {
 }
 
 /** How many beats one cycle of a tempo-synced LFO lasts. */
-export const beatsOf = (div: SynthState["lfo1Div"]) => (div.includes("/") ? 1 / Number(div.split("/")[1]) : Number(div));
+export const beatsOf = (div: SynthState["lfo1Div"]) => { const [a, b] = div.split("/"); return Number(a) / (b === undefined ? 1 : Number(b)); };
 type LfoId = "lfo1" | "lfo2" | "lfo3";
 /** An LFO's speed in cycles a second: its Rate knob, or, when set in beats, worked out from the tempo. */
 export function lfoHz(s: SynthState, id: LfoId): number {

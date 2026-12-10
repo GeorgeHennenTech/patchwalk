@@ -771,3 +771,6 @@ Both filter panels used to draw the combined curve, which looked like filter 2 c
 
 ## 10 Dec 2026: bug hunt on the synth
 About 40 faults found by four helpers and fixed (list in CLAUDE.md, "Bug hunt on the synth"): loaded sounds are now held to real ranges and choices (`clean`), seven ways of sticking a note, the silent Steps warp, the zero-attack click, wavetable editor and Matrix faults. Tests: `tests/bughunt.test.ts`, `e2e/stuck.e2e.ts`. Next, asked by the owner: LFO rate in note lengths done properly, then a "through the filter" switch per sound source.
+
+## 10 Dec 2026: LFO note lengths and filter routing per source
+Built, measured and live. A synced LFO has nineteen note lengths (dotted and triplets included) and only the speed control in use is shown. Each of Osc A, B, C, the sub and the noise has a "through the filter" switch; off sends it past both filters. Details and limits are in CLAUDE.md under the same date. Next from the owner's list: vowel filters level 2, the comb filter, the Rebuild page.

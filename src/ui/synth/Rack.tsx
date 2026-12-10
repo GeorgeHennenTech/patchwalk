@@ -166,7 +166,18 @@ export function Rack({ synth, show, all, lesson, note }: { synth: Synth; show: P
   const idle = (m: Module) => !!m.source && s[`${m.source}Dest`] === "none";
   /** How long one turn of an LFO takes, for the skin: a connected LFO's panel pulses at the LFO's own speed. */
   const period = (m: Module) => (m.source?.startsWith("lfo") ? `${Math.min(20, Math.max(0.08, 1 / lfoHz(s, m.source as "lfo1"))).toFixed(3)}s` : undefined);
-  const idsOf = (m: Module) => (Object.keys(PARAMS) as (keyof SynthState)[]).filter((id) => m.groups.includes(PARAMS[id]!.group) && id !== m.toggle && on(id) && (id !== "freeHz" || s.freeHz !== null) && (show.includes(id) || filterKnobUsed(id, s.filterType)));
+  const idsOf = (m: Module) => (Object.keys(PARAMS) as (keyof SynthState)[]).filter((id) => m.groups.includes(PARAMS[id]!.group) && id !== m.toggle && on(id) && (id !== "freeHz" || s.freeHz !== null) && (show.includes(id) || (filterKnobUsed(id, s.filterType) && speedUsed(id, s))));
+  /**
+   * A speed has two controls and only one of them does anything: the knob (Hz, or milliseconds for the delay) or the
+   * list of note lengths, whichever "speed in" says. The other is left out.
+   */
+  const speedUsed = (id: string, st: SynthState): boolean => {
+    const lfo = /^(lfo[123])(Rate|Div)$/.exec(id);
+    if (lfo) return (st[`${lfo[1] as "lfo1"}Sync`] === "beat") === (lfo[2] === "Div");
+    if (id === "delayTime") return st.delaySync === "ms";
+    if (id === "delayDiv") return st.delaySync === "beat";
+    return true;
+  };
   /** A module's picture and controls: menus, choices, number boxes, then knobs. */
   const body = (m: Module, ids: (keyof SynthState)[], curve: boolean) => {
     const kind = (k: string) => ids.filter((id) => (k === "box" ? PARAMS[id]!.kind === "range" && isBox(id) : k === "knob" ? PARAMS[id]!.kind === "range" && !isBox(id) : PARAMS[id]!.kind === k));
@@ -198,6 +209,7 @@ export function Rack({ synth, show, all, lesson, note }: { synth: Synth; show: P
         {kind("choice").map((id) => <Control key={id} id={id} synth={synth} spot={show.includes(id)} only={!all && id === "shape" ? lesson.shapes : undefined} />)}
         {kind("box").length > 0 && <div className="mod-row">{kind("box").map((id) => <Control key={id} id={id} synth={synth} spot={show.includes(id)} />)}</div>}
         {kind("knob").length > 0 && <div className="mod-row">{kind("knob").map((id) => <Control key={id} id={id} synth={synth} spot={show.includes(id)} />)}</div>}
+        {kind("toggle").map((id) => <Control key={id} id={id} synth={synth} spot={show.includes(id)} />)}
       </div>
     );
   };

@@ -7,7 +7,7 @@ import { FxChain } from "./fx";
 import { devicesReady, prepareDevices } from "../daw/fxnodes";
 import { newContext } from "./quality";
 import { DRIVE_RANGE, driveCurve, filter2Stage, filterStages, formants, growlCurve, growlOf, PEAKS, plainLevel, resonanceTrim, sideBySide, type Stage, throat, vowelDry } from "./filter";
-import { dbToGain, isDrawn, fmIndex, FM_MAX_INDEX, harmonic, spectrumA, waveOf, waveTrim, HARMONICS, playedHz, playedHzB, playedHzC, spectrumC, subHz, unisonOffsets, unisonPans, type Shape, type SynthState, spectrumB } from "./params";
+import { PARAMS, dbToGain, isDrawn, fmIndex, FM_MAX_INDEX, harmonic, spectrumA, waveOf, waveTrim, HARMONICS, playedHz, playedHzB, playedHzC, spectrumC, subHz, unisonOffsets, unisonPans, type Shape, type SynthState, spectrumB } from "./params";
 
 const RAMP = 0.012; // seconds; short ramps avoid clicks when a value jumps
 const OSC_GAIN = 0.4;
@@ -31,6 +31,8 @@ const GUARD_TRIM = 10 ** (0.15 / 20);
  */
 interface Slot {
   osc: OscillatorNode; twin?: OscillatorNode; og: GainNode; tg?: GainNode; gain: GainNode; pan: StereoPannerNode;
+  /** Only when a source moves the number of voices: a switch after the level, shut for a voice that is built but not in use. */
+  on?: GainNode;
   /** Which oscillator this is a voice of. */
   of: "a" | "b" | "c";
   /** Which of the two is heard (or is fading in): 0 is `osc`, 1 is `twin`. */
@@ -89,7 +91,15 @@ type Source = "a" | "b" | "c" | "sub" | "noise";
 interface Way { f: GainNode; d: GainNode }
 const SOURCES_OF: Source[] = ["a", "b", "c", "sub", "noise"];
 /** Settings whose change means rebuilding the sounding notes (the set of sound sources changes). */
-const STRUCTURAL: (keyof SynthState)[] = ["voiceMode", "voices", "bVoices", "bOn", "cVoices", "cOn", "subOn", "noiseOn", "noiseType", "randomPhase", "env2Dest", "lfo1Dest", "lfo2Dest", "lfo3Dest", "velDest", "keyDest", "wheelDest", "lfo1Trig", "lfo2Trig", "lfo3Trig"];
+type VoicesKey = "voices" | "bVoices" | "cVoices";
+const VOICE_KEYS: VoicesKey[] = ["voices", "bVoices", "cVoices"];
+/**
+ * How many unison voices a note is built with. Normally the number set. When a source is connected to that
+ * number, every voice the box allows is built and the spare ones are kept shut, so the count can move while
+ * the note sounds without the note starting again.
+ */
+const builtVoices = (s: SynthState, key: VoicesKey): number => (routes(s).some((r) => r.dest === key) ? PARAMS[key]!.max! : s[key]);
+const STRUCTURAL: (keyof SynthState)[] = ["voiceMode", "bOn", "cOn", "subOn", "noiseOn", "noiseType", "randomPhase", "env2Dest", "lfo1Dest", "lfo2Dest", "lfo3Dest", "velDest", "keyDest", "wheelDest", "lfo1Trig", "lfo2Trig", "lfo3Trig"];
 /** Stop changing a value from `t` on, keeping whatever it has reached (older browsers: drop what was planned). */
 /** Cancel a slide: the pitch goes straight to the note. */
 const holdAtZero = (p: AudioParam, t: number) => { p.cancelScheduledValues(t); p.setValueAtTime(0, t); };
@@ -316,7 +326,7 @@ export class Engine {
   /** How many harmonics a note of this frequency can play: the ones under half the sample rate. */
   private playable(hz: number): number { return Math.max(1, Math.min(HARMONICS, Math.floor(this.ctx.sampleRate / 2 / Math.max(1, hz)))); }
   /** One voice of an oscillator: the pair of oscillators in step, their crossfade gains, the level and the pan. */
-  private slot(of: Slot["of"], s: SynthState, wave: PeriodicWave, trim: number, hz: number, level: number, panTo: number, glide: ConstantSourceNode, together: OscillatorNode[]): Slot {
+  private slot(of: Slot["of"], s: SynthState, wave: PeriodicWave, trim: number, hz: number, level: number, panTo: number, glide: ConstantSourceNode, together: OscillatorNode[], open?: boolean): Slot {
     const paired = this.waveMoves[of] || routes(s).some((r) => (WAVE_DESTS[of] as readonly string[]).includes(r.dest));
     const osc = this.ctx.createOscillator(), og = this.ctx.createGain(), gain = this.ctx.createGain(), pan = this.ctx.createStereoPanner();
     const twin = paired ? this.ctx.createOscillator() : undefined, tg = paired ? this.ctx.createGain() : undefined;
@@ -324,8 +334,10 @@ export class Engine {
     for (const o of twin ? [osc, twin] : [osc]) { o.setPeriodicWave(wave); o.frequency.value = hz; glide.connect(o.detune); this.bendSource().connect(o.detune); together.push(o); }
     osc.connect(og).connect(gain);
     if (twin && tg) { tg.gain.value = 0; twin.connect(tg).connect(gain); }
-    gain.connect(pan);
-    return { of, osc, twin, og, tg, gain, pan, live: 0, busy: 0, trim };
+    // a voice built only so that the count can move has a switch after its level (level modulation cannot open it)
+    const on = open === undefined ? undefined : this.ctx.createGain();
+    if (on) { on.gain.value = open ? 1 : 0; gain.connect(on).connect(pan); } else gain.connect(pan);
+    return { of, osc, twin, og, tg, gain, pan, on, live: 0, busy: 0, trim };
   }
   /**
    * Change a voice's wave without a jump: the unheard oscillator takes the new wave and the two crossfade.
@@ -555,6 +567,8 @@ export class Engine {
     const into = door("a");
 
     const offsets = unisonOffsets(s.voices, s.detune), pans = unisonPans(s.voices, s.spread);
+    // how many voices each oscillator is built with, and whether a built voice is in use (undefined: no switch needed)
+    const built = (key: VoicesKey) => builtVoices(s, key), inUse = (key: VoicesKey, i: number) => (routes(s).some((r) => r.dest === key) ? i < s[key] : undefined);
     const base = playedHz(s, note), hA = spectrumA(s), trimA = waveTrim(waveOf(s, "a"), this.playable(playedHz(s, note)));
     // Oscillator B again, unheard: the modulator for FM and ring modulation. It starts in step with the B you hear.
     const modOsc = this.ctx.createOscillator();
@@ -574,9 +588,11 @@ export class Engine {
     times.connect(modB.wet).connect(into);
     modB.dry.connect(into);
     together.push(modOsc);
-    const a = offsets.map((cents, i) => {
+    const nA = built("voices");
+    const a = Array.from({ length: nA }, (_, i) => {
+      const cents = offsets[i] ?? 0;
       // The centre voice keeps the set phase; the others start elsewhere so a stack does not begin as one spike.
-      const x = this.slot("a", s, this.wave(hA.sin, phaseA + (s.voices > 1 ? i / s.voices : 0), hA.cos), trimA, base * 2 ** (cents / 1200), this.levelA(s), panOf(pans[i]!, s.aPan), glide, together);
+      const x = this.slot("a", s, this.wave(hA.sin, phaseA + (nA > 1 ? i / nA : 0), hA.cos), trimA, base * 2 ** (cents / 1200), this.levelA(s), panOf(pans[i] ?? 0, s.aPan), glide, together, inUse("voices", i));
       for (const o of both(x)) modB.fm.connect(o.frequency);
       x.pan.connect(modB.dry);
       x.pan.connect(times);
@@ -587,16 +603,20 @@ export class Engine {
     this.applyFilter(voice, s, true, t);
     if (s.bOn) {
       const off = unisonOffsets(s.bVoices, s.bDetune), bPans = unisonPans(s.bVoices, B_SPREAD), hz = playedHzB(s, note), trimB = waveTrim(waveOf(s, "b"), this.playable(playedHzB(s, note))), busB = door("b");
-      voice.b = off.map((cents, i) => {
-        const x = this.slot("b", s, this.wave(hB.sin, s.bPhase / 360 + bStart(i, s.bVoices), hB.cos), trimB, hz * 2 ** (cents / 1200), this.bGain(s), panOf(bPans[i]!, s.bPan), glide, together);
+      const nB = built("bVoices");
+      voice.b = Array.from({ length: nB }, (_, i) => {
+        const cents = off[i] ?? 0;
+        const x = this.slot("b", s, this.wave(hB.sin, s.bPhase / 360 + bStart(i, nB), hB.cos), trimB, hz * 2 ** (cents / 1200), this.bGain(s), panOf(bPans[i] ?? 0, s.bPan), glide, together, inUse("bVoices", i));
         x.pan.connect(busB);
         return x;
       });
     }
     if (s.cOn) {
       const off = unisonOffsets(s.cVoices, s.cDetune), cPans = unisonPans(s.cVoices, B_SPREAD), hz = playedHzC(s, note), hC = spectrumC(s), trimC = waveTrim(waveOf(s, "c"), this.playable(playedHzC(s, note))), busC = door("c");
-      voice.c = off.map((cents, i) => {
-        const x = this.slot("c", s, this.wave(hC.sin, s.cPhase / 360 + bStart(i, s.cVoices), hC.cos), trimC, hz * 2 ** (cents / 1200), this.cGain(s), panOf(cPans[i]!, s.cPan), glide, together);
+      const nC = built("cVoices");
+      voice.c = Array.from({ length: nC }, (_, i) => {
+        const cents = off[i] ?? 0;
+        const x = this.slot("c", s, this.wave(hC.sin, s.cPhase / 360 + bStart(i, nC), hC.cos), trimC, hz * 2 ** (cents / 1200), this.cGain(s), panOf(cPans[i] ?? 0, s.cPan), glide, together, inUse("cVoices", i));
         x.pan.connect(busC);
         return x;
       });
@@ -679,7 +699,7 @@ export class Engine {
     if (next.bendRange !== prev.bendRange && this.bendPos !== 0) this.bendSource().offset.setTargetAtTime(this.bendPos * next.bendRange * 100, t, RAMP);
     if (next.volumeDb !== prev.volumeDb) this.master.gain.setTargetAtTime(dbToGain(next.volumeDb), t, RAMP);
     if (!this.fxRestore) this.fx.apply(next);
-    if (STRUCTURAL.some((k) => next[k] !== prev[k]) || (next.matrix !== prev.matrix && routeLayout(next) !== routeLayout(prev))) {
+    if (STRUCTURAL.some((k) => next[k] !== prev[k]) || VOICE_KEYS.some((k) => builtVoices(next, k) !== builtVoices(prev, k)) || (next.matrix !== prev.matrix && routeLayout(next) !== routeLayout(prev))) {
       // The set of sources changed: restart the sounding notes with the new layout.
       const notes = this.voices.map((v) => [v.note, v.velocity] as const);
       this.voices.forEach((v) => this.release(v));
@@ -740,10 +760,11 @@ export class Engine {
     if (next.phase !== prev.phase) v.phaseA += (next.phase - prev.phase) / 360;
     const base = playedHz(next, v.note);
     v.a.forEach((x, i) => {
-      if (hA) this.swapWave(x, () => ({ wave: this.wave(hA.sin, v.phaseA + (next.voices > 1 ? i / next.voices : 0), hA.cos), trim: waveTrim(waveOf(next, "a"), this.playable(playedHz(next, v.note))) }), t);
-      for (const o of both(x)) o.frequency.setTargetAtTime(base * 2 ** (offsets[i]! / 1200), t, RAMP);
-      x.pan.pan.setTargetAtTime(panOf(pans[i]!, next.aPan), t, RAMP);
-      if (next.aLevelDb !== prev.aLevelDb || next.aOn !== prev.aOn) x.gain.gain.setTargetAtTime(this.levelA(next), t, RAMP);
+      if (hA) this.swapWave(x, () => ({ wave: this.wave(hA.sin, v.phaseA + (v.a.length > 1 ? i / v.a.length : 0), hA.cos), trim: waveTrim(waveOf(next, "a"), this.playable(playedHz(next, v.note))) }), t);
+      for (const o of both(x)) o.frequency.setTargetAtTime(base * 2 ** ((offsets[i] ?? 0) / 1200), t, RAMP);
+      x.pan.pan.setTargetAtTime(panOf(pans[i] ?? 0, next.aPan), t, RAMP);
+      if (next.aLevelDb !== prev.aLevelDb || next.aOn !== prev.aOn || next.voices !== prev.voices) x.gain.gain.setTargetAtTime(this.levelA(next), t, RAMP);
+      x.on?.gain.setTargetAtTime(i < next.voices ? 1 : 0, t, RAMP);
     });
     const hB = waveB ? spectrumB(next) : undefined;
     if (hB) v.modB.osc.setPeriodicWave(this.wave(hB.sin, next.bPhase / 360, hB.cos));
@@ -754,10 +775,11 @@ export class Engine {
     if (v.b) {
       const off = unisonOffsets(next.bVoices, next.bDetune), bPans = unisonPans(next.bVoices, B_SPREAD), hz = playedHzB(next, v.note);
       v.b.forEach((x, i) => {
-        if (hB) this.swapWave(x, () => ({ wave: this.wave(hB.sin, next.bPhase / 360 + bStart(i, next.bVoices), hB.cos), trim: waveTrim(waveOf(next, "b"), this.playable(playedHzB(next, v.note))) }), t);
+        if (hB) this.swapWave(x, () => ({ wave: this.wave(hB.sin, next.bPhase / 360 + bStart(i, v.b!.length), hB.cos), trim: waveTrim(waveOf(next, "b"), this.playable(playedHzB(next, v.note))) }), t);
         for (const o of both(x)) o.frequency.setTargetAtTime(hz * 2 ** ((off[i] ?? 0) / 1200), t, RAMP);
         x.gain.gain.setTargetAtTime(this.bGain(next), t, RAMP);
         x.pan.pan.setTargetAtTime(panOf(bPans[i] ?? 0, next.bPan), t, RAMP);
+        x.on?.gain.setTargetAtTime(i < next.bVoices ? 1 : 0, t, RAMP);
       });
     }
     if (v.c) {
@@ -765,10 +787,11 @@ export class Engine {
       const hC = waveC ? spectrumC(next) : undefined;
       const off = unisonOffsets(next.cVoices, next.cDetune), cPans = unisonPans(next.cVoices, B_SPREAD), hz = playedHzC(next, v.note);
       v.c.forEach((x, i) => {
-        if (hC) this.swapWave(x, () => ({ wave: this.wave(hC.sin, next.cPhase / 360 + bStart(i, next.cVoices), hC.cos), trim: waveTrim(waveOf(next, "c"), this.playable(playedHzC(next, v.note))) }), t);
+        if (hC) this.swapWave(x, () => ({ wave: this.wave(hC.sin, next.cPhase / 360 + bStart(i, v.c!.length), hC.cos), trim: waveTrim(waveOf(next, "c"), this.playable(playedHzC(next, v.note))) }), t);
         for (const o of both(x)) o.frequency.setTargetAtTime(hz * 2 ** ((off[i] ?? 0) / 1200), t, RAMP);
         x.gain.gain.setTargetAtTime(this.cGain(next), t, RAMP);
         x.pan.pan.setTargetAtTime(panOf(cPans[i] ?? 0, next.cPan), t, RAMP);
+        x.on?.gain.setTargetAtTime(i < next.cVoices ? 1 : 0, t, RAMP);
       });
     }
     if (v.sub) {

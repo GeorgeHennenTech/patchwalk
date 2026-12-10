@@ -508,8 +508,12 @@ export const BOX_IDS = ["octave", "semitone", "bOctave", "bSemitone", "cOctave",
 /** Every knob a macro can be sent to: all the continuous settings. "none" means the slot is empty. */
 export const MACRO_DESTS: string[] = ["none", ...Object.values(BASE_PARAMS).filter((p) => p.kind === "range" && !(BOX_IDS as readonly string[]).includes(p.id) && p.id !== "freeHz").map((p) => p.id as string)];
 /** Destinations moved at control rate: every continuous knob that is not already a fast destination. */
-export const SLOW_DESTS: string[] = Object.values(BASE_PARAMS).filter((p) => p.kind === "range" && !(BOX_IDS as readonly string[]).includes(p.id) && !NOT_DESTS.includes(p.id) && !(FAST_DESTS as readonly string[]).includes(p.id)).map((p) => p.id as string);
-for (const id of SLOW_DESTS) { MOD_DESTS.push(id); DEST_NAMES[id] = BASE_PARAMS[id]!.label; }
+/** Number boxes (octave, semitone, voices) are destinations too: a source moves them in whole steps. */
+export const SLOW_DESTS: string[] = Object.values(BASE_PARAMS).filter((p) => p.kind === "range" && !NOT_DESTS.includes(p.id) && !(FAST_DESTS as readonly string[]).includes(p.id)).map((p) => p.id as string);
+const BOX_NAMES: Record<string, string> = { octave: "A octave", semitone: "A semitone", voices: "A voices" };
+for (const id of SLOW_DESTS) { MOD_DESTS.push(id); DEST_NAMES[id] = BOX_NAMES[id] ?? BASE_PARAMS[id]!.label; }
+/** Whether a setting only takes whole steps (a number box), so a source moving it must land on one. */
+export const isStepped = (id: string) => (BOX_IDS as readonly string[]).includes(id);
 /** A destination's name as the learner sees it. */
 export const destName = (dest: string) => DEST_NAMES[dest] ?? dest;
 export const isSlowDest = (dest: string) => SLOW_DESTS.includes(dest);

@@ -1,6 +1,6 @@
 // Envelopes and LFOs as modulation sources: what they are called, their colours, where they can be sent, and
 // how far a given amount moves a destination. Pure data and maths; the engine and the knob rings share it.
-import { fromTravelSmooth, isSlowDest, PARAMS, toTravel, type Dest, type SynthState } from "./params";
+import { fromTravel, fromTravelSmooth, isSlowDest, isStepped, PARAMS, toTravel, type Dest, type SynthState } from "./params";
 
 export type ModSource = "env2" | "lfo1" | "lfo2" | "lfo3" | "vel" | "key" | "wheel";
 /** "note" sources are fixed while a note sounds: how hard it was struck, and which key it was. */
@@ -251,6 +251,6 @@ export function modulated(s: SynthState, n: NoteNow | undefined, all: boolean): 
   // every source reads the settings as left, so two sources on one knob add and the order does not matter
   const push: Record<string, number> = {};
   for (const r of list) push[r.dest] = (push[r.dest] ?? 0) + sourceValue(s, r, n) * auxValue(s, r, n) * (r.amount / 200);
-  for (const [dest, by] of Object.entries(push)) { const spec = PARAMS[dest]!; out[dest] = fromTravelSmooth(spec, toTravel(spec, s[dest as keyof SynthState] as number) + by); }
+  for (const [dest, by] of Object.entries(push)) { const spec = PARAMS[dest]!; const to = toTravel(spec, s[dest as keyof SynthState] as number) + by; out[dest] = isStepped(dest) ? fromTravel(spec, to) : fromTravelSmooth(spec, to); }
   return out;
 }

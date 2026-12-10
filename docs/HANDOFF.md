@@ -774,3 +774,6 @@ About 40 faults found by four helpers and fixed (list in CLAUDE.md, "Bug hunt on
 
 ## 10 Dec 2026: LFO note lengths and filter routing per source
 Built, measured and live. A synced LFO has nineteen note lengths (dotted and triplets included) and only the speed control in use is shown. Each of Osc A, B, C, the sub and the noise has a "through the filter" switch; off sends it past both filters. Details and limits are in CLAUDE.md under the same date. Next from the owner's list: vowel filters level 2, the comb filter, the Rebuild page.
+
+## 10 Dec 2026: sources can move octave, semitone and voices
+The number boxes are modulation destinations now (A, B, C, and the sub's octave), moved in whole steps; a moving voice count no longer restarts the note. Details in CLAUDE.md under the same date. Macros still cannot move a box.

@@ -269,6 +269,8 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [x] LFO speed in note lengths: nineteen lengths with dotted and triplets; only the control in use is shown (10 Dec)
 - [x] "Through the filter" switch on Osc A, B, C, sub and noise (10 Dec)
 - [ ] Filter routing: choose filter 1 or filter 2 per source; read Serum's routing in the Rebuild code; a lesson
+- [x] Sources can move octave, semitone and voices (number boxes as destinations; voice count moves without restarting the note) (10 Dec)
+- [ ] Number boxes: let macros move them; show the moved value on the box while a source moves it
 - [ ] Lessons, next chapters in order: "When digital sound goes wrong", "Expression", "One delay, many effects", then the rest of the ten (`docs/CURRICULUM.md`, last section)
 - [ ] Write the 85 or so lessons from `docs/LESSON_IDEAS.md` that need nothing built (FM, ring and distortion, sync and formants, drum layers and breaks, expressive playing)
 - [ ] Small builds that each open several lessons (click source, peak and RMS meter, Q readout, invert on Osc B, flanger time knob, distortion bias, sample-and-hold LFO, per-note random, response curves, reverb freeze, sampler reverse, ghost strength, slice names): list in `docs/LESSON_IDEAS.md`

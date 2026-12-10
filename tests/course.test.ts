@@ -1007,7 +1007,9 @@ describe("any knob as a destination", () => {
   const note = (age: number, extra = {}) => ({ note: 60, velocity: 127, age, held: Infinity, startedAt: 0, ...extra });
   it("every continuous knob is a destination, except the few that cannot be", () => {
     for (const id of ["resonance", "warpAmount", "ringAmount", "position", "detune", "envA", "lfo2Rate", "lfo2Amount", "distDrive", "reverbMix", "delayTime", "eqMid"]) { expect(SLOW_DESTS, id).toContain(id); expect(MOD_DESTS).toContain(id); }
-    for (const id of ["volumeDb", "bpm", "freeHz", "randomPhase", "reverbSize", "octave", "voices", "cutoff", "macro1"]) expect(SLOW_DESTS, id).not.toContain(id);
+    for (const id of ["volumeDb", "bpm", "freeHz", "randomPhase", "reverbSize", "bendRange", "arpOctaves", "cutoff", "macro1"]) expect(SLOW_DESTS, id).not.toContain(id);
+    // the number boxes are destinations too, moved in whole steps
+    for (const id of ["octave", "semitone", "voices", "bOctave", "bSemitone", "bVoices", "cOctave", "cSemitone", "cVoices", "subOctave"]) expect(MOD_DESTS, id).toContain(id);
     for (const id of FAST_DESTS) expect(isSlowDest(id)).toBe(false);
     expect(new Set(MOD_DESTS).size).toBe(MOD_DESTS.length);
     expect(PARAMS.lfo1Dest!.choices).toBe(MOD_DESTS);
@@ -1081,7 +1083,7 @@ describe("dropping a source on a knob", () => {
     expect(connect(full, "lfo1", "resonance")).toMatchObject({ ok: false });
   });
   it("knobs that are not destinations refuse, for sources and for macros", () => {
-    for (const knob of ["volumeDb", "bpm", "octave", "voices", "randomPhase", "reverbSize", "nonsense"]) expect(connect(INITIAL, "lfo1", knob).ok, knob).toBe(false);
+    for (const knob of ["volumeDb", "bpm", "bendRange", "randomPhase", "reverbSize", "nonsense"]) expect(connect(INITIAL, "lfo1", knob).ok, knob).toBe(false);
     expect(connect(INITIAL, "macro1", "octave").ok).toBe(false);
     expect(connect(INITIAL, "ghost", "cutoff").ok).toBe(false);
   });

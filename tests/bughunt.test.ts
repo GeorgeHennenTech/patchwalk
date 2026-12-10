@@ -119,3 +119,26 @@ describe("through the filter, per source", () => {
     expect(clean(old).aFilter).toBe(true);
   });
 });
+
+describe("a source on a number box", () => {
+  it("moves octave, semitone and voices in whole steps, and never outside the box", async () => {
+    const { INITIAL } = await import("../src/synth/params");
+    const { slowModulate } = await import("../src/synth/mod");
+    const at = (age: number) => ({ note: 60, velocity: 100, age, held: age, startedAt: 0 });
+    const sq = { lfo1Shape: "square" as const, lfo1Rate: 1, lfo1Amount: 100 };
+    // a square LFO at full amount swings half the box's travel each way: octave -3..3 from 0 lands on 3 and -3
+    const o = { ...INITIAL, ...sq, lfo1Dest: "octave" };
+    expect(slowModulate(o, at(0.25)).octave).toBe(3);
+    expect(slowModulate(o, at(0.75)).octave).toBe(-3);
+    // a slower shape passes through every whole step and nothing in between
+    const tri = { ...INITIAL, lfo1Shape: "triangle" as const, lfo1Rate: 1, lfo1Amount: 100, lfo1Dest: "semitone" };
+    const seen = new Set<number>();
+    for (let i = 0; i < 400; i++) { const v = slowModulate(tri, at(i / 400)).semitone; expect(Number.isInteger(v)).toBe(true); expect(Math.abs(v)).toBeLessThanOrEqual(12); seen.add(v); }
+    expect(seen.size).toBe(25);
+    const v = { ...INITIAL, ...sq, voices: 4, lfo1Dest: "voices" };
+    expect(slowModulate(v, at(0.25)).voices).toBe(7);
+    expect(slowModulate(v, at(0.75)).voices).toBe(1);
+    // the knob as left is not changed
+    expect(v.voices).toBe(4);
+  });
+});

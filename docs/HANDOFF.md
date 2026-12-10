@@ -783,3 +783,6 @@ A clip or several clips can be saved under a name ("Save to Your clips…", "Sav
 
 ## 10 Dec 2026: built-in presets
 `src/synth/presets.ts` holds presets in folders, shown in a Presets bar above "My patches". First folder: Acid (six sounds). Add one with a line in `PRESETS`. Not a model of any instrument; numbers are our own. See the CLAUDE.md entry of the same date.
+
+## 10 Dec 2026: several clips copied at once, right-click menus, Duplicate track, subfolders
+Shift-click clips on one track, then Ctrl+C / X / D, and Ctrl+V on another track at the bar clicked; right-click a clip, an empty bar or a track's controls for a menu; Duplicate track (also Ctrl+D with a track and no clip selected); sound-file folders can sit inside folders (a name is a path, "JC/Kicks", three levels). See the CLAUDE.md entry of the same date. Tested by rules and on the real page; nobody has used it by hand. **Still owed: the first batch of about 30 presets in six folders (Sub, Reese, Wobble, Talking and growl, 808-style, Dub and atmosphere), approved by the owner with "go for it".**

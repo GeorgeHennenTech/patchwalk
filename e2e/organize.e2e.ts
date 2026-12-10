@@ -54,7 +54,7 @@ test("the browser resizes, loose sounds sort by name, and a folder from the comp
   await daw.locator(".br input[webkitdirectory]").setInputFiles(root);
   await expect(daw.locator(".daw-status")).toContainText("Took in 3 new sounds; 1 you already had", { timeout: 20000 });
   const f = await folders();
-  expect(f.names).toEqual(["Kicks", "Snares", "JC Kicks", "JC", "RL Bass"]);
+  expect(f.names).toEqual(["Kicks", "Snares", "JC", "JC/Kicks", "RL", "RL/Bass"]);
   expect(Object.keys(f.of).length).toBe(5); // two from before, three new; the repeated kick stays in "Kicks"
   await page.reload();
   await page.getByRole("tab", { name: "Studio" }).click();

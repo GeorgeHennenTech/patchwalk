@@ -71,8 +71,8 @@ describe("sorting sounds by name", () => {
     expect(packOf("JC_Kick_01")).toBe("JC");
     expect(packOf("Resonant Language - perc")).toBe("RL");
     expect(packOf("project clap")).toBe("");
-    expect(guessFolder("Kick 01", "Music/Jade Cicada/Drums/Kick 01.wav")).toBe("JC Kicks");
-    expect(guessFolder("weird 01", "Music/RL pack/Snares/weird 01.wav")).toBe("RL Snares");
+    expect(guessFolder("Kick 01", "Music/Jade Cicada/Drums/Kick 01.wav")).toBe("JC/Kicks");
+    expect(guessFolder("weird 01", "Music/RL pack/Snares/weird 01.wav")).toBe("RL/Snares");
     expect(guessFolder("weird 01", "Music/RL pack/stuff/weird 01.wav")).toBe("RL");
     expect(guessFolder("weird 01")).toBe("");
   });
@@ -82,8 +82,8 @@ describe("sorting sounds by name", () => {
     const r = autoFile(start, sounds);
     expect(r.moved).toBe(2);
     expect(r.left).toBe(1);
-    expect(r.folders.of).toEqual({ d: "Mine", a: "Kicks", b: "RL Snares" });
-    expect(r.folders.names).toEqual(["Mine", "Kicks", "RL Snares"]);
+    expect(r.folders.of).toEqual({ d: "Mine", a: "Kicks", b: "RL/Snares" });
+    expect(r.folders.names).toEqual(["Mine", "Kicks", "RL", "RL/Snares"]);
     expect(autoFile(r.folders, sounds).moved).toBe(0);
   });
   it("matches whole words of a path", () => {
@@ -91,5 +91,32 @@ describe("sorting sounds by name", () => {
     expect(pathHas("Music/Project/kick.wav", ["jc", "rl"])).toBe(false);
     expect(pathHas("Music/girl/kick.wav", ["rl"])).toBe(false);
     expect(pathHas("anything", [])).toBe(true);
+  });
+});
+
+describe("folders inside folders", () => {
+  it("makes the folders a path sits inside, keeps their spelling, and stops at three levels", () => {
+    let f = addFolder(EMPTY, "jc");
+    f = addFolder(f, "JC / Kicks ");
+    expect(f.names).toEqual(["jc", "jc/Kicks"]);
+    f = addFolder(f, "A/B/C/D");
+    expect(f.names).toEqual(["jc", "jc/Kicks", "A", "A/B", "A/B/C"]);
+  });
+  it("lists each folder after the one it is inside, counts what is inside, and hides what a shut folder holds", () => {
+    let f = addFolder(addFolder(addFolder(EMPTY, "Drums"), "Bass"), "Drums/Kicks");
+    f = fileSounds(fileSounds(f, ["a"], "Drums/Kicks"), ["b"], "Drums");
+    const g = grouped(toggleFolder(f, "Drums"), [{ id: "a" }, { id: "b" }, { id: "c" }]);
+    expect(g.folders.map((x) => [x.name, x.label, x.depth, x.count, x.hidden])).toEqual([["Drums", "Drums", 0, 2, false], ["Drums/Kicks", "Kicks", 1, 1, true], ["Bass", "Bass", 0, 0, false]]);
+    expect(g.loose.map((x) => x.id)).toEqual(["c"]);
+  });
+  it("renames and removes a folder together with the folders inside it", () => {
+    let f = fileSounds(fileSounds(EMPTY, ["a"], "Drums/Kicks"), ["b"], "Drums");
+    const r = renameFolder(f, "Drums", "Kit");
+    expect(r.names).toEqual(["Kit", "Kit/Kicks"]);
+    expect(r.of).toEqual({ a: "Kit/Kicks", b: "Kit" });
+    f = removeFolder(r, "Kit");
+    expect(f.names).toEqual([]);
+    expect(f.of).toEqual({});
+    expect(tidyFolders({ names: ["X/Y"], of: { a: "x/y" }, shut: ["X"] })).toEqual({ names: ["X", "X/Y"], of: { a: "X/Y" }, shut: ["X"] });
   });
 });

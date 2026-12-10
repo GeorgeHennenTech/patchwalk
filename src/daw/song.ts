@@ -104,6 +104,13 @@ export function addTrack(s: Song, kind: Track["kind"], sound = "Soft pad"): Song
   const id = freeId(s.tracks.map((t) => t.id), "t"), t = track(id, kind, kind === "drums" ? "Drums" : kind === "audio" ? "Audio" : sound);
   return { ...s, tracks: [...s.tracks, t.kind === "synth" ? { ...t, patch: { ...soundPatch(sound), bpm: s.bpm } } : t] };
 }
+/** A copy of a track, put straight under it: its sound, effects, clips, automation and settings. Refused when the song is full. */
+export function duplicateTrack(s: Song, id: string): { song: Song; track: string } | undefined {
+  const i = s.tracks.findIndex((t) => t.id === id);
+  if (i < 0 || s.tracks.length >= MAX_TRACKS) return undefined;
+  const made = freeId(s.tracks.map((t) => t.id), "t"), copy = { ...(JSON.parse(JSON.stringify(s.tracks[i])) as Track), id: made };
+  return { song: { ...s, tracks: [...s.tracks.slice(0, i + 1), copy, ...s.tracks.slice(i + 1)] }, track: made };
+}
 /** Move a track to another place in the list (0 is the top). Everything that names a track goes by its id, so nothing else changes. */
 export function moveTrack(s: Song, id: string, to: number): Song {
   const from = s.tracks.findIndex((t) => t.id === id);

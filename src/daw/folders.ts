@@ -10,30 +10,45 @@ export interface Folders {
   /** Folders folded shut. */
   shut: string[];
 }
-export const FOLDERS_MOST = 60, FOLDER_NAME_MOST = 40;
+/** A folder's name is its path: "JC/Kicks" is the folder Kicks inside the folder JC. Three levels at most. */
+export const FOLDERS_MOST = 200, FOLDER_NAME_MOST = 40, FOLDER_DEPTH = 3;
 export const NO_FOLDERS: Folders = { names: [], of: {}, shut: [] };
 
 /** A typed folder name made safe: trimmed, one line, not too long. Empty when nothing usable is left. */
-export const folderName = (raw: string): string => raw.replace(/\s+/g, " ").trim().slice(0, FOLDER_NAME_MOST);
+export const folderName = (raw: string): string => raw.split("/").map((p) => p.replace(/\s+/g, " ").trim().slice(0, FOLDER_NAME_MOST)).filter(Boolean).slice(0, FOLDER_DEPTH).join("/");
+/** The last part of a folder's path (what is shown), the folder it is inside ("" at the top), and how deep it is (0 at the top). */
+export const leafOf = (name: string): string => name.split("/").pop() ?? "";
+export const parentOf = (name: string): string => name.split("/").slice(0, -1).join("/");
+export const depthOf = (name: string): number => name.split("/").length - 1;
+const under = (name: string, top: string) => name === top || name.startsWith(`${top}/`);
 const same = (a: string, b: string) => a.toLowerCase() === b.toLowerCase();
 const find = (f: Folders, name: string) => f.names.find((n) => same(n, name));
 
 /** A new folder. Unchanged when the name is empty, already taken (whatever its capitals) or there are too many. */
 export function addFolder(f: Folders, raw: string): Folders {
   const name = folderName(raw);
-  return !name || find(f, name) || f.names.length >= FOLDERS_MOST ? f : { ...f, names: [...f.names, name] };
+  if (!name || find(f, name)) return f;
+  // the folders it sits inside are made too, and one already there keeps its own spelling
+  let names = f.names, at = "";
+  for (const p of name.split("/")) { const want = at ? `${at}/${p}` : p, have = names.find((n) => same(n, want)); if (have) at = have; else { names = [...names, want]; at = want; } }
+  return names.length > FOLDERS_MOST ? f : { ...f, names };
 }
 /** A folder under a new name; its sounds stay in it. Unchanged when the new name is empty or taken by another. */
 export function renameFolder(f: Folders, from: string, raw: string): Folders {
   const to = folderName(raw), old = find(f, from), taken = find(f, to);
   if (!old || !to || (taken && taken !== old) || to === old) return f;
-  return { names: f.names.map((n) => (n === old ? to : n)), of: Object.fromEntries(Object.entries(f.of).map(([id, n]) => [id, n === old ? to : n])), shut: f.shut.map((n) => (n === old ? to : n)) };
+  const re = (n: string) => (under(n, old) ? to + n.slice(old.length) : n); // the folders inside it move with it
+  if (f.names.some((n) => under(n, old) && depthOf(re(n)) >= FOLDER_DEPTH)) return f;
+  const moved: Folders = { names: f.names.map(re), of: Object.fromEntries(Object.entries(f.of).map(([id, n]) => [id, re(n)])), shut: f.shut.map(re) };
+  // a folder renamed into another gets the folders it now sits inside, if they are not there
+  const up = to.split("/").slice(0, -1).map((_, k, all) => all.slice(0, k + 1).join("/")).filter((a) => !moved.names.some((n) => same(n, a)));
+  return up.length ? { ...moved, names: [...moved.names, ...up] } : moved;
 }
 /** A folder taken away. Its sounds are not deleted: they become loose. */
 export function removeFolder(f: Folders, name: string): Folders {
   const old = find(f, name);
   if (!old) return f;
-  return { names: f.names.filter((n) => n !== old), of: Object.fromEntries(Object.entries(f.of).filter(([, n]) => n !== old)), shut: f.shut.filter((n) => n !== old) };
+  return { names: f.names.filter((n) => !under(n, old)), of: Object.fromEntries(Object.entries(f.of).filter(([, n]) => !under(n, old))), shut: f.shut.filter((n) => !under(n, old)) };
 }
 /** Sounds put in a folder, which is made if it is not there; an empty name takes them out of their folders. */
 export function fileSounds(f: Folders, ids: readonly string[], raw: string): Folders {
@@ -47,10 +62,15 @@ export const toggleFolder = (f: Folders, name: string): Folders => ({ ...f, shut
 export const folderOf = (f: Folders, id: string): string => f.of[id] ?? "";
 
 /** The sounds sorted into their folders (in folder order, empty ones included) and the loose ones. */
-export function grouped<T extends { id: string }>(f: Folders, sounds: readonly T[]): { folders: { name: string; sounds: T[]; shut: boolean }[]; loose: T[] } {
+export interface FolderRow<T> { name: string; /** the last part of the path */ label: string; depth: number; sounds: T[]; /** its own sounds and those of the folders inside it */ count: number; shut: boolean; /** a folder it sits inside is folded shut */ hidden: boolean }
+export function grouped<T extends { id: string }>(f: Folders, sounds: readonly T[]): { folders: FolderRow<T>[]; loose: T[] } {
   const by = new Map<string, T[]>(f.names.map((n) => [n, []])), loose: T[] = [];
   for (const s of sounds) { const list = by.get(f.of[s.id] ?? ""); if (list) list.push(s); else loose.push(s); }
-  return { folders: f.names.map((name) => ({ name, sounds: by.get(name)!, shut: f.shut.includes(name) })), loose };
+  // each folder straight after the folder it is inside, otherwise in the order they were made
+  const order: string[] = [], walk = (top: string) => { for (const n of f.names) if (parentOf(n) === top) { order.push(n); walk(n); } };
+  walk("");
+  for (const n of f.names) if (!order.includes(n)) order.push(n);
+  return { folders: order.map((name) => ({ name, label: leafOf(name), depth: depthOf(name), sounds: by.get(name)!, count: f.names.filter((n) => under(n, name)).reduce((sum, n) => sum + by.get(n)!.length, 0), shut: f.shut.includes(name), hidden: f.shut.some((x) => x !== name && under(name, x)) })), loose };
 }
 
 /** Stored data made safe: names tidied and unique, sounds only in folders that exist. `have` drops sounds that are gone. */
@@ -88,10 +108,10 @@ export const kindOf = (name: string): string => { const w = words(name); return 
 /** Sample packs the owner files by their initials: the tag as it appears in a file's name or path. */
 const PACK_WORDS: [string, RegExp][] = [["JC", / (jc|jade ?cicada) /], ["RL", / (rl|resonant ?language) /]];
 export const packOf = (name: string): string => { const w = words(name); return PACK_WORDS.find(([, re]) => re.test(w))?.[0] ?? ""; };
-/** The folder a sound's name (and, when given, the path it came from) suggests: "JC Kicks", "Snares", "RL"; "" when it says nothing. */
+/** The folder a sound's name (and, when given, the path it came from) suggests: "JC/Kicks" (Kicks inside JC), "Snares", "RL"; "" when it says nothing. */
 export function guessFolder(name: string, path = ""): string {
   const pack = packOf(`${path} ${name}`), kind = kindOf(name) || kindOf(path.split("/").slice(0, -1).join(" "));
-  return folderName(pack && kind ? `${pack} ${kind}` : pack || kind);
+  return folderName(pack && kind ? `${pack}/${kind}` : pack || kind);
 }
 /** Every loose sound filed where its name suggests. Sounds already in a folder, and names that say nothing, are left alone. */
 export function autoFile(f: Folders, sounds: readonly { id: string; name: string }[]): { folders: Folders; moved: number; left: number } {

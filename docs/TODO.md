@@ -273,6 +273,8 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Number boxes: let macros move them; show the moved value on the box while a source moves it
 - [x] Studio: save your own clips (one or several together) and drag them onto a track (10 Dec 2026).
 - [ ] Studio, saved clips: drag a clip from the arrangement into the browser; keep them in the shared library and with the account; carry a synth track's sound or the track's effects.
+- [x] Synth: built-in presets in folders; first folder Acid, six sounds (10 Dec 2026).
+- [ ] Owner: listen to the six acid presets and say what is off; more preset folders (reese, sub, pluck, wobble).
 - [ ] Lessons, next chapters in order: "When digital sound goes wrong", "Expression", "One delay, many effects", then the rest of the ten (`docs/CURRICULUM.md`, last section)
 - [ ] Write the 85 or so lessons from `docs/LESSON_IDEAS.md` that need nothing built (FM, ring and distortion, sync and formants, drum layers and breaks, expressive playing)
 - [ ] Small builds that each open several lessons (click source, peak and RMS meter, Q readout, invert on Osc B, flanger time knob, distortion bias, sample-and-hold LFO, per-note random, response curves, reverb freeze, sampler reverse, ghost strength, slice names): list in `docs/LESSON_IDEAS.md`

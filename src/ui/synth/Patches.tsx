@@ -3,6 +3,7 @@ import { INITIAL } from "../../synth/params";
 import { useRef, useState } from "react";
 import { deletePatch, fromFile, loadPatches, savePatch, toFile, type Patch } from "../../synth/patches";
 import type { Synth } from "../../synth/useSynth";
+import { PRESETS, PRESET_FOLDERS, type Preset } from "../../synth/presets";
 
 export function PatchBar({ synth }: { synth: Synth }) {
   const [list, setList] = useState<Patch[]>(() => loadPatches());
@@ -17,7 +18,19 @@ export function PatchBar({ synth }: { synth: Synth }) {
     if (!got) { setNote("That file is not a Patchwalk patch."); return; }
     synth.reset(got.state); setName(got.name); setNote(`Opened “${got.name}” from the file. Save it to keep it here.`);
   };
+  const preset = (p: Preset) => { synth.reset({ ...p.state, bpm: synth.state.bpm }); setName(""); setNote(`Loaded the preset “${p.name}”. Change it freely; save it under My patches to keep your version.`); };
   return (
+    <>
+    <details className="preset-bar">
+      <summary>Presets ({PRESETS.length}): ready-made sounds to load</summary>
+      {PRESET_FOLDERS.map((f) => (
+        <details key={f} className="preset-folder" open={PRESET_FOLDERS.length === 1}>
+          <summary>{f} ({PRESETS.filter((p) => p.folder === f).length})</summary>
+          <ul>{PRESETS.filter((p) => p.folder === f).map((p) => <li key={p.name}><button className="link" onClick={() => preset(p)} title={p.about}>Load</button> <strong>{p.name}</strong> <span className="muted">{p.about}</span></li>)}</ul>
+        </details>
+      ))}
+      <p className="muted">Our own settings on this synth, not copies of any instrument or of anyone's preset. Loading one replaces the sound that is on the synth now (the tempo is kept).</p>
+    </details>
     <details className="patch-bar">
       <summary>My patches ({list.length}): save, load, or Init (start from scratch)</summary>
       <form onSubmit={(e) => { e.preventDefault(); save(); }}>
@@ -38,5 +51,6 @@ export function PatchBar({ synth }: { synth: Synth }) {
       )}
       <p className="muted">Kept in this browser only. Download a patch to move it to another computer. These are sounds on this practice synth, not Serum presets.</p>
     </details>
+    </>
   );
 }

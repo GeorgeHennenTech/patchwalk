@@ -927,6 +927,11 @@ body.dragging-source .knob { outline: 2px dashed var(--line); outline-offset: -2
 .fx-move button:disabled { opacity: 0.3; cursor: default; }
 
 /* Saved patches under the whole synth. */
+.preset-bar { margin: 10px 0 4px; padding: 8px 12px; border: 2px solid var(--thread); border-radius: 12px; }
+.preset-bar summary { cursor: pointer; font-weight: 700; }
+.preset-folder { margin: 6px 0 2px 8px; }
+.preset-bar ul { list-style: none; padding: 0; margin: 6px 0; display: grid; gap: 6px; }
+.preset-bar li { line-height: 1.35; }
 .patch-bar { margin: 10px 0 4px; padding: 8px 12px; border: 2px solid var(--thread); border-radius: 12px; }
 .patch-bar summary { cursor: pointer; font-weight: 700; }
 .patch-bar form { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 6px; }

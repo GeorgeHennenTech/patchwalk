@@ -765,3 +765,6 @@ The owner asked for their imported samples to be organised and their JC and RL p
 
 ## 10 Dec 2026: "My patches" always shown
 The patch bar (save, load, Init) is now under the synth on every lesson step and every Studio track synth; the Studio synth bar has an Init button. Tested by `e2e/init.e2e.ts`. Not used by hand.
+
+## 10 Dec 2026: each filter panel draws its own filter
+Both filter panels used to draw the combined curve, which looked like filter 2 copying filter 1. Each now draws its own (solid) with the pair dashed behind; filter 2 has a draggable dot. Sound was never wrong.

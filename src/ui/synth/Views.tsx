@@ -175,7 +175,11 @@ function vowelSource(s: SynthState): string {
   return `This is the vowel of ${vowelWord(s)}: the average for ${who} voices measured by ${study}.`;
 }
 
-export function FilterCurve({ synth, note, spot, compact }: { synth: Synth; note: number | null; spot?: boolean; compact?: boolean }) {
+/**
+ * `which` draws one filter by itself (its own panel in the rack), with the two together faint behind it when both
+ * are on; left out, the curve is both together, which is what is heard.
+ */
+export function FilterCurve({ synth, note, spot, compact, which }: { synth: Synth; note: number | null; spot?: boolean; compact?: boolean; which?: 1 | 2 }) {
   const ref = useRef<HTMLCanvasElement>(null);
   const buf = useRef(new Float32Array(2048));
   const drag = useRef<{ y: number; resonance: number } | null>(null);
@@ -200,26 +204,45 @@ export function FilterCurve({ synth, note, spot, compact }: { synth: Synth; note
       }
       g.lineTo(w, h); g.fill(); g.globalAlpha = 1;
     }
-    g.strokeStyle = line; g.lineWidth = 2.5; g.beginPath();
-    for (let x = 0; x <= w; x++) {
-      const y = curveY(filterResponseDb(playing, curveHz(x / w), note, rate)) * h;
-      x === 0 ? g.moveTo(x, y) : g.lineTo(x, y);
-    }
-    g.stroke();
-    if (s.filterOn && isVowel(playing.filterType)) {
+    const both = playing;
+    // one filter by itself: the other switched off (filter 2 alone is drawn as if in a row, where it stands by itself)
+    const alone: SynthState = which === 1 ? { ...both, filter2On: false } : which === 2 ? { ...both, filterOn: false, filterRoute: "series" } : both;
+    const trace = (st: SynthState) => {
+      g.beginPath();
+      for (let x = 0; x <= w; x++) {
+        const y = curveY(filterResponseDb(st, curveHz(x / w), note, rate)) * h;
+        x === 0 ? g.moveTo(x, y) : g.lineTo(x, y);
+      }
+      g.stroke();
+    };
+    if (which && both.filterOn && both.filter2On) { g.strokeStyle = line; g.globalAlpha = 0.35; g.lineWidth = 1.5; g.setLineDash([4, 4]); trace(both); g.setLineDash([]); g.globalAlpha = 1; }
+    g.strokeStyle = line; g.lineWidth = 2.5; trace(alone);
+    if (which === 2) {
+      if (s.filter2On) {
+        const hz = Math.min(20000, Math.max(20, both.cutoff2));
+        g.fillStyle = line; g.beginPath(); g.arc(curveX(hz) * w, curveY(filterResponseDb(alone, hz, note, rate)) * h, 7, 0, 2 * Math.PI); g.fill();
+        g.strokeStyle = "#fff"; g.lineWidth = 2; g.stroke();
+      }
+    } else if (s.filterOn && isVowel(playing.filterType)) {
       // a dot on each peak; they are moved by the knobs, not by dragging
       g.fillStyle = line;
       const peaks = playing.filterType === "throat" ? throat(playing, rate).stages : formants(playing, rate).filter((p) => p.gain !== 0);
-      for (const p of peaks) { g.beginPath(); g.arc(curveX(p.hz) * w, curveY(filterResponseDb(playing, p.hz, note, rate)) * h, 4.5, 0, 2 * Math.PI); g.fill(); }
+      for (const p of peaks) { g.beginPath(); g.arc(curveX(p.hz) * w, curveY(filterResponseDb(alone, p.hz, note, rate)) * h, 4.5, 0, 2 * Math.PI); g.fill(); }
     } else if (s.filterOn) {
       const hz = effectiveCutoff(playing, note, rate);
-      g.fillStyle = line; g.beginPath(); g.arc(curveX(hz) * w, curveY(filterResponseDb(playing, hz, note, rate)) * h, 7, 0, 2 * Math.PI); g.fill();
+      g.fillStyle = line; g.beginPath(); g.arc(curveX(hz) * w, curveY(filterResponseDb(alone, hz, note, rate)) * h, 7, 0, 2 * Math.PI); g.fill();
       g.strokeStyle = "#fff"; g.lineWidth = 2; g.stroke();
     }
   }, true);
   const move = (e: React.PointerEvent<HTMLCanvasElement>) => {
-    if (!drag.current || !s.filterOn || isVowel(s.filterType)) return;
+    if (!drag.current) return;
     const box = e.currentTarget.getBoundingClientRect();
+    if (which === 2) {
+      if (!s.filter2On) return;
+      synth.setState({ cutoff2: Math.round(Math.min(20000, Math.max(20, curveHz((e.clientX - box.left) / box.width)))), resonance2: Math.round(Math.min(100, Math.max(0, drag.current.resonance + ((drag.current.y - e.clientY) / box.height) * 150))) });
+      return;
+    }
+    if (!s.filterOn || isVowel(s.filterType)) return;
     // Undo key tracking so the dot, which is drawn at the tracked cutoff, stays under the pointer.
     const follow = effectiveCutoff({ cutoff: 1000, keyTrack: s.keyTrack }, note) / 1000;
     // (the dot is drawn at the moving cutoff, but dragging sets the knob itself)
@@ -229,8 +252,8 @@ export function FilterCurve({ synth, note, spot, compact }: { synth: Synth; note
   };
   return (
     <figure className={`view curve${spot ? " spot" : ""}${compact ? " compact" : ""}`}>
-      <canvas ref={ref} role="img" aria-label="Filter curve. Drag the dot sideways to move the cutoff and up or down to change the resonance."
-        onPointerDown={(e) => { if (!s.filterOn || isVowel(s.filterType)) return; e.currentTarget.setPointerCapture(e.pointerId); drag.current = { y: e.clientY, resonance: s.resonance }; synth.flag("curve"); move(e); }}
+      <canvas ref={ref} role="img" data-which={which ?? "both"} title={which ? `Filter ${which} by itself${s.filterOn && s.filter2On ? "; the dashed line is the two together, which is what you hear" : ""}` : undefined} aria-label="Filter curve. Drag the dot sideways to move the cutoff and up or down to change the resonance."
+        onPointerDown={(e) => { if (which === 2 ? !s.filter2On : !s.filterOn || isVowel(s.filterType)) return; e.currentTarget.setPointerCapture(e.pointerId); drag.current = { y: e.clientY, resonance: which === 2 ? s.resonance2 : s.resonance }; if (which !== 2) synth.flag("curve"); move(e); }}
         onPointerMove={move} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }} />
       {!compact && <figcaption>{s.filterOn && s.filterType === "throat" ? "Filter curve: the first three vowel peaks one after another. Everything under the first peak passes and the top falls away. Growl bends the wave between the peaks, which adds harmonics the curve does not show. " + vowelSource(s) : s.filterOn && isVowel(s.filterType) ? "Filter curve: peaks placed where a voice has them for this vowel. Each dot is one peak. Vowel moves them, Resonance sharpens them, Peak shift slides them all. " + vowelSource(s) : s.filterOn ? "Filter curve: how much gets through at each frequency. Drag the dot: sideways moves the cutoff, up and down sets the resonance. The faint shape is the live sound." : "Filter curve: flat, because the filter is off and everything gets through."}</figcaption>}
     </figure>

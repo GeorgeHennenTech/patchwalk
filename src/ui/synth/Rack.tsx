@@ -108,7 +108,7 @@ function Display({ module, synth, note }: { module: Module; synth: Synth; note: 
     frame = requestAnimationFrame(loop);
     return () => cancelAnimationFrame(frame);
   }, [moving, module.id]);
-  if (module.id === "filter" || module.id === "filter2") return <FilterCurve synth={synth} note={note} compact />;
+  if (module.id === "filter" || module.id === "filter2") return <FilterCurve synth={synth} note={note} compact which={module.id === "filter" ? 1 : 2} />;
   if (!d) return null;
   if (module.source?.startsWith("lfo") && isDrawn(synth.state[`${module.source as "lfo1"}Shape`])) return <LfoDraw id={module.source as "lfo1"} synth={synth} />;
   return <svg className="mod-wave" viewBox="0 0 200 64" preserveAspectRatio="none" role="img" aria-label={`${module.name} wave`}>{module.source?.startsWith("lfo") && <line className="mod-mid" x1="0" x2="200" y1="32" y2="32" />}<path ref={wave} d={d} />{module.source?.startsWith("lfo") && <Playhead id={module.source as "lfo1"} synth={synth} width={100} height={64} />}</svg>;

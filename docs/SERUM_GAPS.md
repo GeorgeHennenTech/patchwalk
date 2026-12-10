@@ -33,6 +33,31 @@ none of those yet.
 
 ---
 
+## Status check, 10 Dec 2026 (rows below were written on 14 Nov and are NOT all current)
+
+**Closed since the rows below were written** (see CLAUDE.md for each): Osc C; pan on A, B, C, sub and noise; Osc B
+unison, warp, wavetable; wavetable editor, import, formula parser and user tables (512 harmonics); 33 built-in
+tables; warp modes Flip, Steps, Fold, Circuit fold; second filter with series/parallel routing; Peak and Shelf
+types; vowel filters (Vowel, Vowel pad, Throat, Growl, measured voices); per-source "through the filter";
+flanger, phaser, reorderable effects; plate reverb; mono, legato, glide; mod wheel, bend wheel, MIDI input;
+aux source on matrix rows; arpeggiator; drawn smooth LFO shape; LFO speed in 19 note lengths; octave, semitone
+and voices as destinations; the Studio (clips, piano roll, sampler, audio tracks).
+
+**Still open, in the order that would matter most:** (1) sample, multisample, granular and spectral oscillators
+in the synth itself (the Studio has a sampler; the synth has none); (2) ten more LFOs/envelopes' worth of
+modulation: Env 3-4, LFO 4-10, macros 5-8, LFO types (Chaos, S&H), Envelope mode, Mono, delay/smooth, Direction;
+(3) the rest of the modulation sources (aftertouch, release velocity, MPE, note-on random, alternate, voice
+index/mod, fixed) and matrix row features (curve, bypass, invert, 64 rows, macros as ordinary rows); (4) the
+filter's Var knob, ~80 filter types, FAT, clean mode, filter pan/mix/level; (5) about 30 oscillator warp modes
+(Remap, Odd/Even, in-oscillator filters and distortions, PD/AM/RM/FM from more sources, FM types) and two warp
+slots; (6) unison mode, range, stack, blend, 16 voices, unison on warp and position; (7) MIX page with
+buses, direct output, effect busses and splitters; (8) missing effects (Bode, Convolve, Hyper, Dimension,
+Splitter) and deeper versions of ours (delay modes, EQ band types, reverb types, multiband compressor);
+(9) voicing (poly limit, voice stealing, glide curve and scaled); (10) clip player (the Studio is a better
+version of it, so probably skip), preset browser, hybridize, undo, typed values, parameter lock.
+
+---
+
 ## 1. Oscillators in general (pages 17, 28-36)
 
 Already covered: switching an oscillator on and off; OCT, SEM and FIN pitch controls; LEVEL (Osc A and B).

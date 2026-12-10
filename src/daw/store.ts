@@ -20,7 +20,7 @@ export const withoutSaved = (list: Pattern[], name: string): Pattern[] => list.f
 export const storeSaved = (list: Pattern[]): void => write(SAVED, list);
 
 // Songs: the one being worked on, and the ones saved under a name.
-import { tidySong, type Song } from "./song";
+import { tidyPart, tidySong, type PartClip, type Song } from "./song";
 import { tidyDevices, type Device } from "./devices";
 const SONG = "patchwalk.song.v1", SONGS = "patchwalk.songs.v1", MOST_SONGS = 20;
 export const loadSong = (): Song | undefined => tidySong(read(SONG));
@@ -56,6 +56,23 @@ export function tidyRack(raw: unknown): Rack | undefined {
 const list = <T>(key: string, tidy: (raw: unknown) => T | undefined): T[] => { const raw = read(key); return Array.isArray(raw) ? raw.map(tidy).filter((x): x is T => !!x) : []; };
 /** Add to a list of named things: the same name replaces the old one, newest first. */
 export const withNamed = <T extends { name: string }>(all: T[], item: T): T[] => [item, ...all.filter((x) => x.name !== item.name)].slice(0, MOST_KEPT);
+/**
+ * A part: one clip or several kept together, as written (a sixteen-bar drum part is four clips). Drum parts
+ * may carry the rack they were written on, as a Live Clip carries its track's devices.
+ */
+export interface Part { name: string; kind: "drums" | "synth"; bpm: number; swing: number; clips: PartClip[]; /** the pads' names when it was saved */ pads?: string[]; rack?: Pad[] }
+const PARTS = "patchwalk.parts.v1";
+export function tidySavedPart(raw: unknown): Part | undefined {
+  if (!raw || typeof raw !== "object") return undefined;
+  const r = raw as Partial<Part>, kind = r.kind === "synth" ? "synth" : "drums", clips = tidyPart(kind, r.clips);
+  if (!clips.length) return undefined;
+  return { name: typeof r.name === "string" && r.name.trim() ? r.name.trim().slice(0, 40) : "Clip", kind, bpm: Math.min(200, Math.max(60, Math.round(Number(r.bpm) || 120))), swing: Math.min(75, Math.max(0, Math.round(Number(r.swing) || 0))), clips,
+    ...(kind === "drums" && Array.isArray(r.pads) ? { pads: r.pads.slice(0, 16).map((x) => String(x).slice(0, 24)) } : {}), ...(kind === "drums" && tidyPads(r.rack).length ? { rack: tidyPads(r.rack) } : {}) };
+}
+/** A saved break as a part of one clip, so it can be dropped on a lane like any other. */
+export const breakAsPart = (b: Break): Part => ({ name: b.name, kind: "drums", bpm: b.bpm, swing: b.swing, clips: [{ at: 0, bars: b.bars, ...(b.grid ? { grid: b.grid } : {}), rows: b.rows }], pads: b.pads, ...(b.rack ? { rack: b.rack } : {}) });
+export const loadParts = (): Part[] => list(PARTS, tidySavedPart);
+export const storeParts = (all: Part[]): void => write(PARTS, all);
 export const loadBreaks = (): Break[] => list(BREAKS, tidyBreak);
 export const storeBreaks = (all: Break[]): void => write(BREAKS, all);
 export const loadRacks = (): Rack[] => list(RACKS, tidyRack);

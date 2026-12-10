@@ -777,3 +777,6 @@ Built, measured and live. A synced LFO has nineteen note lengths (dotted and tri
 
 ## 10 Dec 2026: sources can move octave, semitone and voices
 The number boxes are modulation destinations now (A, B, C, and the sub's octave), moved in whole steps; a moving voice count no longer restarts the note. Details in CLAUDE.md under the same date. Macros still cannot move a box.
+
+## 10 Dec 2026: Your clips (saved parts)
+A clip or several clips can be saved under a name ("Save to Your clips…", "Save all N clips on this track…" in the Clip view) and dragged from the browser's Clips list onto a track at a bar, or double-clicked. Rules in `song.ts` (`placePart`), storage in `store.ts` (`patchwalk.parts.v1`). Browser only; not in the shared library. Ableton equivalent: Live Clips, manual pp. 92-93. See the CLAUDE.md entry of the same date.

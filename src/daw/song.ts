@@ -138,6 +138,57 @@ export const setPatch = (s: Song, id: string, patch: SynthState): Song => withTr
 export const setSongTempo = (s: Song, bpm: number): Song => { const b = clamp(Math.round(bpm), BPM_MIN, BPM_MAX); return { ...s, bpm: b, tracks: s.tracks.map((t) => (t.kind === "synth" ? { ...t, patch: { ...t.patch, bpm: b } } : t)) }; };
 export const setSongSwing = (s: Song, swing: number): Song => ({ ...s, swing: clamp(Math.round(swing), 0, SWING_MAX) });
 /** Change the song's length. Clips that would no longer fit are removed. */
+/**
+ * One clip of a saved part: where it sits from the part's first bar, and what is in it. Drum rows go by pad
+ * order, not pad id, so a part fits any track's rack.
+ */
+export interface PartClip { at: number; bars: number; rows?: Hit[][]; grid?: 12 | 24; notes?: NoteEv[] }
+/** The chosen clips of a track as a part: in order, counted from the first one's start. Audio clips are left out. */
+export function partOf(t: Track, ids: readonly string[]): PartClip[] {
+  if (t.kind === "audio") return [];
+  const clips = [...t.clips].filter((c) => ids.includes(c.id)).sort((a, b) => a.start - b.start), from = clips[0]?.start ?? 0;
+  return clips.map((c) => ("hits" in c
+    ? { at: c.start - from, bars: c.bars, ...(c.grid ? { grid: c.grid } : {}), rows: (t as DrumTrack).pads.map((pad) => tidySteps(c.hits[pad.id], clipSteps(c))) }
+    : { at: c.start - from, bars: c.bars, notes: (c as SynthClip).notes.map((n) => ({ ...n })) }));
+}
+/** A part read from storage, made safe: clips of a legal length that do not overlap, at most 64, within 32 bars. */
+export function tidyPart(kind: "drums" | "synth", raw: unknown): PartClip[] {
+  const out: PartClip[] = [];
+  for (const x of (Array.isArray(raw) ? raw : []).slice(0, 64) as Partial<PartClip>[]) {
+    if (!x || typeof x !== "object") continue;
+    const at = snapBar(Number(x.at)), bars = snapBar(Number(x.bars));
+    if (!Number.isFinite(at) || at < 0 || !okBars(kind, bars) || at + bars > SONG_BARS.at(-1)! || out.some((o) => at < o.at + o.bars && o.at < at + bars)) continue;
+    if (kind === "drums") { const grid = x.grid === 12 || x.grid === 24 ? x.grid : undefined, steps = Math.round(bars * (grid ?? STEPS_PER_BAR)); if (!Array.isArray(x.rows)) continue; out.push({ at, bars, ...(grid ? { grid } : {}), rows: x.rows.slice(0, 16).map((r) => tidySteps(r, steps)) }); }
+    else { const steps = bars * STEPS_PER_BAR; out.push({ at, bars, notes: (Array.isArray(x.notes) ? x.notes : []).filter((n) => n && [n.note, n.start, n.length].every(Number.isFinite) && n.start >= 0 && n.start < steps).slice(0, 512).map((n) => tidyNote({ ...n, velocity: Number(n.velocity) || 100 }, steps)) }); }
+  }
+  return out.sort((a, b) => a.at - b.at);
+}
+/** How many bars a part covers, first clip's start to last clip's end. */
+export const partBars = (part: readonly PartClip[]): number => part.reduce((m, c) => Math.max(m, c.at + c.bars), 0);
+/**
+ * Put a part on a track with its first clip at `atBar`. Every clip must land on empty bars; with `search` the
+ * part goes to the first place from there where it fits. A song too short for it grows to the next length
+ * that holds it. Says why when it cannot be done.
+ */
+export function placePart(s: Song, trackId: string, kind: "drums" | "synth", part: readonly PartClip[], atBar: number, search = false): { song: Song; clips: string[]; grew: boolean } | { why: string } {
+  const t = trackOf(s, trackId), long = partBars(part), most = SONG_BARS.at(-1)!;
+  if (!t) return { why: "Select a track first." };
+  if (t.kind !== kind) return { why: kind === "drums" ? "That is a drum clip: it goes on a drum track." : "That is a clip of notes: it goes on a synth track." };
+  if (!part.length) return { why: "There is nothing in it." };
+  const fits = (bar: number) => bar + long <= most && part.every((c) => isFree({ ...s, bars: most }, t, bar + c.at, c.bars));
+  let bar = Math.max(0, snapBar(atBar));
+  if (search) while (bar + long <= most && !fits(bar)) bar = Math.floor(bar) + 1;
+  if (bar + long > most) return { why: search ? `There is no empty stretch of ${long} bars on this track.` : `It is ${long} bars long, and a song ends at bar ${most}.` };
+  if (!fits(bar)) return { why: "Other clips are in the way there. Drop it on empty bars." };
+  const bars = SONG_BARS.find((b) => b >= Math.max(s.bars, bar + long)) ?? most, ids: string[] = [];
+  const song = withTrack({ ...s, bars }, trackId, (x) => {
+    const made = part.map((c): Clip => { const id = freeId([...x.clips.map((k) => k.id), ...ids], "c"); ids.push(id);
+      return x.kind === "drums"
+        ? { id, start: bar + c.at, bars: c.bars, ...(c.grid ? { grid: c.grid } : {}), hits: Object.fromEntries(x.pads.map((pad, i) => [pad.id, tidySteps(c.rows?.[i], Math.round(c.bars * (c.grid ?? STEPS_PER_BAR)))])) }
+        : { id, start: bar + c.at, bars: c.bars, notes: (c.notes ?? []).map((n) => tidyNote(n, c.bars * STEPS_PER_BAR)) }; });
+    return { ...x, clips: [...x.clips, ...made] } as Track; });
+  return { song, clips: ids, grew: bars > s.bars };
+}
 export const setSongBars = (s: Song, bars: number): Song => ({ ...s, bars, tracks: s.tracks.map((t) => ({ ...t, clips: t.clips.filter((c) => c.start + c.bars <= bars) } as Track)) });
 
 /** Put a new one-bar clip on a track at a bar. Gives back the song and the clip's id, or nothing when the bar is taken. */

@@ -375,6 +375,9 @@ export function readWav(bytes: Uint8Array): { samples: Float32Array; rate: numbe
     const id = tag(at), size = v.getUint32(at + 4, true), body = at + 8;
     if (id === "fmt ") { format = v.getUint16(body, true); channels = Math.max(1, v.getUint16(body + 2, true)); rate = v.getUint32(body + 4, true); bits = v.getUint16(body + 14, true); if (format === 0xfffe && size >= 26) format = v.getUint16(body + 24, true); }
     else if (id === "data") {
+      // only plain numbers and 32-bit floats are read here; anything else (64-bit floats, compressed kinds) is left to the browser's own reader
+      if (!((format === 1 && [8, 16, 24, 32].includes(bits)) || (format === 3 && (bits === 32 || bits === 64)))) return undefined;
+      if (format === 3 && bits === 64) { const st = 8 * channels, n = Math.floor(Math.min(size, bytes.length - body) / st), out = new Float32Array(n); for (let i = 0; i < n; i++) out[i] = v.getFloat64(body + i * st, true); return { samples: out, rate }; }
       const step = (bits / 8) * channels, n = Math.floor(Math.min(size, bytes.length - body) / step), samples = new Float32Array(n);
       for (let i = 0; i < n; i++) { const p = body + i * step; samples[i] = format === 3 ? v.getFloat32(p, true) : bits === 8 ? (v.getUint8(p) - 128) / 128 : bits === 16 ? v.getInt16(p, true) / 32768 : bits === 24 ? ((v.getUint8(p) | (v.getUint8(p + 1) << 8) | (v.getInt8(p + 2) << 16))) / 8388608 : v.getInt32(p, true) / 2147483648; }
       return { samples, rate };

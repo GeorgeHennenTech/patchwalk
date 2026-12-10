@@ -8,7 +8,7 @@ export function PatchBar({ synth }: { synth: Synth }) {
   const [list, setList] = useState<Patch[]>(() => loadPatches());
   const [name, setName] = useState(""), [note, setNote] = useState<string>();
   const file = useRef<HTMLInputElement>(null);
-  const save = () => { setList(savePatch(name, synth.state, Date.now())); setNote(`Saved “${name.trim() || "Untitled"}”.`); };
+  const save = () => { const tidy = name.trim().slice(0, 40) || "Untitled", kept = savePatch(name, synth.state, Date.now()); setList(kept); setNote(kept.some((p) => p.name === tidy) ? `Saved “${tidy}”.` : "That could not be saved: this browser\u2019s storage is full or switched off. Download the patch as a file instead."); };
   const load = (p: Patch) => { synth.reset(p.state); setName(p.name); setNote(`Loaded “${p.name}”.`); };
   const download = (p: Patch) => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([toFile(p)], { type: "application/json" })); a.download = `${p.name.replace(/[^\w-]+/g, "_")}.patchwalk.json`; a.click(); URL.revokeObjectURL(a.href); };
   const open = async (f: File | undefined) => {

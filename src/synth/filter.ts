@@ -75,7 +75,8 @@ export function filterStages(s: SynthState, note: number | null, sampleRate = 48
   const stage = stageFor(s.filterType, hz, s.resonance);
   if (s.slope === "12") return [stage, through];
   // Steep: for low-pass and high-pass the first stage stays flat and the second carries the resonance.
-  const first = s.filterType === "low" || s.filterType === "high" ? stageFor(s.filterType, hz, s.resonance, FLAT_Q) : stage;
+  // A peak or a shelf is a size, not a slope: one stage carries all of it, or "steep" would double it.
+  const first = s.filterType === "low" || s.filterType === "high" ? stageFor(s.filterType, hz, s.resonance, FLAT_Q) : s.filterType === "peak" || s.filterType === "shelf" ? through : stage;
   return [first, stage];
 }
 

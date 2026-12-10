@@ -42,7 +42,7 @@ export function moveFx(order: readonly string[] | undefined, id: FxId, by: -1 | 
 export const DIST_MAX_GAIN = 32;
 export const distGain = (drive: number) => 1 + (Math.min(100, Math.max(0, drive)) / 100) * (DIST_MAX_GAIN - 1);
 /** Crush: how many levels each side of zero the signal is rounded to. Fewer levels is rougher. */
-export const crushLevels = (drive: number) => Math.max(1, Math.round(64 * 2 ** (-6 * (Math.min(100, Math.max(0, drive)) / 100))));
+export const crushLevels = (drive: number) => Math.max(2, Math.round(64 * 2 ** (-6 * (Math.min(100, Math.max(0, drive)) / 100))));
 
 /**
  * What the distortion does to one sample `x` (-1..1). Each type is a different rule for values that would

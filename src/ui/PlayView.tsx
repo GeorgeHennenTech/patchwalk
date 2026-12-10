@@ -5,6 +5,7 @@ import { allMatch, compareToTarget, type MatchVerdict } from "../course/match";
 import { ago, focusOn, loadPlace, minutesLeft, savePlace, setFocus, stopNote, unitsIn, type Place } from "../course/focus";
 import { RecallCard, ReturnCard } from "./Recall";
 import { PatchBar } from "./synth/Patches";
+import { clean } from "../synth/patches";
 import { dueLessons, loadRecall } from "../course/recall";
 import { WHY } from "../course/why";
 import { guideContext, loadDone, saveDone, suggestNext } from "../course/progress";
@@ -294,7 +295,7 @@ export function PlayView({ cards, wanted }: { cards: Card[]; wanted?: { id: stri
     // (kept until another lesson is opened, so running this twice gives the same result)
     const back = resume.current?.lessonId === lessonId ? resume.current : undefined;
     if (!back) { resume.current = undefined; setWas(undefined); }
-    synth.reset({ ...INITIAL, ...lesson.initial, ...(back?.state ?? {}) } as typeof INITIAL);
+    { const start = { ...INITIAL, ...lesson.initial, ...(back?.state ?? {}) } as typeof INITIAL; synth.reset(back ? clean(start) : start); } // a saved place must never be able to stop the synth
     setStepIndex(back?.stepIndex ?? 0); setRemarks({}); setEarPassed(false); setRoundsPassed(false); setAll(false);
     // a step picked up where it was left must not have its settings put back to the step's starting ones
     begun.current = back ? `${lessonId}:${back.stepIndex}` : "";

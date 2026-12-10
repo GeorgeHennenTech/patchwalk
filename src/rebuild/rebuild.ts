@@ -6,6 +6,7 @@
 //   exact   copied as stored (a count, a switch, a name, an order, wave data that is inside the file)
 //   approx  carried over through an unconfirmed conversion, or onto the nearest thing our synth has
 //   missing our synth has no place for it, or the file does not hold what is needed
+import { clean } from "../synth/patches";
 import { isEnabled, readModSlot } from "../patch/activity";
 import { labelFor } from "../patch/labels";
 import type { ModuleNode, ParamValue } from "../patch/model";
@@ -342,5 +343,5 @@ export function rebuild(modules: ModuleNode[]): Rebuilt {
   const order3: How[] = ["exact", "approx", "missing"];
   const counts = { exact: 0, approx: 0, missing: 0 } as Record<How, number>;
   for (const l of lines) counts[l.how]++;
-  return { state: s as unknown as SynthState, lines: lines.sort((a, b) => order3.indexOf(a.how) - order3.indexOf(b.how)), tables, counts };
+  return { state: clean(s), lines: lines.sort((a, b) => order3.indexOf(a.how) - order3.indexOf(b.how)), tables, counts };
 }

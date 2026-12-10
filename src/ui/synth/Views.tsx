@@ -347,13 +347,25 @@ export function EnvCurve({ synth, which, spot }: { synth: Synth; which: 1 | 2; s
 }
 
 /**
+ * A box for an amount from -100 to 100. What is being typed is kept as typed until it is a number, so a minus
+ * sign can be typed first and the box can be emptied on the way to a new value.
+ */
+function AmountBox({ value, label, onChange }: { value: number; label: string; onChange: (v: number) => void }) {
+  const [text, setText] = useState<string | null>(null);
+  return <input type="text" inputMode="numeric" size={4} value={text ?? String(value)} aria-label={label} onBlur={() => setText(null)}
+    onKeyDown={(e) => { if (e.key === "ArrowUp" || e.key === "ArrowDown") { e.preventDefault(); setText(null); onChange(Math.max(-100, Math.min(100, value + (e.key === "ArrowUp" ? 1 : -1)))); } }}
+    onChange={(e) => { const raw = e.target.value; if (!/^-?\d{0,3}$/.test(raw.trim())) return; setText(raw); const n = Number(raw); if (raw.trim() !== "" && raw.trim() !== "-" && Number.isFinite(n)) onChange(Math.max(-100, Math.min(100, Math.round(n)))); }} />;
+}
+
+/**
  * Every connection in the patch as one list: what moves, what it moves, and by how much. The same facts the
  * rings show, read as a table. Written by code from the settings.
  */
 export function Matrix({ synth }: { synth: Synth }) {
   const s = synth.state;
   const set = (patch: Partial<SynthState>) => { synth.flag("matrix"); synth.setState(patch); };
-  const setRow = (i: number, change: Partial<MatrixRow>) => set({ matrix: s.matrix.map((r, k) => (k === i ? { ...r, ...change } : r)) });
+  // (a row cannot be scaled by its own source: changing the source to the scaler drops the scaling)
+  const setRow = (i: number, change: Partial<MatrixRow>) => set({ matrix: s.matrix.map((r, k) => { if (k !== i) return r; const n = { ...r, ...change }; if (n.aux === n.source) delete n.aux; return n; }) });
   const kind = (id: string) => SOURCES.find((x) => x.id === id)!.kind;
   // every source's own connection (also set on its panel), then the extra rows added here
   const rows = [
@@ -376,7 +388,7 @@ export function Matrix({ synth }: { synth: Synth }) {
                   {r.own ? info.name : <select value={r.source} aria-label={`Matrix: row ${r.index + 1} source`} onChange={(e) => setRow(r.index, { source: e.target.value as MatrixRow["source"] })}>{SOURCES.map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}</select>}
                 </td>
                 <td><select value={r.dest} aria-label={`Matrix: ${name} moves`} onChange={(e) => (r.own ? set({ [`${r.source}Dest`]: e.target.value } as Partial<SynthState>) : setRow(r.index, { dest: e.target.value as MatrixRow["dest"] }))}><DestOptions /></select></td>
-                <td><input type="number" min={-100} max={100} step={1} value={r.amount} aria-label={`Matrix: ${name} amount`} onChange={(e) => { const v = Math.max(-100, Math.min(100, Math.round(Number(e.target.value) || 0))); if (r.own) set({ [`${r.source}Amount`]: v } as Partial<SynthState>); else setRow(r.index, { amount: v }); }} /> %</td>
+                <td><AmountBox value={r.amount} label={`Matrix: ${name} amount`} onChange={(v) => { if (r.own) set({ [`${r.source}Amount`]: v } as Partial<SynthState>); else setRow(r.index, { amount: v }); }} /> %</td>
                 <td>{r.way === undefined ? (info.kind === "note" && info.id === "key" ? "both ways" : "one way")
                   : <select value={r.way} aria-label={`Matrix: ${name} direction`} onChange={(e) => (r.own ? set({ [`${r.source}Way`]: e.target.value } as Partial<SynthState>) : setRow(r.index, { way: e.target.value as MatrixRow["way"] }))}><option value="both">Both ways</option><option value="up">One way</option></select>}</td>
                 <td>{r.own ? <span className="dim" title="Add a row below to scale a connection by a second source">-</span>

@@ -10,9 +10,9 @@ const fmt = (id: string, v: number) => {
   if (id === "freeHz") return `${Math.round(v)} Hz`;
   if (unit === "ms") return v >= 1000 ? `${(v / 1000).toFixed(2)} s` : `${Math.round(v)} ms`;
   if (id.endsWith("Rate")) return `${v.toFixed(2)} Hz`;
-  if (id.endsWith("Amount") && v > 0) return `+${v}%`;
+  if (id.endsWith("Amount") && v > 0 && (PARAMS[id as keyof typeof PARAMS]?.min ?? 0) < 0) return `+${v}%`; // only two-way amounts carry a sign
   if (id === "cutoff") return v >= 1000 ? `${(v / 1000).toFixed(v >= 10000 ? 1 : 2)} kHz` : `${Math.round(v)} Hz`;
-  const signed = ["octave", "semitone", "fine", "bOctave", "bSemitone", "bFine"].includes(id) && v > 0 ? "+" : "";
+  const signed = ["octave", "semitone", "fine", "bOctave", "bSemitone", "bFine", "cOctave", "cSemitone", "cFine"].includes(id) && v > 0 ? "+" : "";
   return `${signed}${v}${unit === "%" || unit === "°" ? unit : unit ? ` ${unit}` : ""}`;
 };
 
@@ -165,7 +165,7 @@ function Knob({ id, synth, spot }: { id: keyof SynthState; synth: Synth; spot: b
     <div className={`${box ? "nbox" : "knob"}${spot ? " spot" : ""}${lit ? " moved" : ""}${over ? (over.ok ? " drop-yes" : " drop-no") : ""}`}
       onDragEnter={() => { const c = offer(); if (c) setOver(c.ok ? { ok: true, text: `Drop to connect ${dragName(currentDrag()!)}` } : { ok: false, text: c.why }); }}
       onDragOver={(e) => { const c = offer(); if (c?.ok) { e.preventDefault(); e.dataTransfer.dropEffect = "link"; } }}
-      onDragLeave={() => setOver(null)}
+      onDragLeave={(e) => { if (!(e.relatedTarget instanceof Node) || !e.currentTarget.contains(e.relatedTarget)) setOver(null); }}
       onDrop={(e) => { e.preventDefault(); const c = offer(); setOver(null); endDrag(); if (c?.ok) { synth.flag("dropped"); synth.setState(c.change); } }} style={lit ? ({ "--glow": mods[0]?.source.color ?? slots[0]!.color } as React.CSSProperties) : undefined} role="slider" tabIndex={0} aria-label={spec.label} aria-orientation="vertical"
       aria-valuemin={spec.min} aria-valuemax={spec.max} aria-valuenow={value} aria-valuetext={fmt(id, value)}
       title={`${spec.label}: ${box ? "click the right half to go up and the left half to go down, drag up or down, or use the arrow keys" : "drag up or down, or click and use the arrow keys"}. Double-click to reset.${lit ? ` Moved by ${[...mods.map((m) => m.source.name), ...slots.map((m) => m.name)].join(" and ")}.` : ""}`}
@@ -273,7 +273,8 @@ export function Wheel({ label, value, spring, color, onChange, text }: { label: 
         onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); dragging.current = true; onChange(at(e)); }}
         onPointerMove={(e) => { if (dragging.current) onChange(at(e)); }} onPointerUp={end} onPointerCancel={end}
         onKeyDown={(e) => { if (e.key === "ArrowUp" || e.key === "ArrowDown") { e.preventDefault(); onChange(Math.min(1, Math.max(lo, value + (e.key === "ArrowUp" ? step : -step)))); } else if (e.key === "Home") { e.preventDefault(); onChange(spring ? 0 : lo); } }}
-        onKeyUp={(e) => { if (spring && (e.key === "ArrowUp" || e.key === "ArrowDown")) onChange(0); }}>
+        onKeyUp={(e) => { if (spring && (e.key === "ArrowUp" || e.key === "ArrowDown")) onChange(0); }}
+        onBlur={() => { if (spring && value !== 0) onChange(0); }}>
         <i style={{ bottom: `${((value - lo) / (1 - lo)) * 100}%` }} />
       </div>
       <span className="wheel-name">{label}</span><span className="wheel-value">{text}</span>

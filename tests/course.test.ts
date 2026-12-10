@@ -902,8 +902,8 @@ describe("effects", () => {
     expect(distort("soft", 0, 0.1)).toBeCloseTo(Math.tanh(0.1), 9);
     // folded: 0.5 turned up 3 times is 1.5, which is turned back to 0.5
     expect(distort("fold", (2 / 31) * 100, 0.5)).toBeCloseTo(0.5, 6);
-    expect(crushLevels(0)).toBe(64); expect(crushLevels(100)).toBe(1);
-    expect(distort("crush", 100, 0.4)).toBe(0); expect(distort("crush", 100, 0.6)).toBe(1);
+    expect(crushLevels(0)).toBe(64); expect(crushLevels(100)).toBe(2); // never one level: that would round a whole note to silence
+    expect(distort("crush", 100, 0.4)).toBe(0.5); expect(distort("crush", 100, 0.6)).toBe(0.5); // two levels a side at the most crushed: a plain note is still heard
     for (const type of ["soft", "hard", "fold", "crush"] as const) {
       const c = distCurve(type, 70);
       expect(Math.max(...c)).toBeLessThanOrEqual(1); expect(Math.min(...c)).toBeGreaterThanOrEqual(-1);
@@ -1546,7 +1546,7 @@ describe("saved patches", () => {
     const got = clean({ cutoff: 640, shape: "square", voices: "seven", nonsense: 1, matrix: "no", fxOrder: ["reverb", "dist"], detune: Infinity });
     expect(got.cutoff).toBe(640); expect(got.shape).toBe("square");
     expect(got.voices).toBe(INITIAL.voices); expect(got.matrix).toEqual(INITIAL.matrix); expect(got.detune).toBe(INITIAL.detune);
-    expect("nonsense" in got).toBe(false); expect(got.fxOrder).toEqual(["reverb", "dist"]);
+    expect("nonsense" in got).toBe(false); expect(got.fxOrder).toEqual(fxOrderOf(["reverb", "dist"]));
     expect(Object.keys(clean(null)).sort()).toEqual(Object.keys(INITIAL).sort());
   });
   it("goes out to a file and comes back the same, and refuses a file that is not a patch", () => {
@@ -1659,7 +1659,7 @@ describe("warp: flip, steps and fold", () => {
   });
   it("steps cuts the cycle into fewer and fewer flat steps", () => {
     expect([0, 20, 60, 100].map(stepCount)).toEqual([64, 32, 8, 2]);
-    expect(warpPhase("steps", 100, 0.3)).toBe(0); expect(warpPhase("steps", 100, 0.7)).toBe(0.5);
+    expect(warpPhase("steps", 100, 0.3)).toBe(0.25); expect(warpPhase("steps", 100, 0.7)).toBe(0.75); // read at the middle of each step, so two steps of a sine are not both zero
     const sp = spectrumA({ ...sine, warp: "steps", warpAmount: 60 }); // eight steps: harmonics appear either side of 8
     expect(level(sp, 7)).toBeGreaterThan(0.1); expect(level(sp, 9)).toBeGreaterThan(0.08); expect(level(sp, 4)).toBeLessThan(0.01);
   });

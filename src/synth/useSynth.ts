@@ -89,7 +89,7 @@ export function useSynth(host?: { engine: Engine; initial: SynthState; onChange:
   // ---- arpeggiator: held keys are kept here and played one at a time on the tempo clock's grid.
   // Steps are scheduled on the audio clock a little ahead of time, so they land exactly on the grid.
   const arpKeys = useRef<number[]>([]);
-  const arp = useRef<{ timer?: ReturnType<typeof setInterval>; next: number; index: number; velocity: number; shows: ReturnType<typeof setTimeout>[] }>({ next: 0, index: 0, velocity: 100, shows: [] });
+  const arp = useRef<{ timer?: ReturnType<typeof setInterval>; step?: number; next: number; index: number; velocity: number; shows: ReturnType<typeof setTimeout>[] }>({ next: 0, index: 0, velocity: 100, shows: [] });
   const arpStop = useCallback(() => {
     const a = arp.current;
     if (a.timer) clearInterval(a.timer);
@@ -101,7 +101,9 @@ export function useSynth(host?: { engine: Engine; initial: SynthState; onChange:
     const eng = engine.current, a = arp.current, st = stateRef.current;
     if (!eng || st.arpOn !== "on" || !arpKeys.current.length) { if (st.arpOn !== "on") arpKeys.current = []; arpStop(); return; }
     const step = arpStepSeconds(st.bpm, st.arpDiv), now = eng.ctx.currentTime;
-    if (a.next < now - step) a.next = nextArpTime(now, step); // fell behind (a background tab): pick the grid up again
+    // fell behind (a background tab), or the tempo or step length changed: pick the click's grid up again
+    if (a.next < now - step || (a.step !== undefined && a.step !== step)) a.next = nextArpTime(Math.max(now, a.next - (a.step ?? step)) + 0.005, step);
+    a.step = step;
     while (a.next < now + 0.12) {
       const cycle = arpCycle(arpKeys.current, st.arpMode, st.arpOctaves), note = cycle[a.index % cycle.length]!, at = a.next, length = step * (st.arpGate / 100);
       eng.playAt(note, at, length, a.velocity);
@@ -123,6 +125,8 @@ export function useSynth(host?: { engine: Engine; initial: SynthState; onChange:
     arpTick();
   }, [arpTick]);
 
+  /** Notes moved by Z or X while held from somewhere that will send note-off for the old number: old to new. */
+  const shifted = useRef(new Map<number, number>());
   const noteOn = useCallback((note: number, source: "mouse" | "keys" | "midi", velocity = 100) => {
     if (!engine.current?.running) return;
     if (stateRef.current.arpOn === "on") {
@@ -146,13 +150,19 @@ export function useSynth(host?: { engine: Engine; initial: SynthState; onChange:
     sync();
   }, []);
 
-  const noteOff = useCallback((note: number) => {
+  const noteOff = useCallback((given: number) => {
+    // a key held with the mouse or a MIDI keyboard while Z or X moved its note lets go of the moved note
+    const note = shifted.current.get(given) ?? given;
+    shifted.current.delete(given);
     down.current.delete(note);
     hostRef.current?.onNote?.(note, false, 0);
     if (holdRef.current) return;
     if (stateRef.current.arpOn === "on" || arpKeys.current.length) {
+      // a key that was already sounding when the arpeggiator was switched on is a real note: let it go
+      if (engine.current?.held.includes(note)) engine.current.noteOff(note);
       arpKeys.current = arpKeys.current.filter((n) => n !== note);
-      if (!arpKeys.current.length) { arpStop(); sync(); }
+      if (!arpKeys.current.length) arpStop();
+      sync();
       return;
     }
     engine.current?.noteOff(note);
@@ -165,7 +175,12 @@ export function useSynth(host?: { engine: Engine; initial: SynthState; onChange:
     if (!on) {
       arpKeys.current = arpKeys.current.filter((n) => down.current.has(n));
       if (!arpKeys.current.length && arp.current.timer) arpStop();
-      for (const n of engine.current?.held ?? []) if (!down.current.has(n)) engine.current?.noteOff(n);
+      // one at a time: in mono, letting a note go can bring back the key under it, which may not be down either
+      for (let guard = 0; guard < 64; guard++) {
+        const n = (engine.current?.held ?? []).find((h) => !down.current.has(h));
+        if (n === undefined) break;
+        engine.current?.noteOff(n);
+      }
       sync();
     }
   }, []);
@@ -259,8 +274,13 @@ export function useSynth(host?: { engine: Engine; initial: SynthState; onChange:
         // held down. Otherwise pressing Z or X would seem to do nothing until the next key was played.
         const by = 12 * (keyOctaveRef.current - before), eng = engine.current;
         if (by !== 0 && eng?.running) {
-          const moved = new Map<number, number>();
-          for (const n of [...eng.held]) { eng.noteOff(n); eng.noteOn(n + by, keyVelocityRef.current); moved.set(n, n + by); }
+          const moved = new Map<number, number>(), was = [...eng.held];
+          // every note off before any goes on: two held notes an octave apart would otherwise collide
+          for (const n of was) eng.noteOff(n);
+          for (const n of was) { eng.noteOn(n + by, keyVelocityRef.current); moved.set(n, n + by); }
+          const byLetter = new Set(letters.current.values());
+          for (const [old, cur] of [...shifted.current]) if (moved.has(cur)) shifted.current.set(old, moved.get(cur)!);
+          for (const n of was) if (down.current.has(n) && !byLetter.has(n) && ![...shifted.current.values()].includes(n + by)) shifted.current.set(n, n + by);
           for (const [letter, n] of letters.current) if (moved.has(n)) letters.current.set(letter, moved.get(n)!);
           down.current = new Set([...down.current].map((n) => moved.get(n) ?? n));
           if (moved.size) { track.current = { ...track.current, lastNote: [...moved.values()].at(-1)! }; sync(); }
@@ -276,17 +296,26 @@ export function useSynth(host?: { engine: Engine; initial: SynthState; onChange:
       if (base === undefined) return;
       const note = base + 12 * keyOctaveRef.current;
       letters.current.set(key, note);
+      codes.set(e.code, key);
       noteOn(note, "keys", keyVelocityRef.current);
     };
+    // which letter a physical key started as: a modifier pressed meanwhile can change the character on the way up
+    const codes = new Map<string, string>();
     const onUp = (e: KeyboardEvent) => {
-      const key = e.key.toLowerCase(), note = letters.current.get(key);
+      const typed = e.key.toLowerCase(), key = letters.current.has(typed) ? typed : codes.get(e.code) ?? typed, note = letters.current.get(key);
+      codes.delete(e.code);
       if (note === undefined) return;
       letters.current.delete(key);
       noteOff(note);
     };
+    // The key-up never arrives when the window loses focus with a key down: let every letter go.
+    const letGo = () => { for (const note of [...letters.current.values()]) noteOff(note); letters.current.clear(); codes.clear(); };
+    const onHide = () => { if (document.hidden) letGo(); };
     window.addEventListener("keydown", onDown);
     window.addEventListener("keyup", onUp);
-    return () => { window.removeEventListener("keydown", onDown); window.removeEventListener("keyup", onUp); };
+    window.addEventListener("blur", letGo);
+    document.addEventListener("visibilitychange", onHide);
+    return () => { window.removeEventListener("keydown", onDown); window.removeEventListener("keyup", onUp); window.removeEventListener("blur", letGo); document.removeEventListener("visibilitychange", onHide); };
   }, [noteOn, noteOff]);
 
   // Silence on unmount so sound never outlives the lesson screen.

@@ -262,6 +262,10 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Owner: press "Sort loose sounds by name", then "Upload a folder…" on the Music folder with the words JC, RL
 - [x] "My patches" bar always shown under the synth; Init button in the Studio synth bar (10 Dec 2026)
 - [x] Filter 1 and Filter 2 panels each draw their own curve (10 Dec 2026)
+- [x] Bug hunt on the synth: about 40 faults found and fixed (10 Dec 2026)
+- [ ] LFO rate in note lengths done properly: fuller list with triplets and dotted, one rate control (owner, 10 Dec)
+- [ ] "Through the filter" switch on Osc A, B, C, sub and noise (owner, 10 Dec)
+- [ ] Bug hunt leftovers (low): arp extra step after release, MIDI unplug with keys down, hide controls that do nothing, table rename as an undo step
 - [ ] Lessons, next chapters in order: "When digital sound goes wrong", "Expression", "One delay, many effects", then the rest of the ten (`docs/CURRICULUM.md`, last section)
 - [ ] Write the 85 or so lessons from `docs/LESSON_IDEAS.md` that need nothing built (FM, ring and distortion, sync and formants, drum layers and breaks, expressive playing)
 - [ ] Small builds that each open several lessons (click source, peak and RMS meter, Q readout, invert on Osc B, flanger time knob, distortion bias, sample-and-hold LFO, per-note random, response curves, reverb freeze, sampler reverse, ghost strength, slice names): list in `docs/LESSON_IDEAS.md`

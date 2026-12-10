@@ -11,13 +11,14 @@ export const packTable = (id: UserTableId, name: string, morph: Morph, frames: W
   const data = new Float32Array(frames.length * FRAME); frames.forEach((f, i) => data.set(f, i * FRAME));
   return { id, name: name.trim().slice(0, 40) || "My table", morph, count: frames.length, data: data.buffer, saved };
 };
+/** (A frame built from harmonics can pass full level, and is played as built: it must come back the same, not clipped.) */
 /** A stored table as frames again, or nothing if the record is not one (wrong sizes, wrong kinds). */
 export function unpackTable(t: unknown): { id: UserTableId; name: string; morph: Morph; frames: Wave[]; saved: number } | undefined {
   const r = t as Partial<StoredTable> | null;
   if (!r || typeof r.id !== "string" || !/^u:[a-z0-9]{4,24}$/.test(r.id) || !(r.data instanceof ArrayBuffer)) return undefined;
   const all = new Float32Array(r.data), count = Math.floor(all.length / FRAME);
   if (count < 1 || count > MAX_FRAMES) return undefined;
-  const frames = Array.from({ length: count }, (_, i) => all.slice(i * FRAME, (i + 1) * FRAME).map((v) => (Number.isFinite(v) ? Math.min(1, Math.max(-1, v)) : 0)));
+  const frames = Array.from({ length: count }, (_, i) => all.slice(i * FRAME, (i + 1) * FRAME).map((v) => (Number.isFinite(v) ? Math.min(64, Math.max(-64, v)) : 0)));
   return { id: r.id as UserTableId, name: typeof r.name === "string" ? r.name.slice(0, 40) : "My table", morph: MORPHS.includes(r.morph as Morph) ? (r.morph as Morph) : "crossfade", frames, saved: typeof r.saved === "number" ? r.saved : 0 };
 }
 export const newTableId = (): UserTableId => `u:${Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => (b % 36).toString(36)).join("")}`;

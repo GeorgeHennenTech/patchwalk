@@ -39,7 +39,7 @@ export const MACRO_MODULES: Module[] = MACROS.map((n) => ({ id: `macro${n}`, nam
 
 /** An envelope drawn from its settings: a note held for a moment, then let go. */
 export function envPath(e: Adsr, w = 200, height = 64, points = 120): string {
-  const held = e.attack + e.decay + 0.25 * Math.max(0.2, e.attack + e.decay), total = held + e.release * 1.1 + 0.02;
+  const held = e.attack + (e.hold ?? 0) + e.decay + 0.25 * Math.max(0.2, e.attack + e.decay), total = held + e.release * 1.1 + 0.02;
   return Array.from({ length: points + 1 }, (_, i) => `${i === 0 ? "M" : "L"}${((i / points) * w).toFixed(1)} ${(height - 5 - envLevel(e, (i / points) * total, held) * (height - 10)).toFixed(1)}`).join(" ");
 }
 /** Two cycles of an LFO shape. */
@@ -79,7 +79,7 @@ function Display({ module, synth, note }: { module: Module; synth: Synth; note: 
     if (module.source === "vel" || module.source === "key" || module.source === "wheel" || module.id.startsWith("fx-") || module.id === "voice") return "";
     if (module.source) return lfoPath(s[`${module.source as "lfo1"}Shape`], s[`${module.source as "lfo1"}Way`] === "up", s[`${module.source as "lfo1"}Steps`]);
     return NOISE_PATH;
-  }, [tablesRevision(), module, s.shape, s.table, s.position, s.phase, s.warp, s.warpAmount, s.bShape, s.bTable, s.bPosition, s.bPhase, s.bWarp, s.bWarpAmount, s.cShape, s.cTable, s.cPosition, s.cPhase, s.cWarp, s.cWarpAmount, s.envA, s.envD, s.envS, s.envR, s.env2A, s.env2D, s.env2S, s.env2R, s.lfo1Shape, s.lfo2Shape, s.lfo3Shape, s.lfo1Way, s.lfo2Way, s.lfo3Way, s.lfo1Steps, s.lfo2Steps, s.lfo3Steps]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [tablesRevision(), module, s.shape, s.table, s.position, s.phase, s.warp, s.warpAmount, s.bShape, s.bTable, s.bPosition, s.bPhase, s.bWarp, s.bWarpAmount, s.cShape, s.cTable, s.cPosition, s.cPhase, s.cWarp, s.cWarpAmount, s.envA, s.envD, s.envS, s.envR, s.envH, s.envBend, s.env2H, s.env2Bend, s.env2A, s.env2D, s.env2S, s.env2R, s.lfo1Shape, s.lfo2Shape, s.lfo3Shape, s.lfo1Way, s.lfo2Way, s.lfo3Way, s.lfo1Steps, s.lfo2Steps, s.lfo3Steps]); // eslint-disable-line react-hooks/exhaustive-deps
   // While a note sounds, an oscillator's picture follows whatever is moving its wave (position, warp,
   // phase, shape), drawn straight onto the page each frame; it returns to the settings when the note stops.
   const wave = useRef<SVGPathElement>(null);

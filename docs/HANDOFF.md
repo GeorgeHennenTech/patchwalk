@@ -768,3 +768,6 @@ The patch bar (save, load, Init) is now under the synth on every lesson step and
 
 ## 10 Dec 2026: each filter panel draws its own filter
 Both filter panels used to draw the combined curve, which looked like filter 2 copying filter 1. Each now draws its own (solid) with the pair dashed behind; filter 2 has a draggable dot. Sound was never wrong.
+
+## 10 Dec 2026: bug hunt on the synth
+About 40 faults found by four helpers and fixed (list in CLAUDE.md, "Bug hunt on the synth"): loaded sounds are now held to real ranges and choices (`clean`), seven ways of sticking a note, the silent Steps warp, the zero-attack click, wavetable editor and Matrix faults. Tests: `tests/bughunt.test.ts`, `e2e/stuck.e2e.ts`. Next, asked by the owner: LFO rate in note lengths done properly, then a "through the filter" switch per sound source.

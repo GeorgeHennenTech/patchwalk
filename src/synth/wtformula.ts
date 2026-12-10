@@ -47,11 +47,11 @@ export function readFormula(text: string): { ok: true; formula: Formula } | { ok
         if (name === "pi") return () => Math.PI;
         if (name === "e") return () => Math.E;
         if ((NAMES as readonly string[]).includes(name)) { uses.add(name); return (v) => v[name as keyof Vars]; }
-        if (name in ONE || name in MANY) {
+        if (Object.hasOwn(ONE, name) || Object.hasOwn(MANY, name)) {
           expect("("); const args: Node[] = [ternary()];
           while (peek() === ",") { take(); args.push(ternary()); }
           expect(")");
-          if (name in ONE) { if (args.length !== 1) fail(`${name} takes one number.`); const f = ONE[name]!, a = args[0]!; return (v) => f(a(v)); }
+          if (Object.hasOwn(ONE, name)) { if (args.length !== 1) fail(`${name} takes one number.`); const f = ONE[name]!, a = args[0]!; return (v) => f(a(v)); }
           const f = MANY[name]!; return (v) => f(args.map((a) => a(v)));
         }
         return fail(`"${t}" is not a name the formula box knows.`);

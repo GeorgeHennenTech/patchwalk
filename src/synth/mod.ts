@@ -200,7 +200,7 @@ export function lfoCoefficients(shape: SynthState["lfo1Shape"], steps: number[] 
 
 /** The settings change that sets one connection's amount: on the source's panel, or in its matrix row. */
 export function withRouteAmount(s: SynthState, key: string, amount: number): Partial<SynthState> {
-  const v = Math.max(-100, Math.min(100, Math.round(amount)));
+  const v = Number.isFinite(amount) ? Math.max(-100, Math.min(100, Math.round(amount))) : 0;
   if (/^m\d+$/.test(key)) { const i = Number(key.slice(1)); return { matrix: s.matrix.map((r, k) => (k === i ? { ...r, amount: v } : r)) }; }
   return { [`${key}Amount`]: v } as Partial<SynthState>;
 }

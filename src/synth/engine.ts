@@ -108,6 +108,9 @@ export class Engine {
   /** The effects rack: every note goes in here, and it feeds the main volume. */
   readonly fx: FxChain;
   private fxRestore: ReturnType<typeof setTimeout> | undefined;
+  /** When the effects go back to the learner's settings, and the timers still waiting to lend them to a sound. */
+  private fxEnd = 0;
+  private fxSets = new Set<ReturnType<typeof setTimeout>>();
   private voices: Voice[] = [];
   /** The settings being played right now: after macros and after control-rate modulation. */
   private state: SynthState;
@@ -365,7 +368,7 @@ export class Engine {
   }
   /** The level that a route's destination is set to, for scaling level modulation. */
   private baseLevel(s: SynthState, dest: Route["dest"]): number {
-    return dest === "aLevelDb" ? this.levelA(s) : dest === "bLevelDb" ? OSC_GAIN * dbToGain(s.bLevelDb) : dest === "cLevelDb" ? OSC_GAIN * dbToGain(s.cLevelDb)
+    return dest === "aLevelDb" ? this.levelA(s) : dest === "bLevelDb" ? this.bGain(s) : dest === "cLevelDb" ? this.cGain(s)
       : dest === "subLevelDb" ? OSC_GAIN * dbToGain(s.subLevelDb) : dest === "noiseLevelDb" ? dbToGain(s.noiseLevelDb) : 1;
   }
   private depthOf(s: SynthState, r: Route, note: number): number {
@@ -497,8 +500,11 @@ export class Engine {
     for (const m of v.mods) { m.src.stop(stopAt); m.bias.stop(stopAt); m.aux?.src.stop(stopAt); }
   }
 
-  private build(note: number, phaseA: number, t = this.ctx.currentTime, velocity = 100, slideFrom?: number): Voice {
+  private build(note: number, phaseA: number, when = this.ctx.currentTime, velocity = 100, slideFrom?: number): Voice {
     const s = this.state;
+    // The oscillators start a moment ahead so that they all begin together (see the end); the envelopes, the glide
+    // and the sources start at that same moment, or a short attack would be over before any sound began.
+    const t = Math.max(when, this.ctx.currentTime + START_LEAD);
     // Every oscillator of the note is started in one go at the end (see below), so they begin on the same sample.
     const together: OscillatorNode[] = [];
     const glide = this.ctx.createConstantSource();
@@ -664,7 +670,8 @@ export class Engine {
       const notes = this.voices.map((v) => [v.note, v.velocity] as const);
       this.voices.forEach((v) => this.release(v));
       this.voices = (next.voiceMode === "mono" ? notes.slice(-1) : notes).map(([n, velocity]) => this.build(n, this.startPhase(), undefined, velocity));
-      this.stack = next.voiceMode === "mono" ? this.voices.map((v) => v.note) : [];
+      // in mono the keys still held under the sounding one are remembered, so letting it go still falls back to them
+      this.stack = next.voiceMode !== "mono" ? [] : prev.voiceMode === "mono" && this.stack.length && this.stack.at(-1) === this.voices.at(-1)?.note ? this.stack : this.voices.map((v) => v.note);
       return;
     }
     for (const v of this.voices) this.applyVoice(v, next, prev);
@@ -797,6 +804,13 @@ export class Engine {
     holdAt(v.glide.offset, t);
     if (s.glide > 0) { v.glide.offset.setValueAtTime(left, t); v.glide.offset.linearRampToValueAtTime(0, t + s.glide / 1000); }
     else v.glide.offset.setValueAtTime(0, t);
+    // what depends on the key follows it: the key-position source, and depths worked out from the note's pitch (FM)
+    for (const m of v.mods) {
+      if (m.route.source.id === "key" && m.src instanceof ConstantSourceNode) m.src.offset.setValueAtTime(keyValue(note), t);
+      if (m.route.aux?.id === "key" && m.aux?.src instanceof ConstantSourceNode) m.aux.src.offset.setValueAtTime((keyValue(note) + 1) / 2, t);
+      const [swing, lift] = this.swingAndLift(s, m.route, note);
+      m.depth.gain.setValueAtTime(swing, t); m.bias.offset.setValueAtTime(lift, t);
+    }
   }
 
   /**
@@ -883,6 +897,16 @@ export class Engine {
     const t = this.ctx.currentTime;
     for (const a of this.auditions) {
       if (a.until <= t) continue;
+      if (a.voice.startedAt > t) {
+        // not begun yet: it must never be heard. (A release from here would ease down from full level instead.)
+        try {
+          a.voice.amp.gain.cancelScheduledValues(0); a.voice.amp.gain.value = 0; a.voice.amp.gain.setValueAtTime(0, t);
+          this.releaseAt(a.voice, { ...a.played, envR: 0 }, a.voice.startedAt);
+          a.voice.amp.gain.cancelScheduledValues(0); a.voice.amp.gain.setValueAtTime(0, 0);
+        } catch { /* already ended */ }
+        a.until = a.voice.startedAt + 0.5;
+        continue;
+      }
       try { this.releaseAt(a.voice, a.played, t); } catch { /* already ended */ }
       a.until = t + a.played.envR / 1000 + 0.5;
     }
@@ -899,9 +923,14 @@ export class Engine {
     this.auditions.push({ voice: v, base: patch, played: patch, until: at + seconds + 0.5 });
     // The effects are shared by every note, so for the length of this sound they are set to the patch's own,
     // then handed back to the learner's settings a moment after it ends (long enough for a short tail).
-    setTimeout(() => this.fx.apply(patch), Math.max(0, when * 1000 - 20));
+    const set = setTimeout(() => { this.fxSets.delete(set); this.fx.apply(patch); }, Math.max(0, when * 1000 - 20));
+    this.fxSets.add(set);
+    // handed back after the LAST sound that borrowed them ends: an earlier, shorter sound must not hand them back
+    // while a later tone of a demo is still waiting to set its own
+    const end = performance.now() + (when + seconds) * 1000 + 700;
+    this.fxEnd = Math.max(this.fxEnd, end);
     if (this.fxRestore) clearTimeout(this.fxRestore);
-    this.fxRestore = setTimeout(() => { this.fxRestore = undefined; this.fx.apply(this.state); }, (when + seconds) * 1000 + 700);
+    this.fxRestore = setTimeout(() => { this.fxRestore = undefined; this.fxEnd = 0; this.fx.apply(this.state); }, this.fxEnd - performance.now());
   }
 
   /**
@@ -932,9 +961,13 @@ export class Engine {
     this.clickTimer = undefined;
     if (this.fxRestore) clearTimeout(this.fxRestore);
     this.fxRestore = undefined;
+    for (const t of this.fxSets) clearTimeout(t);
+    this.fxSets.clear(); this.fxEnd = 0;
     if (this.slowTimer) clearInterval(this.slowTimer);
     this.slowTimer = undefined;
     this.allNotesOff();
+    try { this.bendNode?.stop(); } catch { /* never started */ }
+    this.bendNode = undefined;
   }
 
   get held(): number[] {

@@ -378,7 +378,7 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
   bPan: { id: "bPan", label: "B pan", group: "Oscillator B", kind: "range", min: -100, max: 100, step: 1, unit: "" },
   bFine: { id: "bFine", label: "B fine", group: "Oscillator B", kind: "range", min: -100, max: 100, step: 1, unit: "cents" },
   bPhase: { id: "bPhase", label: "B phase", group: "Oscillator B", kind: "range", min: 0, max: 360, step: 5, unit: "°" },
-  bLevelDb: { id: "bLevelDb", label: "B level", group: "Oscillator B", kind: "range", min: -36, max: 0, step: 1, unit: "dB" },
+  bLevelDb: { id: "bLevelDb", label: "B level", group: "Oscillator B", kind: "range", min: -48, max: 0, step: 1, unit: "dB" },
   cOn: { id: "cOn", label: "Osc C", group: "Oscillator C", kind: "toggle" },
   cShape: { id: "cShape", label: "C shape", group: "Oscillator C", kind: "choice", choices: SHAPES, names: SHAPE_NAMES },
   cOctave: { id: "cOctave", label: "C octave", group: "Oscillator C", kind: "range", min: -3, max: 3, step: 1, unit: "oct" },
@@ -392,12 +392,12 @@ const BASE_PARAMS: Record<string, ParamSpec> = {
   cPan: { id: "cPan", label: "C pan", group: "Oscillator C", kind: "range", min: -100, max: 100, step: 1, unit: "" },
   cFine: { id: "cFine", label: "C fine", group: "Oscillator C", kind: "range", min: -100, max: 100, step: 1, unit: "cents" },
   cPhase: { id: "cPhase", label: "C phase", group: "Oscillator C", kind: "range", min: 0, max: 360, step: 5, unit: "°" },
-  cLevelDb: { id: "cLevelDb", label: "C level", group: "Oscillator C", kind: "range", min: -36, max: 0, step: 1, unit: "dB" },
+  cLevelDb: { id: "cLevelDb", label: "C level", group: "Oscillator C", kind: "range", min: -48, max: 0, step: 1, unit: "dB" },
   subOn: { id: "subOn", label: "Sub", group: "Sub", kind: "toggle" },
   subPan: { id: "subPan", label: "Sub pan", group: "Sub", kind: "range", min: -100, max: 100, step: 1, unit: "" },
   noisePan: { id: "noisePan", label: "Noise pan", group: "Noise", kind: "range", min: -100, max: 100, step: 1, unit: "" },
   subOctave: { id: "subOctave", label: "Sub octave", group: "Sub", kind: "range", min: -2, max: -1, step: 1, unit: "oct" },
-  subLevelDb: { id: "subLevelDb", label: "Sub level", group: "Sub", kind: "range", min: -36, max: 0, step: 1, unit: "dB" },
+  subLevelDb: { id: "subLevelDb", label: "Sub level", group: "Sub", kind: "range", min: -48, max: 0, step: 1, unit: "dB" },
   noiseOn: { id: "noiseOn", label: "Noise", group: "Noise", kind: "toggle" },
   noiseType: { id: "noiseType", label: "Noise type", group: "Noise", kind: "choice", choices: NOISES, names: { white: "White", pink: "Pink" } },
   noiseLevelDb: { id: "noiseLevelDb", label: "Noise level", group: "Noise", kind: "range", min: -48, max: 0, step: 1, unit: "dB" },
@@ -867,7 +867,7 @@ export function warpPhase(mode: Warp, amount: number, p: number): number {
     case "mirror": { const turn = 1 - a / 2; return p <= turn ? p / turn : (1 - p) / (1 - turn); }
     case "sync": { const x = p * (1 + (SYNC_MAX - 1) * a); return x - Math.floor(x); }
     case "pd": { const knee = 0.5 - 0.45 * a; return p < knee ? (0.5 * p) / knee : 0.5 + (0.5 * (p - knee)) / (1 - knee); }
-    case "steps": { const n = stepCount(amount); return a <= 0 ? p : Math.floor(p * n) / n; }
+    case "steps": { const n = stepCount(amount); return a <= 0 ? p : (Math.floor(p * n) + 0.5) / n; } // read at the middle of each step: at its start, two steps of a sine are both zero
     case "flip": case "fold": case "diode": return p; // these two change the wave's height, not where it is read: see warpValue
   }
 }
@@ -1002,8 +1002,10 @@ export const TRIM_DOWN_DB = 3, TRIM_UP_DB = 9;
  */
 export function waveTrim(w: WaveOf, limit = HARMONICS): number {
   const warped = w.warp !== "none" && w.warpAmount > 0;
-  if (w.table === "none" && !warped) return 1;
-  const reference = w.table === "none" ? spectrumA({ ...w, warp: "none", warpAmount: 0 }) : spectrumA({ shape: "saw", table: "none", position: 0, warp: "none", warpAmount: 0 });
+  // a learner's table that is not on this computer plays the basic shape, so it is trimmed as the basic shape
+  const plain = w.table === "none" || (isUserTable(w.table) && !USER.has(w.table));
+  if (plain && !warped) return 1;
+  const reference = plain ? spectrumA({ ...w, warp: "none", warpAmount: 0 }) : spectrumA({ shape: "saw", table: "none", position: 0, warp: "none", warpAmount: 0 });
   const now = heard(spectrumA(w), limit);
   if (now.rms < 1e-9) return 1;
   const gain = heard(reference, limit).rms / now.rms;

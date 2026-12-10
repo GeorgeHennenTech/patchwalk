@@ -175,11 +175,13 @@ export function TableEditor({ synth, osc, onClose }: { synth: Synth; osc: "a" | 
       }
       if (into !== null || mode === "single") { const s = await sound(files[0]!), at = into ?? sel; frames(doc.frames.map((f, i) => (i === at ? stretchTo(s.samples) : f)), `"${files[0]!.name}" is now frame ${at + 1}, as one cycle.`, at); return; }
       if (files.length > 1 || mode === "singles") { const list: Wave[] = []; for (const f of files.slice(0, MAX_FRAMES)) list.push(stretchTo((await sound(f)).samples)); frames(list, `${list.length} files, each one frame.`, 0); return; }
+      if (mode === "picture") { setNote("That is a sound, and \u201cA picture\u201d is chosen. Choose how to cut a sound up under Bring in, or drop a picture file."); return; }
       const s = await sound(files[0]!), typed = splitSizeOf(formula);
       if (mode === "fixed" && !typed) { setNote("Type a cycle length (32 to 9999 samples) or a note such as A2 in the formula box first."); return; }
       const period = mode === "fixed" ? typed! * (s.rate / 44100) : mode === "average" ? averagePeriod(s.samples) : 0;
       if (mode === "average" && !period) { setNote("No steady pitch was found in that sound. Try the harmonic blocks, or type a cycle length and use the fixed length."); return; }
       const made = mode === "average" || mode === "fixed" ? splitFixed(s.samples, period) : mode === "follow" ? splitFollowing(s.samples, false) : mode === "snap" ? splitFollowing(s.samples, true) : mode === "harmonics" ? splitByHarmonics(s.samples) : splitSpectral(s.samples, Number(mode.slice(3)));
+      if (!made.length) { setNote(`"${files[0]!.name}" gave no frames that way (it may be too short). The table was left as it was.`); return; }
       frames(made, `${made.length} frames from "${files[0]!.name}"${period ? `, cut every ${period.toFixed(1)} samples (${(s.rate / period).toFixed(1)} Hz)` : ""}. If it buzzes, try All frames, Crossfade the edges.`, 0);
     } catch { setNote("That file could not be read as a sound or a picture."); }
   };
@@ -202,6 +204,13 @@ export function TableEditor({ synth, osc, onClose }: { synth: Synth; osc: "a" | 
   });
   const pos = synth.state[posKey], action = (run: (v: string) => void) => (e: React.ChangeEvent<HTMLSelectElement>) => { const v = e.target.value; e.target.value = ""; e.target.blur(); if (v) run(v); };
   const held = synth.held.length > 0;
+  // "Hold a note" switches the synth's Hold on; stopping (or closing the editor) must switch it off again, or the note never ends
+  const holding = useRef(false), setHoldRef = useRef(synth.setHold);
+  setHoldRef.current = synth.setHold;
+  const stopNote = () => { holding.current = false; synth.setHold(false); synth.held.forEach((n) => synth.noteOff(n)); };
+  const offRef = useRef(synth.noteOff);
+  offRef.current = synth.noteOff;
+  useEffect(() => () => { if (holding.current) { setHoldRef.current(false); offRef.current(45); } }, []);
 
   return (
     <div className="wted" role="dialog" aria-label="Wavetable editor" onClick={() => menu && setMenu(null)}>
@@ -210,7 +219,7 @@ export function TableEditor({ synth, osc, onClose }: { synth: Synth; osc: "a" | 
           <strong>Wavetable editor</strong><span className="muted">Osc {osc.toUpperCase()}</span>
           <label>Name <input value={doc.name} maxLength={40} aria-label="Table name" onChange={(e) => put({ name: e.target.value }, false)} /></label>
           <button onClick={() => step(-1)} disabled={!undo.current.length}>Undo</button><button onClick={() => step(1)} disabled={!redo.current.length}>Redo</button>
-          <button className={held ? "on" : ""} onClick={() => (held ? synth.held.forEach((n) => synth.noteOff(n)) : (void synth.start(), synth.setHold(true), synth.noteOn(45, "mouse")))}>{held ? "Stop the note" : "Hold a note"}</button>
+          <button className={held ? "on" : ""} onClick={() => (held ? stopNote() : (void synth.start(), (holding.current = true), synth.setHold(true), synth.noteOn(45, "mouse")))}>{held ? "Stop the note" : "Hold a note"}</button>
           <label className="wted-pos">Position <input type="range" min={0} max={100} step={0.5} value={pos} aria-label="Wavetable position" onChange={(e) => synth.setState({ [posKey]: Number(e.target.value) })} /> <output>{Math.round(pos)}%</output></label>
           <button className="wted-close" onClick={onClose}>Close</button>
         </header>
@@ -248,7 +257,7 @@ export function TableEditor({ synth, osc, onClose }: { synth: Synth; osc: "a" | 
           <button onClick={() => fileRef.current?.click()}>Choose a file…</button>
           <input ref={fileRef} type="file" hidden multiple accept="audio/*,image/png,.wav,.aif,.aiff,.flac,.mp3,.ogg,.png" onChange={(e) => { const list = [...(e.target.files ?? [])]; e.target.value = ""; void bringIn(list, importMode); }} />
           <select aria-label="Save as a file" defaultValue="" onChange={action(exportAs)}><option value="">Save as a file…</option><option value="wav16">All frames, 16-bit WAV</option><option value="wav32">All frames, 32-bit WAV</option><option value="sel">The selected frames, WAV</option><option value="singles">Each frame as its own WAV</option><option value="eight">All frames, 8-bit (.256)</option></select>
-          {id.current && <button className="wted-danger" onClick={() => { if (!confirm(`Delete "${doc.name}" for good?`)) return; const gone = id.current!; synth.setState({ [key]: "none" }); void forgetTable(gone); onClose(); }}>Delete this table</button>}
+          {id.current && <button className="wted-danger" onClick={() => { if (!confirm(`Delete "${doc.name}" for good?`)) return; const gone = id.current!; synth.setState({ [key]: "none", ...Object.fromEntries((["table", "bTable", "cTable"] as const).filter((k) => synth.state[k] === gone).map((k) => [k, "none"])) }); void forgetTable(gone); onClose(); }}>Delete this table</button>}
         </div>
         <div className="wted-strip">
           <div className="wted-strip-buttons">

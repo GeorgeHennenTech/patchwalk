@@ -279,9 +279,10 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Studio: copy clips from several tracks at once; drag a folder into a folder; mirror an uploaded folder's own tree
 - [ ] Synth: first batch of about 30 presets (Sub, Reese, Wobble, Talking and growl, 808-style, Dub and atmosphere)
 - [x] Presets: 44 in eight folders, Yoi included (10 Dec 2026). Not heard by anyone.
-- [ ] Studio: in Device view with a pad selected, a double-click on a sample fills that pad.
-- [ ] Studio: "Revert to last save" button with a typed confirm.
-- [ ] Guide: sort and search saved walkthroughs; a question on a step stays on that step; show each picture's caption.
+- [x] Studio: in Device view with a pad selected, a double-click on a sample fills that pad (10 Dec 2026).
+- [x] Studio: "Revert…" button with a typed confirm (10 Dec 2026).
+- [x] Guide: sort and search saved walkthroughs; "Ask about this step"; each picture's caption (10 Dec 2026).
+- [ ] Guide: explain every picture in words automatically (today: the book's caption for free, a full explanation on the paid "Show me where").
 - [ ] Lessons, next chapters in order: "When digital sound goes wrong", "Expression", "One delay, many effects", then the rest of the ten (`docs/CURRICULUM.md`, last section)
 - [ ] Write the 85 or so lessons from `docs/LESSON_IDEAS.md` that need nothing built (FM, ring and distortion, sync and formants, drum layers and breaks, expressive playing)
 - [ ] Small builds that each open several lessons (click source, peak and RMS meter, Q readout, invert on Osc B, flanger time knob, distortion bias, sample-and-hold LFO, per-note random, response curves, reverb freeze, sampler reverse, ghost strength, slice names): list in `docs/LESSON_IDEAS.md`

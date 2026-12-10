@@ -1,4 +1,4 @@
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 import { LESSONS, placeOf } from "../course/lessons";
 import { relatedLessons } from "../course/related";
 import { askGuide, type AskOutcome } from "../guide/ask";
@@ -106,6 +106,17 @@ export function SourceImage({ im, from, question, answer }: { im: { book: string
   // a picture that is no longer in the library (an answer remembered from before it was removed) is not shown
   const [gone, setGone] = useState(false);
   const src = `/api/image?book=${im.book}&file=${im.file}`;
+  // what the book itself prints about the picture: free, asked for once per picture
+  const [about, setAbout] = useState<{ caption?: string; onPage: string[] }>();
+  useEffect(() => {
+    let live = true;
+    void fetch(`${src}&about=1`, { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : undefined)).then((a: unknown) => {
+      if (!live || !a || typeof a !== "object") return;
+      const o = a as { caption?: unknown; onPage?: unknown };
+      setAbout({ ...(typeof o.caption === "string" ? { caption: o.caption } : {}), onPage: Array.isArray(o.onPage) ? o.onPage.filter((x): x is string => typeof x === "string") : [] });
+    }).catch(() => undefined);
+    return () => { live = false; };
+  }, [src]);
   const done = state && state !== "busy" && state.kind === "ok" ? state : undefined;
   const failed = state && state !== "busy" && state.kind === "unavailable" ? state : undefined;
   const go = async (fresh = false) => { if (!question) return; setState("busy"); setState(await pointAt(im.book, im.file, question, answer, fresh)); };
@@ -129,7 +140,12 @@ export function SourceImage({ im, from, question, answer }: { im: { book: string
           );
         })()}
       </div>
-      <figcaption>From {from}. Click the picture to enlarge it.</figcaption>
+      <figcaption>
+        {about?.caption && <span className="book-caption"><b>The book’s caption:</b> {about.caption}</span>}
+        {!about?.caption && !!about?.onPage.length && <span className="book-caption"><b>Captions printed on this page</b> (the book does not say which picture each belongs to): {about.onPage.join(" · ")}</span>}
+        {about && !about.caption && about.onPage.length === 0 && <span className="book-caption muted">The book prints no caption with this picture.</span>}
+        <span>From {from}. Click the picture to enlarge it.</span>
+      </figcaption>
       {question && !done && <p className="point-row"><button className="point-button" disabled={state === "busy"} onClick={() => void go()}>{state === "busy" ? "Looking at the picture…" : "Show me where"}</button> <span className="muted">The guide explains this picture and marks what to look at. One paid call.</span></p>}
       {failed && <p className="note">{failed.message}</p>}
       {done && (

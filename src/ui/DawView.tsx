@@ -374,6 +374,15 @@ export default function DawView() {
     if (kit && onKit.current.get(track.id) !== kit.id) void useKit(kit, from.name);
   };
   const [tempoToo, setTempoToo] = useState(() => { try { return localStorage.getItem("patchwalk.patterntempo.v1") === "on"; } catch { return false; } });
+  /** The "Revert…" box: what has been typed into it. The save it goes back to is the saved song of the same name. */
+  const [reverting, setReverting] = useState<string | undefined>();
+  const savedCopy = songs.find((s) => (s.name.trim() || "Song").toLowerCase() === (song.name.trim() || "Song").toLowerCase());
+  const doRevert = () => {
+    if (reverting === undefined || reverting.trim().toLowerCase() !== "confirm" || !savedCopy) return;
+    const back = tidySong(JSON.parse(JSON.stringify(savedCopy))); if (!back) return;
+    studio.mark(); open(back);
+    setNote(`Went back to the last save of “${savedCopy.name}”. Ctrl+Z brings back what you had.`); setReverting(undefined);
+  };
   /** The "Clear…" box: what to clear and what has been typed into it. */
   const [clearing, setClearing] = useState<{ what: "song" | "track"; typed: string } | undefined>();
   /** The piano roll's right-click menu: where it is, and the step that was clicked. */
@@ -533,7 +542,7 @@ export default function DawView() {
       <option value="+">New folder…</option>
       {folderOf(folders, x.id) && <option value="-">Out of its folder</option>}
     </select>);
-  const sampleRow = (s: SampleInfo) => item(s.name, () => { if (track?.kind === "audio") { const made = addAudioClip(song, track.id, { id: s.id, name: s.name, seconds: transport.seconds(s.id) }, mark !== undefined ? mark : clip ? clip.start + clip.bars : 0); if (!made) { setNote(transport.seconds(s.id) > 0 ? "There is no free room on this track from there on." : "That sound is still being read. Try again in a moment."); return; } studio.mark(); change(made.song); pick(track.id, made.clip); setView("clip"); setNote(`Put “${s.name}” on ${track.name}.`); } else if (track?.kind === "synth") { studio.mark(); change((x) => setSampler(x, track.id, { ...(track.sampler ?? newSampler(s.id)), sample: s.id })); setView("device"); setNote(`${track.name} now plays “${s.name}” across the keys.`); } else if (swap && track?.kind === "drums" && pattern) { const i = Math.min(pad, pattern.lanes.length - 1), next = setLane(setSample(pattern, i, s.id), i, { name: s.name.slice(0, 24), start: 0, length: 100, fade: 0 }); studio.mark(); setPattern(next); transport.hitPad(track.id, next.lanes[i]!); setNote(`Pad ${i + 1} now plays “${s.name}”. Hot-Swap is still on: double-click another sound to try it, or press Q to finish.`); } else usePad("kick", s); }, undefined, () => { if (window.confirm(`Delete “${s.name}” from this browser? Pads that use it go back to a built-in drum.`)) studio.removeSample(s.id); }, undefined, () => transport.hitPad("", { ...newPad("hear", "kick"), sample: s.id }),
+  const sampleRow = (s: SampleInfo) => item(s.name, () => { if (track?.kind === "audio") { const made = addAudioClip(song, track.id, { id: s.id, name: s.name, seconds: transport.seconds(s.id) }, mark !== undefined ? mark : clip ? clip.start + clip.bars : 0); if (!made) { setNote(transport.seconds(s.id) > 0 ? "There is no free room on this track from there on." : "That sound is still being read. Try again in a moment."); return; } studio.mark(); change(made.song); pick(track.id, made.clip); setView("clip"); setNote(`Put “${s.name}” on ${track.name}.`); } else if (track?.kind === "synth") { studio.mark(); change((x) => setSampler(x, track.id, { ...(track.sampler ?? newSampler(s.id)), sample: s.id })); setView("device"); setNote(`${track.name} now plays “${s.name}” across the keys.`); } else if ((swap || view === "device") && track?.kind === "drums" && pattern) { const i = Math.min(pad, pattern.lanes.length - 1), next = setLane(setSample(pattern, i, s.id), i, { name: s.name.slice(0, 24), start: 0, length: 100, fade: 0 }); studio.mark(); setPattern(next); transport.hitPad(track.id, next.lanes[i]!); setNote(swap ? `Pad ${i + 1} now plays “${s.name}”. Hot-Swap is still on: double-click another sound to try it, or press Q to finish.` : `Pad ${i + 1} now plays “${s.name}”. Click another pad to fill that one. (In Clip view a double-click adds a new pad instead.) Ctrl+Z puts the old sound back.`); } else usePad("kick", s); }, undefined, () => { if (window.confirm(`Delete “${s.name}” from this browser? Pads that use it go back to a built-in drum.`)) studio.removeSample(s.id); }, undefined, () => transport.hitPad("", { ...newPad("hear", "kick"), sample: s.id }),
               <><button className="br-x br-hear" aria-label={`Slice ${s.name} onto pads`} title="Slice it onto pads: a new drum track with one pad for each equal slice, and a clip that plays them in order" onClick={() => { const n = Number(window.prompt(`Cut “${s.name}” into how many equal slices? 4, 8 or 16`, "8")); if (!n) return; const made = sliceToTrack(song, s.id, s.name, n); if (!made) { setNote((SLICE_COUNTS as readonly number[]).includes(n) ? "A song holds eight tracks at most." : "Choose 4, 8 or 16 slices."); return; } studio.mark(); change(made.song); pick(made.track, made.clip); setView("clip"); setNote(`Sliced “${s.name}” into ${n} pads on a new track. Its clip plays them in order: move the hits to rearrange the loop.`); }}>✂</button>{moveMenu(s)}</>, s.id);
   const newFolder = () => { const name = folderName(window.prompt("Name the new folder. For a folder inside a folder, write both with a slash: JC/Kicks", "") ?? ""); if (!name) return; if (folders.names.some((n) => n.toLowerCase() === name.toLowerCase())) { setNote(`There is already a folder called “${name}”.`); return; } if (folders.names.length >= FOLDERS_MOST) { setNote(`There is room for ${FOLDERS_MOST} folders.`); return; } setFolders((f) => addFolder(f, name)); setNote(`Made the folder “${name}”. Drag sounds onto it, or press its + to upload into it.`); };
   const dropZone = (name: string) => ({
@@ -587,9 +596,18 @@ export default function DawView() {
           <button onClick={undo} disabled={!studio.canUndo} title={`Undo (${MOD}+Z)`} aria-label="Undo">↶</button>
           <button onClick={redo} disabled={!studio.canRedo} title={`Redo (${mac ? "Cmd+Shift+Z" : "Ctrl+Y"})`} aria-label="Redo">↷</button>
           <button className={`tb-tog${keysList ? " on" : ""}`} aria-expanded={keysList} onClick={() => setKeysList(!keysList)} title="The keyboard shortcuts">Shortcuts</button>
+          <button className="tb-tog tb-clear" onClick={() => setReverting("")} title={savedCopy ? "Throw away everything since this song was last saved and open the saved one again. You type the word confirm first." : "Nothing to go back to yet: this song has not been saved under this name (Ctrl+S)."}>Revert…</button>
           <button className="tb-tog tb-clear" onClick={() => setClearing({ what: "song", typed: "" })} title="Empty the song, or one track, to start again. You type the word confirm first.">Clear…</button>
         </div>
       </header>
+      {reverting !== undefined && <div className="daw-clear" role="dialog" aria-modal="true" aria-label="Revert" onKeyDown={(e) => { if (e.key === "Escape") { e.stopPropagation(); setReverting(undefined); } }}>
+        <form onSubmit={(e) => { e.preventDefault(); doRevert(); }}>
+          <h3>Go back to the last save</h3>
+          {savedCopy ? <p>Everything changed in “{song.name.trim() || "Song"}” since you last saved it (Ctrl+S) is thrown away and the saved song is opened again. Type <b>confirm</b> to go ahead.</p> : <p>This song has never been saved under the name “{song.name.trim() || "Song"}”, so there is nothing to go back to. Save it first with Ctrl+S.</p>}
+          <input type="text" autoFocus aria-label="Type confirm" placeholder="confirm" disabled={!savedCopy} value={reverting} onChange={(e) => setReverting(e.target.value)} />
+          <div className="daw-clear-row"><button type="button" onClick={() => setReverting(undefined)}>Cancel</button><button type="submit" className="danger" disabled={!savedCopy || reverting.trim().toLowerCase() !== "confirm"}>Revert</button></div>
+        </form>
+      </div>}
       {clearing && <div className="daw-clear" role="dialog" aria-modal="true" aria-label="Clear" onKeyDown={(e) => { if (e.key === "Escape") { e.stopPropagation(); setClearing(undefined); } }}>
         <form onSubmit={(e) => { e.preventDefault(); doClear(); }}>
           <h3>Clear and start again</h3>

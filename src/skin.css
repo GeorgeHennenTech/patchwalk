@@ -1184,3 +1184,13 @@ body.dragging-source .knob { outline: 2px dashed var(--line); outline-offset: -2
 .serum-body { margin-top: 10px; }
 .serum-body .walk-do { margin-top: 16px; padding-top: 10px; border-top: 1px dashed var(--thread); }
 .serum-body .walk-do:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* Saved walkthroughs: search and order; a question about a whole step; a book's own caption under its picture */
+.walk-sort { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 8px 0 0; }
+.walk-sort input[type="search"] { flex: 1 1 180px; min-width: 0; }
+.saved-chats .walk-group { display: block; margin: 8px 0 2px; }
+.walk-new-note { margin: 18px 0 4px; }
+.step-ask { margin: 16px 0 6px; padding: 10px 12px; border: 2px dashed var(--line); border-radius: 12px; background: var(--panel); }
+.step-ask h5 { margin: 0; font-size: 14px; }
+.source-image figcaption { display: grid; gap: 3px; }
+.source-image .book-caption { font-size: 13px; color: var(--ink, inherit); line-height: 1.4; }

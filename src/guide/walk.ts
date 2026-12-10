@@ -118,3 +118,20 @@ export async function shareLocal(storage: Store | undefined = globalThis.localSt
   return added;
 }
 const TRIED = "patchwalk.walks.offered.v1";
+
+/** Ways to order the walkthroughs kept in this browser. */
+export const WALK_SORTS = [["recent", "Newest first"], ["title", "By name"], ["tool", "By tool"], ["left", "Unfinished first"], ["threads", "Most side questions"]] as const;
+export type WalkSort = (typeof WALK_SORTS)[number][0];
+/** The saved walkthroughs that match the words typed (title, question or tool), in the order asked for. */
+export function sortWalks(walks: readonly Walk[], by: WalkSort, find = ""): Walk[] {
+  const words = find.toLowerCase().split(/\s+/).filter(Boolean);
+  const kept = walks.filter((w) => { const hay = `${w.title} ${w.question} ${w.tool}`.toLowerCase(); return words.every((x) => hay.includes(x)); });
+  const share = (w: Walk) => (w.steps.length ? doneCount(w) / w.steps.length : 1), newest = (a: Walk, b: Walk) => b.savedAt.localeCompare(a.savedAt), name = (a: Walk, b: Walk) => a.title.localeCompare(b.title, undefined, { sensitivity: "base" });
+  const order: Record<WalkSort, (a: Walk, b: Walk) => number> = {
+    recent: newest, title: name,
+    tool: (a, b) => a.tool.localeCompare(b.tool) || name(a, b),
+    left: (a, b) => share(a) - share(b) || newest(a, b),
+    threads: (a, b) => (b.threads?.length ?? 0) - (a.threads?.length ?? 0) || newest(a, b),
+  };
+  return [...kept].sort(order[by]);
+}

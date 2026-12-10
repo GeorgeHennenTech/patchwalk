@@ -4,7 +4,7 @@
 // stems from are marked in the same colour. Every thread folds to one line; only the branch being read is open.
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { askGuide, type Turn } from "../guide/ask";
-import { canBranch, contextFor, depthOf, dropThread, historyFor, pathTo, quoteOf, startThread, COLOURS, type Stem, type Thread } from "../guide/threads";
+import { canBranch, contextFor, depthOf, dropThread, historyFor, pathTo, quoteOf, startThread, COLOURS, MAX_QUOTE, type Stem, type Thread } from "../guide/threads";
 import { Answer } from "./Answer";
 
 /** The mark on an element whose text can be highlighted and asked about: "step", or "t:<thread>:<turn>". */
@@ -56,6 +56,7 @@ export function Threads({ within, walkTitle, stepTitle, step, stepWords, threads
   const [active, setActive] = useState<string>();
   const [pick, setPick] = useState<{ stem: Stem; quote: string; x: number; y: number; no?: string }>();
   const [busy, setBusy] = useState<string>();
+  const [full, setFull] = useState<string>();
   const latest = useRef(threads);
   latest.current = threads;
   const here = threads.filter((t) => t.step === step);
@@ -90,10 +91,21 @@ export function Threads({ within, walkTitle, stepTitle, step, stepWords, threads
     setActive(t.id); setPick(undefined);
     document.getSelection()?.removeAllRanges();
   }
-  async function ask(id: string, text: string) {
-    const q = text.trim(), thread = latest.current.find((t) => t.id === id);
+  /** A question about the whole step, typed under it: a thread of its own that hangs off the step's title. */
+  function askStep(text: string) {
+    const stem: Stem = { step }, may = canBranch(latest.current, stem);
+    if (!may.ok) { setFull(may.why); return; }
+    const t = startThread(latest.current, stem, stepTitle.slice(0, MAX_QUOTE));
+    change((ts) => [...ts, t]);
+    setActive(t.id); setFull(undefined);
+    void ask(t.id, text, t);
+  }
+  /** `made` is a thread started a moment ago, which the list this component was drawn with does not hold yet. */
+  async function ask(id: string, text: string, made?: Thread) {
+    const all = made ? [...latest.current.filter((t) => t.id !== made.id), made] : latest.current;
+    const q = text.trim(), thread = all.find((t) => t.id === id);
     if (q.length < 3 || busy || !thread) return;
-    const history = historyFor(latest.current, id);
+    const history = historyFor(all, id);
     const put = (turn: Turn, replaceLast: boolean) => change((ts) => ts.map((t) => (t.id === id ? { ...t, turns: replaceLast ? [...t.turns.slice(0, -1), turn] : [...t.turns, turn] } : t)));
     put({ question: q }, false);
     setBusy(id);
@@ -150,7 +162,12 @@ export function Threads({ within, walkTitle, stepTitle, step, stepWords, threads
           {here.filter((t) => !t.parent).map(draw)}
         </div>
       )}
-      {here.length === 0 && <p className="thread-hint muted">Want to ask about something here? Highlight the words and choose “Ask about this”. It opens a side thread and leaves the walkthrough where it is.</p>}
+      <div className="step-ask">
+        <h5>Ask about this step</h5>
+        <StepAsk busy={!!busy} onAsk={askStep} />
+        <p className="thread-hint muted">Your question and its answer stay on this step as a chat you can keep going; the walkthrough stays where it is. To ask about particular words, highlight them and choose “Ask about this”. One paid call a question.</p>
+        {full && <p className="note">{full}</p>}
+      </div>
     </>
   );
 }
@@ -163,6 +180,16 @@ function AskLine({ busy, disabled, first, onAsk }: { busy: boolean; disabled: bo
     <form className="thread-ask" onSubmit={(e) => { e.preventDefault(); if (q.trim().length >= 3) { onAsk(q); setQ(""); } }}>
       <input ref={box} value={q} onChange={(e) => setQ(e.target.value)} maxLength={600} placeholder={first ? "What do you want to know about these words?" : "Ask a follow-up in this thread"} aria-label="Your question" />
       <button className="primary" disabled={disabled || q.trim().length < 3}>{busy ? "Thinking…" : "Ask"}</button>
+    </form>
+  );
+}
+
+function StepAsk({ busy, onAsk }: { busy: boolean; onAsk: (q: string) => void }) {
+  const [q, setQ] = useState("");
+  return (
+    <form className="thread-ask" onSubmit={(e) => { e.preventDefault(); if (q.trim().length >= 3 && !busy) { onAsk(q); setQ(""); } }}>
+      <input value={q} onChange={(e) => setQ(e.target.value)} maxLength={600} placeholder="A question about this step" aria-label="Ask about this step" />
+      <button className="primary" disabled={busy || q.trim().length < 3}>{busy ? "Thinking…" : "Ask"}</button>
     </form>
   );
 }

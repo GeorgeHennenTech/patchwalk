@@ -3,7 +3,7 @@
 // decides the label from the citations, not the guide. Formulas are kept as a reference and explained, and
 // the last step is a recipe in the learner's own tool.
 import { useEffect, useRef, useState } from "react";
-import { deleteWalk, doneCount, drawStep, listShared, loadWalks, newWalk, openShared, planWalk, removeShared, saveWalk, shareLocal, walkStepOnce, type SharedList, type Walk } from "../guide/walk";
+import { deleteWalk, doneCount, drawStep, listShared, loadWalks, newWalk, openShared, planWalk, removeShared, saveWalk, shareLocal, walkStepOnce, type SharedList, type Walk, sortWalks, WALK_SORTS, type WalkSort } from "../guide/walk";
 import { stepText, TOOL_NAMES, type BlockKind, type StepBlock, type StepBody } from "../library/walk";
 import { plain, SourceImage } from "./Answer";
 import { Badge } from "./Badge";
@@ -154,6 +154,9 @@ export function WalkView({ question, setQuestion }: { question: string; setQuest
   const [walk, setWalk] = useState<Walk>();
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<string>();
+  const [by, setBy] = useState<WalkSort>(() => { try { const v = localStorage.getItem("patchwalk.walksort.v1"); return WALK_SORTS.some(([k]) => k === v) ? (v as WalkSort) : "recent"; } catch { return "recent"; } });
+  const [find, setFind] = useState("");
+  const listed = sortWalks(walks, by, find);
 
   const keep = (w: Walk) => { setWalk(w); setWalks(saveWalk(w)); };
   useEffect(() => { void shareLocal().then((n) => { if (n) setWalks(loadWalks()); }); }, []);
@@ -180,11 +183,18 @@ export function WalkView({ question, setQuestion }: { question: string; setQuest
       {walks.length > 0 && (
         <details className="saved-chats">
           <summary>Walkthroughs opened in this browser ({walks.length})</summary>
+          <p className="walk-sort">
+            <input type="search" value={find} onChange={(e) => setFind(e.target.value)} placeholder="Search your walkthroughs" aria-label="Search your walkthroughs" />
+            <label>Order <select value={by} onChange={(e) => { const v = e.target.value as WalkSort; setBy(v); try { localStorage.setItem("patchwalk.walksort.v1", v); } catch { /* not kept */ } }}>{WALK_SORTS.map(([k, name]) => <option key={k} value={k}>{name}</option>)}</select></label>
+            {find && <span className="muted">{listed.length} of {walks.length}</span>}
+          </p>
           <ul>
-            {walks.map((w) => (
+            {listed.length === 0 && <li className="muted">None of your walkthroughs has those words.</li>}
+            {listed.map((w, i) => (
               <li key={w.id}>
+                {by === "tool" && (i === 0 || listed[i - 1]!.tool !== w.tool) && <b className="walk-group">{TOOL_NAMES[w.tool] || "No tool"}</b>}
                 <button className="link" onClick={() => { setNote(undefined); setWalk(w); }}>{w.title}</button>
-                <span className="muted"> · {doneCount(w)} of {w.steps.length} steps done · {new Date(w.savedAt).toLocaleDateString()}</span>
+                <span className="muted"> · {TOOL_NAMES[w.tool] ? `${TOOL_NAMES[w.tool]} · ` : ""}{doneCount(w)} of {w.steps.length} steps done{w.threads?.length ? ` · ${w.threads.length} side question${w.threads.length === 1 ? "" : "s"}` : ""} · {new Date(w.savedAt).toLocaleDateString()}</span>
                 <button className="link danger" aria-label={`Forget in this browser: ${w.title}`} onClick={() => { setWalks(deleteWalk(w.id)); if (walk?.id === w.id) setWalk(undefined); }}>Forget here</button>
               </li>
             ))}
@@ -196,9 +206,10 @@ export function WalkView({ question, setQuestion }: { question: string; setQuest
       {note === "not-covered" && <p><Badge kind="unknown">not in the library</Badge> The library does not cover this well enough to plan a walkthrough, so the guide will not guess. Adding a text on the subject would let it.</p>}
       {note && note !== "not-covered" && <p className="banner">{note}</p>}
       {walk && <WalkPlayer key={walk.id} walk={walk} keep={keep} />}
+      {walk && <p className="walk-new-note muted"><b>This box starts a new walkthrough.</b> To ask about the step you are reading, use “Ask about this step” under the step: it keeps you where you are.</p>}
       <form onSubmit={(e) => { e.preventDefault(); void start(question); }}>
-        <input value={question} onChange={(e) => setQuestion(e.target.value)} maxLength={600} placeholder="How do I…" aria-label="What do you want to be walked through?" />
-        <button className="primary" disabled={busy || question.trim().length < 3}>{busy ? "Planning…" : "Walk me through it"}</button>
+        <input value={question} onChange={(e) => setQuestion(e.target.value)} maxLength={600} placeholder={walk ? "A new subject: how do I…" : "How do I…"} aria-label={walk ? "Start a new walkthrough: what do you want to be walked through?" : "What do you want to be walked through?"} />
+        <button className="primary" disabled={busy || question.trim().length < 3}>{busy ? "Planning…" : walk ? "Start a new walkthrough" : "Walk me through it"}</button>
       </form>
     </>
   );

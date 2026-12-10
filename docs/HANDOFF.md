@@ -786,3 +786,9 @@ A clip or several clips can be saved under a name ("Save to Your clips…", "Sav
 
 ## 10 Dec 2026: several clips copied at once, right-click menus, Duplicate track, subfolders
 Shift-click clips on one track, then Ctrl+C / X / D, and Ctrl+V on another track at the bar clicked; right-click a clip, an empty bar or a track's controls for a menu; Duplicate track (also Ctrl+D with a track and no clip selected); sound-file folders can sit inside folders (a name is a path, "JC/Kicks", three levels). See the CLAUDE.md entry of the same date. Tested by rules and on the real page; nobody has used it by hand. **Still owed: the first batch of about 30 presets in six folders (Sub, Reese, Wobble, Talking and growl, 808-style, Dub and atmosphere), approved by the owner with "go for it".**
+
+## 10 Dec 2026: 44 presets, and what is still asked for
+
+Live: 44 built-in presets in eight folders (Acid, Sub, Reese, Wobble, Talking and growl, Yoi, 808-style, Dub and atmosphere), measured, not heard. A free caption endpoint for library pictures (`/api/image?...&about=1`) is in but no page uses it yet.
+
+**Asked for by the owner and not built, in this order:** (1) in the Studio's Device view with a pad selected, a double-click on a sample fills that pad (today only in Hot-Swap; otherwise it adds a pad); (2) a "Revert to last save" button in the control bar with a typed "confirm", modelled on Clear; (3) sorting and searching the saved walkthroughs on the Ask tab; (4) a question typed while a walkthrough step is open must stay on that step as a thread (the bottom form of `WalkView` always starts a new walkthrough: that is the fault the owner hit); (5) pictures in guide answers must be explained (show the printed caption from the new endpoint in `SourceImage`; a full explanation is still the paid "Show me where").

@@ -24,4 +24,19 @@ describe("built-in presets", () => {
       expect(applyMacros({ ...s, macro1: 100 }).cutoff).toBeGreaterThan(s.cutoff * 2);
     }
   });
+  it("every preset has four named macros that push real knobs, and every connection lands on a real destination", () => {
+    expect(PRESET_FOLDERS).toEqual(["Acid", "Sub", "Reese", "Wobble", "Talking and growl", "Yoi", "808-style", "Dub and atmosphere"]);
+    expect(PRESETS.length).toBeGreaterThanOrEqual(44);
+    for (const p of PRESETS) {
+      const s = p.state as unknown as Record<string, unknown>;
+      for (const x of routes(p.state)) expect(MOD_DESTS, `${p.name}: ${x.dest}`).toContain(x.dest);
+      for (const n of [1, 2, 3, 4]) {
+        expect(s[`macro${n}Name`], p.name).not.toBe(`Macro ${n}`);
+        expect(MACRO_DESTS, `${p.name} macro ${n}`).toContain(s[`macro${n}Dest1`]);
+        for (const k of [2, 3]) if (s[`macro${n}Dest${k}`] !== "none") expect(MACRO_DESTS, `${p.name} macro ${n} slot ${k}`).toContain(s[`macro${n}Dest${k}`]);
+        expect(JSON.stringify(applyMacros({ ...p.state, [`macro${n}`]: 100 })), `${p.name} macro ${n} does something`).not.toBe(JSON.stringify(applyMacros(p.state)));
+      }
+      expect(p.name).not.toMatch(/303|tb-|roland|moog|serum|tipper/i);
+    }
+  });
 });

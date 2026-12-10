@@ -1,0 +1,1459 @@
+{
+ "track": "EAR",
+ "title": "Ear training",
+ "summary": "Blind listening drills with instant answers that train you to name frequencies, levels, distortion, delays, reverb, stereo faults, synth settings, pitches and rhythms by ear. Most drills repeat at rising levels.",
+ "units": [
+  {
+   "id": "EAR.1",
+   "title": "Frequency",
+   "summary": "Naming which band of the spectrum was boosted or cut, from wide octaves to third-octaves and pairs of bands.",
+   "interactive": "An EQ is drawn over a live spectrum while pink noise or music plays with one hidden boost or cut. You click the band you think changed, and code scores the answer against the real setting and shows how many bands off you were. Then the true curve is revealed and you can switch between A and B to hear it again. Bands start as ten octaves and narrow to third-octaves as you level up.",
+   "lessons": [
+    {
+     "id": "EAR.1.01",
+     "title": "Set up: calibrate your system",
+     "teaches": "Set a fixed listening level with pink noise, check the system with five test tones, sit on the centre line, and never change the level during a drill.",
+     "does": "lab",
+     "requires": [
+      "HEAR.4.04"
+     ],
+     "sources": [
+      "Moulton 2022, 'Calibrating your system', p. 4",
+      "Moulton 2022, 'Problems, Suggestions and Comments', p. 14"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-SPECTRUM: set pink noise to the target level on the meter, then play five test tones; code confirms the level and that each tone plays."
+    },
+    {
+     "id": "EAR.1.02",
+     "title": "The ten octaves of the spectrum",
+     "teaches": "Learn the ten octave bands from 31 Hz to 16 kHz by centre frequency and by character, from the low rumble of octave 1 to the air of octave 10.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.01"
+     ],
+     "sources": [
+      "Moulton 2022, 'Hearing the Audio Spectrum', pp. 6-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-EQ: click each of the ten octave bands to hear it alone, then name bands played at random; code checks each answer."
+    },
+    {
+     "id": "EAR.1.03",
+     "title": "Give each octave a nickname",
+     "teaches": "Tie each band to a picture or word (a distant jet for 63 Hz, a leaky steam pipe for 2 kHz) and answer fast, by feel.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.02"
+     ],
+     "sources": [
+      "Moulton 2022, 'Problems, Suggestions and Comments', p. 14"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-EQ: give each band a nickname, then name bands fast by feel; code checks each answer and times it under three seconds."
+    },
+    {
+     "id": "EAR.1.04",
+     "title": "Octave boosts on pink noise: low bands (level 1)",
+     "teaches": "Hear 12 dB octave boosts on pink noise limited to 31-500 Hz, after a warm-up, and name the band. Score 10 per right answer, minus 1 per octave off.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.02",
+      "FX.1"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume One: Frequencies: The Equalization Drills', p. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: hear 12 dB octave boosts on pink noise from 31 to 500 Hz and click the band; code scores 10, minus 1 per octave off."
+    },
+    {
+     "id": "EAR.1.05",
+     "title": "Octave boosts on pink noise: mid bands (level 1)",
+     "teaches": "The same drill limited to 250 Hz-4 kHz.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.04"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume One: Frequencies: The Equalization Drills', p. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name 12 dB octave boosts on pink noise from 250 Hz to 4 kHz; code scores 10, minus 1 per octave off."
+    },
+    {
+     "id": "EAR.1.06",
+     "title": "Octave boosts on pink noise: high bands (level 1)",
+     "teaches": "The same drill limited to 1-16 kHz.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.04"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume One: Frequencies: The Equalization Drills', p. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name 12 dB octave boosts on pink noise from 1 to 16 kHz; code scores 10, minus 1 per octave off."
+    },
+    {
+     "id": "EAR.1.07",
+     "title": "Octave boosts on music (level 2)",
+     "teaches": "Name 12 dB octave boosts on music in low, mid and high regions; music is harder than noise because the energy in each band keeps changing.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.05",
+      "EAR.1.06"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume One: Frequencies: The Equalization Drills', p. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name 12 dB octave boosts on music in low, mid and high regions; code scores each, minus 1 per octave off."
+    },
+    {
+     "id": "EAR.1.08",
+     "title": "Octave cuts on pink noise (level 3)",
+     "teaches": "Cuts are harder than boosts; listen for the moment the band comes back.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.07"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume One: Frequencies: The Equalization Drills', p. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name 12 dB octave cuts on pink noise by listening for the band's return; code scores each, minus 1 per octave off."
+    },
+    {
+     "id": "EAR.1.09",
+     "title": "Octave cuts on music (level 3)",
+     "teaches": "Name 12 dB octave cuts on music.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.08"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume One: Frequencies: The Equalization Drills', p. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name 12 dB octave cuts on music; code scores 10, minus 1 per octave off, then reveals the true curve."
+    },
+    {
+     "id": "EAR.1.10",
+     "title": "All ten octaves at once (level 4)",
+     "teaches": "Boosts anywhere in the ten octaves, on noise and music; if you hear nothing, guess octave 1, which most speakers barely play.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.09"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume One: Frequencies: The Equalization Drills', p. 5",
+      "Moulton 2022, 'Problems, Suggestions and Comments', p. 14"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name boosts in any of the ten octaves on noise and music; code scores each and tracks your weakest bands."
+    },
+    {
+     "id": "EAR.1.11",
+     "title": "Boost or cut, anywhere (level 5)",
+     "teaches": "Name the band and whether it was boosted or cut; a wrong sign costs 2 more points.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.10"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume One: Frequencies: The Equalization Drills', pp. 5-6"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name the band and say boost or cut; code scores 10, minus 1 per octave off and 2 more for the wrong sign."
+    },
+    {
+     "id": "EAR.1.12",
+     "title": "Random drills with no warm-up (level 6)",
+     "teaches": "Drills in random order with no warm-up, then listening only once before checking.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.11"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume One: Frequencies: The Equalization Drills', p. 6"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: random drills with no warm-up, then one listen only before answering; code scores each and logs your average."
+    },
+    {
+     "id": "EAR.1.13",
+     "title": "Third-octave bands: low (level 7)",
+     "teaches": "Name 15 dB third-octave boosts or cuts from 31 to 315 Hz. A third-octave is roughly a critical band, about the finest band worth learning for audio.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.12",
+      "HEAR.3.03"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Four: Master Frequencies', p. 21",
+      "Moulton 2022, 'Volume 4 1/3-octave answer sheet', p. 31"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name 15 dB third-octave boosts or cuts from 31 to 315 Hz; code scores each and shows the real band."
+    },
+    {
+     "id": "EAR.1.14",
+     "title": "Third-octave bands: mid (level 7)",
+     "teaches": "The same drill from 315 Hz to 1.25 kHz.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.13"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Four: Master Frequencies', p. 21"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name 15 dB third-octave boosts or cuts from 315 Hz to 1.25 kHz; code scores each and shows the real band."
+    },
+    {
+     "id": "EAR.1.15",
+     "title": "Third-octave bands: high (level 7)",
+     "teaches": "The same drill from 1.6 to 16 kHz.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.13"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Four: Master Frequencies', p. 21"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name 15 dB third-octave boosts or cuts from 1.6 to 16 kHz; code scores each and shows the real band."
+    },
+    {
+     "id": "EAR.1.16",
+     "title": "Third-octave bands, whole spectrum (level 8)",
+     "teaches": "Any of 27 third-octave bands, boost or cut, on noise and music. Score minus a third of a point per band off.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.14",
+      "EAR.1.15"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Four: Master Frequencies', p. 21"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name any of 27 third-octave bands and the sign on noise and music; code subtracts a third of a point per band off."
+    },
+    {
+     "id": "EAR.1.17",
+     "title": "Two octaves at once (level 9)",
+     "teaches": "Two octave bands are changed together; name both and whether each is boosted or cut, the skill behind hearing a whole EQ curve.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.11"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Four: Master Frequencies', p. 21",
+      "Moulton 2022, 'Volume 4 dual octave drills answer sheet', p. 33"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: two octave bands change at once; name both and say boost or cut for each; code scores both and draws the true curve."
+    },
+    {
+     "id": "EAR.1.18",
+     "title": "EQ moves on real mixes",
+     "teaches": "Spot console-style EQ in A/B pairs: highs cut or boosted, lows or mids changed by 6 dB, sometimes on one channel only.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.11"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Equalization', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: hear A/B pairs of real mixes and name the EQ move and the channel; code checks each against the setting."
+    },
+    {
+     "id": "EAR.1.19",
+     "title": "Smaller boosts: 6 dB and 3 dB",
+     "teaches": "Repeat the octave drills with gentler boosts and cuts until 3 dB is reliable. The step sizes past 6 dB are our extension, not from the source.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.11"
+     ],
+     "sources": [
+      "Moulton 2022, 'A/B drills reference guide', p. 25",
+      "Moulton 2022, 'A Few Warnings: The Challenge', p. 16"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-EQ: repeat the octave drills at 6 dB, then 3 dB; code scores each and steps down to smaller changes at 80%."
+    },
+    {
+     "id": "EAR.1.20",
+     "title": "Narrow peaks and notches",
+     "teaches": "Find a narrow resonant peak or notch by ear and sweep to it, the skill behind cleaning up a ringing drum or a harsh synth.",
+     "does": "lab",
+     "requires": [
+      "EAR.1.16",
+      "FX.1"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-EQ + C-SPECTRUM: sweep a narrow EQ band to find a hidden peak or notch by ear; code checks your frequency within a third-octave."
+    },
+    {
+     "id": "EAR.1.21",
+     "title": "Checkpoint: describe a spectrum in numbers",
+     "teaches": "Listen to three mixes and write what is wrong in octave bands and dB, e.g. 'toms 6 dB too loud around 250 Hz', not 'tubby'.",
+     "does": "quiz",
+     "requires": [
+      "EAR.1.16",
+      "EAR.1.17"
+     ],
+     "sources": [
+      "Moulton 2022, 'A Few Warnings: In Closing', p. 17"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-EQ: write what is wrong in three mixes as band and dB; code checks the band within an octave and the dB within 3."
+    }
+   ]
+  },
+  {
+   "id": "EAR.2",
+   "title": "Level and dynamics",
+   "summary": "Hearing level changes, fades and compression, and never mistaking louder for better.",
+   "interactive": "Two versions of a sound, A and B, play with a big switch between them and a level meter that stays hidden until you answer. You say which is louder, compressed or changed, and code checks your answer against the exact setting in decibels or milliseconds. Staircase tests shrink the difference after right answers to find your own limit.",
+   "lessons": [
+    {
+     "id": "EAR.2.01",
+     "title": "How big is a decibel? (levels 1-3)",
+     "teaches": "Pairs of tones and noises differing by 5, 2, 1, 0.5 and 0.2 dB: find your own limit and train down towards about 1 dB.",
+     "does": "lab",
+     "requires": [
+      "HEAR.2.07"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 46 (1 kHz pairs from 0.2 to 5 dB), p. 461",
+      "Fastl and Zwicker 2007, sect. 7.1.2 'Just-Noticeable Level Differences', pp. 180-182"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: hear pairs differing by 5, 2, 1, 0.5 or 0.2 dB and pick the louder; a staircase finds your limit, aiming for about 1 dB."
+    },
+    {
+     "id": "EAR.2.02",
+     "title": "3 dB louder or softer",
+     "teaches": "In A/B pairs of music, tell whether B is 3 dB louder or softer, and learn to notice when level is the only difference.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.01"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Amplitude', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-METER: say whether B is 3 dB louder or softer than A on music; code checks each, then reveals the meter."
+    },
+    {
+     "id": "EAR.2.03",
+     "title": "A slow 3 dB change during the example",
+     "teaches": "B starts the same as A and slowly gets 3 dB louder or softer; spot it and its direction.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.02"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Amplitude', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: B slowly gets 3 dB louder or softer as it plays; say which, and code checks the direction."
+    },
+    {
+     "id": "EAR.2.04",
+     "title": "Louder is not better",
+     "teaches": "Rate pairs where the only change is a small level difference; then repeat matched in loudness and see how your preferences move.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.02",
+      "HEAR.4.14"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Amplitude', p. 11"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-METER: rate pairs that differ only in level, then rate them loudness-matched; code shows how your choices changed."
+    },
+    {
+     "id": "EAR.2.05",
+     "title": "Hearing a slow level wobble",
+     "teaches": "Detect 4 Hz level wobbles of 3, 1, 0.5 and 0.2 dB on tones and noise.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.01"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 26 (4 Hz AM on 1 kHz tones and white noise), p. 454"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: detect 4 Hz level wobbles of 3 down to 0.2 dB; a staircase finds your limit and the scope reveals the wobble."
+    },
+    {
+     "id": "EAR.2.06",
+     "title": "Compression on or off",
+     "teaches": "Hear whether B has been compressed; listen to the level between notes and how the tails come up.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.02",
+      "FX.2"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Compression', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-COMP: say whether B is compressed; code checks, then shows the gain-reduction trace and the raised tails."
+    },
+    {
+     "id": "EAR.2.07",
+     "title": "Fast or slow release",
+     "teaches": "Tell fast-release from slow-release compression on music; fast release pumps quiet details up between hits.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.06"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Compression', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-COMP: tell fast from slow release on music; code checks each and draws the release curve."
+    },
+    {
+     "id": "EAR.2.08",
+     "title": "Pumping and breathing",
+     "teaches": "Hear the release trails and attack pumping of heavy compression.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.07"
+     ],
+     "sources": [
+      "Moulton 2022, 'A Few Warnings: Changing Ears', p. 17"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-COMP: spot pumping and breathing in heavily compressed examples; code checks each and shows level over time."
+    },
+    {
+     "id": "EAR.2.09",
+     "title": "Attack time by ear",
+     "teaches": "Tell fast, medium and slow compressor attack by what happens to the front of each drum hit.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.06"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-COMP: name compressor attack as fast, medium or slow from drum hits; code checks and shows the front of each hit."
+    },
+    {
+     "id": "EAR.2.10",
+     "title": "How much compression?",
+     "teaches": "Estimate gain reduction (about 2, 6 or 10 dB) and ratio on drums, bass and full mixes.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.06"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-COMP: estimate gain reduction as about 2, 6 or 10 dB, and the ratio; code checks both against the setting."
+    },
+    {
+     "id": "EAR.2.11",
+     "title": "Limited or not?",
+     "teaches": "Hear when peaks have been flattened by a limiter, and what loudness gain costs the transients.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.10",
+      "MASTER.6"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-SCOPE: say whether B was limited; code checks, then shows the flattened peaks beside the original."
+    },
+    {
+     "id": "EAR.2.12",
+     "title": "Balance in decibels",
+     "teaches": "Hear a part raised or lowered in a mix by 1, 3 or 6 dB and name the part and the amount.",
+     "does": "lab",
+     "requires": [
+      "EAR.2.02",
+      "MIX.3"
+     ],
+     "sources": [
+      "Moulton 2022, 'A Few Warnings: In Closing', p. 17"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-MIXER: name which part moved in a mix and by 1, 3 or 6 dB; code scores the part and the amount."
+    },
+    {
+     "id": "EAR.2.13",
+     "title": "Checkpoint: dynamics A/B",
+     "teaches": "Ten random A/B pairs from the amplitude and compression families, with scoring as in Moulton's Volume 2.",
+     "does": "quiz",
+     "requires": [
+      "EAR.2.03",
+      "EAR.2.07"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: The A/B Drills', p. 10"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: ten random A/B pairs from the level and compression drills; code scores each the way Moulton's course does."
+    }
+   ]
+  },
+  {
+   "id": "EAR.3",
+   "title": "Distortion",
+   "summary": "Spotting distortion, judging how much, and telling where it came from.",
+   "interactive": "A/B pairs play clean and distorted versions, with a spectrum view you can reveal after answering to see the added harmonics. You choose how much distortion, which channel, or what kind, and code checks against the exact setting. One lesson lets you lower the level and watch extra tones vanish, so you learn to test before blaming the gear.",
+   "lessons": [
+    {
+     "id": "EAR.3.01",
+     "title": "Gross distortion (10-30%)",
+     "teaches": "Spot heavy overload distortion added to B.",
+     "does": "lab",
+     "requires": [
+      "FX.3"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Distortion', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: say whether B has heavy 10-30% distortion; code checks, then shows the added harmonics."
+    },
+    {
+     "id": "EAR.3.02",
+     "title": "Slight distortion (1-3%)",
+     "teaches": "Spot light overload distortion; it is often heard only on the loudest moments.",
+     "does": "lab",
+     "requires": [
+      "EAR.3.01"
+     ],
+     "sources": [
+      "Moulton 2022, 'A/B drills reference guide', p. 25",
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Distortion', p. 11"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: spot light 1-3% distortion, often only on loud moments; code checks and marks where it happened."
+    },
+    {
+     "id": "EAR.3.03",
+     "title": "Distortion depends on the music",
+     "teaches": "The same amount of distortion is obvious on a solo piano and hidden in a dense mix, and changes with level; a single percentage means little on music.",
+     "does": "lab",
+     "requires": [
+      "EAR.3.02"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Distortion', p. 11"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: hear one distortion amount on solo piano, a dense mix and at two levels, and say where it shows; code checks."
+    },
+    {
+     "id": "EAR.3.04",
+     "title": "Distortion on one channel",
+     "teaches": "Find which channel has been distorted.",
+     "does": "lab",
+     "requires": [
+      "EAR.3.02"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: The A/B Drills', p. 10"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: say which channel has been distorted; code checks the channel."
+    },
+    {
+     "id": "EAR.3.05",
+     "title": "Is it in the speaker or in your ear?",
+     "teaches": "Two loud tones can make the ear itself produce extra tones; learn to check by lowering the level or splitting sources before blaming the gear.",
+     "does": "lab",
+     "requires": [
+      "HEAR.11.03"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 43 (whistled primary from a separate source), p. 460",
+      "Fastl and Zwicker 2007, sect. 14 'The Ear's Own Nonlinear Distortion', pp. 277-292"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: hear two loud tones, lower the level and watch extra tones vanish; say ear or speaker, code checks."
+    },
+    {
+     "id": "EAR.3.06",
+     "title": "Soft saturation or hard clipping?",
+     "teaches": "Tell gentle saturation from hard clipping by the harshness and where it appears in the spectrum.",
+     "does": "lab",
+     "requires": [
+      "EAR.3.02"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-SCOPE: tell soft saturation from hard clipping; code checks, then shows the waveform shape of each."
+    },
+    {
+     "id": "EAR.3.07",
+     "title": "Odd or even harmonics?",
+     "teaches": "Tell distortion that adds mostly odd harmonics from distortion that adds even ones.",
+     "does": "lab",
+     "requires": [
+      "EAR.3.06",
+      "ACOU.5"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-SPECTRUM: tell odd-harmonic from even-harmonic distortion; code checks, then shows which harmonics were added."
+    },
+    {
+     "id": "EAR.3.08",
+     "title": "Digital faults: aliasing and bit crushing",
+     "teaches": "Hear aliasing on a high synth note and quantisation noise from low bit depth.",
+     "does": "lab",
+     "requires": [
+      "EAR.3.02",
+      "SYNTH.11"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-SPECTRO: spot aliasing on a high synth note and low-bit-depth noise; code checks each and shows the spectrogram."
+    },
+    {
+     "id": "EAR.3.09",
+     "title": "Checkpoint: name the distortion",
+     "teaches": "Ten examples: none, slight, gross, one channel, or ear-made; name each.",
+     "does": "quiz",
+     "requires": [
+      "EAR.3.03",
+      "EAR.3.04",
+      "EAR.3.05"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: name ten examples as none, slight, gross, one channel or ear-made; code scores each."
+    }
+   ]
+  },
+  {
+   "id": "EAR.4",
+   "title": "Time and space",
+   "summary": "Hearing delay times, comb filtering, predelay and reverb time.",
+   "interactive": "A top-down picture shows two speakers and you, with each delay or reflection drawn as a pulse travelling between them. You hear the example and pick a delay time, predelay or reverb time from a scale, and code scores how many steps off you were. Mono steps show the comb filter on the spectrum so you can see the pitch you are hearing.",
+   "lessons": [
+    {
+     "id": "EAR.4.01",
+     "title": "Delay demos from 0 to 170 ms",
+     "teaches": "Hear 35 delay times on a kick, pink noise and a voice: the image pans, then hovers at the earlier speaker, then splits into an echo between about 20 and 50 ms.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.12",
+      "FX.4"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills', p. 18"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-ABX: step through 35 delay times on kick, noise and voice and mark where the image splits into an echo; code shows the times."
+    },
+    {
+     "id": "EAR.4.02",
+     "title": "Delay times on a kick drum (level 1)",
+     "teaches": "Name the delay and which channel is late on a kick; score 10 per right answer, minus 1 per step off.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.01"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills: Doing the Delay Drills', pp. 18-19",
+      "Moulton 2022, 'Volume 3 delay drills answer sheet', p. 27"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: name the delay and which channel is late on a kick; code scores 10, minus 1 per step off."
+    },
+    {
+     "id": "EAR.4.03",
+     "title": "Delay times on pink noise (level 2)",
+     "teaches": "The same drill on pink noise.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.02"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills: Doing the Delay Drills', pp. 18-19"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: name the delay and late channel on pink noise; code scores 10, minus 1 per step off."
+    },
+    {
+     "id": "EAR.4.04",
+     "title": "Delay times on music (level 3)",
+     "teaches": "The same drill on stereo music.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.03"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills: Doing the Delay Drills', pp. 18-19"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: name the delay and late channel on stereo music; code scores 10, minus 1 per step off."
+    },
+    {
+     "id": "EAR.4.05",
+     "title": "Delays in mono: hear the comb (level 4)",
+     "teaches": "Sum the delay drills to mono: each delay becomes a pitch that falls as the delay grows, and becomes clangorous near 50 ms.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.04",
+      "HEAR.6.22"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills', p. 18",
+      "Moulton 2022, 'Volume 3 delay drills answer sheet', p. 27"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: name delays summed to mono from the pitch of the comb; code scores each and draws the comb."
+    },
+    {
+     "id": "EAR.4.06",
+     "title": "Short inter-channel delays in A/B",
+     "teaches": "Spot a 1, 5, 15, 30 or 50 ms delay on one channel in a music A/B pair.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.02"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Time Domain', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: spot a 1, 5, 15, 30 or 50 ms delay on one channel of a music pair and name it; code checks time and channel."
+    },
+    {
+     "id": "EAR.4.07",
+     "title": "Very short delays: flanging",
+     "teaches": "Hear speech through a feedback comb with delays from 5 down to 0.3 ms and name the delay from the pitch of the sweep.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.05",
+      "FX.6"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 20 (IIR comb filter on speech, 5 to 0.3 ms), p. 452"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: name feedback-comb delays from 5 down to 0.3 ms by the pitch of the sweep; code checks each."
+    },
+    {
+     "id": "EAR.4.08",
+     "title": "Reverb added or removed",
+     "teaches": "Hear whether B has more reverb, less reverb, or gated reverb.",
+     "does": "lab",
+     "requires": [
+      "FX.5"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Time Domain', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: say whether B has more, less or gated reverb; code checks each answer."
+    },
+    {
+     "id": "EAR.4.09",
+     "title": "Predelay demos from 0 to 100 ms",
+     "teaches": "Hear six predelays on a kick, a drum loop and piano; past about 50 ms the reverb arrives as a second punch ('Boom' becomes 'Kaboom').",
+     "does": "lab",
+     "requires": [
+      "EAR.4.08",
+      "EAR.4.01"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills', pp. 18-19"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-ABX: step through six predelays on kick, drums and piano and mark where the second punch appears; code shows the times."
+    },
+    {
+     "id": "EAR.4.10",
+     "title": "Name the predelay",
+     "teaches": "Name the predelay on kick, drum kit and music examples.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.09"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills: Doing the Reverb Drills', p. 19",
+      "Moulton 2022, 'Volume 3 predelay answer sheet', p. 29"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: name the predelay on kick, kit and music; code scores each, minus 1 per step off."
+    },
+    {
+     "id": "EAR.4.11",
+     "title": "Reverb time demos from 0.3 to 5 s",
+     "teaches": "Hear eight decay times, each with all six predelays.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.08"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills: Doing the Reverb Drills', p. 19"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SCOPE: hear eight decay times, each with all six predelays; the scope draws each decay as you listen."
+    },
+    {
+     "id": "EAR.4.12",
+     "title": "Name the reverb time",
+     "teaches": "Name the decay time of the reverb on drums and music.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.11"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills: Doing the Reverb Drills', p. 19"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: name the reverb time on drums and music; code scores each, minus 1 per step off."
+    },
+    {
+     "id": "EAR.4.13",
+     "title": "Predelay and reverb time together",
+     "teaches": "Name both on each example; 5 points for each part right, minus 1 per step off.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.12",
+      "EAR.4.10"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills: Doing the Reverb Drills', p. 19",
+      "Moulton 2022, 'Volume 3 predelay answer sheet', p. 29"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: name both predelay and reverb time; code gives 5 for each part, minus 1 per step off."
+    },
+    {
+     "id": "EAR.4.14",
+     "title": "How wet?",
+     "teaches": "Judge the reverb or delay level relative to the dry sound in a few steps.",
+     "does": "lab",
+     "requires": [
+      "EAR.4.08"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-MIXER: judge how wet a reverb or delay is in a few steps, then match it on the send; code checks within one step."
+    },
+    {
+     "id": "EAR.4.15",
+     "title": "Checkpoint: time and space",
+     "teaches": "A mixed drill of delay times, comb pitches, predelays and reverb times.",
+     "does": "quiz",
+     "requires": [
+      "EAR.4.04",
+      "EAR.4.13"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: a mixed drill of delay times, comb pitches, predelays and reverb times; code scores each."
+    }
+   ]
+  },
+  {
+   "id": "EAR.5",
+   "title": "Stereo",
+   "summary": "Catching stereo faults: mono, polarity, swapped channels, fake stereo and one-sided changes.",
+   "interactive": "A stereo picture shows the speakers, your seat and a correlation meter you can reveal after answering. A/B pairs play with one stereo fault hidden in B, and you name the fault and the channel; code checks against the real setting and takes extra points off for the wrong channel. A seat lesson shows how faults disappear once you move off the centre line.",
+   "lessons": [
+    {
+     "id": "EAR.5.01",
+     "title": "Find the centre line",
+     "teaches": "Stereo faults are mostly audible only on the line equidistant from both speakers; set your seat and hear how faults vanish a few inches off it.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.14"
+     ],
+     "sources": [
+      "Moulton 2022, 'Problems, Suggestions and Comments', p. 14"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-ABX: set your seat on the centre line, then hear a fault fade as you move off it; code checks you catch it at centre."
+    },
+    {
+     "id": "EAR.5.02",
+     "title": "Stereo or mono?",
+     "teaches": "Spot when B has been folded to mono.",
+     "does": "lab",
+     "requires": [
+      "EAR.5.01"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing the Stereo Field', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-METER: say whether B was folded to mono; code checks, then shows the correlation meter."
+    },
+    {
+     "id": "EAR.5.03",
+     "title": "Fake stereo",
+     "teaches": "Spot pseudo-stereo made by opposite EQ on each side: it sounds wide and phasey with nothing in focus.",
+     "does": "lab",
+     "requires": [
+      "EAR.5.02"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing the Stereo Field', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-METER: spot fake stereo made by opposite EQ on each side; code checks and shows the correlation."
+    },
+    {
+     "id": "EAR.5.04",
+     "title": "Left and right swapped",
+     "teaches": "Spot a reversed stereo image.",
+     "does": "lab",
+     "requires": [
+      "EAR.5.01"
+     ],
+     "sources": [
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: say whether B's left and right are swapped; code checks each answer."
+    },
+    {
+     "id": "EAR.5.05",
+     "title": "One channel's polarity flipped",
+     "teaches": "Spot a polarity flip on one channel: the centre goes hollow and the bass thins.",
+     "does": "lab",
+     "requires": [
+      "EAR.5.01",
+      "ACOU.4"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing the Stereo Field', p. 11",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-METER: spot a polarity flip on one channel; code checks, then shows the correlation going negative."
+    },
+    {
+     "id": "EAR.5.06",
+     "title": "EQ on one channel only",
+     "teaches": "Name which side was changed and how: lows boosted or cut, mids and highs changed on one side only.",
+     "does": "lab",
+     "requires": [
+      "EAR.5.01",
+      "EAR.1.18"
+     ],
+     "sources": [
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EQ: name which side was EQ'd and how: lows, mids or highs up or down; code scores side and change."
+    },
+    {
+     "id": "EAR.5.07",
+     "title": "What is lost in mono",
+     "teaches": "Fold mixes to mono and name what drops out: wide pads, out-of-phase layers, short-delay doubles.",
+     "does": "lab",
+     "requires": [
+      "EAR.5.02",
+      "FX.7"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain - Delay and Reverb drills', p. 18"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-QUIZ: fold mixes to mono and name what drops out; code checks against the parts that were built in."
+    },
+    {
+     "id": "EAR.5.08",
+     "title": "Where is it panned?",
+     "teaches": "Name a source's pan position by level alone and by delay alone.",
+     "does": "lab",
+     "requires": [
+      "EAR.5.01",
+      "HEAR.8.04"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 44 (noise moved by level), p. 460",
+      "Howard and Angus 2009, sect. 2.6.6 'Stereophonic listening', pp. 116-119"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-QUIZ: name a source's pan position from level alone, then from delay alone; code scores each answer."
+    },
+    {
+     "id": "EAR.5.09",
+     "title": "How wide?",
+     "teaches": "Rank the stereo width of several versions of a part made with different widening tools.",
+     "does": "lab",
+     "requires": [
+      "EAR.5.07"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-METER: rank versions of a part by stereo width; code checks your order against measured correlation."
+    },
+    {
+     "id": "EAR.5.10",
+     "title": "The full A/B menu at random",
+     "teaches": "Random A/B pairs from all 31 changes plus 'no change': name the family, the change and the channel. Typical scores are 45 to 70.",
+     "does": "lab",
+     "requires": [
+      "EAR.5.03",
+      "EAR.5.05",
+      "EAR.5.04",
+      "EAR.5.06"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: The A/B Drills', p. 10",
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: random pairs from all 31 changes plus no change; code scores family, change and channel."
+    },
+    {
+     "id": "EAR.5.11",
+     "title": "Checkpoint: stereo faults",
+     "teaches": "Ten random stereo A/B pairs, scored with the channel penalty.",
+     "does": "quiz",
+     "requires": [
+      "EAR.5.10"
+     ],
+     "sources": [
+      "Moulton 2022, 'A/B drills reference guide', p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: ten random stereo A/B pairs; code scores each with the wrong-channel penalty."
+    }
+   ]
+  },
+  {
+   "id": "EAR.6",
+   "title": "Synth settings by ear",
+   "summary": "Guessing wave shape, filter, envelope, LFO and unison settings from the sound alone.",
+   "interactive": "A synth plays a hidden patch with its controls covered. You guess one setting at a time (wave shape, cutoff, resonance, envelope, LFO, detune), and code reveals the real value, how far off you were, and draws your guess and the real curve side by side. The last lesson asks you to copy a whole patch, and code scores how close your sound is.",
+   "lessons": [
+    {
+     "id": "EAR.6.01",
+     "title": "Which wave shape?",
+     "teaches": "Name sine, triangle, saw or square from the sound, using which harmonics are present and how bright it is.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.2",
+      "HEAR.7.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '2A Time-invariant Patterns', pp. 284-285",
+      "Moulton 2022, 'Hearing the Audio Spectrum', pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: name sine, triangle, saw or square by ear; code checks, then shows the harmonics."
+    },
+    {
+     "id": "EAR.6.02",
+     "title": "Where is the filter cutoff? (levels 1-3)",
+     "teaches": "Name a low-pass cutoff by octave band on noise and on a saw, then by third-octave.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.3",
+      "EAR.1.10"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 5.5 'Pitch of Noise', pp. 125-130",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 19 (low-pass noise and a tone at its cutoff), p. 452",
+      "Moulton 2022, 'Volume One: Frequencies', p. 5"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-EQ: name the low-pass cutoff by octave on noise and saw, then by third-octave; code scores bands off."
+    },
+    {
+     "id": "EAR.6.03",
+     "title": "How much resonance?",
+     "teaches": "Rank filter resonance by how strongly a pitch appears at the cutoff.",
+     "does": "synth",
+     "requires": [
+      "EAR.6.02"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 5.7 'Pitch Strength', pp. 135-148"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-QUIZ: rank resonance amounts by how strongly a pitch rings at the cutoff; code checks the order."
+    },
+    {
+     "id": "EAR.6.04",
+     "title": "Envelope attack time",
+     "teaches": "Name attack times from a click to a slow swell, and hear when a soft attack makes an instrument hard to recognise.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '2B Time-varying Patterns', pp. 285-287",
+      "Howard and Angus 2009, sect. 5.2.2 'Note onset', pp. 237-242"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-ABX: name attack times from a click to a slow swell; code checks each and draws the true envelope."
+    },
+    {
+     "id": "EAR.6.05",
+     "title": "Decay and release times",
+     "teaches": "Name decay and release times in a few steps, and tell decay from reverb.",
+     "does": "synth",
+     "requires": [
+      "EAR.6.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-CURVE + C-ABX: name decay and release times in a few steps and tell decay from reverb; code checks each."
+    },
+    {
+     "id": "EAR.6.06",
+     "title": "LFO rate: wobble, flutter or roughness",
+     "teaches": "Name an LFO's rate band: slow fluctuation peaking near 4 Hz, roughness peaking near 70 Hz, or new tones above that.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5",
+      "HEAR.7.14"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 10 'Fluctuation Strength', pp. 247-256",
+      "Fastl and Zwicker 2007, sect. 11 'Roughness', pp. 257-264"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ABX: name an LFO's rate band as slow wobble, roughness or new tones; code checks the band."
+    },
+    {
+     "id": "EAR.6.07",
+     "title": "LFO depth",
+     "teaches": "Name how deep a level or pitch wobble is, from just audible to extreme.",
+     "does": "synth",
+     "requires": [
+      "EAR.6.06"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 38 (70 Hz AM at falling depths), p. 459",
+      "Fastl and Zwicker 2007, sect. 7.1.1 'Threshold of Amplitude Variation', pp. 175-180"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-ABX: name how deep a level or pitch wobble is, from just audible to extreme; code checks the step."
+    },
+    {
+     "id": "EAR.6.08",
+     "title": "Unison and detune",
+     "teaches": "Name the detune between two or more voices from the beat rate and the width it creates.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.9",
+      "HEAR.7.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '2D Beats', pp. 12-13"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: name the detune between voices from the beat rate and width; code checks within a few cents."
+    },
+    {
+     "id": "EAR.6.09",
+     "title": "FM and ring-mod amount",
+     "teaches": "Tell a little FM from a lot by how many sidebands and how much roughness appear.",
+     "does": "synth",
+     "requires": [
+      "METHODS.2",
+      "EAR.6.06"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SPECTRUM: tell a little FM or ring mod from a lot; code checks, then shows the sidebands."
+    },
+    {
+     "id": "EAR.6.10",
+     "title": "Pitch envelope amount",
+     "teaches": "Name how far and how fast the pitch drops at the start of a kick or pluck.",
+     "does": "synth",
+     "requires": [
+      "EAR.6.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-CURVE + C-ABX: name how far and how fast the pitch drops at the start of a kick or pluck; code checks both."
+    },
+    {
+     "id": "EAR.6.11",
+     "title": "Checkpoint: copy a patch by ear",
+     "teaches": "Hear a patch, set wave, cutoff, resonance, envelope and LFO to match it, then compare settings.",
+     "does": "project",
+     "requires": [
+      "EAR.6.01",
+      "EAR.6.02",
+      "EAR.6.04",
+      "EAR.6.06"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-MATCH + C-RACK: hear a patch and set wave, cutoff, resonance, envelope and LFO to copy it; code scores the match and compares settings."
+    }
+   ]
+  },
+  {
+   "id": "EAR.7",
+   "title": "Pitch, intervals and chords by ear",
+   "summary": "Hearing pitch direction, tuning, intervals and chords.",
+   "interactive": "Tones and chords play from the synth while the keyboard and staff stay hidden until you answer. You say higher or lower, name intervals and chords, or tune a note by ear, and code checks your answer against the exact pitch in cents. Staircase steps get harder after right answers to find your own limit.",
+   "lessons": [
+    {
+     "id": "EAR.7.01",
+     "title": "Higher or lower? (levels 1-4)",
+     "teaches": "Say which of two tones is higher at shrinking differences: 50, 20, 10 and 5 cents.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '3A The Frequency Discrimination of Pure Tones', pp. 205-212",
+      "Heller 2013, sect. 23.18 'Quantifying Frequency', pp. 472-475"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: say which of two tones is higher at 50, 20, 10 and 5 cents; a staircase finds your limit."
+    },
+    {
+     "id": "EAR.7.02",
+     "title": "Tune by beats",
+     "teaches": "Tune a note to a reference by slowing the beats between them to nothing.",
+     "does": "lab",
+     "requires": [
+      "EAR.7.01",
+      "HEAR.7.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '2D Beats', pp. 12-13"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: tune a note to a reference until the beats slow to nothing; code measures your error in cents."
+    },
+    {
+     "id": "EAR.7.03",
+     "title": "Octaves and fifths",
+     "teaches": "Recognise octaves and fifths, and tell a pure fifth from a slightly mistuned one.",
+     "does": "lab",
+     "requires": [
+      "EAR.7.02",
+      "THEORY.4"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 3.3.3 'Hearing musical intervals', pp. 153-158"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-QUIZ: recognise octaves and fifths, then tell a pure fifth from a slightly mistuned one; code checks each."
+    },
+    {
+     "id": "EAR.7.04",
+     "title": "Name the interval (levels 1-3)",
+     "teaches": "Name intervals played up, down and together, starting with a few and adding more.",
+     "does": "lab",
+     "requires": [
+      "EAR.7.03"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 3.3.3 'Hearing musical intervals', pp. 153-158"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-PIANO: name intervals played up, down and together; code checks each and adds new intervals as you pass."
+    },
+    {
+     "id": "EAR.7.05",
+     "title": "Just or equal tempered?",
+     "teaches": "Hear a chord in just and in equal temperament and tell which is which by the beating.",
+     "does": "lab",
+     "requires": [
+      "EAR.7.02",
+      "THEORY.13"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 3.4 'Tuning Systems', pp. 158-165"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: hear a chord in just and equal temperament and say which by the beating; code checks each."
+    },
+    {
+     "id": "EAR.7.06",
+     "title": "Find the bass note",
+     "teaches": "Name the lowest note of a chord or bass sound, including sounds whose fundamental is missing.",
+     "does": "lab",
+     "requires": [
+      "EAR.7.04",
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '4 The Pitch Perception of Complex Tones', pp. 216-217"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-PIANO: play the lowest note of a chord or bass sound, even with a missing fundamental; code checks the note."
+    },
+    {
+     "id": "EAR.7.07",
+     "title": "Major, minor and other chords",
+     "teaches": "Name chord qualities: major, minor, diminished, augmented, then sevenths.",
+     "does": "lab",
+     "requires": [
+      "EAR.7.04",
+      "THEORY.5"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-CHORD: name chord qualities from major and minor up to sevenths; code checks each."
+    },
+    {
+     "id": "EAR.7.08",
+     "title": "Write down a melody",
+     "teaches": "Hear a short melody and enter it in the piano roll.",
+     "does": "daw",
+     "requires": [
+      "EAR.7.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ROLL: hear a short melody and enter it in the piano roll; code compares each note and start time."
+    },
+    {
+     "id": "EAR.7.09",
+     "title": "Checkpoint: pitch by ear",
+     "teaches": "A mixed test of direction, tuning, intervals and bass notes.",
+     "does": "quiz",
+     "requires": [
+      "EAR.7.04",
+      "EAR.7.06",
+      "EAR.7.05"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: a mixed test of pitch direction, tuning, intervals and bass notes; code scores each."
+    }
+   ]
+  },
+  {
+   "id": "EAR.8",
+   "title": "Rhythm by ear",
+   "summary": "Hearing timing differences, early notes, pauses and swing.",
+   "interactive": "Short drum and click patterns play, with a grid you can reveal after answering that shows exactly where every hit landed. You say which note is early, whether a loop drifts, or how much swing it has, and code checks against the timing it was built with, in milliseconds. The offsets shrink as you get them right.",
+   "lessons": [
+    {
+     "id": "EAR.8.01",
+     "title": "Which note is early? (levels 1-3)",
+     "teaches": "Two notes sound together except that one is early by 50, 30 or 15 ms; say which. The 50 ms case is from Hove et al; the smaller steps are ours.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.14"
+     ],
+     "sources": [
+      "Hove et al 2014, stimuli, pp. 1-2, 5"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-GRID: say which of two notes is early by 50, 30 or 15 ms; code checks, then shows the offset."
+    },
+    {
+     "id": "EAR.8.02",
+     "title": "Flam or one hit?",
+     "teaches": "Tell a layered hit with a small offset from a single hit, and hear how the offset changes the attack.",
+     "does": "lab",
+     "requires": [
+      "EAR.8.01",
+      "HEAR.5.13"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '8C Judgment of Temporal Order', pp. 199-200",
+      "Hove et al 2014, pp. 3-4"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-SCOPE: tell a flam from a single hit; code checks, then shows both onsets on the waveform."
+    },
+    {
+     "id": "EAR.8.03",
+     "title": "Notes and rests that sound right",
+     "teaches": "Hear a rhythm with exact rest lengths and one with stretched rests, and say which matches the notation.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.10"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 41 (rhythm with exact and stretched rests), p. 459",
+      "Fastl and Zwicker 2007, sect. 12 'Subjective Duration', pp. 265-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-STAFF: say which rhythm matches the notation, exact rests or stretched ones; code checks each."
+    },
+    {
+     "id": "EAR.8.04",
+     "title": "Steady or drifting?",
+     "teaches": "Say whether a loop is speeding up, slowing down or steady at shrinking amounts.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.1"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-TAP: say whether a loop is speeding up, slowing down or steady; code checks each as the change shrinks."
+    },
+    {
+     "id": "EAR.8.05",
+     "title": "How much swing?",
+     "teaches": "Name the swing amount of a hi-hat pattern in a few steps.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-GRID: name the swing amount of a hi-hat pattern in a few steps; code checks within one step."
+    },
+    {
+     "id": "EAR.8.06",
+     "title": "Count the subdivisions",
+     "teaches": "Name whether a pattern moves in eighths, triplets, sixteenths or a mix.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.1"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-GRID: name whether a pattern moves in eighths, triplets, sixteenths or a mix; code checks each."
+    },
+    {
+     "id": "EAR.8.07",
+     "title": "Checkpoint: rhythm by ear",
+     "teaches": "A mixed test of early notes, flams, rests and swing.",
+     "does": "quiz",
+     "requires": [
+      "EAR.8.01",
+      "EAR.8.03",
+      "EAR.8.05"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: a mixed test of early notes, flams, rests and swing; code scores each."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Moulton's Golden Ears audio files are not in the folder, only the guide. Drill designs, ranges and scoring come from the guide; the app must make its own audio with the same settings, using music we may ship.",
+  "Compression attack, ratio and amount, limiting, wet/dry level and stereo width drills have no source. A technical ear-training text would fill them: Corey, Audio Production and Critical Listening (with its software), or Moylan, The Art of Recording.",
+  "Distortion types (soft versus hard clipping, odd versus even harmonics, aliasing, bit depth) have no ear-training source; the same Corey text, or a distortion chapter from an effects book, would serve.",
+  "Synth-parameter ear training (EAR.6) has no dedicated text; most lessons lean on psychoacoustics and are 'partly'. A synthesis ear-training course or Syntorial-style curriculum notes would help.",
+  "Musical ear training (intervals, chords, dictation; EAR.7) needs an aural-skills text, e.g. Karpinski, Manual for Ear Training and Sight Singing, or an open aural-skills textbook.",
+  "Rhythm ear training (tempo drift, swing, subdivisions; EAR.8) needs a source; the groove studies elsewhere in the folder (Senn et al, Frühauf et al) could support swing and microtiming drills if the RHYTHM author shares them."
+ ]
+}

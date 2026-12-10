@@ -1,0 +1,4492 @@
+{
+ "track": "SERUM",
+ "title": "The built-in synth and Serum 2",
+ "summary": "Every feature of Serum 2, learned on the app's own synth: the five oscillator types, filters, mixer, effects, modulation, clips, arpeggiator, wavetable editing and full patches. The Synth from the ground up track teaches the ideas; this one teaches the instrument. Each lesson says how Patchwalk's synth compares today.",
+ "units": [
+  {
+   "id": "SERUM.1",
+   "title": "Getting started",
+   "summary": "Finding your way around the built-in synth the way Serum 2 lays it out: the parts, presets, knobs, undo, pitch controls, routing and the module menus.",
+   "interactive": "The synth rack opens with a checklist beside it, and each step lights up the one control or menu the lesson is about. You do the action, such as typing a value, routing an oscillator past the filter or copying a module, and code reads the synth state to confirm it happened. Where a feature is not built yet, the step shows a short card with the Serum way and its page, and asks one question instead.",
+   "lessons": [
+    {
+     "id": "SERUM.1.01",
+     "title": "A map of the synth",
+     "teaches": "Name the main parts: three main oscillators, a sub and a noise source, two filters, envelopes, LFOs, and the arpeggiator and clip player. Know the five kinds of sound source a main oscillator can be.",
+     "does": "read",
+     "requires": [
+      "SYNTH.1.18"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 16-17"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-FLOW + C-QUIZ: read the tour, then label each block of the synth diagram; code marks every label.",
+     "app": "differs: Osc A, B and C, sub, noise and two filters exist; the main oscillators are wavetable only, with no Multisample, Sample, Granular or Spectral kind"
+    },
+    {
+     "id": "SERUM.1.02",
+     "title": "Playing the synth and the default sound",
+     "teaches": "Make the starting saw sound from the on-screen keys, the computer keys or a MIDI keyboard.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.1.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 18, 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: play three notes from the on-screen keys and three from a MIDI or computer keyboard; code counts the notes received.",
+     "app": "differs: on-screen keys, computer keys and a MIDI keyboard work; the keys do not light for clip or arpeggiator notes"
+    },
+    {
+     "id": "SERUM.1.03",
+     "title": "Finding presets: the menu, the arrows and the browser",
+     "teaches": "Load a preset from the menu, step through a folder with the arrows, and preview presets in the browser before loading one.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 18-19"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: load a named preset, step to the next two with the arrows, then preview one; code checks which preset is loaded.",
+     "app": "not built yet (no preset loading or browser in the practice synth; lessons have \"hear it first\" demos)"
+    },
+    {
+     "id": "SERUM.1.04",
+     "title": "Starting from Init",
+     "teaches": "Reset the whole synth to its plain starting state, one oscillator and the basic envelope and LFO, as a blank slate for a new sound.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 20"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK: change four controls, then reset everything to the starting state; code compares every setting with the default.",
+     "app": "differs: each lesson has its own start state; there is no Init Preset button"
+    },
+    {
+     "id": "SERUM.1.05",
+     "title": "Saving a sound, with notes and embedded files",
+     "teaches": "Save a sound under a name with an artist and description, overwrite it in one click, and choose whether your own wavetable or sample is stored inside the preset.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 21-22"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: save a sound with a name, artist and description, then reload it; code compares the reloaded settings with the saved ones.",
+     "app": "not built yet (no saving, metadata or embedding)"
+    },
+    {
+     "id": "SERUM.1.06",
+     "title": "Dragging the last note out as audio",
+     "teaches": "Export the last note or chord you played as a WAV file into the DAW, and know where the renders are kept.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.02",
+      "SAMPLE.5.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 22-23"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-STUDIO: play a chord, drag its render onto an audio track; code checks the clip length and pitch match the chord played.",
+     "app": "not built yet (no export of the last note)"
+    },
+    {
+     "id": "SERUM.1.07",
+     "title": "Knobs: drag, fine-tune, scroll, type",
+     "teaches": "Set a knob by dragging, by Shift-dragging for fine steps, with the scroll wheel, or by typing an exact value after a double-click.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK: set a cutoff to an exact target by dragging, then another by typing; code checks each value is within a small tolerance.",
+     "app": "differs: drag and Shift for fine moves exist; no scroll-wheel setting and no typed values (double-click resets instead)"
+    },
+    {
+     "id": "SERUM.1.08",
+     "title": "Tooltips and the right-click menu",
+     "teaches": "Hover a control to read what it does and which sources move it, and use its right-click menu to add, bypass or remove modulation and to reset it.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.07",
+      "SYNTH.6.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 24, 26"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: hover a modulated knob and name its sources, then reset and bypass from the menu; code checks the routes changed.",
+     "app": "differs: reset by double-click exists; no tooltip listing sources and no knob right-click menu"
+    },
+    {
+     "id": "SERUM.1.09",
+     "title": "MIDI Learn and locking a control",
+     "teaches": "Tie a hardware knob to an on-screen control, save that map, and lock a control so loading presets leaves it alone.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.03",
+      "SERUM.1.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 26-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: learn a hardware knob onto the cutoff, then lock the main volume and load a preset; code checks both survived.",
+     "app": "not built yet (no MIDI Learn, MIDI maps or Lock Parameter)"
+    },
+    {
+     "id": "SERUM.1.10",
+     "title": "Undo, redo and the main volume",
+     "teaches": "Step back and forward through changes to compare two versions, and set the overall output level by watching its meter.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.07",
+      "SYNTH.1.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 27"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: make three changes, undo two, redo one, then set the main level under a target peak; code checks state and meter.",
+     "app": "differs: main volume with a meter exists; no undo or redo"
+    },
+    {
+     "id": "SERUM.1.11",
+     "title": "Switching modules on and picking their type",
+     "teaches": "Turn oscillators and filters on and off, and step through an oscillator's or filter's type menu with its arrows or the scroll wheel.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 28-29"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK: switch Osc B on, Filter 1 on, then step the filter type twice with the arrows; code reads which modules and types are active.",
+     "app": "differs: on/off switches exist for oscillators and filters; type menus have no arrow stepping noted in the gap docs"
+    },
+    {
+     "id": "SERUM.1.12",
+     "title": "Four pitch controls: octave, semitone, fine and coarse",
+     "teaches": "Use OCT, SEM and FIN for exact tuning and the unstepped CRS control for wide pitch sweeps, and know that a global tuning target moves every oscillator at once.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.2.02",
+      "SYNTH.6.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 29-30"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: tune to a target interval with OCT and SEM, then make a one-octave siren by modulating CRS; code measures both.",
+     "app": "differs: OCT, SEM and FIN exist; no CRS knob (a wide-pitch target exists on Osc A only) and no global tuning target"
+    },
+    {
+     "id": "SERUM.1.13",
+     "title": "Tuning by harmonics and ratios",
+     "teaches": "Switch the octave and semitone controls to whole-number harmonics or to a ratio of another oscillator, the FM way of tuning; a step mode appears only with an external microtuning source.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.12",
+      "METHODS.2.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 30"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: set Osc B to the third harmonic, then to a 2:1 ratio of Osc A; code measures the resulting frequency ratio.",
+     "app": "not built yet (semitones only)"
+    },
+    {
+     "id": "SERUM.1.14",
+     "title": "Where each source goes: Filter, Main, Direct or None",
+     "teaches": "Route each oscillator or filter to the filters, to the effects, straight to the output, or nowhere (so it only modulates), split a source between the two filters, and send to the two busses.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.01",
+      "SYNTH.3.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 31-32"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: send the sub Direct, Osc A to Filter 1 and Osc B half to each filter; code reads the routing and the signal-flow diagram.",
+     "app": "differs: Filter 1 can feed Filter 2 or run beside it; no per-source Filter/Main/Direct/None, filter balance knob or busses"
+    },
+    {
+     "id": "SERUM.1.15",
+     "title": "Module menus: lock, reset, copy and swap",
+     "teaches": "Lock a module across preset changes, reset one module and its modulation, copy and paste a module with or without its modulation, and drag one onto another to swap them.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1.04",
+      "SYNTH.6.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 33-34"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: copy Osc A with its modulation onto Osc B, then reset Osc A; code compares settings and routes of both.",
+     "app": "not built yet (no Lock Module, Init Module, copy, paste or swap)"
+    },
+    {
+     "id": "SERUM.1.16",
+     "title": "Oscillators that ignore the keyboard",
+     "teaches": "Switch pitch tracking off for drones, drums and noise layers, know which note each oscillator kind then plays, and decide whether pitch bend still moves it.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.2.20",
+      "SERUM.1.11"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 35-36"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-SPECTRUM: turn tracking off on one oscillator and play up the keys; code checks its pitch stays fixed.",
+     "app": "differs: a fixed-pitch setting exists for early lessons but not as a general switch; no pitch bend tracking option"
+    },
+    {
+     "id": "SERUM.1.17",
+     "title": "Checkpoint: finding your way around",
+     "teaches": "Show you can find, set, route and reset controls quickly without help.",
+     "does": "quiz",
+     "requires": [
+      "SERUM.1.07",
+      "SERUM.1.10",
+      "SERUM.1.14",
+      "SERUM.1.15"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 16-36"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ + C-REVIEW: complete five timed tasks (type a value, route, reset, copy, undo); code checks each final state.",
+     "app": "differs: only the built tasks are asked; the rest are shown as Serum-only questions"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.2",
+   "title": "Wavetable oscillators",
+   "summary": "Everything on a Serum-style wavetable oscillator: frames and views, phase, unison in depth, every warp family, two warps at once, pan and level.",
+   "interactive": "One oscillator panel sits above a scope and spectrum, with the wave picture bending live as you turn each control. Each lesson unlocks one control or one warp family, plays a hidden target, and asks you to match it; code compares spectrum, pitch, stereo spread or onset against the target and scores how close you are. Warp modes we have not built yet are heard from rendered examples and checked with a by-ear question.",
+   "lessons": [
+    {
+     "id": "SERUM.2.01",
+     "title": "What a Serum wavetable holds",
+     "teaches": "Know that a table is up to 256 single-cycle frames of 2048 points each, that a few drawn frames can be filled in by crossfading or spectral morphing, and why the oscillator avoids aliasing.",
+     "does": "read",
+     "requires": [
+      "SYNTH.2.09",
+      "METHODS.4.01",
+      "METHODS.4.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 37-38"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SCOPE + C-QUIZ: step through a table frame by frame and answer how many frames and points it holds; code marks the answers.",
+     "app": "differs: three small built-in tables (4 to 7 frames, 64 harmonics) instead of tables of up to 256 frames"
+    },
+    {
+     "id": "SERUM.2.02",
+     "title": "2D and 3D views, and choosing a table",
+     "teaches": "Switch between the single-frame view and the all-frames view, read the frame number, pick a table from the menu or with the arrows, and find the button that opens the table editor.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 39-40"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: switch views, read the frame number at a set position, then pick a named table; code checks view, table and answer.",
+     "app": "differs: the 2D picture exists; no 3D view, frame number, table loading or editor button"
+    },
+    {
+     "id": "SERUM.2.03",
+     "title": "Wavetable position, smooth or stepped",
+     "teaches": "Move WT POS through the frames and turn on smooth interpretation so the sound glides between frames instead of jumping.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.02",
+      "SYNTH.2.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 45"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-MATCH: sweep WT POS to match a hidden frame, then compare stepped and smooth sweeps by ear; code scores the spectrum.",
+     "app": "differs: position always blends smoothly (no stepped choice); only the built-in tables"
+    },
+    {
+     "id": "SERUM.2.04",
+     "title": "Phase: where the wave starts",
+     "teaches": "Set PHASE and hear when it matters: a click on a sine with a fast attack, and a changed tone when two oscillators start together.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.2.08",
+      "SYNTH.4.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 41-42"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: set PHASE so a fast-attack sine starts without a click; code checks the first sample sits near zero.",
+     "app": "matches"
+    },
+    {
+     "id": "SERUM.2.05",
+     "title": "Random phase and the laser zap",
+     "teaches": "Hear the sweeping \"zap\" when stacked unison voices all start in step, and raise RAND until every note starts differently and the zap is gone.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.04",
+      "SYNTH.9.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 42-43"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE + C-ABX: recreate the zap with eight voices, then remove it with RAND; code compares onsets across repeated notes.",
+     "app": "matches"
+    },
+    {
+     "id": "SERUM.2.06",
+     "title": "Phase legato and phase memory",
+     "teaches": "Choose whether the wave restarts when notes overlap, and whether each new note uses the set phase, carries on from the last note, or starts from one fixed captured phase.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.05",
+      "SYNTH.9.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 43-44"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE + C-QUIZ: play overlapping notes under each phase-memory option and predict the onset; code checks predictions against the scope.",
+     "app": "differs: only the \"All Voices\" behaviour; no Phase Legato, Contiguous or Per Voice"
+    },
+    {
+     "id": "SERUM.2.07",
+     "title": "Unison: how many voices",
+     "teaches": "Stack up to sixteen detuned copies, know that level is held steady as voices are added, and watch the processing cost rise.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.9.01",
+      "SYNTH.9.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 45"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: raise unison from one to sixteen voices; code checks the level stays within a small range and shows the voice count.",
+     "app": "differs: up to 7 voices; level compensation not checked in our engine"
+    },
+    {
+     "id": "SERUM.2.08",
+     "title": "Detune, range and the five spacing modes",
+     "teaches": "Set DETUNE and its RANGE, then compare Linear, Super, Exp, Inv and Random spacing of the voices.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.07",
+      "SYNTH.9.11"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 46-48"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: name each spacing mode by ear, then set RANGE to a target spread; code measures the voice pitches.",
+     "app": "differs: one spacing and no RANGE control"
+    },
+    {
+     "id": "SERUM.2.09",
+     "title": "Stacking unison voices in octaves and fifths",
+     "teaches": "Use STACK to place some unison voices an octave or a fifth up, or to drop the centre voices one or two octaves down.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.07",
+      "SYNTH.2.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 47"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: pick the stack setting that matches a hidden target; code compares the octave and fifth peaks in the spectrum.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.2.10",
+     "title": "Width and blend",
+     "teaches": "Spread unison voices across the stereo field with WIDTH and balance the centre voice against the detuned ones with BLEND.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.07",
+      "SYNTH.10.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 47-48"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: set width to a target stereo correlation, then blend to a target centre level; code reads correlation and level.",
+     "app": "differs: WIDTH exists (our Spread); no BLEND"
+    },
+    {
+     "id": "SERUM.2.11",
+     "title": "Spreading position and warp across the voices",
+     "teaches": "Give each unison voice a different frame or a different warp amount, so one note holds several shapes at once.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.03",
+      "SERUM.2.07",
+      "SYNTH.8.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 38, 48"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-MATCH: spread WT POS across voices to match a thicker target; code compares the spectrum spread.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.2.12",
+     "title": "Choosing a warp",
+     "teaches": "Pick a warp mode from its menu or arrows, set its depth, and watch the 2D picture bend as you turn the knob.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.02",
+      "SYNTH.8.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 49"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: step through three warp modes and set each to a target depth; code reads mode and amount.",
+     "app": "differs: one warp slot with a handful of modes; the picture bends live"
+    },
+    {
+     "id": "SERUM.2.13",
+     "title": "Sync warp, hard to soft",
+     "teaches": "Use Sync to push the harmonics up without changing the note, hear why whole-number settings sound smooth, and soften the restart with its extra fader.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.12",
+      "SYNTH.8.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 50"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-MATCH: sweep Sync to a target harmonic peak, then soften it; code compares the spectrum.",
+     "app": "differs: Sync exists; no soft-sync fader"
+    },
+    {
+     "id": "SERUM.2.14",
+     "title": "Bend, PWM and Asym",
+     "teaches": "Pinch the wave toward its middle or out to its edges with Bend, push it sideways with PWM, and lean the whole wave left or right with Asym.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.12",
+      "SYNTH.8.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 50"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE + C-QUIZ: match four scope traces to Bend, PWM, Asym + and Asym -; code marks each and checks your square PWM sweep.",
+     "app": "differs: our Bend acts like Asym + and our Squeeze is close to PWM; Bend +/-, Asym - and Asym +/- missing"
+    },
+    {
+     "id": "SERUM.2.15",
+     "title": "Flip and Mirror",
+     "teaches": "Flip the wave upside down from a chosen point in its cycle, and mirror it so the second half plays the first backwards for an octave-like colour.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.12",
+      "SYNTH.8.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 50-51"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: set Flip to a target point and compare Mirror on and off; code reads the scope and the octave peak.",
+     "app": "differs: Mirror matches; Flip is our own version, not checked against Serum's rule"
+    },
+    {
+     "id": "SERUM.2.16",
+     "title": "Remap: draw how the wave is read",
+     "teaches": "Draw a curve that decides which part of the wave is read when, and use the mirrored, sine and four-times versions.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.12",
+      "METHODS.6.14"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 51"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-RACK + C-SPECTRUM: draw a remap curve to match a target wave; code compares the scope trace and spectrum.",
+     "app": "not built yet (no Remap 1 to 4)"
+    },
+    {
+     "id": "SERUM.2.17",
+     "title": "Quantize and Odd/Even",
+     "teaches": "Turn the wave into steps whose grit follows the note, and fade between odd-only and even-only harmonics.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.12",
+      "SYNTH.2.15",
+      "SYNTH.11.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 51"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: set Odd/Even to remove even harmonics, then Quantize to a target step count; code checks the harmonic list.",
+     "app": "differs: our \"Steps\" is close to Quantize; no Odd/Even"
+    },
+    {
+     "id": "SERUM.2.18",
+     "title": "Filters inside the oscillator",
+     "teaches": "Use the low-pass and high-pass warps to tame or thin one oscillator before it meets the main filters.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.12",
+      "SYNTH.3.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 52"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: low-pass Osc A while Osc B stays bright; code checks only Osc A's top harmonics fell.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.2.19",
+     "title": "Clip and saturation warps",
+     "teaches": "Hear Tube, Soft Clip, Hard Clip, the two Diode modes, Stomp Box, Tape and Soft saturation inside the oscillator, and rank them from gentle to harsh.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.12",
+      "SYNTH.10.01",
+      "METHODS.6.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 52-54"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: rank five distortion warps by added harmonics, then match one by ear; code checks the ranking against measurement.",
+     "app": "differs: none of these in the oscillator; soft and hard clip exist only as effects"
+    },
+    {
+     "id": "SERUM.2.20",
+     "title": "Folds and shapers",
+     "teaches": "Use Linear Fold, Sine Fold, Zero-Square, Asym, Rectify and Sine Shaper to bend the wave's level into new harmonics.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.19",
+      "METHODS.6.15",
+      "METHODS.6.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 52-53"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: match a target trace with a fold or shaper and a depth; code compares scope and spectrum.",
+     "app": "differs: none in the oscillator; fold exists only as an effect"
+    },
+    {
+     "id": "SERUM.2.21",
+     "title": "FM from another oscillator, the sub, the noise or a filter",
+     "teaches": "Let another source shake this oscillator's pitch at audio speed, keeping the modulator switched on but turned down so only its effect is heard.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.12",
+      "SYNTH.8.04",
+      "METHODS.2.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 54"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-MATCH: set FM from Osc B to a target brightness with B silent; code checks the sidebands and B's level.",
+     "app": "differs: FM from Osc B only, and only on Osc A"
+    },
+    {
+     "id": "SERUM.2.22",
+     "title": "Three kinds of FM: Thru-Zero, Exp and Linear",
+     "teaches": "Compare FM that carries on through zero frequency, exponential FM that is harsher and drifts in pitch, and linear FM that holds the pitch but stops at zero.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.21",
+      "METHODS.2.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 54-55"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: name the FM type of three heavy-FM tones by ear; code checks answers and shows each spectrum.",
+     "app": "differs: not confirmed which of the three our FM matches; no Exp type"
+    },
+    {
+     "id": "SERUM.2.23",
+     "title": "Phase distortion from a source, or from itself",
+     "teaches": "Shake the phase rather than the frequency with another oscillator, the sub, the noise, a filter or the wave itself.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.21",
+      "METHODS.2.28",
+      "METHODS.6.14"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 55"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: compare FM and PD at equal depth and say which kept the pitch steadier; code measures both.",
+     "app": "not built yet (no PD warps)"
+    },
+    {
+     "id": "SERUM.2.24",
+     "title": "AM and ring modulation from another source",
+     "teaches": "Change this oscillator's level at audio speed from another source, and multiply the two with ring modulation, hearing how the two differ.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.12",
+      "SYNTH.8.05",
+      "SYNTH.8.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 56"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: set AM, then RM, from Osc B and mark which keeps the original note; code checks the spectrum peaks.",
+     "app": "differs: ring from Osc B on Osc A only; no AM"
+    },
+    {
+     "id": "SERUM.2.25",
+     "title": "Two warps at once, and swapping them",
+     "teaches": "Run WARP 1 and WARP 2 together, hear how their order changes the result, and swap the two slots.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2.14",
+      "SERUM.2.19"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 48-49, 56"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-MATCH: pair two warps to match a target, then swap them and say what changed; code compares both spectra.",
+     "app": "differs: one warp slot; no Swap Warps"
+    },
+    {
+     "id": "SERUM.2.26",
+     "title": "Pan and level",
+     "teaches": "Place each oscillator in the stereo field and balance its level against the others.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.2.10",
+      "SYNTH.2.19"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 57"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: pan Osc A and B to a brief and balance them under a peak ceiling; code reads pan positions and meter.",
+     "app": "matches (pan and level on Osc A, B and C)"
+    },
+    {
+     "id": "SERUM.2.27",
+     "title": "Checkpoint: the wavetable oscillator by ear",
+     "teaches": "Recreate hidden sounds using position, unison and warp, choosing the right control for each.",
+     "does": "quiz",
+     "requires": [
+      "SERUM.2.03",
+      "SERUM.2.08",
+      "SERUM.2.13",
+      "SERUM.2.14",
+      "SERUM.2.21"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 37-57"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH + C-REVIEW: rebuild four hidden sounds from built controls; code scores spectrum and stereo match for each.",
+     "app": "differs: targets use only built controls (Sync, Bend, Squeeze, Mirror, FM and ring from B)"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.3",
+   "title": "Multisample instruments",
+   "summary": "Playing a recorded instrument across the keys and velocities: loading SFZ files, reading the zone display, the envelope override, velocity, timbre and unison.",
+   "interactive": "A key-and-velocity map shows each recording as a box, and the box under the note you play lights up. You load an instrument, play soft and hard, and set the envelope, velocity tracking and timbre to a brief, while code reads which zone played and measures level and onset. Because the practice synth cannot play recordings yet, these lessons run on rendered examples until the Multisample oscillator is built.",
+   "lessons": [
+    {
+     "id": "SERUM.3.01",
+     "title": "What a multisample instrument is",
+     "teaches": "Know that a multisample picks one recording by the key and how hard it is played, and switch an oscillator into this mode.",
+     "does": "read",
+     "requires": [
+      "METHODS.5.06",
+      "METHODS.5.07",
+      "SERUM.1"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 58-59"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the card, then predict which recording a soft low note and a hard high note will use; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.3.02",
+     "title": "Loading an instrument and reading its zones",
+     "teaches": "Load an instrument from the menu or from an SFZ text file, and read the zone display to see which recording each note and velocity uses.",
+     "does": "synth",
+     "requires": [
+      "SERUM.3.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 59-60"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-QUIZ: load an instrument, play soft and hard, and name the zone each used; code compares with the lit zone.",
+     "app": "not built yet (no Multisample mode or SFZ loading)"
+    },
+    {
+     "id": "SERUM.3.03",
+     "title": "The multisample envelope and its override",
+     "teaches": "Replace the envelope stored in the file with your own delay, attack, hold, decay, sustain and release, set the delay in beats if you like, and drag the points on the graph.",
+     "does": "synth",
+     "requires": [
+      "SERUM.3.02",
+      "SYNTH.4.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 61-62"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE + C-SCOPE: override the envelope to a target shape with a synced delay; code compares the level trace.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.3.04",
+     "title": "Velocity tracking and random start",
+     "teaches": "Set how strongly velocity changes the level, and randomise where each sample starts.",
+     "does": "synth",
+     "requires": [
+      "SERUM.3.02",
+      "SYNTH.6.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 62"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-METER: set velocity tracking so soft and hard notes differ by a target level; code measures both.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.3.05",
+     "title": "Timbre: swapping recordings against pitch",
+     "teaches": "Use TIMBRE to play recordings meant for other notes, so the tone changes while the pitch stays put.",
+     "does": "synth",
+     "requires": [
+      "SERUM.3.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 63"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: sweep TIMBRE on one held note and pick the brighter setting; code checks which zone played.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.3.06",
+     "title": "Unison, warp, pan and level on a multisample",
+     "teaches": "Use the same unison, detune, blend, warp, pan and level controls as the wavetable oscillator on a recorded instrument.",
+     "does": "synth",
+     "requires": [
+      "SERUM.3.02",
+      "SERUM.2"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 63-66"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER + C-SPECTRUM: thicken a multisample with unison and a warp to a brief; code checks voice count, width and spectrum.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.3.07",
+     "title": "From multisample to single sample to wavetable",
+     "teaches": "Turn the last note you played into a single sample, then turn that sample into a wavetable.",
+     "does": "synth",
+     "requires": [
+      "SERUM.3.02",
+      "METHODS.4.16"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 67"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: convert one played note to a sample and then to a table; code checks the oscillator kind at each step.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.3.08",
+     "title": "Checkpoint: multisample instruments",
+     "teaches": "Show you can predict which recording plays and shape how the instrument responds.",
+     "does": "quiz",
+     "requires": [
+      "SERUM.3.03",
+      "SERUM.3.04",
+      "SERUM.3.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 58-67"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-REVIEW: answer zone, envelope and timbre questions from pictures and sounds; code marks each answer.",
+     "app": "not built yet"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.4",
+   "title": "Sample instruments",
+   "summary": "One recording played across the keys: loading and tuning it, markers and edits, slicing, loop modes, scan speed, sample unison and turning it into a wavetable.",
+   "interactive": "A waveform editor shows the loaded recording with its start, end, loop and slice markers, and the keyboard below shows which key plays which slice. You drag markers, pick loop and slice options and play, while code checks marker positions, clicks at the join, slice count and the speed and pitch of playback. Until the Sample oscillator is built, the steps run in a stand-in player and the lesson says so.",
+   "lessons": [
+    {
+     "id": "SERUM.4.01",
+     "title": "Loading a sample",
+     "teaches": "Switch an oscillator to Sample mode and load a recording from the list, from a file, or a wavetable used as a sample.",
+     "does": "synth",
+     "requires": [
+      "SAMPLE.2.01",
+      "SERUM.1"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 68-70"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: load your own short recording and play it across the keys; code checks a sample is loaded and playing.",
+     "app": "not built yet (the practice synth cannot play recordings)"
+    },
+    {
+     "id": "SERUM.4.02",
+     "title": "Telling the synth the root note",
+     "teaches": "Know a sample is assumed to be C3 unless the file name ends in a note name after a space or underscore, or the WAV file stores its pitch.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.01",
+      "SAMPLE.2.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 68"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: rename three files so each plays at its true pitch on its root key; code checks the detected root notes.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.03",
+     "title": "Start and end markers",
+     "teaches": "Drag the start and end markers so only the part of the recording you want plays.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.01",
+      "SAMPLE.1.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 71"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: trim a recording to one word with the markers; code checks start and end against the target.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.04",
+     "title": "Snapping, zoom and moving markers",
+     "teaches": "Zoom and pan the waveform, snap markers to zero crossings, beats or the loop, and show markers moving when they are modulated.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.03",
+      "SAMPLE.1.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 72-73"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: set snap to zero and place a start with no click; code checks the start sample is a zero crossing.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.05",
+     "title": "Fade edges, normalise, reverse and trim",
+     "teaches": "Fix clicks with short edge fades, bring the level up, play it backwards, cut it to the markers, and undo it all with reload because these edits are not destructive.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.03",
+      "SAMPLE.1.06",
+      "SAMPLE.1.08",
+      "SAMPLE.1.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 73"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: fade, normalise and reverse a clip to a brief, then reload; code checks peak level, direction and restored file.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.06",
+     "title": "Slicing automatically",
+     "teaches": "Cut a recording into slices with a sensitivity line, drag it for more or fewer slices, and see which key plays each slice.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.03",
+      "SAMPLE.3.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 74-75"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: set the threshold so a drum loop gives one slice per hit; code counts slices against the hits.",
+     "app": "not built yet (no slicing)"
+    },
+    {
+     "id": "SERUM.4.07",
+     "title": "Slicing by hand",
+     "teaches": "Move slice handles, add slices and remove them by hand after the automatic pass.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.06",
+      "SAMPLE.3.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 75"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK: add, move and remove slices to match a target set; code compares slice positions within a small tolerance.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.08",
+     "title": "Slice playback options",
+     "teaches": "Choose whether a slice plays to the end, whether every key plays one chosen slice at different speeds, and which key plays the first slice.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.06",
+      "SAMPLE.3.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 76"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-QUIZ: set root note and single-slice play to a brief, then predict what a key plays; code checks settings and answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.09",
+     "title": "Sending slices to a clip",
+     "teaches": "Write the slices into the selected clip as notes, once or kept in step as you change the slices.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.08",
+      "SAMPLE.3.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 76"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ROLL: send slices to a clip and check the notes start at the root; code reads the clip notes.",
+     "app": "not built yet (no clip player)"
+    },
+    {
+     "id": "SERUM.4.10",
+     "title": "Loop modes",
+     "teaches": "Choose one-shot, forward, reverse, forward-and-back or tailed looping for how a held note keeps going.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.03",
+      "SAMPLE.2.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 77-78"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE + C-QUIZ: hear four held notes and name each loop mode; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.11",
+     "title": "Loop markers and moving loops",
+     "teaches": "Set loop start and end by dragging or typing, reverse a loop by crossing the markers, keep the loop with the start or at a fixed length, and leave the loop on release.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 78-79"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: set a loop by typing LS and LE, then link its length and move it; code checks marker values.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.12",
+     "title": "Crossfading a loop",
+     "teaches": "Blend the loop's join so a held note does not click or bump.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.11",
+      "SAMPLE.2.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 79"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: raise the loop crossfade until the join is smooth; code measures the jump at the join.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.13",
+     "title": "Scan: playback speed and direction",
+     "teaches": "Set how fast and which way the recording plays, widen the knob's range, lock it to tempo, or fit the sample to a number of beats.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.03",
+      "SAMPLE.4.01",
+      "SAMPLE.4.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 80"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-STUDIO: fit a one-bar loop to the project tempo with sample length to BPM; code checks loop length against tempo.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.14",
+     "title": "Sample unison: start and span",
+     "teaches": "Use unison on a recording, offsetting each voice's start randomly or by a fixed step for a lively, smeared copy.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.03",
+      "SERUM.2"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 81-83"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: add four voices with a span offset to a brief; code checks voice count, offsets and width.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.15",
+     "title": "Warp, pan, level, and a sample into a wavetable",
+     "teaches": "Use the warp menu, pan and level on a sample, and convert the sample into a wavetable.",
+     "does": "synth",
+     "requires": [
+      "SERUM.4.03",
+      "SERUM.2",
+      "SAMPLE.5.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 83-84"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: warp a sample, then switch it to a wavetable and sweep position; code checks the oscillator kind and spectrum.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.4.16",
+     "title": "Project: a break played from the keys",
+     "teaches": "Load a drum loop, slice it, set loops and edges, and play a new pattern from the keys.",
+     "does": "project",
+     "requires": [
+      "SERUM.4.07",
+      "SERUM.4.08",
+      "SERUM.4.12",
+      "SERUM.4.13"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 68-84"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-ROLL: slice a loop, play a new four-bar pattern and check it runs click-free at tempo; code checks slices, tempo and clicks.",
+     "app": "not built yet"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.5",
+   "title": "Granular",
+   "summary": "A recording as a cloud of tiny grains: scan, density, length, the grain window, per-grain randomness, manual X|Y control and granular unison.",
+   "interactive": "The granular cloud draws each grain as a dot on the source waveform, so density, length, position and spray show as they sound. You set each control to a brief or match a hidden texture, and code measures grain rate, length, onset and spectrum. Until the Granular oscillator is built, the cloud runs as a separate lesson player.",
+   "lessons": [
+    {
+     "id": "SERUM.5.01",
+     "title": "Granular mode and its sample",
+     "teaches": "Switch an oscillator to Granular, load a recording, and know it shares the sample, markers, edits and loop menu with Sample mode but costs more processing.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.01",
+      "GRAIN.5.05",
+      "SERUM.4"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 85-89"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-RACK: load a recording into the cloud and set start and end; code checks the sample and markers.",
+     "app": "not built yet (no granular oscillator)"
+    },
+    {
+     "id": "SERUM.5.02",
+     "title": "Scan: moving, freezing and reversing",
+     "teaches": "Set how fast the play position moves through the recording, stop it at zero to freeze, and run it backwards with negative values.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.01",
+      "GRAIN.5.06",
+      "GRAIN.5.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 99"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRO: freeze one moment, then stretch a phrase to twice its length; code measures position speed.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.03",
+     "title": "Scan options: range, key tracking and tempo",
+     "teaches": "Widen the scan range, flip direction, make scan speed follow the key, lock it to tempo, or fit the sample to beats.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 100"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-PIANO: switch key tracking on and play two octaves; code checks the scan speed doubled.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.04",
+     "title": "Density: how often grains start",
+     "teaches": "Set the grain rate in hertz, in beats with triplet and dotted choices, or as a steady number of grains, and use jump start and a grain ceiling.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.01",
+      "GRAIN.3.16"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 101"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SCOPE: set a beat-synced density and a grain ceiling to a brief; code counts grain onsets per beat.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.05",
+     "title": "Grain length",
+     "teaches": "Set each grain's length freely, in beats, or as a percentage of the gap between grains, from sharp and rhythmic to smooth.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.04",
+      "GRAIN.3.13"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 101-102"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SCOPE: set length as a percentage so grains just overlap; code measures grain length against spacing.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.06",
+     "title": "The grain window: amount and skew",
+     "teaches": "Set how much each grain fades in and out and whether the fade leans early or late, each with its own per-grain randomness.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.05",
+      "GRAIN.3.11"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 91"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-CURVE + C-SCOPE: set amount and skew to match a target grain shape; code compares the measured grain envelope.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.07",
+     "title": "Ten window shapes",
+     "teaches": "Hear and see Hann, Welch, Gaussian, Blackman-Harris, Sinc, Tukey, Triangle, Trapezoid and the two exponential shapes, from smooth to percussive.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 91-93"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-ABX + C-QUIZ: match four grain sounds to their window shapes; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.08",
+     "title": "Per-grain randomness and reversed grains",
+     "teaches": "Scatter each grain's position, direction, pitch, length, pan and level, and flip all grains backwards at once.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.05",
+      "GRAIN.3.07",
+      "GRAIN.3.12",
+      "GRAIN.3.17"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 102-103"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-METER + C-SPECTRO: add pan and pitch scatter to a brief; code measures stereo spread and pitch spread.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.09",
+     "title": "Loop grains and grain crossfade",
+     "teaches": "Make grains respect the loop markers, and smooth each grain with a crossfade that only works when they do.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.05",
+      "SERUM.4"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 89-90"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SCOPE: turn loop grains on and set a crossfade; code checks grains stay inside the loop.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.10",
+     "title": "Manual mode and the X|Y dot",
+     "teaches": "Stop the automatic scan, move the play position by hand or with a source, and give the dot's height a second job such as density or grain length.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.02",
+      "SYNTH.6.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 89, 96-98"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-FLOW: drag an LFO onto the dot and set its height to density; code checks both routes move.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.11",
+     "title": "Granular unison and spawn patterns",
+     "teaches": "Stack granular voices with start and span offsets, and choose whether their grains start together, evenly, increasingly spread or at random.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.04",
+      "SERUM.2"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 93-95"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SCOPE + C-QUIZ: compare Together and Even spawn patterns and predict the onset picture; code checks onsets.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.12",
+     "title": "Warp, pan, level, and grains into a wavetable",
+     "teaches": "Warp the granular output, place and balance it, and turn the recording into a wavetable.",
+     "does": "synth",
+     "requires": [
+      "SERUM.5.01",
+      "SERUM.2"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 98-99, 102-103"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: warp the cloud, then switch it to a wavetable; code checks the oscillator kind and spectrum.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.5.13",
+     "title": "Project: three textures from one recording",
+     "teaches": "Make a slow frozen pad, a rhythmic stutter and a scattered glitch from the same recording.",
+     "does": "project",
+     "requires": [
+      "SERUM.5.02",
+      "SERUM.5.04",
+      "SERUM.5.07",
+      "SERUM.5.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 85-103"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-GRAIN: build three textures to brief; code checks scan, density and scatter for each; you judge which works musically.",
+     "app": "not built yet"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.6",
+   "title": "Spectral",
+   "summary": "A recording broken into its frequencies and rebuilt: the spectrogram, frequency limits, scan apart from pitch, phase lock and transients, the drawn spectral filter and unison.",
+   "interactive": "A spectrogram of the loaded recording sits above the controls with the high and low frequency markers on its right. You drag limits, draw filter curves and set scan and pitch apart, while code measures the output spectrum, its length against tempo and how sharp the hits stay. Until the Spectral oscillator is built, these lessons use a lesson player and say so.",
+   "lessons": [
+    {
+     "id": "SERUM.6.01",
+     "title": "Spectral mode",
+     "teaches": "Switch an oscillator to Spectral, load a recording, and know this mode splits the sound into frequencies so speed and pitch can be set apart.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.6.04",
+      "GRAIN.6.09",
+      "METHODS.7.11",
+      "SERUM.4"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 104-105"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: load a recording and play it two octaves apart at the same speed; code checks length stays the same.",
+     "app": "not built yet (no spectral oscillator; we have a spectrogram view only)"
+    },
+    {
+     "id": "SERUM.6.02",
+     "title": "Reading the spectral display",
+     "teaches": "Zoom the spectrogram, find the start and end markers, and show the ordinary waveform under it.",
+     "does": "synth",
+     "requires": [
+      "SERUM.6.01",
+      "SYNTH.1.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 106, 108"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: zoom to a marked band and point to where the hit and the tail are; code marks your clicks.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.6.03",
+     "title": "High and low frequency limits",
+     "teaches": "Keep only the frequencies between two markers, smooth their edges, apply them after the warp, and drag a source onto them to move them.",
+     "does": "synth",
+     "requires": [
+      "SERUM.6.02",
+      "SYNTH.3.03",
+      "SYNTH.6.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 107"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: set the limits to a target band, then sweep the low one with an LFO; code measures the band edges.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.6.04",
+     "title": "Sample operations, loops and manual mode in Spectral",
+     "teaches": "Use the same edits, slicing, loop modes and crossfade as Sample mode, and switch to manual mode to move the play position yourself.",
+     "does": "synth",
+     "requires": [
+      "SERUM.6.01",
+      "SERUM.5"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 108-110"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: set a loop with crossfade and then switch to manual; code checks loop markers and mode.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.6.05",
+     "title": "Scan apart from pitch",
+     "teaches": "Set playback speed and direction without changing pitch, make it follow the key, and fit a drum loop to the tempo while still playing it at other pitches.",
+     "does": "synth",
+     "requires": [
+      "SERUM.6.01",
+      "GRAIN.6.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 116-117"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-STUDIO + C-PIANO: fit a loop to tempo, then play it a fifth up; code checks length and pitch.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.6.06",
+     "title": "Phase lock and transients",
+     "teaches": "Reduce smearing on tonal sounds with phase lock, and keep drum hits sharp with transients.",
+     "does": "synth",
+     "requires": [
+      "SERUM.6.05",
+      "GRAIN.6.06",
+      "METHODS.7.16"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 117"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE + C-ABX: stretch a drum loop with and without transients; code measures attack sharpness.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.6.07",
+     "title": "Drawing a spectral filter",
+     "teaches": "Set the spectral filter's cutoff, then draw its shape: add and remove points, bend curves, move several points and snap to a grid.",
+     "does": "synth",
+     "requires": [
+      "SERUM.6.01",
+      "METHODS.7.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 117-119"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-SPECTRUM: draw a filter curve to match a target response; code compares the output spectrum.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.6.08",
+     "title": "Filter presets, wavetables as filters, and mix",
+     "teaches": "Load and save filter shapes, use a wavetable's shape as the filter, return to a drawn curve, and blend filtered and unfiltered sound.",
+     "does": "synth",
+     "requires": [
+      "SERUM.6.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 120-121"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: use a wavetable as the filter and set mix to half; code checks filter source and wet level.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.6.09",
+     "title": "The X|Y dot in Spectral",
+     "teaches": "Give the dot's height a spectral job: filter cutoff, filter mix, or the low or high frequency limit.",
+     "does": "synth",
+     "requires": [
+      "SERUM.6.04",
+      "SERUM.6.07",
+      "SERUM.5"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 109, 114-115"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: route an envelope to the dot with its height on the high limit; code checks the limit moves.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.6.10",
+     "title": "Spectral unison, warp, pan, level and wavetables",
+     "teaches": "Stack spectral voices with span and start offsets, warp and place the result, and turn the recording into a wavetable.",
+     "does": "synth",
+     "requires": [
+      "SERUM.6.01",
+      "SERUM.2"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 111-113, 121-122"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER + C-SPECTRUM: add unison with a span offset, then switch to a wavetable; code checks width and oscillator kind.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.6.11",
+     "title": "Checkpoint: Sample, Granular or Spectral?",
+     "teaches": "Choose the right sample-based mode for a job, such as stretching a loop, freezing a pad or filtering a texture by drawing.",
+     "does": "quiz",
+     "requires": [
+      "SERUM.6.05",
+      "SERUM.6.06",
+      "SERUM.6.08",
+      "SERUM.5"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 68-122"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-REVIEW: pick the mode and the control for eight jobs; code marks each choice against the guide.",
+     "app": "not built yet"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.7",
+   "title": "Sub and noise oscillators",
+   "summary": "The two helper sources finished in full: the sub's shapes, pitch, phase and pan, and the noise source as colours of noise or a sample player, and both as modulators.",
+   "interactive": "The sub and noise panels open beside a spectrum and meter, so every shape and colour shows its harmonics or tilt as you change it. Steps ask you to match a hidden low end or noise layer and code measures the spectrum, level, stereo correlation and onset. Missing shapes and modes are heard from rendered examples and checked with by-ear questions.",
+   "lessons": [
+    {
+     "id": "SERUM.7.01",
+     "title": "The sub: what it adds, octave and coarse",
+     "teaches": "Switch the sub on, set it one or more octaves below, and slide its pitch smoothly with CRS.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.2.05",
+      "SERUM.1"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 123-124"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: set the sub two octaves under Osc A; code checks the sub's peak sits at a quarter of the frequency.",
+     "app": "differs: OCT -1 and -2 only; no CRS"
+    },
+    {
+     "id": "SERUM.7.02",
+     "title": "Six sub shapes",
+     "teaches": "Choose sine, rounded rectangle, triangle, saw, square or pulse for the sub, from clean weight to a gritty low end.",
+     "does": "synth",
+     "requires": [
+      "SERUM.7.01",
+      "SYNTH.2.01",
+      "SYNTH.2.18"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 124-126"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: rank the sub shapes by added harmonics, then pick one for a brief; code checks the ranking.",
+     "app": "differs: sine only"
+    },
+    {
+     "id": "SERUM.7.03",
+     "title": "Sub phase, pan and level",
+     "teaches": "Set where the sub starts, let new notes carry on from the last one, and place and balance it.",
+     "does": "synth",
+     "requires": [
+      "SERUM.7.01",
+      "SYNTH.2.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 127"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: choose a start phase so the sub starts at zero, then set its level; code checks first sample and meter.",
+     "app": "differs: pan and level exist; no PHASE or Contiguous"
+    },
+    {
+     "id": "SERUM.7.04",
+     "title": "Noise colours, stereo and filter",
+     "teaches": "Pick white, pink, brown or Geiger noise, spread it from mono to fully wide, and tilt it with its one-knob filter.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.2.04",
+      "SERUM.1"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 129-130"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-METER: match a hidden noise by colour, width and filter; code compares slope and correlation.",
+     "app": "differs: white and pink only; no brown, Geiger, STEREO or FILTER"
+    },
+    {
+     "id": "SERUM.7.05",
+     "title": "The noise slot as a sample player",
+     "teaches": "Load your own mono or stereo recording into the noise slot, embed it in a preset, and know a mono file costs less to play.",
+     "does": "synth",
+     "requires": [
+      "SERUM.7.04",
+      "SAMPLE.1.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 128, 130-131"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: load a mono recording as noise and answer why mono beats stereo here; code checks the file and answer.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.7.06",
+     "title": "One shot or loop, start and random start",
+     "teaches": "Play the noise once as an attack click or loop it, set where it starts, and randomise the start so chord notes differ.",
+     "does": "synth",
+     "requires": [
+      "SERUM.7.05",
+      "SYNTH.14.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 131"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: set one-shot with random start and play a chord; code checks each note's noise differs.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.7.07",
+     "title": "Noise pitch, fine and key tracking",
+     "teaches": "Tune the noise recording up or down, make it follow the keys, and place it in the stereo field.",
+     "does": "synth",
+     "requires": [
+      "SERUM.7.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 132"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-SPECTRUM: switch key tracking on and play an octave; code checks the noise spectrum shifts by an octave.",
+     "app": "differs: pan and level exist; no PITCH, FINE or key tracking"
+    },
+    {
+     "id": "SERUM.7.08",
+     "title": "Sub and noise as modulators",
+     "teaches": "Use the sub or the noise inside another oscillator's warp menu for FM, phase, amplitude or ring modulation, with its own volume turned down.",
+     "does": "synth",
+     "requires": [
+      "SERUM.7.01",
+      "SERUM.7.04",
+      "SERUM.2"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 54-56, 128"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: set FM from the sub with the sub silent; code checks sidebands appear and the sub level is zero.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.7.09",
+     "title": "Project: weight and bite",
+     "teaches": "Add a sub for weight and a one-shot noise click for bite to a plain pluck, balanced so neither swamps it.",
+     "does": "project",
+     "requires": [
+      "SERUM.7.02",
+      "SERUM.7.03",
+      "SERUM.7.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 123-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-METER + C-SPECTRUM: add sub and noise to a pluck; code checks low-end level, click length and peak; you judge the balance.",
+     "app": "differs: done with sine sub and plain noise until shapes and one-shot are built"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.8",
+   "title": "Filters",
+   "summary": "Serum's two filter modules: which sources feed them, the families of filter types, the changing Var knob, and the pan, mix and level controls.",
+   "interactive": "The filter panel draws its curve over the live spectrum while you play, and the learner sets type, cutoff, resonance and the Var knob towards a target. Code measures the resulting spectrum (and, for the phase view, the phase curve) against the target. Types the synth does not have yet are heard as short recordings and named in a quiz instead of played.",
+   "lessons": [
+    {
+     "id": "SERUM.8.01",
+     "title": "Two filters and who goes through them",
+     "teaches": "Switch each filter on and choose which sources (sub, A, B, C, noise) pass through it with the five letter switches.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.3.09",
+      "SERUM.7"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 133-134"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: send only Osc A to filter 1 and the noise to filter 2; code reads the routing and checks the flow diagram matches.",
+     "app": "differs: Filter 2 exists (simpler); the S/A/B/C/N switches are not built, so every source goes through filter 1"
+    },
+    {
+     "id": "SERUM.8.02",
+     "title": "Picking a type: the Normal family",
+     "teaches": "Use the type menu and arrows, and hear the ladder low-pass against the state-variable low-, high-, band-, peak- and notch-pass at 6 to 24 dB slopes.",
+     "does": "synth",
+     "requires": [
+      "SERUM.8.01",
+      "SYNTH.3.04",
+      "SYNTH.3.18"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 135-136"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE + C-SPECTRUM: set a type and slope to match a target curve; code compares the measured response within 3 dB.",
+     "app": "differs: low, high, band and notch at 12 and 24 dB only; no 6 or 18 dB, no peak, no ladder (MG) type"
+    },
+    {
+     "id": "SERUM.8.03",
+     "title": "The Var knob and FAT",
+     "teaches": "Learn that the fourth filter knob changes its job with the type, and use FAT on the Normal types to tame and thicken the resonance.",
+     "does": "synth",
+     "requires": [
+      "SERUM.8.02",
+      "SYNTH.3.16"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 135-139",
+      "Serum 2 User Guide, p. 142"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: name the Var job for five types, then raise FAT on a resonant sweep; code checks answers and the lower resonant peak.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.8.04",
+     "title": "Two filters in one: Multi and morphing",
+     "teaches": "Use the dual filter types, where Var sets the second cutoff, and the morphing types that slide from one filter shape to another.",
+     "does": "synth",
+     "requires": [
+      "SERUM.8.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 136"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE: set a dual low-plus-band type with Var to a second peak, then morph low to high; code compares curves to targets.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.8.05",
+     "title": "Combs, flangers and phasers as filters",
+     "teaches": "Hear the comb, flanger and phaser filter types with a low-pass, high-pass or both in their feedback, and why half mix suits them.",
+     "does": "synth",
+     "requires": [
+      "SERUM.8.03",
+      "SYNTH.3.14",
+      "FX.6.04",
+      "FX.6.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 136"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: tune a comb type so its peaks land on a target note; code checks the peak spacing in the spectrum.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.8.06",
+     "title": "The Misc types: EQ, ring, crush and smear",
+     "teaches": "Meet the EQ-style filters, ring modulation at the cutoff, the sample-and-hold crush, the comb and all-pass smear types, the French and German low-passes and Add Bass.",
+     "does": "read",
+     "requires": [
+      "SERUM.8.03",
+      "FX.1.04",
+      "SYNTH.8.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 137"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: read each type's job, then match six short recordings to their type; code scores the matches.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.8.07",
+     "title": "Vowels, notches and screams",
+     "teaches": "Use the formant types, where cutoff moves between vowels, plus the wide notch, the distorted comb types and the screaming filters that wake up above half drive.",
+     "does": "synth",
+     "requires": [
+      "SERUM.8.06",
+      "METHODS.7.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 138"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: sweep a vowel filter's cutoff through three target vowels; code checks the formant peaks at each stop.",
+     "app": "differs: filter 1 has vowel types of our own design (not Formant-I/II/III); notch exists; distorted comb and scream types not built"
+    },
+    {
+     "id": "SERUM.8.08",
+     "title": "Circuit models: ladders and newer types",
+     "teaches": "Hear the modelled ladders, the overdriven ladder, the buzzy morphing classic, the DJ filter, the diffusor, the drawable filter and the expander outputs, and what SMOOTH does.",
+     "does": "read",
+     "requires": [
+      "SERUM.8.06",
+      "METHODS.1.22",
+      "METHODS.1.23"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 138-139"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: read each model's job, then pick which of two recordings used the dirty ladder; code scores the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.8.09",
+     "title": "Reading the filter display",
+     "teaches": "Switch the display between the response curve, the curve over the live spectrum, and the phase curve, and say what each one shows.",
+     "does": "synth",
+     "requires": [
+      "SERUM.8.02",
+      "FX.1.22",
+      "SYNTH.3.15"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 140-141"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE + C-QUIZ: cycle the three views on an all-pass and a low-pass, then answer which view shows the change; code marks it.",
+     "app": "differs: response curve with the live spectrum is built; the phase view is not"
+    },
+    {
+     "id": "SERUM.8.10",
+     "title": "Cutoff, key tracking and resonance",
+     "teaches": "Set cutoff and resonance by knob or by dragging in the display, and switch on key tracking so the cutoff follows the note one octave per octave.",
+     "does": "synth",
+     "requires": [
+      "SERUM.8.02",
+      "SYNTH.3.06",
+      "SYNTH.3.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 141-142"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE + C-SPECTRUM: drag the display to a target point, then key-track so brightness stays even over three octaves; code measures it.",
+     "app": "differs: dragging and resonance are built; key tracking is an amount, not Serum's octave-for-octave switch, and does not follow glide"
+    },
+    {
+     "id": "SERUM.8.11",
+     "title": "Drive and Clean Mode",
+     "teaches": "Push the level into the filter with DRIVE for mild colour, and use Clean Mode to drop the input and restore it after for less saturation.",
+     "does": "synth",
+     "requires": [
+      "SERUM.8.10",
+      "SYNTH.3.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 142"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: raise drive and measure the added harmonics, then compare Clean Mode; code checks the harmonic levels differ.",
+     "app": "differs: DRIVE is built; Clean Mode is not"
+    },
+    {
+     "id": "SERUM.8.12",
+     "title": "Filter pan, mix and level",
+     "teaches": "Spread the cutoff apart between left and right with PAN, blend filtered and dry sound with MIX, and set the filter's output level.",
+     "does": "synth",
+     "requires": [
+      "SERUM.8.10",
+      "MIX.4.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 143"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-METER: turn PAN until left is brighter than right by a target amount; code compares the two channel spectra.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.8.13",
+     "title": "Checkpoint: filter families by ear",
+     "teaches": "Tell the filter families apart by ear and pick the right family for a described job.",
+     "does": "quiz",
+     "requires": [
+      "SERUM.8.05",
+      "SERUM.8.07",
+      "SERUM.8.08",
+      "SERUM.8.11",
+      "SERUM.8.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 135-143"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: eight recordings and three job descriptions; name the family for each; code scores and sends misses to review.",
+     "app": "differs: only our own filter types can be played live; the rest are recordings"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.9",
+   "title": "The mixer and routing",
+   "summary": "The MIX page: a channel for every source, filter and bus, where each one goes next, the two effect busses, and the main and direct outputs.",
+   "interactive": "A live signal-flow diagram sits beside the mixer, with a pulse running along every wire that carries sound. The learner sets routes, sends, pans and levels to match a target diagram, and code checks the routing it reads from the patch and the levels on the meter. Clicking a block in the diagram solos it so its effect on the sound is heard.",
+   "lessons": [
+    {
+     "id": "SERUM.9.01",
+     "title": "The MIX page",
+     "teaches": "Open the mixer, see a channel for each source, filter and bus that is switched on, and switch channels on from their headers.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1",
+      "SERUM.8.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 144-145"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: switch on Osc B and the noise from the mixer headers; code checks both are on everywhere in the patch.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.9.02",
+     "title": "Copy and swap oscillators from the mixer",
+     "teaches": "Drag one channel label onto another to swap two oscillators with their modulation, or hold a key to copy with or without it.",
+     "does": "synth",
+     "requires": [
+      "SERUM.9.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 145"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: swap A and B, then copy A to C without modulation; code compares the oscillator settings and the matrix.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.9.03",
+     "title": "Where a source goes: Filter, Main, Direct, None",
+     "teaches": "Send each source to the filters (and balance it between filter 1 and 2), straight to the effects, straight to the output, or nowhere.",
+     "does": "synth",
+     "requires": [
+      "SERUM.9.01",
+      "FX.10.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 145-146"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: route a saw to the filters, the sub to Direct and the noise to None; code reads the routes and checks the diagram.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.9.04",
+     "title": "Letting a source ignore ENV 1",
+     "teaches": "Use the envelope button on a Main or Direct channel so a source runs on past the level envelope, close to free-running.",
+     "does": "synth",
+     "requires": [
+      "SERUM.9.03",
+      "SYNTH.4.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 146"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: turn the envelope button off on a drone source and see it carry on after release; code measures the tail length.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.9.05",
+     "title": "Sending to BUS 1 and BUS 2",
+     "teaches": "Feed some of a source to one or both effect busses, and know why shared busses help: one space, finer wet/dry, parallel work, less processing.",
+     "does": "synth",
+     "requires": [
+      "SERUM.9.03",
+      "FX.10.02",
+      "FX.10.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 146-147"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: send two oscillators to one reverb bus at different amounts; code checks the send levels within 1 dB.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.9.06",
+     "title": "Pan and level on each channel",
+     "teaches": "Set pan and level per source to make a stereo picture, keep similar parts apart and steer attention.",
+     "does": "synth",
+     "requires": [
+      "SERUM.9.01",
+      "MIX.4.01",
+      "MIX.3.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 147-148"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: pan two midrange oscillators apart and set levels to a target balance; code reads pan and RMS per channel.",
+     "app": "differs: level and pan exist on each oscillator (A, B, C, sub, noise), not on a mixer page"
+    },
+    {
+     "id": "SERUM.9.07",
+     "title": "Mixing the filters",
+     "teaches": "Route a filter's output to the other filter, the main or direct output, send it to busses, and set its pan, mix and level.",
+     "does": "synth",
+     "requires": [
+      "SERUM.9.03",
+      "SERUM.8.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 148-149"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: chain filter 1 into filter 2, then send filter 2 to BUS 1; code reads the routes from the patch.",
+     "app": "differs: filter 1 into filter 2, or side by side, is built; filter channels with pan, mix, level and sends are not"
+    },
+    {
+     "id": "SERUM.9.08",
+     "title": "Busses, main and direct outputs",
+     "teaches": "Route each bus to main, direct or the other bus, bypass a whole effect chain from the mixer, and balance the MAIN and DIRECT levels.",
+     "does": "synth",
+     "requires": [
+      "SERUM.9.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 150-151"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW + C-METER: route BUS 1 into BUS 2, bypass the main chain, then balance main and direct; code checks routes and levels.",
+     "app": "differs: one main volume only; no busses, direct output or bypass from a mixer"
+    },
+    {
+     "id": "SERUM.9.09",
+     "title": "Lab: a clean sub under a filtered bass",
+     "teaches": "Route the sub straight out while the saws go through the filter and effects, so the low end stays steady whatever the filter does.",
+     "does": "lab",
+     "requires": [
+      "SERUM.9.03",
+      "SERUM.9.08",
+      "MIX.11.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 146",
+      "Serum 2 User Guide, p. 151"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-METER: build the split, sweep the filter, and keep sub level steady; code measures the low band within 1 dB.",
+     "app": "not built yet"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.10",
+   "title": "Effects",
+   "summary": "Serum's effect racks: building and managing chains in three racks, modulating effects, and each of the thirteen modules and three splitters.",
+   "interactive": "The rack shows each effect as a block in a top-to-bottom chain with the spectrum and meter at the bottom. The learner adds, orders and sets modules towards a target sound or chain, and code checks the chain it reads plus measurements of the output (spectrum, stereo width, echo timing, loudness). Missing modules are shown as recordings with a quiz.",
+   "lessons": [
+    {
+     "id": "SERUM.10.01",
+     "title": "The effects page and its three racks",
+     "teaches": "Open the effects page, enlarge it, and switch between the MAIN, BUS 1 and BUS 2 racks that each process their own channel.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1",
+      "SERUM.9.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 152-153"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW + C-QUIZ: show which rack a bus-sent oscillator passes through; code marks the label-the-diagram check.",
+     "app": "differs: one rack with a fixed set of effects; no BUS racks"
+    },
+    {
+     "id": "SERUM.10.02",
+     "title": "Adding modules and loading rack presets",
+     "teaches": "Start from an empty rack or a rack preset, add modules from the button or the right-click menu, and know sound runs top to bottom.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.01",
+      "FX.10.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 154-155"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: build a three-module chain from empty; code reads the chain order and checks each module is present.",
+     "app": "differs: the effects are a fixed set switched on and off; no empty rack or rack presets"
+    },
+    {
+     "id": "SERUM.10.03",
+     "title": "Reorder, copy, bypass, remove",
+     "teaches": "Drag modules into a new order, copy one with or without its modulation, bypass to compare, and remove what is not needed.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 156-157"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ABX: swap distortion and reverb order and hear the change; code checks the order and the learner's ABX answer.",
+     "app": "differs: reordering with arrow buttons and on/off are built; no dragging, copying, bypass-all or removing"
+    },
+    {
+     "id": "SERUM.10.04",
+     "title": "Saving and managing whole racks",
+     "teaches": "Save a rack as a preset; cut, copy, paste, clear and lock a rack; and use each module's menu for presets, defaults, duplicating and removing.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 158",
+      "Serum 2 User Guide, p. 160"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: copy the MAIN rack to BUS 1, then lock it; code reads both racks and the lock state.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.10.05",
+     "title": "Modulating effects, and why they are shared",
+     "teaches": "Drag an envelope or LFO onto an effect knob, and know effects run once on the summed sound, so a per-note source restarts with each new note.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.03",
+      "SYNTH.6.08",
+      "SYNTH.9.14"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 159"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: put an envelope on delay mix and play a chord; code shows the restart on each note and checks the quiz answer.",
+     "app": "differs: effects can be modulated on the slow path only (20 ms steps, following one note)"
+    },
+    {
+     "id": "SERUM.10.06",
+     "title": "Bode: shifting every frequency",
+     "teaches": "Use the frequency shifter, with its range, direction, width, built-in delay and feedback, to make dissonant, phasing or rising-echo sounds.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "FX.8.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 161"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: shift a tone so its harmonics stop being evenly spaced; code checks the partial spacing changed by the target Hz.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.10.07",
+     "title": "Chorus in depth",
+     "teaches": "Set the four-voice chorus: rate in Hz or beats, the two delay times, depth, feedback for ringing, and the filter on the wet sound.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "FX.6.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 162"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: match a target chorus by setting delays, depth and filter; code compares spectrum and modulation rate.",
+     "app": "differs: RATE, DEPTH and MIX only; no BPM, delay times, feedback or filter"
+    },
+    {
+     "id": "SERUM.10.08",
+     "title": "Compressor and limiter",
+     "teaches": "Set threshold, ratio, attack, release, make-up gain and mix, and know that full ratio turns it into a limiter with its own ranges and delay.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "FX.2.05",
+      "FX.2.19"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 162-164"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-COMP + C-METER: hit a target gain reduction, then switch to Limit and hold peaks under a ceiling; code reads both meters.",
+     "app": "differs: THRESH, RATIO, ATTACK, RELEASE and GAIN are built; no Limit mode or MIX"
+    },
+    {
+     "id": "SERUM.10.09",
+     "title": "Multiband mode and ducking the low band",
+     "teaches": "Switch the compressor to three bands with crossovers, below-threshold ratio and band gains, and modulate the low band to make room for a kick.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.08",
+      "MIX.7.05",
+      "MIX.7.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 163-164"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-COMP + C-SPECTRUM: set crossovers, then duck only the low band on each beat; code measures the low band dipping.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.10.10",
+     "title": "Convolve: any sound as a space",
+     "teaches": "Load an impulse, then stretch, filter, delay, fade and shorten it to make a room or an unusual blend.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "FX.5.20",
+      "ACOU.11.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 164-165"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: shorten and darken an impulse to a target decay; code measures decay time and high-frequency fall.",
+     "app": "differs: our reverb convolves generated noise; no loading, choosing or shaping an impulse"
+    },
+    {
+     "id": "SERUM.10.11",
+     "title": "Delay modes and the delay filter",
+     "teaches": "Use normal, ping-pong and tap-then-delay modes, triplet and dotted offsets, linked sides, and the filter that darkens or thins each echo.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "FX.4.06",
+      "FX.4.07",
+      "FX.4.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 165-167"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: set a dotted ping-pong delay with a band filter; code measures echo times and side alternation.",
+     "app": "differs: time in ms or beats, FEEDBACK and MIX are built; no modes, triplet or dotted offsets, or filter"
+    },
+    {
+     "id": "SERUM.10.12",
+     "title": "Distortion types and their filter",
+     "teaches": "Choose a distortion type, set drive (which means sample-rate drop or morph on some types), and filter before or after the distortion.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "FX.3.16",
+      "FX.3.11"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 167-168"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: compare a pre- and post-filtered distortion on one bass; code checks where the new harmonics sit.",
+     "app": "differs: four types (soft clip, hard clip, fold, crush); no pre/post filter; our crush reduces levels, not sample rate"
+    },
+    {
+     "id": "SERUM.10.13",
+     "title": "X-Shaper: draw your own distortion",
+     "teaches": "Draw two waveshaping curves and blend between them with drive, and use the uneven version to bring out even harmonics.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.12",
+      "FX.3.02",
+      "FX.3.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 169"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE + C-SPECTRUM: draw an uneven curve that raises the second harmonic to a target level; code measures it.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.10.14",
+     "title": "The two-band equaliser",
+     "teaches": "Set the low band to shelf, peak or high-pass and the high band to shelf, peak or low-pass, each with frequency, Q and gain.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "FX.1.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 169-170"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-EQ: match a target curve with the two switchable bands; code compares curves within 1.5 dB.",
+     "app": "differs: low shelf, moving mid and high shelf; no type switches and no Q"
+    },
+    {
+     "id": "SERUM.10.15",
+     "title": "The filter as an effect",
+     "teaches": "Put a whole filter module after the voices are mixed, with key tracking, and use an envelope on it for shared-filter vintage behaviour.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.05",
+      "SERUM.8.10",
+      "SERUM.8.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 170-172"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE: put an envelope on the effect filter and play a chord; code checks the sweep restarts per note.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.10.16",
+     "title": "Flanger and phaser in depth",
+     "teaches": "Set rate, depth, feedback and stereo phase on the flanger, and poles, base frequency and stage offset on the phaser.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "FX.6.05",
+      "FX.6.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 172-175"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: set phaser poles and stereo phase so notches move opposite ways left and right; code checks both channels.",
+     "app": "differs: simple flanger and phaser exist; not all of these controls"
+    },
+    {
+     "id": "SERUM.10.17",
+     "title": "Hyper and Dimension",
+     "teaches": "Thicken with up to seven micro-delay voices (optionally restarting per note) instead of heavy unison, and widen a mono sound with Dimension.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "SYNTH.9.12",
+      "FX.7.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 173-174"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: widen a mono lead to a target correlation with Dimension; code reads the correlation meter.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.10.18",
+     "title": "Reverb: plate and hall",
+     "teaches": "Shape the plate and hall with low and high cut, size, pre-delay, damping, width, decay and the slow spin that moves the tail.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "FX.5.02",
+      "FX.5.04",
+      "FX.5.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 175-176"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: set pre-delay and damping to a target; code measures the gap before the tail and how fast the highs fall.",
+     "app": "differs: SIZE and MIX only"
+    },
+    {
+     "id": "SERUM.10.19",
+     "title": "Reverb: vintage, nitrous and basin",
+     "teaches": "Use the older-style reverb with its early reflections and diffusion, and the two special-effect reverbs with feedback and modes.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.18"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 176-177"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: read the extra controls, then match three tails to their type; code scores the matches.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.10.20",
+     "title": "Splitters: lows, mids and highs",
+     "teaches": "Split the sound at one or two crossover points and give each band its own chain, such as drive on the highs only.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.03",
+      "FX.10.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 177-180"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW + C-SPECTRUM: distort only above a split; code checks the low band is unchanged within 1 dB.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.10.21",
+     "title": "Splitter M/S: middle and sides",
+     "teaches": "Split into middle and sides and treat each with its own chain, for focus in the middle and space at the sides.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.20",
+      "FX.7.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 180-181"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: add reverb to the sides only; code checks the middle stays dry and correlation stays above target.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.10.22",
+     "title": "Utility",
+     "teaches": "Use the utility module to flip polarity, trim lows and highs, make the bass mono below a frequency, and set width and balance.",
+     "does": "synth",
+     "requires": [
+      "SERUM.10.02",
+      "FX.7.07",
+      "FX.7.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 182"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: make the bass mono below 120 Hz on a wide patch; code checks low-band correlation reaches 1.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.10.23",
+     "title": "Checkpoint: build a rack for a brief",
+     "teaches": "Choose, order and set effects across the racks for a written brief, and explain each choice.",
+     "does": "quiz",
+     "requires": [
+      "SERUM.10.04",
+      "SERUM.10.20",
+      "SERUM.10.18",
+      "SERUM.10.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 152-182"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-FLOW: put modules in order and pick racks for three briefs; code marks the orders and routing.",
+     "app": "differs: only the effects we have can be heard; the others are diagrams"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.11",
+   "title": "Modulation sources",
+   "summary": "Serum's envelopes, LFOs, velocity and note graphs, macros, and oscillators and filters used as sources, and how to connect and manage them.",
+   "interactive": "Each source is drawn as a moving curve, and the knob it drives shows a ring that moves with it. The learner draws shapes and sets depths towards a target movement, and code samples the modulated value (or the sound it changes) and compares it with the target curve.",
+   "lessons": [
+    {
+     "id": "SERUM.11.01",
+     "title": "Four envelopes, and why ENV 1 is special",
+     "teaches": "Pick an envelope tab, set ATK, HOLD, DEC, SUS and REL by knob or by dragging, and know ENV 1 always sets each voice's level but can drive other knobs too.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.4.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 183-186"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE + C-SCOPE: shape ENV 3 to a target, with ENV 1 shown faintly behind; code compares the measured envelope.",
+     "app": "differs: ENV 1 and ENV 2 only; ENV 1 shapes level but cannot be a source"
+    },
+    {
+     "id": "SERUM.11.02",
+     "title": "Curves on each stage",
+     "teaches": "Bend the attack, decay and release separately by dragging, to make snappy or slow-starting shapes.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.01",
+      "SYNTH.4.08",
+      "SYNTH.4.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 186"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE: bend the decay to match a target curve; code compares the measured fall within 10%.",
+     "app": "differs: one of three fixed shapes, shared by decay and release; no attack curve"
+    },
+    {
+     "id": "SERUM.11.03",
+     "title": "Envelope time, zoom and legato",
+     "teaches": "Set times in ms or beats, lock or zoom the display, choose the grid, and make one envelope always restart even when legato is on.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.01",
+      "SYNTH.9.05",
+      "DESIGN.1.18"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 184-185"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE: switch to beats and set a one-bar attack; code checks the attack equals one bar at the set tempo.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.11.04",
+     "title": "Connecting an envelope, and clearing it",
+     "teaches": "Drag an envelope tab onto a knob to connect it, and use the tab's menu to bypass or remove all its connections.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.01",
+      "SYNTH.6.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 187"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: drag ENV 2 to wavetable position, then bypass it; code reads the connection and its bypass state.",
+     "app": "differs: drag-and-drop is built; no bypass or remove menu on the tab"
+    },
+    {
+     "id": "SERUM.11.05",
+     "title": "Ten LFOs, and copying one to another",
+     "teaches": "Know there are ten LFOs (the last four appear once LFO 6 is used), each with its own settings, and copy all settings from one tab to another.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5.01",
+      "SERUM.11.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 188-189"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: copy LFO 1 to LFO 2 and change only the rate; code compares the two LFOs.",
+     "app": "differs: three LFOs; no copying"
+    },
+    {
+     "id": "SERUM.11.06",
+     "title": "Drawing LFO shapes",
+     "teaches": "Draw with the point, flat and ramp tools at the grid size; add, move and curve points; snap, select several and move them relatively.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.05",
+      "SYNTH.5.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 189-190"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE: draw a target shape with points and curves; code samples the LFO and compares within 5%.",
+     "app": "differs: sixteen flat steps only; no points, curves or tools"
+    },
+    {
+     "id": "SERUM.11.07",
+     "title": "LFO types and modes",
+     "teaches": "Choose a type (normal, path, two chaos types, sample and hold) and a mode: free, restart per note, or play once like an envelope with an optional loop point.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.06",
+      "SYNTH.5.05",
+      "SYNTH.5.07",
+      "SYNTH.4.13"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 190-191"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: set envelope mode with a loop point so a shape plays once then cycles its end; code checks the measured output.",
+     "app": "differs: restart or free only; no envelope mode, loop point, chaos or sample-and-hold type"
+    },
+    {
+     "id": "SERUM.11.08",
+     "title": "Mono, direction and shape presets",
+     "teaches": "Make one LFO shared by all notes, read the shape forwards, backwards or back and forth, and load or save shapes.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 191"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: play a chord with MONO on and off; code checks whether the voices move together.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.11.09",
+     "title": "LFO rate and timing",
+     "teaches": "Set the rate in beats or Hz with triplet and dotted, add swing or a ten-times range, set the grid, and choose whether HOST ties the LFO to the song position.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.07",
+      "SYNTH.5.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 192-193"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: set a dotted-eighth rate, then a 10x Hz rate; code measures both periods.",
+     "app": "differs: Hz or beats with six lengths and one triplet-like setting; no dotted, swing, 10x or HOST switch"
+    },
+    {
+     "id": "SERUM.11.10",
+     "title": "Rise, delay, smooth and phase",
+     "teaches": "Fade an LFO in with RISE after a DELAY, round off its jumps with SMOOTH, and set where it starts with PHASE.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.09",
+      "SYNTH.5.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 192-193"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: make a stepped LFO start late, fade in and lose its corners; code checks delay, rise time and smoothness.",
+     "app": "differs: RISE is built; no DELAY, SMOOTH or PHASE"
+    },
+    {
+     "id": "SERUM.11.11",
+     "title": "Depth rings and how many places",
+     "teaches": "Read the coloured ring and the small depth handle, set depth by dragging it or Option/Alt-dragging the knob, and see the destination count and tooltip.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.05",
+      "SYNTH.6.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 194-196"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: set an LFO's depth on detune to a target with the handle; code reads the depth and the count shown.",
+     "app": "differs: rings and a depth handle per connection are built; no count, no Option-drag, tooltip only in the matrix"
+    },
+    {
+     "id": "SERUM.11.12",
+     "title": "One-way, both-ways and negative depth",
+     "teaches": "Know why a centred knob gets both-ways modulation on drop and others one-way, change it with a shortcut, and set a negative depth.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.11",
+      "SYNTH.6.02",
+      "SYNTH.6.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 196"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: give the cutoff a negative envelope depth; code checks the cutoff falls as the envelope rises.",
+     "app": "differs: both directions and negative depths are built; the automatic choice on drop is not"
+    },
+    {
+     "id": "SERUM.11.13",
+     "title": "Wave shapes into LFOs and back",
+     "teaches": "Copy an oscillator's current frame into an LFO, and copy a drawn LFO shape into an oscillator as a wave.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.06",
+      "SYNTH.2.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 197-198"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: copy a frame into an LFO and compare shapes; code checks the two curves match.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.11.14",
+     "title": "Moving the points of an LFO",
+     "teaches": "Use LFO busses to let another source move chosen points left-right or up-down, from the point menu or by dropping a source on X or Y.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.06",
+      "SERUM.11.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 198-200"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE: let the mod wheel move one peak sideways; code samples the LFO at two wheel positions.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.11.15",
+     "title": "The knob's right-click menu",
+     "teaches": "Connect a source or aux source from a knob, edit a custom curve, bypass or remove modulation, reset, MIDI-learn and lock a parameter.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.11"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 200-201"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: connect, bypass and remove a source from one knob's menu; code reads each state.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.11.16",
+     "title": "Velocity and note graphs",
+     "teaches": "Draw a curve for velocity or note position so they shape a knob as you want, with optional gliding between overlapping notes, and connect them by dragging.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.04",
+      "SYNTH.6.03",
+      "SYNTH.7.40"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 201-205"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE + C-PIANO: draw a velocity curve so soft notes stay dark; code measures brightness at three velocities.",
+     "app": "differs: velocity and key position work as straight lines; no drawn graphs"
+    },
+    {
+     "id": "SERUM.11.17",
+     "title": "Eight macros",
+     "teaches": "Connect one macro to several knobs, see its count and tooltip, swap two macros, and use a macro as a destination for another source.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.11",
+      "SYNTH.7.01",
+      "SYNTH.7.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 206-208"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE: put one macro on cutoff, detune and drive, then let an LFO move the macro; code reads the routes.",
+     "app": "differs: four macros with three slots each; no swapping, no macro as a destination"
+    },
+    {
+     "id": "SERUM.11.18",
+     "title": "Oscillators and filters as sources",
+     "teaches": "Drag an oscillator or filter label onto a knob so its sound moves that knob at audio speed.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.04",
+      "SYNTH.8.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 208"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: let Osc B's output move A's level and hear the sidebands; code checks the new partials.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.11.19",
+     "title": "Checkpoint: modulation sources",
+     "teaches": "Pick the right source and setting for described movements, and spot the source behind a recording.",
+     "does": "quiz",
+     "requires": [
+      "SERUM.11.07",
+      "SERUM.11.17",
+      "SERUM.11.15"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 183-208"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: six described movements and four recordings; name the source and mode; code scores and queues misses.",
+     "app": "differs: answers that need missing sources are shown, not played"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.12",
+   "title": "The modulation matrix",
+   "summary": "Serum's matrix as a list of every connection: sources (including ones only the matrix offers), curves, aux sources and the housekeeping tools.",
+   "interactive": "The matrix sits under the synth with an output picture on each row. The learner adds and edits rows to reach a target movement, and code samples the destination and compares; label-the-row checks test reading a patch's matrix.",
+   "lessons": [
+    {
+     "id": "SERUM.12.01",
+     "title": "Reading the matrix",
+     "teaches": "Open the matrix, see that dragged connections appear as rows and the other way round, and read source, amount, polarity, destination and output on each row.",
+     "does": "synth",
+     "requires": [
+      "SERUM.11.04",
+      "SYNTH.6.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 209-211"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: label the parts of three rows, then add one row by hand; code checks labels and the knob ring.",
+     "app": "differs: matrix rows with source, destination, amount and direction are built; fewer slots and sources than Serum's 64 and 49"
+    },
+    {
+     "id": "SERUM.12.02",
+     "title": "Sources only the matrix offers",
+     "teaches": "Use note-on random values, alternating values, active voices, release velocity, voice index, aftertouch, pitch bend, expression and the fixed source.",
+     "does": "synth",
+     "requires": [
+      "SERUM.12.01",
+      "SYNTH.7.39",
+      "SYNTH.7.30"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 210-211"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: give each note a random cutoff with note-on random; code checks values differ across ten notes.",
+     "app": "differs: mod wheel and velocity exist; the other matrix-only sources are not built"
+    },
+    {
+     "id": "SERUM.12.03",
+     "title": "Curves on a row",
+     "teaches": "Bend how a source acts with CRV, draw an editable curve with rise and fall smoothing, and fine-scale the row's output.",
+     "does": "synth",
+     "requires": [
+      "SERUM.12.01",
+      "SYNTH.7.40",
+      "SYNTH.11.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 211-212"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE: curve and slow a stepped source to a target; code compares the sampled output within 10%.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.12.04",
+     "title": "Aux source and invert",
+     "teaches": "Add an aux source so it scales the main source, and invert it so more aux means less modulation.",
+     "does": "synth",
+     "requires": [
+      "SERUM.12.01",
+      "SYNTH.6.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 211-212"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: make vibrato appear only as the wheel goes down; code measures vibrato depth at three wheel positions.",
+     "app": "differs: an aux source ('Scaled by') is built; INV and the aux curve are not"
+    },
+    {
+     "id": "SERUM.12.05",
+     "title": "Tidying the matrix",
+     "teaches": "Bypass, move and remove rows, sort by source or destination, enlarge the view, and lock the matrix across preset changes.",
+     "does": "synth",
+     "requires": [
+      "SERUM.12.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 212-214"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: sort a messy matrix and bypass one row; code reads the order and the bypass state.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.12.06",
+     "title": "One-click helpers and baking macros",
+     "teaches": "Create a wheel-controlled vibrato or a velocity-to-level row in one click, and bake macro positions into the knobs before removing the macros.",
+     "does": "synth",
+     "requires": [
+      "SERUM.12.04",
+      "SERUM.11.17"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 214"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: create the vibrato helper and check its rows; code reads LFO, destination and wheel aux.",
+     "app": "not built yet"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.13",
+   "title": "Voicing and portamento",
+   "summary": "How many notes sound, which note gets cut, whether envelopes restart, and how the glide between notes is shaped.",
+   "interactive": "The learner plays short phrases from the keyboard while a pitch trace and a voice counter run. Code measures retriggers, glide time and curve, and voices in use, and compares them with the target behaviour.",
+   "lessons": [
+    {
+     "id": "SERUM.13.01",
+     "title": "Mono and legato",
+     "teaches": "Play one note at a time, and choose whether a new overlapping note restarts the envelopes and LFOs or slides on smoothly.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.9.02",
+      "SYNTH.9.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 216"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-SCOPE: play overlapping notes with legato on and off; code counts envelope restarts.",
+     "app": "matches"
+    },
+    {
+     "id": "SERUM.13.02",
+     "title": "Legato with mono off",
+     "teaches": "Hear Serum turn shared-envelope (paraphonic) when legato is on but mono is off, and set single envelopes to do the opposite of legato.",
+     "does": "synth",
+     "requires": [
+      "SERUM.13.01",
+      "SYNTH.9.14",
+      "SERUM.11.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 185",
+      "Serum 2 User Guide, p. 216"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-SCOPE: play a chord with legato on and mono off; code checks the filter envelope runs once.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.13.03",
+     "title": "Polyphony and voice stealing",
+     "teaches": "Set how many notes may sound, read the voice count (which includes unison and grains), stop a repeated key stacking, and pick which note is cut first.",
+     "does": "synth",
+     "requires": [
+      "SERUM.13.01",
+      "SYNTH.9.04",
+      "SYNTH.9.08"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 216-217"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: set four voices, keep the lowest note when stealing, and play five; code checks which note stops.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.13.04",
+     "title": "Glide time and curve",
+     "teaches": "Set the glide time with PORTA and bend its shape with CURVE so the pitch leaves fast and settles slowly, or the reverse.",
+     "does": "synth",
+     "requires": [
+      "SERUM.13.01",
+      "SYNTH.9.03",
+      "SYNTH.4.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 217-218"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-SCOPE: match a target glide time and curve; code tracks the pitch and compares within 10%.",
+     "app": "differs: glide time is built as a straight slide; no CURVE"
+    },
+    {
+     "id": "SERUM.13.05",
+     "title": "Always and scaled glide",
+     "teaches": "Glide even with no note held, and make short intervals glide faster and long ones slower for subtler leads.",
+     "does": "synth",
+     "requires": [
+      "SERUM.13.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 218"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-SCOPE: play a third and an octave with SCALED on; code checks the shorter glide on the third.",
+     "app": "differs: ALWAYS is built (every note or overlapped notes only); SCALED is not"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.14",
+   "title": "Clips",
+   "summary": "Serum's built-in clip player: twelve note clips per bank, a piano roll, clip settings and play modes, recording, triggering, macros and MIDI out.",
+   "interactive": "A piano roll inside the synth plays the current patch. The learner draws, edits or records notes and sets clip options to match a target clip, and code compares notes, timing, length and settings; triggering tasks are checked from the notes the synth actually plays.",
+   "lessons": [
+    {
+     "id": "SERUM.14.01",
+     "title": "What the clip player is",
+     "teaches": "Open the clip module, find its panes, and know a clip stores notes and controller moves that play the current sound.",
+     "does": "read",
+     "requires": [
+      "SERUM.1",
+      "THEORY.16.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 219-220"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label the clip panes on a drawn diagram; code marks the labels.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.02",
+     "title": "Clip banks and global settings",
+     "teaches": "Load, start and save a bank of twelve clips, choose mono or poly triggering, and make edits apply to every clip.",
+     "does": "synth",
+     "requires": [
+      "SERUM.14.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 220-223"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ROLL: start a new bank, set poly triggering and save it; code reads the bank state.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.03",
+     "title": "Drawing and selecting notes",
+     "teaches": "Pick a slot, double-click notes in, select notes or a stretch of time, and move notes by dragging.",
+     "does": "synth",
+     "requires": [
+      "SERUM.14.02",
+      "THEORY.16.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 224-226"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-RACK: enter a target four-note riff; code compares pitch, start and length of each note.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.04",
+     "title": "Editing notes",
+     "teaches": "Move notes with the arrow keys, and cut, copy, paste, duplicate, chop, conform to scale, join, mute, quantize, reverse and rescale them.",
+     "does": "synth",
+     "requires": [
+      "SERUM.14.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 226-227"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: fix a messy clip with quantize, legato and conform to scale; code compares the result with the target.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.05",
+     "title": "Grid, zoom and fold",
+     "teaches": "Change the grid size, zoom and scroll the roll, and fold it to the notes in use or the chosen scale.",
+     "does": "synth",
+     "requires": [
+      "SERUM.14.03",
+      "THEORY.16.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 228-231"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-QUIZ: set a 1/32 grid and fold to C minor; code reads the grid and visible rows.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.06",
+     "title": "Clip length and markers",
+     "teaches": "Set a clip's start and end with the flags, set where playback first starts, and wrap the clip to begin there.",
+     "does": "synth",
+     "requires": [
+      "SERUM.14.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 232-233"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: shorten a clip to one bar and start it on beat 3; code reads the markers and notes.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.07",
+     "title": "Clip settings",
+     "teaches": "Set length, keyboard span, transpose, rate, launch timing, restart, velocity scaling and whether letting go stops the clip.",
+     "does": "synth",
+     "requires": [
+      "SERUM.14.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 233-234"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: make the clip follow the played key and stop on release; code checks played notes against the keys.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.08",
+     "title": "Clip play modes",
+     "teaches": "Make the playhead jump between slices at random, avoid repeats, end early, or stay still so a clip sends only its first events.",
+     "does": "synth",
+     "requires": [
+      "SERUM.14.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 234"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-QUIZ: set a random mode with quarter-note slices; code checks played slices differ from the written order.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.09",
+     "title": "Managing and triggering clips",
+     "teaches": "Rename, copy, paste and erase clips, choose a preview clip, and launch clips from the slots or the clip keyboard.",
+     "does": "synth",
+     "requires": [
+      "SERUM.14.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 235-236"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: copy clip 1 to clip 2, then trigger both from keys; code reads slots and played notes.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.10",
+     "title": "Recording a clip",
+     "teaches": "Record from a keyboard in overdub or extend mode with the metronome, then commit, undo or finish the take.",
+     "does": "synth",
+     "requires": [
+      "SERUM.14.03",
+      "PIANO.16.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 237-238"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO + C-ROLL: overdub a second part over a looping bar and commit; code checks both parts are in the clip.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.11",
+     "title": "MIDI out, lock and trigger octave",
+     "teaches": "Send clip notes out to another instrument, lock the clip module across presets, and choose which octave triggers clips.",
+     "does": "read",
+     "requires": [
+      "SERUM.14.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 239-241"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: choose MIDI OUT settings for three setups; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.14.12",
+     "title": "Macros in clips",
+     "teaches": "Put macros on clip settings such as rate, tweak the sound from the clip view, and record macro moves into a clip.",
+     "does": "synth",
+     "requires": [
+      "SERUM.14.09",
+      "SERUM.11.17"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 241-243"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ROLL: record a macro sweep into a clip and play it back; code compares the recorded curve with the replay.",
+     "app": "not built yet"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.15",
+   "title": "Arpeggiator",
+   "summary": "Serum's arpeggiator: banks of twelve arps, shapes and rate, a custom pattern editor, transposition shapes, playback, retrigger and velocity settings.",
+   "interactive": "The learner holds or latches a chord and changes arp settings while the notes it plays scroll in a small piano roll. Code compares the played note order, timing, length and velocity with a target pattern.",
+   "lessons": [
+    {
+     "id": "SERUM.15.01",
+     "title": "The arpeggiator page",
+     "teaches": "Open the arpeggiator and learn what each pane sets: global, pattern, transpose, playback, retrigger and velocity.",
+     "does": "read",
+     "requires": [
+      "SYNTH.7.27",
+      "THEORY.16.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 244-245"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match six panes to their jobs; code marks the answers.",
+     "app": "differs: a simple arpeggiator exists; not Serum's panes"
+    },
+    {
+     "id": "SERUM.15.02",
+     "title": "Arp banks and slots",
+     "teaches": "Load, start and save a bank of twelve arps, set launch timing, and make edits apply to all slots.",
+     "does": "synth",
+     "requires": [
+      "SERUM.15.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 245-248",
+      "Serum 2 User Guide, p. 263"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: start a new bank, edit all slots' chance at once, and save; code reads the bank.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.15.03",
+     "title": "Shape, rate, triplet and dotted",
+     "teaches": "Pick a shape (up/down, converge, diverge, random and more) and a rate in beats or Hz, with triplets or dotted notes.",
+     "does": "synth",
+     "requires": [
+      "SERUM.15.01",
+      "THEORY.5.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 248"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-ROLL: latch a chord and find the shape that plays a target order; code compares played notes.",
+     "app": "unknown"
+    },
+    {
+     "id": "SERUM.15.04",
+     "title": "Making your own pattern",
+     "teaches": "Choose Pattern, open the editor, and load, start, save and rename patterns.",
+     "does": "synth",
+     "requires": [
+      "SERUM.15.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 249-252"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ROLL: start a pattern and save it under a name; code reads the saved pattern.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.15.05",
+     "title": "Pattern settings",
+     "teaches": "Set pattern length, how the playhead moves, how often random modes jump, step mode (single notes or chords), and how steps beyond the held notes wrap and transpose.",
+     "does": "synth",
+     "requires": [
+      "SERUM.15.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 250-251"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: set a chord step mode and a pendulum mode; code checks the played steps.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.15.06",
+     "title": "The arp graph: steps, accents and strums",
+     "teaches": "Draw steps in the graph as in the clip piano roll, add accents and strums, and use automation lanes.",
+     "does": "synth",
+     "requires": [
+      "SERUM.15.04",
+      "SERUM.14.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 253"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-PIANO: draw an eight-step pattern with two accents; code compares steps and accent velocities.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.15.07",
+     "title": "Transpose: shift and range",
+     "teaches": "Repeat the pattern shifted by a set number of semitones, a set number of times.",
+     "does": "synth",
+     "requires": [
+      "SERUM.15.03",
+      "THEORY.4.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 254"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: set a +12 shift over two ranges; code checks the played octaves.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.15.08",
+     "title": "Range shapes",
+     "teaches": "Order the transposed repeats: up, down, both ways, thumb and pinky patterns, converge, diverge, chord and random kinds.",
+     "does": "synth",
+     "requires": [
+      "SERUM.15.07"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 254-261"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-QUIZ: hear four range shapes and name them; code scores, then checks one built by the learner.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.15.09",
+     "title": "Latch and thru",
+     "teaches": "Keep the arp running after letting go, let the held notes sound as well, and know the sustain pedal controls latch when the arp is on.",
+     "does": "synth",
+     "requires": [
+      "SERUM.15.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 261-262"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: latch a chord and turn thru on; code checks the chord sounds under the pattern after release.",
+     "app": "unknown"
+    },
+    {
+     "id": "SERUM.15.10",
+     "title": "Offset, repeats, gate and chance",
+     "teaches": "Rotate the note order, set how many times pattern and range repeat, set note length against the rate, and give notes a chance to play.",
+     "does": "synth",
+     "requires": [
+      "SERUM.15.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 262"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: set gate to half and chance to 75%; code measures note length and the share of steps played.",
+     "app": "differs: offset, repeats and chance not built; gate unknown"
+    },
+    {
+     "id": "SERUM.15.11",
+     "title": "Retrigger and velocity",
+     "teaches": "Choose when the pattern starts over (launch, a set rate, each note, first note) and let velocities drift towards a target.",
+     "does": "synth",
+     "requires": [
+      "SERUM.15.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 262"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: retrigger every bar and decay velocity to a target; code reads the played velocities.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.15.12",
+     "title": "Triggering arps and sending them out",
+     "teaches": "Launch arps from slots or the arp keyboard, choose the trigger octave, lock the module, and send arp notes out as MIDI.",
+     "does": "read",
+     "requires": [
+      "SERUM.15.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 263-266"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: pick the right setting for three live-play setups; code marks the answers.",
+     "app": "not built yet"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.16",
+   "title": "Keyboard and global settings",
+   "summary": "Settings that act on the whole instrument: keyboard transpose, key and scale, swing, key and velocity splits, preferences, voice control, quality and tuning.",
+   "interactive": "The on-screen keyboard and a settings panel sit together; the learner changes one setting and plays a test phrase. Code checks the notes, timing or pitch the synth actually plays against the expected result, or reads the setting for read-and-quiz lessons.",
+   "lessons": [
+    {
+     "id": "SERUM.16.01",
+     "title": "Keyboard transpose",
+     "teaches": "Shift everything you play by up to two octaves either way, in single semitones or octave steps.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 267"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: transpose by -5 and play a C; code checks the pitch heard is G.",
+     "app": "differs: octave keys only"
+    },
+    {
+     "id": "SERUM.16.02",
+     "title": "Key and scale",
+     "teaches": "Set a key and scale so played notes and clip and arp output land on the scale.",
+     "does": "synth",
+     "requires": [
+      "SERUM.16.01",
+      "THEORY.3.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 268"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: set D dorian and play every white key; code checks each sounding note is in the scale.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.16.03",
+     "title": "Swing",
+     "teaches": "Push off-beat notes late with SWING and a division, and know the number matches your DAW's way of showing swing.",
+     "does": "synth",
+     "requires": [
+      "SERUM.16.01",
+      "RHYTHM.5.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 269"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-TAP: swing an arp's sixteenths to a target ratio; code measures the off-beat delay.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.16.04",
+     "title": "Key ranges: splits and layers",
+     "teaches": "Give each oscillator and the arp its own key range, fold notes into a range, and keep an oscillator warping others outside its range.",
+     "does": "synth",
+     "requires": [
+      "SERUM.16.01",
+      "SYNTH.2.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 269-272"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: put a sine below C3 and a saw above; code checks which oscillator sounds for test notes.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.16.05",
+     "title": "Velocity ranges",
+     "teaches": "Let each oscillator answer only part of the velocity range, so harder playing brings in a different layer.",
+     "does": "synth",
+     "requires": [
+      "SERUM.16.04",
+      "SYNTH.6.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 272-273"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: add a bright layer above velocity 100; code checks the layer only at hard hits.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.16.06",
+     "title": "Preferences",
+     "teaches": "Set hover help, value pop-ups, what double-click does, mouse-wheel and computer-key control, the default wave view, limited depth on drop and silencing tails on stop.",
+     "does": "read",
+     "requires": [
+      "SERUM.16.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 312-315"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: choose preferences for three working situations; code marks the answers.",
+     "app": "differs: value readouts and double-click reset are built; the other preferences are not"
+    },
+    {
+     "id": "SERUM.16.07",
+     "title": "MPE preferences",
+     "teaches": "Choose whether MPE is on for new instances, whether pitch bend also counts as the sideways axis, and whether the vertical axis is one-way or both-ways.",
+     "does": "read",
+     "requires": [
+      "SERUM.16.01",
+      "SYNTH.7.30"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 314"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match each setting to a controller's behaviour; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.16.08",
+     "title": "Voice control: a sequence per note",
+     "teaches": "Pick oscillators, set a sequence of one to eight steps whose values each new note steps through, and save or load the setup.",
+     "does": "synth",
+     "requires": [
+      "SERUM.16.01",
+      "SERUM.12.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 316-317",
+      "Serum 2 User Guide, p. 319"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: set a four-step sequence on cutoff via Voice Mod 1; code checks four repeated notes differ in turn.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.16.09",
+     "title": "Random drift and global scaling",
+     "teaches": "Add a little random pan, detune, cutoff and envelope time per note, and stretch or shrink every envelope and LFO at once.",
+     "does": "synth",
+     "requires": [
+      "SERUM.16.08",
+      "SYNTH.9.13"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 318"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO + C-SPECTRUM: add cutoff randomness and measure ten notes; code checks the spread matches the setting.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.16.10",
+     "title": "Quality and oversampling",
+     "teaches": "Choose draft, high or ultra oversampling, lock it across presets, and know what the Serum 1 compatibility switch is for.",
+     "does": "lab",
+     "requires": [
+      "SERUM.16.01",
+      "SYNTH.11.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 319"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: compare a high note at two quality settings; code measures fold-back energy.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.16.11",
+     "title": "Turning smoothing off",
+     "teaches": "Know why knob changes are smoothed, and when turning smoothing off helps fast rhythmic automation.",
+     "does": "lab",
+     "requires": [
+      "SERUM.16.01",
+      "SYNTH.11.03",
+      "SYNTH.11.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 320"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: step a level fast with smoothing on and off; code measures the edge time.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.16.12",
+     "title": "Concert pitch and tuning files",
+     "teaches": "Change the pitch of A, load or clear a tuning file, follow a shared tuning source, and lock tuning across presets.",
+     "does": "synth",
+     "requires": [
+      "SERUM.16.01",
+      "THEORY.13.01",
+      "THEORY.13.11"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 320-321"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: set A to 432 Hz and play A4; code measures the pitch within 1 cent.",
+     "app": "differs: fixed at 440 Hz; no tuning files"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.17",
+   "title": "Wavetable editor and importing audio",
+   "summary": "Drawing and processing wavetables frame by frame and harmonic by harmonic, sorting and morphing frames, and turning recordings and images into tables.",
+   "interactive": "The editor shows the current frame, its harmonic bars and a strip of frames, with the oscillator playing the table. The learner draws or processes towards a target wave or spectrum, and code compares the frame's samples or harmonic levels with the target; sweeps are checked by measuring brightness across the position knob.",
+   "lessons": [
+    {
+     "id": "SERUM.17.01",
+     "title": "Opening the editor and its frames",
+     "teaches": "Open the editor from an oscillator, and click, drag and Shift-select frames in the thumbnail strip.",
+     "does": "synth",
+     "requires": [
+      "SERUM.2",
+      "METHODS.4.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 274-275"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: move frame 4 to the start and select frames 2-3; code reads the frame order.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.02",
+     "title": "Drawing tools and the grid",
+     "teaches": "Draw with the flat, sine, slope, curve, half-sine, interpolate, nudge, noise and mirror tools, each snapped to the grid size.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.01",
+      "METHODS.4.15"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 276-277"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: add a sine at grid 4 and see the two-octave harmonic appear; code checks harmonic 4.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.03",
+     "title": "Drawing harmonics",
+     "teaches": "Use the harmonic bars to set each harmonic's level and the lower row to set its phase.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.01",
+      "METHODS.3.03",
+      "METHODS.4.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 278"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: draw harmonics 1, 3 and 5 to target levels; code compares the bars within 2 dB.",
+     "app": "differs: tables are made by our code from harmonic recipes; no harmonic drawing for the learner"
+    },
+    {
+     "id": "SERUM.17.04",
+     "title": "Harmonic commands",
+     "teaches": "Clear highs or lows, make a saw, randomise, thin out, fade, shift an octave, repeat groups, and limit drawing to odd or even harmonics.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 279-280"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: turn a saw into odd harmonics only with one command; code checks the even harmonics are gone.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.05",
+     "title": "Copying, inserting and removing frames",
+     "teaches": "Copy and paste frames, insert or remove one, remove ranges, crop to the selection, and thin to every nth frame.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 281-283"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: crop a table to frames 5-8, then reduce by half; code reads the frame count.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.06",
+     "title": "Sorting frames",
+     "teaches": "Reorder frames by a spectral property, at random, or reversed, to change what a sweep sounds like.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 283"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: sort a shuffled table so brightness rises; code measures brightness across positions.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.07",
+     "title": "Saving and exporting tables",
+     "teaches": "Save a table so it shows in the menu, export it as 8-bit, 16-bit or 32-bit files or single cycles, and know edits are kept in the preset anyway.",
+     "does": "read",
+     "requires": [
+      "SERUM.17.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 284-285",
+      "Serum 2 User Guide, p. 290"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: choose save or export for three needs; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.08",
+     "title": "Processing one frame",
+     "teaches": "Normalise, remove offset, flip, shift to a zero crossing, silence, fade or cross-fade edges, filter, crush, or send the frame to the noise slot.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.02",
+      "SYNTH.11.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 286"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: remove a frame's DC offset and fade its edges; code checks the mean and the end values.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.09",
+     "title": "Processing every frame",
+     "teaches": "Normalise all frames, remove the fundamental or low harmonics, filter and crush every frame, and fade all edges.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.05",
+      "FX.1.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 287"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: remove the fundamental from every frame; code checks harmonic 1 is gone across positions.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.10",
+     "title": "Spectral tools across the table",
+     "teaches": "Halve or double frames, build a pulse-width sweep, copy or match phases and spectra, borrow from the other oscillator, and blur harmonics or frames.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.05",
+      "SERUM.17.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 288"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: build a PWM table from one square frame; code checks the pulse width changes across positions.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.11",
+     "title": "Morphing between frames",
+     "teaches": "Fill the gaps between frames by crossfading or by rebuilding from the spectrum, and know what the zero-phase options gain and lose.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.05",
+      "METHODS.4.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 289",
+      "Serum 2 User Guide, p. 347"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ABX: compare crossfade and spectral morphs on a two-frame table; code checks the learner's same/different answers.",
+     "app": "differs: our tables always blend neighbouring frames' harmonics; no choice of morph"
+    },
+    {
+     "id": "SERUM.17.12",
+     "title": "Recordings into wavetables",
+     "teaches": "Know a wavetable is not a sampler, why a single pitched note imports best, and how stereo files fill the oscillators.",
+     "does": "read",
+     "requires": [
+      "SERUM.17.01",
+      "SAMPLE.5.09",
+      "METHODS.4.16"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 291"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: pick which of five recordings will import best; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.13",
+     "title": "Choosing an import method",
+     "teaches": "Pick zero-snap or follow for a moving pitch, frequency estimation for clear tones, pitch average for steady notes, an FFT size for loops and speech, or another oscillator type.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.12",
+      "ACOU.11.11"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 292-294"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: choose the import method for four sounds, then import one; code marks choices and checks the frame count.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.14",
+     "title": "Exact cycle lengths and side files",
+     "teaches": "Type a cycle length or note name before importing, use a side text file to set it per file or folder, and fix buzzing edges with cross-fades.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.13"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 294-295"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: import with a typed 2048 cycle, then cross-fade edges; code checks the frame starts and ends meet.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.15",
+     "title": "Making a sound for import",
+     "teaches": "Render a low note from another synth at exactly 2048 samples per cycle, import it, trim spare frames and fade edges.",
+     "does": "project",
+     "requires": [
+      "SAMPLE.5.02",
+      "SERUM.17.13"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 298-300"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-STUDIO: render the note in the Studio, import it and trim it; code checks cycle length and frame count.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.16",
+     "title": "Single-cycle imports",
+     "teaches": "Drop one short wave onto a frame to replace it, or drop several at once to build a new table.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 296-297"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: replace frame 3 with a dropped wave; code compares frame 3 with the file.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.17",
+     "title": "Images as wavetables",
+     "teaches": "Drop a PNG so pixel brightness becomes wave height and image width becomes the number of frames, then tidy and sweep it.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 300-301"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: import a simple gradient image and sweep it with an LFO ramp; code checks frame count equals image width.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.18",
+     "title": "Missing files and embedding",
+     "teaches": "Fix a preset whose source audio moved, and embed the imported table in the preset so it travels with it.",
+     "does": "read",
+     "requires": [
+      "SERUM.17.12"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 302-303"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: choose the fix for two missing-file cases; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.19",
+     "title": "What makes a good wavetable",
+     "teaches": "Plan a table with related frames, or a few clear ones, ordered dull to bright, and decide whether to smooth between them.",
+     "does": "read",
+     "requires": [
+      "SERUM.17.06",
+      "METHODS.4.17"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 346-347"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: rank three tables by how smoothly they sweep; code compares with the measured brightness steps.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.17.20",
+     "title": "Project: draw a table and sweep it",
+     "teaches": "Draw and process four frames, order them, morph them, and sweep them with an envelope into a sound you can play.",
+     "does": "project",
+     "requires": [
+      "SERUM.17.19",
+      "SERUM.17.02",
+      "SERUM.17.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 274-290",
+      "Serum 2 User Guide, pp. 346-347"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-RACK + C-SPECTRUM: code checks frame count, rising brightness across the sweep and no clicks at frame edges.",
+     "app": "not built yet"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.18",
+   "title": "Formula parser",
+   "summary": "Typing maths to draw a wave, a whole table, or a set of harmonics, and keeping your own formulas.",
+   "interactive": "A formula box sits under the wave picture; each formula redraws the frame or table at once and plays it. Code compares the result with a target wave or harmonic list, so the learner can try, hear and fix in short loops.",
+   "lessons": [
+    {
+     "id": "SERUM.18.01",
+     "title": "Writing a formula",
+     "teaches": "Type a formula into the editor's formula box using the maths functions and operators it understands.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17.02",
+      "SYNTH.2.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 304-305"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: type a formula for a sine, then a clipped sine; code compares the frames with targets.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.18.02",
+     "title": "Position, table and the old wave",
+     "teaches": "Use x and w for position in the wave, y and z for the frame number, in and sel for the existing wave, and rand.",
+     "does": "synth",
+     "requires": [
+      "SERUM.18.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 306"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: halve the existing wave with in*0.5; code checks the new frame is half the old one.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.18.03",
+     "title": "Whole tables and formula presets",
+     "teaches": "Make a formula fill every frame by using y or z, and start from the single and multi formula presets.",
+     "does": "synth",
+     "requires": [
+      "SERUM.18.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 306-307"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: write a z formula whose brightness rises over the table; code measures brightness across positions.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.18.04",
+     "title": "Writing to harmonics with q",
+     "teaches": "Use q to write harmonic levels instead of wave height: keep only low harmonics, slope a saw, or keep odd harmonics for a hollow sound.",
+     "does": "synth",
+     "requires": [
+      "SERUM.18.03",
+      "SYNTH.2.14",
+      "METHODS.3.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 309-311"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: write a q formula that keeps the first eight harmonics; code checks the bars.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.18.05",
+     "title": "Saving your formulas",
+     "teaches": "Save a formula as a user preset and know where the user formula files live and how to remove one.",
+     "does": "read",
+     "requires": [
+      "SERUM.18.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 308-309"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: put the save steps in order; code marks the order.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.18.06",
+     "title": "Checkpoint: three formulas",
+     "teaches": "Write a single-frame wave, a whole-table sweep and a harmonic formula from three written targets.",
+     "does": "quiz",
+     "requires": [
+      "SERUM.18.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 304-311"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-RACK: type three formulas; code compares each result with its target wave or spectrum.",
+     "app": "not built yet"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.19",
+   "title": "Presets, files and shortcuts",
+   "summary": "Starting, saving and finding sounds: the main menu, rendering to wavetables, the presets browser and its metadata, packs, files on disk, keeping patches light, and shortcuts.",
+   "interactive": "Browser lessons use a practice browser filled with the learner's own patches, so searching, tagging and rating are real tasks that code can check. Menu, file and shortcut lessons are reading cards with quick checks, and the render lessons check the new table the synth makes.",
+   "lessons": [
+    {
+     "id": "SERUM.19.01",
+     "title": "Starting over: init options",
+     "teaches": "Use Init Preset, reset only the LFOs and their connections, or reset only the connections.",
+     "does": "synth",
+     "requires": [
+      "SERUM.1",
+      "SERUM.12.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 323-324"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: clear all connections but keep the LFO shapes; code checks the matrix is empty and shapes remain.",
+     "app": "differs: each lesson has a start state; there is no init button or partial reset"
+    },
+    {
+     "id": "SERUM.19.02",
+     "title": "Loading, reverting and a default sound",
+     "teaches": "Load a preset from disk, go back to the saved version, save your own default starting sound, and import a preset pack.",
+     "does": "read",
+     "requires": [
+      "SERUM.19.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 324"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: pick the menu item for four needs; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.19.03",
+     "title": "Render warp and resample to a table",
+     "teaches": "Turn the whole warp knob's range into a 256-frame table, or play one bar of the patch and capture it as a new wavetable.",
+     "does": "synth",
+     "requires": [
+      "SERUM.19.01",
+      "DESIGN.12.06",
+      "SERUM.17.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 324"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: resample a filtered patch into Osc A; code checks a new table exists and matches the bar's spectrum.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.19.04",
+     "title": "MIDI maps and MPE options",
+     "teaches": "Save and load hardware knob maps, load a tuning file, and use the MPE options: axes to macros, Y to the mod wheel, and the bend range.",
+     "does": "read",
+     "requires": [
+      "SERUM.11.15",
+      "SYNTH.7.30"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 325-326"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: choose the MPE option for three playing styles; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.19.05",
+     "title": "Browsing and previewing presets",
+     "teaches": "Open the browser, move through folders, load presets, preview them with their clip or a fallback clip, and turn macros while previewing.",
+     "does": "synth",
+     "requires": [
+      "SERUM.19.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 327-329"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: preview three presets with the arrow keys and load one; code reads the loaded preset.",
+     "app": "differs: lessons have hear-it-first demos; no presets browser"
+    },
+    {
+     "id": "SERUM.19.06",
+     "title": "Searching for presets",
+     "teaches": "Search inside a folder by name, categories, tags and an exact star rating.",
+     "does": "synth",
+     "requires": [
+      "SERUM.19.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 329-330"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: find all four-star bass presets in a practice folder; code checks the result list.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.19.07",
+     "title": "Describing your presets",
+     "teaches": "Edit a preset's artist, description and comments, set its category, add or make tags, and give it a star rating.",
+     "does": "synth",
+     "requires": [
+      "SERUM.19.05",
+      "DESIGN.12.15"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 331-333"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK: tag and rate three of your patches; code reads the stored category, tags and rating.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.19.08",
+     "title": "Preset housekeeping",
+     "teaches": "Load random or hybrid presets, rename, move and delete presets (deleting has no undo inside Serum but goes to the bin), rescan, and choose preview behaviour.",
+     "does": "read",
+     "requires": [
+      "SERUM.19.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 334-336"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: put the steps to recover a deleted preset in order; code marks the order.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.19.09",
+     "title": "Making a preset pack",
+     "teaches": "Bundle a folder of presets as a pack with name, author, link, description and artwork.",
+     "does": "read",
+     "requires": [
+      "SERUM.19.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 337-339"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: fill a practice pack form and spot the missing field; code checks the form.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.19.10",
+     "title": "The preferences file",
+     "teaches": "Set a default author name and step presets or oscillator tables from controller buttons or notes by editing the preferences file.",
+     "does": "read",
+     "requires": [
+      "SERUM.19.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 340-343"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: pick the right line and value for three edits; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.19.11",
+     "title": "Where Serum keeps its files",
+     "teaches": "Know which folders hold arp and clip banks, LFO shapes, presets, samples, formula files and tables.",
+     "does": "read",
+     "requires": [
+      "SERUM.19.01"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 344-345"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match six file types to their folders; code marks the answers.",
+     "app": "not built yet"
+    },
+    {
+     "id": "SERUM.19.12",
+     "title": "Keeping a patch light",
+     "teaches": "Keep unison counts modest and use a chorus on a shared bus instead of stacking voices, to save processing and avoid phasing.",
+     "does": "lab",
+     "requires": [
+      "SYNTH.9.12",
+      "FX.6.02",
+      "SERUM.9.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 348"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ABX + C-METER: replace 16 unison voices with 5 plus chorus; code checks width stays near target and voices drop.",
+     "app": "differs: unison up to 7 voices; chorus exists, but there are no shared busses"
+    },
+    {
+     "id": "SERUM.19.13",
+     "title": "Shortcuts worth learning",
+     "teaches": "Learn the shortcuts for fine moves, resetting, copying modules, LFO drawing, modulation type, clips and the wavetable editor.",
+     "does": "quiz",
+     "requires": [
+      "SERUM.19.01",
+      "SERUM.11.06",
+      "SERUM.14.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 349-353"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match twelve tasks to their shortcuts; code scores and queues misses for review.",
+     "app": "differs: Shift for fine moves and double-click reset are built; most other shortcuts are not"
+    }
+   ]
+  },
+  {
+   "id": "SERUM.20",
+   "title": "Full patches",
+   "summary": "Capstones that build complete, playable patches using many modules together, each from a sound recipe, with routing, modulation, effects and a saved preset.",
+   "interactive": "Each capstone opens a project brief with a checklist beside the synth, and a recipe stepper that starts from a plain oscillator. Code checks what it can measure (routing, low-end mono, levels, pitch, timing, match score against a reference) and says plainly what only the learner can judge.",
+   "lessons": [
+    {
+     "id": "SERUM.20.01",
+     "title": "A reese with a clean sub",
+     "teaches": "Build a detuned two-oscillator reese through a ladder filter with drive, route the sub straight out, and make the lows mono.",
+     "does": "project",
+     "requires": [
+      "SERUM.8",
+      "SERUM.9",
+      "SERUM.10",
+      "DECON.2.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 133-143",
+      "Serum 2 User Guide, pp. 144-151",
+      "Serum 2 User Guide, p. 182"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RECIPE + C-METER: code checks the sub route, low-band mono, sub level steadiness and the match score.",
+     "app": "differs: sub routing, ladder types and Utility are not built yet"
+    },
+    {
+     "id": "SERUM.20.02",
+     "title": "A wobble bass you can ride",
+     "teaches": "Draw a synced LFO shape onto the filter, put its rate and depth on macros, and add distortion with a filter after it.",
+     "does": "project",
+     "requires": [
+      "SERUM.8",
+      "SERUM.10",
+      "SERUM.11",
+      "DECON.2.06"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 152-170",
+      "Serum 2 User Guide, pp. 188-208"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RECIPE + C-SPECTRO: code checks the wobble rate against the tempo and the macro ranges.",
+     "app": "differs: drawn LFO points, the distortion filter and eight macros are not built yet"
+    },
+    {
+     "id": "SERUM.20.03",
+     "title": "A talking growl",
+     "teaches": "Move a formant filter with an LFO whose points are modulated, distort it, then resample the result into a new wavetable and play that.",
+     "does": "project",
+     "requires": [
+      "SERUM.8",
+      "SERUM.11",
+      "SERUM.19",
+      "DECON.2.07",
+      "DECON.9.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 138",
+      "Serum 2 User Guide, pp. 198-200",
+      "Serum 2 User Guide, p. 324"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RECIPE + C-SPECTRO: code checks formant movement over time and that the resampled table exists.",
+     "app": "differs: Formant-I/II/III, LFO point modulation and Resample to are not built yet"
+    },
+    {
+     "id": "SERUM.20.04",
+     "title": "A gliding acid line",
+     "teaches": "Make a mono acid bass with a resonant ladder, legato, curved and scaled glide, accents from velocity, and a pattern from the clip player.",
+     "does": "project",
+     "requires": [
+      "SERUM.8",
+      "SERUM.11",
+      "SERUM.13",
+      "SERUM.14",
+      "DECON.2.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 139",
+      "Serum 2 User Guide, pp. 201-205",
+      "Serum 2 User Guide, pp. 216-218",
+      "Serum 2 User Guide, pp. 224-234"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RECIPE + C-ROLL: code checks glide times, legato restarts and accent brightness.",
+     "app": "differs: mono, legato and glide are built; Acid Ladder, glide CURVE and SCALED, the velocity graph and clips are not"
+    },
+    {
+     "id": "SERUM.20.05",
+     "title": "An evolving pad from your own table",
+     "teaches": "Draw and morph your own wavetable, sweep it with an LFO in envelope mode with a loop point, add per-note drift, and place it in a hall reverb.",
+     "does": "project",
+     "requires": [
+      "SERUM.17",
+      "SERUM.11",
+      "SERUM.10",
+      "SERUM.16",
+      "DECON.5.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 175-176",
+      "Serum 2 User Guide, pp. 190-191",
+      "Serum 2 User Guide, pp. 274-290",
+      "Serum 2 User Guide, p. 318"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RECIPE + C-SPECTRO: code checks the sweep never repeats within a bar and the reverb tail length.",
+     "app": "differs: the wavetable editor, LFO envelope mode, voice drift and the hall reverb are not built yet"
+    },
+    {
+     "id": "SERUM.20.06",
+     "title": "An arpeggiated pluck in key",
+     "teaches": "Build a pluck, play it from an arp with chance and a transpose range, keep it in a set key, and send it to a ping-pong delay on a bus.",
+     "does": "project",
+     "requires": [
+      "SERUM.15",
+      "SERUM.16",
+      "SERUM.10",
+      "SERUM.9",
+      "DECON.4.09"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 146-151",
+      "Serum 2 User Guide, pp. 165-167",
+      "Serum 2 User Guide, pp. 248-262",
+      "Serum 2 User Guide, p. 268"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RECIPE + C-PIANO: code checks every played note is in key and echo times match the tempo.",
+     "app": "differs: a simple arp exists; key/scale, chance, range shapes, ping-pong and busses are not built yet"
+    },
+    {
+     "id": "SERUM.20.07",
+     "title": "A performance lead",
+     "teaches": "Build a lead with wheel-controlled vibrato, aftertouch or MPE brightness, eight named macros and a glide, ready to play live.",
+     "does": "project",
+     "requires": [
+      "SERUM.11",
+      "SERUM.12",
+      "SERUM.13",
+      "DECON.3.02",
+      "SYNTH.7.46"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 206-214",
+      "Serum 2 User Guide, pp. 216-218",
+      "Serum 2 User Guide, pp. 325-326"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-PIANO + C-SCOPE: code checks vibrato depth follows the wheel and each macro moves its targets.",
+     "app": "differs: the wheel, aux source, glide and four macros are built; aftertouch, MPE and macros 5-8 are not"
+    },
+    {
+     "id": "SERUM.20.08",
+     "title": "A split keyboard patch",
+     "teaches": "Put a folded sub bass on the bottom octave, a pad on the rest, and a bright layer only for hard notes.",
+     "does": "project",
+     "requires": [
+      "SERUM.16",
+      "SERUM.9",
+      "SERUM.13",
+      "DECON.5.02"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 146-148",
+      "Serum 2 User Guide, pp. 216-217",
+      "Serum 2 User Guide, pp. 269-273"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-PIANO + C-SPECTRUM: code checks which layers sound for test notes and velocities.",
+     "app": "differs: key and velocity ranges and a mixer page are not built yet"
+    },
+    {
+     "id": "SERUM.20.09",
+     "title": "A riser and impact pair",
+     "teaches": "Make a noise riser and an impact that belong together, with the build recorded as a macro move in a clip and a frequency shifter on the rise.",
+     "does": "project",
+     "requires": [
+      "SERUM.10",
+      "SERUM.11",
+      "SERUM.14",
+      "DECON.7.02",
+      "DECON.7.05"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 161",
+      "Serum 2 User Guide, p. 191",
+      "Serum 2 User Guide, pp. 241-243"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RECIPE + C-SPECTRO: code checks the riser's rising brightness and that the impact lands on the bar.",
+     "app": "differs: Bode, LFO envelope mode and clips are not built yet"
+    },
+    {
+     "id": "SERUM.20.10",
+     "title": "A wide stab with split effects",
+     "teaches": "Build a chord stab, drive only its highs with a splitter, add reverb only at the sides, and keep the lows mono.",
+     "does": "project",
+     "requires": [
+      "SERUM.10",
+      "DECON.6.02",
+      "MIX.9.04"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 177-182"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RECIPE + C-METER: code checks low-band mono, side-only reverb and the match score.",
+     "app": "differs: the splitters and Utility are not built yet"
+    },
+    {
+     "id": "SERUM.20.11",
+     "title": "A sound from a formula",
+     "teaches": "Write a harmonic formula table, sweep it with an envelope, give it a preview clip, tags and a rating, and save it.",
+     "does": "project",
+     "requires": [
+      "SERUM.18",
+      "SERUM.14",
+      "SERUM.19",
+      "DECON.1.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, p. 235",
+      "Serum 2 User Guide, pp. 304-311",
+      "Serum 2 User Guide, pp. 331-333"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RACK + C-SPECTRUM: code checks the table's harmonics, the preview clip and the stored tags.",
+     "app": "differs: the formula box, clips and preset saving are not built yet"
+    },
+    {
+     "id": "SERUM.20.12",
+     "title": "Final project: a patch for a brief",
+     "teaches": "From a written brief, plan, build, name and save one finished patch with macros, a preview clip and a recipe card, and explain each choice.",
+     "does": "project",
+     "requires": [
+      "SERUM.20.01",
+      "SERUM.20.02",
+      "SERUM.20.03",
+      "SERUM.20.04",
+      "SERUM.20.05",
+      "SERUM.20.06",
+      "SERUM.20.07",
+      "SERUM.20.08",
+      "SERUM.20.09",
+      "SERUM.20.10",
+      "SERUM.20.11",
+      "DESIGN.1.20",
+      "DECON.1.10"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 133-353"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RECIPE: code checks the checklist (routing, levels, mono lows, macros, saved clip); the learner judges fit to the brief.",
+     "app": "differs: can be done now only with the modules already built"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Skipped as not a producer skill: front matter and contents (pp. 1-12), registering, contacting support, downloading, installing and uninstalling (pp. 13-15), and resizing the window (p. 36).",
+  "Multisample STACK options are not listed on p. 64 (only \"set the unison stacking\"); the lesson assumes the wavetable list on p. 47 applies.",
+  "Pulse sub shape (p. 126): the description stops after one sentence, so the lesson only says it is an uneven square.",
+  "X|Y Y-axis modulation menu (pp. 98, 115) is shown only in a picture; the text does not say what its options do.",
+  "Granular Y-axis list calls the warps \"WARP 1\", \"WARP B\" and \"WARP A\" in different rows (p. 97); lessons use WARP 1 and WARP 2.",
+  "The Remap graph (p. 51) and the spectral filter presets (p. 120) are described without their editing tools or the preset list; lessons teach only what the text gives.",
+  "Phase Legato (pp. 43-44): the text describes defaults that sound reversed against the option name; the lesson asks the learner to hear both settings rather than state the rule.",
+  "Ratio tuning (p. 30) names a SRC choice but not its options; Step mode needs an outside MTS-ESP tuning source and is only mentioned.",
+  "The guide gives no numbers for the CPU cost of unison, granular or spectral modes, and no list of factory noises, tables or samples (which the app may not ship in any case).",
+  "Whole units SERUM.3 to SERUM.6 depend on sample playback, which the practice synth does not have yet; their interactions assume a lesson player until the oscillators are built.",
+  "Skipped as housekeeping, not producer skills: the Xfer build version pane (p. 322), About / Read the manual / Check for updates (p. 324), the Serum FX default file (p. 324), registration data in User.dat (p. 345) and the credits page (p. 354).",
+  "Host-specific setup is taught only as a concept: the Logic Pro steps for routing MIDI out (pp. 239-240) and the list of third-party MTS-ESP plug-ins (p. 321).",
+  "The manual lists LFO TYPE 'Path' and the Chaos and S&H types (p. 191) without describing their controls; lesson SERUM.11.07 can only name them.",
+  "The distortion chapter says there are 13 types (p. 167) but names only Tube, Downsample, X-Shaper and X-Shaper (Asym) in the text; the full list is in a picture.",
+  "The scale list (p. 268) and the arpeggiator SHAPE list (p. 248) are only shown as menu pictures; lessons use the shapes the text names.",
+  "Voice Control (pp. 316-317) does not name which per-voice settings the SEQ lanes hold; SERUM.16.08 links it to Voice Mod 1/2 and Voice Index from the matrix (p. 210).",
+  "Clip MODE descriptions (p. 234) read as shifted against their names in the text; SERUM.14.08 teaches the modes in general terms.",
+  "Appendix E 'Creating Wavetables' (pp. 346-347) sits in the SERUM.19 page range but is taught in SERUM.17 (lesson SERUM.17.18), where it belongs; Appendix 'Optimizing Serum' (p. 348) stays in SERUM.19.",
+  "The 'app' field for arpeggiator SHAPE, RATE, GATE and LATCH is 'unknown': docs/SERUM_GAPS.md says a simple arpeggiator was built on 15 Nov 2026 but its table still lists those controls as Missing.",
+  "SERUM.20 capstones are 'partly' sourced: the manual covers every module they use, but the sound recipes come from the DECON track, which itself still needs owner presets and sources."
+ ]
+}

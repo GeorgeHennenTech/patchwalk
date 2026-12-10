@@ -1,0 +1,3396 @@
+{
+ "track": "GENRE",
+ "title": "Genres and their history",
+ "summary": "Where the learner's styles came from, who did what and when, how genre names get made and argued over, and how to write in a style without copying a record. Every fact carries its source and how sure it is.",
+ "units": [
+  {
+   "id": "GENRE.1",
+   "title": "How genres form and get named",
+   "summary": "Genre names, who makes them, and how to weigh what the sources say.",
+   "interactive": "A genre-name board: each card holds a genre name, and the learner drags it to where the name came from (scene, mailing list, magazine, shop, platform tag). Code checks each placement against the cited source and shows the quote's page and how sure the source is. Where sources disagree, both answers are shown side by side and both count as right.",
+   "lessons": [
+    {
+     "id": "GENRE.1.01",
+     "title": "What a genre label is for",
+     "teaches": "Genre names sort music for sellers, DJs and listeners; one scholar traces how psytrance musicians use them.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 22-25"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read how psytrance musicians use genre names, then sort six uses into seller, DJ or listener; code checks each choice and shows the source line."
+    },
+    {
+     "id": "GENRE.1.02",
+     "title": "Tags instead of a family tree",
+     "teaches": "On streaming and download sites, artists attach many tags with no hierarchy, mixing genres with places and moods.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 26-28, 39-41"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: tag a sample release from a list mixing genres, places and moods; code sorts the tags by kind and shows there is no hierarchy between them."
+    },
+    {
+     "id": "GENRE.1.03",
+     "title": "A tempo spectrum as a map",
+     "teaches": "Psytrance culture arranges its genres along tempo, from slow psydub and psybient to dark psytrance near 200 BPM.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 29-30"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: drag psydub, psybient and dark psytrance onto a tempo ruler; code checks each against the source's range and plays a short example at that tempo."
+    },
+    {
+     "id": "GENRE.1.04",
+     "title": "A disputed label: 'intelligent'",
+     "teaches": "In mid-1990s drum and bass, calling one strand 'intelligent' was argued over by the people it named.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.4.1 Atmospheric', pp. 66-67"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read who argued over 'intelligent' drum and bass, then match each quoted view to its speaker; code checks the matches and shows the source page."
+    },
+    {
+     "id": "GENRE.1.05",
+     "title": "A name from a mailing list",
+     "teaches": "The term IDM was proposed for an online discussion group in August 1993.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 2"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the August 1993 IDM proposal on a timeline among other naming events; code checks the date and shows the source."
+    },
+    {
+     "id": "GENRE.1.06",
+     "title": "Names from the press",
+     "teaches": "Some names come from magazines: one manual dates 'trip-hop' to Mixmag in 1994.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16, pp. 313",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: match 'trip-hop' and other press-born names to the magazine and year; code checks each against the manual and flags single-source claims."
+    },
+    {
+     "id": "GENRE.1.07",
+     "title": "Three stories for one name",
+     "teaches": "Three accounts of where 'big beat' came from show how genre names are disputed.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.1.06"
+     ],
+     "sources": [
+      "Wikipedia, 'Big beat' (read for CURRICULUM.md plan as S3; not in the folder)",
+      "Wikipedia, 'Breakbeat' (read for CURRICULUM.md plan as S2; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: read three origin stories for 'big beat' and mark what each claims and who says it; code checks marks against the texts, not which story is true."
+    },
+    {
+     "id": "GENRE.1.08",
+     "title": "Subgenres split fast",
+     "teaches": "Drum and bass split into ever narrower subgenres, which one writer ties to wider market niches.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 13-15",
+      "Hockman 2013, '2.4.4 Summary', p. 75"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: build the drum and bass subgenre tree by dragging names onto branches; code checks each branch against the source and plays a short example per subgenre."
+    },
+    {
+     "id": "GENRE.1.09",
+     "title": "The hardcore continuum debate",
+     "teaches": "A critic's idea of one line from hardcore through jungle, garage, grime and dubstep was argued over in 2009.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Gilbert 2009, Dancecult 1(1), pp. 118-121"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: drag hardcore, jungle, garage, grime and dubstep into the critic's line, then match debate points to speakers; code checks both against the sources."
+    },
+    {
+     "id": "GENRE.1.10",
+     "title": "Scenes need places",
+     "teaches": "Clubs, record shops, pirate and internet radio and online forums hold a scene together.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 54, 60-61",
+      "Hockman 2013, '2.3 UK dance origins', pp. 28-29"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: pin a club, a record shop, a pirate station and a forum onto a scene map; code checks each pin's role against the source text."
+    },
+    {
+     "id": "GENRE.1.11",
+     "title": "'Real' and 'authentic'",
+     "teaches": "Fans and makers argue over what counts as the real thing, from live breaks in drum and bass to 'real' dubstep.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 2-5, 13-15",
+      "Mouraviev 2024, Dancecult 16(1), pp. 55-56"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort quoted arguments about 'real' drum and bass and 'real' dubstep by scene and position; code checks each against the source."
+    },
+    {
+     "id": "GENRE.1.12",
+     "title": "When sources disagree, show both",
+     "teaches": "A manual and a thesis give different tempos and dates for 1992; set both side by side and do not pick.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 271-272",
+      "Hockman 2013, '2.4.2 Hardcore', pp. 45-46"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the manual's and the thesis's 1992 dates and tempos on two parallel lines; code accepts only answers that keep both and name each source."
+    },
+    {
+     "id": "GENRE.1.13",
+     "title": "Checking an AI-written report",
+     "teaches": "Two of the folder's genre documents were written by an AI; learn to trace a claim to a primary source before believing it.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-11",
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-11"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: trace three claims from an AI-written report back to a primary source or mark them unconfirmed; code checks the mark against the source list."
+    },
+    {
+     "id": "GENRE.1.14",
+     "title": "Four kinds of sample",
+     "teaches": "One typology sorts samples into short fragments, loops and phrases, larger elements, and transformed material.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.01"
+     ],
+     "sources": [
+      "Ratcliffe 2014, Dancecult 6(1), pp. 98-104"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: hear four short sample examples and sort each into the typology's four kinds; code checks the choice and shows the typology's wording."
+    },
+    {
+     "id": "GENRE.1.15",
+     "title": "Checkpoint: who named it?",
+     "teaches": "Match genre names to where each name came from and how sure the source is.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.1.05",
+      "GENRE.1.06",
+      "GENRE.1.04",
+      "GENRE.1.12"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 2",
+      "Snoman 2009, ch. 16, pp. 313",
+      "Hockman 2013, '2.4.4.1', pp. 66-67"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match ten genre names to where each name came from and how sure the source is; code scores both parts and links back to the lesson for each miss."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.2",
+   "title": "A short history of electronic music",
+   "summary": "The machines and places that led to the learner's styles.",
+   "interactive": "A drag-and-drop timeline of electronic music from the 1940s to 2000, with a small map of UK clubs and Ibiza beside it. The learner places machines and events on the line and pins places on the map; code checks each against the source's date and shows the source at once. Clicking a machine plays a short example of the sound it made possible.",
+   "lessons": [
+    {
+     "id": "GENRE.2.01",
+     "title": "Before samplers: tape",
+     "teaches": "Tape-replay keyboards played recorded sounds from keys long before digital samplers.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Hockman 2013, '3.1 Samplers', p. 82"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-TIMELINE: place tape-replay keyboards on the timeline, then play a key to hear a short tape-replay style example; code checks the date against the source."
+    },
+    {
+     "id": "GENRE.2.02",
+     "title": "Samplers, 1979 to the late 1990s",
+     "teaches": "From the first expensive digital samplers in 1979 to cheap 16-bit ones, sample time and price shaped what producers could do.",
+     "does": "read",
+     "requires": [
+      "GENRE.2.01"
+     ],
+     "sources": [
+      "Hockman 2013, '3.1 Samplers', pp. 82-97"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: drag samplers from 1979 to the late 1990s into order with their sample time and price; code checks order and shows each source."
+    },
+    {
+     "id": "GENRE.2.03",
+     "title": "Drum samplers with pads",
+     "teaches": "Drum samplers with pads from 1985 on became central to hip-hop beat making.",
+     "does": "read",
+     "requires": [
+      "GENRE.2.02"
+     ],
+     "sources": [
+      "Hockman 2013, '3.1 SP-12, SP-1200 and MPC', pp. 97-99"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-GRID: place 1985-on pad samplers on the timeline, then tap a short beat on pads; code checks the dates and shows your timing per hit."
+    },
+    {
+     "id": "GENRE.2.04",
+     "title": "Home computers and trackers",
+     "teaches": "Cheap home computers and tracker software let people make dance music at home from the late 1980s.",
+     "does": "read",
+     "requires": [
+      "GENRE.2.02"
+     ],
+     "sources": [
+      "Hockman 2013, '3.1.2-3.1.3 Computers and trackers', pp. 102-108"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-GRID: place home computers and trackers on the timeline, then fill a tracker-style step grid; code checks the dates and plays back the pattern."
+    },
+    {
+     "id": "GENRE.2.05",
+     "title": "Software samplers and the DAW",
+     "teaches": "Software samplers and DAWs replaced most hardware by the 2000s.",
+     "does": "read",
+     "requires": [
+      "GENRE.2.04"
+     ],
+     "sources": [
+      "Hockman 2013, '3.1 Software samplers', pp. 99-102"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: drag hardware and software tools into a 'before and after the 2000s' line; code checks each date against the source."
+    },
+    {
+     "id": "GENRE.2.06",
+     "title": "Imports and synth pop in UK clubs",
+     "teaches": "US imports and British synth pop were played in UK clubs in the early 1980s.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Hockman 2013, '2.3 UK dance origins', pp. 27-29"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: pin early-1980s UK clubs on the map and sort records into US import or British synth pop; code checks each against the source."
+    },
+    {
+     "id": "GENRE.2.07",
+     "title": "Ibiza and acid house",
+     "teaches": "British DJs brought Balearic and acid house back from Ibiza in the late 1980s.",
+     "does": "read",
+     "requires": [
+      "GENRE.2.06"
+     ],
+     "sources": [
+      "Hockman 2013, '2.3 UK dance origins', pp. 29-31"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: draw the route from Ibiza to UK clubs on the map and order the late-1980s events; code checks the order and shows the source."
+    },
+    {
+     "id": "GENRE.2.08",
+     "title": "Raves and the law",
+     "teaches": "Large raves from 1989 led to a 1990 law with fines of up to £20,000 for unlicensed parties.",
+     "does": "read",
+     "requires": [
+      "GENRE.2.07"
+     ],
+     "sources": [
+      "Hockman 2013, '2.3 UK dance origins', pp. 31-32"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: order the 1989 raves and the 1990 law on the timeline and answer what the fines were; code checks the date and figure against the source."
+    },
+    {
+     "id": "GENRE.2.09",
+     "title": "Older records the early 1990s looked back to",
+     "teaches": "A 1992 album sleeve showed older records, including a Kraftwerk album, as a lineage.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 3-4"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-TIMELINE: place the records shown on a 1992 sleeve on a timeline to see the lineage it drew; code checks each record's year against the source."
+    },
+    {
+     "id": "GENRE.2.10",
+     "title": "Electronic music before dance music",
+     "teaches": "Tape music, early synthesizers and studio electronics from the 1940s to the 1970s.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-QUIZ: order tape music, early synthesizers and studio electronics from the 1940s to the 1970s; code checks the order and plays a short example of each."
+    },
+    {
+     "id": "GENRE.2.11",
+     "title": "Checkpoint: a timeline",
+     "teaches": "Put twelve events from 1979 to 2000 in order and name each event's source.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.2.02",
+      "GENRE.2.08",
+      "GENRE.2.04"
+     ],
+     "sources": [
+      "Hockman 2013, '2.3; 3.1', pp. 27-108"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: put twelve events from 1979 to 2000 in order and pick each one's source; code scores order and source separately."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.3",
+   "title": "Funk and breaks at the root",
+   "summary": "Funk, soul-jazz and the records whose drum breaks became the raw material of breakbeat music.",
+   "interactive": "A family tree that runs from soul-jazz and funk to breaks, dub and electro. The learner drags records and events onto the tree and the timeline, and code checks the order against the thesis and other cited sources. A drum grid beside the tree plays a short funk pattern so each trait (sixteenths, syncopation, swing) can be heard on its own.",
+   "lessons": [
+    {
+     "id": "GENRE.3.01",
+     "title": "From soul-jazz to funk",
+     "teaches": "Funk grew out of 1960s soul-jazz and hard bop; one study dates the first full funk record to 1967.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Câmara 2016, '1.4 History', pp. 3-9"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: drag soul-jazz, hard bop and funk onto a family tree and place the 1967 record; code checks the links and date against the study."
+    },
+    {
+     "id": "GENRE.3.02",
+     "title": "Two James Brown records",
+     "teaches": "'Cold Sweat' (1967) and 'Funky Drummer' (1970) are named as the start of funk drumming and of the most sampled breaks.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 33",
+      "Câmara 2016, '1.4 History', pp. 3-9"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1967 and 1970 James Brown records on the timeline and say what each is named as starting; code checks against the source."
+    },
+    {
+     "id": "GENRE.3.03",
+     "title": "The drummers",
+     "teaches": "Clyde Stubblefield, Nate Fillyau and Earl Palmer are named in the thesis for the drumming funk and breaks built on.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.02"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 34"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: match Clyde Stubblefield, Nate Fillyau and Earl Palmer to what the thesis names them for; code checks the matches and shows the page."
+    },
+    {
+     "id": "GENRE.3.04",
+     "title": "What marks funk",
+     "teaches": "Dense sixteenths, syncopation and counter-rhythm, and some swing.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.01"
+     ],
+     "sources": [
+      "Câmara 2016, '1.5 Traits', pp. 9-11"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ABX: switch sixteenths, syncopation and swing on and off in a funk pattern, then name which trait changed by ear; code checks each answer."
+    },
+    {
+     "id": "GENRE.3.05",
+     "title": "Jazz-funk",
+     "teaches": "Jazz players took up funk from 1967 on, widening the pool of records later sampled.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.01"
+     ],
+     "sources": [
+      "Câmara 2016, '1.4 History', pp. 6-9"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: add jazz-funk to the family tree from 1967 and sort records into funk or jazz-funk; code checks each against the source."
+    },
+    {
+     "id": "GENRE.3.06",
+     "title": "1969: the Winstons' B-side",
+     "teaches": "The Amen break comes from a 1969 B-side by a Washington soul group.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Hockman and Davies 2015, pp. 1",
+      "Christodoulou 2020, Dancecult 12(1), pp. 8, 19"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-GRID: place the 1969 B-side on the timeline, then program the Amen pattern's hits on the grid; code checks the date and the step positions."
+    },
+    {
+     "id": "GENRE.3.07",
+     "title": "Who got paid",
+     "teaches": "The band received no royalties for decades of sampling; a fundraiser and later recognition followed.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.06",
+      "SAMPLE.7"
+     ],
+     "sources": [
+      "Wikipedia, 'Amen break' (read for CURRICULUM.md plan as S5; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ + C-TIMELINE: order the decades of sampling, the fundraiser and the later recognition; code checks the order against the source."
+    },
+    {
+     "id": "GENRE.3.08",
+     "title": "1973: Apache",
+     "teaches": "A 1973 record's break with bongos became a hip-hop staple.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 33"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-GRID: place the 1973 record on the timeline and add bongos to a break pattern on the grid; code checks the date and the bongo steps."
+    },
+    {
+     "id": "GENRE.3.09",
+     "title": "DJs and the break, from the mid-1970s",
+     "teaches": "New York DJs from about 1973-74 played breaks back to back, which hip-hop grew from.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.08"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.1 Hip hop', pp. 37-38",
+      "Snoman 2009, ch. 15, pp. 295-296"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-TAP: pin the mid-1970s New York DJs on the map, then tap to loop a break back to back; code checks the date and your loop timing."
+    },
+    {
+     "id": "GENRE.3.10",
+     "title": "'Drum and bass' started as a dub term",
+     "teaches": "Reggae used 'drum and bass' for stripped-down mixes from the 1970s, long before the genre.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Hockman 2013, '2.4.4 Drum and bass', p. 61",
+      "Christodoulou 2020, Dancecult 12(1), pp. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place 1970s reggae's 'drum and bass' mixes and the later genre name on one line; code checks both dates and shows the source."
+    },
+    {
+     "id": "GENRE.3.11",
+     "title": "Dub: remixing on the desk",
+     "teaches": "Dub reggae remixed existing tracks live on a mixing desk; later 'designer dub' was written as dub from the start.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 44"
+     ],
+     "status": "partly",
+     "interaction": "C-MIXER + C-QUIZ: mute and unmute parts of a dub mix on the desk, then sort 'remixed' versus 'designer dub'; code checks the sort against the source."
+    },
+    {
+     "id": "GENRE.3.12",
+     "title": "Electro, 1982",
+     "teaches": "Early-1980s electro used drum machines in break-like patterns.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.09"
+     ],
+     "sources": [
+      "Wikipedia, 'Electro (music)' (read for CURRICULUM.md plan as S7; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-TIMELINE: build a break-like drum-machine pattern on the grid and place electro at 1982 on the timeline; code checks steps and date."
+    },
+    {
+     "id": "GENRE.3.13",
+     "title": "Checkpoint: the roots",
+     "teaches": "Order the records and events from 1967 to 1986 and say which source gives each.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.3.02",
+      "GENRE.3.06",
+      "GENRE.3.08",
+      "GENRE.3.09"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4', pp. 33-41",
+      "Câmara 2016, '1.4', pp. 3-9"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: order the records and events from 1967 to 1986 and pick each one's source; code scores order and source separately."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.4",
+   "title": "House",
+   "summary": "Chicago house and its UK arrival, as background to breaks and garage; the owner keeps only organic house among house styles.",
+   "interactive": "A map of Chicago clubs and radio, joined to a timeline that ends in the UK charts. The learner pins places, orders events and builds a house beat on the drum grid; code checks dates against the sources and checks the beat for four-on-the-floor, off-beat hat and claps on 2 and 4.",
+   "lessons": [
+    {
+     "id": "GENRE.4.01",
+     "title": "Disco and the backlash",
+     "teaches": "Disco's commercial fall around 1979 left its club audience to new music.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 231"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place disco's fall around 1979 on the timeline and answer where its club audience went; code checks the date and answer against the source."
+    },
+    {
+     "id": "GENRE.4.02",
+     "title": "Chicago clubs from 1977",
+     "teaches": "The Warehouse, its DJ, and later the Music Box are named as where house was played.",
+     "does": "read",
+     "requires": [
+      "GENRE.4.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 232-233"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: pin the Warehouse and the Music Box on a Chicago map and set their dates from 1977; code checks each pin and date against the source."
+    },
+    {
+     "id": "GENRE.4.03",
+     "title": "House on Chicago radio",
+     "teaches": "A mix show on Chicago radio spread the music in the early 1980s.",
+     "does": "read",
+     "requires": [
+      "GENRE.4.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 232-233"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the early-1980s Chicago radio mix show on the map and timeline; code checks the date and role against the source."
+    },
+    {
+     "id": "GENRE.4.04",
+     "title": "The first house records",
+     "teaches": "A 1984 release and the Trax and DJ International labels are named as early house records.",
+     "does": "read",
+     "requires": [
+      "GENRE.4.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 233-234"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1984 release and the Trax and DJ International labels in order; code checks each date and shows the source."
+    },
+    {
+     "id": "GENRE.4.05",
+     "title": "Acid house",
+     "teaches": "A 1985 record built on a bass synth's squelch named acid house.",
+     "does": "read",
+     "requires": [
+      "GENRE.4.04"
+     ],
+     "sources": [
+      "Hockman 2013, '2.3 UK dance origins', pp. 30-31"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-CURVE: place the 1985 acid record on the timeline, then sweep a bass synth's filter to hear the squelch; code checks the date."
+    },
+    {
+     "id": "GENRE.4.06",
+     "title": "House in the UK charts",
+     "teaches": "House reached the UK top 10 in 1986 and number one in 1987.",
+     "does": "read",
+     "requires": [
+      "GENRE.4.04"
+     ],
+     "sources": [
+      "Hockman 2013, '2.3 UK dance origins', p. 31"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place house's 1986 top-10 and 1987 number one on the UK timeline; code checks both dates against the source."
+    },
+    {
+     "id": "GENRE.4.07",
+     "title": "A manual's untested claim",
+     "teaches": "A manual ties house tempo to heart rate; no study in the folder supports it, so treat it as opinion.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 235"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: mark the manual's heart-rate claim as sourced or unsourced and say why; code checks the mark against the folder's source list."
+    },
+    {
+     "id": "GENRE.4.08",
+     "title": "House drums",
+     "teaches": "Four on the floor, off-beat open hat, clap on 2 and 4.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.01",
+      "RHYTHM.3.05"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 235-237"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: build four-on-the-floor kicks, an off-beat open hat and claps on 2 and 4; code checks every step position and plays your beat back."
+    },
+    {
+     "id": "GENRE.4.09",
+     "title": "Organic house",
+     "teaches": "The one house style the owner kept: slower, with acoustic percussion and world-music sounds.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-ABX: add acoustic percussion to a slower house pattern, then tell organic house from standard house by ear; code checks tempo and answers."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.5",
+   "title": "Techno",
+   "summary": "Detroit techno and the UK bleep records that fed breakbeat hardcore.",
+   "interactive": "A two-city map, Detroit and Sheffield, tied to a timeline from the mid-1980s to 1990. The learner pins founders, labels and compilations, then builds a techno pattern with loops in different lengths on the drum grid; code checks dates against the sources and loop lengths against the step count.",
+   "lessons": [
+    {
+     "id": "GENRE.5.01",
+     "title": "Detroit: three school friends",
+     "teaches": "Three Detroit producers of the mid-1980s are named as techno's founders.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 14, pp. 283"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: pin the three mid-1980s Detroit founders on the map and timeline; code checks names and dates against the source."
+    },
+    {
+     "id": "GENRE.5.02",
+     "title": "A Detroit radio DJ",
+     "teaches": "A Detroit radio DJ's eclectic shows are named as an influence.",
+     "does": "read",
+     "requires": [
+      "GENRE.5.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 14, pp. 283"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the Detroit radio DJ on the timeline and pick what the source says he influenced; code checks against the source."
+    },
+    {
+     "id": "GENRE.5.03",
+     "title": "A 1988 compilation names techno",
+     "teaches": "A UK compilation of 1988 brought the name to Britain.",
+     "does": "read",
+     "requires": [
+      "GENRE.5.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 14, pp. 284"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: draw the 1988 compilation's route from Detroit to Britain on the map; code checks the date and shows the source."
+    },
+    {
+     "id": "GENRE.5.04",
+     "title": "Bleep: UK techno with breaks",
+     "teaches": "Bleep records from 1990 mixed synth tones with breaks, one strand of hardcore.",
+     "does": "read",
+     "requires": [
+      "GENRE.5.03"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', p. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-TIMELINE: layer a synth tone over a break on the grid and place bleep at 1990 on the timeline; code checks steps and date."
+    },
+    {
+     "id": "GENRE.5.05",
+     "title": "Warp Records, 1989",
+     "teaches": "A Sheffield label founded in 1989 later built its identity on albums and artists rather than scenes.",
+     "does": "read",
+     "requires": [
+      "GENRE.5.04"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 7"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: pin the 1989 Sheffield label on the map and sort its later choices into albums, artists or scenes; code checks against the source."
+    },
+    {
+     "id": "GENRE.5.06",
+     "title": "Techno drums",
+     "teaches": "A plain kick with layered percussion loops and loops in different meters.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.13"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 14, pp. 285-287"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: set a plain kick, then add percussion loops of 3, 5 and 7 steps against it; code checks loop lengths and shows where they realign."
+    },
+    {
+     "id": "GENRE.5.07",
+     "title": "Dub techno",
+     "teaches": "Techno with chords through long delay and reverb; on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.5.01",
+      "GENRE.3.11"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-ABX: send a chord stab through long delay and reverb, then pick dub techno from plain techno by ear; code checks your answers."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.6",
+   "title": "Trance",
+   "summary": "Trance and the psytrance family that psydub grew beside.",
+   "interactive": "A tempo ruler from 125 to 200 BPM on which the learner drags trance and psytrance styles into their stated ranges; code checks each against the source's range and plays a short example of each. A claim sorter marks sourced and unsourced claims, and an arrangement view lets the learner build and hear a breakdown and drop.",
+   "lessons": [
+    {
+     "id": "GENRE.6.01",
+     "title": "Trance in one manual",
+     "teaches": "Tempo of 125-150 BPM, mostly 137-145; full-strength kicks and long builds.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 12, pp. 251-254"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-GRID: mark trance's 125-150 BPM range on the tempo ruler and set a grid beat to 137-145; code checks the range and your tempo."
+    },
+    {
+     "id": "GENRE.6.02",
+     "title": "Spotting a weak claim",
+     "teaches": "The same chapter's claims about drugs and shamans have no source; learn to mark them.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.6.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12, pp. 251-252"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: highlight each claim in the chapter and mark it sourced or unsourced; code checks the marks against the chapter's citations."
+    },
+    {
+     "id": "GENRE.6.03",
+     "title": "Breakdown, build-up and drop",
+     "teaches": "Trance tracks change every 4 to 32 bars with a breakdown and a snare-roll build.",
+     "does": "daw",
+     "requires": [
+      "GENRE.6.01",
+      "RHYTHM.3.20"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12, pp. 268-270",
+      "Solberg 2014, Dancecult 6(1), pp. 61, 67-70"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: lay out a breakdown, a snare-roll build and a drop in blocks of 4 to 32 bars; code checks section lengths and plays the result."
+    },
+    {
+     "id": "GENRE.6.04",
+     "title": "Goa trance and psyculture",
+     "teaches": "Psytrance grew from the Goa scene; its culture is global and festival-based.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 22-23, 29, 34"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: pin Goa and festival sites on a world map and connect them to psytrance on the family tree; code checks each pin against the source."
+    },
+    {
+     "id": "GENRE.6.05",
+     "title": "Full-on and progressive",
+     "teaches": "The most popular psytrance: melodic, 135-145 BPM, a bright digital sound.",
+     "does": "read",
+     "requires": [
+      "GENRE.6.04"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 29"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: drag full-on and progressive onto the tempo ruler at 135-145, then tell them apart by ear; code checks range and answers."
+    },
+    {
+     "id": "GENRE.6.06",
+     "title": "Dark psytrance and the night",
+     "teaches": "Faster, murkier psytrance played at night, tied to one DJ's all-night sets of the late 1990s.",
+     "does": "read",
+     "requires": [
+      "GENRE.6.04"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 30, 43"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: place dark psytrance on the tempo ruler and timeline, then pick it from full-on by ear; code checks placement and answers."
+    },
+    {
+     "id": "GENRE.6.07",
+     "title": "Forest psytrance at 148-150",
+     "teaches": "A narrow tempo range and organic-sounding synthesized textures.",
+     "does": "read",
+     "requires": [
+      "GENRE.6.06"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 30-31"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-TIMELINE: set a grid to 148-150 BPM and place forest psytrance on the ruler; code checks the tempo falls inside the stated range."
+    },
+    {
+     "id": "GENRE.6.08",
+     "title": "'Morning' and invented tags",
+     "teaches": "Musicians invent modifiers such as 'morning forest' and 'tundra' to place their music.",
+     "does": "read",
+     "requires": [
+      "GENRE.6.07",
+      "GENRE.1.02"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 33-35"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort tags like 'morning forest' and 'tundra' into genre, time or place modifiers; code checks each against the source's examples."
+    },
+    {
+     "id": "GENRE.6.09",
+     "title": "Suomisaundi and Zenonesque",
+     "teaches": "Two psytrance styles on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.6.04"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-QUIZ: place Suomisaundi and Zenonesque on the psytrance family tree and hear a short example of each; code checks placements against the source."
+    },
+    {
+     "id": "GENRE.6.10",
+     "title": "What one study said about drops",
+     "teaches": "A 2014 analysis named uplifters, drum rolls, filter sweeps and removing the bass as build-up devices; it is an analysis, not a measurement of listeners.",
+     "does": "read",
+     "requires": [
+      "GENRE.6.03"
+     ],
+     "sources": [
+      "Solberg 2014, Dancecult 6(1), pp. 61, 67-70"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-QUIZ: add uplifters, drum rolls, filter sweeps and a bass cut to a build and name each; code checks names, and notes this is analysis, not listener data."
+    },
+    {
+     "id": "GENRE.6.11",
+     "title": "Sketch: 16 bars of forest psytrance",
+     "teaches": "Write a 16-bar sketch at 148-150 with a rolling bass and burbling textures.",
+     "does": "project",
+     "requires": [
+      "GENRE.6.07",
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 30-31"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-ROLL: write 16 bars at 148-150 with a rolling bass; code checks tempo, bar count and bass note density; texture quality is yours to judge."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.7",
+   "title": "UK garage and dubstep",
+   "summary": "From garage's skipping beats to London dubstep and its online afterlife.",
+   "interactive": "A south London map and a 1992-2011 timeline where the learner pins the club, shop and station and orders events; code checks each against the sources and flags where they disagree. On the drum grid the learner turns a four-on-the-floor garage beat into 2-step and then half-time dubstep, and code checks the kick and snare positions.",
+   "lessons": [
+    {
+     "id": "GENRE.7.01",
+     "title": "UK garage: one manual's history",
+     "teaches": "Garage grew from house played on Sundays in London; the manual's dates for 1992 conflict with the thesis.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 271-272",
+      "Hockman 2013, '2.4.2 Hardcore', pp. 45-46"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place garage's Sunday-night roots on a London timeline with both 1992 dates; code accepts only answers that keep both sources."
+    },
+    {
+     "id": "GENRE.7.02",
+     "title": "Speed garage, 1996",
+     "teaches": "A 1996 remix is named as the start of speed garage.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 272"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1996 remix on the timeline and name it as speed garage's start; code checks the date and shows the source."
+    },
+    {
+     "id": "GENRE.7.03",
+     "title": "2-step, 1997",
+     "teaches": "Garage drops two kicks of the bar from 1997, giving 2-step.",
+     "does": "daw",
+     "requires": [
+      "GENRE.7.01",
+      "RHYTHM.3.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 272-273"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: start from a four-kick garage bar and drop two kicks to make 2-step; code checks which kicks are gone and plays before and after."
+    },
+    {
+     "id": "GENRE.7.04",
+     "title": "Chopped vocals",
+     "teaches": "Cut-up vocal fragments became a garage signature.",
+     "does": "daw",
+     "requires": [
+      "GENRE.7.01",
+      "SAMPLE.6"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 272"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-GRID: cut a short permitted vocal into fragments and place them on off-beats; code checks fragment lengths and positions against the grid."
+    },
+    {
+     "id": "GENRE.7.05",
+     "title": "Garage in the charts",
+     "teaches": "Garage reached the pop charts around 2000.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 273"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place garage's chart entries around 2000 on the timeline; code checks the dates against the source."
+    },
+    {
+     "id": "GENRE.7.06",
+     "title": "Breakstep, then dubstep",
+     "teaches": "Garage producers mixed in breaks (breakstep) and slowed half-time patterns that became dubstep.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 273",
+      "Wikipedia, 'UK garage; Dubstep' (read for CURRICULUM.md plan as S8; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-GRID: place breakstep and dubstep on the family tree, then turn a garage beat half-time; code checks the tree and the snare position."
+    },
+    {
+     "id": "GENRE.7.07",
+     "title": "London dubstep, 2001-2006",
+     "teaches": "Early dubstep centred on a club night, a record shop and a pirate station in south London.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.06"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 51-54, 60-61"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: pin the south London club night, record shop and pirate station on the map with 2001-2006 dates; code checks each pin against the source."
+    },
+    {
+     "id": "GENRE.7.08",
+     "title": "Sub-bass, space and stillness",
+     "teaches": "One London label's records were known for sub-bass pressure, static harmony and space in the mix.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.07"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 55, 58"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: compare a spacious sub-heavy example with a busy one on the analyser and pick the spacious one by ear; code checks your answers."
+    },
+    {
+     "id": "GENRE.7.09",
+     "title": "140 BPM and half-time",
+     "teaches": "Dubstep's usual tempo is 140 with the snare on beat 3.",
+     "does": "daw",
+     "requires": [
+      "GENRE.7.07",
+      "RHYTHM.3.07"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 56"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: set 140 BPM and place the snare on beat 3; code checks tempo and snare position and plays the half-time feel."
+    },
+    {
+     "id": "GENRE.7.10",
+     "title": "The brostep split",
+     "teaches": "Fans of early dubstep set it against louder midrange-heavy American styles of around 2009-2011.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.08",
+      "GENRE.1.11"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 55-56"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-SPECTRUM: place the 2009-2011 split on the timeline, then compare midrange energy in two short examples; code checks the dates and shows the measured difference."
+    },
+    {
+     "id": "GENRE.7.11",
+     "title": "A scene online",
+     "teaches": "A Discord community since 2019 recreates early dubstep's radio culture in weekly streamed sets.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.07"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 51-52, 61-64"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 2019 Discord community on the timeline and match its weekly format to the older radio culture; code checks against the source."
+    },
+    {
+     "id": "GENRE.7.12",
+     "title": "Deep dubstep and psystep",
+     "teaches": "Slower, spacious dubstep and its psychedelic offshoot, both on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.08"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: place deep dubstep and psystep on the family tree and pick each from a short example by ear; code checks placement and answers."
+    },
+    {
+     "id": "GENRE.7.13",
+     "title": "A garage arrangement taken apart",
+     "teaches": "The manual's walk through a garage track, section by section.",
+     "does": "daw",
+     "requires": [
+      "GENRE.7.03",
+      "ARRANGE.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 282"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: rebuild the manual's garage arrangement by dragging sections into order with their bar lengths; code checks order and lengths against the manual."
+    },
+    {
+     "id": "GENRE.7.14",
+     "title": "Checkpoint: garage to dubstep",
+     "teaches": "Order the events from 1992 to 2011 and say where the sources disagree.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.7.02",
+      "GENRE.7.03",
+      "GENRE.7.07",
+      "GENRE.7.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 271-273",
+      "Mouraviev 2024, Dancecult 16(1), pp. 51-61"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: order events from 1992 to 2011 and flag the ones where sources disagree; code scores order and flags separately."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.8",
+   "title": "Hip-hop and trip-hop",
+   "summary": "Hip-hop's break culture, Bristol trip-hop, and the beat scenes that led to glitch-hop.",
+   "interactive": "A timeline and family tree from the Bronx in 1973 to the LA beat scene in 2008. The learner drags events into order and marks each one checked or 'AI report only'; code checks both the order and the source tag. A drum grid and tap pad let the learner play loose, unquantized patterns and see their timing measured against the grid.",
+   "lessons": [
+    {
+     "id": "GENRE.8.01",
+     "title": "The Bronx: three DJs",
+     "teaches": "Kool Herc, Afrika Bambaataa and Grandmaster Flash are named for cutting breaks, building a following and beat matching.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.09"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.1 Hip hop', pp. 37-38",
+      "Snoman 2009, ch. 15, pp. 295-296"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: pin the three Bronx DJs on the map and match each to cutting breaks, building a following or beat matching; code checks against the source."
+    },
+    {
+     "id": "GENRE.8.02",
+     "title": "Four elements, first records 1979",
+     "teaches": "Hip-hop is described as four elements; its first records came out in 1979.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15, pp. 296-297"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-TIMELINE: label the four elements and place the first 1979 records on the timeline; code checks the labels and date."
+    },
+    {
+     "id": "GENRE.8.03",
+     "title": "Pause tapes",
+     "teaches": "Before samplers, people built beats by pausing and restarting a tape recorder.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.1 Hip hop', p. 39"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: pause and restart a looping tape to build a beat by hand; code measures how close each restart lands to the beat."
+    },
+    {
+     "id": "GENRE.8.04",
+     "title": "Drum samplers and hip-hop",
+     "teaches": "Pad samplers from 1985 to 1988 shaped how hip-hop beats were made.",
+     "does": "read",
+     "requires": [
+      "GENRE.2.03"
+     ],
+     "sources": [
+      "Hockman 2013, '3.1 SP-12, SP-1200 and MPC', pp. 97-99"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-GRID: place 1985-1988 pad samplers on the timeline and finger a short beat on pads; code checks dates and shows per-hit timing."
+    },
+    {
+     "id": "GENRE.8.05",
+     "title": "Sampling cases",
+     "teaches": "A manual recounts court cases over samples; read with the sampling-law unit.",
+     "does": "read",
+     "requires": [
+      "SAMPLE.7"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15, pp. 298"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-TIMELINE: order the court cases the manual recounts and link each to the sampling-law unit; code checks the order against the manual."
+    },
+    {
+     "id": "GENRE.8.06",
+     "title": "Hip-hop in Britain",
+     "teaches": "British hip-hop arrived via rare-groove nights but never grew a large scene; its breaks fed hardcore instead.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.1 Hip hop', pp. 40-41"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: draw hip-hop's path into Britain via rare-groove nights and onward into hardcore on the family tree; code checks each link against the source."
+    },
+    {
+     "id": "GENRE.8.07",
+     "title": "Hip-hop drums",
+     "teaches": "Unquantized two-bar patterns recorded on pads, as one manual describes them.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.11",
+      "RHYTHM.5.16"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15, pp. 299-303"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP + C-GRID: play a two-bar pattern on pads without quantize; code shows each hit's offset from the grid and keeps the feel rather than correcting it."
+    },
+    {
+     "id": "GENRE.8.08",
+     "title": "Boom bap and turntablism",
+     "teaches": "Sample-based 1990s hip-hop drums and the DJ's turntable as instrument; both on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-ABX: build a boom bap pattern, then pick boom bap and turntablism examples by ear; code checks the pattern steps and your answers."
+    },
+    {
+     "id": "GENRE.8.09",
+     "title": "Bristol, 1991",
+     "teaches": "A 1991 Bristol album is named as the start of what was later called trip-hop.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 16, pp. 313",
+      "Charles 2020, Dancecult 12(1), pp. 40"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: pin Bristol on the map and place the 1991 album at the root of the trip-hop branch; code checks the date against the source."
+    },
+    {
+     "id": "GENRE.8.10",
+     "title": "The name 'trip-hop', 1994",
+     "teaches": "A dance magazine coined 'trip-hop' in 1994.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16, pp. 313",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1994 magazine coinage of 'trip-hop' on the timeline; code checks the date and shows the source."
+    },
+    {
+     "id": "GENRE.8.11",
+     "title": "The trip-hop break sound",
+     "teaches": "Breaks sampled at low bit depth and rate around 100-120 BPM, then slowed, as one manual describes.",
+     "does": "daw",
+     "requires": [
+      "GENRE.8.10",
+      "RHYTHM.8.20"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16, pp. 315-319"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-SPECTRUM: lower a break's bit depth and sample rate, then slow it from 100-120 BPM; code checks the settings and shows the lost highs."
+    },
+    {
+     "id": "GENRE.8.12",
+     "title": "A 1996 album built from samples",
+     "teaches": "A 1996 instrumental hip-hop album made from samples is named as a landmark.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.10"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1996 sample-built album on the hip-hop family tree; code checks the date and shows the source."
+    },
+    {
+     "id": "GENRE.8.13",
+     "title": "Abstract hip-hop, 2001-2003",
+     "teaches": "Producers on several labels mixed hip-hop with glitch and IDM in the early 2000s.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.12"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: connect hip-hop, glitch and IDM branches into abstract hip-hop at 2001-2003; code checks the links and dates against the source."
+    },
+    {
+     "id": "GENRE.8.14",
+     "title": "Off-grid beats and the 'wonky' feel",
+     "teaches": "The report names a Detroit producer's loose timing as an influence; the claim is unchecked and says nothing of how he worked.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.07"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2"
+     ],
+     "status": "partly",
+     "interaction": "C-TAP + C-QUIZ: play a loose, off-grid pattern and see its timing measured, then mark the report's influence claim as unchecked; code checks the mark."
+    },
+    {
+     "id": "GENRE.8.15",
+     "title": "The LA beat scene",
+     "teaches": "A Los Angeles club night ran from 2006 to 2018 and a label was founded in 2008, per the report.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.13"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 5"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: pin the LA club night and label, and tag each as 'AI report only'; code checks dates and tags against the source list."
+    },
+    {
+     "id": "GENRE.8.16",
+     "title": "Wonky, 2008",
+     "teaches": "The report dates the name 'wonky' to 2008; a 2009 symposium placed it outside the hardcore continuum.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.15",
+      "GENRE.1.09"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 5",
+      "Gilbert 2009, Dancecult 1(1), pp. 119"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place 'wonky' at 2008 and the 2009 symposium, marking which source gives each; code checks dates and source tags."
+    },
+    {
+     "id": "GENRE.8.17",
+     "title": "Checkpoint: hip-hop to the beat scene",
+     "teaches": "Order the events from 1973 to 2008 and mark which rest on the AI-written report.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.8.01",
+      "GENRE.8.10",
+      "GENRE.8.15"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.1', pp. 37-41",
+      "Snoman 2009, ch. 15-16, pp. 295-313",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-5"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: order events from 1973 to 2008 and mark which rest on the AI-written report; code scores order and marks separately."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.9",
+   "title": "Ambient and chill-out",
+   "summary": "Ambient, chill-out rooms and the psychedelic downtempo styles.",
+   "interactive": "A family tree of ambient and chill-out styles, from the late-1970s name to psybient and psydub, with a listening map beside it. The learner places styles on the tree and marks sections on a slow example track; code checks placements against the sources and section marks against the example's known boundaries.",
+   "lessons": [
+    {
+     "id": "GENRE.9.01",
+     "title": "Ambient music named",
+     "teaches": "The name and idea of ambient music go back to an English composer in the late 1970s.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 329"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the naming of ambient music in the late 1970s at the root of the ambient tree; code checks the date against the source."
+    },
+    {
+     "id": "GENRE.9.02",
+     "title": "Chill-out rooms",
+     "teaches": "Ambient DJs played quieter rooms beside the dance floor at early-1990s raves.",
+     "does": "read",
+     "requires": [
+      "GENRE.9.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 329-330"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: lay out an early-1990s rave floor plan and place the chill-out room; code checks the answer and shows the source."
+    },
+    {
+     "id": "GENRE.9.03",
+     "title": "1992 and after",
+     "teaches": "Ambient split into subgenres from 1992; a beach-bar compilation series made chill-out a market by 2000.",
+     "does": "read",
+     "requires": [
+      "GENRE.9.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 330"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: branch ambient's subgenres from 1992 and place the beach-bar series by 2000; code checks each branch and date against the source."
+    },
+    {
+     "id": "GENRE.9.04",
+     "title": "Listening music, 1992",
+     "teaches": "A 1992 album series sold electronic music for listening rather than dancing.",
+     "does": "read",
+     "requires": [
+      "GENRE.9.02"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 2-5"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1992 listening series on the timeline and sort it as listening or dancing music; code checks against the source."
+    },
+    {
+     "id": "GENRE.9.05",
+     "title": "Ambient and chill-out drums",
+     "teaches": "Slow patterns with space, as one manual describes them.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.15"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 331-333"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: build a slow, sparse ambient pattern with plenty of empty steps; code checks tempo and hit density against the manual's description."
+    },
+    {
+     "id": "GENRE.9.06",
+     "title": "An ambient arrangement",
+     "teaches": "The manual's outline of how a chill-out track unfolds.",
+     "does": "daw",
+     "requires": [
+      "GENRE.9.05",
+      "ARRANGE.8"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 344-345"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: mark the sections of a short chill-out example on its listening map; code checks your marks against the manual's outline."
+    },
+    {
+     "id": "GENRE.9.07",
+     "title": "Psychill, psybient and their kin",
+     "teaches": "The slow end of psytrance culture: psybient, psydub, psybreaks and psybass.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.03"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 35-36"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: place psybient, psydub, psybreaks and psybass on the tree and pick each from a short example; code checks placement and answers."
+    },
+    {
+     "id": "GENRE.9.08",
+     "title": "Psybient acts and labels",
+     "teaches": "The Tipper report lists psybient acts and labels as likely neighbours; the list is unchecked inference.",
+     "does": "read",
+     "requires": [
+      "GENRE.9.07"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 2, 5-6",
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: tag each psybient act and label from the Tipper report as 'unchecked inference' or 'sourced'; code checks the tags against the report."
+    },
+    {
+     "id": "GENRE.9.09",
+     "title": "Space ambient, drone, Berlin school",
+     "teaches": "Long-form ambient styles on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.9.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: place space ambient, drone and Berlin school on the tree and hear a short example of each; code checks placements against the source."
+    },
+    {
+     "id": "GENRE.9.10",
+     "title": "Organic downtempo, folktronica, fourth world",
+     "teaches": "Downtempo styles with acoustic and non-Western sources, on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.9.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: place organic downtempo, folktronica and fourth world on the tree and match each to a short example; code checks your answers."
+    },
+    {
+     "id": "GENRE.9.11",
+     "title": "Sketch: a chill-out piece",
+     "teaches": "Write a 32-bar chill-out sketch with slow drums and room for texture.",
+     "does": "project",
+     "requires": [
+      "GENRE.9.06"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 331-345"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-GRID: write 32 bars of chill-out with slow drums and room for texture; code checks tempo, bar count and hit density; mood is yours to judge."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.10",
+   "title": "Hardcore, jungle and drum and bass",
+   "summary": "The UK breakbeat lineage, 1988-1997 and after, mostly from one thesis built on interviews.",
+   "interactive": "The thesis's branching charts rebuilt as a drag-and-drop family tree from 1988 to 1997, linked to a London and Bristol map. The learner places each strand and event, and code checks the year and shows the thesis page. A tempo slider and drum grid let the learner hear breaks climb from the mid-150s to the 160s.",
+   "lessons": [
+    {
+     "id": "GENRE.10.01",
+     "title": "What the thesis covers",
+     "teaches": "UK hardcore, jungle and drum and bass from the late 1980s; over 150,000 tracks on about 7,000 labels.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Hockman 2013, '1 Introduction', pp. 1-4"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the thesis's scope and answer how many tracks and labels it covers; code checks the figures against the thesis."
+    },
+    {
+     "id": "GENRE.10.02",
+     "title": "The thesis's genre timelines",
+     "teaches": "Two charts show how the strands branched from 1988; read them before the details.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.2 Overview', pp. 22-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: rebuild the thesis's two genre charts by dragging strands onto branches from 1988; code checks each branch against the charts."
+    },
+    {
+     "id": "GENRE.10.03",
+     "title": "Sound systems and blues parties",
+     "teaches": "Caribbean sound-system culture in Britain is named as one root.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.3 UK dance origins', pp. 27-28"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place Caribbean sound-system culture at a root of the UK breakbeat tree; code checks the link and shows the thesis page."
+    },
+    {
+     "id": "GENRE.10.04",
+     "title": "Pirate radio",
+     "teaches": "Unlicensed radio from 1964, and land-based FM pirates later, spread new music; jungle had its own pirates.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.03"
+     ],
+     "sources": [
+      "Hockman 2013, '2.3 UK dance origins', pp. 28-29",
+      "Hockman 2013, '2.4.3.3 Ragga jungle', pp. 57-58"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: order pirate radio from 1964 to land-based FM pirates and jungle's own stations; code checks the order against the source."
+    },
+    {
+     "id": "GENRE.10.05",
+     "title": "Ragga techno and a Hackney label",
+     "teaches": "A label founded in 1989 sped breaks to 120-130 BPM and reached number 2 in 1992.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', pp. 42-44"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-GRID: pin the 1989 Hackney label, place its 1992 chart hit, and speed a break to 120-130 BPM; code checks dates and tempo."
+    },
+    {
+     "id": "GENRE.10.06",
+     "title": "Hip house and bleep breakbeat",
+     "teaches": "Two more strands of the late 1980s and 1990 that mixed breaks with house or synth tones.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.05"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', p. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: place hip house and bleep breakbeat on the tree and tell them apart by ear; code checks placements and answers."
+    },
+    {
+     "id": "GENRE.10.07",
+     "title": "Records at the wrong speed",
+     "teaches": "Two DJs at a London club played records at 45 instead of 33 rpm, speeding the breaks.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.05"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', pp. 45-46"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: play a record at 33 then 45 rpm and work out how much faster the break gets; code checks your figure."
+    },
+    {
+     "id": "GENRE.10.08",
+     "title": "Early labels: Reinforced and Moving Shadow",
+     "teaches": "Two labels founded around 1990 released key breakbeat hardcore records.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.07"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', pp. 46-47"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: pin Reinforced and Moving Shadow on the map with their founding years around 1990; code checks each against the thesis."
+    },
+    {
+     "id": "GENRE.10.09",
+     "title": "Bristol and Manchester, 1988-1992",
+     "teaches": "Bristol and Manchester acts used breaks in records from 1988 to 1992.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.08"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', pp. 47-50"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: pin Bristol and Manchester acts on the map and place their 1988-1992 records; code checks each date against the thesis."
+    },
+    {
+     "id": "GENRE.10.10",
+     "title": "Hardcore in the Top 40",
+     "teaches": "Hardcore records charted in 1991-92.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.08"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', pp. 48-50"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place hardcore's 1991-92 chart entries on the timeline; code checks the dates against the thesis."
+    },
+    {
+     "id": "GENRE.10.11",
+     "title": "Happy and dark, 1992",
+     "teaches": "Hardcore split into happy and dark strands in 1992.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.10"
+     ],
+     "sources": [
+      "Hockman 2013, '2.2 Overview', p. 25",
+      "Hockman 2013, '2.4.3.1 Darkside', p. 55"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: split the 1992 branch into happy and dark, then sort short examples by ear; code checks the split and your answers."
+    },
+    {
+     "id": "GENRE.10.12",
+     "title": "Pitched-up vocals and a backlash",
+     "teaches": "Sped-up 'chipmunk' vocals and novelty hits led a magazine to ask whether they had killed rave.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.11"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.3 Jungle', pp. 50-52"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: pitch a vocal up to hear the 'chipmunk' effect, then order the hits and the magazine backlash; code checks the order."
+    },
+    {
+     "id": "GENRE.10.13",
+     "title": "Tempo climbs to the 160s",
+     "teaches": "Jungle tempos rose from the mid-150s to the mid-to-high 160s, with a half-time feel in bass and pads.",
+     "does": "daw",
+     "requires": [
+      "GENRE.10.11",
+      "RHYTHM.7.18"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.3 Jungle', pp. 52-54",
+      "Christodoulou 2020, Dancecult 12(1), pp. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: raise a break from 155 to 168 BPM and set bass and pads to half-time; code checks tempo and that the bass moves at half speed."
+    },
+    {
+     "id": "GENRE.10.14",
+     "title": "Darkside, 1993",
+     "teaches": "Dark jungle records of 1992-93 and a synth sound that became common.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.11"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.3.1 Darkside', p. 55"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: place 1992-93 darkside records on the tree and pick a dark example from a happy one by ear; code checks placement and answers."
+    },
+    {
+     "id": "GENRE.10.15",
+     "title": "Jump-up and hardstep, 1993-94",
+     "teaches": "Two 1993-94 strands, one with a record that sold 50,000 copies.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.14"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.3.2 Jump up and hardstep', pp. 56-57"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place jump-up and hardstep at 1993-94 and answer how many copies one record sold; code checks the date and figure."
+    },
+    {
+     "id": "GENRE.10.16",
+     "title": "Ragga jungle and the 1994 charts",
+     "teaches": "Ragga jungle reached the charts in 1994, alongside a dispute over the music's direction.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.15"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.3.3 Ragga jungle', pp. 57-61"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place ragga jungle's 1994 chart entries and match quoted views in the dispute to their sides; code checks against the thesis."
+    },
+    {
+     "id": "GENRE.10.17",
+     "title": "Drum and bass named, 1994",
+     "teaches": "The name drum and bass took over from 1994 and was dominant by 1996.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.16",
+      "GENRE.3.10"
+     ],
+     "sources": [
+      "Hockman 2013, '1 Introduction', p. 1",
+      "Hockman 2013, '2.4.4 Drum and bass', p. 61"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: slide the name 'drum and bass' from 1994 to dominance by 1996 on the timeline; code checks both dates against the thesis."
+    },
+    {
+     "id": "GENRE.10.18",
+     "title": "Atmospheric drum and bass",
+     "teaches": "Smoother, pad-heavy records from 1993, a London club night and a label from the mid-1990s.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.17"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.4.1 Atmospheric', pp. 62-67"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: place atmospheric drum and bass from 1993 with its club night and label, then hear a pad-heavy example; code checks dates."
+    },
+    {
+     "id": "GENRE.10.19",
+     "title": "Albums and major labels, 1995-96",
+     "teaches": "Major-label deals and long album tracks in 1995-96 brought the music to new listeners.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.18"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.4.1 Atmospheric', pp. 67-70"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1995-96 major-label deals and albums on the timeline; code checks the dates against the thesis."
+    },
+    {
+     "id": "GENRE.10.20",
+     "title": "Bristol drum and bass, 1997",
+     "teaches": "Bristol labels, and a Mercury Prize win in 1997.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.19"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.4.2 Bristol', p. 71"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: pin Bristol labels on the map and place the 1997 Mercury Prize win; code checks the date against the thesis."
+    },
+    {
+     "id": "GENRE.10.21",
+     "title": "Techstep, 1995-96",
+     "teaches": "A darker, distorted strand named in 1995-96.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.17"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.4.3 Techstep', pp. 72-75"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: place techstep at 1995-96 and pick a darker, distorted example by ear; code checks the date and your answers."
+    },
+    {
+     "id": "GENRE.10.22",
+     "title": "After 1996",
+     "teaches": "Neurofunk, liquid, drumfunk and other strands followed.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.21"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.4 Summary', p. 75",
+      "Christodoulou 2020, Dancecult 12(1), pp. 13-15"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: branch neurofunk, liquid and drumfunk off the post-1996 tree; code checks each branch against the source and plays a short example."
+    },
+    {
+     "id": "GENRE.10.23",
+     "title": "Drumfunk: bringing breaks back",
+     "teaches": "A mid-2000s strand set out to restore heavily edited live breaks.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.22"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 13-15"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-TIMELINE: chop and re-edit a break across the grid, then place drumfunk in the mid-2000s; code checks your edits and the date."
+    },
+    {
+     "id": "GENRE.10.24",
+     "title": "Two-step drum and bass",
+     "teaches": "Mainstream drum and bass moved to simpler two-step beats, which some fans reject.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.22"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 2-5"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ABX: turn a busy break into a simple two-step beat, then tell the two apart by ear; code checks the pattern and your answers."
+    },
+    {
+     "id": "GENRE.10.25",
+     "title": "Bass and the city: a cultural reading",
+     "teaches": "One scholar reads jungle's dark bass as an image of 1990s London; it is interpretation, not measurement.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.14"
+     ],
+     "sources": [
+      "Christodoulou 2011, Dancecult 3(1), pp. 44-50"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the scholar's reading of jungle's bass and London, then mark it as interpretation or measurement; code checks the mark."
+    },
+    {
+     "id": "GENRE.10.26",
+     "title": "Drum and bass drums",
+     "teaches": "Snare on 2 and 4, kick moving around it, layered percussion, as one manual gives it.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18, pp. 349-352"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: set snares on 2 and 4, move the kick around them and layer percussion; code checks the snare steps and plays your beat."
+    },
+    {
+     "id": "GENRE.10.27",
+     "title": "A drum and bass arrangement",
+     "teaches": "The manual's outline of a drum and bass track.",
+     "does": "daw",
+     "requires": [
+      "GENRE.10.26",
+      "ARRANGE.2.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18, pp. 357"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: drag sections into the manual's drum and bass outline with bar lengths; code checks order and lengths against the manual."
+    },
+    {
+     "id": "GENRE.10.28",
+     "title": "The samplers behind the sound",
+     "teaches": "Sample time limits on early samplers pushed producers to chop breaks short.",
+     "does": "read",
+     "requires": [
+      "GENRE.2.02"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2 Breakbeat usage', pp. 108-111"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: fit a break into a short sample-time limit by chopping it; code checks the chops fit the limit, then quizzes why producers did this."
+    },
+    {
+     "id": "GENRE.10.29",
+     "title": "Sambass, minimal, autonomic",
+     "teaches": "Later strands on the owner's list, which the thesis only names.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.22"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.4 Summary', p. 75"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: place sambass, minimal and autonomic on the tree as names the thesis only mentions; hear a short example; code checks placement."
+    },
+    {
+     "id": "GENRE.10.30",
+     "title": "Checkpoint: 1988 to 1997",
+     "teaches": "Place twenty events on a line with their page in the thesis.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.10.07",
+      "GENRE.10.11",
+      "GENRE.10.17",
+      "GENRE.10.21"
+     ],
+     "sources": [
+      "Hockman 2013, '2.2-2.4.4', pp. 22-75"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place twenty events from 1988 to 1997 and pick each one's page in the thesis; code scores order and page separately."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.11",
+   "title": "Breakbeat and nu-skool breaks",
+   "summary": "Big beat, Florida breaks and the nu-skool years, folded in from the existing plan; most of it rests on Wikipedia and needs primary sources.",
+   "interactive": "A breaks timeline and world map, 1969 to 2015, where every event card carries a 'how sure' badge because much of it rests on Wikipedia. The learner orders events, pins scenes and marks disputed dates; code checks against the cited sources and shows both versions when they disagree. A drum grid lets the learner hear big beat, nu-skool and 2-step side by side.",
+   "lessons": [
+    {
+     "id": "GENRE.11.01",
+     "title": "Breaks in Florida",
+     "teaches": "A separate breaks scene in Orlando from the late 1980s or early 1990s; the sources disagree on the date.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.12"
+     ],
+     "sources": [
+      "Wikipedia, 'Florida breaks' (read for CURRICULUM.md plan as S4; not in the folder)",
+      "Wikipedia, 'Breakbeat' (read for CURRICULUM.md plan as S2; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-QUIZ: pin Orlando on the map and place its breaks scene with both disputed start dates; code accepts answers that keep both."
+    },
+    {
+     "id": "GENRE.11.02",
+     "title": "Big beat: loud breaks",
+     "teaches": "Mid-1990s British big beat used heavy distorted breaks at 100-140 BPM.",
+     "does": "daw",
+     "requires": [
+      "GENRE.3.09",
+      "RHYTHM.8.12"
+     ],
+     "sources": [
+      "Wikipedia, 'Big beat' (read for CURRICULUM.md plan as S3; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-TIMELINE: add distortion to a break at 100-140 BPM and place big beat in the mid-1990s; code checks tempo range and date."
+    },
+    {
+     "id": "GENRE.11.03",
+     "title": "A label that linked two acts",
+     "teaches": "A late-1990s London label where members of two later breaks acts met.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.02"
+     ],
+     "sources": [
+      "Wikipedia, 'people and labels' (read for CURRICULUM.md plan as S9; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-QUIZ: pin the late-1990s London label and link the two acts' members on the family tree; code checks the links against the source."
+    },
+    {
+     "id": "GENRE.11.04",
+     "title": "A Thursday night in London",
+     "teaches": "A club night at a London bar is named as nu-skool breaks' home; sources give 1996 or 1998 and differ on who coined the name.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.11.02"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)",
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 9"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-QUIZ: pin the London bar night and place both 1996 and 1998 dates and both naming claims; code accepts only answers keeping both."
+    },
+    {
+     "id": "GENRE.11.05",
+     "title": "The name on a sleeve, 1998",
+     "teaches": "Two 1998 mix compilations carried the name; the label is disputed.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.04"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-QUIZ: place the two 1998 compilations and mark the label as disputed; code checks the date and the disputed flag."
+    },
+    {
+     "id": "GENRE.11.06",
+     "title": "What was 'new' about it",
+     "teaches": "A dominant bass line, garage and drum-and-bass sounds, fewer hip-hop samples than big beat.",
+     "does": "daw",
+     "requires": [
+      "GENRE.11.04",
+      "RHYTHM.7.18"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-ABX: switch between a big beat and a nu-skool pattern with a dominant bass line and name what changed; code checks your answers."
+    },
+    {
+     "id": "GENRE.11.07",
+     "title": "The breaks tempo map",
+     "teaches": "Big beat 100-140, nu-skool 125-140, garage about 130, breaks overall 110-175.",
+     "does": "daw",
+     "requires": [
+      "GENRE.11.06",
+      "RHYTHM.1.10"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks; Breakbeat; Big beat; UK garage' (read for CURRICULUM.md plan as S1-S3, S8; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-GRID: drag big beat, nu-skool, garage and breaks overall onto the tempo ruler; code checks each range and plays a short example."
+    },
+    {
+     "id": "GENRE.11.08",
+     "title": "The labels, 1993-1998",
+     "teaches": "Several breaks labels founded between 1993 and 1998.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.04"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks; labels' (read for CURRICULUM.md plan as S1, S9; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE: place several breaks labels founded from 1993 to 1998 in order; code checks each year against the source."
+    },
+    {
+     "id": "GENRE.11.09",
+     "title": "Breaks on radio and cover mounts",
+     "teaches": "A radio show and magazine and club mix series carried breaks in 1999-2004.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.08"
+     ],
+     "sources": [
+      "Wikipedia, 'people and labels' (read for CURRICULUM.md plan as S9; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-QUIZ: place the radio show, magazine and mix series on 1999-2004; code checks the dates against the source."
+    },
+    {
+     "id": "GENRE.11.10",
+     "title": "Breaks and garage trade drums",
+     "teaches": "Garage's 2-step and breaks influenced each other around 2002.",
+     "does": "daw",
+     "requires": [
+      "GENRE.7.03",
+      "GENRE.11.06"
+     ],
+     "sources": [
+      "Wikipedia, 'UK garage' (read for CURRICULUM.md plan as S8; not in the folder)",
+      "Snoman 2009, ch. 13, pp. 273"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: blend a 2-step garage pattern with a breaks pattern step by step; code checks kick and snare positions against both reference patterns."
+    },
+    {
+     "id": "GENRE.11.11",
+     "title": "Progressive breaks",
+     "teaches": "Breaks with trance and orchestral writing, from around 1999.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.06"
+     ],
+     "sources": [
+      "Wikipedia, 'Breakbeat' (read for CURRICULUM.md plan as S2; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: place progressive breaks around 1999 on the tree and pick it by ear from plain breaks; code checks placement and answers."
+    },
+    {
+     "id": "GENRE.11.12",
+     "title": "Breaks in the charts",
+     "teaches": "Most UK chart entries for breaks acts in 2000-2004 sat low; a scene can fill clubs and not charts.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.08"
+     ],
+     "sources": [
+      "Wikipedia, 'people and labels' (read for CURRICULUM.md plan as S9; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-QUIZ + C-TIMELINE: plot breaks acts' 2000-2004 UK chart positions on a small chart drawn by code; code checks your reading of where most entries sat."
+    },
+    {
+     "id": "GENRE.11.13",
+     "title": "The breaks awards",
+     "teaches": "An international breakbeat awards ran from 2001 to at least 2015.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.08"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks; people and labels' (read for CURRICULUM.md plan as S1, S9; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE: place the breakbeat awards from 2001 to at least 2015; code checks the dates and marks the end date as open."
+    },
+    {
+     "id": "GENRE.11.14",
+     "title": "Breaks around the world",
+     "teaches": "Australia, Andalusia and the US South had their own breaks scenes.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.06"
+     ],
+     "sources": [
+      "Wikipedia, 'Breakbeat; people and labels' (read for CURRICULUM.md plan as S2, S9; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE: pin the Australian, Andalusian and US South breaks scenes on the world map; code checks each pin against the source."
+    },
+    {
+     "id": "GENRE.11.15",
+     "title": "The decline: an open question",
+     "teaches": "No read source explains why breaks faded after the mid-2000s; teach it as a question.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.12"
+     ],
+     "sources": [
+      "Wikipedia, 'people and labels' (read for CURRICULUM.md plan as S9; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: list possible reasons breaks faded and mark each as unanswered by the read sources; code checks that none is marked proven."
+    },
+    {
+     "id": "GENRE.11.16",
+     "title": "Dubstep arrives next door",
+     "teaches": "Dubstep grew from garage in the same city at the same time.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.15",
+      "GENRE.7.07"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 51-54",
+      "Wikipedia, 'Dubstep' (read for CURRICULUM.md plan as S8; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: place dubstep's growth from garage beside breaks on a London timeline; code checks the overlap against the source."
+    },
+    {
+     "id": "GENRE.11.17",
+     "title": "Where the people went",
+     "teaches": "Named moves of breaks artists after 2008.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.15"
+     ],
+     "sources": [
+      "Wikipedia, 'people and labels' (read for CURRICULUM.md plan as S9; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-QUIZ: drag named breaks artists' post-2008 moves onto the family tree; code checks each move against the source."
+    },
+    {
+     "id": "GENRE.11.18",
+     "title": "The break does not go away",
+     "teaches": "Hardcore breaks, Florida reunions and breaks in recent pop.",
+     "does": "daw",
+     "requires": [
+      "GENRE.11.17"
+     ],
+     "sources": [
+      "Wikipedia, 'Breakbeat hardcore; Breakbeat; Florida breaks' (read for CURRICULUM.md plan as S2, S4, S6; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-ABX: rebuild a break in a hardcore and a pop context, then spot the break in short examples by ear; code checks steps and answers."
+    },
+    {
+     "id": "GENRE.11.19",
+     "title": "Psybreaks",
+     "teaches": "Breakbeat rhythms in psychedelic downtempo.",
+     "does": "daw",
+     "requires": [
+      "GENRE.9.07",
+      "RHYTHM.3.21"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: build a breakbeat pattern at a psychill tempo under a pad; code checks the tempo and the break's kick and snare steps."
+    },
+    {
+     "id": "GENRE.11.20",
+     "title": "Tech-funk, acid breaks, electro breaks",
+     "teaches": "Breaks offshoots on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.06"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: place tech-funk, acid breaks and electro breaks on the breaks tree and match each to a short example; code checks answers."
+    },
+    {
+     "id": "GENRE.11.21",
+     "title": "Nu-funk, funky breaks, ghetto funk",
+     "teaches": "Breaks styles built on funk samples, on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.06",
+      "GENRE.3.04"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: place nu-funk, funky breaks and ghetto funk on the tree and match each to a short example; code checks answers."
+    },
+    {
+     "id": "GENRE.11.22",
+     "title": "Broken beat",
+     "teaches": "A London style mixing jazz, soul and broken rhythms, on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.06"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-GRID: pin broken beat in London and build a broken rhythm on the grid; code checks placement and plays your pattern."
+    },
+    {
+     "id": "GENRE.11.23",
+     "title": "Checkpoint: put breaks history in order",
+     "teaches": "Twelve events from 1969 to 2015, each with its source and how sure it is.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.11.04",
+      "GENRE.11.15",
+      "GENRE.3.06"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)",
+      "Hockman and Davies 2015, pp. 1"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-QUIZ: order twelve events from 1969 to 2015 and give each a source and a 'how sure' level; code scores all three."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.12",
+   "title": "IDM and glitch",
+   "summary": "Listening-oriented electronic music and the art of errors, the two halves of 'glitch-hop'.",
+   "interactive": "A claim sorter with two bins, 'checked in the Dancecult article' and 'AI report only', alongside a short IDM and glitch timeline. The learner sorts claims and orders events; code checks against the tags in the source list. An effects bench lets the learner hear stutters, buffer repeats and bit reduction one at a time.",
+   "lessons": [
+    {
+     "id": "GENRE.12.01",
+     "title": "IDM: a name with an argument",
+     "teaches": "The IDM name came from a 1993 online group; the music's makers often rejected it.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.05"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 2, 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1993 online group on the timeline and match makers' quoted reactions to the name; code checks against the source."
+    },
+    {
+     "id": "GENRE.12.02",
+     "title": "An album series, 1992-1994",
+     "teaches": "Eight albums from a Sheffield label presented electronic music for listening.",
+     "does": "read",
+     "requires": [
+      "GENRE.12.01"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 2-5"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: place the eight Sheffield albums from 1992 to 1994 in order; code checks the order and dates against the source."
+    },
+    {
+     "id": "GENRE.12.03",
+     "title": "Dance or don't dance?",
+     "teaches": "The label's own words, that you weren't supposed to dance to it, are read by one writer as irony.",
+     "does": "read",
+     "requires": [
+      "GENRE.12.02"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 2, 5-6"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the label's words and mark the writer's reading as 'the label said' or 'the writer interprets'; code checks the marks."
+    },
+    {
+     "id": "GENRE.12.04",
+     "title": "A label as identity",
+     "teaches": "The label built loyalty to its own brand and albums rather than to a dance scene.",
+     "does": "read",
+     "requires": [
+      "GENRE.5.05"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 7"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort label actions into 'built brand loyalty' or 'built scene loyalty'; code checks each against the source."
+    },
+    {
+     "id": "GENRE.12.05",
+     "title": "Glitch: from damaged CDs",
+     "teaches": "The report names an artist's 1980s and 1990s work with damaged CDs and a German group's mid-1990s albums.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place the damaged-CD work and the German group's albums, tagging each 'AI report only'; code checks dates and tags."
+    },
+    {
+     "id": "GENRE.12.06",
+     "title": "Clicks and cuts",
+     "teaches": "A German label's compilation series from 2000 gave the style a name, per the report.",
+     "does": "read",
+     "requires": [
+      "GENRE.12.05"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 2000 compilation series and tag the naming claim as from the report; code checks the date and tag."
+    },
+    {
+     "id": "GENRE.12.07",
+     "title": "An essay on failure, 2000",
+     "teaches": "A 2000 journal essay on 'the aesthetics of failure' is cited as glitch's theory; read the essay itself.",
+     "does": "read",
+     "requires": [
+      "GENRE.12.05"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2, 11"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-TIMELINE: place the 2000 essay on the timeline and mark whether you have read the essay itself; code checks the date."
+    },
+    {
+     "id": "GENRE.12.08",
+     "title": "Minimal digital artists",
+     "teaches": "Artists working with sine tones, data and digital errors are named by the report.",
+     "does": "read",
+     "requires": [
+      "GENRE.12.06"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM + C-QUIZ: hear sine tones and digital errors on the analyser, then tag the named artists as 'report only'; code checks the tags."
+    },
+    {
+     "id": "GENRE.12.09",
+     "title": "Microsound and lowercase",
+     "teaches": "Very quiet and very short sounds as music, on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.12.06",
+      "GRAIN.2"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-METER + C-ABX: find the quietest and shortest sounds you can hear in a microsound example; code measures level and length of what you marked."
+    },
+    {
+     "id": "GENRE.12.10",
+     "title": "Drill 'n' bass and breakcore",
+     "teaches": "IDM and breakcore producers took breakbeat editing to extremes, per the thesis's brief mention.",
+     "does": "read",
+     "requires": [
+      "GENRE.12.01",
+      "RHYTHM.8.07"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2 Breakbeat usage', p. 110"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: edit a break into fast drill 'n' bass rolls and stutters; code checks edit density and tags the thesis mention as brief."
+    },
+    {
+     "id": "GENRE.12.11",
+     "title": "Braindance",
+     "teaches": "A label's name for its own blend of IDM and dance music, on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.12.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: place braindance on the family tree and pick a short example by ear; code checks placement and answers."
+    },
+    {
+     "id": "GENRE.12.12",
+     "title": "Glitch as technique",
+     "teaches": "Stutters, buffer repeats, bit and rate reduction and cuts: the techniques behind the name.",
+     "does": "daw",
+     "requires": [
+      "FX.9",
+      "RHYTHM.8.24"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-ABX: add a stutter, buffer repeat, bit reduction or cut to a loop and name each by ear; code checks your answers."
+    },
+    {
+     "id": "GENRE.12.13",
+     "title": "Transformed samples",
+     "teaches": "One typology's fourth category: samples changed until the source no longer matters.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.14"
+     ],
+     "sources": [
+      "Ratcliffe 2014, Dancecult 6(1), pp. 98-99"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: transform a sample step by step until its source is unrecognisable, then sort it into the typology's fourth kind; code checks the sort."
+    },
+    {
+     "id": "GENRE.12.14",
+     "title": "Checkpoint: IDM and glitch",
+     "teaches": "Sort claims into checked, from the Dancecult article, and unchecked, from the AI report.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.12.02",
+      "GENRE.12.06",
+      "GENRE.1.13"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 2-7",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-2"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: sort claims into 'checked, Dancecult article' and 'unchecked, AI report'; code scores each against the source list."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.13",
+   "title": "Glitch-hop",
+   "summary": "Hip-hop tempo, glitch editing and bass music; every fact here rests on an AI-written report and must be checked.",
+   "interactive": "Every card in this unit carries an 'unchecked' badge until the learner finds a primary source for it. The learner orders events on a timeline, sorts the two meanings of glitch-hop, and builds edited drums at 90-115 BPM; code checks order, tempo and edit positions, and says plainly that it cannot confirm the facts themselves.",
+   "lessons": [
+    {
+     "id": "GENRE.13.01",
+     "title": "Two meanings of glitch-hop",
+     "teaches": "The name covers an early-2000s abstract hip-hop with glitch, and a later festival bass music at 100-115 BPM.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.13",
+      "GENRE.12.06"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-4, 10"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: sort descriptions into the early-2000s or the later 100-115 BPM meaning of glitch-hop; code checks each and marks it unchecked."
+    },
+    {
+     "id": "GENRE.13.02",
+     "title": "European roots",
+     "teaches": "German and other European acts mixed glitch with hip-hop around 2000, per the report.",
+     "does": "read",
+     "requires": [
+      "GENRE.13.01"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: pin German and other European acts around 2000, each tagged 'AI report only'; code checks pins and tags against the report."
+    },
+    {
+     "id": "GENRE.13.03",
+     "title": "2005: a name on a record",
+     "teaches": "The report says a 2005 Tipper release title is credited, on his own site, with naming the later style.",
+     "does": "read",
+     "requires": [
+      "GENRE.13.01"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 4"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 2005 release and mark the naming claim as 'report says, artist's site cited'; code checks the mark."
+    },
+    {
+     "id": "GENRE.13.04",
+     "title": "Found sound, 2007",
+     "teaches": "A 2007 album built from recorded sounds is named as an influence.",
+     "does": "read",
+     "requires": [
+      "GENRE.13.01"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 4"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-TIMELINE: build a loop from recorded everyday sounds and place the 2007 album on the timeline; code checks the date."
+    },
+    {
+     "id": "GENRE.13.05",
+     "title": "Los Angeles",
+     "teaches": "The LA beat scene's club and label as a parallel branch.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.15"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 5"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: link the LA club and label as a parallel branch on the glitch-hop tree; code checks the link against the report."
+    },
+    {
+     "id": "GENRE.13.06",
+     "title": "A band and an album, 2006-2010",
+     "teaches": "A Los Angeles group formed in 2006 released a 2010 album that reached a wide audience.",
+     "does": "read",
+     "requires": [
+      "GENRE.13.05"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 5"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 2006 group and its 2010 album on the timeline, tagged as report-sourced; code checks dates and tags."
+    },
+    {
+     "id": "GENRE.13.07",
+     "title": "Labels: 2002 to 2015",
+     "teaches": "Four labels are named as homes for the style.",
+     "does": "read",
+     "requires": [
+      "GENRE.13.01"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 8-9"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: place four labels from 2002 to 2015 in order; code checks each against the report and marks them unchecked."
+    },
+    {
+     "id": "GENRE.13.08",
+     "title": "Festivals",
+     "teaches": "Festivals from 1999 on in Canada and the US carried the music.",
+     "does": "read",
+     "requires": [
+      "GENRE.13.01"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 8-9"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: pin Canadian and US festivals from 1999 on the map; code checks each pin and year against the report."
+    },
+    {
+     "id": "GENRE.13.09",
+     "title": "Sound systems at festivals",
+     "teaches": "The report names a speaker maker linked with the scene; what such a maker says is the maker's view.",
+     "does": "read",
+     "requires": [
+      "GENRE.13.08",
+      "ROOM.7"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 8-9"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: sort statements about the speaker maker into 'maker's view' or 'independent fact'; code checks each against the report."
+    },
+    {
+     "id": "GENRE.13.10",
+     "title": "Neurohop and halftime",
+     "teaches": "A heavier offshoot around 2011-12, and the halftime style that followed.",
+     "does": "read",
+     "requires": [
+      "GENRE.13.01"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 10"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-GRID: place neurohop around 2011-12 and halftime after it, then build a halftime beat; code checks dates and snare position."
+    },
+    {
+     "id": "GENRE.13.11",
+     "title": "Midtempo bass, purple sound, wave",
+     "teaches": "Neighbouring styles on the owner's list.",
+     "does": "read",
+     "requires": [
+      "GENRE.13.10"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: place midtempo bass, purple sound and wave on the tree and match each to a short example; code checks answers."
+    },
+    {
+     "id": "GENRE.13.12",
+     "title": "Glitch-hop drums",
+     "teaches": "Hip-hop drums at 90-115 with edits and stutters.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.17",
+      "RHYTHM.8.24"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1, 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: build hip-hop drums at 90-115 BPM and add edits and stutters; code checks tempo and the position of each edit."
+    },
+    {
+     "id": "GENRE.13.13",
+     "title": "Techniques the report lists",
+     "teaches": "Per-hit swing, slicing, stutters, granular texture, stepped modulation, layered bass and resampling; none is tied to any artist.",
+     "does": "daw",
+     "requires": [
+      "GENRE.13.12",
+      "GRAIN.3",
+      "SAMPLE.5"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-GRID: apply swing, slicing, stutters, granular texture, stepped modulation, layered bass and resampling one at a time; code checks each is applied."
+    },
+    {
+     "id": "GENRE.13.14",
+     "title": "Scholarly reading on glitch",
+     "teaches": "The report lists three academic sources; finding and reading them is how the unit gets checked.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.13"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 11"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: find each of the report's three academic sources and mark it found and read, or not found; code keeps the tally."
+    },
+    {
+     "id": "GENRE.13.15",
+     "title": "Checkpoint: check three claims",
+     "teaches": "Pick three facts from this unit and find a primary source for each, or mark them unconfirmed.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.13.03",
+      "GENRE.13.07",
+      "GENRE.13.14"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-11"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: pick three facts from this unit and enter a primary source or mark them unconfirmed; code checks each source exists in the source list."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.14",
+   "title": "Psydub, psybass and the Tipper lineage",
+   "summary": "Psychedelic downtempo and what is documented, and what is only inferred, about Tipper's background.",
+   "interactive": "A lineage map with three kinds of link, documented, inferred and unknown. The learner drags names and styles onto the map and sets each link's type; code checks the type against the report's own wording and shows the source. A short example plays for each style, and no link claims how Tipper made any sound.",
+   "lessons": [
+    {
+     "id": "GENRE.14.01",
+     "title": "What psydub is",
+     "teaches": "Psydub joins psytrance sounds with dub reggae, usually at slow tempos.",
+     "does": "read",
+     "requires": [
+      "GENRE.9.07"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 35-38"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ABX: blend a psytrance texture with a dub bass and delay at a slow tempo, then pick psydub examples by ear; code checks answers."
+    },
+    {
+     "id": "GENRE.14.02",
+     "title": "Designer dub",
+     "teaches": "Unlike classic dub, psydub is usually written as dub from the start rather than remixed from a reggae track.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.01",
+      "GENRE.3.11"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-QUIZ: compare a dub remix and a 'designer dub' piece and sort which was written as dub; code checks the sort against the source."
+    },
+    {
+     "id": "GENRE.14.03",
+     "title": "Psybient, psybreaks, psybass",
+     "teaches": "Three related tags: ambient roots, breakbeat percussion, and crossover with dubstep or trap.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.01"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: place psybient, psybreaks and psybass on the tree and match each to its root; code checks placements and plays a short example."
+    },
+    {
+     "id": "GENRE.14.04",
+     "title": "Psydub in the south of England",
+     "teaches": "The article lists psydub acts based in the south of England.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.01"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: pin the article's south-of-England psydub acts on the map; code checks each pin against the article."
+    },
+    {
+     "id": "GENRE.14.05",
+     "title": "Trip-hop and psychill in Bristol",
+     "teaches": "Two Bristol producers placed their work between trip-hop and psychill.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.01",
+      "GENRE.8.09"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 40-41"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: place two Bristol producers on a line between trip-hop and psychill; code checks positions against the source."
+    },
+    {
+     "id": "GENRE.14.06",
+     "title": "Made fit for psy events",
+     "teaches": "Psydub is described as a genre from outside psytrance given psychedelic traits to fit its events.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.01"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 41-42"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort traits into 'came from outside psytrance' or 'added to fit psy events'; code checks each against the source."
+    },
+    {
+     "id": "GENRE.14.07",
+     "title": "Tipper: what is documented",
+     "teaches": "What the reports can show with a source: releases, a named genre title, a retirement announced in 2024 with final shows in 2025.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.13"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 4, 11",
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-2"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place documented releases, the genre title, the 2024 announcement and 2025 final shows; code checks each date and source."
+    },
+    {
+     "id": "GENRE.14.08",
+     "title": "Influence or inference?",
+     "teaches": "Only one influence in the report is cited in an interview; the rest is inference, as the report itself says.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.07"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1, 11"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: tag each influence in the report as interview-cited or inferred; code checks the tags against the report's own wording."
+    },
+    {
+     "id": "GENRE.14.09",
+     "title": "Documented collaborators",
+     "teaches": "A split release in 2004 and later collaborations are documented.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.07"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1, 7, 9"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: place the 2004 split release and later collaborations on the lineage map as documented links; code checks dates and sources."
+    },
+    {
+     "id": "GENRE.14.10",
+     "title": "Festival line-ups he curated",
+     "teaches": "Line-ups at events under his name from 2016 included psybient and atmospheric drum and bass acts.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.07"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 2, 5-7",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 8-9"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-ABX: add acts from his curated line-ups from 2016 to the map and hear a short psybient or atmospheric example; code checks dates."
+    },
+    {
+     "id": "GENRE.14.11",
+     "title": "The one cited influence",
+     "teaches": "A 1979 rock album is the only influence the report sources to an interview.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.08"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1, 10"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1979 album on the lineage map as the one interview-cited influence; code checks the date and link type."
+    },
+    {
+     "id": "GENRE.14.12",
+     "title": "Indian classical and the Asian Underground",
+     "teaches": "The report infers links to Indian classical music and late-1990s British Asian electronic music; unconfirmed.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.08",
+      "RHYTHM.10.01"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 7-8"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: add Indian classical and Asian Underground links to the map, typed 'inferred, unconfirmed'; code checks the link type."
+    },
+    {
+     "id": "GENRE.14.13",
+     "title": "Psybient neighbours",
+     "teaches": "Shared festival bills with psybient acts are documented; influence is not.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.10",
+      "GENRE.9.08"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 2, 5-6",
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: link psybient acts by shared bills, choosing 'documented bill' not 'influence'; code checks the link type."
+    },
+    {
+     "id": "GENRE.14.14",
+     "title": "Atmospheric drum and bass",
+     "teaches": "An atmospheric drum and bass DJ appears on his line-ups; the earlier scene is in the thesis.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.10",
+      "GENRE.10.18"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 2, 8",
+      "Hockman 2013, '2.4.4.1', pp. 62-67"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: connect the line-up's atmospheric drum and bass DJ to the earlier scene in the thesis; code checks the link and dates."
+    },
+    {
+     "id": "GENRE.14.15",
+     "title": "Nu-skool breaks",
+     "teaches": "The report places him near late-1990s London breaks; unconfirmed.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.08",
+      "GENRE.11.04"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 9"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place him near late-1990s London breaks with an 'unconfirmed' link; code checks the link type against the report."
+    },
+    {
+     "id": "GENRE.14.16",
+     "title": "The dub line",
+     "teaches": "The report draws a line from 1970s dub engineers to psydub; it is inference.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.08",
+      "GENRE.3.11"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 9"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: draw the line from 1970s dub engineers to psydub and type each link 'inferred'; code checks the link types."
+    },
+    {
+     "id": "GENRE.14.17",
+     "title": "Temple bass, global bass, psystep",
+     "teaches": "Styles on the owner's list near this lineage.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: place temple bass, global bass and psystep on the lineage map and hear a short example of each; code checks placement."
+    },
+    {
+     "id": "GENRE.14.18",
+     "title": "Project: draw the lineage",
+     "teaches": "Draw the lineage as a map, marking each link documented, inferred or unknown, with its source.",
+     "does": "project",
+     "requires": [
+      "GENRE.14.08",
+      "GENRE.14.09",
+      "GENRE.14.13",
+      "GENRE.14.15",
+      "GENRE.14.16"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-11",
+      "Charles 2020, Dancecult 12(1), pp. 35-44"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-TIMELINE: draw the full lineage map with every link typed and sourced; code checks every link has a type and a source, or is marked unknown."
+    },
+    {
+     "id": "GENRE.14.19",
+     "title": "Checkpoint: documented or inferred?",
+     "teaches": "Sort twenty statements about the lineage into documented, inferred and unknown.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.14.08",
+      "GENRE.14.11",
+      "GENRE.14.12"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-11"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: sort twenty statements into documented, inferred and unknown; code scores each against the report's wording."
+    }
+   ]
+  },
+  {
+   "id": "GENRE.15",
+   "title": "Write a track in a style",
+   "summary": "One eight-step method, then guided sketches in the learner's styles, written for this app and never copied from a record.",
+   "interactive": "A guided writing studio: a listening map sheet first, then drums, bass, harmony, sounds, techniques and arrangement, one step at a time. Code checks what it can measure (tempo, bar count, sections, swing, loudness, clipping) and says clearly that style feel and taste are for the learner to judge against a reference.",
+   "lessons": [
+    {
+     "id": "GENRE.15.01",
+     "title": "A listening map",
+     "teaches": "Listen to five tracks of a style and fill a sheet: tempo, feel, structure, palette.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.1.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-TAP: for five tracks, tap the tempo and mark sections on a listening map, then fill feel and palette; code checks tempo and section marks."
+    },
+    {
+     "id": "GENRE.15.02",
+     "title": "The style's drums",
+     "teaches": "Write the style's typical pattern and its variations.",
+     "does": "daw",
+     "requires": [
+      "GENRE.15.01",
+      "RHYTHM.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235-352"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: write the style's main drum pattern and two variations; code checks tempo, step positions and swing against the style's stated ranges."
+    },
+    {
+     "id": "GENRE.15.03",
+     "title": "The style's bass",
+     "teaches": "The role and design of the low end in the style.",
+     "does": "synth",
+     "requires": [
+      "GENRE.15.01",
+      "DESIGN.2",
+      "MIX.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18, pp. 352",
+      "Snoman 2009, ch. 11, pp. 241"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: design a bass for the style and check its low end on the analyser; code measures pitch range and sub level."
+    },
+    {
+     "id": "GENRE.15.04",
+     "title": "Harmony and melody",
+     "teaches": "Typical scales, chords and motifs of the style.",
+     "does": "piano",
+     "requires": [
+      "GENRE.15.01",
+      "THEORY.12"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-PIANO + C-CHORD: play the style's scale, chords and a short motif on the keyboard; code checks the notes are in key and the chords are named right."
+    },
+    {
+     "id": "GENRE.15.05",
+     "title": "Signature sounds",
+     "teaches": "The two or three sounds that say the style's name.",
+     "does": "synth",
+     "requires": [
+      "GENRE.15.01",
+      "DESIGN.1"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-MATCH + C-RACK: rebuild two or three signature sounds of the style from a target; code scores the match on spectrum and envelope."
+    },
+    {
+     "id": "GENRE.15.06",
+     "title": "Signature techniques",
+     "teaches": "The processing or editing the style is known for, without claiming how any artist did it.",
+     "does": "daw",
+     "requires": [
+      "GENRE.15.01"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7",
+      "Hockman 2013, '3.2.4', pp. 123-130"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-ABX: apply the style's known processing or edits to a loop and name each by ear; code checks answers, claiming nothing about any artist."
+    },
+    {
+     "id": "GENRE.15.07",
+     "title": "Arrangement",
+     "teaches": "How a track in the style unfolds, section by section.",
+     "does": "daw",
+     "requires": [
+      "GENRE.15.01",
+      "ARRANGE.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12, pp. 268-270",
+      "Snoman 2009, ch. 13, pp. 282",
+      "Snoman 2009, ch. 18, pp. 357"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: lay out a track in the style section by section beside a reference's sections; code checks section count and bar lengths."
+    },
+    {
+     "id": "GENRE.15.08",
+     "title": "Write one: method",
+     "teaches": "A guided 16-bar sketch, then a full arrangement.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.02",
+      "GENRE.15.03",
+      "GENRE.15.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235-358"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-STUDIO: write a guided 16-bar sketch, then extend it to a full arrangement; code checks tempo, bars, sections and clipping; feel is yours."
+    },
+    {
+     "id": "GENRE.15.09",
+     "title": "Write: glitch-hop",
+     "teaches": "A glitch-hop sketch at 100-110 with edited drums and moving mid bass.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.08",
+      "GENRE.13.13"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1, 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-GRID: write a glitch-hop sketch at 100-110 with edited drums and moving mid bass; code checks tempo, edits and bass movement."
+    },
+    {
+     "id": "GENRE.15.10",
+     "title": "Write: nu-skool breaks",
+     "teaches": "A breaks sketch at 130-135 with a chopped break and a dominant bass line.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.08",
+      "GENRE.11.06",
+      "RHYTHM.8.27"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)",
+      "Hockman 2013, '3.2.4', pp. 123-130"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-GRID: write a breaks sketch at 130-135 with a chopped break and dominant bass; code checks tempo, chops and bass level."
+    },
+    {
+     "id": "GENRE.15.11",
+     "title": "Write: psydub",
+     "teaches": "A psydub sketch with a dub bass line, delay throws and psychedelic textures.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.08",
+      "GENRE.14.01",
+      "FX.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 35-44"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-MIXER: write a psydub sketch with a dub bass and delay throws; code checks tempo and that delay sends are used; texture is yours to judge."
+    },
+    {
+     "id": "GENRE.15.12",
+     "title": "Write: atmospheric jungle",
+     "teaches": "An atmospheric jungle sketch at 165 with a chopped break, half-time bass and pads.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.08",
+      "GENRE.10.18",
+      "RHYTHM.8.27"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.4.1', pp. 62-67",
+      "Snoman 2009, ch. 18, pp. 349-357"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-GRID: write an atmospheric jungle sketch at 165 with a chopped break, half-time bass and pads; code checks tempo, chops and bass rate."
+    },
+    {
+     "id": "GENRE.15.13",
+     "title": "Write: early dubstep",
+     "teaches": "A 140 BPM half-time sketch with sub weight and space.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.08",
+      "GENRE.7.08"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 55-56",
+      "Snoman 2009, ch. 13, pp. 273"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-GRID: write a 140 BPM half-time sketch with sub weight; code checks tempo, snare on 3 and sub level; space is yours to judge."
+    },
+    {
+     "id": "GENRE.15.14",
+     "title": "Write: trip-hop",
+     "teaches": "A slow, lo-fi break sketch.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.08",
+      "GENRE.8.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16, pp. 313-327"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-GRID: write a slow lo-fi break sketch with reduced bit depth and rate; code checks tempo and the reduction settings."
+    },
+    {
+     "id": "GENRE.15.15",
+     "title": "Write: psybreaks",
+     "teaches": "A breakbeat pattern under psychill textures at 100-115.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.08",
+      "GENRE.11.19"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-GRID: write a breakbeat under psychill textures at 100-115; code checks tempo and break steps; textures are yours to judge."
+    },
+    {
+     "id": "GENRE.15.16",
+     "title": "Write: a bass track on a tal",
+     "teaches": "A downtempo bass sketch whose percussion follows a 7- or 10-beat tal with a tihai into the drop.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.08",
+      "RHYTHM.10.32"
+     ],
+     "sources": [
+      "Clayton 2000, '5.1.1; 10.3.4', pp. 57-59, 169-170"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-TAP: set percussion to a 7- or 10-beat tal with a tihai landing on the drop; code checks the cycle length and where the tihai lands."
+    },
+    {
+     "id": "GENRE.15.17",
+     "title": "Capstone: your own psychedelic bass track",
+     "teaches": "A full track drawing on the Tipper lineage map, with every borrowed idea named and nothing copied.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.09",
+      "GENRE.15.11",
+      "GENRE.14.18"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-11",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-STUDIO: write a full track using your lineage map and list every borrowed idea; code checks structure, loudness and that each idea is named."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Both 'Research Report 2026' documents (glitch-hop; Tipper's influences) are AI-written. Every fact taken from them is marked 'partly' and must be checked against primary sources (artist sites, label discographies, interviews, the academic works they list) before it is taught.",
+  "Nu-skool breaks history (GENRE.11) rests on Wikipedia pages read for the earlier plan (S1-S9), which are not in the folder; it needs the Resident Advisor 2002 feature, label and artist pages, the two 2019 retrospectives and Reynolds's 'Energy Flash'.",
+  "A general history of electronic music before 1980 (tape music, early synthesizers): nothing in the folder. A survey history would fill GENRE.2.",
+  "House, techno, garage and trance history rest mainly on Snoman 2009, a practitioner manual with known errors (a misspelled name, a tempo story for 1992 that conflicts with Hockman 2013). Needs a scholarly club-music history (e.g. Reynolds, Brewster and Broughton).",
+  "Many owner-listed genres have no text: organic house, dub techno, Suomisaundi, Zenonesque, deep dubstep, psystep, boom bap, turntablism, microsound/lowercase, braindance, midtempo bass, purple sound, tech-funk, nu-funk, broken beat, sambass, temple/global bass, space ambient, organic downtempo.",
+  "Dub reggae history: only a footnote in Charles 2020. Needs Veal 2007 'Dub' or a similar book.",
+  "Harmony, melody and signature sounds per style (GENRE.15 template steps 4-5): nothing in the folder describes them reliably.",
+  "Tipper: no interview or primary document in the folder. Never state how he made a sound or what he intended; teach influence links only as documented, inferred or unknown.",
+  "Glitch history (GENRE.12): the AI report names Cascone 2000 and other academic works; those should be added to the folder."
+ ]
+}

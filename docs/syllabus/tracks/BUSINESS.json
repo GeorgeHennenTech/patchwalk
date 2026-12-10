@@ -1,0 +1,828 @@
+{
+ "track": "BUSINESS",
+ "title": "Releasing and working with others",
+ "summary": "How music gets from a finished master to listeners and DJs, how remixes and samples are cleared, and how to work well with collaborators. None of this is legal advice: laws differ by country and change, the main book is UK-based and from 2009, and every lesson says so and names what needs a current source.",
+ "units": [
+  {
+   "id": "BUSINESS.1",
+   "title": "Publishing and promotion",
+   "summary": "Getting a release out and heard, then and now.",
+   "interactive": "A release path drawn as a row of stages, from making the track to promotion, with a 'then (2009)' and 'now' view. The learner drags tasks into the right stage and works through small money examples such as an advance being paid back; code checks the order and the arithmetic. Every screen carries a 'not legal advice' note.",
+   "lessons": [
+    {
+     "id": "BUSINESS.1.01",
+     "title": "How to use these lessons",
+     "teaches": "These lessons explain ideas and words you will meet, not what to do in your case; laws and deals differ by country and change, so check current local sources or a qualified adviser. Not legal advice.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 425-426"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: read how to use these lessons and answer when to seek a local source or adviser; code checks each answer."
+    },
+    {
+     "id": "BUSINESS.1.02",
+     "title": "Copyright starts when you make the work",
+     "teaches": "In many countries a piece is protected as soon as it is fixed; what matters is being able to show it is yours and when. Learn why dated records of your projects help, and why posting yourself a copy is weak proof. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 425-426"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: rank kinds of dated project records from strong to weak proof; code checks the ranking and shows why posting yourself a copy is weak."
+    },
+    {
+     "id": "BUSINESS.1.03",
+     "title": "Protecting an artist name",
+     "teaches": "Checking and registering an artist or project name can avoid disputes later; how it is done depends on the country. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', p. 425"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: put the steps of checking and registering an artist name in order; code checks the order and notes it varies by country."
+    },
+    {
+     "id": "BUSINESS.1.04",
+     "title": "What a record label expects",
+     "teaches": "A 2009 view of what labels expect from artists signed to them, and why some artists stay independent. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', 'Record Companies and Contracts', pp. 426-428"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: sort the 2009 author's label expectations into artist duties or label duties; code checks each against the source."
+    },
+    {
+     "id": "BUSINESS.1.05",
+     "title": "Sending music to a label",
+     "teaches": "Send your best short selection, clearly labelled with contact details, to labels that release your style. The 2009 advice about physical formats is dated; check each label's current submission rules. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 428-429"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: build a label submission checklist from good and bad options; code checks your picks and flags the dated 2009 format advice."
+    },
+    {
+     "id": "BUSINESS.1.06",
+     "title": "Meeting a label before signing",
+     "teaches": "Never agree to a contract on the phone or by post without understanding it; meet, ask and take advice. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 429-430"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: choose the safe next step in five 'a label calls you' scenarios; code checks each choice against the lesson's rule."
+    },
+    {
+     "id": "BUSINESS.1.07",
+     "title": "Licensing a track instead of signing",
+     "teaches": "A licensing deal lends a recording to a label for a set time and territory, which leaves you freer than a full signing. Learn the difference in outline. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.06"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 430-431"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: sort deal terms into licensing or full signing; code checks each and shows time and territory on a code-drawn bar."
+    },
+    {
+     "id": "BUSINESS.1.08",
+     "title": "Advances and recoupment",
+     "teaches": "An advance is paid back out of your royalties before you earn more, and costs like videos may be recouped too. Work through a simple example. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 434-435"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: enter royalties until an advance and video cost are paid back; code checks your sums and draws the recoupment line."
+    },
+    {
+     "id": "BUSINESS.1.09",
+     "title": "The independent release, 2009 style",
+     "teaches": "Test pressings, a pressing plant, labels and sleeves: one author's costing of a self-released vinyl single. Learn the steps as history and as a model for budgeting. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', 'Independent Release', pp. 436-443"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: order the self-release steps and total a simple vinyl budget; code checks the order and the arithmetic."
+    },
+    {
+     "id": "BUSINESS.1.10",
+     "title": "What a distributor does",
+     "teaches": "A distributor gets releases into shops and services and takes a share for it; in 2009 terms that meant records, today mostly digital services. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 439-440, 444"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: trace a release from artist to shop then and to services now; code checks the path and works out the distributor's share."
+    },
+    {
+     "id": "BUSINESS.1.11",
+     "title": "Promotion through mail-outs and promo companies",
+     "teaches": "Promotion companies send releases to DJs and press before release and collect their reactions. Learn how the 2009 system worked.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 442-443",
+      "Snoman 2009, ch. 23 'A DJ's Perspective', pp. 467-469"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: order the 2009 promo campaign from mail-out to reaction sheets; code checks the order against the source."
+    },
+    {
+     "id": "BUSINESS.1.12",
+     "title": "Artwork and packaging",
+     "teaches": "Artwork and packaging present the release and must meet the format's specifications.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', 'Packaging; Artwork', pp. 433, 440-441"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: check sample artwork files against format specifications; code checks size and shape against the specs you are given."
+    },
+    {
+     "id": "BUSINESS.1.13",
+     "title": "Selling and promoting online in 2009",
+     "teaches": "One author's 2009 advice on artist websites, previews and online labels. Read it as history and compare with what artists do now.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', 'Distributing via the Internet', pp. 444-447"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: sort 2009 online tactics into 'still common', 'changed' or 'unknown, check now'; code checks against the source."
+    },
+    {
+     "id": "BUSINESS.1.14",
+     "title": "Charts and playlists",
+     "teaches": "How sales charts were compiled in the UK in 2009, and why chart rules differ by country and era.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', 'Music Charts and Play Lists (UK Only)', pp. 447-448"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: answer how 2009 UK charts were compiled and why rules differ; code checks each answer against the source."
+    },
+    {
+     "id": "BUSINESS.1.15",
+     "title": "Promotion today",
+     "teaches": "Streaming playlists, social media, mailing lists and community platforms now carry most promotion for independent bass-music artists.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.13"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: match each promotion channel to what it does for an independent artist; code checks the matches."
+    },
+    {
+     "id": "BUSINESS.1.16",
+     "title": "Checkpoint: release basics",
+     "teaches": "Questions on deals, advances, licensing and distribution, with the reminder that this is not legal advice.",
+     "does": "quiz",
+     "requires": [
+      "BUSINESS.1.08",
+      "BUSINESS.1.07",
+      "BUSINESS.1.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 425-448"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: answer deal, advance, licensing and distribution questions; code scores each and links misses back to their lesson."
+    }
+   ]
+  },
+  {
+   "id": "BUSINESS.2",
+   "title": "Remixes and sample clearance",
+   "summary": "Remixing someone else's work, and getting permission for samples.",
+   "interactive": "A remix bench: the learner maps an original's sections, finds its tempo by tapping, and rephrases a permitted vocal in the arrangement view. Code checks section marks, measured tempo and phrase timing. A clearance flowchart asks scenario questions about who owns what; code checks the answers, with a 'not legal advice' note.",
+   "lessons": [
+    {
+     "id": "BUSINESS.2.01",
+     "title": "Why remixes exist",
+     "teaches": "Remixes promote a record in new scenes and pay both the original owner and the remixer. Learn how the role grew.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', pp. 449-450"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: trace who gets paid when a remix is released and how it reaches new scenes; code checks each answer."
+    },
+    {
+     "id": "BUSINESS.2.02",
+     "title": "Getting the parts",
+     "teaches": "Official remixes come with stems or multitracks; learn what to ask for and what format to expect.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.2.01",
+      "MIX.13.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', 'Session Tapes', pp. 450-452"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: pick what to ask for from a list of parts and formats; code checks your stems request against the lesson's checklist."
+    },
+    {
+     "id": "BUSINESS.2.03",
+     "title": "Official remixes and bootlegs",
+     "teaches": "Remixing without permission and releasing it infringes the owners' rights even if it is popular. Learn the risks in outline. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.2.01",
+      "SAMPLE.7"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', 'Bootlegs and Internet Remixing', pp. 452-453"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: sort scenarios into official remix or bootleg and name the risk; code checks each answer."
+    },
+    {
+     "id": "BUSINESS.2.04",
+     "title": "Mapping the original",
+     "teaches": "Write out the original's sections and parts before deciding what to keep. Map a track you want to remix.",
+     "does": "daw",
+     "requires": [
+      "BUSINESS.2.01",
+      "ARRANGE.1"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', pp. 454-455"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: mark the sections and parts of a track you want to remix; code checks your section marks against detected changes and bar counts."
+    },
+    {
+     "id": "BUSINESS.2.05",
+     "title": "Finding the original tempo",
+     "teaches": "Work out the original tempo, and whether it drifts, before stretching parts. Find the tempo of three songs.",
+     "does": "daw",
+     "requires": [
+      "BUSINESS.2.04",
+      "RHYTHM.1"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', pp. 455-457"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: tap along to three songs to find their tempo and whether it drifts; code measures your taps and compares with its own beat detection."
+    },
+    {
+     "id": "BUSINESS.2.06",
+     "title": "Stretching and re-phrasing a vocal",
+     "teaches": "Slice a vocal into phrases, stretch it to the new tempo and rebuild the line. Rephrase a short a cappella you have permission to use.",
+     "does": "daw",
+     "requires": [
+      "BUSINESS.2.05",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', pp. 457-461"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: slice a permitted a cappella into phrases, stretch to a new tempo and rebuild the line; code checks phrase timing against the grid."
+    },
+    {
+     "id": "BUSINESS.2.07",
+     "title": "Arranging a remix for DJs",
+     "teaches": "One author's bar-by-bar remix plan: drum intro, bass, a first drop, a breakdown and an outro that mixes out.",
+     "does": "daw",
+     "requires": [
+      "BUSINESS.2.04",
+      "ARRANGE.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', 'Arranging', pp. 461-463"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: lay out a drum intro, bass, first drop, breakdown and mix-out outro bar by bar; code checks order and phrase lengths."
+    },
+    {
+     "id": "BUSINESS.2.08",
+     "title": "Remix fees, royalties and deadlines",
+     "teaches": "Remix deals usually set a fee or royalty and a delivery deadline; be sure you can meet it before agreeing. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.2.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', 'Contracts', pp. 463-464"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: read a remix deal summary and pick the fee, royalty and deadline; code checks the answers and whether your schedule meets the deadline."
+    },
+    {
+     "id": "BUSINESS.2.09",
+     "title": "Clearing a sample",
+     "teaches": "A sample can involve two owners, the recording and the composition; both must agree. Learn the steps of a clearance request. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "SAMPLE.7"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', 'Clearing Samples', pp. 464-466"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: follow a clearance flowchart for one sample, naming both owners; code checks each step in order."
+    },
+    {
+     "id": "BUSINESS.2.10",
+     "title": "What happens with uncleared samples",
+     "teaches": "If an uncleared sample is found after release, the owners hold the power in any negotiation and may take most of the income. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.2.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', p. 465"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: pick the likely outcome in uncleared-sample scenarios found after release; code checks each answer."
+    },
+    {
+     "id": "BUSINESS.2.11",
+     "title": "What a sample-pack licence lets you do",
+     "teaches": "Sample packs come with licences that allow some uses and forbid others; read them before releasing. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.2.09"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: read a sample-pack licence summary and mark uses as allowed or forbidden; code checks each mark against the licence."
+    },
+    {
+     "id": "BUSINESS.2.12",
+     "title": "Checkpoint: remixes and samples",
+     "teaches": "Scenario questions on official remixes, bootlegs and clearance, with the reminder that this is not legal advice.",
+     "does": "quiz",
+     "requires": [
+      "BUSINESS.2.03",
+      "BUSINESS.2.09",
+      "BUSINESS.2.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', pp. 449-466"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: answer scenario questions on remixes, bootlegs and clearance; code scores each and links misses to their lesson."
+    }
+   ]
+  },
+  {
+   "id": "BUSINESS.3",
+   "title": "What DJs need from a track",
+   "summary": "Making tracks that DJs can find, mix and play.",
+   "interactive": "A two-deck mixing lab: the learner matches tempos, blends two tracks and builds DJ-friendly intros and outros. Code measures tempo match, phrase length in bars and file level, and checks a delivery file's name and tags. Whether a track stands out on a dance floor is left to the learner to judge.",
+   "lessons": [
+    {
+     "id": "BUSINESS.3.01",
+     "title": "Promos and reaction sheets",
+     "teaches": "How DJs received promos and returned feedback in 2009, and why big DJs got records first. A DJ's view.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 23 'A DJ's Perspective', 'What Is a Promo and How Do Reaction Sheets Work?', pp. 467-469"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: fill in a 2009-style reaction sheet and order the promo route from big DJs down; code checks the order against the source."
+    },
+    {
+     "id": "BUSINESS.3.02",
+     "title": "What makes a DJ play a track",
+     "teaches": "One DJ says it must stand out, have a groove that moves people and often a simple riff. Compare with your own sets.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.3.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 23 'A DJ's Perspective', pp. 469-470"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: tick which of the DJ's three tests a track in your sets meets; code tallies them, and whether it stands out is yours to judge."
+    },
+    {
+     "id": "BUSINESS.3.03",
+     "title": "Beatmatching and blending",
+     "teaches": "DJs match tempos and blend two tracks into one; styles from techno to drum and bass mix differently. Try a blend.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.1"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 23 'A DJ's Perspective', 'Could You Describe Some DJ Techniques?', pp. 470-472"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP + C-MIXER: match two tracks' tempos and blend them on a two-deck mixer; code measures tempo difference and beat drift during the blend."
+    },
+    {
+     "id": "BUSINESS.3.04",
+     "title": "Intros and outros that mix",
+     "teaches": "A sparse drum intro and outro of whole phrases give DJs room to blend. Arrange a 32-bar intro and outro.",
+     "does": "daw",
+     "requires": [
+      "BUSINESS.3.03",
+      "ARRANGE.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 22 'Remixing and Sample Clearance', pp. 461-462",
+      "Snoman 2009, ch. 23 'A DJ's Perspective', p. 471"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-GRID: arrange a sparse 32-bar drum intro and outro; code checks bar count, whole phrases and how sparse the parts are."
+    },
+    {
+     "id": "BUSINESS.3.05",
+     "title": "DJ gear and formats then and now",
+     "teaches": "Turntables, CD players, mixers and timecode systems as described in 2009; today's controllers and file formats need a current source.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.3.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 23 'A DJ's Perspective', 'Professional Turntables; CD Decks; Mixers', pp. 472-479"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: sort 2009 DJ gear into turntable, CD, mixer or timecode; code checks each and flags that current gear needs a newer source."
+    },
+    {
+     "id": "BUSINESS.3.06",
+     "title": "Starting out as a DJ",
+     "teaches": "Practice, free gigs, networking and persistence, in one DJ's words.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.3.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 23 'A DJ's Perspective', 'Any Other Advice You Can Offer?', pp. 479-480"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: order the DJ's starting-out steps; code checks the order against the source."
+    },
+    {
+     "id": "BUSINESS.3.07",
+     "title": "Ears, back and energy",
+     "teaches": "Ear protection, posture and rest for people who play loud music for a living.",
+     "does": "read",
+     "requires": [
+      "HEAR.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 23 'A DJ's Perspective', 'Tips for Your Ears; Tips for Your Back; Tips for Fatigue', pp. 481-483"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: read a session's level history and answer when to rest or use ear protection; code checks against the lesson's guidance."
+    },
+    {
+     "id": "BUSINESS.3.08",
+     "title": "What a club system reveals",
+     "teaches": "A big system exposes sub-bass, harshness and mono problems a home setup hides; test before a track is played out.",
+     "does": "read",
+     "requires": [
+      "MIX.11.17",
+      "BUSINESS.3.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', pp. 47-55"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM + C-METER: check a track's sub-bass, harsh bands and mono correlation; code flags measured problems a club system would expose."
+    },
+    {
+     "id": "BUSINESS.3.09",
+     "title": "Delivering DJ-friendly files",
+     "teaches": "File format, level, naming, tags and cue-friendly structure for tracks sent to DJs.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.3.04",
+      "MASTER.9.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: prepare a DJ delivery file; code checks format, level, file name, tags and that the intro starts on a phrase."
+    }
+   ]
+  },
+  {
+   "id": "BUSINESS.4",
+   "title": "Working with other people",
+   "summary": "Feedback, notes, collaboration and credit.",
+   "interactive": "A notes workbench: the learner rewrites vague feedback into notes that name a time, a part and a problem, and prepares stems for a collaborator. Code checks that each note has a timestamp and a named part, and that stems share length, start point, tempo and key labels. Whether a note is kind or wise is for the learner to judge.",
+   "lessons": [
+    {
+     "id": "BUSINESS.4.01",
+     "title": "Asking for feedback on one thing",
+     "teaches": "Ask a listener a single clear question and play the track fairly. Draft a feedback request.",
+     "does": "read",
+     "requires": [
+      "MIX.12.08"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'A Jury of Your Peers', pp. 62-64"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: draft a feedback request with one clear question; code checks it asks one question and names how the track will be played."
+    },
+    {
+     "id": "BUSINESS.4.02",
+     "title": "Hearing notes without defending",
+     "teaches": "Treat notes as information about what a listener heard, then decide what to change. Respond to a set of notes.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.4.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Revision Requests', pp. 296-298"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: sort responses to a set of notes into 'defending' or 'gathering information'; code checks each against the lesson's examples."
+    },
+    {
+     "id": "BUSINESS.4.03",
+     "title": "Giving notes that can be acted on",
+     "teaches": "Good notes name the time, the part and the problem, not a vague feeling. Rewrite vague notes into useful ones.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.4.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Effective Snagging', pp. 294-296",
+      "Katz 2002, ch. 3 'An Earientation Session', 'Speaking the Language', pp. 41-44"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: rewrite vague notes so each names a time, a part and a problem; code checks each note has all three."
+    },
+    {
+     "id": "BUSINESS.4.04",
+     "title": "Sending stems and a reference",
+     "teaches": "Collaborators need clearly named stems that line up, the tempo and key, and a reference mix.",
+     "does": "read",
+     "requires": [
+      "MIX.13.11"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Mix Stems', pp. 76-77",
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Stems', pdf pp. 226-227",
+      "Katz 2002, appendix 3 'Preparing Tapes and Files', pp. 283-288"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: export a stem set with a reference mix; code checks stems share length and start, and that tempo and key are labelled."
+    },
+    {
+     "id": "BUSINESS.4.05",
+     "title": "Working with a mix engineer",
+     "teaches": "What to send a mixer, how to describe what you want, and how revisions usually work.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.4.04"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 3 'Mix Preparation', 'Prepping Your Session', pdf pp. 48-59",
+      "Senior 2011, ch. 5 'Essential Groundwork', pp. 81-88"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: build a mixer brief from a list of items and order a revision round; code checks the brief is complete and the order is right."
+    },
+    {
+     "id": "BUSINESS.4.06",
+     "title": "Versions, recall and revisions",
+     "teaches": "Saving versions and alternate mixes makes late changes cheap and keeps everyone calm.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.4.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Everyone Needs a Safety Net', pp. 72-77"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: name a set of versions and alternate mixes by a clear scheme; code checks the names sort in order and none clash."
+    },
+    {
+     "id": "BUSINESS.4.07",
+     "title": "Working with a singer",
+     "teaches": "Choose a key that fits the singer's range, send a guide track and agree on what is being made.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.4.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PIANO + C-QUIZ: play a singer's range and pick a key that fits the melody; code checks every melody note lies inside the range."
+    },
+    {
+     "id": "BUSINESS.4.08",
+     "title": "Splitting the work and the credit",
+     "teaches": "Agree who did what and how credit and income will be shared before release, in writing. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.4.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: fill a credit and income split from who did what; code checks the shares add to 100 percent and every role is named."
+    }
+   ]
+  },
+  {
+   "id": "BUSINESS.5",
+   "title": "Rights, royalties and release paperwork",
+   "summary": "The rights in a recording and how money is collected. Not legal advice.",
+   "interactive": "A sorting board for rights, income types, codes and credits, with two columns for the song and the recording. The learner drags each item into its box and works through royalty sums; code checks the placement and the arithmetic. Every screen carries a 'not legal advice' note.",
+   "lessons": [
+    {
+     "id": "BUSINESS.5.01",
+     "title": "The recording and the song",
+     "teaches": "A released track usually carries two sets of rights: in the composition and in the recording. Learn which income comes from which. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', 'Royalties', pp. 431-433"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: drag income types into 'composition' or 'recording' boxes; code checks each placement."
+    },
+    {
+     "id": "BUSINESS.5.02",
+     "title": "Who collects what",
+     "teaches": "Collecting societies license performance, broadcast and copying and pass money to writers, performers and owners; the 2009 UK names have since changed. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.5.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', 'PPL; PRS; MCPS', pp. 431-433"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: match licence types to the kind of society that collects them; code checks each match and notes the 2009 names have changed."
+    },
+    {
+     "id": "BUSINESS.5.03",
+     "title": "Registering a work",
+     "teaches": "Writers register their works with a collecting society so income can find them; the process depends on the country. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.5.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', p. 433"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: order the steps of registering a work with a collecting society; code checks the order and notes it varies by country."
+    },
+    {
+     "id": "BUSINESS.5.04",
+     "title": "Royalties from sales and licensing",
+     "teaches": "How a royalty percentage turns into money, after deductions and recoupment, with a worked example. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.5.01",
+      "BUSINESS.1.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 429-435"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: turn a royalty rate into money after deductions and recoupment; code checks each step of your sum."
+    },
+    {
+     "id": "BUSINESS.5.05",
+     "title": "Codes that identify a release",
+     "teaches": "ISRC identifies a recording; other codes identify the product and the composition. Learn which is which.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.05"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 6 'Mastering for CD', 'ISRC', pp. 56-57"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: match ISRC and the other codes to recording, product or composition; code checks each match."
+    },
+    {
+     "id": "BUSINESS.5.06",
+     "title": "Metadata and credits",
+     "teaches": "Correct titles, artist names, writers and credits travel with a release and decide who gets paid and named.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.5.05"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: fix errors in a sample release's titles, names and credits; code checks each corrected field."
+    },
+    {
+     "id": "BUSINESS.5.07",
+     "title": "A digital distributor's job today",
+     "teaches": "Digital distributors deliver audio and metadata to services, collect income and charge a fee or share; compare their terms before choosing. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.10"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: compare two distributors' fees and shares on the same income; code checks your sums and which keeps more for you."
+    },
+    {
+     "id": "BUSINESS.5.08",
+     "title": "File formats for release",
+     "teaches": "Which master files a release needs: high-resolution WAV for distribution, separate masters for vinyl and CD.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 12 'Internet Delivery Formats', pp. 129-133",
+      "Katz 2002, appendix 2 'The Tower of Babel: Audio File Formats', pp. 279-282"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ + C-METER: match release formats to the master files they need and check a WAV's sample rate and bit depth; code checks both."
+    },
+    {
+     "id": "BUSINESS.5.09",
+     "title": "Reading a contract before signing",
+     "teaches": "Look for term, territory, rights granted, money, recoupment and how to leave; take qualified advice. Not legal advice.",
+     "does": "read",
+     "requires": [
+      "BUSINESS.1.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 426-431"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: find term, territory, rights, money, recoupment and exit in a sample contract summary; code checks each highlight."
+    },
+    {
+     "id": "BUSINESS.5.10",
+     "title": "Checkpoint: rights and paperwork",
+     "teaches": "Sort income types, codes and duties into the right boxes, with the reminder that this is not legal advice.",
+     "does": "quiz",
+     "requires": [
+      "BUSINESS.5.01",
+      "BUSINESS.5.05",
+      "BUSINESS.5.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 21 'Publishing and Promotion', pp. 429-435"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: sort income types, codes and duties into the right boxes; code scores each and links misses to their lesson."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Everything legal and financial here comes from one UK book of 2009 (Snoman ch. 21-23): society names, deal norms, formats and charts have changed. Needs a current music-business text for the learner's country (for example a recent edition of Passman's 'All You Need to Know About the Music Business' for the US) and the collecting societies' own pages. Never legal advice.",
+  "Digital distribution, streaming royalties, playlists and social-media promotion: absent from the 2009 text. Needs a current independent-release guide.",
+  "Sample-pack licences, splits agreements, producer and featured-artist credit: no source in the folder.",
+  "Working with others (feedback, notes, singers, collaboration): only indirect material in the mixing books. Needs a collaboration or production-management source, or the owner's own notes.",
+  "What DJs need today: controllers, file formats, tagging and DJ-pool promotion. Needs a current DJ source.",
+  "Metadata and credits (UPC/EAN, ISWC, credit standards): needs a current release-metadata source."
+ ]
+}

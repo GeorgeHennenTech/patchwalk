@@ -1,0 +1,4005 @@
+{
+ "track": "HEAR",
+ "title": "Hearing and psychoacoustics",
+ "summary": "How the ear and brain turn pressure waves into pitch, loudness, timbre, rhythm, space and separate sound sources, tested by ear at every step. It ends with the illusions and phantom tones that make sound feel strange, and with keeping your hearing for a lifetime of work.",
+ "units": [
+  {
+   "id": "HEAR.1",
+   "title": "The ear",
+   "summary": "The path from air to nerve: outer, middle and inner ear, and what each part does to sound.",
+   "lessons": [
+    {
+     "id": "HEAR.1.01",
+     "title": "The ear in three parts",
+     "teaches": "The outer ear collects sound, the middle ear passes it into fluid, and the inner ear turns it into nerve signals. A map to hang the rest of the track on.",
+     "does": "read",
+     "requires": [
+      "ACOU.1"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '6A The Outer and Middle Ear', pp. 23-24",
+      "Howard and Angus 2009, sect. 2.1 'The Anatomy of the Hearing System', pp. 74-75",
+      "Fastl and Zwicker 2007, sect. 3.1 'Preprocessing of Sound in the Peripheral System', p. 23"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-QUIZ: drag outer, middle and inner ear labels onto the animated ear; code checks each placement and then plays a tone through each stage."
+    },
+    {
+     "id": "HEAR.1.02",
+     "title": "Your outer ear is a filter",
+     "teaches": "The ear canal and head boost the level at the eardrum by roughly 15 dB around 3 kHz, which is one reason the ear is most sensitive there.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.01",
+      "ACOU.2"
+     ],
+     "sources": [
+      "Moore 2012, ch. 2, '2 Absolute Thresholds for Long-Duration Tones', pp. 59-60",
+      "Howard and Angus 2009, sect. 2.1.1 'Outer ear function', pp. 75-76",
+      "Fastl and Zwicker 2007, sect. 3.1.1 'Head and Outer Ear', pp. 23-24"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-SPECTRUM: sweep a tone and watch the ear-canal boost near 3 kHz grow on the drawn response curve; a quiz asks where the peak sits."
+    },
+    {
+     "id": "HEAR.1.03",
+     "title": "The middle ear: from air to fluid",
+     "teaches": "The eardrum and three small bones match light air to heavy fluid, so most of the sound gets in instead of bouncing off. They pass the middle frequencies best.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.01"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.1.2 'Middle ear function', pp. 76-79",
+      "Moore 2012, ch. 1, '6A The Outer and Middle Ear', pp. 23-24",
+      "Fastl and Zwicker 2007, sect. 3.1.2 'Middle Ear', pp. 24-25"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-QUIZ: move a frequency slider and see how much sound the middle-ear model passes into the cochlea; then pick the best-passed band from four choices."
+    },
+    {
+     "id": "HEAR.1.04",
+     "title": "The basilar membrane sorts by frequency",
+     "teaches": "Inside the cochlea a travelling wave peaks at a different place for each frequency: highs near the entrance, lows at the far end.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.01",
+      "ACOU.2"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '6B The Inner Ear and the Basilar Membrane', pp. 24-34",
+      "Howard and Angus 2009, sect. 2.1.3 'Inner ear function', pp. 79-83",
+      "Fastl and Zwicker 2007, sect. 3.1.3 'Inner Ear', pp. 25-35"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR: slide a tone from low to high and watch the travelling wave's peak move along the unrolled basilar membrane; place three tones on it, code checks positions."
+    },
+    {
+     "id": "HEAR.1.05",
+     "title": "The inner ear as a bank of filters",
+     "teaches": "Two sine tones far apart are heard as two; moved close together they fight and blur. Hear for yourself that the ear analyses sound in overlapping bands.",
+     "does": "lab",
+     "requires": [
+      "HEAR.1.04"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '6B The Inner Ear and the Basilar Membrane', pp. 24-34",
+      "Moore 2012, ch. 3, '2 The Critical Band Concept and the Power Spectrum Model', pp. 68-71"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-ABX: bring two safe-level sine tones closer and press when they stop sounding like two; code shows your answer against the drawn filter overlap."
+    },
+    {
+     "id": "HEAR.1.06",
+     "title": "Hair cells: from motion to nerve spikes",
+     "teaches": "Inner hair cells turn the membrane's motion into nerve signals; outer hair cells push back and change the motion itself.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.04"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '6C The Transduction Process and the Hair Cells', pp. 34-35",
+      "Fastl and Zwicker 2007, sect. 3.1.3 'Inner Ear', pp. 25-35"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-QUIZ: watch inner and outer hair cells move with the membrane, then label which cell sends signals and which pushes back; code checks the labels."
+    },
+    {
+     "id": "HEAR.1.07",
+     "title": "The cochlear amplifier",
+     "teaches": "Outer hair cells boost quiet sounds much more than loud ones, which makes the ear sharply tuned and squeezes a huge range of levels into a small one. This part is the first to be damaged by noise.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.06"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '6B The Inner Ear and the Basilar Membrane', pp. 29-34",
+      "Fastl and Zwicker 2007, sect. 3.1.5 'Model of the Nonlinear Preprocessing System', pp. 50-58",
+      "Howard and Angus 2009, sect. 2.5 'Noise-induced Hearing Loss', p. 102"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-CURVE: drag input level and see the cochlear amplifier's gain curve squash loud sounds; a quiz asks which level gets the most boost."
+    },
+    {
+     "id": "HEAR.1.08",
+     "title": "The ear makes sound: otoacoustic emissions",
+     "teaches": "A healthy ear sends faint sounds back out of the ear canal, a by-product of the cochlear amplifier; audiologists measure them to check the inner ear.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '6D Otoacoustic Emissions', pp. 35-38",
+      "Fastl and Zwicker 2007, sect. 3.1.4 'Otoacoustic Emissions', pp. 35-50",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 8 (an otoacoustic emission recorded from a person), p. 448",
+      "Fastl and Zwicker 2007, sect. 16.2.1 'Otoacoustic Emissions', pp. 334-336"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read how otoacoustic emissions are measured beside a code-drawn trace, then answer three questions on what they show and why audiologists use them."
+    },
+    {
+     "id": "HEAR.1.09",
+     "title": "Nerve fibres: threshold, tuning and range",
+     "teaches": "Each auditory nerve fibre responds best to one frequency and covers only part of the range of levels; many fibres together cover the whole.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.06"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '7A-7D Spontaneous Rates, Tuning Curves, Rate versus Level, Excitation Patterns', pp. 38-44"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: drag fibre tuning curves onto a frequency axis and level ranges onto a level axis; code checks that together they cover the whole range."
+    },
+    {
+     "id": "HEAR.1.10",
+     "title": "Phase locking: nerves keep time with the wave",
+     "teaches": "Nerve spikes tend to fire at the same point in each cycle up to a few kilohertz, so the timing of the wave is passed to the brain as well as its place.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.09"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '7E Phase Locking', pp. 44-46",
+      "Moore 2012, ch. 1, '7G Phase Locking to Complex Sounds', pp. 48-50"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-QUIZ: see spikes drawn under a sine wave firing at the same phase; raise the frequency and say where locking fades, code checks against the cited limit."
+    },
+    {
+     "id": "HEAR.1.11",
+     "title": "Two-tone suppression",
+     "teaches": "A second tone can reduce a nerve fibre's response to the first even when it would not excite the fibre on its own: the ear's filters are not independent.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.09",
+      "HEAR.1.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '7F Two-Tone Suppression', pp. 46-48",
+      "Moore 2012, ch. 3, '10 Evidence for Suppression from Nonsimultaneous Masking', pp. 116-122"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-QUIZ: add a second tone and watch the first tone's fibre response drop on a live bar; predict whether it drops before code shows it."
+    },
+    {
+     "id": "HEAR.1.12",
+     "title": "Onsets are big news to the nerve",
+     "teaches": "Nerve firing is highest just after a sound starts and then settles: the auditory system stresses beginnings.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.09"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '7H Adaptation', pp. 50-51"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-QUIZ: a drawn firing-rate graph shows the onset burst under a tone; label the onset peak and the settled rate, code checks both marks."
+    },
+    {
+     "id": "HEAR.1.13",
+     "title": "From ear to brain",
+     "teaches": "The signal passes through several stations to the auditory cortex, and the two ears' signals meet early on, which is what makes hearing direction possible.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.09"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '8 Neural Responses at Higher Levels in the Auditory System', pp. 51-53",
+      "Fastl and Zwicker 2007, sect. 3.2 'Information Processing in the Nervous System', pp. 58-60"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: put the stations from cochlea to cortex in order and mark where the two ears first meet; code checks the order."
+    },
+    {
+     "id": "HEAR.1.14",
+     "title": "Linear and nonlinear systems",
+     "teaches": "A linear system never adds new frequencies; a nonlinear one does. The ear is nonlinear, and that explains several phantom tones later in the track.",
+     "does": "lab",
+     "requires": [
+      "ACOU.5"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '3 The Concept of Linearity', pp. 13-17"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-CURVE: pass two tones through a straight and then a bent transfer curve; spot the new frequencies on the spectrum, code confirms each one you click."
+    },
+    {
+     "id": "HEAR.1.15",
+     "title": "Filters: bandwidth, slope and ringing",
+     "teaches": "A filter is described by its centre, bandwidth and slopes; the narrower it is, the longer it rings. You need this to understand the ear's own filters.",
+     "does": "lab",
+     "requires": [
+      "ACOU.5"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '4 Filters and Their Properties', pp. 17-22"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-SCOPE: narrow a filter's bandwidth and watch its ringing lengthen on the scope; match a target bandwidth, code scores how close you get."
+    },
+    {
+     "id": "HEAR.1.16",
+     "title": "Headphones for listening tests",
+     "teaches": "Why most labs in this track use headphones, what a headphone's own response does to a test, and how to set a safe, fixed level before starting.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '5 Headphones', p. 22",
+      "Fastl and Zwicker 2007, sect. 1.2 'Presentation of Sounds by Loudspeakers and Earphones', pp. 5-8",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 5 (headphone response with and without equaliser), p. 448"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: set a fixed, comfortable headphone level with a reference tone the app caps for safety; then answer why labs use headphones, code checks answers."
+    },
+    {
+     "id": "HEAR.1.17",
+     "title": "How hearing is measured",
+     "teaches": "Thresholds, matching, magnitude estimation and forced-choice tests: the handful of methods behind every number in this track.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.01"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 1.3 'Methods and Procedures', pp. 8-11",
+      "Fastl and Zwicker 2007, sect. 1.4 'Stimuli, Sensations, and Data Averaging', pp. 11-16",
+      "Howard and Angus 2009, sect. 7.3 'Psychoacoustic Testing', pp. 388-392",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 6-7 (magnitude estimation and pair comparison), p. 448"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match four test methods (threshold, matching, magnitude estimation, forced choice) to short example tasks; code checks each pairing."
+    },
+    {
+     "id": "HEAR.1.18",
+     "title": "Guessing, bias and the two-interval test",
+     "teaches": "Signal detection theory separates how well you hear from how willing you are to say yes. Try a two-interval test and see why labs use them.",
+     "does": "lab",
+     "requires": [
+      "HEAR.1.17"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '14 Appendix: Signal Detection Theory', pp. 127-131"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: take a short two-interval test on faint tones, then a yes-no test; code computes your hit and false-alarm rates and shows sensitivity apart from bias."
+    },
+    {
+     "id": "HEAR.1.19",
+     "title": "Checkpoint: follow a sound into the ear",
+     "teaches": "Trace a kick drum from the air to the auditory nerve, naming what each stage does and which stage noise damages first.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.1.03",
+      "HEAR.1.07",
+      "HEAR.1.10"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-EAR: drag a kick drum's path through the ear stages in order and name each stage's job; code checks order and marks the first-damaged stage."
+    }
+   ],
+   "interactive": "An animated ear model (C-EAR) fills the screen: a tone travels through the outer, middle and inner ear and lights up its place on the basilar membrane. The learner moves a frequency slider and drags labels onto parts of the drawing; code checks each label and each placement at once. Labs pair the model with short two-tone listening tests at a fixed, safe headphone level set in lesson 1.16."
+  },
+  {
+   "id": "HEAR.2",
+   "title": "Range of hearing and thresholds",
+   "summary": "How quiet, how low, how high, and how small a change the ear can detect.",
+   "lessons": [
+    {
+     "id": "HEAR.2.01",
+     "title": "The hearing area",
+     "teaches": "Hearing spans roughly 20 Hz to under 20 kHz and from the threshold of hearing to the threshold of pain; the quietest sounds are heard between about 1 and 5 kHz.",
+     "does": "read",
+     "requires": [
+      "ACOU.2",
+      "ACOU.3"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 2 'Hearing Area', pp. 17-19",
+      "Howard and Angus 2009, sect. 2.3 'Frequency and Pressure Sensitivity Ranges', pp. 89-91",
+      "Moore 2012, ch. 2, '2 Absolute Thresholds for Long-Duration Tones', pp. 57-61"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: plot six tones on a drawn hearing-area chart as audible or not; code checks each against the threshold and pain curves."
+    },
+    {
+     "id": "HEAR.2.02",
+     "title": "Your quietest tone at six pitches",
+     "teaches": "Find the quietest tone you can hear at six frequencies on your own headphones and draw your own curve. The steps are relative, not calibrated dB SPL.",
+     "does": "lab",
+     "requires": [
+      "HEAR.2.01",
+      "HEAR.1.16"
+     ],
+     "sources": [
+      "Moore 2012, ch. 2, '2 Absolute Thresholds for Long-Duration Tones', pp. 57-61",
+      "Fastl and Zwicker 2007, sect. 2.1 'Threshold in Quiet', pp. 19-22",
+      "Rajala et al 2022, hearing thresholds 4 Hz to 8 kHz, pp. 2-4, 9"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: a staircase steps each of six tones quieter until you miss it; code plots your relative curve beside the standard threshold, labelled as uncalibrated."
+    },
+    {
+     "id": "HEAR.2.03",
+     "title": "Threshold in a room and in headphones",
+     "teaches": "Thresholds measured with loudspeakers and with headphones differ, partly because a sealed ear traps the low rumble of your own body.",
+     "does": "read",
+     "requires": [
+      "HEAR.2.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 2, '2 Absolute Thresholds for Long-Duration Tones', pp. 57-60",
+      "Møller and Pedersen 2004, 'Studies of hearing threshold', pp. 39-40"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare drawn loudspeaker and headphone threshold curves and say which is higher in the bass and why; code checks your choice."
+    },
+    {
+     "id": "HEAR.2.04",
+     "title": "The top end and age",
+     "teaches": "Young children may hear to about 20 kHz but most adults lose the top above about 15 kHz, and the loss creeps down with age.",
+     "does": "lab",
+     "requires": [
+      "HEAR.2.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 2, '2 Absolute Thresholds for Long-Duration Tones', p. 60",
+      "Moore 2012, ch. 2, '3 The Audiogram and Hearing Loss', pp. 61-64",
+      "Howard and Angus 2009, sect. 7.7 ''Mosquito' Units and 'Teen Buzz' Ring Tones', pp. 417-418",
+      "Moulton 2022, 'A Few Warnings: Tarnished Ears?', p. 17"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: a high tone sweeps up at a fixed safe level and you press when it vanishes; code logs your top frequency and notes that playback gear also limits it."
+    },
+    {
+     "id": "HEAR.2.05",
+     "title": "Reading an audiogram",
+     "teaches": "An audiogram plots hearing level against frequency relative to normal hearing; learn to read one, including the notch that noise leaves.",
+     "does": "read",
+     "requires": [
+      "HEAR.2.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 2, '3 The Audiogram and Hearing Loss', pp. 61-64",
+      "Howard and Angus 2009, sect. 7.2 'Pure-Tone and Speech Audiometry', pp. 381-388",
+      "Howard and Angus 2009, sect. 2.5 'Noise-induced Hearing Loss', p. 103"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: read three code-drawn audiograms and mark normal, mild loss and a noise notch; code checks each mark."
+    },
+    {
+     "id": "HEAR.2.06",
+     "title": "Short sounds need more level",
+     "teaches": "Below a few hundred milliseconds a tone must be louder to be heard at all: the ear adds up energy over time.",
+     "does": "lab",
+     "requires": [
+      "HEAR.2.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 2, '4 Temporal Integration and Multiple Looks', pp. 64-66",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 12 (masked threshold for 300 ms versus 3 ms tones), p. 450"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: staircase thresholds for tones of 10 to 500 ms; code plots how much more level the short ones needed against the energy-summing prediction."
+    },
+    {
+     "id": "HEAR.2.07",
+     "title": "The smallest level change you can hear",
+     "teaches": "Listen to pairs of tones 0.2 to 5 dB apart and find where you stop hearing a difference; for most people it is about 1 dB.",
+     "does": "lab",
+     "requires": [
+      "ACOU.3"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 7.1.2 'Just-Noticeable Level Differences', pp. 180-182",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 46 (level steps of 0.2, 0.5, 1, 2 and 5 dB), p. 461",
+      "Moore 2012, ch. 4, '7 The Detection of Intensity Changes and the Coding of Loudness', pp. 143-145"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: same-or-different pairs from 5 dB down to 0.2 dB apart; a staircase finds your smallest audible level step and compares it with about 1 dB."
+    },
+    {
+     "id": "HEAR.2.08",
+     "title": "Hearing a wobble in level",
+     "teaches": "Slow wobbles in level of 1 dB or so can be heard; on narrow noise a wobble hides in the noise's own natural wobble.",
+     "does": "lab",
+     "requires": [
+      "HEAR.2.07"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 7.1.1 'Threshold of Amplitude Variation', pp. 175-180",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 26-27 (4 Hz level wobbles on tones and noises), p. 454"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: detect a slow level wobble on a tone and then on narrow noise; code finds both thresholds and draws why the noise hides it."
+    },
+    {
+     "id": "HEAR.2.09",
+     "title": "Weber's law and its near miss",
+     "teaches": "The smallest audible change is roughly a fixed fraction of the level, so it stays near the same number of dB, getting slightly smaller for loud tones.",
+     "does": "read",
+     "requires": [
+      "HEAR.2.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '7B Weber's Law', p. 150",
+      "Moore 2012, ch. 4, '7C The Near Miss to Weber's Law', pp. 150-152"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: given a level step at three levels, predict the smallest audible change in dB; code checks against Weber's law and its near miss."
+    },
+    {
+     "id": "HEAR.2.10",
+     "title": "A 120 dB range from a small set of nerves",
+     "teaches": "How the ear covers a range of about a million to one in pressure when each nerve fibre covers only a slice of it.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.09",
+      "HEAR.2.09"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '7A The Dynamic Range of the Auditory System', pp. 145-150"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: drag fibre level ranges to cover a 120 dB axis with no gaps; code checks coverage and asks how many types it took."
+    },
+    {
+     "id": "HEAR.2.11",
+     "title": "Checkpoint: the edges of hearing",
+     "teaches": "Predict whether each of ten tones, given frequency, level and length, will be heard, then check by ear where it is safe to do so.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.2.02",
+      "HEAR.2.06",
+      "HEAR.2.07"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: predict whether ten tones will be heard from frequency, level and length; code scores the predictions, then plays the safe ones to check."
+    }
+   ],
+   "interactive": "The learner builds a personal map of the edges of hearing. Staircase listening tests (C-ABX) play tones at one capped volume and step them quieter, shorter or closer until the learner stops hearing a difference; code records each threshold and plots it on a curve beside the published one. The app says plainly that headphone steps are relative, not a calibrated hearing test."
+  },
+  {
+   "id": "HEAR.3",
+   "title": "Frequency selectivity and masking",
+   "summary": "The ear's filters, and how one sound hides another in frequency and in time.",
+   "lessons": [
+    {
+     "id": "HEAR.3.01",
+     "title": "Masking: one sound hides another",
+     "teaches": "A sound you could hear alone can disappear under another; how much depends on how close they are in frequency and in time.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.05"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '1 Introduction', p. 67",
+      "Fastl and Zwicker 2007, sect. 4 'Masking', p. 61",
+      "Howard and Angus 2009, sect. 5.5.2 'Masking of one sound by another', pp. 260-264"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: move a target tone near and far from a masker on the drawn spectrum and predict when it disappears; code shows the masked threshold."
+    },
+    {
+     "id": "HEAR.3.02",
+     "title": "A tone under noise",
+     "teaches": "Lower a tone in steps under steady noise, at three pitches, until it is gone; the level where it vanishes is its masked threshold.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.01",
+      "ACOU.3"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 4.1.1 'Pure Tones Masked by Broad-Band Noise', pp. 62-64",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 9 (500 Hz tone triplets under white noise), p. 449",
+      "Moore 2012, ch. 3, '2 The Critical Band Concept and the Power Spectrum Model', pp. 68-71"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: a staircase lowers a tone under steady noise at three pitches; code finds each masked threshold and plots it over the noise spectrum."
+    },
+    {
+     "id": "HEAR.3.03",
+     "title": "The critical band",
+     "teaches": "Only the noise near a tone's frequency masks it; widen a noise band around a tone and the masking stops growing past a certain width, the critical band.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '2 The Critical Band Concept and the Power Spectrum Model', pp. 68-71",
+      "Fastl and Zwicker 2007, sect. 6.1 'Methods for the Determination of the Critical Bandwidth', pp. 149-158",
+      "Howard and Angus 2009, sect. 2.2 'Critical Bands', pp. 83-89"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: widen a noise band around a tone and measure its threshold at each width; code plots where masking stops growing, your critical band."
+    },
+    {
+     "id": "HEAR.3.04",
+     "title": "The Bark scale: hearing's own ruler",
+     "teaches": "Lay critical bands end to end and the audible range is about 24 of them: about 100 Hz wide in the bass and about a fifth of the frequency higher up.",
+     "does": "read",
+     "requires": [
+      "HEAR.3.03"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 6.2 'Critical-Band Rate Scale', pp. 158-165",
+      "Howard and Angus 2009, sect. 2.2 'Critical Bands', pp. 83-89"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-QUIZ: lay critical bands end to end on a drawn axis and convert five frequencies to Bark; code checks each conversion."
+    },
+    {
+     "id": "HEAR.3.05",
+     "title": "The shape of the auditory filter",
+     "teaches": "Notched-noise tests give each auditory filter's shape and its equivalent rectangular bandwidth; the filters widen and their low side flattens at high levels.",
+     "does": "read",
+     "requires": [
+      "HEAR.3.03",
+      "HEAR.1.15"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '3 Estimating the Shape of the Auditory Filter', pp. 71-80",
+      "Moore 2012, ch. 3, '4F Some General Observations on Auditory Filters', pp. 88-89"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: drag a filter shape to fit notched-noise data points; code scores the fit and shows how the shape changes at high level."
+    },
+    {
+     "id": "HEAR.3.06",
+     "title": "Tuning curves you can measure by ear",
+     "teaches": "Hold a faint tone fixed and find how loud a masker must be at each frequency to hide it; the result looks like a nerve fibre's tuning curve.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '3A Psychophysical Tuning Curves', pp. 72-74",
+      "Fastl and Zwicker 2007, sect. 4.3 'Psychoacoustical Tuning Curves', pp. 74-78"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-CURVE: hold a faint tone and find the masker level that hides it at several frequencies; code draws your points as a tuning curve."
+    },
+    {
+     "id": "HEAR.3.07",
+     "title": "A band of noise and its masking pattern",
+     "teaches": "A narrow band of noise masks most near its own frequency and less further away, more on the high side than the low side.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.03"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 4.1.2 'Pure Tones Masked by Narrow-Band Noise', pp. 64-66",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 10 (tones from 600 Hz to 2.3 kHz under 1 kHz noise), p. 449",
+      "Moore 2012, ch. 3, '5 Masking Patterns and Excitation Patterns', pp. 89-94"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: measure thresholds of tones around a narrow noise band; code joins them into your masking pattern and marks the high-side spread."
+    },
+    {
+     "id": "HEAR.3.08",
+     "title": "Masking spreads upward",
+     "teaches": "Low sounds mask higher sounds far more than the other way round, and the spread grows quickly as the low sound gets louder: why loud bass muddies a mix.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '5 Masking Patterns and Excitation Patterns', pp. 89-94",
+      "Fastl and Zwicker 2007, sect. 4.1.3 'Pure Tones Masked by Low-Pass or High-Pass Noise', p. 66",
+      "Howard and Angus 2009, sect. 5.5.2 'Masking of one sound by another', pp. 260-262"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: test a high tone over a loud low one and the reverse; code compares the two thresholds and redraws spread at a higher masker level."
+    },
+    {
+     "id": "HEAR.3.09",
+     "title": "Tones masking tones, and the beats that give them away",
+     "teaches": "When a tone masks a tone, beats between them can make the masked one easier to detect than noise would allow.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.07"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 4.2.1 'Pure Tones Masked by Pure Tones', pp. 67-71",
+      "Moore 2012, ch. 3, '4B Two-Tone Masking', pp. 81-82"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: detect a tone near a tonal masker; the scope shows the beats that give it away and code compares with a noise-masker threshold."
+    },
+    {
+     "id": "HEAR.3.10",
+     "title": "Masking by complex tones and tone clusters",
+     "teaches": "A cluster of close tones masks almost like a band of noise of the same width; harmonic complexes mask across a wide range.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.09"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 4.2.2 'Pure Tones Masked by Complex Tones', pp. 71-74",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 11 (noise band approximated by one to five tones), p. 450"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: compare masking by a tone cluster and by noise of equal width; code plots both thresholds side by side."
+    },
+    {
+     "id": "HEAR.3.11",
+     "title": "Adding up quiet partials",
+     "teaches": "Several partials each too quiet to hear can be heard together if they sit in one critical band, but not if they are spread out.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '4A The Threshold of Complex Sounds', pp. 80-81"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-EAR: detect quiet partials packed into one critical band, then spread across bands; code shows which arrangement you heard and why."
+    },
+    {
+     "id": "HEAR.3.12",
+     "title": "Excitation patterns: what the ear passes on",
+     "teaches": "An excitation pattern is the spread of activity along the cochlea for a given sound; it is the picture behind loudness and masking models.",
+     "does": "read",
+     "requires": [
+      "HEAR.3.07",
+      "HEAR.3.04"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '5 Masking Patterns and Excitation Patterns', pp. 89-94",
+      "Fastl and Zwicker 2007, sect. 6.3 'Critical-Band Level and Excitation Level', pp. 165-171",
+      "Fastl and Zwicker 2007, sect. 6.4 'Excitation Level versus Critical-Band Rate versus Time Pattern', pp. 171-174"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-QUIZ: play a sound and watch its excitation pattern spread along the membrane; pick which of three sounds made a given pattern."
+    },
+    {
+     "id": "HEAR.3.13",
+     "title": "Hearing out a single harmonic",
+     "teaches": "With practice you can pick out roughly the first five to eight harmonics of a note one by one; above that they merge.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.03",
+      "ACOU.5"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '4D The Audibility of Partials in Complex Tones', pp. 86-88",
+      "Heller 2013, sect. 23.20 'Parsing and Persistence: Analytic versus Synthetic Hearing', pp. 476-477"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: a cue tone points to one harmonic of a note and you say if it is in the note; code scores you harmonic by harmonic."
+    },
+    {
+     "id": "HEAR.3.14",
+     "title": "When phase starts to matter",
+     "teaches": "AM and FM on a tone sound alike once the sidebands fall outside one critical band; inside it, the ear can tell them apart by the waveform's shape.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '4C Sensitivity to Phase and the Critical Modulation Frequency', pp. 82-86"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: tell AM from FM tones as sideband spacing grows; code plots where you stop telling them apart against the critical band."
+    },
+    {
+     "id": "HEAR.3.15",
+     "title": "Forward masking: a loud sound hides what follows",
+     "teaches": "A loud sound keeps masking for up to about 100-200 ms after it stops, most strongly in the first few tens of milliseconds: a kick can swallow a quiet click right after it.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '9 Nonsimultaneous Masking', pp. 110-116",
+      "Fastl and Zwicker 2007, sect. 4.4.3 'Postmasking', pp. 83-84",
+      "Fastl and Zwicker 2007, sect. 4.4.4 'Temporal Masking Patterns', pp. 84-93",
+      "Howard and Angus 2009, sect. 5.5.2 'Masking of one sound by another', pp. 262-264"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: a quiet click follows a loud burst at shorter and shorter gaps; code finds your forward-masking threshold at each gap and draws the curve."
+    },
+    {
+     "id": "HEAR.3.16",
+     "title": "Backward masking: hiding what came before",
+     "teaches": "A loud sound can mask a short one that ended just before it, over a much shorter span than forward masking.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.15"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 4.4.2 'Premasking', pp. 82-83",
+      "Moore 2012, ch. 3, '9 Nonsimultaneous Masking', pp. 110-111"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: a short tone ends just before a loud burst; code finds the gap at which you hear it and compares with forward masking."
+    },
+    {
+     "id": "HEAR.3.17",
+     "title": "Two maskers add up to more than you expect",
+     "teaches": "Two maskers that each just hide a sound can together mask it by more than their summed power suggests.",
+     "does": "read",
+     "requires": [
+      "HEAR.3.15"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 4.5 ''Addition' of Masking', pp. 103-106"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: predict the combined masking of two maskers from their separate effects; code compares your guess with simple power addition and the measured excess."
+    },
+    {
+     "id": "HEAR.3.18",
+     "title": "Shared wobble helps: comodulation masking release",
+     "teaches": "A tone is easier to hear in noise when the noise wobbles in step across frequencies: the ear compares bands to find what does not fit.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.03",
+      "HEAR.2.08"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '7 Comodulation Masking Release: Spectrotemporal Pattern Analysis in Hearing', pp. 102-108"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRO: detect a tone in noise that wobbles in step across bands, then out of step; code compares your two thresholds."
+    },
+    {
+     "id": "HEAR.3.19",
+     "title": "Hearing spectral shape: profile analysis",
+     "teaches": "The ear can detect a bump in one partial of a many-partial sound even when the overall level changes randomly: it compares shape, not just level.",
+     "does": "read",
+     "requires": [
+      "HEAR.3.12"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '8 Profile Analysis', pp. 108-110"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: see code-drawn spectra with random overall level and pick the one with a bumped partial; code checks your picks."
+    },
+    {
+     "id": "HEAR.3.20",
+     "title": "Informational masking: confusion, not swamping",
+     "teaches": "Some masking happens not because the ear's filters are flooded but because the brain cannot tell target from distractor.",
+     "does": "read",
+     "requires": [
+      "HEAR.3.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '11 Informational Masking', pp. 122-123",
+      "Moore 2012, ch. 9, '8 Informational Masking of Speech', pp. 345-347"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort five described masking situations into energy masking or informational masking; code checks each sort."
+    },
+    {
+     "id": "HEAR.3.21",
+     "title": "Masking models",
+     "teaches": "A simple model turns a sound's spectrum into a masked threshold by spreading each part over neighbouring critical bands.",
+     "does": "read",
+     "requires": [
+      "HEAR.3.12",
+      "HEAR.3.15"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 4.6 'Models of Masking', pp. 106-110",
+      "Moore 2012, ch. 3, '6 The Nature of the Auditory Filter and Mechanisms of Masking', pp. 94-102"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-CURVE: drag a spreading slope and watch a simple model turn a spectrum into a masked threshold; match a target curve, code scores the fit."
+    },
+    {
+     "id": "HEAR.3.22",
+     "title": "Masking in a mix",
+     "teaches": "Use what you know about upward spread and forward masking to explain why a part vanishes in a mix and what kinds of move bring it back.",
+     "does": "daw",
+     "requires": [
+      "HEAR.3.08",
+      "HEAR.3.15",
+      "FX.1"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 7.4.4 'Altering the balance of sounds in mixes', pp. 400-401",
+      "Howard and Angus 2009, sect. 5.5.2 'Masking of one sound by another', pp. 260-264"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO + C-SPECTRUM: find why a part vanishes in a loaded mix and try a fix; code shows masked bands before and after, you judge if it works."
+    },
+    {
+     "id": "HEAR.3.23",
+     "title": "Checkpoint: who hides whom",
+     "teaches": "Given five pairs of sounds, predict which hides which and roughly by how much, then test it.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.3.08",
+      "HEAR.3.15",
+      "HEAR.3.03"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: predict who hides whom in five sound pairs and by how much; code scores the predictions, then you test each pair by ear."
+    }
+   ],
+   "interactive": "A spectrum view (C-SPECTRUM) sits above the ear model (C-EAR), showing a masker's spread as a shaded region and a target tone as a line. The learner drags the tone and the noise band, then answers \"can you hear it?\" in short staircase tests; code finds the masked threshold and draws it over the predicted masking curve so the two can be compared."
+  },
+  {
+   "id": "HEAR.4",
+   "title": "Loudness",
+   "summary": "Why loudness is not level, and how frequency, bandwidth, duration and the second ear change it.",
+   "lessons": [
+    {
+     "id": "HEAR.4.01",
+     "title": "Loudness is not level",
+     "teaches": "Level is what a meter reads; loudness is what you hear. The same level can be loud at one frequency or length and quiet at another.",
+     "does": "lab",
+     "requires": [
+      "ACOU.3",
+      "HEAR.2.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '1 Introduction', pp. 133-134",
+      "Howard and Angus 2009, sect. 2.4 'Loudness Perception', pp. 91-95",
+      "Fastl and Zwicker 2007, sect. 8 'Loudness', p. 203"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: play sounds with identical meter readings and rank how loud they seem; code shows the level never changed while your ranking did."
+    },
+    {
+     "id": "HEAR.4.02",
+     "title": "Equal-loudness contours",
+     "teaches": "Curves of equal loudness across frequency, measured in phons, show bass and extreme treble needing much more level to sound as loud as the middle.",
+     "does": "read",
+     "requires": [
+      "HEAR.4.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '2 Loudness Level and Equal-Loudness Contours', pp. 134-137",
+      "Fastl and Zwicker 2007, sect. 8.1 'Loudness Level', pp. 203-205",
+      "Howard and Angus 2009, sect. 2.4.2 'Loudness of simple sounds', pp. 96-99"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: read drawn equal-loudness contours and find the level needed at 50 Hz and 4 kHz to match 1 kHz; code checks the values."
+    },
+    {
+     "id": "HEAR.4.03",
+     "title": "Match the loudness",
+     "teaches": "Adjust tones at several frequencies until they match a 1 kHz tone, then draw your own equal-loudness curve.",
+     "does": "lab",
+     "requires": [
+      "HEAR.4.02",
+      "HEAR.1.16"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '2 Loudness Level and Equal-Loudness Contours', pp. 134-137"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH: adjust tones at several frequencies until each sounds as loud as 1 kHz; code plots your points as your own equal-loudness curve."
+    },
+    {
+     "id": "HEAR.4.04",
+     "title": "Why bass and treble vanish when you turn down",
+     "teaches": "The contours are closer together in the bass, so turning a mix down loses the low end first; the level you mix at changes the balance you choose.",
+     "does": "lab",
+     "requires": [
+      "HEAR.4.02"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.4.2 'Loudness of simple sounds', pp. 96-99",
+      "Moulton 2022, 'Calibrating your system', p. 4",
+      "Møller and Pedersen 2004, 'Studies of equal-loudness-level contours', pp. 50-54"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: hear the same mix at a high and a low capped level and say what vanished; code shows the contour gap behind it."
+    },
+    {
+     "id": "HEAR.4.05",
+     "title": "Sones: twice as loud",
+     "teaches": "On the sone scale a sound twice as loud has twice the number; for mid-range sounds that takes roughly a 10 dB rise.",
+     "does": "read",
+     "requires": [
+      "HEAR.4.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '3 The Scaling of Loudness', pp. 137-139",
+      "Fastl and Zwicker 2007, sect. 8.2 'Loudness Function', pp. 205-208",
+      "Howard and Angus 2009, sect. 2.4.1 'Measuring loudness', pp. 95-96"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: convert phons to sones and back for five sounds; code checks each answer with the 10 dB doubling rule."
+    },
+    {
+     "id": "HEAR.4.06",
+     "title": "Half as loud",
+     "teaches": "Judge which of five sounds is half as loud as a reference; most people need a drop of about 10 dB, not the 6 dB that halves the pressure.",
+     "does": "lab",
+     "requires": [
+      "HEAR.4.05"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 30 (narrow-band noise at 65 dB against candidates from 39 to 65 dB), p. 456"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: pick which of five tones sounds half as loud as a reference; code shows the dB drop you chose against 6 dB and 10 dB."
+    },
+    {
+     "id": "HEAR.4.07",
+     "title": "Wider sounds are louder",
+     "teaches": "Spread the same power over more critical bands and it sounds louder: why a dense or bright sound beats a pure one at equal level.",
+     "does": "lab",
+     "requires": [
+      "HEAR.4.05",
+      "HEAR.3.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '5 The Effect of Bandwidth on Loudness', pp. 140-143",
+      "Fastl and Zwicker 2007, sect. 8.3 'Spectral Effects', pp. 208-214",
+      "Howard and Angus 2009, sect. 2.4.3 'Loudness of complex sounds', pp. 99-101"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SPECTRUM: match a widening noise band in loudness to a fixed tone at equal power; code plots how much you turned it down."
+    },
+    {
+     "id": "HEAR.4.08",
+     "title": "Partly hidden sounds are quieter",
+     "teaches": "A sound that is partly masked by another is heard, but quieter than it would be alone.",
+     "does": "lab",
+     "requires": [
+      "HEAR.4.07",
+      "HEAR.3.02"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 8.4 'Spectrally Partial Masked Loudness', pp. 214-216",
+      "Fastl and Zwicker 2007, sect. 8.6 'Temporally Partial Masked Loudness', pp. 219-220",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 31-32 (a tone partly masked by pink noise and by high-pass noise), pp. 456-457"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH: match the loudness of a tone heard alone to the same tone partly masked by noise; code shows the drop in your match."
+    },
+    {
+     "id": "HEAR.4.09",
+     "title": "Short sounds are quieter",
+     "teaches": "Is a 20 ms tone as loud as a 500 ms one at the same level? Below about 100 ms loudness drops as the sound gets shorter.",
+     "does": "lab",
+     "requires": [
+      "HEAR.4.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '6 Temporal Integration of Loudness', p. 143",
+      "Fastl and Zwicker 2007, sect. 8.5 'Temporal Effects', pp. 216-219",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 33 (3 kHz bursts from 1000 ms down to 3 ms), p. 457"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SCOPE: match a 20 ms tone's loudness to a 500 ms tone; code plots your level change against duration for several lengths."
+    },
+    {
+     "id": "HEAR.4.10",
+     "title": "Specific loudness: loudness spread over the bands",
+     "teaches": "Loudness models add up a loudness per critical band; seeing that spread explains why some mixes feel loud and others only measure loud.",
+     "does": "read",
+     "requires": [
+      "HEAR.4.07",
+      "HEAR.3.04"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 8.7.1 'Specific Loudness', pp. 223-226",
+      "Fastl and Zwicker 2007, sect. 8.7.2 'Loudness Summation (Spectral and Temporal)', pp. 226-233"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: see two sounds' specific loudness drawn band by band and pick which will seem louder; code checks with the summed total."
+    },
+    {
+     "id": "HEAR.4.11",
+     "title": "Loudness models and loudness meters",
+     "teaches": "How a loudness model and a loudness meter turn a spectrum into a single number, and what they leave out.",
+     "does": "read",
+     "requires": [
+      "HEAR.4.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '4 Models of Loudness', pp. 139-140",
+      "Fastl and Zwicker 2007, sect. 8.7.3 'Loudness Calculation and Loudness Meters', pp. 233-237",
+      "Fastl and Zwicker 2007, sect. 16.1.1 'Loudness Measurement', pp. 317-320"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: watch a loudness meter process a sound in steps (weighting, bands, sum); then name one thing it leaves out, code checks the answer."
+    },
+    {
+     "id": "HEAR.4.12",
+     "title": "Two ears are louder than one",
+     "teaches": "A sound heard with both ears is louder than with one, and thresholds are about 3 dB better.",
+     "does": "lab",
+     "requires": [
+      "HEAR.4.01"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 15.5 'Binaural Loudness', pp. 311-313",
+      "Møller and Pedersen 2004, 'Monaural versus binaural hearing', p. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH: match the loudness of a tone in one ear to the same tone in both ears; code reports your level difference."
+    },
+    {
+     "id": "HEAR.4.13",
+     "title": "Does a steady sound fade?",
+     "teaches": "Under ordinary listening a steady sound hardly fades in loudness, though some lab conditions show strong fading.",
+     "does": "read",
+     "requires": [
+      "HEAR.4.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '8B Auditory Adaptation', pp. 157-158"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the fading evidence beside a code-drawn loudness-over-time plot and answer whether steady sounds fade in normal listening."
+    },
+    {
+     "id": "HEAR.4.14",
+     "title": "Louder sounds better: fair comparisons",
+     "teaches": "Of two otherwise equal versions, the louder one usually seems better, so every A/B test must be matched in loudness first.",
+     "does": "lab",
+     "requires": [
+      "HEAR.2.07",
+      "HEAR.4.01"
+     ],
+     "sources": [
+      "Moulton 2022, 'Hearing Amplitude', p. 11",
+      "Moore 2012, ch. 10, '3A The Interpretation of Specifications', pp. 358-361"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-METER: rate two versions differing only by 1 dB, then with levels matched; code shows how often the louder one won."
+    },
+    {
+     "id": "HEAR.4.15",
+     "title": "Checkpoint: rank by loudness",
+     "teaches": "Rank eight sounds of equal level by how loud they will seem, explaining each place by frequency, bandwidth or length, then listen.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.4.02",
+      "HEAR.4.07",
+      "HEAR.4.09"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: rank eight equal-level sounds by loudness and give a reason for each; code scores the ranking against a loudness model, then you listen."
+    }
+   ],
+   "interactive": "The learner turns knobs to make two sounds equally loud (C-MATCH, C-ABX) and the app plots each match as a point on their own equal-loudness curve, next to the published contours. Loudness meters (C-METER) show that the level number stays fixed while the heard loudness changes. All playback is capped at the safe reference level, and the app states that only the learner can judge loudness."
+  },
+  {
+   "id": "HEAR.5",
+   "title": "Hearing in time",
+   "summary": "How finely the ear resolves time, how it hears gaps, wobble, duration and order, and what this means for rhythm.",
+   "lessons": [
+    {
+     "id": "HEAR.5.01",
+     "title": "How fast can the ear follow?",
+     "teaches": "Temporal resolution is how quickly the ear can follow changes; it is limited by the ear's filters and by a smoothing stage after them.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.05"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '1 Introduction', pp. 169-171"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-QUIZ: see a rapid change smoothed by the ear's filters on a drawn trace and pick which of three changes the ear can follow."
+    },
+    {
+     "id": "HEAR.5.02",
+     "title": "Find a gap in noise",
+     "teaches": "Find the shortest silence you can hear in a burst of noise; for most people it is 2 to 3 ms.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '2A The Detection of Gaps in Broadband Noise', p. 171",
+      "Fastl and Zwicker 2007, sect. 16.2.4 'Temporal Resolution', pp. 341-347"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: a staircase shortens a silent gap in noise until you miss it; code reports your gap threshold beside the usual 2 to 3 ms."
+    },
+    {
+     "id": "HEAR.5.03",
+     "title": "Tick or tock: clicks in reverse order",
+     "teaches": "Two clicks of different size a few milliseconds apart are heard as one sound, yet swapping their order changes its quality.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '2B The Discrimination of Time-Reversed Signals', pp. 171-172"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: hear two click pairs in opposite orders and say same or different; code shows the waveforms and scores you against chance."
+    },
+    {
+     "id": "HEAR.5.04",
+     "title": "Gaps in tones and narrow bands",
+     "teaches": "Gaps are harder to hear in narrow noise bands, whose own wobble hides them, and easier in steady sine tones.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '4A Detection of Gaps in Bands of Noise', pp. 175-178",
+      "Moore 2012, ch. 5, '4B Detection of Gaps in Sinusoids', pp. 178-181"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: find your gap threshold in a sine tone and in narrow noise; code plots both and draws the noise's own wobble."
+    },
+    {
+     "id": "HEAR.5.05",
+     "title": "How fast a wobble can be heard",
+     "teaches": "The ear follows level wobbles well up to a few tens of hertz and less well above; the curve of this is the temporal modulation transfer function.",
+     "does": "lab",
+     "requires": [
+      "HEAR.2.08",
+      "HEAR.5.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '2C Temporal Modulation Transfer Functions', pp. 172-173",
+      "Moore 2012, ch. 5, '4C Temporal Modulation Transfer Functions for Sinusoidal Carriers', pp. 181-183"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: detect level wobbles at rates from 4 to 500 Hz; code plots your thresholds as your own temporal modulation transfer function."
+    },
+    {
+     "id": "HEAR.5.06",
+     "title": "The ear's sliding time window",
+     "teaches": "A model of temporal resolution: filters, a squashing stage, and a sliding window a few milliseconds long that smooths what comes out.",
+     "does": "read",
+     "requires": [
+      "HEAR.5.05"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '5 Modeling Temporal Resolution', pp. 183-189"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: slide the window length in a drawn model and watch a gap smear; pick the length that matches a 2 to 3 ms gap threshold."
+    },
+    {
+     "id": "HEAR.5.07",
+     "title": "A filter bank for wobble rates",
+     "teaches": "Evidence that the brain sorts wobbles by rate, much as the cochlea sorts frequencies: a fast wobble masks fast wobbles more than slow ones.",
+     "does": "read",
+     "requires": [
+      "HEAR.5.05"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '6 A Modulation Filter Bank?', pp. 189-196"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: see a code-drawn modulation filter bank and predict which masker wobble rate hides a 16 Hz wobble best; code checks."
+    },
+    {
+     "id": "HEAR.5.08",
+     "title": "One wobble disturbs another",
+     "teaches": "A wobble on one sound makes it harder to hear a wobble on a sound far away in frequency: modulation detection interference.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '6E Modulation Detection Interference', pp. 193-195"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: detect a wobble on one tone, then with a wobbling tone far away in frequency; code compares your two thresholds."
+    },
+    {
+     "id": "HEAR.5.09",
+     "title": "Telling durations apart",
+     "teaches": "How small a change in a sound's length you can hear, and how it grows with the length.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '7 Duration Discrimination', pp. 196-197"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: tell two notes' lengths apart at 50, 200 and 800 ms; code finds each threshold and plots how it grows with length."
+    },
+    {
+     "id": "HEAR.5.10",
+     "title": "Pauses sound shorter than notes",
+     "teaches": "A short pause sounds shorter than a note of the same length, so a rhythm with exact note and rest lengths can sound wrong.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.09"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 12 'Subjective Duration', pp. 265-270",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 40-41 (bursts and pauses; a rhythm with exact and with stretched rests), p. 459"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-ROLL: adjust a pause until it sounds as long as a note; code shows how much longer you made it than the note."
+    },
+    {
+     "id": "HEAR.5.11",
+     "title": "Where the ear puts the beat",
+     "teaches": "Rhythm sensation depends on where loudness rises inside each sound, not only on where the notes start.",
+     "does": "read",
+     "requires": [
+      "HEAR.5.10",
+      "HEAR.4.01"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 13 'Rhythm', pp. 271-276"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-QUIZ: see slow-rise and fast-rise notes drawn on a timeline and mark where each beat is felt; code checks against the loudness rise."
+    },
+    {
+     "id": "HEAR.5.12",
+     "title": "Partials that start at different times",
+     "teaches": "A delay of a few milliseconds between partials can be heard; onset differences help the ear decide what belongs together.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.01",
+      "ACOU.5"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '8B Detection of Onset and Offset Asynchrony in Multicomponent Complexes', pp. 198-199"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRO: detect a few milliseconds' delay between partials of a tone; code finds your threshold and shows the onsets on a spectrogram."
+    },
+    {
+     "id": "HEAR.5.13",
+     "title": "Which came first?",
+     "teaches": "Hearing that two click orders differ needs only 2-3 ms, but naming which sound came first needs much longer, and how long depends on the task and practice.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 5, '8C Judgment of Temporal Order', pp. 199-200",
+      "Moore 2012, ch. 8, '4B Judgment of Temporal Order', pp. 303-304"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: first say whether two orders differ, then name which sound came first; code finds both thresholds and shows the gap between them."
+    },
+    {
+     "id": "HEAR.5.14",
+     "title": "Which early note do you catch, low or high?",
+     "teaches": "Two piano tones play together and one is early by 50 ms. In the study the brain's automatic response and later taps were larger when the lower tone was early. Here 'low' means the lower of two, not sub-bass.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.13"
+     ],
+     "sources": [
+      "Hove et al 2014, stimuli, mismatch responses, pp. 1-2, 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: two piano tones play with one 50 ms early; say which was early, low or high; code scores you and states the study's brain measures are not tested here."
+    },
+    {
+     "id": "HEAR.5.15",
+     "title": "Your taps follow the lower note",
+     "teaches": "Tap along to two-note pulses where one note is sometimes early; in the study, taps shifted more after an early lower tone.",
+     "does": "lab",
+     "requires": [
+      "HEAR.5.14"
+     ],
+     "sources": [
+      "Hove et al 2014, tapping experiment, pp. 2, 5-6"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: tap along to two-note pulses with occasional early notes; code measures how your next taps shift after early low and early high tones."
+    },
+    {
+     "id": "HEAR.5.16",
+     "title": "Why the lower part sets the time",
+     "teaches": "A model of the cochlea in the study suggests why: a lower tone drives a broader part of the ear and masks timing information in the higher one.",
+     "does": "read",
+     "requires": [
+      "HEAR.5.14",
+      "HEAR.3.08"
+     ],
+     "sources": [
+      "Hove et al 2014, auditory periphery model, pp. 3-4"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-QUIZ: see the study's cochlea model drawn for a low and high tone together and say which tone's timing is masked; code checks."
+    },
+    {
+     "id": "HEAR.5.17",
+     "title": "Tight low layer, loose top layer",
+     "teaches": "A production habit built on the study: keep the low part tight and let higher layers move. The habit is ours to test by ear, not a finding.",
+     "does": "daw",
+     "requires": [
+      "HEAR.5.15",
+      "RHYTHM.5"
+     ],
+     "sources": [
+      "Hove et al 2014, discussion, pp. 1, 3"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO + C-GRID: nudge a high layer loose while keeping the bass tight, and the reverse; code measures timing offsets, you judge the feel."
+    },
+    {
+     "id": "HEAR.5.18",
+     "title": "Melody on top, rhythm underneath",
+     "teaches": "Why many traditions put fast melodic lines high and the timekeeping in the bass, and what the study does and does not show about it.",
+     "does": "read",
+     "requires": [
+      "HEAR.5.14"
+     ],
+     "sources": [
+      "Hove et al 2014, introduction and discussion, pp. 1-3"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort statements into what the study showed and what it did not show about bass timekeeping; code checks each sort."
+    },
+    {
+     "id": "HEAR.5.19",
+     "title": "Checkpoint: time-critical hearing",
+     "teaches": "Five quick tests: gap, order, wobble rate, pause length and which voice is early. Score yourself against the numbers in this unit.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.5.02",
+      "HEAR.5.05",
+      "HEAR.5.10",
+      "HEAR.5.14"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-ABX + C-TAP: run five short tests (gap, order, wobble, pause, early voice); code scores each and shows your results beside the unit's numbers."
+    }
+   ],
+   "interactive": "Timing tests use a scope (C-SCOPE) that draws each click, gap and wobble so the learner can see what they are trying to hear. Staircase tests (C-ABX) shrink a gap or delay until the learner misses it, and tap tests (C-TAP) score each tap's timing against the beat in milliseconds. Code reports the learner's threshold next to the figures in the cited studies."
+  },
+  {
+   "id": "HEAR.6",
+   "title": "Pitch",
+   "summary": "How the ear finds a note in a sound, from pure tones to missing fundamentals, noise and echoes.",
+   "lessons": [
+    {
+     "id": "HEAR.6.01",
+     "title": "Pitch is not frequency",
+     "teaches": "Pitch is a sensation and frequency is a measurement; they usually agree for simple tones and often part ways for complex ones.",
+     "does": "read",
+     "requires": [
+      "ACOU.2"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '1-2 Introduction; Theories of Pitch Perception', pp. 203-204",
+      "Heller 2013, sect. 23.1-23.3 'Overview; Pitch Is Not Partial; Pitch Is Not Periodicity', pp. 437-440",
+      "Howard and Angus 2009, sect. 3.2 'Hearing Pitch', pp. 131-133"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: hear sounds whose pitch matches or differs from their lowest frequency and sort them; code checks against the spectrum."
+    },
+    {
+     "id": "HEAR.6.02",
+     "title": "Two answers: place and timing",
+     "teaches": "The place theory reads pitch from where the membrane moves most; the timing theory reads it from the nerve's firing pattern. Each explains things the other cannot.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.01",
+      "HEAR.1.04",
+      "HEAR.1.10"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 3.2.1-3.2.5 'Place theory; Problems; Temporal theory; Problems; Contemporary theory', pp. 133-148",
+      "Moore 2012, ch. 6, '2 Theories of Pitch Perception', pp. 203-204"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-QUIZ: see place and timing views of the same tone side by side and match each to findings it explains; code checks."
+    },
+    {
+     "id": "HEAR.6.03",
+     "title": "The smallest pitch change you can hear",
+     "teaches": "Find how far apart two tones must be before you hear a difference; at 500 Hz most people need only a few hertz, and it gets harder high up.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '3A The Frequency Discrimination of Pure Tones', pp. 205-212",
+      "Fastl and Zwicker 2007, sect. 7.2 'Just-Noticeable Changes in Frequency', pp. 182-188",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 28 (FM on 500 Hz and 5 kHz tones), p. 455",
+      "Heller 2013, sect. 23.18 'Quantifying Frequency: Just Noticeable Difference', pp. 473-475"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: a staircase narrows the gap between two tones at 500 Hz and 4 kHz; code reports your smallest audible change in hertz and cents."
+    },
+    {
+     "id": "HEAR.6.04",
+     "title": "Cents: a ruler for small pitch steps",
+     "teaches": "A semitone is 100 cents; cents make small tuning differences easy to compare across the range.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.03"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.18 'Quantifying Frequency: Cents', pp. 472-473"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: convert five tuning differences between hertz and cents; code checks each answer."
+    },
+    {
+     "id": "HEAR.6.05",
+     "title": "How short can a tone be and still have a pitch?",
+     "teaches": "Very short tones sound like clicks; as they lengthen a pitch appears and fine pitch differences become audible.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.03"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 29 (10 ms and 500 ms tone pairs), p. 455",
+      "Fastl and Zwicker 2007, sect. 7.2.2 'Just-Noticeable Frequency Differences', pp. 185-188",
+      "Moore 2012, ch. 6, '3A The Frequency Discrimination of Pure Tones', pp. 205-212"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: hear tones of shrinking length and say if each has a pitch; code finds the shortest one that still did."
+    },
+    {
+     "id": "HEAR.6.06",
+     "title": "Loud tones change pitch",
+     "teaches": "Turn a tone up and its pitch shifts a little: low tones go flat and high ones go sharp.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '3C The Variation of Pitch with Level', pp. 213-214",
+      "Fastl and Zwicker 2007, sect. 5.1.2 'Pitch Shifts', pp. 113-116",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 15 (200 Hz, 1 kHz and 6 kHz at 50 and 75 dB), p. 451"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH: match the pitch of a soft tone to a louder one at low and high frequency, within the safe cap; code shows the shift you set."
+    },
+    {
+     "id": "HEAR.6.07",
+     "title": "A nearby noise pushes pitch away",
+     "teaches": "A tone partly masked by noise just below it sounds higher than it does alone.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.06",
+      "HEAR.3.07"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 5.1.2 'Pitch Shifts', pp. 113-116",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 16 (2.7 kHz tone with 2 kHz noise), p. 451"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SPECTRUM: match a tone's pitch with and without noise just below it; code shows how far up your match moved."
+    },
+    {
+     "id": "HEAR.6.08",
+     "title": "The stretched octave",
+     "teaches": "When people tune pure-tone octaves by ear they set them slightly wider than 2 to 1.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '3D The Stretched Octave', pp. 214-215"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH: tune a pure-tone octave by ear five times; code reports the ratio you chose against exactly 2 to 1."
+    },
+    {
+     "id": "HEAR.6.09",
+     "title": "Pitch scales: mels and ratio pitch",
+     "teaches": "When asked to halve a high pitch, people do not halve its frequency; the mel scale records this, and why musicians mostly ignore it.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '3E The Scaling of Pitch and the Mel Scale', p. 215",
+      "Fastl and Zwicker 2007, sect. 5.1.1 'Ratio Pitch', pp. 111-113"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: on a drawn mel scale, find the frequency that halves a high pitch; code checks your answer against halving the frequency."
+    },
+    {
+     "id": "HEAR.6.10",
+     "title": "The note that is not there",
+     "teaches": "Play harmonics 2 to 6 with no fundamental: you still hear the fundamental's pitch. This residue or virtual pitch is how the ear finds most notes.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.01",
+      "ACOU.5"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '4 The Pitch Perception of Complex Tones', pp. 216-217",
+      "Fastl and Zwicker 2007, sect. 5.3 'Pitch of Complex Tones', pp. 119-123",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 17 (120 Hz complex with and without its lowest harmonics), p. 452",
+      "Heller 2013, sect. 23.10 'A Dramatic Residue Pitch Effect', pp. 447-449",
+      "Heller 2013, problem book, problem 31 'Missing fundamental', pdf p. 240"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SPECTRUM: play harmonics 2 to 6 with no fundamental and match the pitch with a sine; code shows your match beside the missing fundamental."
+    },
+    {
+     "id": "HEAR.6.11",
+     "title": "Why a bass line survives on small speakers",
+     "teaches": "Through a phone-sized band the fundamental of a voice or bass is gone, yet the pitch stays because the harmonics carry it.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 18 (speech through a 300 Hz to 4 kHz channel), p. 452",
+      "Moore 2012, ch. 6, '4 The Pitch Perception of Complex Tones', pp. 216-217"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: pass a bass line through a phone-sized filter and say if the notes changed; the spectrum shows the fundamental is gone."
+    },
+    {
+     "id": "HEAR.6.12",
+     "title": "Pitch from the pattern of harmonics",
+     "teaches": "Pattern models say the brain finds the fundamental that best fits the harmonics it can resolve.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.10",
+      "HEAR.3.13"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '4A Pattern Recognition Models', pp. 217-220",
+      "Fastl and Zwicker 2007, sect. 5.4 'Model of Virtual Pitch', pp. 123-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: given resolved harmonics on a spectrum, choose the fundamental that best fits them; code checks your choice."
+    },
+    {
+     "id": "HEAR.6.13",
+     "title": "Pitch from repetition in time",
+     "teaches": "Timing models say the brain finds the period at which the sound repeats in the nerve's firing; autocorrelation is a way to compute it.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.10",
+      "HEAR.1.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '4B Temporal Models', pp. 220-224",
+      "Heller 2013, sect. 23.11 'Autocorrelation and Pitch', pp. 449-450"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-QUIZ: see a nerve-like firing pattern and mark the repeat period; code converts it to a pitch and checks."
+    },
+    {
+     "id": "HEAR.6.14",
+     "title": "Find the pitch with autocorrelation",
+     "teaches": "Compute the autocorrelation of several sounds and see its first big peak predict the pitch, even for a missing fundamental.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.13"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.12-23.13 'A Simple Formula for Pitch; Examples: Autocorrelation and Pitch', pp. 450-456",
+      "Heller 2013, problem book, problem 31 'Missing fundamental', pdf p. 240"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE: compute and view autocorrelation for four sounds; mark the first big peak and code checks the pitch it predicts against your ear."
+    },
+    {
+     "id": "HEAR.6.15",
+     "title": "How low and how high a residue pitch can go",
+     "teaches": "Residue pitch only appears when the harmonics fall in a certain range and the fundamental is not too low or too high.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '5A The 'Existence Region' of the Tonal Residue', pp. 224-226"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: move a harmonic group up and down and say when a residue pitch appears; code maps where you heard it."
+    },
+    {
+     "id": "HEAR.6.16",
+     "title": "Which harmonics decide the pitch",
+     "teaches": "For most notes, harmonics around the third to fifth dominate the pitch you hear.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '5B The Principle of Dominance', pp. 226-227"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: mistune one harmonic at a time and say if the pitch moved; code shows which harmonics shifted your answer most."
+    },
+    {
+     "id": "HEAR.6.17",
+     "title": "Shift every partial: the pitch moves less",
+     "teaches": "Move all the harmonics of a note up by the same number of hertz and the pitch rises a little, though the spacing has not changed.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.12"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.14 'Seebeck's Pitch Experiments', pp. 456-458",
+      "Moore 2012, ch. 6, '4A Pattern Recognition Models', pp. 217-220"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SPECTRUM: shift every partial up by the same hertz and match the new pitch; code plots your match against the shift."
+    },
+    {
+     "id": "HEAR.6.18",
+     "title": "Pitch made in the brain",
+     "teaches": "Harmonics split between the two ears still give one residue pitch, so pitch is put together centrally, not in one cochlea.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '5C Evidence for the Role of Central Mechanisms in the Perception of Complex Tones', pp. 227-229"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: hear harmonics split between the ears and say if one pitch appears; then answer where pitch is put together."
+    },
+    {
+     "id": "HEAR.6.19",
+     "title": "Resolved and unresolved harmonics",
+     "teaches": "Low harmonics are separated by the ear's filters and give a strong pitch; high ones blur together and give a weaker pitch from their combined wobble.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.10",
+      "HEAR.3.13"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '5D Is Resolvability Sufficient for Good Pitch Perception?', pp. 229-230",
+      "Moore 2012, ch. 6, '6 A Schematic Model for the Pitch Perception of Complex Tones', pp. 232-236"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: compare pitch strength from low resolved and high unresolved harmonics; code shows them on the ear-filter overlay."
+    },
+    {
+     "id": "HEAR.6.20",
+     "title": "Pitch from timing alone: Huggins pitch",
+     "teaches": "Send the same noise to both ears with a small timing twist in one narrow band and a faint tone appears inside your head that neither ear receives on its own.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.13",
+      "HEAR.8.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '5E Pitches Based Purely upon Timing Information', pp. 230-232"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: on headphones, hear noise with a narrow timing twist and say if a tone appears and where; code reports which band carried the twist."
+    },
+    {
+     "id": "HEAR.6.21",
+     "title": "Noise can have a pitch",
+     "teaches": "Low-pass noise has a faint pitch near its cutoff, and narrow noise bands have a clearer one.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.01"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 5.5 'Pitch of Noise', pp. 125-130",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 19 (low-pass noise at 350, 750 and 1800 Hz), p. 452"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SPECTRUM: match a sine to the pitch of low-pass noise and of a narrow noise band; code compares your matches with the cutoffs."
+    },
+    {
+     "id": "HEAR.6.22",
+     "title": "Repetition pitch: a delay you hear as a note",
+     "teaches": "Add a sound to a delayed copy of itself and you hear a pitch at one over the delay: echoes from stairs, walls or the ground can sing.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.21",
+      "ACOU.10"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.17 'Repetition Pitch', pp. 466-472",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 20 (comb filtering with 0.3 to 5 ms delays), p. 452",
+      "Heller 2013, problem book, problem 33-34 'The great train frequency shift; Staircase reflections', pdf p. 242-243",
+      "Heller 2013, problem book, problem 36 'Air on scale', pdf p. 245-246"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SCOPE: add a delayed copy to noise and match the pitch you hear; code checks your match against one over the delay."
+    },
+    {
+     "id": "HEAR.6.23",
+     "title": "Pitch strength: how clearly a sound has a note",
+     "teaches": "Sounds at the same pitch can have strong or weak pitch, from a pure tone down to high-pass noise.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.21",
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 5.7 'Pitch Strength', pp. 135-148",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 22-25 (eleven sounds at 500 Hz; noise bands; modulated noise), p. 453"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: rank five sounds at one pitch by how clearly they have a note; code compares your ranking with a computed pitch strength."
+    },
+    {
+     "id": "HEAR.6.24",
+     "title": "Bells and chimes: a pitch with no partial there",
+     "teaches": "The pitch of a bell or chime often lies where no partial is, read from the spacing of a group of partials.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.16 'Chimes: Pitch without a Partial', pp. 463-466",
+      "Heller 2013, problem book, problem 30 'Tubular bell', pdf p. 238-239"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SPECTRUM: match the strike pitch of a bell; code shows where your match sits among the partials and their spacing."
+    },
+    {
+     "id": "HEAR.6.25",
+     "title": "The siren and the fight over pitch",
+     "teaches": "How nineteenth-century sirens started a long argument between place and timing views of pitch, and why neither side was fully right.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.02"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.5-23.9 'The Siren; Ohm's Law; Seebeck's Mistake; Ohm's Blunder; Helmholtz Falls Short', pp. 442-447",
+      "Heller 2013, problem book, problem 35 'Siren', pdf p. 244"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: put the siren experiments and the place-timing debate in order on a timeline; code checks the order."
+    },
+    {
+     "id": "HEAR.6.26",
+     "title": "Pitch class and octave equivalence",
+     "teaches": "Notes an octave apart sound alike in a special way; pitch has both a height and a class.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.01"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.19 'Pitch Class, the Octave Ambiguity, and Perfect Pitch', pp. 475-476",
+      "Moore 2012, ch. 6, '7A Musical Intervals, Musical Scales, and Consonance', pp. 236-238"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-PIANO: sort tones by pitch class and by height; code checks each placement on a drawn pitch helix."
+    },
+    {
+     "id": "HEAR.6.27",
+     "title": "How the ear judges musical intervals",
+     "teaches": "Interval sense depends on familiarity and fails for pure tones above about 5 kHz, where the nerve stops keeping time.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.26",
+      "THEORY.4"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '3B The Perception of Musical Intervals', pp. 212-213",
+      "Howard and Angus 2009, sect. 3.3.3 'Hearing musical intervals', pp. 153-158"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: name intervals played with pure tones below and above 5 kHz; code compares your scores in the two ranges."
+    },
+    {
+     "id": "HEAR.6.28",
+     "title": "Absolute pitch",
+     "teaches": "A few people can name a note without a reference; what this ability is and how common it is.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.26"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '7B Absolute Pitch', pp. 238-239",
+      "Heller 2013, sect. 23.19 'Pitch Class, the Octave Ambiguity, and Perfect Pitch', pp. 475-476"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about absolute pitch and answer three questions on what it is and how common it is; code checks answers."
+    },
+    {
+     "id": "HEAR.6.29",
+     "title": "The pitch of a wobbling note",
+     "teaches": "A note with vibrato is heard at one steady pitch near the middle of the wobble.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '7C The Pitch of Vibrato Tones', pp. 239-240"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SCOPE: match the pitch of a note with vibrato; code shows where your match sits in the drawn pitch wobble."
+    },
+    {
+     "id": "HEAR.6.30",
+     "title": "One pitch disturbing another",
+     "teaches": "Judging the pitch of one note gets harder when another note sounds at the same time, even far away in frequency.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 6, '8 Pitch Discrimination Interference', pp. 240-241"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: see a code-drawn chart of pitch judgement with and without a second note and pick which case is harder."
+    },
+    {
+     "id": "HEAR.6.31",
+     "title": "Pitch below 20 Hz: an extended view",
+     "teaches": "Heller suggests treating slow repetitions below 20 Hz as pitch too, linking rhythm and pitch as one scale.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.13"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.22 'An Extended Definition of Pitch', pp. 478-479"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: place repetition rates from 1 Hz to 200 Hz on one drawn scale as rhythm or pitch; code checks against Heller's view."
+    },
+    {
+     "id": "HEAR.6.32",
+     "title": "Checkpoint: what note will you hear?",
+     "teaches": "For ten sounds, from missing fundamentals to shifted partials and comb-filtered noise, predict the pitch and its strength, then listen.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.6.10",
+      "HEAR.6.17",
+      "HEAR.6.22",
+      "HEAR.6.23"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: predict pitch and pitch strength for ten sounds; code scores your predictions, then you listen and compare."
+    }
+   ],
+   "interactive": "A spectrum view (C-SPECTRUM) shows which harmonics are present while the learner judges the pitch by singing, matching a slider (C-MATCH) or answering same-or-higher tests (C-ABX). Code compares the learner's match with the frequency and with a code-computed autocorrelation pitch, so missing fundamentals and shifted partials can be seen as well as heard."
+  },
+  {
+   "id": "HEAR.7",
+   "title": "Timbre, sharpness, roughness and fluctuation",
+   "summary": "What makes sounds of equal pitch and loudness differ, and the measured sensations behind bright, harsh and wobbly.",
+   "lessons": [
+    {
+     "id": "HEAR.7.01",
+     "title": "What timbre is",
+     "teaches": "Timbre is what makes two sounds of the same pitch and loudness differ; it has many dimensions, not one.",
+     "does": "read",
+     "requires": [
+      "HEAR.4.01",
+      "HEAR.6.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '2 Timbre Perception and Object Identification', pp. 284-285",
+      "Howard and Angus 2009, sect. 5.1 'What is Timbre?', pp. 231-233"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: hear pairs equal in pitch and loudness and name what differs; code confirms pitch and level match on a meter."
+    },
+    {
+     "id": "HEAR.7.02",
+     "title": "Timbre from spectral shape",
+     "teaches": "Change the balance of harmonics at the same pitch and level and the timbre changes; what matters is roughly the level in each critical band.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.01",
+      "HEAR.3.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '2A Time-invariant Patterns', pp. 284-285",
+      "Howard and Angus 2009, sect. 5.3.1 'Critical bands and timbre', pp. 242-244"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-SPECTRUM: drag harmonic levels to match a target timbre; code scores how close your levels are, band by band."
+    },
+    {
+     "id": "HEAR.7.03",
+     "title": "Attacks make the instrument",
+     "teaches": "Cut off the first part of a note and instruments become hard to tell apart: onsets carry much of an instrument's identity.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '2B Time-varying Patterns', pp. 285-287",
+      "Howard and Angus 2009, sect. 5.2.1-5.2.2 'Note envelope; Note onset', pp. 234-242"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: name instruments from notes with and without their attacks; code compares your two scores."
+    },
+    {
+     "id": "HEAR.7.04",
+     "title": "A piano played backwards",
+     "teaches": "Reverse a piano note and it sounds like a harmonium, though its spectrum is the same: the shape in time is part of timbre.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '2B Time-varying Patterns', pp. 285-287"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: play a piano note forwards and backwards; the spectrum stays the same while the scope shows the reversed envelope, and you say what it resembles."
+    },
+    {
+     "id": "HEAR.7.05",
+     "title": "Words for timbre and where they live",
+     "teaches": "Studio words like boomy, muddy, honky, harsh and airy map loosely onto frequency regions; learn the common mappings and their limits.",
+     "does": "read",
+     "requires": [
+      "HEAR.7.01"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 5.3.2 'Acoustic cues and timbre perception', pp. 244-253",
+      "Moulton 2022, 'The Ten Octaves of the Audio Spectrum', p. 7"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-QUIZ: drag words like boomy, muddy, honky, harsh and airy onto a frequency axis; code checks against common mappings and notes their limits."
+    },
+    {
+     "id": "HEAR.7.06",
+     "title": "Does phase change timbre?",
+     "teaches": "Shifting the phases of a note's harmonics changes the waveform a lot but the sound only a little, with clear exceptions.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.01",
+      "ACOU.4"
+     ],
+     "sources": [
+      "Heller 2013, sect. 24.1 'Timbre and Phase', pp. 480-483",
+      "Fastl and Zwicker 2007, sect. 7.3 'Just-Noticeable Phase Differences', pp. 188-192"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: scramble harmonic phases so the waveform changes a lot; say same or different, code scores you against chance."
+    },
+    {
+     "id": "HEAR.7.07",
+     "title": "A sound where phase matters a lot",
+     "teaches": "Heller's example of a tone whose sound changes clearly when only the phases of its partials change.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.06"
+     ],
+     "sources": [
+      "Heller 2013, sect. 24.5 'A Dramatic Phase Sensitivity', pp. 488-489"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: hear Heller's phase example with only phases changed; code shows the identical spectra and scores your same-different answers."
+    },
+    {
+     "id": "HEAR.7.08",
+     "title": "Timbre beats: the waveform shape wobbles",
+     "teaches": "Mistune a harmonic slightly and the sound's colour pulses, not just its level: beats can be in timbre too.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.06",
+      "HEAR.7.10"
+     ],
+     "sources": [
+      "Heller 2013, sect. 24.2-24.4 'Amplitude and Timbre Beats; Waveform Beats and the Phase Law; The Perception of Waveform Beats', pp. 483-488"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: mistune one harmonic slightly and say whether level or colour pulses; the scope shows the waveform shape changing."
+    },
+    {
+     "id": "HEAR.7.09",
+     "title": "Timbre depends on what came before",
+     "teaches": "After hearing one spectrum, the next sound's colour is heard relative to it: a flat sound can seem to have a peak where the previous one had a dip.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.02"
+     ],
+     "sources": [
+      "Heller 2013, sect. 24.6 'Timbre and Context', pp. 489-492",
+      "Moore 2012, ch. 8, '3C Contrast with Previous Sounds', pp. 293-295"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: hear a flat sound after a dipped one and say where you hear a peak; code shows the true flat spectrum."
+    },
+    {
+     "id": "HEAR.7.10",
+     "title": "From beats to roughness to two notes",
+     "teaches": "Slide two sine tones apart from 1 Hz to a fifth: slow beats, then fast flutter, then roughness, then two smooth separate notes.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '2D Beats', pp. 12-13",
+      "Fastl and Zwicker 2007, sect. 11.1 'Dependencies of Roughness', pp. 257-261",
+      "Howard and Angus 2009, sect. 3.3.2 'Consonance and dissonance', pp. 151-153"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: slide two tones apart and mark where you hear beats, roughness and two notes; code plots your marks against the critical band."
+    },
+    {
+     "id": "HEAR.7.11",
+     "title": "Sharpness",
+     "teaches": "Sharpness rises as energy moves to high frequencies; it is measured in acum and is what people often mean by bright or piercing.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.02",
+      "HEAR.3.04"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 9.1-9.2 'Dependencies of Sharpness; Model of Sharpness', pp. 239-243",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 34 (narrow-band, broad-band and high-pass noise), p. 458"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: rank sounds by brightness; code computes sharpness in acum for each and compares the order."
+    },
+    {
+     "id": "HEAR.7.12",
+     "title": "Sensory pleasantness",
+     "teaches": "Lab ratings of pleasantness fall with sharpness, roughness and loudness and rise a little with tonality.",
+     "does": "read",
+     "requires": [
+      "HEAR.7.11",
+      "HEAR.7.14"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 9.3-9.4 'Dependencies of Sensory Pleasantness; Model of Sensory Pleasantness', pp. 243-246"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: predict which of three described sounds raters found more pleasant from their sharpness, roughness and loudness; code checks."
+    },
+    {
+     "id": "HEAR.7.13",
+     "title": "Fluctuation strength: the 4 Hz wobble",
+     "teaches": "Slow wobbles in level or pitch are most noticeable at about 4 Hz and fade above about 20 Hz, where roughness takes over.",
+     "does": "lab",
+     "requires": [
+      "HEAR.2.08"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 10 'Fluctuation Strength', pp. 247-256",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 35-37 (AM and FM at 1, 4 and 16 Hz; narrow noise; table of sounds), p. 458"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: rate wobble strength at rates from 1 to 32 Hz; code plots your ratings and marks the expected peak near 4 Hz."
+    },
+    {
+     "id": "HEAR.7.14",
+     "title": "Roughness: the 70 Hz buzz",
+     "teaches": "Faster wobbles from about 15 to 300 Hz are heard as roughness, strongest near 70 Hz on a 1 kHz tone and stronger with deeper modulation.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.13"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 11 'Roughness', pp. 257-264",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 38-39 (70 Hz AM at falling depths; 20, 70 and 200 Hz), p. 459"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: rate roughness for modulation rates up to 300 Hz on a 1 kHz tone; code plots your curve against the peak near 70 Hz."
+    },
+    {
+     "id": "HEAR.7.15",
+     "title": "Three bands of modulation rate",
+     "teaches": "Map an LFO's rate onto what you hear: rhythm and fluctuation below about 20 Hz, roughness up to a few hundred, then new tones (sidebands).",
+     "does": "synth",
+     "requires": [
+      "HEAR.7.14",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 10.1 'Dependencies of Fluctuation Strength', pp. 247-253",
+      "Fastl and Zwicker 2007, sect. 11.1 'Dependencies of Roughness', pp. 257-261",
+      "Moore 2012, ch. 3, '4C Sensitivity to Phase and the Critical Modulation Frequency', pp. 82-86"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: sweep an LFO from 1 to 400 Hz and mark where you hear rhythm, roughness and sidebands; code shows the sidebands on the spectrum."
+    },
+    {
+     "id": "HEAR.7.16",
+     "title": "Consonance, dissonance and the critical band",
+     "teaches": "Two notes sound rough when their partials fall within a critical band of each other, which is one long-standing explanation of dissonance.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.10",
+      "THEORY.4"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 3.3.2 'Consonance and dissonance', pp. 151-153",
+      "Moore 2012, ch. 6, '7A Musical Intervals, Musical Scales, and Consonance', pp. 236-238"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO + C-SPECTRUM: play intervals and see partial pairs inside one critical band highlighted; code scores roughness and you rank the intervals by ear."
+    },
+    {
+     "id": "HEAR.7.17",
+     "title": "Stretched and inharmonic partials",
+     "teaches": "Hear a melody with harmonic and then inharmonic string partials: the notes still work but the intervals feel strained.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.16"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 48 (guitar melody with harmonic versus inharmonic spectra), p. 461",
+      "Fastl and Zwicker 2007, sect. 16.6 'Musical Acoustics', pp. 362-366"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-SPECTRUM: hear a melody with harmonic and stretched string partials; say which feels strained, code shows the partial positions."
+    },
+    {
+     "id": "HEAR.7.18",
+     "title": "Sound quality from measured sensations",
+     "teaches": "Engineers rate product sounds with loudness, sharpness, roughness and fluctuation strength; the same toolkit describes a bass patch.",
+     "does": "read",
+     "requires": [
+      "HEAR.7.11",
+      "HEAR.7.14",
+      "HEAR.4.11"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 16.1.4 'Evaluation of Sound Quality', pp. 327-330"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: read loudness, sharpness, roughness and fluctuation readouts for a bass patch and pick its best description; code checks."
+    },
+    {
+     "id": "HEAR.7.19",
+     "title": "Hearing what made a sound",
+     "teaches": "Keep a sound's loudness over time but scramble its spectral detail and it becomes hard to tell what made it.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.01"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 16.1.5 'Cognitive Effects: Identification of Sound Source', pp. 330-333",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 45 (processed versus original sounds), p. 460"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRO: name sources from sounds with scrambled spectral detail but kept envelopes; code scores your guesses against the originals."
+    },
+    {
+     "id": "HEAR.7.20",
+     "title": "The pipe organ: timbre built from parts",
+     "teaches": "Organ stops add pipes at harmonic and non-octave pitches, building timbre the way an additive synth does.",
+     "does": "read",
+     "requires": [
+      "HEAR.7.02"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 5.4 'The Pipe Organ as a Timbral Synthesizer', pp. 253-258"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: pull organ stops in an additive synth and say which harmonics each adds; code checks on the spectrum."
+    },
+    {
+     "id": "HEAR.7.21",
+     "title": "Vowels: timbre from resonant peaks",
+     "teaches": "Vowels differ by a few resonance peaks (formants) that stay put while the pitch changes; it is the same trick a formant filter plays.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '2B Speech Production and Speech Acoustics', pp. 317-323"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-SPECTRUM: drag formant peaks to match a target vowel while the pitch changes; code scores how close your peaks are."
+    },
+    {
+     "id": "HEAR.7.22",
+     "title": "Checkpoint: describe a sound in measured terms",
+     "teaches": "Describe five bass sounds using loudness, sharpness, roughness, fluctuation and pitch strength instead of adjectives, then check by ear.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.7.11",
+      "HEAR.7.14",
+      "HEAR.7.13",
+      "HEAR.6.23"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-METER: describe five bass sounds by measured sensations; code computes each measure and scores your descriptions, then you listen."
+    }
+   ],
+   "interactive": "The learner shapes sounds on a harmonic editor and draggable curves (C-CURVE, C-RACK) while a spectrum (C-SPECTRUM) and a sharpness, roughness and fluctuation readout update live. Listening tests (C-ABX) ask which of two sounds is brighter or rougher, and code compares the answer with the computed measure. Where words like warm or harsh have no measure, the app says so and asks the learner to judge."
+  },
+  {
+   "id": "HEAR.8",
+   "title": "Hearing in space",
+   "summary": "How two ears and two pinnae locate sound, why the first arrival wins, and what stereo relies on.",
+   "lessons": [
+    {
+     "id": "HEAR.8.01",
+     "title": "Two ears, two clues",
+     "teaches": "Sound reaches the nearer ear earlier and louder; the brain uses the time difference and the level difference to place it.",
+     "does": "read",
+     "requires": [
+      "ACOU.2",
+      "HEAR.1.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '2A Cues for Localization', pp. 247-250",
+      "Howard and Angus 2009, sect. 2.6 'Perception of Sound Source Direction', p. 107",
+      "Fastl and Zwicker 2007, sect. 15 'Binaural Hearing', p. 293"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: move a source around a drawn head and read time and level differences; predict both for three positions, code checks."
+    },
+    {
+     "id": "HEAR.8.02",
+     "title": "Time difference between the ears",
+     "teaches": "The head delays sound to the far ear by up to about 0.7 ms; differences of only a few hundredths of a millisecond can be heard straight ahead.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.01"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.6.1 'Interaural time difference (ITD)', pp. 107-111",
+      "Moore 2012, ch. 7, '2B Performance in Localization and Lateralization Tasks', pp. 250-252",
+      "Fastl and Zwicker 2007, sect. 15.1 'Just-Noticeable Interaural Delay', pp. 293-295"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: on headphones, a staircase shrinks the time difference between ears until you miss the shift; code reports your threshold in microseconds."
+    },
+    {
+     "id": "HEAR.8.03",
+     "title": "Level difference between the ears",
+     "teaches": "The head shadows high frequencies, making them quieter at the far ear; a change of about 1 dB between the ears can be heard.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.01"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.6.2 'Interaural intensity difference (IID)', pp. 111-113",
+      "Fastl and Zwicker 2007, sect. 15.3 'Lateralization', pp. 308-309",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 44 (1 kHz noise moved by level alone), p. 460"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: on headphones, a staircase shrinks the level difference between ears; code reports your threshold in dB."
+    },
+    {
+     "id": "HEAR.8.04",
+     "title": "Left or right: level alone, then time alone",
+     "teaches": "Move a sound sideways first by level only and then by a tiny delay only, and compare how far each moves it.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.02",
+      "HEAR.8.03",
+      "HEAR.1.16"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '2B Performance in Localization and Lateralization Tasks', pp. 250-252",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 44, p. 460"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: move a sound with level only, then time only, and click where you hear it on a head map; code compares positions."
+    },
+    {
+     "id": "HEAR.8.05",
+     "title": "Low by time, high by level",
+     "teaches": "Timing differences in the fine wave stop working above about 1500 Hz, so lows are placed mostly by time and highs mostly by level.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.04"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '2B Performance in Localization and Lateralization Tasks', pp. 250-252",
+      "Howard and Angus 2009, sect. 2.6.1-2.6.2 'ITD; IID', pp. 107-113"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: localise low and high tones with time-only and level-only cues; code shows your hit rates by frequency and cue."
+    },
+    {
+     "id": "HEAR.8.06",
+     "title": "High sounds placed by their envelope",
+     "teaches": "High sounds can still be placed by time if their envelope has sharp changes, like clicks or chopped noise.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.05"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '3A-3B The Acuity of Lateralizing Transients; Acuity as a Function of Frequency and the Use of Envelopes', pp. 253-256"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: localise high tones with steady and with chopped envelopes using time cues only; code compares your accuracy."
+    },
+    {
+     "id": "HEAR.8.07",
+     "title": "The start counts most",
+     "teaches": "The first few milliseconds of a sound weigh more for direction than what follows.",
+     "does": "read",
+     "requires": [
+      "HEAR.8.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '3C Onset Disparities versus Ongoing Disparities', pp. 256-257",
+      "Moore 2012, ch. 7, '3E Binaural Adaptation', pp. 258-259"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: see a sound whose onset and body point different ways on a drawn timeline and predict where it is heard; code checks."
+    },
+    {
+     "id": "HEAR.8.08",
+     "title": "Trading time against level",
+     "teaches": "An earlier arrival in one ear can be cancelled by more level in the other, within limits.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.04"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '3D Time-Intensity Trading', pp. 257-258",
+      "Howard and Angus 2009, sect. 2.6.4 'ITD and IID trading', pp. 114-115"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH: cancel a time lead in one ear with level in the other until the sound is centred; code reports your trading ratio."
+    },
+    {
+     "id": "HEAR.8.09",
+     "title": "The cone of confusion and turning your head",
+     "teaches": "Front and back can give the same time and level differences; small head movements solve this.",
+     "does": "read",
+     "requires": [
+      "HEAR.8.02",
+      "HEAR.8.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '4 The Cone of Confusion and the Role of Head Movements', pp. 262-263",
+      "Howard and Angus 2009, sect. 2.6.3 'Pinnae and head movement effects', pp. 113-114"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: find front and back positions with equal cues on a drawn cone of confusion; code checks your picks."
+    },
+    {
+     "id": "HEAR.8.10",
+     "title": "Pinna cues: up, down, front and back",
+     "teaches": "Folds of the outer ear add direction-dependent peaks and notches above a few kHz, which the brain uses for height and front-back.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.09",
+      "HEAR.1.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '5 Monaural Localization, the Role of the Pinnae and HRTFs', pp. 263-266",
+      "Howard and Angus 2009, sect. 2.6.3 'Pinnae and head movement effects', pp. 113-114",
+      "Fastl and Zwicker 2007, sect. 15.4 'Localization', pp. 309-311"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: hear noise with pinna-like notches and click up, down, front or back; code scores your answers against each notch."
+    },
+    {
+     "id": "HEAR.8.11",
+     "title": "Why headphone sound sits inside your head",
+     "teaches": "Without matching pinna cues, room cues and familiar sources, sounds in headphones are often placed inside the head rather than outside.",
+     "does": "read",
+     "requires": [
+      "HEAR.8.10",
+      "ROOM.2"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '5 Monaural Localization, the Role of the Pinnae and HRTFs', p. 266",
+      "Moore 2012, ch. 7, '1 Introduction', pp. 245-247"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: tick which missing cues put headphone sound inside the head; code checks against the listed cues."
+    },
+    {
+     "id": "HEAR.8.12",
+     "title": "The first arrival wins",
+     "teaches": "When a sound and its echo arrive close together, you hear one sound from the direction of the first: the precedence (Haas) effect.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '6 The Precedence Effect', pp. 266-270",
+      "Howard and Angus 2009, sect. 2.6.5 'The Haas effect', pp. 115-116"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-ABX: play a sound and a short delayed copy from two speakers on headphones; click where you hear it, code shows the first arrival won."
+    },
+    {
+     "id": "HEAR.8.13",
+     "title": "From one image to an echo",
+     "teaches": "Step a copy's delay from 0 to 50 ms: the image moves, then sticks to the first speaker, then splits into sound and echo. Moulton's rule of thumb puts the split near 50 ms.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.12"
+     ],
+     "sources": [
+      "Moulton 2022, 'Volume Three: Time Domain', p. 18",
+      "Moore 2012, ch. 7, '6 The Precedence Effect', pp. 266-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-ABX: step a copy's delay from 0 to 50 ms and mark where the image moves, sticks and splits; code plots your points."
+    },
+    {
+     "id": "HEAR.8.14",
+     "title": "Stereo: images between two speakers",
+     "teaches": "Two speakers can place a phantom image anywhere between them by level or time differences, but only for a listener on the centre line.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.12",
+      "HEAR.8.08",
+      "ROOM.1"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.6.6 'Stereophonic listening', pp. 116-119",
+      "Moulton 2022, 'Problems, Suggestions and Comments', p. 14"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-ABX: pan by level or time and click where the phantom image sits; code compares your clicks with the predicted position on the centre line."
+    },
+    {
+     "id": "HEAR.8.15",
+     "title": "Hearing a tone better when the ears disagree",
+     "teaches": "A tone in noise is easier to hear when its phase in one ear is flipped relative to the noise: the binaural masking level difference.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.02",
+      "HEAR.8.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '8 Binaural Masking Level Differences', pp. 271-275",
+      "Fastl and Zwicker 2007, sect. 15.2 'Binaural Masking-Level Differences', pp. 295-308"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: detect a tone in noise with phase the same, then flipped in one ear; code reports the difference between your two thresholds."
+    },
+    {
+     "id": "HEAR.8.16",
+     "title": "The binaural system is slow",
+     "teaches": "Moving sounds are tracked sluggishly: changes in direction faster than a few per second are smeared.",
+     "does": "read",
+     "requires": [
+      "HEAR.8.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '9 The Sluggishness of the Binaural System', pp. 275-277"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: predict which of three described source movements is smeared, from their speed; code checks against the cited rate."
+    },
+    {
+     "id": "HEAR.8.17",
+     "title": "Beats made between the ears",
+     "teaches": "A slightly different tone in each ear gives a slow pulsing or a sound that rolls across the head, made in the brain, not in the air. These sources describe the sensation only; they report no effect on mood or brain state.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.02",
+      "HEAR.7.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '2C Binaural Beats', pp. 252-253"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: on headphones, hear slightly different tones in each ear at a safe level and report the pulse rate; code checks it. No mood or brain-state claims."
+    },
+    {
+     "id": "HEAR.8.18",
+     "title": "Seeing moves the sound",
+     "teaches": "What you see pulls where you hear a sound: the ventriloquist effect.",
+     "does": "read",
+     "requires": [
+      "HEAR.8.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '11 The Influence of Vision on Auditory Localization', pp. 278-279"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: predict where a voice is heard when a picture moves; code checks against the ventriloquist effect."
+    },
+    {
+     "id": "HEAR.8.19",
+     "title": "How far away?",
+     "teaches": "Level, the loss of highs, and the ratio of direct to reflected sound all signal distance; familiarity with the source helps.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8.01",
+      "ACOU.9"
+     ],
+     "sources": [
+      "Moore 2012, ch. 7, '12 The Perception of Distance', pp. 279-280"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-ABX: change level, treble loss and direct-to-reverb ratio and judge distance; code shows which cue moved your judgement most."
+    },
+    {
+     "id": "HEAR.8.20",
+     "title": "Checkpoint: place the sound",
+     "teaches": "Ten headphone sounds placed by time, level, pinna-like notches or echoes: say where each is and which cue did it.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.8.04",
+      "HEAR.8.12",
+      "HEAR.8.10"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: place ten headphone sounds and name the cue behind each; code scores position and cue separately."
+    }
+   ],
+   "interactive": "A top-down head with two ears and a movable source shows time and level differences as numbers and arrows. The learner moves a sound with level-only or time-only sliders on headphones and clicks where they hear it; code compares the clicked spot with the cue it applied. Echo and stereo labs use a two-speaker view (C-ROOM) with a delay slider."
+  },
+  {
+   "id": "HEAR.9",
+   "title": "Auditory scenes: streams and grouping",
+   "summary": "How the brain splits a mixture into sources and ties sounds over time into streams.",
+   "lessons": [
+    {
+     "id": "HEAR.9.01",
+     "title": "One ear signal, many sources",
+     "teaches": "All the sounds around you arrive mixed in one wave per ear; scene analysis is how the brain pulls it apart. Bregman named the field and the term streaming.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.05"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '1 Introduction', pp. 283-284",
+      "Moore 2012, ch. 8, '3 Information Used to Separate Auditory Objects', pp. 287-289",
+      "Bregman 1990, Preface (the only part in the excerpt), p. xi"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: see a mixture's spectrogram and colour the regions belonging to each source; code checks against the known parts."
+    },
+    {
+     "id": "HEAR.9.02",
+     "title": "A shared fundamental holds partials together",
+     "teaches": "Partials that fit one harmonic series are heard as one sound; partials off the series tend to stand apart.",
+     "does": "read",
+     "requires": [
+      "HEAR.9.01",
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '3A Fundamental Frequency and Spectral Regularity', pp. 289-291"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: mark which partials fit one harmonic series on a drawn spectrum; code checks each mark."
+    },
+    {
+     "id": "HEAR.9.03",
+     "title": "Mistune one harmonic and it pops out",
+     "teaches": "Detune a single low harmonic by a few percent and it separates into its own tone.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '3A Fundamental Frequency and Spectral Regularity', pp. 289-291",
+      "Moore 2012, ch. 3, '4D The Audibility of Partials in Complex Tones', pp. 86-87"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: detune one low harmonic in steps and say when it pops out; code finds your mistuning threshold in percent."
+    },
+    {
+     "id": "HEAR.9.04",
+     "title": "Start together, belong together",
+     "teaches": "A partial that starts a few tens of milliseconds early is heard as a separate sound.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.02",
+      "HEAR.5.12"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '3B Onset Disparities', pp. 291-293"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRO: start one partial early by 0 to 80 ms and say when it separates; code finds your onset threshold."
+    },
+    {
+     "id": "HEAR.9.05",
+     "title": "Move together, belong together",
+     "teaches": "Partials that wobble in pitch or level together fuse; give a subset its own vibrato and it splits off.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '3D Correlated Changes in Amplitude or Frequency', pp. 295-297",
+      "Moore 2012, ch. 8, '5C Common Fate', p. 306"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: give a subset of partials its own vibrato and count the sounds you hear; code checks against the groups."
+    },
+    {
+     "id": "HEAR.9.06",
+     "title": "Grouping by place",
+     "teaches": "Differences in direction help separate sources, though less than you might expect for sounds that overlap in time.",
+     "does": "read",
+     "requires": [
+      "HEAR.9.01",
+      "HEAR.8.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '3E Sound Location', pp. 297-300"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: predict whether direction separates two overlapping sounds in three described cases; code checks."
+    },
+    {
+     "id": "HEAR.9.07",
+     "title": "One stream or two: the galloping rhythm",
+     "teaches": "Play high-low-high, gap, over and over. Slow and close it gallops as one stream; fast and far apart it splits into two separate rhythms.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '4A Stream Segregation', pp. 300-301",
+      "Howard and Angus 2009, sect. 5.5.3 'Note grouping illusions', pp. 264-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-ABX: change speed and pitch gap of a galloping ABA pattern and press one or two streams; code maps where your answer flips."
+    },
+    {
+     "id": "HEAR.9.08",
+     "title": "Streams build up over seconds",
+     "teaches": "Listen to an ambiguous sequence for a while and it tends to split; a sudden change resets it to one stream.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '4A Stream Segregation', p. 301"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-ABX: hold a button while you hear one stream and release when it splits; code logs the build-up time and the reset after a change."
+    },
+    {
+     "id": "HEAR.9.09",
+     "title": "Any clear difference can split a stream",
+     "teaches": "Differences in spectrum, envelope, phase pattern or place, not only pitch, can split a sequence into streams.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '4A Stream Segregation', pp. 301-303"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: report one or two streams as sequences differ in spectrum, envelope or place at equal pitch; code tallies which cue split them."
+    },
+    {
+     "id": "HEAR.9.10",
+     "title": "Streaming by timbre",
+     "teaches": "Alternate notes of two timbres: at speed you hear two lines sorted by timbre, slowly you hear one line sorted by pitch.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.07",
+      "HEAR.7.01"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 5.5.3 'Note grouping illusions', pp. 266-270",
+      "Moore 2012, ch. 8, '4A Stream Segregation', p. 301"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-ABX: alternate two timbres at several speeds and say whether you follow timbre or pitch; code logs your switch speed."
+    },
+    {
+     "id": "HEAR.9.11",
+     "title": "A melody hidden among other notes",
+     "teaches": "Interleave a tune with random notes in the same range and it vanishes; move the extra notes away in pitch, level or place and it returns.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '4A Stream Segregation', p. 301"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-QUIZ: find a hidden tune among random notes, then move the extra notes away; code records when you named the tune."
+    },
+    {
+     "id": "HEAR.9.12",
+     "title": "One instrument, two melodies",
+     "teaches": "A fast single line that leaps back and forth can be heard as two melodies, as in some solo violin writing.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.07",
+      "THEORY.7"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 5.5.3 'Note grouping illusions', pp. 266-268"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-ABX: speed up a leaping single line and say when you hear two melodies; code logs your split tempo."
+    },
+    {
+     "id": "HEAR.9.13",
+     "title": "Order across streams is hard to judge",
+     "teaches": "Once two sounds fall into different streams, it becomes hard to say which came first.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.07",
+      "HEAR.5.13"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '4B Judgment of Temporal Order', pp. 303-304"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: judge the order of two sounds within one stream and across two; code compares your accuracy."
+    },
+    {
+     "id": "HEAR.9.14",
+     "title": "Similarity and good continuation",
+     "teaches": "Sounds that are similar, or that continue smoothly in pitch, are grouped; abrupt jumps break groups.",
+     "does": "read",
+     "requires": [
+      "HEAR.9.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '5A Similarity', pp. 304-305",
+      "Moore 2012, ch. 8, '5B Good Continuation', pp. 305-306"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-QUIZ: predict which note patterns will group by similarity or smooth continuation; code checks each prediction."
+    },
+    {
+     "id": "HEAR.9.15",
+     "title": "A sound usually belongs to one stream",
+     "teaches": "Each part of the sound is usually given to one source only, though some cases, like duplex perception, break the rule.",
+     "does": "read",
+     "requires": [
+      "HEAR.9.14"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '5D Disjoint Allocation', pp. 306-308",
+      "Moore 2012, ch. 9, '3F Duplex Perception', pp. 331-333"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort described cases into one-stream-only or exceptions like duplex perception; code checks the sorting."
+    },
+    {
+     "id": "HEAR.9.16",
+     "title": "Filling in: the continuity illusion",
+     "teaches": "Chop a tone into bursts and fill the gaps with louder noise: the tone seems to continue through the noise. Without the noise it sounds chopped.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.01",
+      "HEAR.9.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '5E Closure', pp. 308-309",
+      "Moore 2012, ch. 3, '10 Evidence for Suppression from Nonsimultaneous Masking', pp. 116-122",
+      "Fastl and Zwicker 2007, sect. 4.4.6 'Pulsation Threshold', pp. 97-102",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 13-14 (gated tone and gated music with noise in the gaps), pp. 450-451"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRO: hear a chopped tone with gaps silent, then filled with noise; say if it continues, code shows the real gaps."
+    },
+    {
+     "id": "HEAR.9.17",
+     "title": "A glide that carries on through noise",
+     "teaches": "A rising glide with gaps filled by noise is heard as one unbroken glide; modulation carries on through the noise too.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.16"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '5E Closure', p. 308"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRO: hear a gapped glide with noise in the gaps and say if it was unbroken; code shows the real glide segments."
+    },
+    {
+     "id": "HEAR.9.18",
+     "title": "Figure, ground and attention",
+     "teaches": "You can choose which stream to follow, within limits; the rest becomes background.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '5F The Figure-ground Phenomenon and Attention', pp. 309-311"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: follow one stream in a two-stream mix and count its notes; code checks your count against the true number."
+    },
+    {
+     "id": "HEAR.9.19",
+     "title": "Streams in an arrangement",
+     "teaches": "Use onset, pitch range, timbre and place to make parts fuse into one texture or stand apart as separate lines.",
+     "does": "daw",
+     "requires": [
+      "HEAR.9.07",
+      "HEAR.9.05",
+      "HEAR.9.04"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '6 General Conclusions', pp. 311-312"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO + C-ARRANGE: make two parts fuse, then stand apart, using onset, range, timbre and pan; code lists cue differences, you judge the result."
+    },
+    {
+     "id": "HEAR.9.20",
+     "title": "Checkpoint: one source or several?",
+     "teaches": "For eight mixtures, predict how many sources a listener will hear and which grouping cue decides it, then listen.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.9.03",
+      "HEAR.9.07",
+      "HEAR.9.16"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: predict the number of sources and the deciding cue for eight mixtures; code scores the predictions, then you listen."
+    }
+   ],
+   "interactive": "Note sequences are drawn as dots on a pitch-time grid (C-ROLL) and coloured by the stream code expects them to fall into. The learner changes speed, pitch gap, timbre or onset and reports \"one stream or two\" with a button; code logs where their answer flips and draws it on a map of the parameter space. The app says plainly that only the learner can report what they hear."
+  },
+  {
+   "id": "HEAR.10",
+   "title": "Very low frequencies",
+   "summary": "Hearing at the bottom: thresholds, loudness, pitch and body sensations below 200 Hz and below 20 Hz, from lab studies.",
+   "lessons": [
+    {
+     "id": "HEAR.10.01",
+     "title": "Low-frequency sound and infrasound",
+     "teaches": "Low-frequency sound is about 20 to 200 Hz and infrasound is below 20 Hz; contrary to popular belief, infrasound can be heard if it is strong enough.",
+     "does": "read",
+     "requires": [
+      "HEAR.2.01"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'Introduction; Terminology', pp. 37-38",
+      "Rajala et al 2022, introduction, p. 1"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort ten frequencies into infrasound, low-frequency sound and ordinary range on a drawn axis; code checks each."
+    },
+    {
+     "id": "HEAR.10.02",
+     "title": "How low can you hear? The threshold climbs",
+     "teaches": "The quietest audible level rises from a few dB near 1 kHz to nearly 80 dB at 20 Hz and keeps rising below; why subs need so much power.",
+     "does": "lab",
+     "requires": [
+      "HEAR.10.01",
+      "HEAR.2.02"
+     ],
+     "sources": [
+      "Rajala et al 2022, Table 1 and thresholds, pp. 2-4, 9",
+      "Møller and Pedersen 2004, 'Studies of hearing threshold', pp. 39-42",
+      "Moore 2012, ch. 2, '2 Absolute Thresholds for Long-Duration Tones', pp. 60-61"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: read the drawn threshold curve and find the level needed at 20, 50 and 100 Hz; code checks. Playback stays capped."
+    },
+    {
+     "id": "HEAR.10.03",
+     "title": "Below about 20 Hz there is no note",
+     "teaches": "As a tone goes below about 20 Hz it stops sounding like a note and becomes a series of separate pulses; below about 10 Hz single cycles can be counted.",
+     "does": "lab",
+     "requires": [
+      "HEAR.10.01"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'Sensation of sound at low and infrasonic frequencies', p. 38",
+      "Møller and Pedersen 2004, 'Conclusion', p. 54",
+      "Rajala et al 2022, p. 2"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: lower a tone from 40 to 5 Hz at a capped level and mark where pitch turns to pulses; code logs your point."
+    },
+    {
+     "id": "HEAR.10.04",
+     "title": "Pressure at the eardrum",
+     "teaches": "At very low frequencies people describe the sensation as pressure at the ears rather than sound.",
+     "does": "read",
+     "requires": [
+      "HEAR.10.03"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'Sensation of sound at low and infrasonic frequencies', p. 38",
+      "Møller and Pedersen 2004, 'Conclusion', p. 54"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match described sensations to frequency regions on a drawn chart, using only the cited reports; code checks."
+    },
+    {
+     "id": "HEAR.10.05",
+     "title": "It is still the ear doing the hearing",
+     "teaches": "The evidence points to the ear, not the body, as the organ that senses infrasound at threshold; the idea that it is heard only through distortion harmonics is not supported.",
+     "does": "read",
+     "requires": [
+      "HEAR.10.01"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'The sensation mechanism', p. 39",
+      "Møller and Pedersen 2004, 'Conclusion', pp. 54-55",
+      "Moore 2012, ch. 2, '2 Absolute Thresholds for Long-Duration Tones', pp. 60-61"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort statements into supported and not supported by the cited infrasound evidence; code checks each."
+    },
+    {
+     "id": "HEAR.10.06",
+     "title": "Bass is touchy",
+     "teaches": "Equal-loudness curves crowd together in the bass, so the same dB step is a bigger loudness step: in the study 5 dB at 4 Hz felt like 20 dB at 1 kHz.",
+     "does": "lab",
+     "requires": [
+      "HEAR.10.02",
+      "HEAR.4.02"
+     ],
+     "sources": [
+      "Rajala et al 2022, equal-loudness contours and abstract, pp. 2-3, 12-13",
+      "Møller and Pedersen 2004, 'Studies of equal-loudness-level contours', pp. 50-54"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: on the drawn contours, compare the loudness step for 5 dB at 4 Hz and at 1 kHz; code checks your answer."
+    },
+    {
+     "id": "HEAR.10.07",
+     "title": "Reading equal-loudness curves below 100 Hz",
+     "teaches": "Read the published and proposed equal-loudness contours down to a few hertz and see the narrow range between barely audible and loud.",
+     "does": "read",
+     "requires": [
+      "HEAR.10.06"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'Studies of equal-loudness-level contours', pp. 50-54",
+      "Rajala et al 2022, results, pp. 9-12"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: read the gap between threshold and loud contours at four low frequencies; code checks each value."
+    },
+    {
+     "id": "HEAR.10.08",
+     "title": "Why harmonics make a sub audible",
+     "teaches": "A sub-bass tone can be near threshold while its harmonics are well above it; adding them makes the note heard, by the missing-fundamental route.",
+     "does": "synth",
+     "requires": [
+      "HEAR.10.02",
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Rajala et al 2022, distortion in the test sounds, p. 5",
+      "Moore 2012, ch. 6, '4 The Pitch Perception of Complex Tones', pp. 216-217"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: add harmonics to a quiet sub tone at a capped level and say when the note is heard; the spectrum shows which harmonics did it."
+    },
+    {
+     "id": "HEAR.10.09",
+     "title": "Your bass is not everyone's bass",
+     "teaches": "Thresholds at the bottom differed by up to about 20 dB between people, so one listener's inaudible tone can be loud to another.",
+     "does": "lab",
+     "requires": [
+      "HEAR.10.02"
+     ],
+     "sources": [
+      "Rajala et al 2022, individual thresholds, pp. 9, 11, 13",
+      "Møller and Pedersen 2004, 'Individual differences', p. 47"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: see threshold curves from several study listeners and predict who hears a given tone; code checks against the data."
+    },
+    {
+     "id": "HEAR.10.10",
+     "title": "Especially sensitive listeners",
+     "teaches": "Some people seem to hear far below the normal threshold at certain frequencies; fine ripples in their threshold curves may explain it, though it is unconfirmed.",
+     "does": "read",
+     "requires": [
+      "HEAR.10.09"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'Especially sensitive persons; Hearing threshold microstructures', p. 48"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the ripple explanation beside a drawn threshold curve and mark it as confirmed or unconfirmed; code checks."
+    },
+    {
+     "id": "HEAR.10.11",
+     "title": "Age, gender, one ear or two",
+     "teaches": "At low frequencies thresholds are the same for men and women, change with age only after about 50, and are about 3 dB better with two ears.",
+     "does": "read",
+     "requires": [
+      "HEAR.10.02"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'Significance of age; Significance of gender', p. 43",
+      "Møller and Pedersen 2004, 'Monaural versus binaural hearing; Significance of sound field', p. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: predict low-frequency threshold changes for age, gender and one ear versus two; code checks against the cited numbers."
+    },
+    {
+     "id": "HEAR.10.12",
+     "title": "Noise bands versus pure tones down low",
+     "teaches": "Below 20 Hz the peak pressure may decide whether a sound is heard, but pure-tone thresholds remain a fair guide for other sounds.",
+     "does": "read",
+     "requires": [
+      "HEAR.10.02"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'Thresholds for non-sinusoidal sound', p. 49"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare a drawn noise band and pure tone with equal energy and say which peak decides threshold below 20 Hz; code checks."
+    },
+    {
+     "id": "HEAR.10.13",
+     "title": "Measuring infrasound: G-weighting",
+     "teaches": "A G-weighted level summarises infrasound the way A-weighting summarises ordinary sound; the proposed normal threshold is about 97 dB(G).",
+     "does": "read",
+     "requires": [
+      "HEAR.10.02"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'G-weighting filter for infrasound', p. 47",
+      "Møller and Pedersen 2004, 'Conclusion', p. 54"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: apply the drawn G-weighting curve to three spectra and pick which exceeds 97 dB(G); code computes and checks."
+    },
+    {
+     "id": "HEAR.10.14",
+     "title": "Infrasound wobbling higher sounds",
+     "teaches": "Strong infrasound can move the eardrum enough to make higher sounds wobble in level, and at very high levels can pulse the voice.",
+     "does": "read",
+     "requires": [
+      "HEAR.10.05"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'Modulation of hearing; Speech modulation', p. 39"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SCOPE: see a code-drawn trace of a higher tone wobbling with a slow pressure swing; answer two questions on what the study reported."
+    },
+    {
+     "id": "HEAR.10.15",
+     "title": "Feeling it in the body",
+     "teaches": "Well above threshold people feel vibration in the chest, throat and lower body; in the Rajala study pressure, headache and vibration were also reported for tones above 20 Hz.",
+     "does": "read",
+     "requires": [
+      "HEAR.10.02"
+     ],
+     "sources": [
+      "Møller and Pedersen 2004, 'Non-auditory perception', p. 50",
+      "Møller and Pedersen 2004, 'Conclusion', pp. 54-55",
+      "Rajala et al 2022, other sensations, pp. 2, 9-13"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort reported sensations into those the cited studies measured and those they did not; code checks each."
+    },
+    {
+     "id": "HEAR.10.16",
+     "title": "Loud is not the same as annoying",
+     "teaches": "In the study, annoyance and loudness were rated separately and did not track each other exactly across frequency.",
+     "does": "lab",
+     "requires": [
+      "HEAR.10.06"
+     ],
+     "sources": [
+      "Rajala et al 2022, equal-annoyance contours, pp. 3, 12-13"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: compare drawn loudness and annoyance ratings across frequency and mark where they part; code checks."
+    },
+    {
+     "id": "HEAR.10.17",
+     "title": "What these studies do and do not say",
+     "teaches": "Both studies used pure tones in sealed chambers with few people; nothing here tells you what a club system does to a body, and no lab asks you to play loud low tones to feel them.",
+     "does": "read",
+     "requires": [
+      "HEAR.10.15",
+      "HEAR.10.16"
+     ],
+     "sources": [
+      "Rajala et al 2022, method and limitations, pp. 2-3, 13",
+      "Møller and Pedersen 2004, 'Conclusion', pp. 54-55"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: sort ten claims about bass and the body into supported by these studies or not; code checks each with its reason."
+    },
+    {
+     "id": "HEAR.10.18",
+     "title": "Checkpoint: plan a sub you can hear",
+     "teaches": "Given a sub tone, a playback system and a listener, decide whether it will be heard, how loud it will seem, and what harmonics would help.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.10.06",
+      "HEAR.10.08",
+      "HEAR.10.09"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-SPECTRUM: for a given sub tone, system and listener, predict audibility and pick helping harmonics; code checks with the drawn curves."
+    }
+   ],
+   "interactive": "Low-frequency labs use the published threshold and equal-loudness curves drawn on screen, with the learner's phone or headphone frequency response overlaid where known. The learner predicts whether a sub tone will be heard, then listens at a capped level to a version with and without harmonics (C-SPECTRUM, C-ABX). No lab asks for loud low tones, and the app reports no body effects beyond what the cited studies measured."
+  },
+  {
+   "id": "HEAR.11",
+   "title": "Illusions and phantom tones",
+   "summary": "Sounds that are not there, stairs that never end, and patterns heard differently from what was played.",
+   "lessons": [
+    {
+     "id": "HEAR.11.01",
+     "title": "What illusions reveal",
+     "teaches": "An auditory illusion is not a fault: it shows the shortcuts hearing uses, which a sound designer can then use on purpose.",
+     "does": "read",
+     "requires": [
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Heller 2013, sect. 25.1 'Lies and Illusions', pp. 493-495",
+      "Howard and Angus 2009, sect. 5.5 'Deceiving the Ear', p. 258"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match five illusions to the hearing shortcut each reveals; code checks each pairing."
+    },
+    {
+     "id": "HEAR.11.02",
+     "title": "Sounds that aren't there",
+     "teaches": "Some tones are made inside the listener, by the mechanics of the ear or by the nerves and brain; how to tell which.",
+     "does": "read",
+     "requires": [
+      "HEAR.11.01",
+      "HEAR.1.14"
+     ],
+     "sources": [
+      "Heller 2013, sect. 25.2-25.3 'Sounds That Aren't There; How and Where Do Phantom Tones Arise?', pp. 495-499"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort phantom tones into made by the ear's mechanics or by the nerves and brain; code checks."
+    },
+    {
+     "id": "HEAR.11.03",
+     "title": "Tones made by the ear: the cubic difference tone",
+     "teaches": "Hold one tone and sweep a second above it: a third tone at twice the first minus the second falls as the second rises, made by the ear itself.",
+     "does": "lab",
+     "requires": [
+      "HEAR.11.02"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 14.2 'Odd Order Distortions', pp. 282-286",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 42 (1620 Hz tone with a 1700-3000 Hz sweep), p. 460"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-MATCH: sweep a second tone at a safe level and match the falling phantom with a sine; code checks your match against 2f1 minus f2."
+    },
+    {
+     "id": "HEAR.11.04",
+     "title": "Whistle along and hear a third tone",
+     "teaches": "Whistle a steady note while the app sweeps a tone above it: you hear the falling phantom tone, proving it is made in your ear, not in the speaker.",
+     "does": "lab",
+     "requires": [
+      "HEAR.11.03"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 43 (whistled primary from a different source), p. 460"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SPECTRUM: whistle while the app sweeps a tone; the mic spectrum shows no third tone in the air while you report hearing one."
+    },
+    {
+     "id": "HEAR.11.05",
+     "title": "The simple difference tone",
+     "teaches": "Two loud tones can also produce a faint tone at their difference in frequency; it needs higher levels than the cubic one.",
+     "does": "lab",
+     "requires": [
+      "HEAR.11.03"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 14.1 'Even Order Distortions', pp. 279-282"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SPECTRUM: match the faint difference tone of two tones within the safe cap; code checks your match against f2 minus f1."
+    },
+    {
+     "id": "HEAR.11.06",
+     "title": "Harmonics made in the ear",
+     "teaches": "A loud pure tone can gain harmonics inside the ear; models of the ear's distortion predict their size.",
+     "does": "read",
+     "requires": [
+      "HEAR.11.05"
+     ],
+     "sources": [
+      "Heller 2013, sect. 25.5 'Nonlinear Harmonic Generation', pp. 501-503",
+      "Fastl and Zwicker 2007, sect. 14.3 'Models of Nonlinear Distortions', pp. 286-292"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read a model's predicted ear-made harmonics on a drawn spectrum and say which grows fastest with level; code checks."
+    },
+    {
+     "id": "HEAR.11.07",
+     "title": "Beat tones",
+     "teaches": "When beats get fast enough, their rate can itself be heard as a phantom tone.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.10",
+      "HEAR.11.02"
+     ],
+     "sources": [
+      "Heller 2013, sect. 25.4 'Beat Tones', pp. 499-501"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SCOPE: speed up beats between two tones and match the pitch of the beat rate; code checks against the frequency difference."
+    },
+    {
+     "id": "HEAR.11.08",
+     "title": "The staircase that never ends",
+     "teaches": "Stack tones an octave apart under a fixed loudness hump and step them all up a semitone: after twelve steps you are back where you started yet it seemed to rise all the way.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.26"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.15 'Shepard Tones', pp. 459-461",
+      "Howard and Angus 2009, sect. 5.5.4 'Pitch illusions', pp. 270-271",
+      "Moore 2012, ch. 8, '2 Timbre Perception and Object Identification', p. 284"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: step a Shepard tone twelve times and say up or down each step; code shows the spectrum returned to its start."
+    },
+    {
+     "id": "HEAR.11.09",
+     "title": "Risset's endless glide",
+     "teaches": "The same trick with continuous glides instead of steps gives a tone that slides up or down for ever.",
+     "does": "synth",
+     "requires": [
+      "HEAR.11.08"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.15 'Shepard Tones', pp. 459-461"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: build Risset's endless glide from octave-spaced sines under a fixed loudness hump; code checks your hump against the target."
+    },
+    {
+     "id": "HEAR.11.10",
+     "title": "Why the staircase works",
+     "teaches": "Seen through autocorrelation, each Shepard step looks slightly higher than the last, but the pattern after twelve steps is identical to the start.",
+     "does": "read",
+     "requires": [
+      "HEAR.11.08",
+      "HEAR.6.14"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.15 'Shepard Tones and Autocorrelation', pp. 461-463"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-QUIZ: compare autocorrelations of each Shepard step and of step twelve; mark which two match, code checks."
+    },
+    {
+     "id": "HEAR.11.11",
+     "title": "The beat that never arrives",
+     "teaches": "Apply the Shepard idea to tempo: layers of the same beat at doubling speeds, faded in slow and out fast, give a rhythm that seems to speed up for ever.",
+     "does": "daw",
+     "requires": [
+      "HEAR.11.08",
+      "RHYTHM.1"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.15 'Shepard Tones (Risset rhythm)', pp. 462-463"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRID: build layered beats at doubling speeds with fades so tempo seems to rise for ever; code checks layer tempos, you judge the effect."
+    },
+    {
+     "id": "HEAR.11.12",
+     "title": "Pitch you can read two ways",
+     "teaches": "Octave-ambiguous tones a half-octave apart can be heard as rising or falling; with Shepard tones, direction depends on the listener and context.",
+     "does": "lab",
+     "requires": [
+      "HEAR.11.08"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.19 'Pitch Class, the Octave Ambiguity, and Perfect Pitch', pp. 475-476",
+      "Heller 2013, sect. 23.15 'Shepard Tones', pp. 459-463"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX: say rising or falling for half-octave Shepard pairs; code logs your pattern and notes answers vary between listeners."
+    },
+    {
+     "id": "HEAR.11.13",
+     "title": "An organ piece that fools the ear",
+     "teaches": "A passage where octave jumps in the pedal hide inside the chords so the bass line seems to descend smoothly.",
+     "does": "read",
+     "requires": [
+      "HEAR.11.08"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 5.5.4 'Pitch illusions', pp. 271-274"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-QUIZ: see the passage on a piano roll and find the hidden octave jumps in the pedal; code checks the notes you click."
+    },
+    {
+     "id": "HEAR.11.14",
+     "title": "The octave illusion",
+     "teaches": "Alternate two tones an octave apart between the ears: most people hear a high tone in one ear and a low tone in the other, swapping place, which is not what is played.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.26",
+      "HEAR.8.01"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.21 'Deutsch's Octave Illusion', pp. 477-478",
+      "Howard and Angus 2009, sect. 5.5.3 'Note grouping illusions', pp. 264-265"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: on headphones, report which ear hears high and which low as octave tones alternate; code compares your report with what was played."
+    },
+    {
+     "id": "HEAR.11.15",
+     "title": "The scale illusion",
+     "teaches": "Play a rising and a falling scale with alternate notes swapped between ears: listeners hear smooth fragments sorted by pitch range, not by ear.",
+     "does": "lab",
+     "requires": [
+      "HEAR.11.14",
+      "HEAR.9.07"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 5.5.3 'Note grouping illusions', pp. 265-266"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-ABX: hear the scale illusion and draw the melody you hear in each ear; code compares your drawing with the real notes."
+    },
+    {
+     "id": "HEAR.11.16",
+     "title": "The marquee effect",
+     "teaches": "A pattern of tones switched on and off in order can seem to move, like lights running round a cinema sign.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.01"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.14 'Seebeck's Pitch Experiments: The Marquee Effect', p. 458"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-ABX: switch tones on in order around a ring of speakers and say if the sound moves and which way; code logs the switching rate where it moved."
+    },
+    {
+     "id": "HEAR.11.17",
+     "title": "A dramatic residue pitch",
+     "teaches": "Heller's demonstration in which the strongest heard pitch sits where there is no energy at all.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.10"
+     ],
+     "sources": [
+      "Heller 2013, sect. 23.10 'A Dramatic Residue Pitch Effect', pp. 447-449"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-SPECTRUM: match the strongest pitch in Heller's demonstration; the spectrum shows no energy at your matched frequency."
+    },
+    {
+     "id": "HEAR.11.18",
+     "title": "The Zwicker tone: an after-image in sound",
+     "teaches": "Switch off a broad noise with a gap in its spectrum and some listeners hear a faint tone in the gap for a few seconds afterwards.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6.21"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 5.6 'Acoustic After Image (Zwicker-tone)', pp. 130-135",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 21 (band-stop noises, with a simulation tone), pp. 452-453"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-MATCH: after notched noise stops, say if a tone lingers and match its pitch; code checks it falls inside the notch."
+    },
+    {
+     "id": "HEAR.11.19",
+     "title": "Speech made of three whistles",
+     "teaches": "Replace a sentence with three gliding sine tones that follow its formants: it sounds like whistles until you are told it is speech, then words appear.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7.21",
+      "HEAR.9.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '3E Evidence for a Speech Mode from Sine Wave Speech and Other Phenomena', pp. 329-331"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: hear three-whistle sine speech, type what you hear, then again after being told; code scores word matches each time."
+    },
+    {
+     "id": "HEAR.11.20",
+     "title": "Chopped speech healed by noise",
+     "teaches": "Speech chopped into bits sounds harsh; fill the gaps with noise and it sounds whole again and can be easier to follow.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.16"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '5E Closure', pp. 308-309"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: type chopped speech with silent gaps, then with noise-filled gaps; code compares how many words you got right."
+    },
+    {
+     "id": "HEAR.11.21",
+     "title": "Seeing changes what you hear",
+     "teaches": "Mismatched lips and voice can make you hear a syllable that neither the sound nor the picture contains.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '3H Audiovisual Integration', pp. 334-335"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: watch mismatched lips and voice, then pick the syllable you heard; code compares your choice with the audio and video syllables."
+    },
+    {
+     "id": "HEAR.11.22",
+     "title": "One thing changing or many things?",
+     "teaches": "Design sounds on the edge between a voice, a machine and an instrument by bending the grouping and timbre cues from earlier units.",
+     "does": "synth",
+     "requires": [
+      "HEAR.9.05",
+      "HEAR.7.21",
+      "HEAR.7.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '3 Information Used to Separate Auditory Objects', pp. 287-300",
+      "Moore 2012, ch. 8, '2 Timbre Perception and Object Identification', pp. 284-287"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-CURVE: bend grouping and timbre cues until a sound sits between voice, machine and instrument; code lists the cues you changed, you judge."
+    },
+    {
+     "id": "HEAR.11.23",
+     "title": "Checkpoint: predict what the ear will do",
+     "teaches": "Predict, then hear, what the ear does to five sounds: a missing fundamental, two loud tones, an ABA sequence, a gated tone in noise and a Shepard step.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.11.03",
+      "HEAR.11.08",
+      "HEAR.9.07",
+      "HEAR.9.16"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: predict what the ear does to five sounds; code scores predictions, then plays each at the safe level to check."
+    },
+    {
+     "id": "HEAR.11.24",
+     "title": "Project: a sound no one can name",
+     "teaches": "Build a sound a listener cannot classify and write down which rules of hearing it bends.",
+     "does": "project",
+     "requires": [
+      "HEAR.11.23",
+      "HEAR.11.22"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RACK: build a sound listeners cannot name and list the rules it bends; code checks level safety and records listeners' guesses, you judge."
+    }
+   ],
+   "interactive": "Each illusion opens with a prediction question (C-QUIZ), then plays at the safe reference level with a spectrum or spectrogram (C-SPECTRUM, C-SPECTRO) showing what is really in the signal. The learner reports what they heard with buttons or a slider; code compares that report with the physical signal and with the prediction. The app explains that illusions vary between listeners and no answer is wrong."
+  },
+  {
+   "id": "HEAR.12",
+   "title": "Protecting your hearing",
+   "summary": "How noise damages the ear, how to measure your dose, and habits that keep ears working and honest.",
+   "lessons": [
+    {
+     "id": "HEAR.12.01",
+     "title": "How loud sound damages the ear",
+     "teaches": "Loud sound harms hair cells, the cochlear amplifier first; the loss blunts the ear's filters as well as its sensitivity, and lost hair cells do not grow back.",
+     "does": "read",
+     "requires": [
+      "HEAR.1.07"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.5 'Noise-induced Hearing Loss', pp. 101-103",
+      "Moore 2012, ch. 4, '8 Loudness Adaptation, Fatigue, and Damage Risk', pp. 152-153"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-QUIZ: see healthy and damaged hair cells drawn side by side and pick which ear functions are lost first; code checks."
+    },
+    {
+     "id": "HEAR.12.02",
+     "title": "The 4 kHz notch",
+     "teaches": "Noise damage usually shows first near 4 kHz, where the ear canal boosts sound, as a notch in the audiogram.",
+     "does": "read",
+     "requires": [
+      "HEAR.12.01",
+      "HEAR.2.05"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.5 'Noise-induced Hearing Loss', p. 103"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: find the 4 kHz notch on three code-drawn audiograms and link it to the ear-canal boost; code checks your marks."
+    },
+    {
+     "id": "HEAR.12.03",
+     "title": "Dull ears after a gig",
+     "teaches": "After loud sound your threshold is temporarily raised and may take hours to recover; repeated temporary shifts are a warning.",
+     "does": "read",
+     "requires": [
+      "HEAR.12.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 4, '8A Post-Stimulatory Auditory Fatigue', pp. 153-157"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: read a drawn temporary-threshold-shift recovery curve and answer how long recovery took; code checks."
+    },
+    {
+     "id": "HEAR.12.04",
+     "title": "Noise dose: level and time trade off",
+     "teaches": "Under the European rules quoted, 85 dBA for 8 hours is the limit; each 3 dB more halves the safe time, so above 100 dBA it is under half an hour. Rules differ by country.",
+     "does": "read",
+     "requires": [
+      "HEAR.12.01",
+      "ACOU.3"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.5.1 'Integrated noise dose', pp. 104-106"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: work out safe times at five levels using the 3 dB halving rule; code checks each answer and notes rules differ by country."
+    },
+    {
+     "id": "HEAR.12.05",
+     "title": "Plan a day inside your dose",
+     "teaches": "Add up a day of studio work, practice and a club night and check it against the dose rule, then rearrange it to fit.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.12.04"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.5.1 'Integrated noise dose', pp. 104-106"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: drag a day's sessions onto a dose bar; code adds up the dose and flags when it goes over, then you rearrange to fit."
+    },
+    {
+     "id": "HEAR.12.06",
+     "title": "Tinnitus",
+     "teaches": "Ringing or hissing that the ear makes on its own, which loud exposure can trigger; there is some evidence that people with it are more prone to further damage.",
+     "does": "read",
+     "requires": [
+      "HEAR.12.01"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.5 'Noise-induced Hearing Loss', pp. 102-103"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: answer three questions on what tinnitus is and what the cited evidence says about further risk; code checks."
+    },
+    {
+     "id": "HEAR.12.07",
+     "title": "Earplugs, distance and breaks",
+     "teaches": "The practical defences: plugs, turning down, moving away from the source and resting the ears.",
+     "does": "read",
+     "requires": [
+      "HEAR.12.04"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 2.5.2 'Protecting your hearing', pp. 106-107",
+      "Moore 2012, ch. 4, '8A Post-Stimulatory Auditory Fatigue', pp. 153-157"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: for four situations pick the best defence (plugs, turning down, moving away, rest); code checks each pick."
+    },
+    {
+     "id": "HEAR.12.08",
+     "title": "Noise-reducing headphones",
+     "teaches": "Active headphones cancel steady low noise so you can listen quieter; they do less for sudden or high sounds.",
+     "does": "read",
+     "requires": [
+      "HEAR.12.07",
+      "ROOM.2.01"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 7.6 'Noise-reducing Headphones', pp. 415-417"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: see noise-cancelling headphones' drawn reduction curve and predict which of three sounds it handles best; code checks."
+    },
+    {
+     "id": "HEAR.12.09",
+     "title": "Pick a listening level and keep it",
+     "teaches": "Because loudness changes balance, set one comfortable reference level with pink noise and do not change it during critical listening.",
+     "does": "lab",
+     "requires": [
+      "HEAR.4.04",
+      "HEAR.12.04"
+     ],
+     "sources": [
+      "Moulton 2022, 'Calibrating your system', p. 4",
+      "Howard and Angus 2009, sect. 2.4.2 'Loudness of simple sounds', pp. 96-99"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: play pink noise and set one comfortable listening level; code stores it, caps playback there and warns if you raise it mid-session."
+    },
+    {
+     "id": "HEAR.12.10",
+     "title": "Tired ears: when to stop",
+     "teaches": "Signs that your ears and attention are tired, such as wanting to turn up or getting bored, and why short sessions work better.",
+     "does": "read",
+     "requires": [
+      "HEAR.12.09"
+     ],
+     "sources": [
+      "Moulton 2022, 'A Few Warnings: Tired Ears', p. 17",
+      "Moore 2012, ch. 4, '8A Post-Stimulatory Auditory Fatigue', pp. 153-157"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort session signs into tired ears or fine to continue; code checks each and suggests a break length."
+    },
+    {
+     "id": "HEAR.12.11",
+     "title": "A rough check of your own hearing",
+     "teaches": "Run level and pitch steps and a top-end sweep at a safe level and log them over months. It is not a hearing test; see an audiologist if anything changes.",
+     "does": "lab",
+     "requires": [
+      "HEAR.2.02",
+      "HEAR.2.07",
+      "HEAR.2.04"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 46 (level steps from 0.2 to 5 dB), p. 461",
+      "Howard and Angus 2009, sect. 7.2 'Pure-Tone and Speech Audiometry', pp. 381-388"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: run level, pitch and top-end checks at your safe level and log them; code charts changes over months. Not a hearing test."
+    },
+    {
+     "id": "HEAR.12.12",
+     "title": "What hearing loss sounds like",
+     "teaches": "Hear a simulation of wider ear filters and steeper loudness growth to understand why damaged hearing muddies a mix, not just quietens it.",
+     "does": "lab",
+     "requires": [
+      "HEAR.12.01",
+      "HEAR.3.05"
+     ],
+     "sources": [
+      "Moore 2012, ch. 3, '12 Frequency Selectivity in Impaired Hearing', pp. 123-125",
+      "Moore 2012, ch. 4, '9A Loudness Recruitment', pp. 158-163",
+      "Fastl and Zwicker 2007, sect. 16.2.6 'Loudness Summation and Recruitment', pp. 348-352"
+     ],
+     "status": "sourced",
+     "interaction": "C-EAR + C-ABX: hear a mix through a simulated loss with wider filters and say what blurred; code shows the filter widths used."
+    },
+    {
+     "id": "HEAR.12.13",
+     "title": "Hearing aids and implants",
+     "teaches": "What hearing aids and cochlear implants can and cannot restore, and why.",
+     "does": "read",
+     "requires": [
+      "HEAR.12.12"
+     ],
+     "sources": [
+      "Moore 2012, ch. 10, '2 Applications of Psychoacoustic Research in the Alleviation of Hearing Loss', pp. 351-358",
+      "Howard and Angus 2009, sect. 7.2 'Pure-Tone and Speech Audiometry', pp. 381-388"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort abilities into restored or not restored by hearing aids and by implants; code checks each sort."
+    },
+    {
+     "id": "HEAR.12.14",
+     "title": "Checkpoint: a hearing-safe working week",
+     "teaches": "Write a week of sessions with levels and breaks that stays inside your dose, and say what you would watch for.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.12.05",
+      "HEAR.12.09",
+      "HEAR.12.10"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ: plan a week of sessions with levels and breaks; code adds up each day's dose and flags any day over the limit."
+    }
+   ],
+   "interactive": "A noise-dose planner lets the learner drag activities (studio, practice, gig) onto a day or week timeline with levels and durations; code adds up the dose against the quoted rule and turns the bar red when it is over. Practical labs set a fixed listening level with pink noise and a meter (C-METER). The app states clearly that nothing here is a hearing test or medical advice."
+  },
+  {
+   "id": "HEAR.13",
+   "title": "Hearing applied to audio",
+   "summary": "What psychoacoustics says about audio gear, data compression, listening tests and halls.",
+   "lessons": [
+    {
+     "id": "HEAR.13.01",
+     "title": "Running a fair listening test",
+     "teaches": "Match levels, hide which is which, repeat, and use rating scales carefully: how to compare two sounds without fooling yourself.",
+     "does": "lab",
+     "requires": [
+      "HEAR.1.18",
+      "HEAR.4.14"
+     ],
+     "sources": [
+      "Howard and Angus 2009, sect. 7.3.1-7.3.2 'Psychoacoustic experimental design issues; Psychoacoustic rating scales', pp. 389-392",
+      "Moulton 2022, 'Hearing Amplitude', p. 11"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-METER: set up a level-matched blind test of two versions and run ten trials; code scores your result against chance."
+    },
+    {
+     "id": "HEAR.13.02",
+     "title": "Reading audio specifications by ear",
+     "teaches": "Which numbers on a spec sheet map to audible differences, and which are far below what the ear can detect.",
+     "does": "read",
+     "requires": [
+      "HEAR.2.07",
+      "HEAR.3.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 10, '3A The Interpretation of Specifications', pp. 358-361"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort spec-sheet numbers into audible or below hearing using the track's thresholds; code checks each."
+    },
+    {
+     "id": "HEAR.13.03",
+     "title": "Do amplifiers sound different?",
+     "teaches": "Well-made amplifiers used within their limits differ by less than the ear can hear; differences heard in casual tests often come from level.",
+     "does": "read",
+     "requires": [
+      "HEAR.13.02",
+      "HEAR.13.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 10, '3B Amplifiers', pp. 361-362"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-METER: compare two amplifier recordings unmatched, then level-matched; code shows how your preference changed."
+    },
+    {
+     "id": "HEAR.13.04",
+     "title": "Loudspeakers are the weak link",
+     "teaches": "Loudspeakers and rooms change sound far more than electronics; why monitoring choices matter more than cables.",
+     "does": "read",
+     "requires": [
+      "HEAR.13.02",
+      "ROOM.1"
+     ],
+     "sources": [
+      "Moore 2012, ch. 10, '3C Loudspeakers', pp. 362-365"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: compare drawn responses of a cable, an amplifier, a speaker and a room; pick which changes sound most, code checks."
+    },
+    {
+     "id": "HEAR.13.05",
+     "title": "Digital audio and the ear",
+     "teaches": "Why 44.1 kHz and 16 bits were chosen and what psychoacoustics says about higher rates and depths.",
+     "does": "read",
+     "requires": [
+      "HEAR.2.01",
+      "ACOU.11"
+     ],
+     "sources": [
+      "Moore 2012, ch. 10, '3D Compact Disc Players and Other Digital Systems', pp. 365-367"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: link 44.1 kHz and 16 bits to the hearing limits they cover; code checks against the track's numbers."
+    },
+    {
+     "id": "HEAR.13.06",
+     "title": "Perceptual coders: hiding noise under masking",
+     "teaches": "MP3-style coders shape their errors to sit under the masked threshold; push them too far and the errors become audible.",
+     "does": "lab",
+     "requires": [
+      "HEAR.3.21",
+      "ACOU.11"
+     ],
+     "sources": [
+      "Moore 2012, ch. 10, '3E Perceptual Coders', pp. 367-369",
+      "Howard and Angus 2009, sect. 7.8 'Audio Coding Systems', pp. 418-434"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: push a coder's bit rate down and say when you hear artefacts; code shows the error spectrum against the masked threshold."
+    },
+    {
+     "id": "HEAR.13.07",
+     "title": "Cables",
+     "teaches": "What the evidence says about loudspeaker and optical cables.",
+     "does": "read",
+     "requires": [
+      "HEAR.13.02"
+     ],
+     "sources": [
+      "Moore 2012, ch. 10, '3F Loudspeaker Cables and Optical Cables', pp. 369-370"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort cable claims into supported by evidence or not; code checks each against the cited text."
+    },
+    {
+     "id": "HEAR.13.08",
+     "title": "Concert halls and the listener",
+     "teaches": "Which hall qualities listeners prefer and how they connect to hearing.",
+     "does": "read",
+     "requires": [
+      "HEAR.8.12",
+      "ACOU.9"
+     ],
+     "sources": [
+      "Moore 2012, ch. 10, '4 The Evaluation of Concert Hall Acoustics', pp. 370-371",
+      "Fastl and Zwicker 2007, sect. 16.7 'Room Acoustics', pp. 366-368"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match listener-preferred hall qualities to the hearing ability behind them; code checks each pairing."
+    },
+    {
+     "id": "HEAR.13.09",
+     "title": "Checkpoint: claim or audible?",
+     "teaches": "Sort ten audio marketing claims into likely audible, possibly audible and below hearing, using this track's numbers.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.13.03",
+      "HEAR.13.06",
+      "HEAR.13.01"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort ten marketing claims into likely audible, possibly audible or below hearing; code checks each with the deciding threshold."
+    }
+   ],
+   "interactive": "A blind listening-test bench (C-ABX) level-matches two versions with a meter (C-METER), hides which is which and scores the learner's guesses against chance. Reading lessons end with \"audible or not?\" sorting cards (C-QUIZ) whose answers code checks against the track's measured thresholds."
+  },
+  {
+   "id": "HEAR.14",
+   "title": "Hearing speech",
+   "summary": "How speech is built and heard, which helps with vocals, vocal chops and talking synths.",
+   "lessons": [
+    {
+     "id": "HEAR.14.01",
+     "title": "The parts of speech sounds",
+     "teaches": "Speech is described in phonemes, syllables and features; the same sound can be made in many acoustic ways.",
+     "does": "read",
+     "requires": [
+      "HEAR.7.21"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '2A Units of Speech', pp. 316-317",
+      "Moore 2012, ch. 9, '2B Speech Production and Speech Acoustics', pp. 317-323"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: split a code-drawn spectrogram of a word into phonemes and syllables; code checks your boundaries."
+    },
+    {
+     "id": "HEAR.14.02",
+     "title": "Speech is fast",
+     "teaches": "Speech sounds arrive faster than separate sounds can usually be named, which points to special handling.",
+     "does": "read",
+     "requires": [
+      "HEAR.14.01",
+      "HEAR.5.13"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '3A The Rate at Which Speech Sounds Occur', pp. 323-324"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare speech's sound rate with the rate separate sounds can be named; answer what it suggests, code checks."
+    },
+    {
+     "id": "HEAR.14.03",
+     "title": "The same sound, many cues",
+     "teaches": "The acoustic cues for one consonant change with its neighbours, and several cues can trade against each other.",
+     "does": "read",
+     "requires": [
+      "HEAR.14.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '3B The Variable Nature of Acoustic Cues', pp. 324-326",
+      "Moore 2012, ch. 9, '3G Cue Trading', pp. 333-334",
+      "Moore 2012, ch. 9, '5 The Search for Invariant Acoustic Cues and the Multiplicity of Cues', pp. 338-340"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: find the cue for one consonant in three different words on spectrograms; code checks your marks."
+    },
+    {
+     "id": "HEAR.14.04",
+     "title": "Categorical perception",
+     "teaches": "Step a sound smoothly from one consonant to another and listeners hear a sudden switch, not a smooth blend.",
+     "does": "lab",
+     "requires": [
+      "HEAR.14.01"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '3C Categorical Perception', pp. 326-329"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRO: label each step of a consonant continuum; code plots your switch point and how sharp it is."
+    },
+    {
+     "id": "HEAR.14.05",
+     "title": "Duplex perception",
+     "teaches": "Part of a syllable played to one ear is heard both as part of the speech and as a separate chirp at once.",
+     "does": "lab",
+     "requires": [
+      "HEAR.14.04",
+      "HEAR.9.15"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '3F Duplex Perception', pp. 331-333"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: on headphones, report the syllable and any chirp you hear when part of it goes to one ear; code checks both answers."
+    },
+    {
+     "id": "HEAR.14.06",
+     "title": "Models of speech perception",
+     "teaches": "Motor theory, cue-based views and the TRACE model: what each says and what it struggles with.",
+     "does": "read",
+     "requires": [
+      "HEAR.14.03"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '4 Models of Speech Perception', pp. 335-338"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match motor theory, cue-based views and TRACE to their claims and problems; code checks each match."
+    },
+    {
+     "id": "HEAR.14.07",
+     "title": "Envelope and fine structure",
+     "teaches": "Speech stays understandable with only its slow level changes in a few bands, which is the idea behind vocoders; the fine detail helps in noise.",
+     "does": "lab",
+     "requires": [
+      "HEAR.14.01",
+      "HEAR.5.05"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '6 Envelope Cues and Temporal Fine Structure Cues', pp. 340-343"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: vocode a phrase with 1 to 16 bands, typing what you hear each time; code scores words and finds your threshold."
+    },
+    {
+     "id": "HEAR.14.08",
+     "title": "Speech survives damage",
+     "teaches": "Speech remains intelligible after heavy filtering, clipping and noise, because its cues are many and spread out.",
+     "does": "lab",
+     "requires": [
+      "HEAR.14.07"
+     ],
+     "sources": [
+      "Moore 2012, ch. 9, '7 The Resistance of Speech to Corrupting Influences', pp. 343-345",
+      "Howard and Angus 2009, sect. 7.3.3 'Speech intelligibility: Articulation loss', pp. 392-394"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: type speech after filtering, clipping and added noise; code scores word accuracy for each kind of damage."
+    },
+    {
+     "id": "HEAR.14.09",
+     "title": "Checkpoint: what keeps a voice a voice?",
+     "teaches": "Process a vocal five ways and predict which version stays understandable and why, then listen.",
+     "does": "quiz",
+     "requires": [
+      "HEAR.14.07",
+      "HEAR.14.08",
+      "HEAR.11.19"
+     ],
+     "sources": [],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-SPECTRO: predict which of five processed vocals stays understandable; code scores predictions, then you type what you hear."
+    }
+   ],
+   "interactive": "Speech labs show a spectrogram (C-SPECTRO) of a short phrase while the learner moves sliders that filter, chop, vocode or morph it. The learner types what they heard or picks a syllable; code compares the answer with the true word list and plots the learner's switch point on a continuum."
+  }
+ ],
+ "gaps": [
+  "Bregman 1990 in the folder is only the front matter and preface (pp. xi-xiii); no chapter is present. HEAR.9 rests on Moore ch. 8 and Howard and Angus 5.5.3. The full Auditory Scene Analysis (chs. 2-3 on sequential and simultaneous grouping, ch. 5 on music) would deepen every scene lesson.",
+  "Heller 2013 in the folder has Part V only from p. 437 to p. 504 (most of ch. 23, chs. 24 and 25) plus the problem book. Ch. 21 (mechanisms of hearing), ch. 22 (loudness and masking), ch. 26 (dissonance and temperament) and Part VI's auditory scene and precedence sections (27.6-27.7) are missing; ch. 26 would source HEAR.7 'Consonance' and 'Stretched and inharmonic partials' properly.",
+  "The Fastl and Zwicker CD audio is not in the folder. Every lab citing a CD track uses only the written description of the stimulus (levels, frequencies, durations), so the app must synthesise those sounds itself.",
+  "The tritone paradox, phantom words, speech-to-song and Deutsch's other illusions have no source: Deutsch, Musical Illusions and Phantom Words (2019), or Deutsch (ed.), The Psychology of Music, would cover HEAR.11 'Pitch you can read two ways' fully.",
+  "Binaural beats: Moore describes the sensation only. Any lesson on popular claims about 'brainwave entrainment' needs a systematic review of that research before anything is said beyond 'not shown here'.",
+  "Timbre spaces (multidimensional scaling of instrument sounds, McAdams, Grey) and the perception of spectral flux and attack: a timbre-perception review or McAdams's chapter in The Psychology of Music.",
+  "Music cognition beyond pitch: expectation, tension and why surprises in a drop feel the way they do (Huron, Sweet Anticipation); rhythm and meter perception (London, Hearing in Time). Only Fastl and Zwicker ch. 13 and Hove et al touch rhythm here.",
+  "Bass felt in the body at concert and club levels: no study in the folder measured music on a sound system. Both low-frequency papers used pure tones in a sealed chamber.",
+  "Hearing conservation for musicians: current guidance (WHO safe listening standards; NIOSH 85 dBA with 3 dB exchange rate) and a musicians' earplug study. Howard and Angus quote European workplace rules from 2006.",
+  "Higher auditory brain and neural basis of illusions: Moore ch. 1 sect. 8 is brief; an auditory neuroscience text (e.g. Schnupp, Nelken and King, Auditory Neuroscience) would back 'From ear to brain' and the phantom-tone lessons."
+ ]
+}

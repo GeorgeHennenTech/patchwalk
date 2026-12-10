@@ -1,0 +1,2711 @@
+{
+ "track": "GRAIN",
+ "title": "Microsound and granular",
+ "summary": "Sound below the level of the note: the nine time scales of music, the history of sound particles, granular synthesis and its relatives, micro-level transformation, windowed spectrum analysis, and how to compose with grains, including in bass music. Built mainly on Roads 2001 (Microsound), with Roads 2015 for time scales, microrhythm and a composer's acoustics; folds in the old plan's D4 and the grain lessons of 'Sampler basics, then grains'.",
+ "units": [
+  {
+   "id": "GRAIN.1",
+   "title": "Time scales of music",
+   "summary": "Music happens on nine nested time scales, from a whole evening down to single samples, and each one sounds and behaves differently.",
+   "lessons": [
+    {
+     "id": "GRAIN.1.01",
+     "title": "Nine time scales",
+     "teaches": "Names the nine time scales of music, from infinite down to infinitesimal, and places a note, a phrase and a whole track on that ladder.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Time Scales of Music', pp. 3-4",
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Timescales of sound and music', pp. 47-52"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about the nine time scales on a code-drawn ladder; drag a note, a phrase and a track onto the right rungs, and code checks each."
+    },
+    {
+     "id": "GRAIN.1.02",
+     "title": "Where one time scale ends",
+     "teaches": "Shows that the borders between time scales are blurry zones, not lines, and that a sound can be heard on two scales at once.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Boundaries between Time Scales', pp. 4-6"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-ABX: stretch a sound across a scale border; say when you hear it on one scale or two, and code logs where your border fell."
+    },
+    {
+     "id": "GRAIN.1.03",
+     "title": "Zones of loudness and pitch",
+     "teaches": "Maps the usable zones of frequency and intensity, and where hearing stops being useful at the edges.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.01",
+      "ACOU.3",
+      "HEAR.2"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Zones of Intensity and Frequency', pp. 6-7",
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Zones of frequency and intensity', pp. 46-47"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-METER + C-ABX: sweep a tone in pitch and level to the edges of hearing; code records your own limits and draws your zone."
+    },
+    {
+     "id": "GRAIN.1.04",
+     "title": "Beyond the piece: infinite and supra scales",
+     "teaches": "Explains the time scales longer than a single piece (a concert, a festival, an installation that never stops) and what composing for them means.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Infinite Time Scale', pp. 7-9",
+      "Roads 2001, Microsound, ch. 1, 'Supra Time Scale', pp. 9-11"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about concert, festival and endless installation scales; quiz asks which scale each example belongs to."
+    },
+    {
+     "id": "GRAIN.1.05",
+     "title": "The macro scale: the whole track",
+     "teaches": "Treats the whole track as one shape that a listener remembers, and compares designing it from the top with letting it grow.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Macro Time Scale', pp. 11-12",
+      "Roads 2001, Microsound, ch. 1, 'Design of Macroform', pp. 12-14"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-QUIZ: see a whole track drawn as one energy shape; quiz asks which parts a listener remembers and top-down versus grown design."
+    },
+    {
+     "id": "GRAIN.1.06",
+     "title": "The meso scale: phrases and textures",
+     "teaches": "Defines the meso scale, groups of sounds lasting seconds to a minute, as the level where phrases and textures live.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Meso Time Scale', pp. 14"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-SPECTRO: mark the phrases and textures in a short piece; code checks your marks fall within the seconds-to-a-minute meso range."
+    },
+    {
+     "id": "GRAIN.1.07",
+     "title": "Masses, textures and clouds",
+     "teaches": "Hears the difference between a sound mass, a texture and a cloud, and learns the cloud taxonomy used later in the track.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.06"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Sound Masses, Textures, and Clouds', pp. 14-16",
+      "Roads 2001, Microsound, ch. 1, 'Cloud Taxonomy', pp. 16"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-QUIZ: hear a mass, a texture and a cloud built on the grain view; label each, and code checks against how it was made."
+    },
+    {
+     "id": "GRAIN.1.08",
+     "title": "The sound object scale",
+     "teaches": "Defines the sound object (roughly a tenth of a second to a few seconds) as the scale of a note, a hit or a chop.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Sound Object Time Scale', pp. 16-17"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-QUIZ: hear and see a note, a hit and a chop; mark each sound object's start and end, and code checks the length range."
+    },
+    {
+     "id": "GRAIN.1.09",
+     "title": "When pulses turn into pitch",
+     "teaches": "Speeds a click train up from a few per second to hundreds and hears the point where rhythm becomes tone.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.1.08",
+      "ACOU.2"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'The Sensation of Tone', pp. 17-18"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: speed up a click train with a slider; stop where rhythm turns to tone, and code reports the rate you chose."
+    },
+    {
+     "id": "GRAIN.1.10",
+     "title": "Notes versus sound objects",
+     "teaches": "Compares the uniform note of traditional music with electronic sound objects that can each be unique, and why that matters for composing.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1.08"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Homogeneous Notes versus Heterogeneous Sound Objects', pp. 18-20"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX + C-QUIZ: compare a row of identical notes with a row of unique sound objects; quiz asks why that matters for composing."
+    },
+    {
+     "id": "GRAIN.1.11",
+     "title": "Describing a sound's shape",
+     "teaches": "Describes a sound object by how it starts, lives and ends, so its morphology can be named and compared.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.08"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Sound Object Morphology', pp. 20"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-QUIZ: see sound objects drawn by their envelopes; label each one's start, body and end shape, and code checks your labels."
+    },
+    {
+     "id": "GRAIN.1.12",
+     "title": "The micro scale",
+     "teaches": "Defines microsound: events from about one millisecond to one tenth of a second, below the level of the note.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.08"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Micro Time Scale', pp. 20-21"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SCOPE: shorten a sound from a second down to a millisecond; mark when it becomes microsound, and code checks the duration."
+    },
+    {
+     "id": "GRAIN.1.13",
+     "title": "Fusion and fission of tiny sounds",
+     "teaches": "Tests how short sounds fuse into one or split into two, and how loudness of very short sounds is judged.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.12",
+      "HEAR.5"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Perception of Microsound', pp. 21-22",
+      "Roads 2001, Microsound, ch. 1, 'Microtemporal Intensity Perception', pp. 22",
+      "Roads 2001, Microsound, ch. 1, 'Microtemporal Fusion and Fission', pp. 22-23"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: hear two tiny clicks move closer; say one or two each time, and a staircase test finds your fusion point."
+    },
+    {
+     "id": "GRAIN.1.14",
+     "title": "How short can a pitch be?",
+     "teaches": "Shortens a tone until its pitch blurs, and finds the gap length at which silence becomes audible.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.12",
+      "HEAR.6"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Microtemporal Silence Perception', pp. 23",
+      "Roads 2001, Microsound, ch. 1, 'Microtemporal Pitch Perception', pp. 24",
+      "Roads 2001, Microsound, ch. 1, 'Microtemporal Auditory Acuity', pp. 24"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: shorten a tone until its pitch blurs, then shrink a gap until you hear it; staircase tests find both your limits."
+    },
+    {
+     "id": "GRAIN.1.15",
+     "title": "Below attention: what is and is not known",
+     "teaches": "Reads what the book reports about preattentive and subliminal hearing of tiny sounds, and separates measured findings from speculation.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1.12"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Microtemporal Preattentive Perception', pp. 24-25",
+      "Roads 2001, Microsound, ch. 1, 'Microtemporal Subliminal Perception', pp. 25-26"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: read what the book reports on hearing below attention; sort each claim into measured finding or speculation."
+    },
+    {
+     "id": "GRAIN.1.16",
+     "title": "Zooming in on the micro level",
+     "teaches": "Zooms the DAW's waveform down to single grains and asks whether 'particles' are really in the sound or in how we cut it.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.1.12",
+      "SAMPLE.1"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Viewing and Manipulating the Microtime Level', pp. 26-27",
+      "Roads 2001, Microsound, ch. 1, 'Do the Particles Really Exist?', pp. 27-28",
+      "Roads 2001, Microsound, ch. 1, 'Heterogeneity in Sound Particles', pp. 28"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE + C-QUIZ: zoom the DAW waveform down to single grains; quiz asks whether the particles are in the sound or in the cut."
+    },
+    {
+     "id": "GRAIN.1.17",
+     "title": "The sample scale: composing with single points",
+     "teaches": "Draws and edits individual sample points, hears what that can and cannot do, and why it is mostly impractical.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.1.16",
+      "ACOU.11"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Sampled Time Scale', pp. 28-29",
+      "Roads 2001, Microsound, ch. 1, 'Sound Composition with Individual Sample Points', pp. 29-31"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE: drag single sample points in the editor and play the result; code checks the clicks you made, and you judge their use."
+    },
+    {
+     "id": "GRAIN.1.18",
+     "title": "Below the sample",
+     "teaches": "Reads about the subsample scale: aliasing, ultrasonic loudspeakers, phonons and the physical limits of time.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1.17"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Subsample Time Scale', pp. 31-32",
+      "Roads 2001, Microsound, ch. 1, 'Aliased Artefacts', pp. 32-33",
+      "Roads 2001, Microsound, ch. 1, 'Ultrasonic Loudspeakers', pp. 33-34",
+      "Roads 2001, Microsound, ch. 1, 'Atomic Sound: Phonons and Polarons', pp. 34-35",
+      "Roads 2001, Microsound, ch. 1, 'At the Physical Limits: the Planck Time Interval', pp. 35-36"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about aliasing, ultrasonic speakers and time limits; quiz asks what happens to a tone above half the sample rate."
+    },
+    {
+     "id": "GRAIN.1.19",
+     "title": "Infinitesimal time and outside-time music",
+     "teaches": "Explains structures that exist outside time (scales, sets, rules) and how they differ from events placed in time.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Infinitesimal Time Scale', pp. 36-38",
+      "Roads 2001, Microsound, ch. 1, 'Outside Time Music', pp. 38-39"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about structures outside time; sort scales, sets, rules and events into outside-time or in-time."
+    },
+    {
+     "id": "GRAIN.1.20",
+     "title": "The size of sounds",
+     "teaches": "Hears how duration, bandwidth and space make a sound seem small or huge, and why a sound's 'size' is a design choice.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.08"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'The Size of Sounds', pp. 39-40",
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Shape, direction, and size of sounds', pp. 53-55"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-ROOM + C-ABX: change a sound's duration, bandwidth and space; pick which seems bigger, and code shows which settings you changed."
+    },
+    {
+     "id": "GRAIN.1.21",
+     "title": "How fast can events come?",
+     "teaches": "Tests how many events per second can still be heard as separate, and what happens to rhythm past that rate.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.1.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Perception of the rate of sound events', pp. 55-57"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP + C-ABX: hear event trains get faster; say when you can no longer count them, and code records your separation limit."
+    },
+    {
+     "id": "GRAIN.1.22",
+     "title": "Checkpoint: time scales",
+     "teaches": "Places sounds on the right time scale by ear and by duration, and names what changes at each border.",
+     "does": "quiz",
+     "requires": [
+      "GRAIN.1.02",
+      "GRAIN.1.05",
+      "GRAIN.1.07",
+      "GRAIN.1.09",
+      "GRAIN.1.14",
+      "GRAIN.1.17",
+      "GRAIN.1.20",
+      "GRAIN.1.21"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 1, 'Summary', pp. 40-41"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-REVIEW: place sounds on time scales by ear and by duration; code scores each answer and queues misses for review."
+    }
+   ],
+   "interactive": "The main screen is a zoomable time ladder that runs from a whole evening down to single samples, with a waveform and grain view (C-GRAIN) that zooms with it. You stretch, shorten and speed up sounds and say when they cross from rhythm to pitch or from one event to two. Listening tests find your own limits, and code records them and checks the durations of what you mark."
+  },
+  {
+   "id": "GRAIN.2",
+   "title": "A history of tiny sounds",
+   "summary": "Where the idea of sound particles came from, from ancient atomism to Gabor, Xenakis, Stockhausen and the first digital grains.",
+   "lessons": [
+    {
+     "id": "GRAIN.2.01",
+     "title": "Waves versus particles: old ideas",
+     "teaches": "Traces the old debate over whether sound is a wave or a stream of particles.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Waves versus Particles: Early Concepts of Microsound', pp. 44-49"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about the wave or particle debate; put the main thinkers in order on the timeline."
+    },
+    {
+     "id": "GRAIN.2.02",
+     "title": "Light and sound: the two debates",
+     "teaches": "Compares the optical and acoustical wave-particle debates and how each was settled.",
+     "does": "read",
+     "requires": [
+      "GRAIN.2.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Optical Wave versus Particle Debate', pp. 49-50",
+      "Roads 2001, Microsound, ch. 2, 'Acoustical Wave versus Particle Debate', pp. 50-54"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about the light and sound debates; match each claim to the light debate or the sound debate."
+    },
+    {
+     "id": "GRAIN.2.03",
+     "title": "Both at once: a modern view",
+     "teaches": "Explains why today both the wave and the particle pictures are useful tools rather than rival truths.",
+     "does": "read",
+     "requires": [
+      "GRAIN.2.02"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Waves versus Particles: a Contemporary Perspective', pp. 54-55"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read why both pictures are tools; quiz gives a sound task and asks which picture helps more."
+    },
+    {
+     "id": "GRAIN.2.04",
+     "title": "How we hear continuity",
+     "teaches": "Hears how separate events blur into a continuous sound, the basis of film, animation and granular synthesis.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.2.03",
+      "HEAR.5"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'The Modern Concept of Microsound', pp. 55-56",
+      "Roads 2001, Microsound, ch. 2, 'Temporal Continuity in Perception', pp. 56-57"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-ABX: raise the rate of separate sound events; say when they blur into one, and code records your continuity point."
+    },
+    {
+     "id": "GRAIN.2.05",
+     "title": "The Gabor matrix",
+     "teaches": "Draws a sound as cells of time and frequency, the idea behind both sonograms and granular synthesis.",
+     "does": "read",
+     "requires": [
+      "GRAIN.2.04",
+      "ACOU.5"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'The Gabor Matrix', pp. 57-61"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SPECTRO + C-QUIZ: see a sound drawn as time-frequency cells; click a cell to hear it, and quiz asks what one cell holds."
+    },
+    {
+     "id": "GRAIN.2.06",
+     "title": "The first sound granulators",
+     "teaches": "Describes the optical and mechanical machines that first cut sound into grains to change its length without changing its pitch.",
+     "does": "read",
+     "requires": [
+      "GRAIN.2.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Electro-optical and Electromechanical Sound Granulation', pp. 61-62"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about early optical and mechanical granulators; quiz asks how they changed length without changing pitch."
+    },
+    {
+     "id": "GRAIN.2.07",
+     "title": "Meyer-Eppler, Moles and Wiener",
+     "teaches": "Summarizes what three researchers added to the particle idea: information, perception thresholds and the limits of analysis.",
+     "does": "read",
+     "requires": [
+      "GRAIN.2.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Meyer-Eppler', pp. 62-63",
+      "Roads 2001, Microsound, ch. 2, 'Moles', pp. 63",
+      "Roads 2001, Microsound, ch. 2, 'Wiener', pp. 63-64"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about Meyer-Eppler, Moles and Wiener; match each to the idea they added."
+    },
+    {
+     "id": "GRAIN.2.08",
+     "title": "Xenakis: screens of grains",
+     "teaches": "Explains how Xenakis organized grains on screens and in Analogique B, the first composed granular music.",
+     "does": "read",
+     "requires": [
+      "GRAIN.2.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Theory and Experiments of Xenakis', pp. 64-65",
+      "Roads 2001, Microsound, ch. 2, 'Organization of Analogique B', pp. 65-67"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-GRAIN + C-QUIZ: see Xenakis-style screens drawn as grids of grains and hear them; quiz asks what each screen holds."
+    },
+    {
+     "id": "GRAIN.2.09",
+     "title": "The trouble with a fixed time grid",
+     "teaches": "Hears why placing every grain on one fixed time grid sounds mechanical, and what loosening it does.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.2.08"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Problems with a Constant Microtime Grid', pp. 67-68"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-ABX: play grains on a fixed grid, then add timing spread; pick which sounds mechanical, and code shows the timing you added."
+    },
+    {
+     "id": "GRAIN.2.10",
+     "title": "Analog impulse generators",
+     "teaches": "Builds a pulse train through a resonant filter on the synth, the analog studio's way of making particles.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.2.04",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Analog Impulse Generators', pp. 68-71"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: send a pulse train into a resonant filter; code checks the filter rings at the target frequency between pulses."
+    },
+    {
+     "id": "GRAIN.2.11",
+     "title": "Stockhausen: one time for rhythm and pitch",
+     "teaches": "Reads the theory that rhythm, pitch and timbre are one continuum of time, as set out in 'How Time Passes'.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1.09"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Stockhausen's Temporal Theory', pp. 71-72",
+      "Roads 2001, Microsound, ch. 2, 'How Time Passes', pp. 72-77",
+      "Roads 2001, Microsound, ch. 2, 'The Unity of Musical Time', pp. 77-78"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the time-continuum theory; quiz asks what rate turns a rhythm into a pitch in this theory."
+    },
+    {
+     "id": "GRAIN.2.12",
+     "title": "Weighing Stockhausen's theory",
+     "teaches": "Weighs where the time-continuum theory holds and where hearing does not follow the arithmetic.",
+     "does": "read",
+     "requires": [
+      "GRAIN.2.11"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Assessment of Stockhausen's Temporal Theory', pp. 78-81",
+      "Roads 2001, Microsound, ch. 2, 'Other Assessments of Stockhausen's Temporal Theory', pp. 81"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX + C-QUIZ: test a claim of the theory by ear; quiz asks where hearing departs from the arithmetic."
+    },
+    {
+     "id": "GRAIN.2.13",
+     "title": "Microsound before computers",
+     "teaches": "Listens to how analog studios and acoustic instruments reached towards microsound before digital tools.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.2.10"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Microsound in the Analog Domain', pp. 81-83",
+      "Roads 2001, Microsound, ch. 2, 'Microsound in the Instrumental Domain', pp. 83-84",
+      "Roads 2001, Microsound, Appendix B, 'Historical Examples', pp. 389-391"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: hear short analog and acoustic examples on the timeline; quiz asks which technique each example used."
+    },
+    {
+     "id": "GRAIN.2.14",
+     "title": "The first digital granular studies",
+     "teaches": "Reads how the first computer granular studies were set up and what they showed about grain density and duration.",
+     "does": "read",
+     "requires": [
+      "GRAIN.2.08"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 7, 'Experiments in Digital Granular Synthesis', pp. 302",
+      "Roads 2001, Microsound, ch. 7, 'Klang-1: Study in Digital Granular Synthesis', pp. 302-303",
+      "Roads 2001, Microsound, ch. 7, 'Prototype: Study in Automated Granular Synthesis', pp. 303-306"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-GRAIN + C-QUIZ: rebuild an early study's density and duration settings; quiz asks what the first studies showed."
+    },
+    {
+     "id": "GRAIN.2.15",
+     "title": "Checkpoint: history of microsound",
+     "teaches": "Puts the main ideas and machines in order and says what each one made possible.",
+     "does": "quiz",
+     "requires": [
+      "GRAIN.2.05",
+      "GRAIN.2.06",
+      "GRAIN.2.08",
+      "GRAIN.2.12",
+      "GRAIN.2.14"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 2, 'Summary', pp. 84"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-TIMELINE: put the main ideas and machines in order; code checks the order, then you match each to what it made possible."
+    }
+   ],
+   "interactive": "The main screen is a history timeline (C-TIMELINE) with short sound examples and code-drawn recreations of key ideas such as the Gabor matrix and Xenakis's screens. You click each step to hear it and rebuild some of it on the grain view or synth. Quizzes check the order of ideas and what each made possible; listening tasks record when events blur into continuity."
+  },
+  {
+   "id": "GRAIN.3",
+   "title": "Granular synthesis",
+   "summary": "Building sound from thousands of tiny enveloped grains: what a grain is, how grains are organized, and what every control does.",
+   "lessons": [
+    {
+     "id": "GRAIN.3.01",
+     "title": "Anatomy of a grain",
+     "teaches": "Builds one grain: a short waveform inside an amplitude envelope, lasting 1 to 100 ms.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.1.12",
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Theory of Granular Synthesis', pp. 86-87",
+      "Roads 2001, Microsound, ch. 3, 'Anatomy of a Grain', pp. 87-90",
+      "Patchwalk docs/CURRICULUM.md plan item D4.1 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-CURVE + C-SCOPE: build one grain by choosing a wave and drawing its envelope; code checks its length falls between 1 and 100 ms."
+    },
+    {
+     "id": "GRAIN.3.02",
+     "title": "The grain generator",
+     "teaches": "Follows the signal path of a grain generator: envelope, oscillator, and the controls sent to it for each grain.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'The Grain Generator', pp. 90-91"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-GRAIN: follow a grain through envelope and oscillator blocks; bypass each block, and quiz asks what each one controls."
+    },
+    {
+     "id": "GRAIN.3.03",
+     "title": "Organizing thousands of grains",
+     "teaches": "Compares the main ways of placing grains in time and frequency: matrices, screens, synchronous streams and asynchronous clouds.",
+     "does": "read",
+     "requires": [
+      "GRAIN.3.02",
+      "GRAIN.2.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Global Organization of the Grains', pp. 91-92",
+      "Roads 2001, Microsound, ch. 3, 'Matrices and Screens on the Time-Frequency Plane', pp. 92"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-GRAIN + C-QUIZ: see matrix, screen, stream and cloud layouts drawn as dots; match each picture to its method."
+    },
+    {
+     "id": "GRAIN.3.04",
+     "title": "Pitch-synchronous grains",
+     "teaches": "Hears how grains locked to a pitch period can rebuild a pitched sound with formants.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.03"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Pitch-Synchronous Granular Synthesis', pp. 92-93"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRUM: lock grains to a pitch period and see formant peaks appear; code checks your grain rate matches the target pitch."
+    },
+    {
+     "id": "GRAIN.3.05",
+     "title": "Synchronous grain streams",
+     "teaches": "Plays grains at a regular rate and hears the rate become a rhythm, then a pitch, then a buzz.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.03",
+      "GRAIN.1.09"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Synchronous and Quasi-Synchronous Granular Synthesis', pp. 93"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SCOPE: raise a regular grain rate and mark rhythm, pitch and buzz; code checks your marks against the rates."
+    },
+    {
+     "id": "GRAIN.3.06",
+     "title": "Pitch and noise in synchronous streams",
+     "teaches": "Hears how jitter in grain timing turns a pitched stream into noise, and measures where the change happens.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.3.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Pitch and Noise Perception in Synchronous Granular Synthesis', pp. 93-96"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRUM + C-ABX: add timing jitter until pitch turns to noise; code measures the jitter where the pitch peak fades."
+    },
+    {
+     "id": "GRAIN.3.07",
+     "title": "Asynchronous clouds",
+     "teaches": "Scatters grains at random times inside a region of time and frequency to make a cloud.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.03"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Asynchronous Granular Synthesis', pp. 96-97"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN: drag a time-frequency box and scatter grains inside it; code checks your cloud stays within the target region and density."
+    },
+    {
+     "id": "GRAIN.3.08",
+     "title": "Physical and algorithmic grain patterns",
+     "teaches": "Reads how grain timing can come from physical models (rain, sand) or from algorithms instead of plain randomness.",
+     "does": "read",
+     "requires": [
+      "GRAIN.3.07"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Physical and Algorithmic Models', pp. 97-98"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-GRAIN + C-QUIZ: hear grain timing from rain, sand and an algorithm; match each timing pattern to its source."
+    },
+    {
+     "id": "GRAIN.3.09",
+     "title": "Grains taken from a recording",
+     "teaches": "Swaps the synthetic waveform for slices of a sample and hears streams and clouds made from real sound.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.07",
+      "SAMPLE.2"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Streams and Clouds of Granulated Samples', pp. 98",
+      "Patchwalk docs/CURRICULUM.md plan item track 10, lesson 10 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRO: swap the waveform for slices of a sample and move the slice position; code checks you hit the target region."
+    },
+    {
+     "id": "GRAIN.3.10",
+     "title": "The spectrum of a grain stream",
+     "teaches": "Sees on the analyser how grain rate, duration and envelope each change the spectrum of a stream.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.3.05",
+      "ACOU.5"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Spectra of Granular Streams', pp. 98-99"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRUM: change grain rate, length and envelope one at a time; predict the spectrum change, and code checks your guess."
+    },
+    {
+     "id": "GRAIN.3.11",
+     "title": "Grain envelope shape",
+     "teaches": "Compares smooth, sharp-edged and skewed grain envelopes and hears the clicks and colours each adds.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Parameters of Granular Synthesis', pp. 99",
+      "Roads 2001, Microsound, ch. 3, 'Grain Envelope Shape Effects', pp. 99-100"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-GRAIN + C-SPECTRUM: draw smooth, sharp and skewed envelopes; code measures the click energy each adds, and quiz asks which is cleanest."
+    },
+    {
+     "id": "GRAIN.3.12",
+     "title": "Reversing grains",
+     "teaches": "Reverses each grain or the whole cloud and hears what time reversal does and does not change at this scale.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.11"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Experiments in Time Reversal', pp. 100-101"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-ABX: reverse each grain, then the whole cloud; pick which changed more, and code shows what time reversal moved."
+    },
+    {
+     "id": "GRAIN.3.13",
+     "title": "Grain duration",
+     "teaches": "Sweeps grain length from 1 ms to 100 ms and hears clicks become pitched blips and then short notes.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Grain Duration Effects', pp. 101-103"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRUM: sweep grain length from 1 to 100 ms; mark click, blip and note, and code checks your marks against the lengths."
+    },
+    {
+     "id": "GRAIN.3.14",
+     "title": "Grain waveform",
+     "teaches": "Changes the waveform inside the grains, including varying it grain by grain, and hears the timbre of the cloud change.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.01",
+      "SYNTH.2"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Grain Waveform Effects', pp. 103-104"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRUM: change the grain waveform and vary it per grain; code checks your cloud's spectrum matches a target timbre."
+    },
+    {
+     "id": "GRAIN.3.15",
+     "title": "Frequency band of a cloud",
+     "teaches": "Sets the upper and lower frequency limits of a cloud and hears narrow bands sound pitched and wide bands sound like noise.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.07"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Frequency Band Effects', pp. 104-105"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRUM: set a cloud's upper and lower frequency limits; code checks you made one pitched band and one noisy band."
+    },
+    {
+     "id": "GRAIN.3.16",
+     "title": "Density and fill factor",
+     "teaches": "Changes grains per second and grain length together, and hears sparse points become a continuous mass.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.07",
+      "GRAIN.3.13"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Density and Fill Factor', pp. 105-107"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-METER: change density and grain length together; code shows the fill factor and checks you reached sparse, then continuous."
+    },
+    {
+     "id": "GRAIN.3.17",
+     "title": "Grains in stereo",
+     "teaches": "Sends each grain to its own place in the stereo field and hears a cloud widen and move.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.07",
+      "FX.7"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Granular Spatial Effects', pp. 107"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-METER: spread grains across the stereo field and move them; code checks width with the correlation meter."
+    },
+    {
+     "id": "GRAIN.3.18",
+     "title": "Clouds as sound objects, and mixing clouds",
+     "teaches": "Treats a whole cloud as one sound object with its own envelope, and layers several clouds in the DAW.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.3.16",
+      "GRAIN.1.07"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Granular Clouds as Sound Objects', pp. 107-108",
+      "Roads 2001, Microsound, ch. 3, 'Cloud Mixtures', pp. 108"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRAIN: shape a cloud's overall envelope and layer three clouds in a lesson project; code checks the layers and envelopes are present."
+    },
+    {
+     "id": "GRAIN.3.19",
+     "title": "A cloud generator's controls",
+     "teaches": "Walks through the controls of a classic cloud generator (start, duration, density, band limits, type, stereo, grain length, waveform) and finds each one on our synth.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.16",
+      "GRAIN.3.15"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, Appendix A, 'The Cloud Generator Program', pp. 383-388"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-QUIZ: step through a classic cloud generator's controls; find each one on our synth, and code checks you set it correctly."
+    },
+    {
+     "id": "GRAIN.3.20",
+     "title": "Granular tools through the years",
+     "teaches": "Surveys how granular synthesis moved from batch programs to real-time instruments.",
+     "does": "read",
+     "requires": [
+      "GRAIN.3.03"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Implementations of Granular Synthesis', pp. 108",
+      "Roads 2001, Microsound, ch. 3, 'The Author's Implementations of Granular Synthesis', pp. 108-112",
+      "Roads 2001, Microsound, ch. 3, 'Other Implementations of Granular Synthesis', pp. 112-116"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read how granular tools moved from batch to real time; put the tools in order on the timeline."
+    },
+    {
+     "id": "GRAIN.3.21",
+     "title": "Position, size and density",
+     "teaches": "Uses the three controls that matter most on a modern granular instrument (where in the sample, how long each grain, how many) to get a usable texture fast.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.09",
+      "GRAIN.3.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Parameters of Granular Synthesis', pp. 99-107",
+      "Roads 2001, Microsound, ch. 5, 'Granulation from Sound Files with Asynchronous Playback', pp. 188-189",
+      "Patchwalk docs/CURRICULUM.md plan item D4.2 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-MATCH: set position, size and density to copy a target texture; code scores how close your texture is."
+    },
+    {
+     "id": "GRAIN.3.22",
+     "title": "Checkpoint: granular synthesis",
+     "teaches": "Hears a cloud and names its density, grain length, band and envelope; predicts what a control change will do.",
+     "does": "quiz",
+     "requires": [
+      "GRAIN.3.06",
+      "GRAIN.3.10",
+      "GRAIN.3.11",
+      "GRAIN.3.14",
+      "GRAIN.3.15",
+      "GRAIN.3.16",
+      "GRAIN.3.17",
+      "GRAIN.3.21"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Summary', pp. 116-117"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: hear clouds and name density, grain length, band and envelope; code scores each, and you predict a control change."
+    },
+    {
+     "id": "GRAIN.3.23",
+     "title": "Project: three clouds",
+     "teaches": "Makes three saved clouds from the synth: a sparse crackle, a dense shimmering pad and a pitched grain stream, each with a note on its settings.",
+     "does": "project",
+     "requires": [
+      "GRAIN.3.22"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Parameters of Granular Synthesis', pp. 99-108",
+      "Patchwalk docs/CURRICULUM.md plan item D4.4 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-GRAIN: save a crackle, a pad and a pitched stream with notes; code checks density, length and pitch ranges, and you judge the sound."
+    }
+   ],
+   "interactive": "The main screen is the granular cloud (C-GRAIN): each grain is a dot on the source wave, with controls for size, density, position, spray, band, envelope, waveform and stereo. You change one control at a time and see the cloud and its spectrum change at once. Code checks grain length, density, band and pitch against targets, and match tasks score how close your texture is to a reference."
+  },
+  {
+   "id": "GRAIN.4",
+   "title": "Other particle methods",
+   "summary": "Particles beyond the plain grain: glissons, grainlets, trainlets, pulsars, formant particles and drawn or modelled particles.",
+   "lessons": [
+    {
+     "id": "GRAIN.4.01",
+     "title": "Glissons: grains that slide",
+     "teaches": "Makes grains whose pitch glides inside each grain, and hears clouds of tiny sweeps.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.07"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Glisson Synthesis', pp. 121-122",
+      "Roads 2001, Microsound, ch. 4, 'Implementation of Glisson Synthesis', pp. 122"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRO: add a pitch glide inside each grain; code checks the spectrogram shows tiny sweeps at your set range."
+    },
+    {
+     "id": "GRAIN.4.02",
+     "title": "Shaping glisson clouds",
+     "teaches": "Points all the glides in one direction, or spreads them, and hears the cloud lean upward, downward or shimmer.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.4.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Magnetization Patterns of Glisson Clouds', pp. 122",
+      "Roads 2001, Microsound, ch. 4, 'Experiments with Glisson Synthesis', pp. 122-123",
+      "Roads 2001, Microsound, ch. 4, 'Assessment of Glisson Synthesis', pp. 123-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRO: point glides up, down or spread; code checks the cloud leans the way you chose on the spectrogram."
+    },
+    {
+     "id": "GRAIN.4.03",
+     "title": "Grainlets: linking the controls",
+     "teaches": "Links grain length to pitch so that low grains last longer, and hears how linked parameters shape a cloud.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Grainlet Synthesis', pp. 125",
+      "Roads 2001, Microsound, ch. 4, 'Parameter Linkage in Grainlet Synthesis', pp. 125-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-CURVE: draw a curve linking grain length to pitch; code checks low grains last longer than high ones."
+    },
+    {
+     "id": "GRAIN.4.04",
+     "title": "Grainlet experiments",
+     "teaches": "Tries the linkages in turn (pitch and length, loudness and length, position and length) and keeps the most useful.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.4.03",
+      "GRAIN.3.17"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Frequency-Duration Experiments', pp. 127-128",
+      "Roads 2001, Microsound, ch. 4, 'Amplitude-Duration Experiments', pp. 128",
+      "Roads 2001, Microsound, ch. 4, 'Frequency-Space Experiments', pp. 128-129",
+      "Roads 2001, Microsound, ch. 4, 'Amplitude-Space Experiments', pp. 129",
+      "Roads 2001, Microsound, ch. 4, 'Assessment of Grainlet Synthesis', pp. 129"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-CURVE + C-ABX: try three linkages in turn and keep one; code shows each link, and you judge which is most useful."
+    },
+    {
+     "id": "GRAIN.4.05",
+     "title": "Trainlets: bursts of impulses",
+     "teaches": "Builds particles from short trains of impulses and hears how the number and spacing of impulses colours them.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.2.10",
+      "GRAIN.3.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Trainlet Synthesis', pp. 129",
+      "Roads 2001, Microsound, ch. 4, 'Impulse Generation', pp. 129-131",
+      "Roads 2001, Microsound, ch. 4, 'Theory and Practice of Trainlets', pp. 131-137"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRUM: set impulse count and spacing in each trainlet; code checks the spectrum colour matches a target."
+    },
+    {
+     "id": "GRAIN.4.06",
+     "title": "Pulsar synthesis",
+     "teaches": "Makes a pulsar: one short waveform burst followed by silence, repeated; the burst sets the colour, the repeat rate sets the pitch or rhythm.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Pulsar Synthesis', pp. 137-138",
+      "Roads 2001, Microsound, ch. 4, 'Basic Pulsar Synthesis', pp. 138-142"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: shape a pulsar's burst and silence; code checks your repeat rate gives the target pitch or rhythm."
+    },
+    {
+     "id": "GRAIN.4.07",
+     "title": "Pulsaret-width modulation",
+     "teaches": "Changes the width of the burst inside each period and hears the formant move while the pitch stays.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.4.06"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Pulsaret-Width Modulation', pp. 142"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: change the burst width inside each period; watch the formant move while pitch stays, and code checks both."
+    },
+    {
+     "id": "GRAIN.4.08",
+     "title": "One pulsar, rhythm to tone",
+     "teaches": "Sweeps a pulsar's rate from 1 Hz to 1000 Hz and hears one sound cross from beat to pitch.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.4.06",
+      "GRAIN.1.09"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Synthesis across Time Scales', pp. 142-144"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: sweep a pulsar's rate from 1 Hz to 1000 Hz; mark where beat becomes pitch, and code reports your rate."
+    },
+    {
+     "id": "GRAIN.4.09",
+     "title": "What a pulsar's spectrum looks like",
+     "teaches": "Sees on the analyser how burst shape, width and rate each shape a pulsar's spectrum.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.4.07",
+      "ACOU.5"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Spectra of Basic Pulsar Synthesis', pp. 144-147"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-RACK: change burst shape, width and rate one at a time; predict the spectrum change, and code checks each guess."
+    },
+    {
+     "id": "GRAIN.4.10",
+     "title": "Several pulsar generators, masking and subharmonics",
+     "teaches": "Runs pulsar generators in parallel and masks out some pulses, getting subharmonics and long rhythmic tone-pulses.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.4.08"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Advanced Pulsar Synthesis', pp. 147",
+      "Roads 2001, Microsound, ch. 4, 'Multiple Pulsar Generators', pp. 147-149",
+      "Roads 2001, Microsound, ch. 4, 'Pulse Masking, Subharmonics, and Long Tonepulses', pp. 149-152"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: run several pulsar generators and mask some pulses; code checks a subharmonic appears where you expected."
+    },
+    {
+     "id": "GRAIN.4.11",
+     "title": "Pulsars convolved with samples",
+     "teaches": "Uses a pulsar train as the trigger for a sampled sound by convolution, so the rhythm of one plays the colour of the other.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.4.06",
+      "GRAIN.5.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Convolution of Pulsars with Samples', pp. 152-154"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE: convolve a pulsar train with a sample in a lesson project; code checks the hits line up with the pulsar rhythm."
+    },
+    {
+     "id": "GRAIN.4.12",
+     "title": "Composing with pulsars",
+     "teaches": "Sketches a short passage where pulsar rate and width are automated across time scales.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.4.10"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Implementations of Pulsar Synthesis', pp. 154-155",
+      "Roads 2001, Microsound, ch. 4, 'Composing with Pulsars', pp. 155-156",
+      "Roads 2001, Microsound, ch. 4, 'Musical Applications of Pulsar Synthesis', pp. 156",
+      "Roads 2001, Microsound, ch. 4, 'Assessment of Pulsar Synthesis', pp. 156-157"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-CURVE: automate pulsar rate and width across a short passage; code checks the rate crosses from rhythm to pitch."
+    },
+    {
+     "id": "GRAIN.4.13",
+     "title": "Drawing sound: graphic and sonographic synthesis",
+     "teaches": "Draws short arcs and dots on a time-frequency canvas and hears them as particles.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.2.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Graphic and Sonographic Synthesis of Microsound', pp. 157",
+      "Roads 2001, Microsound, ch. 4, 'Graphic Synthesis in the Time-Domain and Frequency-Domain', pp. 157-158",
+      "Roads 2001, Microsound, ch. 4, 'Micro-Arc Synthesis with the UPIC', pp. 158-159",
+      "Roads 2001, Microsound, ch. 4, 'Synthesis of Microsound in Phonogramme', pp. 159-160",
+      "Roads 2001, Microsound, ch. 4, 'Synthesis of Microsound in MetaSynth', pp. 160",
+      "Roads 2001, Microsound, ch. 4, 'Assessment of Graphic and Sonographic Synthesis of Microsound', pp. 160-163"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-GRAIN: draw arcs and dots on a time-frequency canvas and play them; code checks your drawing matches a target pattern."
+    },
+    {
+     "id": "GRAIN.4.14",
+     "title": "Formant particles (FOF)",
+     "teaches": "Builds a vowel-like tone from a stream of decaying sine particles, one stream per formant.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.04",
+      "METHODS.7"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Particle-Based Formant Synthesis', pp. 163-164",
+      "Roads 2001, Microsound, ch. 4, 'FOF Synthesis', pp. 164-165"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: build a vowel from decaying sine particles, one stream per formant; code checks each formant peak position."
+    },
+    {
+     "id": "GRAIN.4.15",
+     "title": "Vosim and window-function particles",
+     "teaches": "Compares two more particle ways of making formants and when each is cheaper or cleaner.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.4.14"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Vosim', pp. 165-167",
+      "Roads 2001, Microsound, ch. 4, 'Window Function Synthesis', pp. 167-168",
+      "Roads 2001, Microsound, ch. 4, 'Assessment of Particle-Based Formant Synthesis Techniques', pp. 168"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: make the same formant with Vosim and window-function particles; quiz asks which is cheaper or cleaner."
+    },
+    {
+     "id": "GRAIN.4.16",
+     "title": "Transient drawing",
+     "teaches": "Draws clicks and transients by hand in the waveform editor and uses them as percussive particles.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.1.17"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Synthesis by Transient Drawing', pp. 168-171",
+      "Roads 2001, Microsound, ch. 4, 'Assessment of Transient Drawing', pp. 171"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE: draw clicks by hand in the waveform editor and play them as hits; code checks each transient's length and level."
+    },
+    {
+     "id": "GRAIN.4.17",
+     "title": "Particle cloning",
+     "teaches": "Copies one short particle many times with small changes to grow a texture from a single seed.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.4.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Particle Cloning Synthesis', pp. 171-173",
+      "Roads 2001, Microsound, ch. 4, 'Assessment of Particle Cloning Synthesis', pp. 173"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRAIN: clone one particle many times with small changes; code checks the copies vary as you set and fill the target time."
+    },
+    {
+     "id": "GRAIN.4.18",
+     "title": "Physical models of particles",
+     "teaches": "Reads how models of shaken, scraped or bouncing objects make particle textures with natural timing.",
+     "does": "read",
+     "requires": [
+      "GRAIN.3.08",
+      "MODEL.1"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Physical Models of Particles', pp. 173-175",
+      "Roads 2001, Microsound, ch. 4, 'Assessment of Physical Models of Particles', pp. 175"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX + C-QUIZ: hear shaken, scraped and bouncing particle models; match each sound to its physical model."
+    },
+    {
+     "id": "GRAIN.4.19",
+     "title": "Abstract particle models",
+     "teaches": "Reads how abstract rules, not physics, can move particles around, and what such rules sound like.",
+     "does": "read",
+     "requires": [
+      "GRAIN.3.08"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Abstract Models of Particles', pp. 175-176",
+      "Roads 2001, Microsound, ch. 4, 'Abstract Particle Synthesis', pp. 176-178",
+      "Roads 2001, Microsound, ch. 4, 'Assessment of Abstract Models of Particles', pp. 178"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-GRAIN + C-QUIZ: hear particles moved by abstract rules; quiz asks which rule produced each texture."
+    },
+    {
+     "id": "GRAIN.4.20",
+     "title": "Checkpoint: particle methods",
+     "teaches": "Matches each particle method to the sound it makes best and the control that defines it.",
+     "does": "quiz",
+     "requires": [
+      "GRAIN.4.02",
+      "GRAIN.4.04",
+      "GRAIN.4.05",
+      "GRAIN.4.09",
+      "GRAIN.4.10",
+      "GRAIN.4.14",
+      "GRAIN.4.17"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Summary', pp. 178"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match glissons, grainlets, trainlets, pulsars and formant particles to their best sound and defining control; code scores each match."
+    },
+    {
+     "id": "GRAIN.4.21",
+     "title": "Project: a pulsar journey",
+     "teaches": "Makes a 30-second piece in which one pulsar voice travels from a slow rhythm to a pitched bass tone and back, with width and masking automated.",
+     "does": "project",
+     "requires": [
+      "GRAIN.4.12",
+      "GRAIN.4.20"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 4, 'Composing with Pulsars', pp. 155-156",
+      "Roads 2001, Microsound, ch. 4, 'Synthesis across Time Scales', pp. 142-144"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-STUDIO + C-RACK: make a 30-second pulsar journey from rhythm to bass and back; code checks rate range and automation, and you judge the flow."
+    }
+   ],
+   "interactive": "The main screen is a particle synth that switches between glissons, grainlets, trainlets, pulsars and formant particles, with an oscilloscope and spectrum beside it. You sweep rates, glides, widths and linkages and watch the formant and pitch peaks move. Code checks rates, peaks and subharmonics, and the unit ends with a short pulsar piece built in the DAW."
+  },
+  {
+   "id": "GRAIN.5",
+   "title": "Transforming sound at the micro level",
+   "summary": "Changing existing recordings grain by grain: micromontage, granulation, time-stretching, wavesets, convolution and particle space.",
+   "lessons": [
+    {
+     "id": "GRAIN.5.01",
+     "title": "Making versus transforming",
+     "teaches": "Separates synthesis from transformation and explains why changing time always changes spectrum too.",
+     "does": "read",
+     "requires": [
+      "GRAIN.3.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Synthesis and Transformation', pp. 182"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: stretch a sound and see its spectrum change too; quiz asks whether each example is synthesis or transformation."
+    },
+    {
+     "id": "GRAIN.5.02",
+     "title": "Micromontage by hand",
+     "teaches": "Places tiny slices of sound one by one in the DAW to build a passage note-by-grain.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.5.01",
+      "SAMPLE.1"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Micromontage', pp. 182-183",
+      "Roads 2001, Microsound, ch. 5, 'Micromontage in a Graphical Sound Editing and Mixing Program', pp. 183-184"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE: place tiny slices one by one to build a passage; code checks slice count, lengths and that no slice clicks at its edge."
+    },
+    {
+     "id": "GRAIN.5.03",
+     "title": "Micromontage by rule",
+     "teaches": "Lets a script or rule place the slices, then edits the result by hand.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.5.02"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Micromontage by Script', pp. 184-185",
+      "Roads 2001, Microsound, ch. 5, 'Micromontage by Algorithmic Process', pp. 185"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRAIN: let a rule place the slices, then fix some by hand; code shows which slices you moved and checks for clicks."
+    },
+    {
+     "id": "GRAIN.5.04",
+     "title": "Composing with micromontage",
+     "teaches": "Weighs what micromontage is good for and how much time it costs, and makes an eight-second passage.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.5.03"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Composition with Micromontage', pp. 185-186",
+      "Roads 2001, Microsound, ch. 5, 'Assessment of Micromontage', pp. 186-187"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-PROJECT: build an eight-second micromontage passage; code checks length and clicks, and you note how long it took and whether it was worth it."
+    },
+    {
+     "id": "GRAIN.5.05",
+     "title": "Granulating a recording",
+     "teaches": "Loads a recording into the granular engine and plays it back as overlapping grains read from a moving position.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.09"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Granulation', pp. 187-188",
+      "Roads 2001, Microsound, ch. 5, 'Granulation from Sound Files with Asynchronous Playback', pp. 188-189",
+      "Patchwalk docs/CURRICULUM.md plan item track 10, lesson 10 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRO: load a recording and move the read position as grains play; code checks your position path follows a target route."
+    },
+    {
+     "id": "GRAIN.5.06",
+     "title": "Freezing and scrubbing",
+     "teaches": "Stops the read position to freeze a moment of sound, then moves it by hand like scratching.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.5.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Granulation from Sound Files with Asynchronous Playback', pp. 188-189",
+      "Patchwalk docs/CURRICULUM.md plan item track 10, lesson 11 (outline only, not a text)",
+      "Patchwalk docs/CURRICULUM.md plan item D4.3 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRAIN: stop the read position to freeze a moment, then scrub it by hand; code checks you froze on the target spot in the sample."
+    },
+    {
+     "id": "GRAIN.5.07",
+     "title": "Granulating only part of a sound",
+     "teaches": "Granulates only one band or one part of a sound and leaves the rest untouched.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.5.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Implementations of Granulation from Sound Files', pp. 189-191",
+      "Roads 2001, Microsound, ch. 5, 'Selective Granulation', pp. 191"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRUM: granulate only one band of a sound; code checks the other bands stay unchanged on the analyser."
+    },
+    {
+     "id": "GRAIN.5.08",
+     "title": "Playing grains live",
+     "teaches": "Plays a granular patch from the keyboard with grain controls on knobs, as a performance instrument.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.5.05",
+      "SYNTH.7"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Granulation in Real Time', pp. 191-192",
+      "Roads 2001, Microsound, ch. 5, 'Assessment of Granulation', pp. 192-193",
+      "Roads 2001, Microsound, ch. 5, 'The Creatovox Synthesizer: A Brief Description', pp. 193-195"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-PIANO: play a granular patch from the keyboard with grain knobs; code checks your notes and knob moves follow a short cue sheet."
+    },
+    {
+     "id": "GRAIN.5.09",
+     "title": "Pitch shifting with grains",
+     "teaches": "Shifts pitch by resampling each grain while keeping the grain rate, and hears the artefacts at large shifts.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.5.05",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Pitch Shifting on a Micro Time Scale', pp. 195-197"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRUM + C-ABX: shift pitch by resampling grains; code checks the target interval, and you rate artefacts at large shifts."
+    },
+    {
+     "id": "GRAIN.5.10",
+     "title": "Stretching time without changing pitch",
+     "teaches": "Slows a recording by reading grains more slowly than they play, so its length changes and its pitch does not.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.5.05",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Pitch-Time Changing by Granulation', pp. 197-198",
+      "Roads 2001, Microsound, ch. 5, 'History of Digital Pitch-Time Changing', pp. 198",
+      "Roads 2001, Microsound, ch. 5, 'Granular Pitch-Time Changing with a Harmonizer', pp. 198-199",
+      "Roads 2001, Microsound, ch. 5, 'Granular Time Stretching and Shrinking in Cloud Generator', pp. 199-200",
+      "Patchwalk docs/CURRICULUM.md plan item track 10, lesson 12 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRAIN + C-SPECTRUM: slow a recording to twice its length; code checks the new length and that the pitch has not moved."
+    },
+    {
+     "id": "GRAIN.5.11",
+     "title": "Pitch shifting and formants",
+     "teaches": "Hears why a shifted voice sounds small or large, and compares shifting with fixed or moving formants.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.5.09",
+      "METHODS.7"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Granular Pitch Shifting: Malah, Jones, and Parks' Methods', pp. 200",
+      "Roads 2001, Microsound, ch. 5, 'Granular Pitch Shifting with Constant Formants: Lent's Method', pp. 200-201",
+      "Roads 2001, Microsound, ch. 5, 'Granular Pitch Shifting with Variable Formants: Gibson's Method', pp. 201-202"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: shift a voice with fixed and moving formants; pick which sounds like the same person, and code shows the formant positions."
+    },
+    {
+     "id": "GRAIN.5.12",
+     "title": "Filtering each grain",
+     "teaches": "Filters every grain with its own band-pass and hears a cloud become pitched, sparkling or hollow.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.5.05",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Filtering on a Micro Time Scale', pp. 202-203",
+      "Roads 2001, Microsound, ch. 5, 'Experiments with Constant-Q Filters on Grains', pp. 203-204"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRUM: give each grain its own band-pass filter; code checks you made a pitched, a sparkling and a hollow version."
+    },
+    {
+     "id": "GRAIN.5.13",
+     "title": "Dynamics on a micro scale",
+     "teaches": "Applies very fast gating and spectral dynamics so that only the loudest grains or bands survive.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.5.05",
+      "FX.2"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Dynamics Processing on a Micro Time Scale', pp. 204-205",
+      "Roads 2001, Microsound, ch. 5, 'Parameters of Spectral Dynamic Processing', pp. 205"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-METER + C-SPECTRUM: apply fast gating and spectral dynamics; code checks only the loudest grains or bands survive at your threshold."
+    },
+    {
+     "id": "GRAIN.5.14",
+     "title": "Wavesets: cutting at zero crossings",
+     "teaches": "Cuts a sound into wavesets between zero crossings and sees why that gives click-free pieces.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.1.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Waveset and Wavecycle Distortions', pp. 205-206",
+      "Roads 2001, Microsound, ch. 5, 'Waveset Formation', pp. 206"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE: cut a sound at zero crossings into wavesets; code marks each cut, and quiz asks why these cuts do not click."
+    },
+    {
+     "id": "GRAIN.5.15",
+     "title": "Waveset distortions",
+     "teaches": "Repeats, skips, reverses and shuffles wavesets and hears the gritty, glitchy colours each gives.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.5.14"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Experiences with Waveset and Wavecycle Distortions', pp. 206-208",
+      "Roads 2001, Microsound, ch. 5, 'Assessment of Waveset and Wavecycle Distortions', pp. 208-209"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE + C-ABX: repeat, skip, reverse and shuffle wavesets; name each result by ear, and code scores your matches."
+    },
+    {
+     "id": "GRAIN.5.16",
+     "title": "What convolution does",
+     "teaches": "Explains convolution in plain terms: every sample of one sound triggers a copy of the other, so their spectra multiply.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.5.01",
+      "FX.5"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Convolution of Microsounds', pp. 209-210",
+      "Roads 2001, Microsound, ch. 5, 'Status of Convolution', pp. 210",
+      "Roads 2001, Microsound, ch. 5, 'Impulse Response and Cross-Synthesis', pp. 210-211",
+      "Roads 2001, Microsound, ch. 5, 'Review of Convolution Theory', pp. 211-213",
+      "Roads 2001, Microsound, ch. 5, 'The Law of Convolution', pp. 213-214",
+      "Roads 2001, Microsound, ch. 5, 'Relationship of Convolution to Filtering', pp. 214-215"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-SPECTRUM + C-QUIZ: watch each sample of one sound trigger a copy of another; quiz asks what happens to the two spectra."
+    },
+    {
+     "id": "GRAIN.5.17",
+     "title": "Cross-filtering and space with convolution",
+     "teaches": "Convolves two unlike sounds to filter one by the other, and convolves with short bursts for spatial smears.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.5.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Fast and Instant Convolution', pp. 215-216",
+      "Roads 2001, Microsound, ch. 5, 'Musical Significance of Convolution', pp. 216",
+      "Roads 2001, Microsound, ch. 5, 'Cross-Filtering', pp. 216-217",
+      "Roads 2001, Microsound, ch. 5, 'Spatiotemporal Effects', pp. 217-218",
+      "Roads 2001, Microsound, ch. 5, 'Importance of Mixing', pp. 218"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SPECTRUM: convolve two unlike sounds and convolve with short bursts; code checks the output spectrum shares peaks with both inputs."
+    },
+    {
+     "id": "GRAIN.5.18",
+     "title": "Noise reverb and modulation by convolution",
+     "teaches": "Convolves with a decaying noise burst to make a reverb, and sees how convolution can act as modulation.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.5.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Noise Reverberation', pp. 218-219",
+      "Roads 2001, Microsound, ch. 5, 'Modulation as Convolution', pp. 219"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-METER: convolve with a decaying noise burst to make a reverb; code measures your reverb time against the target."
+    },
+    {
+     "id": "GRAIN.5.19",
+     "title": "Exciter and resonator; rhythm in, colour out",
+     "teaches": "Convolves a rhythm of clicks with a resonant sound so the rhythm plays the resonance.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.5.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Excitation/Resonance Modeling', pp. 219",
+      "Roads 2001, Microsound, ch. 5, 'Rhythm Input', pp. 219-220",
+      "Roads 2001, Microsound, ch. 5, 'Convolution and Pulsar Synthesis', pp. 220-221",
+      "Roads 2001, Microsound, ch. 5, 'Assessment of Convolution with Microsounds', pp. 221"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE: convolve a click rhythm with a resonant sound; code checks each resonance starts on a click in your rhythm."
+    },
+    {
+     "id": "GRAIN.5.20",
+     "title": "Scattering particles in space",
+     "teaches": "Places each particle at its own position and with its own reverb, building space out of grains.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.3.17",
+      "FX.5"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Spatialization of Sound Particles', pp. 221-222",
+      "Roads 2001, Microsound, ch. 5, 'Virtual Spaces', pp. 222-223",
+      "Roads 2001, Microsound, ch. 5, 'Scattering Particles in Virtual Spaces', pp. 223-224",
+      "Roads 2001, Microsound, ch. 5, 'Per-Grain Reverberation', pp. 224",
+      "Roads 2001, Microsound, ch. 5, 'Spatialization by Modulation with Particles', pp. 224"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-ROOM: give each particle its own position and reverb; code checks the spread of positions and reverb amounts you set."
+    },
+    {
+     "id": "GRAIN.5.21",
+     "title": "Convolving with clouds",
+     "teaches": "Convolves a sound with a granular cloud and hears how cloud envelope, particle envelope, length and pitch each change the result.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.5.17",
+      "GRAIN.3.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Convolutions with Clouds of Sonic Particles', pp. 224-226",
+      "Roads 2001, Microsound, ch. 5, 'Effect of Cloud Amplitude Envelope', pp. 226-229",
+      "Roads 2001, Microsound, ch. 5, 'Effect of Particle Envelope', pp. 229",
+      "Roads 2001, Microsound, ch. 5, 'Effect of Particle Duration', pp. 229",
+      "Roads 2001, Microsound, ch. 5, 'Effect of Particle Frequency', pp. 229-231",
+      "Roads 2001, Microsound, ch. 5, 'Effect of Window Type in Sectioned Convolution', pp. 231"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRAIN + C-SPECTRO: convolve a sound with a cloud and change one cloud setting at a time; quiz asks which setting caused each change."
+    },
+    {
+     "id": "GRAIN.5.22",
+     "title": "Particles across many speakers",
+     "teaches": "Reads how particles can be spread across many loudspeakers in a real room, and what changes from stereo.",
+     "does": "read",
+     "requires": [
+      "GRAIN.5.20"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Particle Pluriphony in Physical Spaces', pp. 231-232",
+      "Roads 2001, Microsound, ch. 5, 'Assessment of Spatialization on a Micro Time Scale', pp. 232-233"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: see particles spread over many speakers in a room view; quiz asks what changes from stereo."
+    },
+    {
+     "id": "GRAIN.5.23",
+     "title": "Checkpoint: micro transformations",
+     "teaches": "Names the transformation behind each sound example and picks the right one for a given goal.",
+     "does": "quiz",
+     "requires": [
+      "GRAIN.5.04",
+      "GRAIN.5.06",
+      "GRAIN.5.10",
+      "GRAIN.5.11",
+      "GRAIN.5.15",
+      "GRAIN.5.17",
+      "GRAIN.5.21"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Summary', pp. 233"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: hear sound examples and name the transformation behind each; code scores your answers, then you pick one for a goal."
+    },
+    {
+     "id": "GRAIN.5.24",
+     "title": "Project: one source, five transformations",
+     "teaches": "Takes one short recording (a voice, a drum hit or a field sound) and makes five saved variants with five different micro transformations.",
+     "does": "project",
+     "requires": [
+      "GRAIN.5.23"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Synthesis and Transformation', pp. 182",
+      "Roads 2001, Microsound, ch. 5, 'Summary', pp. 233"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-STUDIO: make five variants of one recording with five transformations; code checks five files exist and differ, and you judge each."
+    }
+   ],
+   "interactive": "The main screen is the built-in DAW (C-STUDIO) with a granular engine, waveset editor and convolution tool loaded on one recording. You freeze, scrub, stretch, shift, cut at zero crossings and convolve, comparing each result with the original. Code checks lengths, pitch, clicks and spectra; whether a transformation is musically useful is left to you."
+  },
+  {
+   "id": "GRAIN.6",
+   "title": "Windowed analysis and resynthesis",
+   "summary": "Cutting sound into short windows to see and change its spectrum: Fourier, the phase vocoder, sonograms, partial tracking, wavelets and Gabor analysis.",
+   "lessons": [
+    {
+     "id": "GRAIN.6.01",
+     "title": "Why analyse in short windows",
+     "teaches": "Explains why a spectrum must be taken over short windows of time, and what models of sound analysis assume.",
+     "does": "read",
+     "requires": [
+      "GRAIN.2.05",
+      "ACOU.5"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Overview of Windowed Spectrum Analysis', pp. 238-239",
+      "Roads 2001, Microsound, ch. 6, 'Methods of Windowed Spectrum Analysis', pp. 239-240",
+      "Roads 2001, Microsound, ch. 6, 'Models for Spectrum Analysis', pp. 240"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SPECTRO + C-QUIZ: see one spectrum of a whole sound beside a windowed view; quiz asks what the single spectrum hides."
+    },
+    {
+     "id": "GRAIN.6.02",
+     "title": "Spectrum is not the whole of timbre",
+     "teaches": "Shows why the same spectrum can sound different, and how analysis data is packed and reduced.",
+     "does": "read",
+     "requires": [
+      "GRAIN.6.01",
+      "HEAR.7"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Spectrum and Timbre', pp. 240-241",
+      "Roads 2001, Microsound, ch. 6, 'Data Packing and Data Reduction in Windowed Spectrum Analysis', pp. 241-243"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX + C-QUIZ: hear two sounds with the same spectrum that sound different; quiz asks what the spectrum leaves out."
+    },
+    {
+     "id": "GRAIN.6.03",
+     "title": "Fourier in pictures",
+     "teaches": "Builds a waveform from sines and takes it apart again, with no equations beyond the picture.",
+     "does": "read",
+     "requires": [
+      "GRAIN.6.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Theory of Fourier Analysis', pp. 243",
+      "Roads 2001, Microsound, ch. 6, 'History of Fourier Analysis', pp. 243-244",
+      "Roads 2001, Microsound, ch. 6, 'Fourier Series', pp. 244",
+      "Roads 2001, Microsound, ch. 6, 'Fourier Transform', pp. 244-245",
+      "Roads 2001, Microsound, ch. 6, 'The Discrete Fourier Transform', pp. 245-246"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SCOPE + C-SPECTRUM: add sines to build a wave and remove them again; label which sine makes which spectrum peak."
+    },
+    {
+     "id": "GRAIN.6.04",
+     "title": "The short-time Fourier transform",
+     "teaches": "Windows a sound, analyses each window, and steps forward; sees why windows must taper.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.03"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'The Short-Time Fourier Transform', pp. 246",
+      "Roads 2001, Microsound, ch. 6, 'Windowing the Input Signal', pp. 246-247",
+      "Roads 2001, Microsound, ch. 6, 'Operation of the STFT', pp. 247-248",
+      "Roads 2001, Microsound, ch. 6, 'Justifications for Windowing', pp. 248-249"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-CURVE: step a window along a sound and switch tapered and square windows; quiz asks why the square window smears."
+    },
+    {
+     "id": "GRAIN.6.05",
+     "title": "Bins and the frequencies between them",
+     "teaches": "Reads an analysis as a row of bins and sees what happens to a partial that falls between two bins.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.04"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Analysis Frequencies', pp. 249-250",
+      "Roads 2001, Microsound, ch. 6, 'Frequencies in between Analysis Bins', pp. 251-253",
+      "Roads 2001, Microsound, ch. 6, 'Significance of Clutter', pp. 253"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: slide a tone between two bins and watch the energy split; code checks you found the frequency of a between-bin partial."
+    },
+    {
+     "id": "GRAIN.6.06",
+     "title": "Sharp in time or sharp in pitch, not both",
+     "teaches": "Changes window length and sees transients smear with long windows and pitch blur with short ones.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.04"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Time-Frequency Uncertainty', pp. 250-251",
+      "Roads 2001, Microsound, ch. 6, 'Time-Frequency Tradeoffs', pp. 251"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO: change window length on a drum loop and a pad; code checks you picked a length that shows the target, sharp hits or clear pitch."
+    },
+    {
+     "id": "GRAIN.6.07",
+     "title": "Phase vocoder settings",
+     "teaches": "Sets window size, FFT size, hop size and window type, and hears each change on a drum loop and a pad.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.06"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'The Phase Vocoder', pp. 253-254",
+      "Roads 2001, Microsound, ch. 6, 'Phase Vocoder Parameters', pp. 254",
+      "Roads 2001, Microsound, ch. 6, 'Window Size', pp. 254-255",
+      "Roads 2001, Microsound, ch. 6, 'FFT Size and Hop Size', pp. 255",
+      "Roads 2001, Microsound, ch. 6, 'Window Type', pp. 255-256",
+      "Roads 2001, Microsound, ch. 6, 'Typical PV Parameter Settings', pp. 256"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-ABX: change window, FFT and hop sizes and window type on a drum loop and pad; code checks your settings reach both targets."
+    },
+    {
+     "id": "GRAIN.6.08",
+     "title": "Turning analysis back into sound",
+     "teaches": "Compares overlap-add and oscillator-bank resynthesis and what each is good at.",
+     "does": "read",
+     "requires": [
+      "GRAIN.6.07",
+      "METHODS.3"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Resynthesis Techniques', pp. 256-257",
+      "Roads 2001, Microsound, ch. 6, 'Overlap-Add Resynthesis', pp. 257-258",
+      "Roads 2001, Microsound, ch. 6, 'Oscillator Bank Resynthesis', pp. 258",
+      "Roads 2001, Microsound, ch. 6, 'Analysis-by-Synthesis/Overlap-Add Resynthesis', pp. 258",
+      "Roads 2001, Microsound, ch. 6, 'Assessment of the Phase Vocoder', pp. 258-259"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-FLOW + C-QUIZ: see overlap-add and oscillator-bank resynthesis as block diagrams; quiz asks which suits each task."
+    },
+    {
+     "id": "GRAIN.6.09",
+     "title": "Spectral time-stretch and pitch shift",
+     "teaches": "Stretches and shifts with the phase vocoder and compares the smeared result with granular stretching.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.6.07",
+      "GRAIN.5.10"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Sound Transformation with Windowed Spectrum Operations', pp. 259",
+      "Roads 2001, Microsound, ch. 6, 'Pitch-time Changing', pp. 259-260"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-ABX: stretch the same clip with phase vocoder and granular methods; code checks the length, and you compare the smearing."
+    },
+    {
+     "id": "GRAIN.6.10",
+     "title": "Spectral filtering; pulling transients from tones",
+     "teaches": "Filters in the frequency domain and separates the steady part of a sound from its transients.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.07"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Frequency-Domain Filtering', pp. 260",
+      "Roads 2001, Microsound, ch. 6, 'Stable and Transient Extraction', pp. 260-261"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-SPECTRUM: filter in the frequency domain and split steady from transient parts; code checks the transients ended up in the right part."
+    },
+    {
+     "id": "GRAIN.6.11",
+     "title": "Spectral dynamics",
+     "teaches": "Gates and compresses each bin on its own, for spectral clean-up and for strange, thinned sounds.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.07",
+      "FX.2"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Dynamic Range Manipulations', pp. 261-262"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-METER: gate and compress each bin; code checks the noise floor drops by the target amount without removing the main peaks."
+    },
+    {
+     "id": "GRAIN.6.12",
+     "title": "Cross-synthesis: vocoding and spectral mutation",
+     "teaches": "Imposes one sound's spectrum on another and morphs between them, frame by frame.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.6.07",
+      "METHODS.7"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Cross-Synthesis: Vocoding, Spectral Mutation, and Analysis-Based Formant Filtering', pp. 262-263",
+      "Roads 2001, Microsound, ch. 6, 'Other Operations on the Time-Frequency Plane', pp. 263"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: impose one sound's spectrum on another and morph between them; code checks the output spectrum moves between the two."
+    },
+    {
+     "id": "GRAIN.6.13",
+     "title": "Reading a sonogram",
+     "teaches": "Reads a sonogram and sets its parameters to see either rhythm or harmonics clearly.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.06"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Sonographic Transformations', pp. 263-267",
+      "Roads 2001, Microsound, ch. 6, 'Sonogram Parameters', pp. 267-269"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: change sonogram settings until rhythm or harmonics are clear; code checks your settings, then quiz asks what you can read."
+    },
+    {
+     "id": "GRAIN.6.14",
+     "title": "Editing sound as a picture",
+     "teaches": "Erases, paints and filters on the sonogram and hears what picture edits do to sound.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.13",
+      "GRAIN.4.13"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Sonogram Filtering', pp. 269",
+      "Roads 2001, Microsound, ch. 6, 'Assessment of Sonographic Transformations', pp. 269-271"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO: erase, paint and filter on the sonogram and play the result; code checks your edit removed the target sound."
+    },
+    {
+     "id": "GRAIN.6.15",
+     "title": "Tracking partials",
+     "teaches": "Follows each peak in the spectrum through time as a partial, the basis of additive resynthesis.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.08"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'The Tracking Phase Vocoder', pp. 271-272",
+      "Roads 2001, Microsound, ch. 6, 'Operation of the TPV', pp. 272",
+      "Roads 2001, Microsound, ch. 6, 'Peak Tracking', pp. 272-273",
+      "Roads 2001, Microsound, ch. 6, 'Accuracy of Resynthesis', pp. 273-274",
+      "Roads 2001, Microsound, ch. 6, 'TPV Computation and Storage', pp. 274"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-SPECTRUM: follow peaks through time as partial tracks; code checks your tracks against its own partial tracker."
+    },
+    {
+     "id": "GRAIN.6.16",
+     "title": "Editing partials: filtering, morphing, stretching",
+     "teaches": "Edits partial data to remove, morph and stretch parts of a sound.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.15"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Sound Transformation with the TPV', pp. 274-275",
+      "Roads 2001, Microsound, ch. 6, 'Editing the Analysis Data', pp. 275",
+      "Roads 2001, Microsound, ch. 6, 'TPV Spectrum Filtering', pp. 275-276",
+      "Roads 2001, Microsound, ch. 6, 'TPV Timbre Morphing', pp. 276-277",
+      "Roads 2001, Microsound, ch. 6, 'TPV Pitch-Time Changing', pp. 277"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-ABX: remove, morph and stretch partial tracks; name each edit by ear, and code scores your answers."
+    },
+    {
+     "id": "GRAIN.6.17",
+     "title": "Disintegration and coalescence",
+     "teaches": "Removes partials at random over time so a sound dissolves into particles, then reverses the process so it forms out of them.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Disintegration and Coalescence in the Gabor Matrix', pp. 277-278"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-CURVE: draw a curve for how many partials survive over time; code checks the sound dissolves and then forms as planned."
+    },
+    {
+     "id": "GRAIN.6.18",
+     "title": "Partials plus noise",
+     "teaches": "Splits a sound into tracked partials and a noise residue and changes each separately.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.6.15"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Deterministic Plus Stochastic TPV', pp. 278-279",
+      "Roads 2001, Microsound, ch. 6, 'Experiences with TPV Transformations', pp. 279-280",
+      "Roads 2001, Microsound, ch. 6, 'Assessment of the TPV', pp. 280"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-SPECTRUM: split a sound into partials and noise and change each; code checks each part changed only as you set."
+    },
+    {
+     "id": "GRAIN.6.19",
+     "title": "The vector oscillator transform",
+     "teaches": "Reads about an analysis that fits a sound with short oscillator segments, and what it was used for.",
+     "does": "read",
+     "requires": [
+      "GRAIN.6.15"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'The Vector Oscillator Transform', pp. 280-282",
+      "Roads 2001, Microsound, ch. 6, 'Assessment of the VOT', pp. 282"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about the vector oscillator transform; quiz asks what it fits a sound with and what it was used for."
+    },
+    {
+     "id": "GRAIN.6.20",
+     "title": "Wavelets",
+     "teaches": "Explains wavelet analysis, which uses short windows for highs and long windows for lows, and the transformations it allows.",
+     "does": "read",
+     "requires": [
+      "GRAIN.6.06"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Wavelet Analysis and Resynthesis', pp. 282-284",
+      "Roads 2001, Microsound, ch. 6, 'History of Wavelet Analysis', pp. 284-285",
+      "Roads 2001, Microsound, ch. 6, 'Operation of Wavelet Analysis', pp. 285-286",
+      "Roads 2001, Microsound, ch. 6, 'Wavelet Resynthesis', pp. 286",
+      "Roads 2001, Microsound, ch. 6, 'Basis Functions', pp. 286-287",
+      "Roads 2001, Microsound, ch. 6, 'The Fast Wavelet Transform (FWT)', pp. 287-288",
+      "Roads 2001, Microsound, ch. 6, 'Wavelet Display', pp. 288",
+      "Roads 2001, Microsound, ch. 6, 'Transformation of Sounds Using Wavelets', pp. 288-290",
+      "Roads 2001, Microsound, ch. 6, 'Experiences with Wavelets', pp. 290-291",
+      "Roads 2001, Microsound, ch. 6, 'Synthetic Wavelets', pp. 291",
+      "Roads 2001, Microsound, ch. 6, 'Assessment of the Wavelet Transform', pp. 291-295"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SPECTRO + C-QUIZ: compare a wavelet view with a fixed-window view; quiz asks which window each part of the range uses."
+    },
+    {
+     "id": "GRAIN.6.21",
+     "title": "Gabor analysis",
+     "teaches": "Returns to the Gabor matrix as an analysis tool with Gaussian windows, and what it lets a composer do.",
+     "does": "read",
+     "requires": [
+      "GRAIN.6.06",
+      "GRAIN.2.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Gabor Analysis', pp. 295",
+      "Roads 2001, Microsound, ch. 6, 'Theory of the Gabor Transform', pp. 295-297",
+      "Roads 2001, Microsound, ch. 6, 'Properties of the Gaussian Window Used in the GT', pp. 297-298",
+      "Roads 2001, Microsound, ch. 6, 'Musical Applications of the Gabor Transform', pp. 298-299",
+      "Roads 2001, Microsound, ch. 6, 'Assessment of the Gabor Transform', pp. 299"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SPECTRO + C-QUIZ: see Gabor cells with Gaussian windows; click cells to hear them, and quiz asks what a composer can do with them."
+    },
+    {
+     "id": "GRAIN.6.22",
+     "title": "A recording turned into a wavetable",
+     "teaches": "Takes single cycles from analysed frames of a recording and loads them as a wavetable to sweep.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.6.08",
+      "METHODS.4"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Oscillator Bank Resynthesis', pp. 258",
+      "Patchwalk docs/CURRICULUM.md plan item track 10, lesson 13 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: pick single cycles from analysed frames and load them as a wavetable; code checks each frame is one clean cycle."
+    },
+    {
+     "id": "GRAIN.6.23",
+     "title": "Checkpoint: windowed analysis",
+     "teaches": "Chooses window settings for a given sound and goal, and reads features off a sonogram.",
+     "does": "quiz",
+     "requires": [
+      "GRAIN.6.05",
+      "GRAIN.6.07",
+      "GRAIN.6.09",
+      "GRAIN.6.10",
+      "GRAIN.6.12",
+      "GRAIN.6.14",
+      "GRAIN.6.17"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 6, 'Summary', pp. 299-300"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-SPECTRO: choose window settings for a sound and goal and read features off a sonogram; code scores both parts."
+    }
+   ],
+   "interactive": "The main screen is a spectrogram (C-SPECTRO) you can set, read, paint on and play back, linked to a spectrum view and partial tracker. You change window, FFT and hop sizes, erase or paint regions, track partials and split partials from noise. Code checks your settings against the goal, compares your partial tracks with its own, and confirms what an edit removed."
+  },
+  {
+   "id": "GRAIN.7",
+   "title": "Composing with grains",
+   "summary": "Using particles in real music: textures, rhythm inside the beat, clouds that form and dissolve, and the aesthetic choices microsound raises.",
+   "lessons": [
+    {
+     "id": "GRAIN.7.01",
+     "title": "The test is the music",
+     "teaches": "Explains why a technique proves itself only in a finished piece, and how to judge a granular sound in context.",
+     "does": "read",
+     "requires": [
+      "GRAIN.3.18"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 7, 'Microsound in Composition', pp. 301"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-STUDIO + C-QUIZ: hear one granular sound alone and in a finished mix; quiz asks what the context showed that solo playback hid."
+    },
+    {
+     "id": "GRAIN.7.02",
+     "title": "Listening: music made of particles",
+     "teaches": "Listens to the book's examples of works built from grains and particles and describes each texture with the words from this track.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.3.18",
+      "GRAIN.4.06"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 7, 'Microsound in Compositions by the Author', pp. 306-311",
+      "Roads 2001, Microsound, ch. 7, 'Microsound Techniques in Works by Various Composers', pp. 311-316",
+      "Roads 2001, Microsound, ch. 7, 'Musical Examples by Other Composers', pp. 316-323",
+      "Roads 2001, Microsound, Appendix B, 'Sound Particles in Music Compositions', pp. 391-397"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: hear the book's listening examples; describe each texture with this track's words, and quiz checks the key terms."
+    },
+    {
+     "id": "GRAIN.7.03",
+     "title": "Particles as foreground and background",
+     "teaches": "Places a granular texture behind a beat, then brings it forward as the lead, and hears what each role needs.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.3.18"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 7, 'Microsound as a Foreground/Background Texture', pp. 316"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-MIXER + C-EQ: place a texture behind a beat, then as lead; code checks level and band choices, and you judge the balance."
+    },
+    {
+     "id": "GRAIN.7.04",
+     "title": "Organized sound",
+     "teaches": "Reads the idea that any sound can be musical material once it is organized, and what that asks of a producer.",
+     "does": "read",
+     "requires": [
+      "GRAIN.7.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Aesthetic Premises', pp. 327",
+      "Roads 2001, Microsound, ch. 8, 'The Philosophy of Organized Sound', pp. 327-329",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'The philosophy of organized sound', pp. 15-17"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the organized-sound idea; sort a list of sounds and say what organizing step would make each musical."
+    },
+    {
+     "id": "GRAIN.7.05",
+     "title": "A wider field of time",
+     "teaches": "Explains how working below the note widens the time scales a producer can compose on.",
+     "does": "read",
+     "requires": [
+      "GRAIN.7.04",
+      "GRAIN.1.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Expansion of the Temporal Field', pp. 329-330",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Expansion of the temporal field', pp. 17-19"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read how working below the note widens time scales; drag example decisions onto the scale they act on."
+    },
+    {
+     "id": "GRAIN.7.06",
+     "title": "Illusions of continuity and simultaneity",
+     "teaches": "Hears how fast particles can sound continuous, and how close ones can sound simultaneous, and uses both on purpose.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.2.04"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Illusions of Continuity and Simultaneity', pp. 330"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-ABX: speed up particles until they sound continuous and move them close until they seem simultaneous; code records both your points."
+    },
+    {
+     "id": "GRAIN.7.07",
+     "title": "Composing on many scales at once",
+     "teaches": "Plans one idea on the micro, sound-object and phrase scales together, and notes where the scales behave differently.",
+     "does": "read",
+     "requires": [
+      "GRAIN.7.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'A Multiscale Approach to Composition', pp. 330-331",
+      "Roads 2001, Microsound, ch. 8, 'Differences Between Time Scales', pp. 331-332"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ARRANGE + C-QUIZ: plan one idea on three scales in the arrangement view; quiz asks where the scales behave differently."
+    },
+    {
+     "id": "GRAIN.7.08",
+     "title": "Density, opacity and transparency",
+     "teaches": "Makes the same cloud transparent, translucent and opaque and hears what each lets through from other parts.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.3.16"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Density, Opacity, Transparency', pp. 332-333"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRAIN + C-SPECTRUM: make one cloud transparent, translucent and opaque; code measures how much of another part shows through each."
+    },
+    {
+     "id": "GRAIN.7.09",
+     "title": "Stationary, stochastic and intermittent textures",
+     "teaches": "Makes a steady texture, a randomly varying one and a stop-start one, and hears how each holds attention.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.07"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Stationary, Stochastic, and Intermittent Textures', pp. 333-334"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-METER: make a steady, a random and a stop-start texture; code checks each one's level history fits its type."
+    },
+    {
+     "id": "GRAIN.7.10",
+     "title": "Processes on the micro level",
+     "teaches": "Reads how composition decisions can be made grain by grain or handed to a process.",
+     "does": "read",
+     "requires": [
+      "GRAIN.7.07"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Composition Processes on the Microsonic Level', pp. 334-335"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about grain-by-grain decisions versus processes; sort example choices into made by hand or by process."
+    },
+    {
+     "id": "GRAIN.7.11",
+     "title": "Unique sound materials",
+     "teaches": "Explains why many unique sounds need different handling from a small set of repeated notes.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1.10"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Heterogenity and Uniqueness of Sound Materials', pp. 335-336"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read why unique sounds need different handling; quiz asks how you would organize 200 unique sounds."
+    },
+    {
+     "id": "GRAIN.7.12",
+     "title": "Rules or intuition; unity or invention",
+     "teaches": "Weighs planning by rules against working by ear, and keeping one idea against inventing new ones.",
+     "does": "read",
+     "requires": [
+      "GRAIN.7.04"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Aesthetic Oppositions', pp. 336",
+      "Roads 2001, Microsound, ch. 8, 'Formalism versus Intuitionism', pp. 336-338",
+      "Roads 2001, Microsound, ch. 8, 'Coherence versus Invention', pp. 338",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Formalism versus intuitionism', pp. 20-21",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Coherence/unity versus invention/diversity', pp. 21-22"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about rules, intuition, unity and invention; place example working methods on the two scales."
+    },
+    {
+     "id": "GRAIN.7.13",
+     "title": "Spontaneity or reflection",
+     "teaches": "Compares capturing a live take with building slowly by editing, and when each suits granular work.",
+     "does": "read",
+     "requires": [
+      "GRAIN.7.12"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Spontaneity versus Reflection', pp. 338-340",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Spontaneity versus reflection', pp. 22-23"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about live takes and slow editing; quiz asks which approach suits each granular task."
+    },
+    {
+     "id": "GRAIN.7.14",
+     "title": "Intervals or morphologies",
+     "teaches": "Hears music organized by pitch intervals against music organized by changing sound shapes.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.7.12",
+      "GRAIN.1.11"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Intervals versus Morphologies', pp. 340-341",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Intervals versus morphologies', pp. 23-25"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: hear passages organized by intervals and by sound shapes; label each, and code scores your answers."
+    },
+    {
+     "id": "GRAIN.7.15",
+     "title": "Smooth or rough",
+     "teaches": "Makes the same texture smooth and rough by changing grain envelope and timing, and uses the contrast.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.11"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Smoothness versus Roughness', pp. 341",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Smoothness versus roughness', pp. 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-CURVE + C-SPECTRUM: make one texture smooth and rough by changing envelope and timing; code measures the roughness of each."
+    },
+    {
+     "id": "GRAIN.7.16",
+     "title": "Attraction and repulsion in time",
+     "teaches": "Groups events so they pull together or push apart in time, and hears the tension it makes.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.7.12"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Attraction versus Repulsion in the Time-Domain', pp. 341-343",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Attraction versus repulsion in time', pp. 25-26"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-ROLL: group events to pull together or push apart; code measures the gaps and checks they form the clusters you planned."
+    },
+    {
+     "id": "GRAIN.7.17",
+     "title": "Changing a setting or changing the strategy",
+     "teaches": "Compares varying one control with switching the whole method, as two kinds of development.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.7.12"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Parameter Variation versus Strategy Variation', pp. 343",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Parameter variation versus strategy variation', pp. 26-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-ARRANGE + C-QUIZ: develop a section by moving one control, then by switching method; quiz asks which kind each change is."
+    },
+    {
+     "id": "GRAIN.7.18",
+     "title": "Simple or complex synthesis",
+     "teaches": "Weighs when a simple particle beats a complex one, and the cost of complexity.",
+     "does": "read",
+     "requires": [
+      "GRAIN.7.12"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Simplicity versus Complexity in Microsound Synthesis', pp. 343-345",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Simplicity versus complexity in sound synthesis', pp. 27"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX + C-QUIZ: hear a simple and a complex particle in the same role; quiz asks when the simple one wins and what complexity costs."
+    },
+    {
+     "id": "GRAIN.7.19",
+     "title": "Code or grammar; sensation or communication",
+     "teaches": "Reads two last oppositions: music as a code to decode against a grammar to follow, and as raw sensation against a message.",
+     "does": "read",
+     "requires": [
+      "GRAIN.7.12"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Code versus Grammar', pp. 345-346",
+      "Roads 2001, Microsound, ch. 8, 'Sensation versus Communication', pp. 346-347",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Sensation versus communication', pp. 28-29"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the last two oppositions; sort example pieces as code or grammar, sensation or communication."
+    },
+    {
+     "id": "GRAIN.7.20",
+     "title": "Rhythm inside the beat",
+     "teaches": "Places short particles at fine offsets inside a beat to make microrhythms, the scale of glitch edits and stutters.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.1.12",
+      "RHYTHM.5"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Rhythm on the micro timescale', pp. 156-158",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Designing microrhythm', pp. 158-160"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRID: place particles at fine offsets inside a beat; code measures each offset in milliseconds and checks the stutter pattern."
+    },
+    {
+     "id": "GRAIN.7.21",
+     "title": "Pulse and pitch by copying one particle",
+     "teaches": "Copies one particle at a steady rate to make a pulse, then faster to make a pitched tone, inside a track.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.1.09",
+      "GRAIN.4.17"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Particle-based rhythmic discourse', pp. 186",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Creating pulsation and pitched tones by particle replication', pp. 189"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE: copy one particle at a steady rate, then faster; code checks the rate gives a pulse, then the target pitch."
+    },
+    {
+     "id": "GRAIN.7.22",
+     "title": "Shaping streams and clouds in a track",
+     "teaches": "Automates density, band and position so a cloud swells, thins and moves across a section.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.3.18"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Shaping streams and clouds', pp. 187-189",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'New mesostructures: masses, clusters, streams, and clouds', pp. 308-314"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRAIN + C-CURVE: automate density, band and position across a section; code checks the cloud swells, thins and moves as planned."
+    },
+    {
+     "id": "GRAIN.7.23",
+     "title": "Coalescence, evaporation and mutation",
+     "teaches": "Makes a sound form out of scattered grains, dissolve back into them, or change identity on the way.",
+     "does": "daw",
+     "requires": [
+      "GRAIN.7.22",
+      "GRAIN.6.17"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Fuzzy timing, mutation, and heterarchical organization', pp. 287-289",
+      "Roads 2001, Microsound, ch. 6, 'Disintegration and Coalescence in the Gabor Matrix', pp. 277-278"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRAIN + C-SPECTRO: make a sound form from grains, dissolve back and mutate; code checks density rises and falls at your marks."
+    },
+    {
+     "id": "GRAIN.7.24",
+     "title": "Where microsound is going",
+     "teaches": "Reads the book's view of where particle tools and composition were heading, and checks it against today's tools.",
+     "does": "read",
+     "requires": [
+      "GRAIN.7.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 9, 'Conclusion', pp. 349-351"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read the book's forecasts; mark which have come true in today's tools on the timeline."
+    },
+    {
+     "id": "GRAIN.7.25",
+     "title": "Checkpoint: composing with grains",
+     "teaches": "Explains, with examples, how a granular texture can serve as background, lead, rhythm or transition.",
+     "does": "quiz",
+     "requires": [
+      "GRAIN.7.03",
+      "GRAIN.7.08",
+      "GRAIN.7.09",
+      "GRAIN.7.14",
+      "GRAIN.7.16",
+      "GRAIN.7.20",
+      "GRAIN.7.22",
+      "GRAIN.7.23"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 8, 'Summary', pp. 347-348"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: hear textures used as background, lead, rhythm and transition; code scores your labels, then you explain one example."
+    },
+    {
+     "id": "GRAIN.7.26",
+     "title": "Project: a one-minute particle piece",
+     "teaches": "Composes a one-minute piece made only from particles, with at least one cloud that forms and one that dissolves.",
+     "does": "project",
+     "requires": [
+      "GRAIN.7.25",
+      "GRAIN.3.23"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 7, 'Microsound in Composition', pp. 301-323",
+      "Roads 2001, Microsound, ch. 8, 'A Multiscale Approach to Composition', pp. 330-331"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-STUDIO + C-GRAIN: compose a one-minute particle piece; code checks length, particle-only sources and a forming and dissolving cloud, and you judge the music."
+    },
+    {
+     "id": "GRAIN.7.27",
+     "title": "Project: grains in a bass-music track",
+     "teaches": "Adds a granular layer and microrhythm fills to a glitch-hop or breakbeat loop: a background cloud, a frozen pad from a sample and two grain-stutter transitions.",
+     "does": "project",
+     "requires": [
+      "GRAIN.7.25",
+      "GRAIN.5.06",
+      "ARRANGE.1.18"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Designing microrhythm', pp. 158-160",
+      "Roads 2001, Microsound, ch. 7, 'Microsound as a Foreground/Background Texture', pp. 316"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-STUDIO + C-GRAIN: add a cloud, a frozen pad and two stutter fills to a breakbeat loop; code checks each layer, and you judge the groove."
+    }
+   ],
+   "interactive": "The main screen is the DAW with a lesson project, a granular track and an arrangement view (C-ARRANGE) showing density over time. You place clouds as background or lead, build microrhythms and stutters, and make clouds form and dissolve. Code checks timing in milliseconds, density curves and levels; whether a piece works as music is judged by you, against listening references."
+  },
+  {
+   "id": "GRAIN.8",
+   "title": "Sound as material: a composer's acoustics",
+   "summary": "The facts about sound that a composer of electronic music leans on, read from a composer's point of view.",
+   "lessons": [
+    {
+     "id": "GRAIN.8.01",
+     "title": "Sound from a composer's view",
+     "teaches": "Restates what sound is (a vibration needing a medium) and why knowing the terrain helps a composer move in it.",
+     "does": "read",
+     "requires": [
+      "ACOU.1"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'What is sound?', pp. 34-35"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-WAVESIM + C-QUIZ: watch air particles carry a vibration; quiz asks why sound needs a medium and what that means for a composer."
+    },
+    {
+     "id": "GRAIN.8.02",
+     "title": "What sound does to people: what is measured",
+     "teaches": "Reads what the book reports about sound's effects on people and sorts measured findings from claims.",
+     "does": "read",
+     "requires": [
+      "GRAIN.8.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'How does sound affect human beings?', pp. 35-36"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: read the book's reports on sound's effects on people; sort each into measured finding or claim."
+    },
+    {
+     "id": "GRAIN.8.03",
+     "title": "Waveforms, period and phase",
+     "teaches": "Links waveform shape, period and phase to what is heard, with the DAW's zoomed waveform.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.8.01",
+      "ACOU.2"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Sound waveforms', pp. 36-37",
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Periodicity and frequency', pp. 37",
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Phase', pp. 37-38"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE: zoom a waveform and measure its period; code checks your period and phase readings against the signal."
+    },
+    {
+     "id": "GRAIN.8.04",
+     "title": "Spectra for composers",
+     "teaches": "Reads a spectrum and links its peaks and slopes to brightness, pitch and noise.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.8.03",
+      "ACOU.5"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Spectra: the frequency domain', pp. 38-41"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: read peaks and slopes on live spectra; quiz asks which sound is brighter, pitched or noisy, checked by code."
+    },
+    {
+     "id": "GRAIN.8.05",
+     "title": "Decibels for composers",
+     "teaches": "Uses decibels to plan level changes between sections, and knows what a 6 dB or 10 dB change means.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.8.03",
+      "ACOU.3"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Sound magnitude', pp. 41",
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Decibels', pp. 41-45"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: plan level changes between sections and set them; code checks each change in dB, and you hear what 6 and 10 dB mean."
+    },
+    {
+     "id": "GRAIN.8.06",
+     "title": "Masking as a composing limit",
+     "teaches": "Hears one sound hide another in the same band, and plans parts so they do not cover each other.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.8.04",
+      "HEAR.3"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Masking and critical bands', pp. 45-46"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM + C-ABX: hear one sound hide another in the same band, then move one; code checks the bands no longer overlap."
+    },
+    {
+     "id": "GRAIN.8.07",
+     "title": "What data compression throws away",
+     "teaches": "Compares a lossless file with a heavily compressed one and hears which details go first.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.8.06"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Perceptual coding and data compression', pp. 46"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRO: compare lossless and heavily compressed files; pick which is which, and code shows the details that were removed."
+    },
+    {
+     "id": "GRAIN.8.08",
+     "title": "The speed of sound",
+     "teaches": "Uses the speed of sound to explain echo delays and why distance smears timing.",
+     "does": "read",
+     "requires": [
+      "GRAIN.8.03"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'The speed of sound', pp. 52-53",
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Mach 1 and beyond', pp. 53"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: move a listener away from a wall and see the echo delay change; code gives a distance and you compute the delay."
+    },
+    {
+     "id": "GRAIN.8.09",
+     "title": "The shape and direction of sounds",
+     "teaches": "Hears how a sound's spread and direction can be part of its identity.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.8.03"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Shape, direction, and size of sounds', pp. 53-54",
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Sound shapes', pp. 54"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-ABX: change a sound's spread and direction; say whether it still sounds like the same thing, and code shows what you changed."
+    },
+    {
+     "id": "GRAIN.8.10",
+     "title": "Describing timbre with numbers",
+     "teaches": "Measures a few timbre descriptors (brightness, noisiness, attack time) and compares them with what is heard.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.8.04",
+      "HEAR.7"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Timbre', pp. 57-58",
+      "Roads 2015, Composing Electronic Music, ch. 3, 'MPEG-7 timbral descriptors', pp. 58-59",
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Feature vectors', pp. 59-61"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-METER + C-QUIZ: code measures brightness, noisiness and attack time; rank sounds by ear first, and code compares your ranking."
+    },
+    {
+     "id": "GRAIN.8.11",
+     "title": "Checkpoint: a composer's acoustics",
+     "teaches": "Answers practical questions that turn on spectrum, level, masking and timing.",
+     "does": "quiz",
+     "requires": [
+      "GRAIN.8.05",
+      "GRAIN.8.06",
+      "GRAIN.8.07",
+      "GRAIN.8.08",
+      "GRAIN.8.10"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 3, 'Conclusion', pp. 61-62"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: answer practical questions on spectrum, level, masking and timing; code scores each and queues misses for review."
+    }
+   ],
+   "interactive": "The main screen pairs live meters (C-METER) and a spectrum with short listening tests on real composing questions. You set level changes in decibels, move parts out of each other's band, compare compressed files and rank sounds by brightness. Code measures level, spectrum, masking overlap and timbre numbers and shows how your ears compare."
+  }
+ ],
+ "gaps": [
+  "Hands-on recipes for modern granular instruments (spray, jitter, grain pitch spread, freeze, scan rate): Microsound is a 2001 research text. A current manual for a granular synth or the built-in synth's own guide would fill this.",
+  "Granular and glitch techniques in bass music specifically (stutters, grain fills, frozen pads under a breakbeat): no document covers the genre; a producer-oriented book on glitch and IDM production would fill it. GRAIN.7.27 is marked 'partly' for this reason.",
+  "Lessons GRAIN.1.15 and GRAIN.8.02 report claims about subliminal hearing and the effects of sound on people; a hearing-science text (e.g. Moore, Plack) is needed to say which are measured.",
+  "Wavelets, the vector oscillator transform and Gabor analysis (GRAIN.6.19 to 6.21) are taught as reading only; a DSP text with listening examples (e.g. Puckette, Zolzer's DAFX) would let them become labs.",
+  "Freezing and scrubbing (GRAIN.5.06) and turning a recording into a wavetable (GRAIN.6.22) are only partly covered by Microsound; the old plan's sources [A19]-[A23] and [B26] in docs/CURRICULUM.md should be checked and cited when this track is built.",
+  "The book's sound examples (Microsound CD, Appendix B) are referenced by listening lessons; the app needs its own licensed or self-made examples, since the CD is not in the folder."
+ ]
+}

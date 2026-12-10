@@ -1,0 +1,4114 @@
+{
+ "track": "DESIGN",
+ "title": "Sound design",
+ "summary": "Designing sounds on purpose: listening and planning, then basses, leads, pads, keys, drums, impacts, nature, machines, creatures and psychedelic textures, ending in resampling and a personal palette.",
+ "units": [
+  {
+   "id": "DESIGN.1",
+   "title": "Method: listen, describe, plan",
+   "summary": "How a sound designer hears a target, puts it into words, plans it and works toward it one move at a time.",
+   "lessons": [
+    {
+     "id": "DESIGN.1.01",
+     "title": "Describing a sound in words",
+     "teaches": "Name a sound with nouns, adjectives, verbs and imitations, and see which kinds of words point to something you can build.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Farnell 2010, '6.7 Sound, Language, and Knowledge: Talking about Sound', pp. 110-112",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E1.1"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort twenty words for a played sound into nouns, adjectives, verbs and imitations, then mark which point to a control; code checks against an answer key."
+    },
+    {
+     "id": "DESIGN.1.02",
+     "title": "What kind of knowing a sound needs",
+     "teaches": "Tell apart knowing how a sound is made, knowing facts about it and knowing what it means to listeners, and why a brief needs all three.",
+     "does": "read",
+     "requires": [
+      "DESIGN.1.01"
+     ],
+     "sources": [
+      "Farnell 2010, '6.7 Procedural, Declarative, Imperative, Poetic and Cultural Knowledge', pp. 112-113"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read a short sound brief and tag each line as how-it's-made, fact or meaning; code checks the tags and flags any missing kind."
+    },
+    {
+     "id": "DESIGN.1.03",
+     "title": "Ways of listening",
+     "teaches": "Switch on purpose between listening for the cause of a sound, its meaning and its shape alone, and notice what each one hides.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Farnell 2010, '6.5 Listening Strategies', pp. 104-106"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: hear one clip three times, answering a cause, meaning or shape question each time; code scores the answers against labelled facts about the clip."
+    },
+    {
+     "id": "DESIGN.1.04",
+     "title": "Analytic listening: hearing the parts",
+     "teaches": "Pick out the separate parts of a sound (its source, its body, its space) the way a designer must before rebuilding it.",
+     "does": "lab",
+     "requires": [
+      "DESIGN.1.03"
+     ],
+     "sources": [
+      "Farnell 2010, '6.5 Analytic Listening, Component Analysis, Signal Listening', pp. 106-107"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: click the source, body and room regions of a sound on its spectrogram and hear each alone; code checks clicks against marked regions."
+    },
+    {
+     "id": "DESIGN.1.05",
+     "title": "Envelope words: attack to release",
+     "teaches": "Hear and name how a sound starts, falls, holds and ends, and match each to an envelope stage on the synth.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Farnell 2010, '6.1 Envelopes: Attack, Decay, Sustain, Release', pp. 89-91",
+      "Pejrolo and Metcalfe 2017, 'Timbral Shape Over Time', pp. 43"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-MATCH: drag the four envelope stages to match a target note's shape; code compares the level-over-time traces and passes within 15%."
+    },
+    {
+     "id": "DESIGN.1.06",
+     "title": "Bright, dull, harmonic, inharmonic",
+     "teaches": "Link everyday words for tone colour to measurable things: where the energy sits, whether the overtones line up, and resonant peaks.",
+     "does": "lab",
+     "requires": [
+      "ACOU.5"
+     ],
+     "sources": [
+      "Farnell 2010, '6.1 Perception of Spectra; Brightness, Dullness and Spectral Centroid; Resonance, Flatness and Formants', pp. 86-88"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: rank four sounds from dull to bright and harmonic to clangy; code checks the ranking against measured spectral centre and overtone spacing."
+    },
+    {
+     "id": "DESIGN.1.07",
+     "title": "Events, flows and grains",
+     "teaches": "Decide whether a sound is one event, a stream of events or a steady flow, because each is built in a different way.",
+     "does": "lab",
+     "requires": [
+      "DESIGN.1.03"
+     ],
+     "sources": [
+      "Farnell 2010, '6.1 Perception of Temporal Structure: Granularity, Events and Flows', pp. 88-89"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: hear ten clips and sort each into event, stream or flow; code checks against onset counts it measured in each clip."
+    },
+    {
+     "id": "DESIGN.1.08",
+     "title": "From words to synth controls",
+     "teaches": "Use a chart that turns a listener's description (brightness, wobble, swell) into the oscillator, filter, envelope or LFO setting behind it.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.1.01",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming New Timbres, pp. 122-123"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: for each describing word, turn the control behind it; code measures the change (brightness, wobble rate, swell time) and says if it moved the right way."
+    },
+    {
+     "id": "DESIGN.1.09",
+     "title": "Imitate it with your voice first",
+     "teaches": "Copy a target sound with your mouth to discover whether its movement comes from a filter, an envelope or an LFO.",
+     "does": "lab",
+     "requires": [
+      "DESIGN.1.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming New Timbres, pp. 123-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: hum or say along with a target, then pick filter, envelope or LFO as its moving part; code checks the choice. Your voice is not scored."
+    },
+    {
+     "id": "DESIGN.1.10",
+     "title": "Two ways in: rebuild or adapt",
+     "teaches": "Choose between analysing a sound and rebuilding it from nothing, or stripping a preset down to its oscillators and growing it again.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.1"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Theory, pp. 80-81"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE + C-MATCH: try both routes on one target, stripping a preset back and rebuilding from a saw; code scores each attempt's spectral match and shows which got closer."
+    },
+    {
+     "id": "DESIGN.1.11",
+     "title": "Audition with the real part",
+     "teaches": "Program while the actual riff plays, not one held note, because velocity, pitch and note length change how a patch sounds.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.1.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Customizing Sounds, pp. 81"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: shape a patch while a real riff loops, then compare it on one held note; code shows how velocity and note length change brightness and level."
+    },
+    {
+     "id": "DESIGN.1.12",
+     "title": "One change at a time",
+     "teaches": "Change one control, listen, and keep or undo it, so you always know which move did what.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.1.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Customizing Sounds, pp. 81-84",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E1.3"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-ABX: make one change, hear before and after, keep or undo; code logs each move and its measured effect so you can see which move did what."
+    },
+    {
+     "id": "DESIGN.1.13",
+     "title": "Design in the mix, not in solo",
+     "teaches": "Write the main parts first and look at which frequency ranges are still free, then design new sounds to fill those gaps.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.1.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Theory (introduction), pp. 77-79"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-SPECTRUM: play a sketch, mark the empty frequency ranges, then shape a sound into one; code checks that most of its energy lands in a marked gap."
+    },
+    {
+     "id": "DESIGN.1.14",
+     "title": "Effects off while you program",
+     "teaches": "Turn a patch's built-in effects off while shaping it, because tails and chorus that flatter a solo sound blur a busy mix.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.1.13",
+      "SYNTH.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Timbre Effects, pp. 79-80"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ABX: switch a patch's effects off, reshape it, then switch them back; code compares the dry sound's attack and level so you hear what tails were hiding."
+    },
+    {
+     "id": "DESIGN.1.15",
+     "title": "Mono first, width only where it earns it",
+     "teaches": "Keep kicks, snares and basses mono and centred, and save width for the one part that needs it.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.1.14"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Timbre Effects, pp. 79-80"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-METER: set kick, snare and bass to mono and widen one part; code reads the stereo correlation meter and passes when low parts stay above 0.9."
+    },
+    {
+     "id": "DESIGN.1.16",
+     "title": "Contrast in envelopes across a track",
+     "teaches": "Give different parts different attack and release shapes so the arrangement has contrast in time, not just in tone.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.1.05",
+      "DESIGN.1.13"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Customizing Sounds, pp. 81-82"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-ARRANGE: give four parts in a loop different envelopes; code compares their attack and release times and passes when no two are too alike."
+    },
+    {
+     "id": "DESIGN.1.17",
+     "title": "Filter slopes for contrast",
+     "teaches": "Hear a 12 dB and a 24 dB slope on the same part and use the difference to make two sweeps sound distinct.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.3",
+      "DESIGN.1.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Customizing Sounds, pp. 82-83"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-ABX: sweep a 12 dB and a 24 dB filter on one part, then tell which is which by ear; code scores the blind answers."
+    },
+    {
+     "id": "DESIGN.1.18",
+     "title": "Lock movement to the tempo",
+     "teaches": "Sync LFOs and timed movement to the song's tempo so modulation sits in the groove.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5",
+      "DESIGN.1.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Customizing Sounds, pp. 83-84"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: sync an LFO to the song tempo at a set note length; code checks the measured LFO rate against the tempo grid."
+    },
+    {
+     "id": "DESIGN.1.19",
+     "title": "Layering: one sound, several jobs",
+     "teaches": "Split a big sound into parts that each do one job (sub, body, top, air) and combine them without clutter.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.1.13"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Timbre Effects, pp. 79-80",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E1.4"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: split a big sound into sub, body, top and air layers; code checks each layer's energy sits in its own band with little overlap."
+    },
+    {
+     "id": "DESIGN.1.20",
+     "title": "Writing a sound brief",
+     "teaches": "Write down what a sound must do, where it will play and what may stand in for it until it is finished.",
+     "does": "read",
+     "requires": [
+      "DESIGN.1.01"
+     ],
+     "sources": [
+      "Farnell 2010, '16.3 Requirements Analysis Process', pp. 247-250"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: fill a brief form (job, place, stand-in) for a scene; code checks that every field is filled and the job is written as something testable."
+    },
+    {
+     "id": "DESIGN.1.21",
+     "title": "Researching a sound",
+     "teaches": "Gather what you need before building: reading, plans, recordings, test hits on the real object, and taking it apart.",
+     "does": "read",
+     "requires": [
+      "DESIGN.1.20"
+     ],
+     "sources": [
+      "Farnell 2010, '16.4 Research', pp. 250-252"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: put the research steps for a door slam in a sensible order and match each to what it tells you; code checks the order."
+    },
+    {
+     "id": "DESIGN.1.22",
+     "title": "A model before a patch",
+     "teaches": "Describe what makes the sound and what shapes it (energy, source, body, space) before touching a control.",
+     "does": "read",
+     "requires": [
+      "DESIGN.1.21"
+     ],
+     "sources": [
+      "Farnell 2010, '16.5 Creating a Model; 16.6 Analysis', pp. 252-255"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-FLOW: label energy, source, body and space blocks on a model diagram for three sounds; code checks each label."
+    },
+    {
+     "id": "DESIGN.1.23",
+     "title": "Choosing a synthesis method",
+     "teaches": "Match a sound to the method that suits it best: additive, subtractive, tables, nonlinear, granular or physical.",
+     "does": "read",
+     "requires": [
+      "DESIGN.1.22"
+     ],
+     "sources": [
+      "Farnell 2010, '16.7 Methods', pp. 255-258",
+      "Pejrolo and Metcalfe 2017, 'The Producer Point of View on Subtractive Synthesis', pp. 122-124",
+      "Pejrolo and Metcalfe 2017, 'The Producer's Point of View on FM Synthesizers', pp. 151-152"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match eight sounds to the synthesis method that suits them best; code checks matches and shows the reason for each."
+    },
+    {
+     "id": "DESIGN.1.24",
+     "title": "Controls a player will want",
+     "teaches": "Reduce a patch to a few controls that each change one thing listeners care about, ready to put on macros.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.1.22",
+      "SYNTH.7"
+     ],
+     "sources": [
+      "Farnell 2010, '16.9 Parameterisation', pp. 259-261"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-QUIZ: assign a patch's controls to four macros, each named for one change listeners hear; code checks each macro moves one measured quality."
+    },
+    {
+     "id": "DESIGN.1.25",
+     "title": "Working habits that keep you moving",
+     "teaches": "Use short design cycles, change scale and scope, rest your ears and stop when a sound is good enough for its job.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Farnell 2010, '16.1 Working Methods', pp. 243-245",
+      "Farnell 2010, '16.10 Practice and Psychology', pp. 261-264"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: set a short design timer, take a planned ear break, then answer a quick check on when to stop; code checks the answers."
+    },
+    {
+     "id": "DESIGN.1.26",
+     "title": "Sound as material",
+     "teaches": "See sound material, the tools that shape it and the way a piece is organised as one connected choice.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'The physicality of music; Organized sound; The open universe of sound', pp. 64-68"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match short pieces to their material, tool and form, and say how they connect; code checks the matches against labelled examples."
+    },
+    {
+     "id": "DESIGN.1.27",
+     "title": "Sound objects, not only notes",
+     "teaches": "Think in sound objects that change inside themselves, not only in notes of fixed pitch and length.",
+     "does": "read",
+     "requires": [
+      "DESIGN.1.26"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'From homogeneous notes to heterogeneous sound objects', pp. 68-72"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SPECTRO: label how three sound objects change inside themselves on their spectrograms; code checks the labels against marked changes."
+    },
+    {
+     "id": "DESIGN.1.28",
+     "title": "Density, opacity and transparency",
+     "teaches": "Judge how thick or see-through a texture is, and how many layers can play before the parts stop being heard.",
+     "does": "lab",
+     "requires": [
+      "DESIGN.1.27"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Sonic density, opacity, and transparency', pp. 74-76"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-ABX: add layers to a texture one at a time and say when you lose track of each part; code records your count. Only you can judge it."
+    },
+    {
+     "id": "DESIGN.1.29",
+     "title": "Material decides structure",
+     "teaches": "See how the shape of a sound (its envelope, path in space, filter movement) can become the shape of a passage.",
+     "does": "read",
+     "requires": [
+      "DESIGN.1.27"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Sound material and musical structure', pp. 78-80"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match a sound's envelope, pan path or filter curve to the passage shape it became; code checks the matches."
+    },
+    {
+     "id": "DESIGN.1.30",
+     "title": "From pitch to noise",
+     "teaches": "Place sounds on a line from pure tone to pure noise, and design anywhere along it on purpose.",
+     "does": "lab",
+     "requires": [
+      "DESIGN.1.06"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'The universe of noises: defining noise; the pitch-noise continuum', pp. 96-98"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: blend a sine into noise and place six sounds on a tone-to-noise line; code measures each one's noisiness and checks your placement."
+    },
+    {
+     "id": "DESIGN.1.31",
+     "title": "Checkpoint: describe, then plan",
+     "teaches": "Describe five unknown sounds in words and controls, then write a brief and model for one of them.",
+     "does": "quiz",
+     "requires": [
+      "DESIGN.1.08",
+      "DESIGN.1.22",
+      "DESIGN.1.07",
+      "DESIGN.1.30"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming New Timbres, pp. 122-125",
+      "Farnell 2010, '16.3-16.6', pp. 247-255"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-RACK: describe five unknown sounds with words and controls, then plan one; code checks measurable words and the plan's fields, and says what it cannot judge."
+    }
+   ],
+   "interactive": "The screen shows a mystery sound with a word board beside it, a spectrum and envelope picture, and a dimmed synth rack. The learner tags the sound with words, then turns those words into synth moves one control at a time. Code measures brightness, envelope shape and noisiness, so it can tell whether a word like \"bright\" or \"slow attack\" fits the sound. Where a word is a matter of taste, the lesson says so and shows how other learners described the same sound."
+  },
+  {
+   "id": "DESIGN.2",
+   "title": "Basses",
+   "summary": "From a clean sub to moving, talking and layered basses, with an eye on psychedelic and glitch styles.",
+   "lessons": [
+    {
+     "id": "DESIGN.2.01",
+     "title": "What a bass sound must do",
+     "teaches": "Learn the jobs of a bass patch: hold the low end, leave room for the kick and carry the groove.",
+     "does": "read",
+     "requires": [
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Bass, pp. 101-102",
+      "Pejrolo and Metcalfe 2017, 'Sonic Categories and Subtractive Patches: Bass', pp. 128"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label a kick-and-bass spectrum to show who owns which range, then answer three questions on a bass's jobs; code checks the labels."
+    },
+    {
+     "id": "DESIGN.2.02",
+     "title": "Sub bass",
+     "teaches": "Build a pure, steady sub from a sine and set its envelope so the notes neither click nor smear.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.01",
+      "SYNTH.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sub-Bass, pp. 103-104",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U1"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: build a sine sub and set attack and release until the scope shows no jumps; code detects clicks and smearing between notes."
+    },
+    {
+     "id": "DESIGN.2.03",
+     "title": "Making a sub heard on small speakers",
+     "teaches": "Add a little edge or drive so the sub has overtones a phone speaker can play, and check it stays clean below.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.02",
+      "FX.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sub-Bass, pp. 103-104",
+      "Patchwalk plan (not a book): IMPACTS.md T4.1",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U1 level 3"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: add drive until a small-speaker view shows overtones above 200 Hz; code checks they appear while the sub stays clean below."
+    },
+    {
+     "id": "DESIGN.2.04",
+     "title": "Deep heavy bass",
+     "teaches": "Stack oscillators an octave apart and shape them for a bass that is weighty but still has a defined top.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.01",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Deep Heavy Bass, pp. 102-103"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: stack oscillators an octave apart to match a heavy target bass; code compares spectrum and passes within 10%."
+    },
+    {
+     "id": "DESIGN.2.05",
+     "title": "Classic analogue bass",
+     "teaches": "Program the round, punchy bass of early analogue monosynths with saws, a 24 dB low-pass and a short filter envelope.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Moog Bass, pp. 104"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE: rebuild a classic analogue bass from a plain saw, step by step; code scores each step against the original preset."
+    },
+    {
+     "id": "DESIGN.2.06",
+     "title": "Subtractive bass from scratch",
+     "teaches": "Build a bass in a fixed order (oscillators, filter, envelopes) and decide how it will be sequenced and mixed.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.01",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Bass; Sequencing and Production Techniques for Analog Bass; Mixing the Analog Bass', pp. 128-131"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: build a bass in the set order (oscillators, filter, envelopes) with later blocks locked; code checks each block's setting before unlocking the next."
+    },
+    {
+     "id": "DESIGN.2.07",
+     "title": "Acid bass: resonance, accent and glide",
+     "teaches": "Make the squelching acid line from a resonant low-pass, a snappy filter envelope, accents and glide between notes.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.05",
+      "SYNTH.9"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 TB303, pp. 104-105",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U5",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E2.3"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ROLL: program an acid line with resonance, accents and glide; code checks accented notes are brighter and slides land on the right notes."
+    },
+    {
+     "id": "DESIGN.2.08",
+     "title": "Sweeping bass",
+     "teaches": "Let an envelope or LFO sweep the filter of a bass across each bar for the moving bass of UK garage styles.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.04",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sweeping Bass, pp. 105-106",
+      "Snoman 2009, ch. 13 The Niche Bass, pp. 276-278"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: make a bass filter sweep across each bar; code reads the spectrogram and checks the sweep repeats once per bar."
+    },
+    {
+     "id": "DESIGN.2.09",
+     "title": "Kick-like bass",
+     "teaches": "Use a pitch envelope on a short bass so each note starts with a thump, as in techno.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.04",
+      "DESIGN.6"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Techno 'Kick' Bass, pp. 106-107"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-MATCH: drag a pitch envelope until a short bass thumps like the target; code compares pitch drop and decay time."
+    },
+    {
+     "id": "DESIGN.2.10",
+     "title": "Bright digital bass",
+     "teaches": "Program a bright, hard bass that drives an off-beat pattern, as used in trance.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Trance 'Digital' Bass, pp. 107",
+      "Snoman 2009, ch. 12 Bass Timbre, pp. 258-261"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: program a hard, bright off-beat bass to match a trance target; code compares brightness and note length and passes within 10%."
+    },
+    {
+     "id": "DESIGN.2.11",
+     "title": "General rules for bass patches",
+     "teaches": "Apply the general bass guidelines: mono, controlled low end, length set by the groove, and movement kept above the sub.",
+     "does": "read",
+     "requires": [
+      "DESIGN.2.02",
+      "DESIGN.2.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 'Pop' Bass; Generic Bass Guidelines, pp. 107-109"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: spot what breaks the bass rules in four short patches (stereo sub, long notes, moving sub); code checks each answer."
+    },
+    {
+     "id": "DESIGN.2.12",
+     "title": "Reese: two detuned saws",
+     "teaches": "Detune two saws until they beat against each other, and hear how the beat speed changes the feel of the bass.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.04",
+      "SYNTH.9"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U3 levels 1-2",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E2.2",
+      "Snoman 2009, ch. 18 The Bass, pp. 353-355"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-MATCH: detune two saws until their beating matches a target reese; code measures beating rate and passes within 10%."
+    },
+    {
+     "id": "DESIGN.2.13",
+     "title": "Reese movement: voices, filter and drive",
+     "teaches": "Thicken the reese with more voices, a moving filter and drive, while keeping the sub clean and mono.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.12",
+      "FX.3"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U3 levels 3-5"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-METER: add voices, filter movement and drive to a reese; code checks the sub below 100 Hz stays mono and undistorted."
+    },
+    {
+     "id": "DESIGN.2.14",
+     "title": "Keeping long bass notes alive",
+     "teaches": "Add slow filter or pitch movement and overlapping bends to long bass notes so they stay interesting.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.02",
+      "SYNTH.6"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18 The Bass, pp. 353-355"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: add slow filter or pitch movement to a four-bar note; code checks that the spectrum keeps changing across the note."
+    },
+    {
+     "id": "DESIGN.2.15",
+     "title": "Wobble: an LFO on the filter",
+     "teaches": "Put a tempo-synced LFO on a bass filter and turn modulation into rhythm.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.04",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U6",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E2.4",
+      "Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: put a synced LFO on the bass filter at a set note length; code checks the wobble rate against the tempo."
+    },
+    {
+     "id": "DESIGN.2.16",
+     "title": "Wobble shapes and rate changes",
+     "teaches": "Change the LFO's shape and rate from bar to bar, with a macro or automation, to write rhythm with the wobble.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.15",
+      "SYNTH.7"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U6 levels 3-5"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-ROLL: automate LFO rate and shape across four bars to match a target rhythm; code compares the measured wobble pattern bar by bar."
+    },
+    {
+     "id": "DESIGN.2.17",
+     "title": "FM bass",
+     "teaches": "Use frequency modulation for basses that run from metallic to vocal, keeping ratios that stay in tune.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.01",
+      "METHODS.2"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Sonic Categories and FM Patches: Bass; Mixing the FM Bass', pp. 154-159",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U8"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: set FM ratios for a bass from metallic to vocal; code checks the partials stay in tune with the played note."
+    },
+    {
+     "id": "DESIGN.2.18",
+     "title": "Wavetable bass",
+     "teaches": "Build an electronic bass on a wavetable synth, then add arpeggiator movement and modulation.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.01",
+      "METHODS.4"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Electronic Bass Using Wavetable Synthesis; Combining Arpeggiator and Modulation; Audio Effects', pp. 310-314"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: build a wavetable bass and add arpeggiator movement to match a target; code compares note pattern and spectrum."
+    },
+    {
+     "id": "DESIGN.2.19",
+     "title": "Morphing bass",
+     "teaches": "Move the waveform itself (table position, warp, pulse width) with envelopes and LFOs so the tone changes inside each note.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.18"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U7",
+      "Pejrolo and Metcalfe 2017, 'Electronic Bass Using Wavetable Synthesis', pp. 310-312"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: modulate table position, warp or pulse width inside each note; code checks that tone changes measurably within one note."
+    },
+    {
+     "id": "DESIGN.2.20",
+     "title": "Talking bass",
+     "teaches": "Sweep a formant filter through vowels on a bass to make it seem to speak or growl.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.04",
+      "METHODS.7"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U9",
+      "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: sweep a formant filter through three vowels on a bass; code checks the formant peaks land near each vowel's targets."
+    },
+    {
+     "id": "DESIGN.2.21",
+     "title": "Layered, comb-filtered, distorted bass",
+     "teaches": "Layer bass parts, comb-filter and distort them, and bounce the result into a new sound.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.13",
+      "DESIGN.2.20",
+      "FX.10"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U10"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-STUDIO: layer, comb-filter and distort a bass, then bounce it; code checks the bounce exists and has the comb-filter notches."
+    },
+    {
+     "id": "DESIGN.2.22",
+     "title": "808-style bass",
+     "teaches": "Make a long sine bass that drops in pitch, holds a note, slides between notes and is saturated for small speakers.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.02",
+      "DESIGN.6"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U11",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E6.5",
+      "Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-ROLL: make an 808 bass with a pitch drop, held note and slide; code checks drop, slide target note and added overtones."
+    },
+    {
+     "id": "DESIGN.2.23",
+     "title": "Layered bass: clean sub, moving mid",
+     "teaches": "Split a bass into a clean mono sub and a moving mid layer filtered above it, and keep the two in phase.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.02",
+      "DESIGN.2.15"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U2",
+      "Patchwalk plan (not a book): IMPACTS.md T3.6",
+      "Snoman 2009, ch. 4 Generic Bass Guidelines, pp. 108-109"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: split a bass into mono sub and filtered mid layer; code checks the sub is mono and the layers stay in phase."
+    },
+    {
+     "id": "DESIGN.2.24",
+     "title": "A bass note is a hit too",
+     "teaches": "Give every bass note a clear start, body and end with a filter snap and a small pitch drop at the front.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.06",
+      "DESIGN.7"
+     ],
+     "sources": [
+      "Patchwalk built lesson CT.5 and CT.6 (src/course/lessons/impacts.ts)",
+      "Patchwalk plan (not a book): IMPACTS.md T3.1-T3.4"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-MATCH: give bass notes a filter snap and small pitch drop to match a target; code compares the first 50 ms of each note."
+    },
+    {
+     "id": "DESIGN.2.25",
+     "title": "Pluck, stab and growl basses",
+     "teaches": "Turn one bass into three shapes using only the amp and filter envelopes.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.24"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T3.2",
+      "Snoman 2009, ch. 4 Customizing Sounds, pp. 81-82"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-QUIZ: turn one bass into pluck, stab and growl using only envelopes; code measures each shape and checks it fits its name."
+    },
+    {
+     "id": "DESIGN.2.26",
+     "title": "Velocity as force",
+     "teaches": "Route velocity so harder notes are brighter and louder, and softer ones rounder.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.24",
+      "SYNTH.6"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T3.5"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-PIANO: route velocity to level and filter, then play soft and hard; code checks louder notes are measurably brighter."
+    },
+    {
+     "id": "DESIGN.2.27",
+     "title": "A played-sounding bass line",
+     "teaches": "Make a synth or sampled bass sound played: one note at a time, slight overlaps, bends and finger noise.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.01",
+      "SYNTH.9"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15 The Bass Rhythm, pp. 307-310",
+      "Snoman 2009, ch. 16 Trip-Hop (bass), pp. 324-325"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ROLL: edit a bass line with one-at-a-time notes, small overlaps and bends; code checks overlaps and bends are present. Whether it sounds played is your call."
+    },
+    {
+     "id": "DESIGN.2.28",
+     "title": "Round, dark dub bass",
+     "teaches": "Build a dark, moody bass from detuned oscillators under a low, resonant filter for dub-influenced styles.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.27",
+      "DESIGN.2.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16 Trip-Hop (bass), pp. 325-326",
+      "Snoman 2009, ch. 17 Bass, pp. 340-342"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: build a dark dub bass from detuned oscillators under a low resonant filter; code compares spectrum to a target and passes within 10%."
+    },
+    {
+     "id": "DESIGN.2.29",
+     "title": "Bass for a four-to-the-floor groove",
+     "teaches": "Shape a round bass that grooves with a steady kick, and use an LFO or effects to keep it moving.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.06"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11 Bass, pp. 241-245"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-GRID: shape a round bass against a steady kick; code checks bass notes avoid the kick hits and some movement is present."
+    },
+    {
+     "id": "DESIGN.2.30",
+     "title": "Gaps: short notes and silence",
+     "teaches": "Use short bass notes and the silence between them as part of the rhythm, as in glitch-hop.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.25",
+      "RHYTHM.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T3.8",
+      "Snoman 2009, ch. 4 Timbre Effects (gaps between hits), pp. 79"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL + C-TAP: write a glitch-hop bass with short notes and rests; code checks note lengths and how much of each bar is silent."
+    },
+    {
+     "id": "DESIGN.2.31",
+     "title": "Checkpoint: three basses that hit three ways",
+     "teaches": "Build a sub, a moving mid bass and a talking or FM bass, and say what makes each hit differently.",
+     "does": "project",
+     "requires": [
+      "DESIGN.2.23",
+      "DESIGN.2.17",
+      "DESIGN.2.25",
+      "DESIGN.2.07"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T3.C",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U1-U11"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RACK: build a sub, a moving mid bass and a talking or FM bass; code checks sub cleanness, mono and movement, and you explain how each hits."
+    }
+   ],
+   "interactive": "The bass lab shows a synth rack with only the needed modules lit, a spectrum split at the kick and sub range, and a scope for the low end. The learner builds each bass against a target and a looping kick and groove. Code measures pitch, sub cleanness, mono and phase, beating rate and filter movement, and scores how close the patch is to the target. How well a bass \"grooves\" is left to the learner's ear, with a reference to compare."
+  },
+  {
+   "id": "DESIGN.3",
+   "title": "Leads",
+   "summary": "Lines that cut through: stacked, gliding, screaming, breathy and vocal leads.",
+   "lessons": [
+    {
+     "id": "DESIGN.3.01",
+     "title": "What makes a lead stand out",
+     "teaches": "Learn why a lead needs its own space in pitch, tone and movement, and how to keep it from crowding the mix.",
+     "does": "read",
+     "requires": [
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Leads, pp. 109-111"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SPECTRUM: mark the free range in a mix where a lead could sit, then answer three questions; code checks the marked range against the mix spectrum."
+    },
+    {
+     "id": "DESIGN.3.02",
+     "title": "Subtractive lead from scratch",
+     "teaches": "Build a lead from oscillators, filter and envelopes, and plan how it will be played and mixed.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.01",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Leads; Sequencing and Production Techniques for Subtractive Leads; Mixing the Subtractive Leads', pp. 137-140"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: build a lead in order (oscillators, filter, envelopes) and play the given melody; code checks each block before unlocking the next."
+    },
+    {
+     "id": "DESIGN.3.03",
+     "title": "Stacked saw lead",
+     "teaches": "Stack and detune many saws into the wide, bright lead of trance, and control how wide it gets.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02",
+      "SYNTH.9"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Euphoric Trance Lead, pp. 111-112",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E3.1"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: stack and detune saws to match a target width; code reads the correlation meter and checks detune amount."
+    },
+    {
+     "id": "DESIGN.3.04",
+     "title": "Plucked lead",
+     "teaches": "Shorten the envelopes of a lead into a pluck that still carries a melody.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Plucked Leads, pp. 112-114"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-MATCH: shorten a lead's envelopes into a pluck matching a target; code compares decay time and passes within 15%."
+    },
+    {
+     "id": "DESIGN.3.05",
+     "title": "Acid lead",
+     "teaches": "Take the resonant acid sound up into the lead register and play it with accents and slides.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02",
+      "DESIGN.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 TB303 Leads, pp. 114"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ROLL: play an acid lead with accents and slides; code checks accent brightness and that slides land on the right notes."
+    },
+    {
+     "id": "DESIGN.3.06",
+     "title": "Distorted lead",
+     "teaches": "Drive a lead into distortion and filter after it so it is aggressive but not fizzy.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02",
+      "FX.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Distorted Leads, pp. 114-115"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: drive a lead and filter after it; code checks energy above 8 kHz stays below a set level so it is not fizzy."
+    },
+    {
+     "id": "DESIGN.3.07",
+     "title": "Theremin-style lead",
+     "teaches": "Make a gliding sine lead with vibrato like the theremin, the early electronic instrument played without touch.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02",
+      "SYNTH.9"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Theremins, pp. 115",
+      "Pejrolo and Metcalfe 2017, 'Theremin', pp. 6-8"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: make a gliding sine lead with vibrato; code measures vibrato rate and depth and glide time against the target."
+    },
+    {
+     "id": "DESIGN.3.08",
+     "title": "Hoover",
+     "teaches": "Build the detuned, pitch-bending rave 'hoover' from detuned saws, pulse width movement and glide.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Hoovers, pp. 115-116"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE: rebuild the rave hoover from a single saw, one step at a time; code scores each step against the original."
+    },
+    {
+     "id": "DESIGN.3.09",
+     "title": "Organ lead",
+     "teaches": "Make an organ from summed sine-like partials and a fast on-off envelope.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Organs, pp. 116-117",
+      "Pejrolo and Metcalfe 2017, 'Hammond Organ', pp. 8-10"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: mix sine partials into an organ with a fast on-off envelope; code checks partial levels against a target drawbar setting."
+    },
+    {
+     "id": "DESIGN.3.10",
+     "title": "General rules for leads",
+     "teaches": "Apply the general lead guidelines: register, movement, envelope, and effects that suit the track.",
+     "does": "read",
+     "requires": [
+      "DESIGN.3.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Generic Leads, pp. 117-118"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: say which lead rule each of four patches breaks (register, movement, envelope, effects); code checks the answers."
+    },
+    {
+     "id": "DESIGN.3.11",
+     "title": "Mono glide lead",
+     "teaches": "Play a mono lead with legato and portamento, and set glide only for overlapping notes.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02",
+      "SYNTH.9"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U16",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E3.2",
+      "Pejrolo and Metcalfe 2017, 'Portamento/Glissando', pp. 86"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-PIANO: play a mono lead with legato and glide only on overlapping notes; code checks glide happens only where notes overlap."
+    },
+    {
+     "id": "DESIGN.3.12",
+     "title": "Sync lead: the tearing sweep",
+     "teaches": "Hard-sync one oscillator to another and sweep its pitch for a tearing, screaming lead.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02",
+      "SYNTH.2"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U15",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E3.3",
+      "Pejrolo and Metcalfe 2017, 'Oscillator Sync', pp. 88-89"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: hard-sync two oscillators and sweep the synced one; code checks the spectrogram shows the moving sync peaks."
+    },
+    {
+     "id": "DESIGN.3.13",
+     "title": "Soft sine and triangle leads",
+     "teaches": "Make gentle leads that sit behind a mix, with little brightness and slow envelopes.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E3.4",
+      "Snoman 2009, ch. 17 Melodic Leads, pp. 336-337"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-MATCH: build a soft sine or triangle lead with slow envelopes; code compares brightness and attack time to a target."
+    },
+    {
+     "id": "DESIGN.3.14",
+     "title": "Breathy lead",
+     "teaches": "Add noise to the tone, delayed vibrato and mod wheel control so a lead feels blown and played.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02",
+      "SYNTH.7"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U18",
+      "Pejrolo and Metcalfe 2017, 'Pitch Bend/Modulation Wheel', pp. 89-90"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-PIANO: add noise, delayed vibrato and mod wheel control; code checks vibrato starts late and the mod wheel changes depth."
+    },
+    {
+     "id": "DESIGN.3.15",
+     "title": "Synth clarinet",
+     "teaches": "Follow a recipe for a clarinet-like tone from a square wave, filter and envelopes.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Sound Design 4.1 - Synth Clarinet', pp. 119"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE: build a clarinet tone from a square wave step by step; code checks odd harmonics lead and scores each step against the target."
+    },
+    {
+     "id": "DESIGN.3.16",
+     "title": "Reed and pipe organ tones in FM",
+     "teaches": "Build reed, oboe and pipe organ tones from FM operators.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02",
+      "METHODS.2"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Sound Design 5.1-5.3 (saw, square, reed pipe organ/oboe in FM)', pp. 146-149"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: set FM operators for reed, oboe and pipe organ tones; code compares each spectrum to its target."
+    },
+    {
+     "id": "DESIGN.3.17",
+     "title": "Synth strings and brass",
+     "teaches": "Program brass and string leads with filter envelopes, unison and vibrato.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Strings and Brass', pp. 136-137"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: program a brass and a string lead with filter envelope, unison and vibrato; code compares each to its target."
+    },
+    {
+     "id": "DESIGN.3.18",
+     "title": "Vocal and formant leads",
+     "teaches": "Use formant filters so a lead moves between vowels and seems to sing.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02",
+      "METHODS.7"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E3.5",
+      "Farnell 2010, '52 Mammals: The Vocal Tract; Human Vowels', pp. 581-585"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: move a formant filter between vowels on a lead; code checks formant peaks land near each vowel's targets."
+    },
+    {
+     "id": "DESIGN.3.19",
+     "title": "Melodic timbres for big builds",
+     "teaches": "Design the bright, wide melodic timbres used in trance and know which settings make them carry.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12 Melodic Timbres, pp. 263-264"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: design a bright, wide trance lead; code measures brightness and width against reference ranges. Whether it carries is your call."
+    },
+    {
+     "id": "DESIGN.3.20",
+     "title": "Wind-instrument leads for chill-out",
+     "teaches": "Imitate flutes and pan pipes with filtered noise and soft tones for slower styles.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.14"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17 Wind Instruments, pp. 338-340"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: imitate a flute and pan pipe with filtered noise and soft tones; code compares breath noise level and spectrum."
+    },
+    {
+     "id": "DESIGN.3.21",
+     "title": "Acoustic guitar parts in a synth track",
+     "teaches": "Learn what makes a sampled or synthesised guitar part sound real: strum timing, string noise and velocity.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17 Acoustic Guitars, pp. 337-338"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-QUIZ: edit a guitar part's strum timing, string noise and velocity, then spot the fake of two clips; code checks strum spread and velocity range."
+    },
+    {
+     "id": "DESIGN.3.22",
+     "title": "Short motifs that cut through",
+     "teaches": "Design short motif timbres from detuned oscillators, envelopes and a pitch envelope, as in UK garage.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13 Motifs; Chords, pp. 278-280"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: design a short UK garage motif from detuned oscillators and a pitch envelope; code compares pitch drop and decay."
+    },
+    {
+     "id": "DESIGN.3.23",
+     "title": "Checkpoint: a lead that cuts through",
+     "teaches": "Design a lead for a busy psychedelic bass track that is heard clearly without being the loudest thing.",
+     "does": "project",
+     "requires": [
+      "DESIGN.3.11",
+      "DESIGN.3.12",
+      "DESIGN.3.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Generic Leads, pp. 117-118"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-MIXER: design a lead for a busy bass track; code checks it is not the loudest part and fills a free band. You judge if it is heard."
+    }
+   ],
+   "interactive": "The lead lab shows the synth rack, a spectrum with the rest of a busy track drawn behind it, and a piano roll for the melody. The learner builds each lead against a target and plays it in context. Code measures pitch, glide, vibrato rate, unison width and where the lead's energy sits against the mix. Whether a lead feels right in the track is left to the learner, with a reference mix to compare."
+  },
+  {
+   "id": "DESIGN.4",
+   "title": "Pads and atmospheres",
+   "summary": "Slow, wide, moving sounds: pads, textures, drones and atmospheres from every synthesis method.",
+   "lessons": [
+    {
+     "id": "DESIGN.4.01",
+     "title": "What a pad is for",
+     "teaches": "Learn how pads fill space and carry harmony, and why slow movement matters more than brightness.",
+     "does": "read",
+     "requires": [
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Pads, pp. 88-91"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: hear three pads in a mix and say which carries harmony and which fills space; code checks the answers against labelled examples."
+    },
+    {
+     "id": "DESIGN.4.02",
+     "title": "Rise and fall pad",
+     "teaches": "Use envelope timing on filter and amp so a pad swells in and falls away.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.01",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Rise and Fall Pad, pp. 91"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-MATCH: drag filter and amp envelopes so a pad swells and fades like the target; code compares level and brightness over time."
+    },
+    {
+     "id": "DESIGN.4.03",
+     "title": "Resonant pad",
+     "teaches": "Let a resonant filter move slowly across a pad so its peak sings.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Resonant Pads, pp. 91"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: move a resonant filter slowly across a pad; code checks the resonant peak travels across the spectrogram."
+    },
+    {
+     "id": "DESIGN.4.04",
+     "title": "Swirling pad",
+     "teaches": "Combine LFOs at different rates on different targets so a pad seems to turn.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.02",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Swirling Pads, pp. 91-92"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: put LFOs at different rates on different targets; code checks at least three targets move at unrelated rates."
+    },
+    {
+     "id": "DESIGN.4.05",
+     "title": "Thin pad",
+     "teaches": "Filter a pad down to a thin band that fills space without masking the main parts.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Thin Pads, pp. 92"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: filter a pad to a thin band that avoids the main parts; code checks overlap with the vocal and bass bands stays low."
+    },
+    {
+     "id": "DESIGN.4.06",
+     "title": "1980s synth strings",
+     "teaches": "Follow a recipe for classic synth strings from detuned saws, slow attack and gentle chorus.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.01",
+      "SYNTH.9"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Sound Design 4.2 - 1980s Classic Synth Strings', pp. 120"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE: rebuild 1980s synth strings from a saw: detune, slow attack, chorus; code scores each step against the original."
+    },
+    {
+     "id": "DESIGN.4.07",
+     "title": "Subtractive pads: playing and mixing",
+     "teaches": "Build a subtractive pad and learn how to voice, sequence and mix it.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.01",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Pads; Sequencing and Production Techniques for Analog Pads; Mixing Subtractive Pads', pp. 131-136"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ROLL: build a pad, voice a chord progression and set its level; code checks voicings stay in a set range and the pad sits under the lead."
+    },
+    {
+     "id": "DESIGN.4.08",
+     "title": "FM pads",
+     "teaches": "Make glassy and evolving pads from FM with slow changes in modulation depth.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.01",
+      "METHODS.2"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Pads; Mixing the FM Pads', pp. 166-168"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: make an FM pad whose modulation depth changes slowly; code checks the spectrum brightens and darkens over the held note."
+    },
+    {
+     "id": "DESIGN.4.09",
+     "title": "Additive pads: an envelope per harmonic",
+     "teaches": "Give each harmonic its own envelope so a pad's colour changes as it sounds.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.01",
+      "METHODS.3"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Sonic Categories and Additive Patches: Pads; Harmonics' Envelope', pp. 184-190"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-SPECTRO: draw an envelope for each harmonic; code checks the harmonics rise and fall at different times as drawn."
+    },
+    {
+     "id": "DESIGN.4.10",
+     "title": "Additive pads: harmonic pitch and pan",
+     "teaches": "Detune and pan single harmonics to spread a pad and make it shimmer.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.09"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Harmonics' Pitch; Harmonics' Pan; Adding Other Sources; Effects', pp. 190-194"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: detune and pan single harmonics; code checks pitch spread and stereo width reach the target."
+    },
+    {
+     "id": "DESIGN.4.11",
+     "title": "High-impact additive pad",
+     "teaches": "Build a direct, high-impact pad from the basic additive patch.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.10"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'The Basic Patch; High Impact and Direct', pp. 194-197"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE: build a direct, high-impact additive pad step by step from the basic patch; code scores each step against the target."
+    },
+    {
+     "id": "DESIGN.4.12",
+     "title": "Liquid pad",
+     "teaches": "Make a pad that seems to flow, with moving harmonics and soft modulation.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.10"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Liquid', pp. 197"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: make harmonics drift with soft modulation so the pad flows; code checks for smooth, steady spectral change with no sudden jumps."
+    },
+    {
+     "id": "DESIGN.4.13",
+     "title": "Distant and ethereal pad",
+     "teaches": "Push a pad far away with filtering, slow attack and space.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.10",
+      "FX.5"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Distant and Ethereal', pp. 197-201"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: push a pad far away with filtering, slow attack and reverb; code compares brightness, attack and wet level to a distant target."
+    },
+    {
+     "id": "DESIGN.4.14",
+     "title": "Disruptive and aggressive pad",
+     "teaches": "Turn a pad harsh and unsettling with dissonant harmonics and distortion.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.10",
+      "FX.3"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Disruptive and Aggressive', pp. 201-202"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: add dissonant harmonics and distortion to a pad; code measures roughness and inharmonic energy and checks they rose."
+    },
+    {
+     "id": "DESIGN.4.15",
+     "title": "Physical-model pads",
+     "teaches": "Make pads from modelled strings and bodies, and hear what modelling gives that oscillators do not.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.01",
+      "MODEL.13"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Pads (physical modeling)', pp. 275-279"
+     ],
+     "status": "sourced",
+     "interaction": "C-MODEL + C-ABX: build a pad from a modelled string and compare it blind with an oscillator pad; code scores whether you can tell them apart."
+    },
+    {
+     "id": "DESIGN.4.16",
+     "title": "Ambient and cinematic textures in layers",
+     "teaches": "Build an ambient texture from a modelled first layer, a second layer and final effects.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.15",
+      "FX.5"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Ambient and Cinematic; Working on the Second Layer; Effects and Final Touches', pp. 279-290"
+     ],
+     "status": "sourced",
+     "interaction": "C-MODEL + C-MIXER: build an ambient texture in three layers (model, second layer, effects); code checks all three layers exist and are audible."
+    },
+    {
+     "id": "DESIGN.4.17",
+     "title": "Aggressive wavetable pad",
+     "teaches": "Build a wavetable pad step by step: start and end tables, balance, filter, matrix and effects.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.01",
+      "METHODS.4"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Creating an Aggressive Pad Patch With a Wavetable Synthesizer', pp. 301-309"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE: build an aggressive wavetable pad in order: tables, balance, filter, matrix, effects; code scores each step against the target."
+    },
+    {
+     "id": "DESIGN.4.18",
+     "title": "Rhythmic pad with an arpeggiator",
+     "teaches": "Turn a held pad chord into a rhythmic part with the arpeggiator.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.17"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Rhythmic Pads With the Arpeggiator', pp. 309-310"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ROLL: turn a held pad chord into a rhythm with the arpeggiator; code checks the note pattern and tempo sync."
+    },
+    {
+     "id": "DESIGN.4.19",
+     "title": "Granular pad in two layers",
+     "teaches": "Build a granular pad from two grain generators with envelopes, modulation and effects, then make variations.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.01",
+      "GRAIN.3"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Building Granular Synthesizer Pads', pp. 318-324"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN + C-SPECTRO: build a two-layer granular pad, then make two variations; code checks each variation differs measurably from the first."
+    },
+    {
+     "id": "DESIGN.4.20",
+     "title": "Evolving pad and drone",
+     "teaches": "Modulate table, filter and pan with slow, unrelated LFOs so a drone never quite repeats.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.04",
+      "SYNTH.6"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U19",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E4.2"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: modulate table, filter and pan with slow unrelated LFOs; code checks a minute of output for repeats and passes if none is found."
+    },
+    {
+     "id": "DESIGN.4.21",
+     "title": "Chords and pads for slow styles",
+     "teaches": "Voice and shape warm pads for chill-out and ambient tracks.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17 Chords/Pads, pp. 342-344"
+     ],
+     "status": "sourced",
+     "interaction": "C-CHORD + C-RACK: voice warm chords for a slow track and shape the pad; code checks voicing spread and soft attack against set ranges."
+    },
+    {
+     "id": "DESIGN.4.22",
+     "title": "Choir-like pad",
+     "teaches": "Combine formant filters with unison to make a pad that sounds like many voices.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.07",
+      "METHODS.7"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E4.5",
+      "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: combine formant filters and unison into a choir pad; code checks vowel peaks and unison width."
+    },
+    {
+     "id": "DESIGN.4.23",
+     "title": "Atmospheres from noise",
+     "teaches": "Shape coloured noise with filters and space into an atmosphere that sits behind music.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.01",
+      "FX.5"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Colored noises', pp. 102-104",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E4.4"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: shape coloured noise with filters and reverb into an atmosphere; code checks it stays below the music and avoids the vocal band."
+    },
+    {
+     "id": "DESIGN.4.24",
+     "title": "Checkpoint: a minute that never repeats",
+     "teaches": "Design a pad or atmosphere that keeps changing for a full minute without obvious loops.",
+     "does": "project",
+     "requires": [
+      "DESIGN.4.20",
+      "DESIGN.4.23"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Exercises (ch. 6)', pp. 202"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-SPECTRO: design a pad that changes for a full minute; code searches for repeating loops and reports any. Whether it stays interesting is your call."
+    }
+   ],
+   "interactive": "The pad lab shows the synth rack, a slowly scrolling spectrogram and an LFO panel where each modulator is drawn as a moving line. The learner shapes pads that swell, move and spread, playing held chords from the keyboard. Code measures attack and release times, how much the spectrum changes over time, stereo width and whether the pattern repeats. How beautiful or moving a pad feels is left to the learner, with a reference pad to compare."
+  },
+  {
+   "id": "DESIGN.5",
+   "title": "Plucks, keys and bells",
+   "summary": "Short tones, struck tones and keyboard sounds: plucks, mallets, pianos, organs and metal.",
+   "lessons": [
+    {
+     "id": "DESIGN.5.01",
+     "title": "Pluck: brightness that falls",
+     "teaches": "Use a short filter envelope so a note starts bright and quickly dulls, the core of every pluck.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.3",
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Plucked Leads, pp. 112-114",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U4",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E5.1"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-MATCH: set a short filter envelope so a note starts bright and dulls; code compares brightness over time to a target pluck."
+    },
+    {
+     "id": "DESIGN.5.02",
+     "title": "Pluck resonance and velocity",
+     "teaches": "Use resonance and velocity-to-envelope amount so plucks speak differently when played harder.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.01",
+      "SYNTH.6"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U4 levels 2-3"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-PIANO: add resonance and velocity-to-envelope, then play soft and hard; code checks harder notes measurably open the filter more."
+    },
+    {
+     "id": "DESIGN.5.03",
+     "title": "Delay to fill the gaps",
+     "teaches": "Add a synced delay so short plucks form a rolling pattern.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.01",
+      "FX.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U4 level 4"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SCOPE: add a tempo-synced delay to plucks; code checks the delay time matches the chosen note length."
+    },
+    {
+     "id": "DESIGN.5.04",
+     "title": "Physical-model plucks",
+     "teaches": "Make percussive plucks from a modelled string or bar and think about how they fit a composition.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.01",
+      "MODEL.13"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Percussive Pluck Patches; Compositional Considerations', pp. 269-275"
+     ],
+     "status": "sourced",
+     "interaction": "C-MODEL + C-MATCH: strike a modelled string or bar and drag strike point and damping to match a target pluck; code compares spectrum and decay."
+    },
+    {
+     "id": "DESIGN.5.05",
+     "title": "FM electric piano",
+     "teaches": "Build an electric piano from FM where velocity changes the bark of the attack.",
+     "does": "synth",
+     "requires": [
+      "METHODS.2"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Electric Pianos; Mixing the FM Electric Piano', pp. 159-163"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: build an FM electric piano where velocity raises modulation; code checks hard notes have more upper partials at the attack."
+    },
+    {
+     "id": "DESIGN.5.06",
+     "title": "FM mallets",
+     "teaches": "Make marimba and vibraphone-like mallets from FM with fast decays.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.05"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Mallets; Mixing the FM Mallets', pp. 163-166"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: make a marimba and a vibraphone from FM with fast decays; code compares each one's partials and decay to its target."
+    },
+    {
+     "id": "DESIGN.5.07",
+     "title": "Organ from drawbars",
+     "teaches": "Build an organ by mixing harmonic levels, as an organ's drawbars do, and add the click and key action.",
+     "does": "synth",
+     "requires": [
+      "METHODS.3"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Organs', pp. 168-173",
+      "Pejrolo and Metcalfe 2017, 'Hammond Organ', pp. 8-10",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E5.4"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: set drawbar levels to match a target organ, then add key click; code compares harmonic levels and checks the click is there."
+    },
+    {
+     "id": "DESIGN.5.08",
+     "title": "Bells from partials that do not line up",
+     "teaches": "Read a real bell's spectrum and rebuild it from a few inharmonic partials with their own decays.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.06",
+      "ACOU.5"
+     ],
+     "sources": [
+      "Farnell 2010, '29 Telephone Bell: Model; Spectral Analysis', pp. 368-375",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U17"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM + C-RACK: read a bell's partials from its spectrum and rebuild it from a few sines with their own decays; code compares ratios and decays."
+    },
+    {
+     "id": "DESIGN.5.09",
+     "title": "Ring-modulated metal",
+     "teaches": "Use ring modulation to make clangorous metal from two simple tones.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.08"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Ring Modulation', pp. 84-85",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U17"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: ring-modulate two tones into metal; code shows the sum and difference partials and checks they match your predicted values."
+    },
+    {
+     "id": "DESIGN.5.10",
+     "title": "Bars, rods and plates by ear",
+     "teaches": "Hear why bars, plates and membranes give unevenly spaced overtones and tune your bell patches by it.",
+     "does": "lab",
+     "requires": [
+      "DESIGN.5.08"
+     ],
+     "sources": [
+      "Farnell 2010, '4.3 Complex Harmonic Oscillators: String, Bar or Rod, Cones, Membranes, Laminas', pp. 48-51"
+     ],
+     "status": "sourced",
+     "interaction": "C-WAVESIM + C-QUIZ: strike a bar, plate and membrane and predict their overtone spacing; code checks your prediction against the simulated modes."
+    },
+    {
+     "id": "DESIGN.5.11",
+     "title": "Stab and chord hit",
+     "teaches": "Program a short one-key chord hit with a fast envelope that cuts through.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13 Chords, pp. 279-280",
+      "Snoman 2009, ch. 18 Chords, pp. 355-357",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E5.5"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CHORD: program a one-key chord stab with a fast envelope; code checks the chord notes and that the stab ends within a set time."
+    },
+    {
+     "id": "DESIGN.5.12",
+     "title": "Dub chord",
+     "teaches": "Play a short chord into delay feedback with a filter inside the loop, so each echo darkens.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.11",
+      "FX.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U20"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SPECTRO: play a chord into filtered delay feedback; code checks each echo is darker than the one before."
+    },
+    {
+     "id": "DESIGN.5.13",
+     "title": "Manipulating a sampled piano",
+     "teaches": "Change a sampled piano's envelope, filter and pitch until it becomes a new instrument.",
+     "does": "synth",
+     "requires": [
+      "SAMPLE.2"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Sound Design 7.1 - Sampled Piano Manipulation', pp. 211"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: change a sampled piano's envelope, filter and pitch to match a target instrument; code compares envelope and spectrum."
+    },
+    {
+     "id": "DESIGN.5.14",
+     "title": "Checkpoint: pluck, bell and key",
+     "teaches": "Design a pluck, a bell and a keyboard sound that work together in one key.",
+     "does": "project",
+     "requires": [
+      "DESIGN.5.02",
+      "DESIGN.5.08",
+      "DESIGN.5.05"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Exercises (ch. 5)', pp. 173"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-SPECTRUM: design a pluck, bell and key sound in one key; code checks tuning and that each sits in its own range. You judge if they fit."
+    }
+   ],
+   "interactive": "The keys and bells lab shows the synth rack, a spectrum that labels each partial with its ratio to the lowest one, and a velocity panel. The learner builds short, struck tones and plays them soft and hard from the keyboard. Code measures decay times, partial ratios, brightness against velocity and tuning. Whether a set of sounds works together musically is left to the learner, with a reference to compare."
+  },
+  {
+   "id": "DESIGN.6",
+   "title": "Drums from synthesis",
+   "summary": "Every part of a kit from oscillators and noise, and the drum sounds of each dance genre.",
+   "lessons": [
+    {
+     "id": "DESIGN.6.01",
+     "title": "Why program your own drums",
+     "teaches": "Learn what synthesised drums give you over samples: tuning, length and tone under your control.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Drums, pp. 92-93"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: hear a sampled kick and a synthesised one retuned and lengthened, then answer three questions on what synthesis controls; code checks the answers."
+    },
+    {
+     "id": "DESIGN.6.02",
+     "title": "The kick as a falling pitch",
+     "teaches": "Build a kick from a sine with a fast pitch drop.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.01",
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Kick Drums, pp. 93-95",
+      "Patchwalk built lesson CT.2 (src/course/lessons/impacts.ts)",
+      "Patchwalk plan (not a book): IMPACTS.md T2.1"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: build a kick from a sine with a fast pitch drop; code measures the start and end pitch and checks the drop happens in under 100 ms."
+    },
+    {
+     "id": "DESIGN.6.03",
+     "title": "How far and how fast the kick falls",
+     "teaches": "Change pitch envelope amount and decay to move a kick between thud, knock and zap.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.02"
+     ],
+     "sources": [
+      "Patchwalk built lesson CT.3 (src/course/lessons/impacts.ts)",
+      "Patchwalk plan (not a book): IMPACTS.md T2.2",
+      "Snoman 2009, ch. 4 Kick Drums, pp. 93-95"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-MATCH: drag pitch envelope amount and decay to match thud, knock and zap targets; code compares each pitch curve."
+    },
+    {
+     "id": "DESIGN.6.04",
+     "title": "A click on top",
+     "teaches": "Add a tiny burst of noise or a high tone to define the start of a kick.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.02"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T1.4",
+      "Snoman 2009, ch. 4 Kick Drums, pp. 93-95"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: add a tiny noise burst or high tone to a kick's start; code checks the click is under 10 ms long and adds high-end energy."
+    },
+    {
+     "id": "DESIGN.6.05",
+     "title": "Tuning the kick",
+     "teaches": "Put the kick's body on a note that suits the bass and the key.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.03"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T2.3",
+      "Patchwalk plan (not a book): CURRICULUM.md X5 'tuning drums to the key'"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SPECTRUM: tune a kick's body to a note in the song's key; code reads its pitch and checks it is within 20 cents of the note."
+    },
+    {
+     "id": "DESIGN.6.06",
+     "title": "Snare from tone and noise",
+     "teaches": "Mix a short tone and a burst of noise, each with its own envelope, into a snare.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.01",
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Snare Drums, pp. 95-96",
+      "Pejrolo and Metcalfe 2017, 'Sound Design 4.3 - Synth Snare', pp. 121"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: mix a short tone and noise burst, each with its own envelope, into a snare; code compares tone pitch, noise decay and balance."
+    },
+    {
+     "id": "DESIGN.6.07",
+     "title": "Claps as several bursts",
+     "teaches": "Build a clap from a few quick noise bursts and a short tail.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.06"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Claps, pp. 98",
+      "Patchwalk plan (not a book): IMPACTS.md T2.4"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: build a clap from a few quick noise bursts and a tail; code counts the bursts and checks their spacing."
+    },
+    {
+     "id": "DESIGN.6.08",
+     "title": "Hi-hats from filtered noise",
+     "teaches": "Shape high-passed noise into closed and open hats.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.01",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Hi-Hats, pp. 96-97",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U14"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-GRID: shape high-passed noise into closed and open hats and play them in a pattern; code checks each decay time and the open hat choking the closed."
+    },
+    {
+     "id": "DESIGN.6.09",
+     "title": "Metallic hats from mismatched tones",
+     "teaches": "Mix several square waves at unrelated pitches to get a metallic hat or cymbal.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.08"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U14",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E6.3"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SPECTRUM: mix square waves at unrelated pitches into a metallic hat; code checks the partials are inharmonic."
+    },
+    {
+     "id": "DESIGN.6.10",
+     "title": "Shakers",
+     "teaches": "Program a shaker from noise with a shaped envelope and a swung pattern.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Shakers, pp. 97"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-GRID: program a shaker from noise and set a swung pattern; code checks envelope shape and swing amount."
+    },
+    {
+     "id": "DESIGN.6.11",
+     "title": "Cymbals",
+     "teaches": "Build crash and ride-like cymbals from noise and inharmonic tones with long decays.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Cymbals, pp. 97-98"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: build a crash and a ride from noise and inharmonic tones with long decays; code compares decay and spectrum to each target."
+    },
+    {
+     "id": "DESIGN.6.12",
+     "title": "Cowbells",
+     "teaches": "Make a cowbell from two square waves at a fixed interval through a band-pass.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.01",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Cowbells, pp. 98-99"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: make a cowbell from two squares at a set interval through a band-pass; code checks the interval and band-pass centre."
+    },
+    {
+     "id": "DESIGN.6.13",
+     "title": "Congas",
+     "teaches": "Program congas from a sine with a slight pitch envelope and a short decay.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Congas, pp. 99"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: program conga hits from a sine with a slight pitch drop and short decay; code compares pitch curve and decay to a target."
+    },
+    {
+     "id": "DESIGN.6.14",
+     "title": "Tambourines",
+     "teaches": "Build a tambourine from noise and metallic tones with a jingly envelope.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Tambourines, pp. 99-100"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: build a tambourine from noise and metallic tones with a jingly envelope; code compares spectrum and envelope."
+    },
+    {
+     "id": "DESIGN.6.15",
+     "title": "Toms",
+     "teaches": "Make tuned toms from a sine with a pitch drop and some noise.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Toms, pp. 100",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E6.4"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: make three toms tuned to set notes; code checks each pitch and that they keep the right order."
+    },
+    {
+     "id": "DESIGN.6.16",
+     "title": "Percussion guidelines",
+     "teaches": "Apply general rules for synthesised percussion: short, tuned, mono and varied.",
+     "does": "read",
+     "requires": [
+      "DESIGN.6.06",
+      "DESIGN.6.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Percussion Guidelines, pp. 100-101"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: find which percussion rule each of four sounds breaks (too long, untuned, stereo, repetitive); code checks the answers."
+    },
+    {
+     "id": "DESIGN.6.17",
+     "title": "Layering drums",
+     "teaches": "Take the start, body and tail of a drum from different sources and line them up.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.04",
+      "DESIGN.6.06"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E6.6",
+      "Patchwalk plan (not a book): IMPACTS.md T6.4"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: layer a start, body and tail from different sources and line them up; code checks the layers' timing and phase at the join."
+    },
+    {
+     "id": "DESIGN.6.18",
+     "title": "Drum timbres for house",
+     "teaches": "Shape kick, snare and hats for a four-to-the-floor groove.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.16"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11 House Rhythms, pp. 235-241"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-GRID: shape kick, snare and hats for a house groove; code measures each against house reference ranges. You judge the feel."
+    },
+    {
+     "id": "DESIGN.6.19",
+     "title": "Drum timbres for trance",
+     "teaches": "Shape the hard kick and crisp hats of trance rhythm sections.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.16"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12 Rhythm Timbres, pp. 254-257"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-GRID: shape a hard trance kick and crisp hats; code compares kick punch and hat brightness to reference ranges."
+    },
+    {
+     "id": "DESIGN.6.20",
+     "title": "Drum timbres for UK garage",
+     "teaches": "Program the drum sounds of shuffled two-step rhythms.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.16"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13 Drum Rhythms, pp. 274-276"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-GRID: program UK garage drum sounds in a shuffled two-step pattern; code checks swing amount and the skipped kick positions."
+    },
+    {
+     "id": "DESIGN.6.21",
+     "title": "Drum timbres for techno",
+     "teaches": "Build harder, distorted kicks and percussion for techno.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.16",
+      "FX.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 14 Techno: Musical Analysis, pp. 284-291"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-GRID: build a distorted techno kick and percussion; code checks added harmonics and that the kick's low end stays strong."
+    },
+    {
+     "id": "DESIGN.6.22",
+     "title": "Drum timbres for hip-hop",
+     "teaches": "Shape the heavy kick and snare of hip-hop and its long bass drum.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.16"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15 The Rhythms, pp. 299-304"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-GRID: shape a heavy hip-hop kick, snare and long bass drum; code compares decays and low-end level to reference ranges."
+    },
+    {
+     "id": "DESIGN.6.23",
+     "title": "Dirty, low-bit drums",
+     "teaches": "Program drums and resample them at low bit depth for the gritty sound of trip-hop.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.16",
+      "FX.9"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16 Trip-Hop: Musical Analysis (drums), pp. 315-318"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-STUDIO: program drums and resample them at low bit depth; code checks the bit depth and sample rate of the bounce."
+    },
+    {
+     "id": "DESIGN.6.24",
+     "title": "Drum timbres for chill-out",
+     "teaches": "Make soft, small drum sounds that sit under slow music.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.16"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17 Rhythm Timbres, pp. 333-336"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-GRID: make soft, short drums for a chill-out beat; code checks peak level and brightness stay below set limits."
+    },
+    {
+     "id": "DESIGN.6.25",
+     "title": "Drum timbres for drum and bass",
+     "teaches": "Build layered break-like loops from programmed drums for fast breakbeat styles.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.16",
+      "RHYTHM.7"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18 Programming, pp. 349-352"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-GRID: build a layered break-style loop from programmed drums; code checks the tempo range and how many layered hits there are."
+    },
+    {
+     "id": "DESIGN.6.26",
+     "title": "Glitch percussion from clicks and zaps",
+     "teaches": "Make tiny percussive clicks, blips and zaps from impulses and very fast pitch envelopes.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.03"
+     ],
+     "sources": [
+      "Farnell 2010, '7.3 Suddenly Moving Signals', pp. 137-139",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U13"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: make clicks, blips and zaps from impulses and very fast pitch envelopes; code checks each is under 30 ms and labels its type."
+    },
+    {
+     "id": "DESIGN.6.27",
+     "title": "Checkpoint: a full kit from synthesis",
+     "teaches": "Build kick, snare, clap, hats and two percussion sounds that work as one kit for a glitch-hop beat.",
+     "does": "project",
+     "requires": [
+      "DESIGN.6.17",
+      "DESIGN.6.05",
+      "DESIGN.6.26"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Drums, pp. 92-101",
+      "Patchwalk plan (not a book): IMPACTS.md T2.C"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-GRID: build a full kit for a glitch-hop beat; code checks tuning, mono, length and level balance. You judge if the kit hangs together."
+    }
+   ],
+   "interactive": "The drum lab shows the synth rack set up as a drum voice, a scope zoomed to the first 100 ms, and a step grid that plays the kit in a groove. The learner builds each drum from sines and noise and hears it in a pattern straight away. Code measures pitch drop, decay, click length, tuning to the key and how the hits line up. Whether a kit has the right feel for a genre is left to the learner, with a genre reference to compare."
+  },
+  {
+   "id": "DESIGN.7",
+   "title": "Impacts, risers and transitions",
+   "summary": "Hits, booms, sweeps and synth effects that build and release energy.",
+   "lessons": [
+    {
+     "id": "DESIGN.7.01",
+     "title": "Three parts of a hit",
+     "teaches": "Hear the first instant, the body and the tail of a hit separately.",
+     "does": "lab",
+     "requires": [
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T1.1",
+      "Farnell 2010, '6.1 Attack; Transient and Rise Time', pp. 89-90"
+     ],
+     "status": "partly",
+     "interaction": "C-SCOPE + C-QUIZ: mark where the start, body and tail of three hits begin; code checks each mark against measured level changes."
+    },
+    {
+     "id": "DESIGN.7.02",
+     "title": "Attack time and punch",
+     "teaches": "Compare the same sound with 1, 10 and 50 ms attacks and hear how the start decides how hard it seems.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.01"
+     ],
+     "sources": [
+      "Patchwalk built lesson CT.1 (src/course/lessons/impacts.ts)",
+      "Patchwalk plan (not a book): IMPACTS.md T1.3"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-CURVE: hear the same sound with 1, 10 and 50 ms attacks and rank by punch, then set one; code checks the ranking and measured attack."
+    },
+    {
+     "id": "DESIGN.7.03",
+     "title": "The body and the tail",
+     "teaches": "Change the pitch, length and level of a hit's body, and its ring or room, to change its size.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.02"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T1.5-T1.6"
+     ],
+     "status": "needs-source",
+     "interaction": "C-CURVE + C-MATCH: change a hit's body pitch, length and tail to make it sound bigger, matching a target; code compares length and pitch."
+    },
+    {
+     "id": "DESIGN.7.04",
+     "title": "Sub drops",
+     "teaches": "Make a long fall in pitch under a hit.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.01"
+     ],
+     "sources": [
+      "Patchwalk built lesson CT.4 (src/course/lessons/impacts.ts)",
+      "Patchwalk plan (not a book): IMPACTS.md T2.7"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-SCOPE: draw a long pitch fall under a hit; code measures start and end pitch and the fall time."
+    },
+    {
+     "id": "DESIGN.7.05",
+     "title": "Booms",
+     "teaches": "Build a low, long, slightly distorted boom whose size comes from its length.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.04",
+      "FX.3"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T2.8",
+      "Farnell 2010, '54 Explosions: Analysis', pp. 607-611"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-MATCH: build a low, long, slightly driven boom; code compares length, low-end energy and added harmonics to a target."
+    },
+    {
+     "id": "DESIGN.7.06",
+     "title": "Metal and glass hits",
+     "teaches": "Use inharmonic tones for hits that cut through a mix.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.02",
+      "DESIGN.5"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T2.5"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SPECTRUM: build metal and glass hits from inharmonic tones; code checks partial ratios are inharmonic and the energy sits above the mix."
+    },
+    {
+     "id": "DESIGN.7.07",
+     "title": "Siren effect",
+     "teaches": "Program a rising and falling siren from an LFO on pitch.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Siren FX, pp. 119"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: put an LFO on pitch for a siren; code measures the rate and pitch range against the target."
+    },
+    {
+     "id": "DESIGN.7.08",
+     "title": "Whooping effect",
+     "teaches": "Make a whooping sweep from a fast pitch envelope and filter.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Whooping FX, pp. 119"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-MATCH: shape a fast pitch and filter envelope into a whoop; code compares the pitch curve to a target."
+    },
+    {
+     "id": "DESIGN.7.09",
+     "title": "Zap",
+     "teaches": "Use a very fast, deep pitch envelope to make a zap, then put zaps in rhythm.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Zap FX, pp. 119",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U13"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-GRID: make a zap with a deep, fast pitch drop, then place zaps in rhythm; code checks drop speed and hit timing."
+    },
+    {
+     "id": "DESIGN.7.10",
+     "title": "Explosion on a synth",
+     "teaches": "Build an explosion from noise with a falling filter and a long decay.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.3",
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Explosion FX, pp. 119-120"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: build an explosion from noise with a falling filter and long decay; code checks the spectrogram darkens over a long tail."
+    },
+    {
+     "id": "DESIGN.7.11",
+     "title": "Zipping effect",
+     "teaches": "Program a fast zipping sound from a sawtooth LFO on pitch or filter.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Zipping FX, pp. 120"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SCOPE: use a saw LFO on pitch or filter for a zip; code measures LFO rate and shape."
+    },
+    {
+     "id": "DESIGN.7.12",
+     "title": "Risers",
+     "teaches": "Make a riser from rising pitch, opening filter and rising noise, and time it to a build.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Rising Speed/Filter FX, pp. 120",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U22",
+      "Patchwalk plan (not a book): IMPACTS.md T6.1",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E7.1"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ARRANGE: make a riser and time it to an eight-bar build; code checks pitch and brightness rise and that it peaks at the drop."
+    },
+    {
+     "id": "DESIGN.7.13",
+     "title": "Downlifters and falls",
+     "teaches": "Make the falling version that follows a hit.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Falling Speed/Filter FX, pp. 120-121",
+      "Patchwalk plan (not a book): IMPACTS.md T6.2"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ARRANGE: make a downlifter after a hit; code checks pitch and brightness fall and that it starts on the hit."
+    },
+    {
+     "id": "DESIGN.7.14",
+     "title": "Sweeps",
+     "teaches": "Sweep a resonant filter over noise for a classic build sweep.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.12",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sweeps, pp. 121",
+      "Pejrolo and Metcalfe 2017, 'Sound Design 3.1 - Exploring Resonance and Self-Oscillation Using Pink Noise', pp. 64"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: sweep a resonant filter over noise; code checks the resonant peak moves across the set range."
+    },
+    {
+     "id": "DESIGN.7.15",
+     "title": "Swoosh and whoosh",
+     "teaches": "Build a swoosh from a self-oscillating filter pushed and pulled by two envelopes and two LFOs.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.14",
+      "SYNTH.6"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Swoosh FX, pp. 122",
+      "Patchwalk plan (not a book): IMPACTS.md T6.5",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E7.3"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-FLOW: drive a self-oscillating filter with two envelopes and two LFOs into a whoosh; code checks all four sources are routed and moving."
+    },
+    {
+     "id": "DESIGN.7.16",
+     "title": "Reverse and suck-in",
+     "teaches": "Play a tail backwards into a hit so it seems to be pulled in.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.7.03",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T6.3"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-SCOPE: reverse a tail and line it up to end on a hit; code checks the reversed peak lands within 10 ms of the hit."
+    },
+    {
+     "id": "DESIGN.7.17",
+     "title": "Layered impacts",
+     "teaches": "Combine a low boom, a mid crack and a high splash into one event.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.05",
+      "DESIGN.7.06"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T6.4"
+     ],
+     "status": "needs-source",
+     "interaction": "C-MIXER + C-SPECTRUM: combine a boom, a crack and a splash into one hit; code checks each fills its own band and all start together."
+    },
+    {
+     "id": "DESIGN.7.18",
+     "title": "Glitches and stutters",
+     "teaches": "Make very short repeats, gated cuts and bit-reduced bursts, and put them on a macro.",
+     "does": "synth",
+     "requires": [
+      "FX.9"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U24",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E7.4"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SCOPE: make stutters, gated cuts and bit-crushed bursts on one macro; code checks the repeat lengths and that the macro controls them."
+    },
+    {
+     "id": "DESIGN.7.19",
+     "title": "Tape stop",
+     "teaches": "Slow pitch and speed together so a sound winds down like a stopping tape.",
+     "does": "synth",
+     "requires": [
+      "FX.8"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U25"
+     ],
+     "status": "needs-source",
+     "interaction": "C-CURVE + C-SCOPE: slow pitch and speed together into a tape stop; code checks both fall together over the set time."
+    },
+    {
+     "id": "DESIGN.7.20",
+     "title": "Transitions that fit the key",
+     "teaches": "Tune risers, falls and impacts to the track so they add to the harmony instead of fighting it.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.12",
+      "DESIGN.7.04",
+      "THEORY.3"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E7.5"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SPECTRUM: tune a riser, fall and impact to the track's key; code reads their pitches and checks each sits on a scale note."
+    },
+    {
+     "id": "DESIGN.7.21",
+     "title": "Sound effects in UK garage",
+     "teaches": "Program the short effect sounds that punctuate a garage arrangement.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13 Sound Effects, pp. 280-281"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ARRANGE: program short garage effect sounds and place them at section changes; code checks they land on the right beats."
+    },
+    {
+     "id": "DESIGN.7.22",
+     "title": "Sound effects in drum and bass",
+     "teaches": "Design the effects and processed vocal sounds used between sections of a fast breakbeat track.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18 Vocals and Sound FX, pp. 357"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ARRANGE: design effects and processed vocal sounds between drum and bass sections; code checks timing at the section joins."
+    },
+    {
+     "id": "DESIGN.7.23",
+     "title": "Checkpoint: riser, hit and fall that belong together",
+     "teaches": "Build a riser, an impact and a fall that share a key and a character.",
+     "does": "project",
+     "requires": [
+      "DESIGN.7.17",
+      "DESIGN.7.13",
+      "DESIGN.7.20"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T6.C"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-ARRANGE: build a riser, impact and fall in one key; code checks tuning and timing. Whether they share a character is your call."
+    }
+   ],
+   "interactive": "The impacts lab shows the synth rack, a level-over-time picture split into start, body and tail, and a pitch curve for each sound. The learner builds hits, sweeps and risers and drops them into a short arrangement at a build or a drop. Code measures attack time, pitch fall, length, tuning to the key and timing against the bar. How exciting a transition feels is left to the learner, with a reference to compare."
+  },
+  {
+   "id": "DESIGN.8",
+   "title": "Nature and elements",
+   "summary": "Wind, water, fire, rain, thunder and electricity built on the synth, with Farnell's analyses as the guide.",
+   "lessons": [
+    {
+     "id": "DESIGN.8.01",
+     "title": "Noise colours as raw material",
+     "teaches": "Hear white, pink and brown noise and the random signals behind them as starting points for natural sounds.",
+     "does": "lab",
+     "requires": [
+      "SYNTH.2"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Colored noises; Pseudorandom noise; Sources of noise', pp. 102-105",
+      "Farnell 2010, '7.3 Randomly Moving Signals', pp. 136-137"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: hear white, pink and brown noise, name each blind and see its slope; code scores the answers."
+    },
+    {
+     "id": "DESIGN.8.02",
+     "title": "Pitched noise from a resonant filter",
+     "teaches": "Turn noise into whistles and tones by raising a filter's resonance until it nearly sings.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.01",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Sound Design 3.1 - Exploring Resonance and Self-Oscillation Using Pink Noise', pp. 64"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: raise filter resonance on noise until it whistles; code checks a clear pitched peak appears at the cutoff."
+    },
+    {
+     "id": "DESIGN.8.03",
+     "title": "Wind from filtered noise",
+     "teaches": "Shape noise with a moving band-pass so it sounds like wind.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.02"
+     ],
+     "sources": [
+      "Farnell 2010, '41 Wind: Analysis', pp. 471-474",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U27"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: shape noise with a moving band-pass into wind; code checks the band moves slowly across the set range."
+    },
+    {
+     "id": "DESIGN.8.04",
+     "title": "Gusts and squalls",
+     "teaches": "Drive the wind's level and filter from slow random movement so it gusts.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.03",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Farnell 2010, '41 Wind: Control Layer', pp. 475-477"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-CURVE: drive wind level and filter with slow random movement; code checks level changes are slow, random and big enough to read as gusts."
+    },
+    {
+     "id": "DESIGN.8.05",
+     "title": "Whistling and howling wind",
+     "teaches": "Add resonant whistles and howls that rise with the gusts.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.04"
+     ],
+     "sources": [
+      "Farnell 2010, '41 Wind: Whistling; Tree Leaves; Howls', pp. 478-481"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: add resonant whistles that rise with the gusts; code checks the whistle pitch follows the wind level."
+    },
+    {
+     "id": "DESIGN.8.06",
+     "title": "Rain: drops and hiss",
+     "teaches": "Combine many short random clicks with steady filtered noise into rain.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.01",
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Farnell 2010, '38 Rain', pp. 441-449"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: combine random clicks and filtered hiss into rain; code measures drop rate and hiss level against a target."
+    },
+    {
+     "id": "DESIGN.8.07",
+     "title": "Sea and surf",
+     "teaches": "Make surf from noise with slow swells in level and brightness.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.04"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U27"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-MATCH: make surf from noise with slow swells in level and brightness; code compares swell period and brightness change to a target."
+    },
+    {
+     "id": "DESIGN.8.08",
+     "title": "Fire: hiss, crackle and roar",
+     "teaches": "Build fire from three layers: hiss, random crackles and a low roar.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.06"
+     ],
+     "sources": [
+      "Farnell 2010, '34 Fire', pp. 409-417"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-MIXER: build fire from hiss, crackles and roar on three channels; code checks each layer's band and the crackle rate."
+    },
+    {
+     "id": "DESIGN.8.09",
+     "title": "A bubble is a rising chirp",
+     "teaches": "Make one bubble from a short sine whose pitch rises as it fades.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Farnell 2010, '35 Bubbles: Analysis', pp. 419-423",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U26",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R1.9"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-SCOPE: shape one bubble from a short sine whose pitch rises as it fades; code checks the pitch rises and level falls."
+    },
+    {
+     "id": "DESIGN.8.10",
+     "title": "Water from random resonant blips",
+     "teaches": "Trigger many bubbles at random pitches and times to get running water.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.09",
+      "SYNTH.6"
+     ],
+     "sources": [
+      "Farnell 2010, '36 Running Water', pp. 429-435",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U26"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: trigger many bubbles at random pitches and times; code checks event rate and pitch spread against running water."
+    },
+    {
+     "id": "DESIGN.8.11",
+     "title": "Pouring into a glass",
+     "teaches": "Make a pour whose resonance rises as the glass fills.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.10"
+     ],
+     "sources": [
+      "Farnell 2010, '37 Pouring', pp. 437-440"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: make a pour whose resonance rises as the glass fills; code checks the resonant peak climbs over the pour."
+    },
+    {
+     "id": "DESIGN.8.12",
+     "title": "Thunder: crack and rumble",
+     "teaches": "Build thunder from a sharp crack and a long, low, echoing rumble.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.01",
+      "FX.5"
+     ],
+     "sources": [
+      "Farnell 2010, '40 Thunder', pp. 459-469"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-MATCH: build a sharp crack and a long echoing rumble into thunder; code compares crack length and rumble decay to a target."
+    },
+    {
+     "id": "DESIGN.8.13",
+     "title": "Electricity: hum, buzz and spark",
+     "teaches": "Make mains hum, buzz and sparks from pulses, harmonics and noise bursts.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.2",
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Farnell 2010, '39 Electricity', pp. 451-457"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: make mains hum, buzz and sparks; code checks the hum sits at 50 or 60 Hz with harmonics and sparks are short bursts."
+    },
+    {
+     "id": "DESIGN.8.14",
+     "title": "Liquid textures for psychedelic bass",
+     "teaches": "Combine resonant blips, slow filter movement and echo into a liquid texture to use in a track.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.10",
+      "FX.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E8.1",
+      "Pejrolo and Metcalfe 2017, 'Liquid', pp. 197"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: combine resonant blips, slow filter movement and echo into a liquid texture; code checks all three are present."
+    },
+    {
+     "id": "DESIGN.8.15",
+     "title": "Field recordings and soundscapes as material",
+     "teaches": "Use recorded and invented soundscapes as raw material and learn what they bring to a piece.",
+     "does": "read",
+     "requires": [
+      "DESIGN.8.01"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Environmental soundscapes; Virtual soundscapes', pp. 82-84"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: hear three soundscapes and match each to what it brings to a piece; code checks the matches."
+    },
+    {
+     "id": "DESIGN.8.16",
+     "title": "Hyperreal and magnified sounds",
+     "teaches": "Make small or quiet sounds huge by pitching, filtering and exaggerating them.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.15"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Hyperrealism and magnification of subsonic sounds', pp. 86",
+      "Farnell 2010, 'Machines: Hyperreality and Artistic Licence', pp. 483"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: pitch down, filter and exaggerate a small sound until it seems huge; code checks the shift in pitch and low-end energy."
+    },
+    {
+     "id": "DESIGN.8.17",
+     "title": "Checkpoint: a weather scene",
+     "teaches": "Build thirty seconds of weather (wind, rain and thunder) entirely from the synth.",
+     "does": "project",
+     "requires": [
+      "DESIGN.8.05",
+      "DESIGN.8.06",
+      "DESIGN.8.12"
+     ],
+     "sources": [
+      "Farnell 2010, 'Nature practicals', pp. 407-481"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-ARRANGE: build thirty seconds of wind, rain and thunder from the synth; code checks all three layers are present. Realism is your call."
+    }
+   ],
+   "interactive": "The nature lab shows the synth rack with noise sources and filters, a live spectrogram and a random-movement panel that draws each slow modulator. The learner builds wind, water, fire and weather from noise and short blips, following Farnell's analyses. Code measures noise colour, filter movement, event rate and pitch curves, and compares them to analysed recordings. How real a scene feels is left to the learner, with a recorded reference to compare."
+  },
+  {
+   "id": "DESIGN.9",
+   "title": "Machines and everyday objects",
+   "summary": "Objects, mechanisms, vehicles and signals rebuilt on the synth from their analyses.",
+   "lessons": [
+    {
+     "id": "DESIGN.9.01",
+     "title": "Machines bigger than life",
+     "teaches": "See why designed machine sounds are often exaggerated and how a few parts (pulses, bodies, noise) build most of them.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Farnell 2010, 'Machines: Hyperreality and Artistic Licence; Basic Components', pp. 483-484"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-FLOW: label the pulses, bodies and noise in three machine patches; code checks the labels."
+    },
+    {
+     "id": "DESIGN.9.02",
+     "title": "Bouncing",
+     "teaches": "Make a bouncing ball from hits that come faster and quieter, as energy is lost each bounce.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Farnell 2010, '30 Bouncing', pp. 383-386"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: make bounces that come faster and quieter; code checks each gap and level shrinks by a steady ratio."
+    },
+    {
+     "id": "DESIGN.9.03",
+     "title": "Rolling",
+     "teaches": "Make a rolling object from rough noise and a slow, uneven pulse.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.02"
+     ],
+     "sources": [
+      "Farnell 2010, '31 Rolling', pp. 387-393"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: build a roll from rough noise and a slow uneven pulse; code checks pulse unevenness and noise band."
+    },
+    {
+     "id": "DESIGN.9.04",
+     "title": "Creaks from stick and slip",
+     "teaches": "Make a creak from a train of irregular pulses through a resonant body.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Farnell 2010, '32 Creaking', pp. 395-399"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: make a creak from irregular pulses through a resonant body; code checks pulse irregularity and body resonance."
+    },
+    {
+     "id": "DESIGN.9.05",
+     "title": "Boing",
+     "teaches": "Make a twanged ruler from a bending pitch and a buzz where it slaps the table.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.4",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Farnell 2010, '33 Boing', pp. 401-405"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-SPECTRO: make a twanged ruler with a bending pitch and slap buzz; code checks the pitch bend and buzz rate."
+    },
+    {
+     "id": "DESIGN.9.06",
+     "title": "Switches and clicks",
+     "teaches": "Build switch clicks from a few tiny impacts very close together.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.02"
+     ],
+     "sources": [
+      "Farnell 2010, '42 Switches', pp. 485-490"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: build a switch click from a few tiny impacts close together; code counts the impacts and checks their spacing."
+    },
+    {
+     "id": "DESIGN.9.07",
+     "title": "Clock ticks",
+     "teaches": "Make a tick-tock from short clicks through a body resonance, with the two halves slightly different.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.06"
+     ],
+     "sources": [
+      "Farnell 2010, '43 Clocks', pp. 491-497"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: make a tick-tock with two slightly different halves; code checks both resonances differ and timing is even."
+    },
+    {
+     "id": "DESIGN.9.08",
+     "title": "Motors spinning up and down",
+     "teaches": "Make a motor's whine and brush noise rise and fall with its speed.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.6"
+     ],
+     "sources": [
+      "Farnell 2010, '44 Motors', pp. 499-505"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: drive a motor's whine and brush noise from a speed control; code checks pitch and noise rise and fall with speed."
+    },
+    {
+     "id": "DESIGN.9.09",
+     "title": "Engines from pulses",
+     "teaches": "Build an engine from a train of firing pulses through a resonant exhaust, and change its speed.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.08"
+     ],
+     "sources": [
+      "Farnell 2010, '45 Cars', pp. 507-515"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: build an engine from firing pulses through a resonant exhaust and change speed; code checks firing rate follows the speed."
+    },
+    {
+     "id": "DESIGN.9.10",
+     "title": "Fans and blades",
+     "teaches": "Make a fan from noise chopped by spinning blades.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.08"
+     ],
+     "sources": [
+      "Farnell 2010, '46 Fans', pp. 517-521"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: chop noise with spinning blades into a fan; code checks the chop rate matches blade count times speed."
+    },
+    {
+     "id": "DESIGN.9.11",
+     "title": "Jet whine and roar",
+     "teaches": "Layer a turbine whine over broad roaring noise for a jet engine.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.10"
+     ],
+     "sources": [
+      "Farnell 2010, '47 Jet Engine', pp. 523-528"
+     ],
+     "status": "partly",
+     "interaction": "C-MIXER + C-SPECTRUM: layer a turbine whine over broad roar for a jet; code checks the whine's pitch and the roar's band."
+    },
+    {
+     "id": "DESIGN.9.12",
+     "title": "Helicopter",
+     "teaches": "Build rotor slap from a pulsed noise and add the engine and a passing movement.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.10",
+      "DESIGN.9.09"
+     ],
+     "sources": [
+      "Farnell 2010, '48 Helicopter', pp. 529-543"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: build rotor slap from pulsed noise, add engine and a pass-by; code checks slap rate and the pass-by's level and pitch change."
+    },
+    {
+     "id": "DESIGN.9.13",
+     "title": "Beeps and tones: crossings, phones, keypads",
+     "teaches": "Recreate pedestrian beepers, phone tones and keypad tones from pairs of sine waves and timing.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.2"
+     ],
+     "sources": [
+      "Farnell 2010, '24 Pedestrians; 25 Phone Tones; 26 DTMF Tones', pp. 333-345"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: recreate phone, keypad and crossing tones from sine pairs; code checks each pair's frequencies and timing."
+    },
+    {
+     "id": "DESIGN.9.14",
+     "title": "Alarms",
+     "teaches": "Build two-tone, three-tone and warbling alarms from pitch LFOs and sequences.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.13",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Farnell 2010, '27 Alarm Generator', pp. 347-353"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: build two-tone, three-tone and warbling alarms; code checks pitches, step timing and warble rate."
+    },
+    {
+     "id": "DESIGN.9.15",
+     "title": "Police siren with horn and echo",
+     "teaches": "Make a siren that sounds like it comes from a real horn in a street, with distortion and echoes.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.14",
+      "FX.4"
+     ],
+     "sources": [
+      "Farnell 2010, '28 Police', pp. 355-363"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-ROOM: make a siren through a horn and a street with echoes; code checks the distortion and the echo delays against the street model."
+    },
+    {
+     "id": "DESIGN.9.16",
+     "title": "Dub siren",
+     "teaches": "Play an LFO on pitch by hand and throw it into delay, as in dub.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.14",
+      "FX.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U21"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SCOPE: play an LFO on pitch by hand and throw it into delay; code checks the delay feedback and logs your rate changes."
+    },
+    {
+     "id": "DESIGN.9.17",
+     "title": "Computer burbles",
+     "teaches": "Make random computer bleeps from a sample-and-hold LFO on pitch.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Computer Burbles, pp. 121-122",
+      "Pejrolo and Metcalfe 2017, 'Sample-and-Hold', pp. 68"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: make computer bleeps from a sample-and-hold LFO on pitch; code checks the steps are random and the step rate is right."
+    },
+    {
+     "id": "DESIGN.9.18",
+     "title": "Foley from synthesis: what works",
+     "teaches": "Judge when synthesis beats a recording and when it does not, for everyday sounds.",
+     "does": "read",
+     "requires": [
+      "DESIGN.9.01"
+     ],
+     "sources": [
+      "Farnell 2010, '22.2 Samples or Procedural Audio?', pp. 318-319",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E8.3"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: for eight everyday sounds, choose synthesis or recording and give the reason; code checks the choices against the reading."
+    },
+    {
+     "id": "DESIGN.9.19",
+     "title": "Checkpoint: a machine that starts, runs and stops",
+     "teaches": "Build one machine whose sound changes as it starts, runs and stops.",
+     "does": "project",
+     "requires": [
+      "DESIGN.9.09",
+      "DESIGN.9.08"
+     ],
+     "sources": [
+      "Farnell 2010, 'Machines practicals', pp. 483-543"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-SPECTRO: build one machine that starts, runs and stops; code checks the three stages differ in pitch and rate. Whether it convinces is your call."
+    }
+   ],
+   "interactive": "The machines lab shows the synth rack, a pulse-train panel that draws each firing or click, and a speed slider that runs the machine up and down. The learner builds objects, engines and signals from pulses, bodies and noise. Code measures pulse rates, resonances, pitch pairs and how sound changes with speed, and compares them with the analysis. How convincing a machine sounds is left to the learner, with a recording to compare."
+  },
+  {
+   "id": "DESIGN.10",
+   "title": "Creatures and voices",
+   "summary": "How animals and voices make sound, and how to imitate and invent creatures on the synth.",
+   "lessons": [
+    {
+     "id": "DESIGN.10.01",
+     "title": "Source and filter",
+     "teaches": "Learn the plan behind most voices: a buzzing source shaped by a tube, and copy it with an oscillator into band-pass filters.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Farnell 2010, '52 Mammals: The Vocal Cords; The Vocal Tract', pp. 579-581",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R1.1"
+     ],
+     "status": "partly",
+     "interaction": "C-FLOW + C-RACK: route an oscillator into band-pass filters as source and tube; code checks the routing and that the filter peaks shape the buzz."
+    },
+    {
+     "id": "DESIGN.10.02",
+     "title": "Formants and vowels",
+     "teaches": "Make vowels from a few resonant peaks and move between them.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.10.01"
+     ],
+     "sources": [
+      "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585",
+      "Farnell 2010, '6.1 Resonance, Flatness, and Formants', pp. 88",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R1.2"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: set three resonant peaks to make each vowel and glide between them; code checks the peaks against vowel targets."
+    },
+    {
+     "id": "DESIGN.10.03",
+     "title": "Size from sound",
+     "teaches": "Make a creature sound bigger or smaller by moving its formants, not its pitch.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.10.02"
+     ],
+     "sources": [
+      "Farnell 2010, '52 Mammals: Articulation; Animal Sounds', pp. 581-584",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R1.3"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-ABX: move formants without changing pitch to make a creature bigger or smaller; code checks pitch held and formants moved."
+    },
+    {
+     "id": "DESIGN.10.04",
+     "title": "Growls and roars",
+     "teaches": "Break a voice into roughness, noise and sub-tones for growls and roars.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.10.03",
+      "FX.3"
+     ],
+     "sources": [
+      "Farnell 2010, '52 Mammals: Animal Sounds', pp. 582-584",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R1.7"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: add roughness, noise and sub-tones to a voice for a growl; code checks each part is present."
+    },
+    {
+     "id": "DESIGN.10.05",
+     "title": "Bird calls",
+     "teaches": "Make chirps and calls from fast pitch curves, and two independent voices for songbirds.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5",
+      "SYNTH.6"
+     ],
+     "sources": [
+      "Farnell 2010, '51 Birds', pp. 571-577",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R1.4, R2.3"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-SPECTRO: draw fast pitch curves for chirps, then two independent voices for a songbird; code compares curves to a recorded call."
+    },
+    {
+     "id": "DESIGN.10.06",
+     "title": "Crickets",
+     "teaches": "Build a cricket from trains of clicks through a resonant filter, pulsed in chirps.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.3",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Farnell 2010, '50 Insects: Field Cricket', pp. 558, 562-564",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R1.5"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SCOPE: build a cricket from click trains through a resonant filter, pulsed in chirps; code checks click rate, pitch and chirp rhythm."
+    },
+    {
+     "id": "DESIGN.10.07",
+     "title": "Cicadas",
+     "teaches": "Build a cicada from fast buckling clicks into a resonant body.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.10.06"
+     ],
+     "sources": [
+      "Farnell 2010, '50 Insects: Cicada', pp. 560-561, 564-566"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: build a cicada from fast clicks into a resonant body; code checks the click rate and body resonance."
+    },
+    {
+     "id": "DESIGN.10.08",
+     "title": "Flying insects",
+     "teaches": "Make a buzzing wingbeat whose pitch and level move as the insect flies past.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Farnell 2010, '50 Insects: Flying Insects', pp. 559-560"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-CURVE: make a wingbeat buzz whose pitch and level move as it flies past; code checks the rise and fall in pitch and level."
+    },
+    {
+     "id": "DESIGN.10.09",
+     "title": "Purring and pulsing",
+     "teaches": "Pulse a tone on and off at slow rates so it reads as an animal rather than a machine.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R1.8"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-QUIZ: pulse a tone at slow rates and find where it reads as animal or machine; code records your rates and shows the even-versus-uneven timing."
+    },
+    {
+     "id": "DESIGN.10.10",
+     "title": "Chirps as percussion",
+     "teaches": "Use very fast falling pitch sweeps as percussive chirps.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R2.1"
+     ],
+     "status": "needs-source",
+     "interaction": "C-CURVE + C-GRID: make very fast falling chirps and play them as percussion; code checks sweep time and hit timing."
+    },
+    {
+     "id": "DESIGN.10.11",
+     "title": "Trills: repeats that become a tone",
+     "teaches": "Speed up a repeated note until it fuses into a buzz, and find where that happens.",
+     "does": "lab",
+     "requires": [
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Farnell 2010, '6.1 Gabor Limit for Duration; Hirsh Limit for Ordering', pp. 91",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R2.2"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-TAP: speed up a repeated note and press when it fuses into a buzz; code records your fusion rate and compares it to the usual range."
+    },
+    {
+     "id": "DESIGN.10.12",
+     "title": "Long slowly-varied phrases",
+     "teaches": "Write long gliding phrases that repeat with slow changes, like whale song.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.10.05"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R2.4"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ROLL + C-SPECTRO: write a long gliding phrase that repeats with slow changes; code checks repeats are similar but never identical."
+    },
+    {
+     "id": "DESIGN.10.13",
+     "title": "Speeding up and slowing down",
+     "teaches": "Change the speed of a creature sound and hear its character change completely.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.10.05",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Hyperrealism and magnification of subsonic sounds', pp. 86",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R2.6"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO + C-QUIZ: change the speed of a creature recording and describe the new character; code checks speed ratios and your answers to a short quiz."
+    },
+    {
+     "id": "DESIGN.10.14",
+     "title": "Footsteps",
+     "teaches": "Build footsteps from the heel-to-toe force pattern of a step on gravel, snow or wood.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8"
+     ],
+     "sources": [
+      "Farnell 2010, '49 Footsteps', pp. 547-555"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-MATCH: draw the heel-to-toe force of a step on gravel, snow or wood; code compares each step's envelope to a target."
+    },
+    {
+     "id": "DESIGN.10.15",
+     "title": "Robot voice from ring modulation",
+     "teaches": "Ring-modulate a voice-like tone for the classic robot voice.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.10.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Dalek Voice, pp. 121"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: ring-modulate a voice-like tone into a robot voice; code checks the sum and difference partials appear."
+    },
+    {
+     "id": "DESIGN.10.16",
+     "title": "Ghostly noises",
+     "teaches": "Program ghostly moans from noise, resonance and slow pitch movement.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Ghostly Noises, pp. 121"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: make a ghostly moan from noise, resonance and slow pitch movement; code checks the slow pitch drift and resonance."
+    },
+    {
+     "id": "DESIGN.10.17",
+     "title": "Chattering robot",
+     "teaches": "Make a robot's chatter from random pitch slides on an FM tone.",
+     "does": "synth",
+     "requires": [
+      "METHODS.2"
+     ],
+     "sources": [
+      "Farnell 2010, '57 R2D2', pp. 635-639"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRO: make robot chatter from random pitch slides on an FM tone; code checks slide count, range and randomness."
+    },
+    {
+     "id": "DESIGN.10.18",
+     "title": "Vocal sounds as material",
+     "teaches": "See the voice as raw material and learn ways designers use it beyond words.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Vocal sounds', pp. 80-81"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: hear four uses of voice beyond words and match each to its technique; code checks the matches."
+    },
+    {
+     "id": "DESIGN.10.19",
+     "title": "Many of one thing",
+     "teaches": "Turn one creature into a field of them by spreading many slightly different copies.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.10.06",
+      "SYNTH.9"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R3.1"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-METER: spread many slightly different copies of one creature into a field; code checks pitch and timing spread and stereo width."
+    },
+    {
+     "id": "DESIGN.10.20",
+     "title": "Near and far",
+     "teaches": "Use filtering, level and reverb so a call sounds close or far away.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.10.05",
+      "FX.5"
+     ],
+     "sources": [
+      "Farnell 2010, '5.2 Geometric Attenuation; Transmission and Absorption', pp. 60-62",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R3.5"
+     ],
+     "status": "partly",
+     "interaction": "C-ROOM + C-MATCH: set filtering, level and reverb so a call sounds near, then far; code compares each to near and far targets."
+    },
+    {
+     "id": "DESIGN.10.21",
+     "title": "An imaginary forest",
+     "teaches": "Layer invented creatures, distance and weather into a place that does not exist.",
+     "does": "project",
+     "requires": [
+      "DESIGN.10.19",
+      "DESIGN.10.20",
+      "DESIGN.8"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R3.7",
+      "Roads 2015, ch. 4 'Creating sound materials', 'Virtual soundscapes', pp. 83-84"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-ROOM: layer invented creatures, distance and weather into an imaginary forest; code checks layer count and distance cues. Atmosphere is your call."
+    },
+    {
+     "id": "DESIGN.10.22",
+     "title": "Checkpoint: a creature with a throat, a size and a mood",
+     "teaches": "Design one creature voice and change its size and mood with macros.",
+     "does": "project",
+     "requires": [
+      "DESIGN.10.04",
+      "DESIGN.10.05"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R1.C"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-RACK: design one creature voice with size and mood macros; code checks the macros move formants and pitch. Mood is judged by you."
+    }
+   ],
+   "interactive": "The creature lab shows a source-and-filter diagram, a spectrum with formant peaks marked, and a synth rack with size and mood macros. The learner builds voices, calls and insect sounds and moves them near and far. Code measures pitch curves, formant positions, pulse rates and distance cues such as level and brightness. Whether a creature feels alive or scary is left to the learner, with recorded calls to compare."
+  },
+  {
+   "id": "DESIGN.11",
+   "title": "Movement, illusion and the psychedelic",
+   "summary": "Sounds that move, shimmer, fool the ear or refuse to be classified, and what is and is not known about them.",
+   "lessons": [
+    {
+     "id": "DESIGN.11.01",
+     "title": "Movement keeps a sound alive",
+     "teaches": "Add slow change to tone, level and position so a sound never sits still.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Customizing Sounds, pp. 81-84",
+      "Pejrolo and Metcalfe 2017, 'Timbral Shape Over Time', pp. 43"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: add slow change to tone, level and pan; code checks all three move over thirty seconds."
+    },
+    {
+     "id": "DESIGN.11.02",
+     "title": "Several slow modulators at once",
+     "teaches": "Run several slow, unrelated modulators on different targets so the result drifts without repeating.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.11.01",
+      "SYNTH.6"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U19"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-FLOW: run several slow modulators on different targets; code checks rates are unrelated and the result does not repeat within a minute."
+    },
+    {
+     "id": "DESIGN.11.03",
+     "title": "Beating and roughness as texture",
+     "teaches": "Move two tones together and apart and use the beating and roughness as a design tool.",
+     "does": "lab",
+     "requires": [
+      "HEAR.7"
+     ],
+     "sources": [
+      "Farnell 2010, '6.1 Consonance, Harmony, and Roughness', pp. 87",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R4.2"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-ABX: move two tones together and apart and mark where beating turns to roughness; code records your points and shows the measured gap."
+    },
+    {
+     "id": "DESIGN.11.04",
+     "title": "The missing fundamental",
+     "teaches": "Hear a low pitch from upper harmonics alone, and use it to suggest bass on small speakers.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6"
+     ],
+     "sources": [
+      "Farnell 2010, '6.1 Phantom Fundamentals', pp. 86",
+      "Pejrolo and Metcalfe 2017, 'Missing Fundamental', pp. 50",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R4.3"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: remove the fundamental and name the pitch you hear; code checks your answer against the missing note."
+    },
+    {
+     "id": "DESIGN.11.05",
+     "title": "Pitches made between the ears",
+     "teaches": "Hear pitches that exist only when each ear gets a different signal.",
+     "does": "lab",
+     "requires": [
+      "HEAR.8"
+     ],
+     "sources": [
+      "Farnell 2010, '6.1 Huggins Binaural Pitch; Bilsen Band Edge Pitch', pp. 86"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: on headphones, report the pitch heard from two different ear signals; code checks your answer against the built pitch."
+    },
+    {
+     "id": "DESIGN.11.06",
+     "title": "Binaural beats: what is and is not shown",
+     "teaches": "Build binaural beats and learn what they are, and that claims about changing the brain go beyond the evidence in the text.",
+     "does": "lab",
+     "requires": [
+      "DESIGN.11.05"
+     ],
+     "sources": [
+      "Farnell 2010, '6.6 Binaural Beat Entrainment', pp. 109",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R5.4"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-QUIZ: build a binaural beat at a set rate, then answer what is and is not shown; code checks the rate and quiz. Brain claims are not scored."
+    },
+    {
+     "id": "DESIGN.11.07",
+     "title": "One line or two",
+     "teaches": "Alternate notes faster and wider until the ear splits them into two streams.",
+     "does": "lab",
+     "requires": [
+      "HEAR.9"
+     ],
+     "sources": [
+      "Farnell 2010, '6.1 Streaming; Streaming by Pitch; Van Noorden Ambiguity', pp. 92",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R4.5"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-TAP: speed up alternating notes and press when one line splits into two; code records your split point at each interval."
+    },
+    {
+     "id": "DESIGN.11.08",
+     "title": "The endless rise",
+     "teaches": "Build a tone from stacked octaves with faded ends so it seems to rise for ever.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.6",
+      "HEAR.11"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U23",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R5.1"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SPECTRUM: build stacked octaves with faded ends that loop up; code checks the octave spacing and fade curve make a seamless loop."
+    },
+    {
+     "id": "DESIGN.11.09",
+     "title": "The beat that never arrives",
+     "teaches": "Apply the same trick to tempo so a rhythm seems to speed up without end.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.11.08"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R5.2"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-TAP: build the endless-speedup rhythm and tap the beat you hear; code checks the layered tempos and records your taps."
+    },
+    {
+     "id": "DESIGN.11.10",
+     "title": "Movement in space: pan and Doppler",
+     "teaches": "Combine panning, level, filtering and a pitch shift so a sound seems to fly past.",
+     "does": "synth",
+     "requires": [
+      "FX.7"
+     ],
+     "sources": [
+      "Farnell 2010, '5.3 The Doppler Effect', pp. 67",
+      "Pejrolo and Metcalfe 2017, 'Doppler Shift', pp. 41-42"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-METER: combine pan, level, filter and pitch shift into a fly-by; code checks all four change together at the pass."
+    },
+    {
+     "id": "DESIGN.11.11",
+     "title": "Alien tones from inharmonic modulation",
+     "teaches": "Use FM and ring modulation at odd ratios for tones that sound alien.",
+     "does": "synth",
+     "requires": [
+      "METHODS.2"
+     ],
+     "sources": [
+      "Farnell 2010, '20 Technique 4 - Modulation', pp. 291-303",
+      "Pejrolo and Metcalfe 2017, 'Ring Modulation', pp. 84-85"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: set FM and ring-mod ratios that give inharmonic partials; code checks the ratios are non-integer."
+    },
+    {
+     "id": "DESIGN.11.12",
+     "title": "Shimmer from whole-tone sweeps",
+     "teaches": "Make a glittering, beaming texture from fast sweeps over a whole-tone chord.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.11.11",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Farnell 2010, '56 Transporter', pp. 629-633"
+     ],
+     "status": "partly",
+     "interaction": "C-CHORD + C-RACK: sweep fast over a whole-tone chord; code checks the chord's intervals and sweep rate."
+    },
+    {
+     "id": "DESIGN.11.13",
+     "title": "Voice, machine or instrument?",
+     "teaches": "Morph a sound between a voice, a machine and an instrument so it sits on the boundary.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.10",
+      "METHODS.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R5.6"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-ABX: morph a sound between voice, machine and instrument; code logs the morph position where you hear each change."
+    },
+    {
+     "id": "DESIGN.11.14",
+     "title": "Sounds with hidden causes",
+     "teaches": "Play with sounds whose source cannot be seen or guessed, the idea behind acousmatic music.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'The acousmatic school', pp. 84-86",
+      "Farnell 2010, '6.2 Acousmatic Sound', pp. 97"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: hear four sounds and guess their hidden causes, then reveal them; code checks guesses and shows how often you were wrong."
+    },
+    {
+     "id": "DESIGN.11.15",
+     "title": "Familiar made strange",
+     "teaches": "Put vowel filters on non-vocal sources and nearly-repeating rhythms so the familiar turns strange.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.11.14",
+      "DESIGN.10"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R5.7"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: hear a sound before and after a vowel filter and say what turned strange; code checks your choice against the labelled change."
+    },
+    {
+     "id": "DESIGN.11.16",
+     "title": "Sounds a listener cannot classify",
+     "teaches": "Learn how listeners match, classify and recognise sounds, and design to defeat that on purpose.",
+     "does": "read",
+     "requires": [
+      "DESIGN.11.14"
+     ],
+     "sources": [
+      "Farnell 2010, '6.2 Sound Cognition: Similarity, Matching, Classification, Identification, Recognition', pp. 93-96"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: put the steps of matching, classifying and recognising in order and pick which step a sound defeats; code checks both."
+    },
+    {
+     "id": "DESIGN.11.17",
+     "title": "Microsound inside a sound",
+     "teaches": "Build texture from events too short to hear one by one.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Inside a sound object: the domain of microsound', pp. 72-74"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-GRAIN: shorten grains until you stop hearing them one by one and answer a check; code records your threshold and checks the quiz."
+    },
+    {
+     "id": "DESIGN.11.18",
+     "title": "Silence as a sound",
+     "teaches": "Use near-silence and sudden silence as part of a design.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'The sound of silence', pp. 105-107",
+      "Farnell 2010, '6.2 Absence', pp. 97-98"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: hear passages with and without near-silence and label where silence does the work; code checks labels against marked gaps."
+    },
+    {
+     "id": "DESIGN.11.19",
+     "title": "Checkpoint: a psychedelic texture",
+     "teaches": "Design a texture that moves, shifts in space and bends at least two rules of hearing, and name the rules.",
+     "does": "project",
+     "requires": [
+      "DESIGN.11.02",
+      "DESIGN.11.07",
+      "DESIGN.11.15"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R5.C"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-SPECTRO: design a moving, spatial texture and name two hearing rules it bends; code checks movement and stereo change. You judge if the rules bend."
+    }
+   ],
+   "interactive": "The illusion lab shows a stereo panel that sends a different signal to each ear, a spectrum, a spectrogram and the synth rack with slow modulators. The learner builds beating, missing fundamentals, endless rises, stream splits and fly-bys, then designs psychedelic textures. Code builds each test exactly, measures what was played and records where the learner's own perception changes. The lab is plain about what is known: it scores the sound, not effects on the brain, and leaves taste to the learner."
+  },
+  {
+   "id": "DESIGN.12",
+   "title": "Resampling and a design workflow",
+   "summary": "Bouncing and processing again, recreating sounds, choosing and keeping a personal library.",
+   "lessons": [
+    {
+     "id": "DESIGN.12.01",
+     "title": "Bounce a sound and play it back",
+     "teaches": "Record a patch's output to audio so it can be edited and processed like a sample.",
+     "does": "daw",
+     "requires": [
+      "SAMPLE.5"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-SCOPE: bounce a patch to audio and play it back; code checks the bounce exists and matches the live sound."
+    },
+    {
+     "id": "DESIGN.12.02",
+     "title": "Pitch a bounce down an octave",
+     "teaches": "Re-pitch a bounce and hear its length and texture stretch.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.12.01",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-SPECTRUM: pitch a bounce down an octave; code checks the length doubled and the spectrum moved down."
+    },
+    {
+     "id": "DESIGN.12.03",
+     "title": "Process, bounce, process again",
+     "teaches": "Build a sound in passes, freezing each stage so its order is fixed.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.12.01",
+      "FX.10"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E8.5"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-FLOW: build a sound in three passes, freezing each; code checks three bounces exist in order and each differs from the last."
+    },
+    {
+     "id": "DESIGN.12.04",
+     "title": "A growl from one note",
+     "teaches": "Resample one bass note through filters and distortion, re-pitch it and chop it into a growl.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.12.03",
+      "DESIGN.2"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-SPECTRO: resample one bass note through filter and drive, re-pitch and chop it; code checks the chops' pitches and lengths."
+    },
+    {
+     "id": "DESIGN.12.05",
+     "title": "Distortion twice",
+     "teaches": "Resample through distortion twice and hear what each pass adds.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.12.03",
+      "FX.3"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-SPECTRUM: resample through distortion twice; code compares harmonics after each pass and shows what was added."
+    },
+    {
+     "id": "DESIGN.12.06",
+     "title": "A bounce becomes a wavetable",
+     "teaches": "Turn a bounced sound into a wavetable and play it back as an oscillator.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.12.01",
+      "METHODS.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-RACK: turn a bounce into a wavetable and play it; code checks frames load and the scan is smooth."
+    },
+    {
+     "id": "DESIGN.12.07",
+     "title": "Freeze a reverb tail into a pad",
+     "teaches": "Capture a reverb tail and loop it into a pad.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.12.01",
+      "FX.5"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-SCOPE: capture a reverb tail and loop it into a pad; code checks the loop point has no jump."
+    },
+    {
+     "id": "DESIGN.12.08",
+     "title": "Committing as a way to finish",
+     "teaches": "Commit to bounced sounds so decisions stay made and tracks get finished.",
+     "does": "read",
+     "requires": [
+      "DESIGN.12.03"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling",
+      "Farnell 2010, '16.10 Expediency; Flow', pp. 262-263"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: answer a check on why committing helps finish, then commit one track; code checks the quiz and that the track is now audio."
+    },
+    {
+     "id": "DESIGN.12.09",
+     "title": "Recreating a sound by ear",
+     "teaches": "Take a target sound apart by ear, write down its parts and rebuild it with no hints.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.1"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming New Timbres, pp. 122-125",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E9.1"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-RACK: write down a target's parts, then rebuild it with no hints; code scores the spectral and envelope match."
+    },
+    {
+     "id": "DESIGN.12.10",
+     "title": "Recreating from a preset as an answer key",
+     "teaches": "Rebuild a preset by ear, then open it and compare your choices with its settings.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.12.09",
+      "SYNTH.13"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E9.2"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RECIPE + C-MATCH: rebuild a preset by ear, then open it and compare settings side by side; code scores your match and lists differences."
+    },
+    {
+     "id": "DESIGN.12.11",
+     "title": "Making it yours",
+     "teaches": "Change a recreated sound step by step until it is a new sound of your own.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.12.09"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E9.3",
+      "Snoman 2009, ch. 4 Programming Basics, pp. 86-87"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-SPECTRUM: change a recreated sound step by step; code checks it moves far enough from the original. Whether it is yours is your call."
+    },
+    {
+     "id": "DESIGN.12.12",
+     "title": "General programming tips",
+     "teaches": "Collect the habits that make patches faster to build and easier to reuse.",
+     "does": "read",
+     "requires": [
+      "DESIGN.12.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 General Programming Tips, pp. 125-126"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match ten programming habits to the problem each solves; code checks the matches."
+    },
+    {
+     "id": "DESIGN.12.13",
+     "title": "Choosing a kick: start, body, tail",
+     "teaches": "Judge kick samples by their start, body and tail, and pick a snare to match.",
+     "does": "lab",
+     "requires": [
+      "DESIGN.7"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X5 Choosing and keeping sounds",
+      "Patchwalk plan (not a book): IMPACTS.md T1.1"
+     ],
+     "status": "needs-source",
+     "interaction": "C-SCOPE + C-ABX: rate kick samples by start, body and tail, then pick a snare; code shows measured lengths. Your pick is your judgement."
+    },
+    {
+     "id": "DESIGN.12.14",
+     "title": "A small kit you know",
+     "teaches": "Build and learn a small set of sounds instead of searching a huge folder.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.12.13"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X5 Choosing and keeping sounds"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-QUIZ: build a small kit, then name each sound blind; code checks your answers."
+    },
+    {
+     "id": "DESIGN.12.15",
+     "title": "Naming and tagging a personal library",
+     "teaches": "Name, tag and set macros consistently so a sound can be found and reused.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.12.14"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E9.4",
+      "Patchwalk plan (not a book): CURRICULUM.md X5 Choosing and keeping sounds"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO + C-QUIZ: name, tag and set macros for five sounds, then search for one; code checks naming rules and that the search finds it."
+    },
+    {
+     "id": "DESIGN.12.16",
+     "title": "Sample libraries and their limits",
+     "teaches": "Weigh what sample libraries offer against what they take away from a sound designer.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Sample libraries', pp. 86-87"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: weigh what sample libraries give and take in four cases; code checks your answers against the reading."
+    },
+    {
+     "id": "DESIGN.12.17",
+     "title": "Recorded sound as material",
+     "teaches": "Treat recordings of instruments and objects as raw material for design.",
+     "does": "read",
+     "requires": [
+      "DESIGN.12.16"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Concrete sound material; Orchestral instrument sounds', pp. 80-82"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: hear an object recording and list ways to use it as material; code checks the list against a set of techniques."
+    },
+    {
+     "id": "DESIGN.12.18",
+     "title": "Analogue and digital sources compared",
+     "teaches": "Hear what analogue waveforms, modulation and emulation bring, and what digital synthesis adds.",
+     "does": "read",
+     "requires": [
+      "METHODS.1"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Analog synthesis; Digital synthesis', pp. 87-96"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: hear analogue and digital versions of one sound, guess which is which, then answer a check; code scores both."
+    },
+    {
+     "id": "DESIGN.12.19",
+     "title": "Final project: a sound palette for one track",
+     "teaches": "Design the full palette for one psychedelic bass track: drums, sub, mid bass, lead, pad, textures and transitions.",
+     "does": "project",
+     "requires": [
+      "DESIGN.12.15",
+      "DESIGN.12.04",
+      "DESIGN.11",
+      "DESIGN.7",
+      "DESIGN.6"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E9",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U1-U28"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-STUDIO: design a full palette for one track; code checks every slot is filled, tuned and below clipping. Whether it fits is your call."
+    }
+   ],
+   "interactive": "The resampling lab shows the built-in DAW with a bounce button, a clip view and a generation list where each bounce is drawn as a card with its spectrum. The learner bounces, re-pitches, processes and recreates sounds, then builds a small library and a full palette. Code checks bounce settings, pitch and length changes, spectrum matches against presets and library tags. Taste and whether a palette fits a track stay with the learner, with a reference track to compare."
+  }
+ ],
+ "gaps": [
+  "No book in the folder covers the bass-music sounds at the centre of the learner's taste: reese, wobble, neuro, growl, talking bass and resampling chains. A sound-design book on modern bass music (for example a Serum or bass-design guide) would fill DESIGN.2 and DESIGN.12.",
+  "Glitch effects, stutters, tape stops and reverse effects (DESIGN.7) have no text; an effects or glitch-production book would fill them.",
+  "Illusions such as Shepard tones and endless accelerations (DESIGN.11) need a psychoacoustics text (Deutsch, Bregman or Moore).",
+  "Animal-sound lessons beyond Farnell's five practicals (purring, bat chirps, whale song, choruses) need a bioacoustics text (Fletcher; Bradbury and Vehrencamp).",
+  "Impact lessons T1, T2.5, T6 and T7 from IMPACTS.md need an acoustics or groove text for their explanations.",
+  "Choosing, naming and keeping sounds (X5) and resampling (X6) rest on the owner's plan, not a book; a production workflow book would help.",
+  "Snoman 2009 is older and genre-centred; its recipes are a starting point and say nothing about glitch-hop, psydub or breakbeat sound design specifically."
+ ]
+}

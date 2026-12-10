@@ -1,0 +1,3914 @@
+{
+ "track": "MIX",
+ "title": "Mixing (using the tools in a mix)",
+ "summary": "How to turn a finished arrangement into a balanced, clear, deep and exciting mix at home: hearing reliably, preparing the session, balancing, then using EQ, dynamics, space, width and automation for a reason, with special care for the low end of bass music. How each processor works is taught in FX; this track is about using them in a mix.",
+ "units": [
+  {
+   "id": "MIX.1",
+   "title": "Monitoring for mixing",
+   "summary": "Hearing your mix reliably at home before trying to change it.",
+   "lessons": [
+    {
+     "id": "MIX.1.01",
+     "title": "What a mix is for",
+     "teaches": "A mix serves the music: balance, clarity, depth, width and impact, so that the most important parts reach the listener. You will be able to name the six elements a mix is judged on.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'The Six Elements of a Mix', pdf pp. 64-69",
+      "Senior 2011, ch. 20 'Conclusion', p. 301",
+      "Roads 2015, ch. 12 'The art of mixing', 'What is mixing?', pp. 369-372"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: hear five short mix examples and tag each with the mix element it shows most; code checks your six labels."
+    },
+    {
+     "id": "MIX.1.02",
+     "title": "Hear before you process",
+     "teaches": "Most weak mixes come from not hearing the problem, not from the wrong plug-in. Learn why the course starts with listening rather than with EQ.",
+     "does": "read",
+     "requires": [
+      "MIX.1.01"
+     ],
+     "sources": [
+      "Senior 2011, part 1 introduction 'Hearing and Listening', pp. 1-2",
+      "Senior 2011, ch. 1 'Using Nearfield Monitors', p. 3"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort ten mix problems into 'listening problem' or 'tool problem'; code scores the sort and replays any example you got wrong."
+    },
+    {
+     "id": "MIX.1.03",
+     "title": "Nearfield speakers for mixing",
+     "teaches": "Why mix engineers rely on small speakers close to them, and what to value when choosing them: an even response, accuracy over loudness, studio monitors over hi-fi.",
+     "does": "read",
+     "requires": [
+      "MIX.1.02",
+      "ROOM.1"
+     ],
+     "sources": [
+      "Senior 2011, ch. 1 'Using Nearfield Monitors', 'Choosing Your Weapons', pp. 3-5",
+      "Owsinski 2013, ch. 2 'Monitoring', 'Monitors: Which Ones?', pdf pp. 34-36"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare drawn frequency-response curves of four speakers and pick the most even one; code checks your choice."
+    },
+    {
+     "id": "MIX.1.04",
+     "title": "Ported speakers and a low end you cannot trust",
+     "teaches": "A port lifts the bass on a graph but makes notes ring, smears kick attacks and makes some bass notes louder than others. Hear the effect on low sine tones and learn to allow for it.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 1 'Using Nearfield Monitors', 'Ported Speakers and Frequency Response', pp. 5-9",
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Coping With Cheap Ported Speakers', pp. 48-49"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-SPECTRUM: play low sine tones through a ported and sealed speaker model; mark which notes ring on; code checks against the modelled port frequency."
+    },
+    {
+     "id": "MIX.1.05",
+     "title": "Setting up speakers for mixing: a checklist",
+     "teaches": "Solid stands, equal distances, tweeters at ear height and aimed at you, a triangle with you, polarity checked. Work through the list in your own room.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 1 'Using Nearfield Monitors', 'Positioning the Speakers', pp. 9-16",
+      "Owsinski 2013, ch. 2 'Monitoring', 'Basic Monitor Setup', pdf pp. 37-41"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: drag two speakers and a chair into an equal triangle with tweeters at ear height; code measures distances and angles and ticks each checklist item."
+    },
+    {
+     "id": "MIX.1.06",
+     "title": "What a small room does to your mix",
+     "teaches": "Early reflections cause comb filtering and room resonances pile up bass in some places and remove it in others, so your mix decisions follow the room. Learn the symptoms a mixer should recognise.",
+     "does": "read",
+     "requires": [
+      "MIX.1.05",
+      "ROOM.3"
+     ],
+     "sources": [
+      "Senior 2011, ch. 1 'Using Nearfield Monitors', 'Dealing With Acoustic Reflections; Tackling Room Resonances', pp. 16-28",
+      "Owsinski 2013, ch. 2 'Monitoring', 'Overcoming Potential Acoustic Problems', pdf p. 33"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: move the chair in a drawn room and watch bass peaks and dips change; label three symptoms; code checks the labels."
+    },
+    {
+     "id": "MIX.1.07",
+     "title": "Can EQ fix the room?",
+     "teaches": "Equalizing the speakers cannot remove room resonances, because they change with position and time. Learn what monitor EQ can and cannot do, and when treatment is the better spend.",
+     "does": "read",
+     "requires": [
+      "MIX.1.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 1 'Using Nearfield Monitors', 'Can Equalization Correct the Effects of Room Modes?', pp. 25-26",
+      "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'Monitor Equalization?', p. 176"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: apply an EQ to a room mode, then move the listener and watch the fix fail; answer why; code checks your answer."
+    },
+    {
+     "id": "MIX.1.08",
+     "title": "A subwoofer: help or harm?",
+     "teaches": "A subwoofer can extend the bottom octave but is easy to set too loud or in the wrong place. Learn how mixers set one up and why many mix without.",
+     "does": "read",
+     "requires": [
+      "MIX.1.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 1 'Using Nearfield Monitors', 'Using A Subwoofer', p. 18",
+      "Owsinski 2013, ch. 2 'Monitoring', 'Three Steps to Adding a Subwoofer', pdf pp. 41-42",
+      "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'Bass Management', pp. 174-175"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label a drawn sub setup with crossover, level and position; code checks the labels and flags a sub set too loud."
+    },
+    {
+     "id": "MIX.1.09",
+     "title": "One small speaker in mono",
+     "teaches": "A single small full-range speaker shows the midrange most listeners hear and makes level judgements easier. Use a mono small-speaker check to set lead and bass levels.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 2 'Supplementary Monitoring', 'The Ghost of the Auratone 5C Super Sound Cube', pp. 32-40"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-ABX: set lead and bass levels on a simulated small mono speaker; code measures how far your levels moved from your full-range settings."
+    },
+    {
+     "id": "MIX.1.10",
+     "title": "Headphones as a mixing check",
+     "teaches": "Headphones remove the room and reveal clicks, noise and processing side effects, but exaggerate stereo. Learn what to check on headphones and what not to trust.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.03",
+      "ROOM.2"
+     ],
+     "sources": [
+      "Senior 2011, ch. 2 'Supplementary Monitoring', 'Headphones', pp. 41-44",
+      "Owsinski 2013, ch. 2 'Monitoring', 'Mixing on Headphones', pdf p. 43"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: listen on headphones for planted clicks, noise and over-wide parts in a mix; code checks which faults you found and where."
+    },
+    {
+     "id": "MIX.1.11",
+     "title": "The worst-case speaker",
+     "teaches": "A cheap boombox-type speaker shows what your mix sounds like at its worst. Learn to use one briefly, without mixing to it.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.09"
+     ],
+     "sources": [
+      "Senior 2011, ch. 2 'Supplementary Monitoring', 'Grotboxes', pp. 44-46"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: hear one mix through a simulated cheap speaker and pick which parts vanished; code checks your picks against measured band loss."
+    },
+    {
+     "id": "MIX.1.12",
+     "title": "Listening level changes your judgement",
+     "teaches": "The ear's balance between bass, mids and treble shifts with level, so a mix set loud sounds thin quietly. Compare one mix at three levels and note what changes.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.02",
+      "HEAR.4"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Monitoring Level', pp. 60-62",
+      "Owsinski 2013, ch. 2 'Monitoring', 'How Loud (Or Soft) Should I Listen?', pdf pp. 43-44",
+      "Snoman 2009, ch. 19 'Mixing', 'Hearing Limitations', pp. 364-365"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: play one mix at three measured levels and mark what changed in bass and treble; code confirms the level steps."
+    },
+    {
+     "id": "MIX.1.13",
+     "title": "One fixed monitor level",
+     "teaches": "Working at a known, repeatable monitor level makes loudness and tone judgements comparable from day to day. Mark a reference position on your volume control with a meter and test signal.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.12",
+      "ACOU.3"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Sound Pressure Level (dB SPL)', p. 62",
+      "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'What is a Calibrated Monitor System?', pp. 165-170"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: play pink noise, turn your volume until the meter reads the target, and mark the knob position; code confirms the reading."
+    },
+    {
+     "id": "MIX.1.14",
+     "title": "Fatigue, breaks and fresh ears",
+     "teaches": "Ears adapt to what they hear, so long sessions drift. Learn the habits that keep judgement fresh: breaks, quiet listening, moving on and coming back.",
+     "does": "read",
+     "requires": [
+      "MIX.1.12",
+      "HEAR.12"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Breaks and Hearing Fatigue', pp. 58-60",
+      "Owsinski 2013, ch. 3 'Mix Preparation', 'Take Frequent Breaks', pdf p. 62",
+      "Snoman 2009, ch. 19 'Mixing', p. 394"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: build a two-hour session plan with breaks and quiet listening; code checks breaks are spaced and your listening level stays within limits."
+    },
+    {
+     "id": "MIX.1.15",
+     "title": "Switching between monitoring systems",
+     "teaches": "Each system hides something, so mixers move between nearfields, a small speaker and headphones on purpose. Plan when in a session to switch and what to listen for on each.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.09",
+      "MIX.1.10"
+     ],
+     "sources": [
+      "Senior 2011, ch. 2 'Supplementary Monitoring', 'Cut to the Chase', pp. 45-46",
+      "Owsinski 2013, ch. 2 'Monitoring', 'Listening on Multiple Monitors', pdf pp. 45-46"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: switch one mix across four monitoring systems and match each system to what it reveals; code checks your matches."
+    },
+    {
+     "id": "MIX.1.16",
+     "title": "The mono check",
+     "teaches": "Folding a mix to mono shows parts that vanish or jump in level. Fold your own track to mono with the Utility device and list what changes.",
+     "does": "daw",
+     "requires": [
+      "MIX.1.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 2 'Supplementary Monitoring', 'Balance Judgments and Mono Compatibility', pp. 35-36",
+      "Owsinski 2013, ch. 2 'Monitoring', 'Listening in Mono', pdf p. 47"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-METER: fold your track to mono with Utility and list parts that drop; code measures each part's mono level change to check your list."
+    },
+    {
+     "id": "MIX.1.17",
+     "title": "A spectrum analyser as a second opinion",
+     "teaches": "An analyser can show low-frequency content your speakers cannot play, but only once you know how it reads. Compare what you hear and what it shows on a familiar track.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Spectrum Analysis and Metering', pp. 49-51",
+      "Katz 2002, ch. 16 'Analog and Digital Processing', 'FFT Measurements', pp. 198-199"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: mark the lowest note you can hear in a familiar track, then compare with the analyser; code shows the content your speakers miss."
+    },
+    {
+     "id": "MIX.1.18",
+     "title": "Watching the speaker cones",
+     "teaches": "Large woofer movement with little audible bass warns of subsonic energy wasting headroom. Learn what cone movement can and cannot tell you.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Watch Those Cones!', pp. 51-53"
+     ],
+     "status": "sourced",
+     "interaction": "C-WAVESIM + C-QUIZ: watch a drawn woofer move with and without subsonic energy; pick which clip wastes headroom; code checks against measured sub-20 Hz energy."
+    },
+    {
+     "id": "MIX.1.19",
+     "title": "Averaging the room for the low end",
+     "teaches": "When the room is uneven, listening to the bass from several positions, even outside the door, gives a fairer picture than the chair alone. Try it on a kick-and-bass loop.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Averaging the Room', p. 49"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: move the listener to four spots, including the doorway, and read bass level at each; code averages them and compares with the chair alone."
+    },
+    {
+     "id": "MIX.1.20",
+     "title": "The car test and other outside checks",
+     "teaches": "Listening in a car, on earbuds and on a friend's system shows how a mix travels. Learn what each check is good for and why not to chase one system.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.15"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Averaging the Room', p. 49",
+      "Owsinski 2013, ch. 2 'Monitoring', 'Listening on Multiple Monitors', pdf pp. 45-46"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-QUIZ: hear a mix through car, earbud and hi-fi simulations and match each check to its purpose; code scores your matches."
+    },
+    {
+     "id": "MIX.1.21",
+     "title": "Your bass is not everyone's bass",
+     "teaches": "Your room and speakers give you one version of the low end; listeners get many others. Learn why bass-music mixers check the low end several ways before trusting it.",
+     "does": "read",
+     "requires": [
+      "MIX.1.04",
+      "MIX.1.19"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', pp. 47-48",
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Cut to the Chase', pp. 54-55"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: compare drawn low-end curves from five playback systems and answer which bass decisions are safe; code checks your answers."
+    },
+    {
+     "id": "MIX.1.22",
+     "title": "Checkpoint: can you trust what you hear?",
+     "teaches": "A short check on speaker setup, room problems, listening level and the four monitoring systems.",
+     "does": "quiz",
+     "requires": [
+      "MIX.1.05",
+      "MIX.1.06",
+      "MIX.1.15",
+      "MIX.1.12"
+     ],
+     "sources": [
+      "Senior 2011, ch. 1 'Using Nearfield Monitors', 'Cut to the Chase', pp. 29-30",
+      "Senior 2011, ch. 2 'Supplementary Monitoring', 'Cut to the Chase', pp. 45-46"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: answer questions and listening tests on setup, rooms, level and monitoring systems; code scores each and sends weak topics to review."
+    }
+   ],
+   "interactive": "A top-down room drawing (C-ROOM) shows your speakers, your chair and the walls, with reflections and bass build-up drawn as you drag things around. You switch the same short mix between nearfields, a small mono speaker, headphones and a cheap speaker, and answer what changed. The meters and analyser report levels and low-frequency content; the app cannot tell you whether your real room sounds good, so it asks you to judge against a reference track."
+  },
+  {
+   "id": "MIX.2",
+   "title": "Preparing a mix",
+   "summary": "Organising, cleaning and correcting a session before balancing it.",
+   "lessons": [
+    {
+     "id": "MIX.2.01",
+     "title": "Start afresh: a clean copy of the session",
+     "teaches": "Save a separate mix version, clear out unused parts and reset stray processing so you mix on purpose. Set up your own track this way.",
+     "does": "daw",
+     "requires": [
+      "MIX.1.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 5 'Essential Groundwork', 'Starting Afresh', pp. 81-82",
+      "Owsinski 2013, ch. 3 'Mix Preparation', 'Make a Session File Copy', pdf p. 48"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: save a mix copy, delete unused tracks and reset stray plug-ins; the checklist ticks as code finds no muted, empty or leftover items."
+    },
+    {
+     "id": "MIX.2.02",
+     "title": "Names, colours and markers",
+     "teaches": "Clear names, colour groups and section markers make every later move faster. Label a whole session.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 5 'Essential Groundwork', 'Enhancing Navigation', pp. 82-84",
+      "Owsinski 2013, ch. 3 'Mix Preparation', 'Insert Section Markers', pdf p. 54"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: name, colour and mark every section of a session; code checks no default names remain and that markers match the song's sections."
+    },
+    {
+     "id": "MIX.2.03",
+     "title": "Groups, buses and effect returns from the start",
+     "teaches": "Setting up drum, bass and music groups and a few shared effect returns before balancing keeps the mix tidy. Build a starting template.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.02",
+      "FX.10"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 3 'Mix Preparation', 'Create Groups and Subgroups; Create Effects Channels', pdf pp. 55-59"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-FLOW: route parts into drum, bass and music groups with two effect returns; code reads the routing and confirms each part's path."
+    },
+    {
+     "id": "MIX.2.04",
+     "title": "Listen through before touching anything",
+     "teaches": "Play the whole track and note its parts, sections, problems and what it should feel like. Write a one-page plan for a mix.",
+     "does": "lab",
+     "requires": [
+      "MIX.2.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 5 'Essential Groundwork', 'Project Reconnaissance', pp. 84-86",
+      "Owsinski 2013, ch. 3 'Mix Preparation', 'Make Your Decisions', pdf p. 53"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-PROJECT: play the whole track and mark sections, parts and problems on the timeline; code checks every section is marked and noted."
+    },
+    {
+     "id": "MIX.2.05",
+     "title": "Splitting one part by section",
+     "teaches": "Moving a part's sections onto separate tracks lets each section get its own level and processing without automation. Split a lead that changes between verse and drop.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 5 'Essential Groundwork', 'Multing', pp. 86-87"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: split a lead's verse and drop onto separate tracks; code checks the clips line up exactly and nothing was lost or doubled."
+    },
+    {
+     "id": "MIX.2.06",
+     "title": "Cleaning up: noises, clicks and bad fades",
+     "teaches": "Remove clicks, count-ins, stray noises and cut-off fades before mixing so they are not amplified later. Clean a set of audio clips.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.04",
+      "SAMPLE.1"
+     ],
+     "sources": [
+      "Senior 2011, ch. 5 'Essential Groundwork', 'Correction Time!', pp. 87-88",
+      "Owsinski 2013, ch. 3 'Mix Preparation', 'Check the Fades; Eliminate Noises', pdf p. 50",
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Cleanup', pdf pp. 189-197"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-SCOPE: find and remove planted clicks, count-ins and cut-off fades; code detects which faults remain and shows them on the waveform."
+    },
+    {
+     "id": "MIX.2.07",
+     "title": "Timing is relative: pick a reference",
+     "teaches": "Tightness is heard between parts, so choose one part (usually the drums) as the timing reference and fit others to it. Find the loosest part in a loop.",
+     "does": "lab",
+     "requires": [
+      "MIX.2.04",
+      "RHYTHM.1"
+     ],
+     "sources": [
+      "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'Timing: A Relative Perception', pp. 90-92"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP + C-GRID: listen to a four-part loop and pick the loosest part; code measures each part's timing against the drums and checks your pick."
+    },
+    {
+     "id": "MIX.2.08",
+     "title": "Tightening timing without killing the groove",
+     "teaches": "Edit only what sounds late or early in context, listen from a couple of bars before, and watch where notes end, especially bass notes.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.07",
+      "RHYTHM.5"
+     ],
+     "sources": [
+      "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'Tightening the Timing; When Nothing Grooves', pp. 92-94",
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Adjust the Timing', pdf pp. 197-199"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-TAP: move only the notes that sound off; code shows each note's distance from the drum hits and flags notes you made too rigid."
+    },
+    {
+     "id": "MIX.2.09",
+     "title": "Hiding edit points",
+     "teaches": "Cuts disappear in silences, in noisy sounds and just before loud hits. Practise placing edits where they cannot be heard.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.08",
+      "SAMPLE.1"
+     ],
+     "sources": [
+      "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'Camouflaging Your Edit Points', pp. 94-97"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-ABX: place five edits in a clip; code checks whether each cut falls in silence, noise or before a hit, then you try to hear them."
+    },
+    {
+     "id": "MIX.2.10",
+     "title": "Choosing crossfades",
+     "teaches": "Different crossfade shapes suit different joins. Compare equal-gain and equal-power fades on the same edit.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.09"
+     ],
+     "sources": [
+      "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'Choosing Crossfade Types', p. 98"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-METER: apply equal-gain and equal-power fades to the same join; code measures the level dip at each and you pick the smoother one."
+    },
+    {
+     "id": "MIX.2.11",
+     "title": "Time-stretching to fill gaps",
+     "teaches": "A small stretch can close a gap or lengthen a note where an edit cannot. Learn when the stock stretch is good enough.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.09",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'The Role of Time-Stretching', pp. 97-98"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-ABX: stretch a note to fill a gap, then listen for artefacts; code checks the gap closed and you judge whether the stretch is heard."
+    },
+    {
+     "id": "MIX.2.12",
+     "title": "Tuning as a mix problem",
+     "teaches": "Out-of-tune notes make a mix sound cheap. Line up the perceived centre of each note, leave natural slides alone, and avoid processing noisy or chordal sounds.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.04",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'Tuning Adjustment', pp. 99-105",
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Pitch Correction', pdf pp. 199-201"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-STAFF: tune five flagged notes to their centre; code measures each note's pitch in cents and checks slides were left alone."
+    },
+    {
+     "id": "MIX.2.13",
+     "title": "Comping the best take",
+     "teaches": "Build one strong performance from several takes by choosing phrase by phrase. Comp a lead from three passes.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 7 'Comping and Arrangement', 'Comping', pp. 107-110",
+      "Owsinski 2013, ch. 3 'Mix Preparation', 'Comp Your Tracks', pdf p. 51"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-ABX: choose the best phrase from three takes for each line of a lead; code checks the comp has no gaps or clicks; the choices are yours."
+    },
+    {
+     "id": "MIX.2.14",
+     "title": "Clearing clutter before mixing",
+     "teaches": "Parts that fight for the same space or clash in tone are often better muted than fixed. Decide what to remove from a crowded section.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.04",
+      "ARRANGE.1"
+     ],
+     "sources": [
+      "Senior 2011, ch. 7 'Comping and Arrangement', 'Clear Out the Clutter; Clashing Timbres', pp. 110-113",
+      "Owsinski 2013, ch. 5 'The Balance Element', 'Conflicting Instruments', pdf pp. 71-73"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-MIXER: mute parts in a crowded section until the clash clears; code measures the overlap between parts before and after each mute."
+    },
+    {
+     "id": "MIX.2.15",
+     "title": "Adding detail at mixdown",
+     "teaches": "Small additions, such as a fill, a drop-out or an ear-catching effect, can lift a section. Add three details to a loop-based track.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.14"
+     ],
+     "sources": [
+      "Senior 2011, ch. 7 'Comping and Arrangement', 'The Drop Chorus; Adding Detail', pp. 113-115"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-PROJECT: add a fill, a drop-out and an effect to a loop-based track; code checks three changes exist; whether they lift the section is yours."
+    },
+    {
+     "id": "MIX.2.16",
+     "title": "Gain staging: healthy levels through the chain",
+     "teaches": "Keep each track and bus at sensible levels so plug-ins behave and the master never clips. Set a whole session so the master peaks with room to spare.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.01",
+      "ACOU.3"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Gain Staging; Subgroups; Headroom', pdf pp. 209-212",
+      "Katz 2002, ch. 5 'Decibels for Dummies', 'Headroom and Cushion', pp. 64-66"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-METER: set every track and bus so the master peaks below -6 dBFS; code reads each meter and flags any stage that clips."
+    },
+    {
+     "id": "MIX.2.17",
+     "title": "Watch the master meter as tracks are added",
+     "teaches": "Each added part raises the total level; bass and kick raise it most. Add tracks one by one and note the master peak each time.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.16"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Headroom', pdf p. 212",
+      "Katz 2002, ch. 5 'Decibels for Dummies', pp. 61-64"
+     ],
+     "status": "partly",
+     "interaction": "C-MIXER + C-METER: add tracks one at a time and predict the master peak each time; code logs the real peak and scores your guesses."
+    },
+    {
+     "id": "MIX.2.18",
+     "title": "Where you turn it down matters",
+     "teaches": "Lowering a clip, a channel fader or the bus gives the same level but different results for anything after it. Compare the three before a compressor.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.16",
+      "FX.2"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Gain Staging', pdf pp. 209-211"
+     ],
+     "status": "partly",
+     "interaction": "C-COMP + C-METER: lower a clip, a fader and a bus by the same amount before a compressor; code shows the gain reduction each produced."
+    },
+    {
+     "id": "MIX.2.19",
+     "title": "Getting yourself ready",
+     "teaches": "Notes, a comfortable seat, a reference to calibrate your ears and a plan to stay focused all help. Make a pre-mix routine.",
+     "does": "read",
+     "requires": [
+      "MIX.2.01"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 3 'Mix Preparation', 'Personal Preparation', pdf pp. 60-62"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-QUIZ: build a pre-mix routine from a list of steps and put them in order; code checks the order and saves it as your checklist."
+    },
+    {
+     "id": "MIX.2.20",
+     "title": "Replacing and adding drum sounds",
+     "teaches": "A sample layered or substituted for a weak drum changes its tone without touching the rest. Learn to line up added hits by hand to avoid phase problems.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.08",
+      "ACOU.4"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Sound Replacement', pdf pp. 201-204",
+      "Senior 2011, ch. 12 'Beyond EQ', 'Cut to the Chase', pp. 200-201"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-STUDIO: line up a sample under a weak snare by hand; code measures the timing offset and polarity and shows any low-end cancellation."
+    },
+    {
+     "id": "MIX.2.21",
+     "title": "Project: prepare a session for mixing",
+     "teaches": "Take one of your own tracks from messy to ready: clean copy, names, colours, groups, returns, cleanup, timing and tuning checked, and a written plan.",
+     "does": "project",
+     "requires": [
+      "MIX.2.03",
+      "MIX.2.06",
+      "MIX.2.08",
+      "MIX.2.16"
+     ],
+     "sources": [
+      "Senior 2011, ch. 5 'Essential Groundwork', 'Assignment', p. 88",
+      "Owsinski 2013, ch. 3 'Mix Preparation', pdf pp. 48-62"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-STUDIO: prepare your own track for mixing; code checks names, colours, groups, returns, clicks and master headroom, and asks you for the plan."
+    }
+   ],
+   "interactive": "A messy lesson session opens in the built-in DAW (C-STUDIO) with a checklist beside it. Each item, such as naming, grouping, cleaning clicks or setting levels, ticks itself when code detects it is done: tracks named, buses routed, clicks gone, master peak below the ceiling. Timing and tuning fixes are measured against the grid and pitch, while the musical feel stays your call."
+  },
+  {
+   "id": "MIX.3",
+   "title": "Balance",
+   "summary": "Setting levels so everything important can be heard, before any processing.",
+   "lessons": [
+    {
+     "id": "MIX.3.01",
+     "title": "Balance is the mix",
+     "teaches": "If the balance is wrong nothing else matters; most processing in a mix exists to make a balance hold. Learn to ask 'can I hear everything properly?'.",
+     "does": "read",
+     "requires": [
+      "MIX.1.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', pp. 119-120",
+      "Owsinski 2013, ch. 5 'The Balance Element', pdf pp. 71-82",
+      "Senior 2011, ch. 15 'Toward Fluent Balancing', pp. 225-226"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: hear the same mix with three balances and say which parts you cannot hear in each; code checks against the levels it changed."
+    },
+    {
+     "id": "MIX.3.02",
+     "title": "Start with the most important section",
+     "teaches": "Balance the section that matters most first, often the main drop, then fit the rest around it. Choose it in your track.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'Start with the Most Important Section', pp. 119-121"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: pick the section to balance first and mark it; code checks it is the loudest or densest section and asks you to explain your choice."
+    },
+    {
+     "id": "MIX.3.03",
+     "title": "Start with the most important part",
+     "teaches": "Add parts in order of importance so the key parts keep their space. Rank the parts of a track before touching a fader.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'Start with the Most Important Instrument', pp. 121-124",
+      "Owsinski 2013, ch. 5 'The Balance Element', 'Where to Build the Mix From', pdf pp. 79-80"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-MIXER: rank a track's parts by importance by dragging them into order; the mixer then brings them in that order for you to balance."
+    },
+    {
+     "id": "MIX.3.04",
+     "title": "Where to build from depends on the style",
+     "teaches": "In dance music the drums and bass carry the track, so many mixers build from them; other styles build from the voice. Compare the two orders.",
+     "does": "read",
+     "requires": [
+      "MIX.3.03"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 5 'The Balance Element', 'What's the Genre?', pdf p. 80",
+      "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments', pp. 369, 381"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: hear a dance track and a song built from drums-up and voice-up; match each to its build order; code checks your matches."
+    },
+    {
+     "id": "MIX.3.05",
+     "title": "High-pass filtering as a first step",
+     "teaches": "Removing low content a part does not need clears room for the kick and bass. Filter each non-bass part until you hear it thin, then back off.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.03",
+      "FX.1"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'High-Pass Filtering', pp. 125-126",
+      "Owsinski 2013, ch. 7 'The Frequency Element', 'The Magic High-Pass Filter', pdf pp. 112-113"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: raise a high-pass on each non-bass part until it thins, then back off; code logs your cut-off and the low-end it cleared."
+    },
+    {
+     "id": "MIX.3.06",
+     "title": "Setting fader levels",
+     "teaches": "Bring each part up until it is clear but not dominating, checking against the most important parts. Build a fader-only balance.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'Setting the Levels', pp. 127-128",
+      "Owsinski 2013, ch. 5 'The Balance Element', 'Level-Setting Methods', pdf pp. 81-82",
+      "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments', p. 381"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-METER: build a fader-only balance from a flat start; code checks headroom and compares your levels with a reference balance."
+    },
+    {
+     "id": "MIX.3.07",
+     "title": "Tricks for judging fader levels",
+     "teaches": "Quiet listening, a small speaker, looking away and setting a level from both directions all help. Try each trick on one hard part.",
+     "does": "lab",
+     "requires": [
+      "MIX.3.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'Some Tricks For Judging Fader Levels', pp. 128-129"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-ABX: set one hard part's level four ways (quiet, small speaker, looking away, from both directions); code shows how far apart your settings landed."
+    },
+    {
+     "id": "MIX.3.08",
+     "title": "What a restless fader is telling you",
+     "teaches": "If a fader never feels right, the part's level or tone changes over time and needs processing. Learn to read that as the cue for compression or EQ.",
+     "does": "lab",
+     "requires": [
+      "MIX.3.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'Listen to Your Faders!', pp. 129-132",
+      "Senior 2011, ch. 15 'Toward Fluent Balancing', pp. 225-226"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: watch a part's level over time and spot where it swings; code marks the swings and checks you named compression or EQ as the fix."
+    },
+    {
+     "id": "MIX.3.09",
+     "title": "Phase and polarity between layered sounds",
+     "teaches": "Two layers of one sound can cancel each other in the lows. Flip polarity and nudge timing on a layered kick and hear the change.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.06",
+      "ACOU.4"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'More Complex Balancing Tasks', pp. 132-135",
+      "Katz 2002, ch. 13 'Other Processing', 'Fixing Relative Polarity', p. 146"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-SPECTRUM: flip polarity and nudge one kick layer in milliseconds; code measures low-end level and shows when the layers stop cancelling."
+    },
+    {
+     "id": "MIX.3.10",
+     "title": "Phase rotators and all-pass filters",
+     "teaches": "When flipping polarity is not enough, shifting phase by frequency can line up layers. Try it on a bass layered with a sub.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.09"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'Phase Rotators and All-Pass Filters', pp. 135-136"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-SPECTRUM: turn an all-pass phase rotator on a bass over a sub; code measures low-end sum and shows the best setting found."
+    },
+    {
+     "id": "MIX.3.11",
+     "title": "Balancing a group: the drum case study",
+     "teaches": "Balance a multi-part group as one instrument before fitting it to the mix. Follow a drum group from raw parts to a single sound.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.09"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'Building the Ensemble's Balance and Tone; Case Study: Multitrack Drums', pp. 136-141"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER: balance kick, snare, hats and overheads as one drum group; code checks the group peak and compares part levels with a reference drum balance."
+    },
+    {
+     "id": "MIX.3.12",
+     "title": "Kick, snare and hats in dance music",
+     "teaches": "In dance styles the kick is usually loudest and central, with snare, hats and percussion set around it. Balance a breakbeat against a kick and bass.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.06",
+      "RHYTHM.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments; Drum Kick; Snare Drum; Hi-Hats and Cymbals', pp. 381-386"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-METER: balance a breakbeat against kick and bass; code checks the kick is loudest and centred and reports each part's level against it."
+    },
+    {
+     "id": "MIX.3.13",
+     "title": "Bass is touchy",
+     "teaches": "Small fader moves on bass and kick make big loudness changes, and the room exaggerates them. Measure the loudness change for a 1 dB bass move.",
+     "does": "lab",
+     "requires": [
+      "MIX.3.06",
+      "HEAR.4"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', pp. 47-48"
+     ],
+     "status": "partly",
+     "interaction": "C-MIXER + C-METER: move the bass fader 1 dB and read the change in loudness; code measures LUFS before and after and compares it with a hi-hat move."
+    },
+    {
+     "id": "MIX.3.14",
+     "title": "Balance at different listening levels",
+     "teaches": "Check a balance quietly and at your normal level; parts that come and go are not yet stable. Re-balance until both agree.",
+     "does": "lab",
+     "requires": [
+      "MIX.3.06",
+      "MIX.1.12"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Monitoring Level', pp. 60-62",
+      "Snoman 2009, ch. 19 'Mixing', p. 394"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-MIXER: rebalance at a quiet and a normal measured level until both agree; code confirms the two levels and logs your fader changes."
+    },
+    {
+     "id": "MIX.3.15",
+     "title": "Realistic expectations",
+     "teaches": "A raw balance will not sound finished; its job is to show which parts need processing. Learn when to stop balancing and start processing.",
+     "does": "read",
+     "requires": [
+      "MIX.3.11"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'Realistic Expectations', pp. 140-141"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: hear a raw balance and list what still needs processing; code checks your list against known problems planted in the session."
+    },
+    {
+     "id": "MIX.3.16",
+     "title": "Balancing is not a straight line",
+     "teaches": "Real mixing loops back: you revisit early parts as later ones arrive. Learn to separate balance moves from taste moves.",
+     "does": "read",
+     "requires": [
+      "MIX.3.15"
+     ],
+     "sources": [
+      "Senior 2011, ch. 15 'Toward Fluent Balancing', 'Toward Fluent Balancing', pp. 225-227"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort ten mix moves into 'balance move' or 'taste move'; code scores the sort."
+    },
+    {
+     "id": "MIX.3.17",
+     "title": "Simple tools, good balance",
+     "teaches": "A good balance comes from decisions, not expensive plug-ins; the stock tools are enough. Rebuild a balance using only stock devices.",
+     "does": "read",
+     "requires": [
+      "MIX.3.16"
+     ],
+     "sources": [
+      "Senior 2011, ch. 15 'Toward Fluent Balancing', 'Small Is Beautiful', pp. 226-227"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-MIXER: match stock devices to five balance jobs; code checks each match, then the balance is rebuilt with only stock tools."
+    },
+    {
+     "id": "MIX.3.18",
+     "title": "Signs of an amateur mix",
+     "teaches": "Common faults include no contrast, muddy lows, harsh highs, buried or loud lead parts and lifeless sound. Spot them in example mixes.",
+     "does": "quiz",
+     "requires": [
+      "MIX.3.06"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'The Signs of an Amateur Mix', pdf pp. 66-67"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: hear six example mixes and tag their faults (muddy, harsh, buried lead); code checks tags against the faults it planted."
+    },
+    {
+     "id": "MIX.3.19",
+     "title": "Project: a static balance with faders and pans only",
+     "teaches": "Mix a track with faders, pans and high-pass filters only, then write down what still needs processing and why.",
+     "does": "project",
+     "requires": [
+      "MIX.3.05",
+      "MIX.3.07",
+      "MIX.3.12"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'Assignment', p. 142",
+      "Owsinski 2013, ch. 5 'The Balance Element', pdf pp. 79-82"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-MIXER: mix a track with faders, pans and high-passes only; code checks no other processing is used and headroom is safe; you list what still needs work."
+    }
+   ],
+   "interactive": "A fader-only mixer (C-MIXER) loads a multitrack loop with every part at the same level. You push faders and high-pass filters until everything can be heard; meters show each part's level and the master peak in real time. Code can check headroom, polarity and how close you are to a reference balance, but it tells you plainly that whether the balance feels right is for you to judge."
+  },
+  {
+   "id": "MIX.4",
+   "title": "Panning",
+   "summary": "Placing parts left to right for clarity and size.",
+   "lessons": [
+    {
+     "id": "MIX.4.01",
+     "title": "The stereo picture and the phantom centre",
+     "teaches": "Two speakers make a picture between them; a sound sent equally to both appears in the middle. Pan a test sound and describe where it sits.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.01",
+      "HEAR.8"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 6 'The Panorama Element', 'The Stereo Picture; The Phantom Center', pdf pp. 83-85",
+      "Snoman 2009, ch. 19 'Mixing', 'The Horizontal Perspective', pp. 370-371"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-QUIZ: pan a test sound to five positions and mark on a drawn stage where you hear it; code compares your marks with the pan values."
+    },
+    {
+     "id": "MIX.4.02",
+     "title": "Pan law",
+     "teaches": "A sound panned to the middle plays from both speakers, so mixers drop centre level by a set amount. Hear and measure your DAW's pan law.",
+     "does": "daw",
+     "requires": [
+      "MIX.4.01",
+      "ACOU.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', pp. 372-373"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-MIXER: pan a tone from left to centre and read the level change; code measures your DAW's pan law in dB and checks your answer."
+    },
+    {
+     "id": "MIX.4.03",
+     "title": "What goes in the middle",
+     "teaches": "Kick, bass, snare and the lead usually sit in the centre to anchor the mix and keep low end even. Place the anchors in a track.",
+     "does": "daw",
+     "requires": [
+      "MIX.4.01"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 6 'The Panorama Element', 'The Big Three', pdf pp. 85-86",
+      "Snoman 2009, ch. 19 'Mixing', p. 382"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER: place kick, bass, snare and lead; code checks they sit within a few percent of centre and shows the low-end balance between speakers."
+    },
+    {
+     "id": "MIX.4.04",
+     "title": "Panning mono sources",
+     "teaches": "Each mono part needs a place; spreading parts left and right opens room in the middle. Pan a set of mono percussion and synth parts.",
+     "does": "daw",
+     "requires": [
+      "MIX.4.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 8 'Building the Raw Balance', 'Panning Mono Recordings', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-METER: pan a set of mono percussion and synth parts; code shows the left-right balance and flags a lopsided picture."
+    },
+    {
+     "id": "MIX.4.05",
+     "title": "A typical dance-music pan map",
+     "teaches": "One author's guide to where drums, bass, pads, leads and effects usually go in dance tracks. Compare it with a reference track you like.",
+     "does": "daw",
+     "requires": [
+      "MIX.4.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', 'Panning', pp. 381-383"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-READ: compare your pan map with one author's dance map and a reference; code draws all three on one stage for you to judge."
+    },
+    {
+     "id": "MIX.4.06",
+     "title": "Avoiding 'big mono'",
+     "teaches": "Panning everything wide or everything centred both make a flat picture. Rebuild a mix with some parts hard, some half and some centred.",
+     "does": "lab",
+     "requires": [
+      "MIX.4.04"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 6 'The Panorama Element', 'Big Mono', pdf pp. 86-87"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER: rebuild a mix using hard, half and centre positions; code counts parts in each zone and flags a mix that is all wide or all centred."
+    },
+    {
+     "id": "MIX.4.07",
+     "title": "Exaggerate positions for clarity",
+     "teaches": "Positions can be bolder than real life to make parts easier to follow, but panning should not be used to dodge a frequency clash that EQ should fix.",
+     "does": "lab",
+     "requires": [
+      "MIX.4.05"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', p. 383"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-SPECTRUM: widen two clashing parts, then fix the clash with EQ instead; code measures the overlap that panning left behind in mono."
+    },
+    {
+     "id": "MIX.4.08",
+     "title": "Panning outside the speakers",
+     "teaches": "Phase tricks can place sounds beyond the speakers, at the cost of mono safety. Try it and run the mono check.",
+     "does": "lab",
+     "requires": [
+      "MIX.4.06",
+      "MIX.1.16",
+      "FX.7"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 6 'The Panorama Element', 'Panning outside the Speakers', pdf pp. 87-88"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: place a sound outside the speakers with a phase trick, then fold to mono; code measures the level it loses."
+    },
+    {
+     "id": "MIX.4.09",
+     "title": "Panning by time as well as level",
+     "teaches": "A tiny delay between speakers moves a sound toward the earlier one. Compare level panning with time panning on a click.",
+     "does": "lab",
+     "requires": [
+      "MIX.4.01",
+      "HEAR.8"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', p. 371",
+      "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'The Haas Effect', pp. 213-214"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: delay one side of a click by 0 to 1 ms and point to where it moves; code checks your direction against the delay."
+    },
+    {
+     "id": "MIX.4.10",
+     "title": "Panning as movement",
+     "teaches": "Pan positions can change over time, from slow drifts to fast auto-panning, to make parts move. Automate a pan sweep on an effect sound.",
+     "does": "daw",
+     "requires": [
+      "MIX.4.05",
+      "FX.6"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 6 'The Panorama Element', 'Beyond Panning for Placement', pdf pp. 88-89",
+      "Roads 2015, ch. 12 'The art of mixing', 'Articulating motion: choreographing the mix', p. 385"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: draw a pan sweep on an effect sound across four bars; code checks the automation spans the bars and reaches both sides."
+    },
+    {
+     "id": "MIX.4.11",
+     "title": "Checkpoint: panning",
+     "teaches": "Questions on pan law, what sits in the centre and when a pan move is the wrong fix.",
+     "does": "quiz",
+     "requires": [
+      "MIX.4.02",
+      "MIX.4.03",
+      "MIX.4.07"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 6 'The Panorama Element', pdf pp. 83-89",
+      "Snoman 2009, ch. 19 'Mixing', pp. 370-383"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: answer questions on pan law, centre parts and wrong pan fixes; code scores each and adds misses to review."
+    }
+   ],
+   "interactive": "A stereo stage drawing shows each part as a dot between two speakers, and you drag dots to pan them. A correlation meter and a one-click mono button show what each move costs when the mix is folded to mono. Code measures pan law, level change in mono and correlation; where a part should sit is judged against a reference track."
+  },
+  {
+   "id": "MIX.5",
+   "title": "EQ in a mix",
+   "summary": "Using EQ to fix balance problems first and to shape tone second.",
+   "lessons": [
+    {
+     "id": "MIX.5.01",
+     "title": "What EQ is for in a mix",
+     "teaches": "In a mix EQ mainly fixes frequency problems in the balance; making a sound 'better' comes second. Learn to say which job each EQ move is doing.",
+     "does": "read",
+     "requires": [
+      "MIX.3.01",
+      "FX.1"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Frequency Masking and Balance', pp. 171-173",
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Cut to the Chase', pp. 188-189",
+      "Owsinski 2013, ch. 7 'The Frequency Element', 'The Goals of Equalization', pdf pp. 103-104"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: label eight EQ moves as 'fixing balance' or 'shaping tone'; code scores the labels and explains each."
+    },
+    {
+     "id": "MIX.5.02",
+     "title": "Masking: why parts hide each other",
+     "teaches": "A louder part covers nearby frequencies in a quieter one. Hear a pad disappear under a bass and come back when the clash is cut.",
+     "does": "lab",
+     "requires": [
+      "MIX.5.01",
+      "HEAR.3"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Frequency Masking and Balance', pp. 171-173",
+      "Snoman 2009, ch. 19 'Mixing', p. 385"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: hear a pad disappear under a bass, then cut the clash; code shades the masked range and checks your cut lands in it."
+    },
+    {
+     "id": "MIX.5.03",
+     "title": "Frequency bands and what lives in them",
+     "teaches": "Rough bands, from sub-bass to air, each with typical contents and typical problems. Match sounds to bands by ear.",
+     "does": "lab",
+     "requires": [
+      "MIX.5.01",
+      "EAR.1"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 7 'The Frequency Element', 'The Frequency Bands and What They Do', pdf pp. 104-105",
+      "Snoman 2009, ch. 19 'Mixing', 'Frequency Bands', pp. 366-367, 395-397",
+      "Roads 2015, ch. 12 'The art of mixing', 'Articulating spectra; The magic frequencies', pp. 379-384"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: drag ten sounds into frequency bands from sub to air; code checks each against the sound's measured energy."
+    },
+    {
+     "id": "MIX.5.04",
+     "title": "EQ in context, parts in order",
+     "teaches": "Equalize while hearing the mix, not in solo, adding parts in order of importance. Redo a soloed EQ in context.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.02",
+      "MIX.3.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Basic Mix EQ Tools and Techniques', pp. 173-174",
+      "Senior 2011, ch. 11 'Equalizing for a Reason', pp. 179-180"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-MIXER: redo a soloed EQ with the full mix playing; code shows how much your settings changed between solo and context."
+    },
+    {
+     "id": "MIX.5.05",
+     "title": "Balancing with shelves first",
+     "teaches": "Broad shelves fix most balance problems with fewer side effects than narrow peaks. Balance three parts using shelves only.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Shelving Filter Basics; Balancing with Shelves', pp. 174-176"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ: balance three parts using shelves only; code checks no peaking bands are used and compares the resulting tone with a target curve."
+    },
+    {
+     "id": "MIX.5.06",
+     "title": "Adding peaking filters",
+     "teaches": "When shelves are not enough, add a peak, keeping boosts small and wide. Fix a boxy synth with one peak.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Adding in Peaking Filters', pp. 176-177"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: fix a boxy synth with one peak; code checks your frequency is within a third of an octave of the planted problem."
+    },
+    {
+     "id": "MIX.5.07",
+     "title": "Cut more than you boost",
+     "teaches": "Cuts usually sound cleaner and avoid fooling you with extra loudness; if you must boost, use one wide band of a few decibels. Redo a boost as a cut elsewhere.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Good EQ Habits', p. 181",
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Cut to the Chase', p. 188"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-METER: replace a boost with a cut elsewhere and match level; code measures that the tone is similar and loudness unchanged."
+    },
+    {
+     "id": "MIX.5.08",
+     "title": "Finding an offending frequency",
+     "teaches": "Boost a narrow band, sweep until the problem jumps out, then cut there. Find a ringing note in a snare.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.06",
+      "EAR.1"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 7 'The Frequency Element', 'Finding an Offending Frequency', pdf pp. 111-112"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-ABX: boost a narrow band, sweep to the snare's ringing note and cut it; code checks your frequency within a sixth of an octave."
+    },
+    {
+     "id": "MIX.5.09",
+     "title": "Notching resonances",
+     "teaches": "Very narrow cuts remove single ringing frequencies with little change to the rest. Notch a whistle in a pad.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.08"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Some Applications of Notching', pp. 177-178"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: notch a whistle in a pad; code checks the notch frequency and width and measures how little else changed."
+    },
+    {
+     "id": "MIX.5.10",
+     "title": "EQ for definition, for size, and juggling",
+     "teaches": "Three working methods: bring out the part that defines a sound, add weight for size, and give clashing parts different peaks. Apply each once.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.06"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 7 'The Frequency Element', 'EQ Methods', pdf pp. 105-111"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ: apply a definition boost, a size boost and a juggle between two parts; code checks each move is in the stated range."
+    },
+    {
+     "id": "MIX.5.11",
+     "title": "Carving: each part its own range",
+     "teaches": "Give each important part a band where it leads and cut others there. Carve space for a lead over a pad.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.10",
+      "MIX.5.02"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 7 'The Frequency Element', 'Method 3: Juggling Frequencies', pdf pp. 109-111",
+      "Snoman 2009, ch. 19 'Mixing', pp. 385-386"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: carve a band for a lead and cut the pad there; code measures the overlap between them before and after."
+    },
+    {
+     "id": "MIX.5.12",
+     "title": "Masking in practice",
+     "teaches": "After setting a part's EQ, switch it in and out while listening to more important parts and cut where it hides them.",
+     "does": "lab",
+     "requires": [
+      "MIX.5.11"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Cut to the Chase', p. 188",
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Shift Your Listening Perspective', pp. 179-180"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-ABX: switch a part in and out under a more important one and cut where it hides it; code measures the masked range you freed."
+    },
+    {
+     "id": "MIX.5.13",
+     "title": "Why mixers avoid graphic EQ",
+     "teaches": "Fixed bands rarely land on the problem; parametric and shelving EQs aim exactly. Compare the two on one fix.",
+     "does": "read",
+     "requires": [
+      "MIX.5.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Graphic EQ', p. 178",
+      "Snoman 2009, ch. 19 'Mixing', pp. 378-379"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-QUIZ: try to fix one problem with a graphic EQ, then a parametric; code shows how close each band got to the problem frequency."
+    },
+    {
+     "id": "MIX.5.14",
+     "title": "Keep your ears honest while equalizing",
+     "teaches": "Bypass often, change level and switch speakers so you do not get used to a bad setting. Build the habit.",
+     "does": "lab",
+     "requires": [
+      "MIX.5.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Shift Your Listening Perspective; Good EQ Habits', pp. 179-181"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: during an EQ task, the app prompts bypass, level and speaker switches; code logs how often you used each and flags long stretches without one."
+    },
+    {
+     "id": "MIX.5.15",
+     "title": "EQ before or after compression",
+     "teaches": "EQ before a compressor changes what it reacts to; EQ after shapes the result. Try both orders on a bass.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.04",
+      "FX.2"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'What Order Should I Put EQ and Dynamics Processors In?', pp. 180-181",
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'Placement in the Signal Chain', pdf pp. 161-162"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-COMP: try EQ before and after a compressor on a bass; code shows how gain reduction changes with each order."
+    },
+    {
+     "id": "MIX.5.16",
+     "title": "EQ for length and for distance",
+     "teaches": "Treble cuts push sounds back and can shorten or lengthen how notes seem to last. Move a part back with EQ alone.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'EQ for Length', pp. 181-182",
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'EQ for Distance', pp. 186-187"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-ABX: move a part back using treble cuts only; you place it on a depth map and code checks the high-frequency drop you made."
+    },
+    {
+     "id": "MIX.5.17",
+     "title": "Linear-phase EQ in a mix",
+     "teaches": "Linear-phase EQ avoids phase shift between layers but can smear attacks. Compare it with normal EQ on a layered drum.",
+     "does": "lab",
+     "requires": [
+      "MIX.3.09",
+      "MIX.5.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Linear-Phase EQ: Pros and Cons', pp. 183-184",
+      "Katz 2002, ch. 8 'Equalization Techniques', 'Linear-phase Equalizers', p. 107"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: compare linear-phase and normal EQ on a layered drum; code shows pre-echo and phase shift on the waveform; you judge the attack."
+    },
+    {
+     "id": "MIX.5.18",
+     "title": "EQ on layered and grouped sounds",
+     "teaches": "EQ on one layer of a stack changes how the layers add; EQ on the group does not. Compare both on a layered bass.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.09",
+      "MIX.5.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Equalizing Multimiked Recordings', pp. 184-188"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: EQ one layer of a bass, then the group; code shows how the sum of the layers changed in each case."
+    },
+    {
+     "id": "MIX.5.19",
+     "title": "Tonal EQ: making a sound better",
+     "teaches": "When the goal is a nicer sound the rules loosen; try two different EQs and make sure a boost is not just louder. Shape a lead to taste.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.07"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Tonal EQ', pp. 185-186",
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Cut to the Chase', p. 188"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-METER: try two EQs on a lead with matched level; code confirms the loudness match, and you choose which sounds better."
+    },
+    {
+     "id": "MIX.5.20",
+     "title": "What EQ cannot do",
+     "teaches": "EQ can only change frequencies already present; to add something new you need other processing. Learn the signs that EQ is the wrong tool.",
+     "does": "read",
+     "requires": [
+      "MIX.5.19"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'The Limits of EQ', pp. 187-188",
+      "Senior 2011, ch. 12 'Beyond EQ', 'Cut to the Chase', p. 200"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-SPECTRUM: for five problems, decide whether EQ can fix them; code checks whether the missing frequencies exist in the spectrum."
+    },
+    {
+     "id": "MIX.5.21",
+     "title": "What should be brighter than what",
+     "teaches": "Ranking parts by brightness helps place them top to bottom. One author's checklist of brightness questions.",
+     "does": "lab",
+     "requires": [
+      "MIX.5.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', p. 391",
+      "Snoman 2009, ch. 19 'Mixing', 'The Vertical Perspective', pp. 374-375"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: rank parts from darkest to brightest by ear; code measures each part's spectral centre and scores your order."
+    },
+    {
+     "id": "MIX.5.22",
+     "title": "EQ as sound design on synths",
+     "teaches": "With synthetic sounds EQ can reshape timbre freely, not just correct it. Use bold EQ to make a synth fit.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.19"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', pp. 384-385"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-RACK: reshape a synth with bold EQ to fit a mix; code measures the overlap with other parts before and after."
+    },
+    {
+     "id": "MIX.5.23",
+     "title": "Checkpoint: EQ in a mix",
+     "teaches": "Questions and listening tests on masking, shelves versus peaks, cut versus boost and EQ order.",
+     "does": "quiz",
+     "requires": [
+      "MIX.5.11",
+      "MIX.5.07",
+      "MIX.5.15"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', pp. 188-189"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: answer questions and find-the-boost tests on masking, shelves, cuts and order; code scores each and schedules review."
+    }
+   ],
+   "interactive": "An EQ (C-EQ) sits over a live spectrum of the part and the full mix, with the clashing ranges of two parts shaded where they overlap. Short games ask you to find a boosted band, cut a ringing note or carve room for a lead; code checks your frequency and gain against the planted problem. For tone-shaping steps, a level-matched bypass makes sure you are not just hearing louder."
+  },
+  {
+   "id": "MIX.6",
+   "title": "Compression in a mix",
+   "summary": "Using compression and other dynamics to make a balance hold.",
+   "lessons": [
+    {
+     "id": "MIX.6.01",
+     "title": "Compress for a reason",
+     "teaches": "In a mix compression mainly steadies a part so its fader can stay put. Ask two questions: does it help the balance, and do I like the sound?",
+     "does": "read",
+     "requires": [
+      "MIX.3.08",
+      "FX.2"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', pp. 143-144",
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Cut to the Chase', p. 161"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: hear three compressed parts and answer whether each helped balance and whether you like it; code checks the first answer against level steadiness."
+    },
+    {
+     "id": "MIX.6.02",
+     "title": "Which parts need compression",
+     "teaches": "Only parts whose level problems hurt the balance need it; some sound best untouched. Sort a track's parts.",
+     "does": "lab",
+     "requires": [
+      "MIX.6.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Which Tracks Need Compression?', pp. 146-148"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: view each part's level range and sort parts into 'needs compression' or 'leave alone'; code checks against measured level swings."
+    },
+    {
+     "id": "MIX.6.03",
+     "title": "Two controls first: threshold and makeup",
+     "teaches": "Most of the job is done by threshold and makeup gain; if that fails, try another compressor or preset first. Compress a bass with two controls.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Compression With Two Controls', pp. 143-150"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP: compress a bass with only threshold and makeup to steady it; code measures the level swing before and after and checks loudness matched."
+    },
+    {
+     "id": "MIX.6.04",
+     "title": "When compression is not the answer",
+     "teaches": "Some level problems are better fixed with automation, editing or EQ. Learn the signs.",
+     "does": "read",
+     "requires": [
+      "MIX.6.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'When Compression Is Not the Answer', pp. 150-151"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match five level problems to automation, editing, EQ or compression; code scores your matches."
+    },
+    {
+     "id": "MIX.6.05",
+     "title": "Ratio, knee and limiting in a mix",
+     "teaches": "Ratio and knee set how firmly and how smoothly a part is held. Hear the same gain reduction with different ratios and knees.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Compression Ratio; Compressor or Limiter?; Soft-Knee Compression', pp. 151-154"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-ABX: set three ratios and knees to the same gain reduction; code checks the reduction matches, and you describe the differences."
+    },
+    {
+     "id": "MIX.6.06",
+     "title": "Attack and release in a mix",
+     "teaches": "Attack decides how much of the front of a hit gets through; release decides how the level recovers. Set both on a drum loop by ear.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.05",
+      "EAR.2.07",
+      "EAR.2.09"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Attack Time and Release Time: Why They Matter', pp. 155-158"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SCOPE: set attack and release on a drum loop by ear; code shows how much of each hit's front gets through and the recovery time."
+    },
+    {
+     "id": "MIX.6.07",
+     "title": "Three ways to compress a drum",
+     "teaches": "Fast attack to tame, slow attack to punch, long release to sustain. Make three versions of one snare.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Drum Compression: Three Different Settings', p. 156",
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'A Drum-Compression Primer', pdf pp. 167-168"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SCOPE: make tame, punch and sustain versions of one snare; code checks each envelope matches its target shape."
+    },
+    {
+     "id": "MIX.6.08",
+     "title": "Side effects of fast settings",
+     "teaches": "Very fast attack and release can distort bass and thin the low end. Hear it on a sub and fix it.",
+     "does": "lab",
+     "requires": [
+      "MIX.6.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Side Effects of Time Settings', pp. 157-158",
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Automatic Attack and Release Times', pp. 156-157"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SCOPE: set very fast attack and release on a sub, see the distorted wave, then fix it; code measures distortion before and after."
+    },
+    {
+     "id": "MIX.6.09",
+     "title": "Peak or average detection",
+     "teaches": "Peak sensing reacts to sharp hits, average sensing to overall loudness. Compare both on a vocal chop.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Level Detection: Peak versus Average', p. 158"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-METER: switch peak and average detection on a vocal chop; code plots gain reduction for each so you can see what each reacts to."
+    },
+    {
+     "id": "MIX.6.10",
+     "title": "Two compressors in a row",
+     "teaches": "Two gentle compressors can do heavy work more cleanly than one, or do different jobs. Chain two on a lead.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Compressors in Series', pp. 154-155"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-FLOW: chain two gentle compressors on a lead; code checks total gain reduction matches one heavy unit and shows each stage's share."
+    },
+    {
+     "id": "MIX.6.11",
+     "title": "Parallel compression in a mix",
+     "teaches": "Blending a heavily compressed copy with the dry part adds density while keeping attacks. Set up parallel drums on a return.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.06",
+      "FX.10"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Parallel Compression', pp. 158-159",
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'Parallel Compression', pdf pp. 164-166",
+      "Owsinski 2013, ch. 29 interview with Andrew Scheps (one engineer's view), on parallel processing, pdf pp. 324-325"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-MIXER: set up parallel drums on a return; code checks the routing and measures added density while attacks stay intact."
+    },
+    {
+     "id": "MIX.6.12",
+     "title": "Compression as an effect",
+     "teaches": "Pushed hard, compression becomes a sound: pumping, breathing, sustain and grit. Control versus character on one part.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.11"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'Compression as an Effect', pdf p. 161",
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Cut to the Chase', p. 161"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-ABX: push a compressor into pumping and grit, then back to control; code measures gain reduction; you label which version is control and which character."
+    },
+    {
+     "id": "MIX.6.13",
+     "title": "Compressing loops and breaks",
+     "teaches": "A whole drum loop reacts as one, so the loudest hit drives the compressor. Compress a chopped break so it sits without losing swing.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.07",
+      "RHYTHM.7"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'Compressing Loops', pdf p. 169"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-TAP: compress a chopped break; code shows which hits drive the compressor and checks the swing timing is unchanged."
+    },
+    {
+     "id": "MIX.6.14",
+     "title": "Compressing a lead",
+     "teaches": "Leads need steady level so every note is heard; often two stages or automation as well. Compress a vocal or lead synth line.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.10"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Compressing Lead Vocals', pp. 159-160",
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'Compressing Vocals', pdf pp. 168-169"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-METER: compress a lead so every note is heard; code measures the level spread across notes and checks it fits the target."
+    },
+    {
+     "id": "MIX.6.15",
+     "title": "Compressing kick and bass in dance music",
+     "teaches": "One author's starting settings for kick and bass, and why heavy kick compression can make it ring and muddy the lows.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', pp. 388-390"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SPECTRUM: try one author's kick and bass settings, then overdo the kick; code shows the ringing and low-end build-up it causes."
+    },
+    {
+     "id": "MIX.6.16",
+     "title": "How much is enough",
+     "teaches": "Too little leaves the balance unstable, too much flattens and dulls. Find the point on three parts by bypassing at matched level.",
+     "does": "lab",
+     "requires": [
+      "MIX.6.12"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'What's the Right Amount of Compression?', pdf p. 164",
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Back to the Balance', pp. 160-161"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-ABX: find the point between too little and too much on three parts with matched-level bypass; code logs your gain reduction; you judge the sound."
+    },
+    {
+     "id": "MIX.6.17",
+     "title": "Expansion and gating in a mix",
+     "teaches": "When a part has too little dynamic range or too much spill, expansion and gates help; place them before compression and use hold to stop chatter.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 10 'Beyond Compression', 'Expansion and Gating', pp. 163-166",
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'Using a Gate; Gating Techniques', pdf pp. 179-181"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-FLOW: place an expander and gate before a compressor with hold; code checks the order and counts gate chatter on the part."
+    },
+    {
+     "id": "MIX.6.18",
+     "title": "Gating to reshape drum sounds",
+     "teaches": "A gate can shorten tails and tighten a drum's shape. Shape a long clap into a tight one.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.17"
+     ],
+     "sources": [
+      "Senior 2011, ch. 10 'Beyond Compression', 'Using Gating to Reshape Drum Envelopes', p. 166"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SCOPE: gate a long clap into a tight one; code compares your clap's length with the target envelope."
+    },
+    {
+     "id": "MIX.6.19",
+     "title": "Transient shapers in a mix",
+     "teaches": "Transient processors raise or lower attacks and sustain without a threshold. Use one to bring a kick forward instead of a fader.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 10 'Beyond Compression', 'Transient Enhancers', pp. 166-169"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-METER: bring a kick forward with a transient shaper instead of the fader; code checks the attack rose while overall level stayed put."
+    },
+    {
+     "id": "MIX.6.20",
+     "title": "Tempo-driven balancing",
+     "teaches": "Gain moves locked to the beat, from MIDI-driven or tempo-synced dynamics, can fix level patterns a compressor cannot. Try a synced volume shaper on a pad.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.19"
+     ],
+     "sources": [
+      "Senior 2011, ch. 10 'Beyond Compression', 'Tempo-Driven Balancing', pp. 169-170"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-GRID: draw a tempo-synced volume shape on a pad; code checks the shape locks to the beat grid."
+    },
+    {
+     "id": "MIX.6.21",
+     "title": "Checkpoint: compression in a mix",
+     "teaches": "Listening tests: spot over-compression, choose attack and release for a target, pick series or parallel.",
+     "does": "quiz",
+     "requires": [
+      "MIX.6.06",
+      "MIX.6.11",
+      "MIX.6.16"
+     ],
+     "sources": [
+      "Senior 2011, ch. 9 'Compressing for a Reason', 'Cut to the Chase; Assignment', pp. 161-162"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: spot over-compression, pick attack and release for a target and choose series or parallel; code scores each answer."
+    }
+   ],
+   "interactive": "A compressor (C-COMP) shows its transfer curve, a gain-reduction meter and a scrolling picture of level before and after. You set threshold, ratio, attack and release on drums, bass and leads to hit a stated target, such as 3 to 5 dB of reduction or a kept attack, and code measures the result. A matched-level bypass lets you judge whether the sound got better, which code cannot decide."
+  },
+  {
+   "id": "MIX.7",
+   "title": "Multiband, sidechain and beyond",
+   "summary": "Frequency-selective dynamics, keyed processing, and adding what EQ cannot.",
+   "lessons": [
+    {
+     "id": "MIX.7.01",
+     "title": "Why frequency-selective dynamics",
+     "teaches": "Some problems live in one band and come and go, like harsh sibilance or a boomy note. Learn when full-band tools fail.",
+     "does": "read",
+     "requires": [
+      "MIX.6.03",
+      "MIX.5.20"
+     ],
+     "sources": [
+      "Senior 2011, ch. 13 'Frequency-Selective Dynamics', pp. 203-204"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: see sibilance and boomy notes flare in one band; answer which problems a full-band compressor would miss; code checks."
+    },
+    {
+     "id": "MIX.7.02",
+     "title": "EQ in the detector path",
+     "teaches": "Filtering what the compressor hears makes it react to the right thing, such as ignoring sub-bass. Set a high-pass in a bus compressor's side chain.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Frequency-domain Tweaks for Full-band Dynamics', pp. 203-206"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-FLOW: put a high-pass on a bus compressor's side chain; code shows gain reduction stops following the sub-bass."
+    },
+    {
+     "id": "MIX.7.03",
+     "title": "Pumping and breathing",
+     "teaches": "Low content driving a compressor makes the whole part swell and duck. Hear it as a fault and as a style.",
+     "does": "lab",
+     "requires": [
+      "MIX.7.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Pumping and Breathing', pp. 207-208"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-ABX: hear pumping caused by low content, then remove it and push it as a style; code shows when gain reduction follows the bass."
+    },
+    {
+     "id": "MIX.7.04",
+     "title": "De-essing and taming harsh tops",
+     "teaches": "A compressor listening to one band turns down sibilance or fizzy synth tops only when they flare. De-ess a voice and a bright lead.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Sibilance Reduction', pp. 206-207",
+      "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Dedicated De-Essers', pp. 214-216",
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'Using a De-Esser', pdf pp. 177-178"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SPECTRO: de-ess a voice and a bright lead; code checks reduction happens only on the flagged sibilant moments."
+    },
+    {
+     "id": "MIX.7.05",
+     "title": "Multiband compression on one part",
+     "teaches": "Splitting a part into bands lets each be controlled on its own, such as steadying a bass's low end while leaving its bite. Use one on a growl bass.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Multiband Dynamics', pp. 208-209",
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'Multi-Band Compression', pdf p. 156"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SPECTRUM: steady a growl bass's low band with a multiband compressor; code measures low-band level swing while checking the top band is untouched."
+    },
+    {
+     "id": "MIX.7.06",
+     "title": "Do-it-yourself multiband",
+     "teaches": "Crossover filters on parallel channels make a multiband processor from ordinary tools. Build one and check it sums flat.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.05",
+      "ACOU.4"
+     ],
+     "sources": [
+      "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Do-It-Yourself Multiband Processing', pp. 209-211"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-SPECTRUM: build a multiband from crossover filters on parallel channels; code checks the bands sum flat within half a decibel."
+    },
+    {
+     "id": "MIX.7.07",
+     "title": "Dynamic EQ in a mix",
+     "teaches": "A dynamic EQ band cuts only when a frequency gets too loud. Use one to tame one boomy bass note.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Dynamic Equalizers', pp. 212-214",
+      "Katz 2002, ch. 8 'Equalization Techniques', 'Dynamic Equalization', p. 108"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-METER: set a dynamic EQ band on one boomy bass note; code checks the band cuts only on that note."
+    },
+    {
+     "id": "MIX.7.08",
+     "title": "Dynamic noise reduction",
+     "teaches": "Band-by-band gating can lower hiss when a part is quiet. Clean a noisy sample loop.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Dynamic Noise Reduction', pp. 211-212"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-COMP: clean hiss from a quiet sample loop with band gating; code measures noise drop in quiet parts and flags artefacts."
+    },
+    {
+     "id": "MIX.7.09",
+     "title": "Keying from another track",
+     "teaches": "A side-chain input lets one part control the processing on another. Set a compressor on one track keyed by another.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 14 'The Power of Side Chains', 'The Power of Side Chains', pp. 219-220"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-COMP: key a compressor on one track from another; code reads the routing and checks gain reduction follows the key track."
+    },
+    {
+     "id": "MIX.7.10",
+     "title": "Ducking: kick and bass, and beyond",
+     "teaches": "Ducking the bass on each kick lets both punch through the same low end. Set it gently for clarity and hard for audible pumping.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.09"
+     ],
+     "sources": [
+      "Senior 2011, ch. 14 'The Power of Side Chains', 'Ducking', pp. 221-222",
+      "Snoman 2009, ch. 19 'Mixing', pp. 387-388",
+      "Owsinski 2013, ch. 36 interview with Robert Orton (one engineer's view), on a synth bass and keying, pdf p. 368"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-METER: duck bass from the kick gently, then hard; code measures the depth of each duck and checks it lines up with every kick."
+    },
+    {
+     "id": "MIX.7.11",
+     "title": "Ducking delays and reverbs under a lead",
+     "teaches": "Keying effect returns from the dry lead keeps the words or notes clear and lets the tails bloom in gaps. Duck a delay under a lead.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.10",
+      "FX.4"
+     ],
+     "sources": [
+      "Senior 2011, ch. 14 'The Power of Side Chains', 'Ducking', p. 221",
+      "Senior 2011, ch. 17 'Mixing with Delays', p. 257"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-COMP: key a delay return from the dry lead; code checks the return dips while the lead plays and rises in the gaps."
+    },
+    {
+     "id": "MIX.7.12",
+     "title": "Keyed gating",
+     "teaches": "A gate opened by another track can tighten a pad or room sound to the drums. Gate a pad from the hats.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.09",
+      "MIX.6.17"
+     ],
+     "sources": [
+      "Senior 2011, ch. 14 'The Power of Side Chains', pp. 220-221"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-COMP: gate a pad from the hats; code checks the pad opens on each hat hit within a few milliseconds."
+    },
+    {
+     "id": "MIX.7.13",
+     "title": "Keyed multiband",
+     "teaches": "Ducking only one band of a part, such as a pad's lows under the kick, keeps the rest steady. Set it up.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.10",
+      "MIX.7.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 14 'The Power of Side Chains', 'Keyed Multiband Dynamics', pp. 222-223"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SPECTRUM: duck only a pad's lows under the kick; code checks the low band ducks and the upper bands stay steady."
+    },
+    {
+     "id": "MIX.7.14",
+     "title": "Distortion as a mix tool",
+     "teaches": "Gentle distortion adds harmonics so a part reads on small speakers and feels fuller. Add drive to a bass and compare on a small speaker.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.20",
+      "FX.3"
+     ],
+     "sources": [
+      "Senior 2011, ch. 12 'Beyond EQ', 'Distortion as a Mix Tool', pp. 191-195"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: drive a bass and compare on a simulated small speaker; code shows the new harmonics that make it audible there."
+    },
+    {
+     "id": "MIX.7.15",
+     "title": "Parallel distortion",
+     "teaches": "Blending a distorted copy keeps the clean body and adds bite; watch for phase shifts. Set up a parallel distortion return.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.14",
+      "MIX.6.11"
+     ],
+     "sources": [
+      "Senior 2011, ch. 12 'Beyond EQ', pp. 191-193",
+      "Senior 2011, ch. 12 'Beyond EQ', 'Cut to the Chase', p. 200"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-SCOPE: blend a distorted return with the clean bass; code checks phase alignment and flags low-end cancellation."
+    },
+    {
+     "id": "MIX.7.16",
+     "title": "Pitch shift and fast modulation for density",
+     "teaches": "A shifted copy or very fast modulation adds new frequencies to a thin part. Thicken a simple lead.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.20",
+      "FX.8"
+     ],
+     "sources": [
+      "Senior 2011, ch. 12 'Beyond EQ', 'More Added Harmonics: High-Speed Modulation; Pitch-Shifting for Density', pp. 193-195"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-RACK: thicken a lead with a pitch-shifted copy or fast modulation; code shows the new frequencies you added."
+    },
+    {
+     "id": "MIX.7.17",
+     "title": "Short delays and reverbs as tone",
+     "teaches": "Very short delays and tiny rooms colour a sound through comb filtering. Use one to change a snare's tone.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.20",
+      "ACOU.10"
+     ],
+     "sources": [
+      "Senior 2011, ch. 12 'Beyond EQ', 'Comb Filtering and Resonance as Tonal Tools', p. 199"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: colour a snare with a very short delay; code draws the comb-filter pattern and checks your delay time against it."
+    },
+    {
+     "id": "MIX.7.18",
+     "title": "A hidden pad to fill a part",
+     "teaches": "A quiet pad shaped with EQ can fill out a thin chord part without being heard as a pad. Add one under keys.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.20"
+     ],
+     "sources": [
+      "Senior 2011, ch. 12 'Beyond EQ', 'Synth Pads', pp. 199-201"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: add a quiet, EQed pad under thin keys; code checks it fills the gap in the spectrum while staying a set amount below the keys."
+    },
+    {
+     "id": "MIX.7.19",
+     "title": "Checkpoint: beyond basic dynamics",
+     "teaches": "Choose the right tool for six problems: de-esser, dynamic EQ, multiband, ducking, keyed gate or distortion.",
+     "does": "quiz",
+     "requires": [
+      "MIX.7.04",
+      "MIX.7.07",
+      "MIX.7.10",
+      "MIX.7.14"
+     ],
+     "sources": [
+      "Senior 2011, ch. 13 'Frequency-Selective Dynamics', pp. 216-217",
+      "Senior 2011, ch. 14 'The Power of Side Chains', p. 223"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: choose the right tool for six problems; code scores each choice and plays the fix for any you missed."
+    }
+   ],
+   "interactive": "A signal-flow diagram (C-FLOW) shows the main signal and the side-chain wire that controls each processor, with pulses moving along the wires as it plays. You route keys, split bands and add drive, while the gain-reduction meter and spectrum show which band moved and when. Code checks that the routing is right and that the ducking or band control happens on the hits it should."
+  },
+  {
+   "id": "MIX.8",
+   "title": "Reverb and delay in a mix",
+   "summary": "Using space and echoes to blend, enlarge and sustain parts without clouding the mix.",
+   "lessons": [
+    {
+     "id": "MIX.8.01",
+     "title": "Five things reverb does in a mix",
+     "teaches": "Reverb can blend, add size, change tone, add sustain and widen; each needs a different setting. Name the job before choosing a reverb.",
+     "does": "read",
+     "requires": [
+      "MIX.3.01",
+      "FX.5"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Five Enhancements At Once', pp. 231-233"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: hear five reverb examples and name the job each does; code checks your labels."
+    },
+    {
+     "id": "MIX.8.02",
+     "title": "Sends, returns and shared spaces",
+     "teaches": "Effects on returns let many parts share one space and keep the dry signal intact. Set up two reverb returns and send to them.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.01",
+      "FX.10"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Essential Reverb Controls and Setup', pp. 233-235",
+      "Owsinski 2013, ch. 3 'Mix Preparation', 'Create Effects Channels', pdf pp. 58-59"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-FLOW: set up two reverb returns and send three parts; code reads the routing and checks the dry signals are untouched."
+    },
+    {
+     "id": "MIX.8.03",
+     "title": "Choosing a reverb preset",
+     "teaches": "Pick presets by the job, then adjust length, pre-delay and tone. Audition five presets for one task.",
+     "does": "lab",
+     "requires": [
+      "MIX.8.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb Designs: A Brief Field Guide; Picking a Preset', pp. 234-237"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-METER: audition five presets for one task, then adjust length and pre-delay; code reports each preset's decay time for comparison."
+    },
+    {
+     "id": "MIX.8.04",
+     "title": "Reverb for blend",
+     "teaches": "A short, quiet room makes parts sound like they belong together. Blend dry synths into one space.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb For Blend', pp. 235-239"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER: blend dry synths with a short, quiet room; code checks the decay time and send levels fall in the blend range."
+    },
+    {
+     "id": "MIX.8.05",
+     "title": "Balancing blend, and too much blend",
+     "teaches": "Too much blend pushes parts back and muddies the mix. Set the blend level and fix an over-blended part.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Balancing Blend Reverb; What If There's Too Much Blend?', pp. 239-242"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-ABX: fix an over-blended part; code measures the wet-to-dry ratio before and after, and you judge whether it came forward."
+    },
+    {
+     "id": "MIX.8.06",
+     "title": "Blending without reverb",
+     "teaches": "Shared compression, gentle saturation and a noise bed can also glue parts. Try two alternatives.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Blending by Other Means', p. 242"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-MIXER: glue parts with shared compression and a noise bed; code checks the routing; you compare the glue with reverb blend."
+    },
+    {
+     "id": "MIX.8.07",
+     "title": "Reverb for size",
+     "teaches": "A longer, bigger space makes a part feel larger; keep it from smearing the groove. Enlarge a snare.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb For Size; Balancing Size Reverb', pp. 242-245"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-SCOPE: enlarge a snare with a longer space; code checks the tail ends before the next hit so the groove is not smeared."
+    },
+    {
+     "id": "MIX.8.08",
+     "title": "Reverb for tone",
+     "teaches": "A reverb's colour can brighten or thicken a part, used like EQ. Change a lead's tone with a short bright plate.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb For Tone', pp. 246-249"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: change a lead's tone with a short bright plate; code shows the spectrum difference the reverb made."
+    },
+    {
+     "id": "MIX.8.09",
+     "title": "Reverb for sustain",
+     "teaches": "A long tail can lengthen short notes and fill gaps. Sustain a plucked synth.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb For Sustain', pp. 249-250"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-MIXER: sustain a plucked synth with a long tail; code measures the note's apparent length before and after."
+    },
+    {
+     "id": "MIX.8.10",
+     "title": "Reverb for spread",
+     "teaches": "A stereo reverb can widen a mono part. Widen a mono lead with reverb only.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb For Spread', pp. 250-251"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: widen a mono lead with stereo reverb only; code measures correlation and the width gained."
+    },
+    {
+     "id": "MIX.8.11",
+     "title": "Juggling reverbs, and unmasking with them",
+     "teaches": "Several reverb jobs compete; choose the main one per part and use reverb to separate parts. Reduce a five-reverb mix to two.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.04",
+      "MIX.8.07",
+      "MIX.8.08"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Juggling Reverb Enhancements; Unmasking With Reverb', pp. 251-253"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-FLOW: reduce a five-reverb mix to two; code checks only two returns remain and every send names a job."
+    },
+    {
+     "id": "MIX.8.12",
+     "title": "Gated and special-effect reverbs",
+     "teaches": "Gated, reversed and other effect reverbs are statements, not glue. Make a gated reverb on a snare.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.07",
+      "MIX.6.17"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Special Effect Reverbs', pp. 245-246",
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Gated Reverb', p. 250"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SCOPE: make a gated reverb on a snare; code checks the tail cuts off within the target time."
+    },
+    {
+     "id": "MIX.8.13",
+     "title": "Timing reverb to the track",
+     "teaches": "Pre-delay and decay set to the tempo keep reverb inside the groove. Time a reverb to a 140 BPM break.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.02"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 8 'The Dimension Element', 'Timing Reverbs to the Track', pdf pp. 135-136"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-GRID: time pre-delay and decay to a 140 BPM break; code checks each against note values at that tempo."
+    },
+    {
+     "id": "MIX.8.14",
+     "title": "Depth: front to back",
+     "teaches": "Level, brightness and the ratio of dry to reverb place parts near or far. Put three parts at three depths.",
+     "does": "lab",
+     "requires": [
+      "MIX.8.04",
+      "MIX.5.16",
+      "HEAR.8"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', 'Creating a Soundstage', pp. 368-370",
+      "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Depth Perception in Real Rooms', pp. 211-213"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-QUIZ: place three parts near, middle and far using level, brightness and reverb; code reads your settings and checks the order."
+    },
+    {
+     "id": "MIX.8.15",
+     "title": "EQing effect returns",
+     "teaches": "Filtering returns keeps low mud and harsh tops out of the space. EQ a reverb return so it stops clouding the bass.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.02",
+      "MIX.5.05"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 8 'The Dimension Element', 'EQing Effects', pdf pp. 144-149"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: filter a reverb return until it stops clouding the bass; code measures return energy below 200 Hz."
+    },
+    {
+     "id": "MIX.8.16",
+     "title": "What delay does in a mix",
+     "teaches": "Delays can blend, enlarge, colour and sustain like reverb, with less clutter. Use one delay for each job.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.02",
+      "FX.4"
+     ],
+     "sources": [
+      "Senior 2011, ch. 17 'Mixing with Delays', 'Essential Delay Controls and Setup', pp. 255-257"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER: set up one delay each for blend, size, colour and sustain; code checks each delay's time and feedback fit its job."
+    },
+    {
+     "id": "MIX.8.17",
+     "title": "Synced, free and polyrhythmic delays",
+     "teaches": "Note-value delays lock to the groove; free delays hide lower; dotted and triplet values add cross-rhythm. Compare all three on a lead.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.16"
+     ],
+     "sources": [
+      "Senior 2011, ch. 17 'Mixing with Delays', pp. 258-259",
+      "Owsinski 2013, ch. 8 'The Dimension Element', 'Timing Delays to the Track', pdf pp. 125-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ABX: compare synced, free and dotted delays on a lead; code shows where each repeat lands on the beat grid."
+    },
+    {
+     "id": "MIX.8.18",
+     "title": "Setting repeats and typical delay setups",
+     "teaches": "Feedback, filtering and level decide whether a delay is felt or heard. Build a short slap and a long echo.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.17"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 8 'The Dimension Element', 'Setting the Repeats; Typical Delay Setups; Delay Techniques', pdf pp. 127-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-SCOPE: build a short slap and a long echo; code checks delay times, feedback and filtering against the targets."
+    },
+    {
+     "id": "MIX.8.19",
+     "title": "Multitap delays",
+     "teaches": "Several taps at different times and pans make rhythmic patterns from one sound. Program a tap pattern on a stab.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.18"
+     ],
+     "sources": [
+      "Senior 2011, ch. 17 'Mixing with Delays', 'Multitap Delay', p. 259"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program a multitap pattern on a stab by placing taps on a grid; code checks timing and pan of each tap against the target pattern."
+    },
+    {
+     "id": "MIX.8.20",
+     "title": "Delay into reverb, and leaving gaps",
+     "teaches": "Sending delays to reverb pushes echoes back; leaving the delay off the last note of a phrase makes it land. One engineer's habits, tried on your lead.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.18",
+      "MIX.8.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 17 'Mixing with Delays', p. 257",
+      "Owsinski 2013, ch. 16 interview with Lee DeCarlo (one engineer's view), on tempo delays, pdf pp. 247-248"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-STUDIO: send a delay into reverb and drop the send on each phrase's last note; code checks the routing and automation."
+    },
+    {
+     "id": "MIX.8.21",
+     "title": "Principles for adding effects",
+     "teaches": "Add effects after the balance works, only when needed, and keep the mix uncluttered. Review a mix against these principles.",
+     "does": "read",
+     "requires": [
+      "MIX.8.01",
+      "MIX.8.16"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 8 'The Dimension Element', 'The Six Principles for Adding Effects', pdf pp. 122-123",
+      "Snoman 2009, ch. 19 'Mixing', pp. 392-393"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: review a mix against the principles by tagging each effect as needed or clutter; code checks routing facts; the judgement is yours."
+    },
+    {
+     "id": "MIX.8.22",
+     "title": "Modulation effects in a mix",
+     "teaches": "Chorus, flanger and phaser add movement and width; keep them from washing out the centre. Use each on a different part.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.02",
+      "FX.6"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 8 'The Dimension Element', 'Using Modulation', pdf pp. 140-144"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: put chorus, flanger and phaser on three parts; code measures width and checks the centre stays mono-safe."
+    },
+    {
+     "id": "MIX.8.23",
+     "title": "Layering effects",
+     "teaches": "Several small effects can do more than one big one. Layer a short room, a slap and a long tail on one part.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.11",
+      "MIX.8.18"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 8 'The Dimension Element', 'Layering Effects', pdf p. 149"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-MIXER: layer a short room, a slap and a long tail on one part; code checks all three are routed and set to distinct lengths."
+    },
+    {
+     "id": "MIX.8.24",
+     "title": "Space as part of the composition",
+     "teaches": "In electronic music, space and its changes can be a musical idea, not only polish. Read and discuss how space can be articulated in a mix.",
+     "does": "read",
+     "requires": [
+      "MIX.8.14",
+      "ARRANGE.7"
+     ],
+     "sources": [
+      "Roads 2015, ch. 12 'The art of mixing', 'Articulating space', pp. 384-385"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read about space as a musical idea and mark where space changes in an example track; code checks your marks against its automation."
+    },
+    {
+     "id": "MIX.8.25",
+     "title": "Project: one shared space for a whole track",
+     "teaches": "Mix a track with at most two reverbs and two delays, each with a named job, and check it on three systems.",
+     "does": "project",
+     "requires": [
+      "MIX.8.11",
+      "MIX.8.20",
+      "MIX.8.15"
+     ],
+     "sources": [
+      "Senior 2011, ch. 16 'Mixing with Reverb', 'Assignment', p. 253",
+      "Senior 2011, ch. 17 'Mixing with Delays', 'Assignment', p. 260"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-MIXER: mix with at most two reverbs and two delays, each named; code counts returns and checks a three-system check was logged."
+    }
+   ],
+   "interactive": "A mixer with send knobs and effect returns (C-MIXER) plays beside a depth map that places each part near or far from the decay, pre-delay and level you choose. You give each reverb or delay a named job, set it to the tempo and EQ the return. Code checks timing against the beat, return EQ and low-end build-up, while how much space feels right is judged against a reference."
+  },
+  {
+   "id": "MIX.9",
+   "title": "Width",
+   "summary": "Making a mix wide without losing the centre or mono safety.",
+   "lessons": [
+    {
+     "id": "MIX.9.01",
+     "title": "Width matters as much as position",
+     "teaches": "Modern productions use width deliberately, and every widening trick changes how the mix sounds in mono. Learn to treat width as a mix dimension.",
+     "does": "read",
+     "requires": [
+      "MIX.4.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', pp. 261-262",
+      "Senior 2011, ch. 18 'Stereo Enhancements', 'Cut to the Chase', pp. 270-271"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-METER: watch width and mono level of a modern mix; answer what each widening move costs; code checks against the measurements."
+    },
+    {
+     "id": "MIX.9.02",
+     "title": "Width from the arrangement",
+     "teaches": "Double-tracked parts, stereo pads and noise beds widen more naturally than processing. Make a fake double by editing a second take.",
+     "does": "daw",
+     "requires": [
+      "MIX.9.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', 'Arrangement Tweaks', pp. 261-262"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-METER: make a fake double from a second take; code measures the timing offset and the width it creates."
+    },
+    {
+     "id": "MIX.9.03",
+     "title": "Mid and side in a mix",
+     "teaches": "Raising or lowering the side signal widens or narrows a stereo part. Narrow a wide pad and widen a narrow loop.",
+     "does": "daw",
+     "requires": [
+      "MIX.9.01",
+      "FX.7"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', 'Adjusting Stereo Spread', pp. 262-264",
+      "Katz 2002, ch. 13 'Other Processing', 'MS Mastering', p. 149"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: narrow a wide pad and widen a narrow loop with mid/side; code checks each against its target width."
+    },
+    {
+     "id": "MIX.9.04",
+     "title": "Keep the lows narrow",
+     "teaches": "Applying width by frequency keeps bass centred while the top spreads. Narrow a stereo bass below about 150 Hz.",
+     "does": "daw",
+     "requires": [
+      "MIX.9.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', p. 264",
+      "Snoman 2009, ch. 20 'Mastering', 'Stereo Width', pp. 417-418"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-METER: narrow a stereo bass below about 150 Hz; code measures side energy below that frequency."
+    },
+    {
+     "id": "MIX.9.05",
+     "title": "EQ-based widening",
+     "teaches": "Different EQ on left and right makes a part seem wider. Try it and check mono.",
+     "does": "daw",
+     "requires": [
+      "MIX.9.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', 'EQ-Based Widening', pp. 264-265"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-METER: give left and right different EQ, then fold to mono; code measures width gained and tonal change in mono."
+    },
+    {
+     "id": "MIX.9.06",
+     "title": "Pitch-shift widening",
+     "teaches": "Slightly detuned copies on each side spread a part. Widen a lead with small opposite shifts.",
+     "does": "daw",
+     "requires": [
+      "MIX.9.03",
+      "FX.8"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', 'Pitch Shifting', pp. 265-267"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: widen a lead with small opposite pitch shifts; code checks the shift in cents and the mono level change."
+    },
+    {
+     "id": "MIX.9.07",
+     "title": "Haas delays for width",
+     "teaches": "A few milliseconds of delay on one side widens a part but can comb-filter in mono. Set a Haas widener and find its mono limit.",
+     "does": "daw",
+     "requires": [
+      "MIX.4.09",
+      "MIX.1.16"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', 'Haas Delays', pp. 267-268"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-METER: set a Haas delay and raise it until mono comb filtering appears; code finds and shows the limit."
+    },
+    {
+     "id": "MIX.9.08",
+     "title": "Modulated widening",
+     "teaches": "Chorus, auto-pan, phasing and rotary effects make width that moves. Compare three on a pad.",
+     "does": "daw",
+     "requires": [
+      "MIX.9.03",
+      "FX.6"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', 'Modulated Enhancements; Dynamic Tone and Pitch Changes', pp. 268-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: compare chorus, auto-pan and phasing on a pad; code plots width over time for each."
+    },
+    {
+     "id": "MIX.9.09",
+     "title": "Wide without losing the centre",
+     "teaches": "Choose which parts go wide and keep anchors central so the mix stays focused. Rework an over-wide mix.",
+     "does": "lab",
+     "requires": [
+      "MIX.9.04",
+      "MIX.4.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', 'Choices, Choices...', pp. 270-271",
+      "Owsinski 2013, ch. 6 'The Panorama Element', 'Big Mono', pdf pp. 86-87"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-MIXER: rework an over-wide mix so anchors are central; code checks correlation and centre content."
+    },
+    {
+     "id": "MIX.9.10",
+     "title": "Mono safety after widening",
+     "teaches": "Every widening trick must pass the mono check. Measure the level change of widened parts in mono.",
+     "does": "lab",
+     "requires": [
+      "MIX.9.09",
+      "MIX.1.16"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', 'Cut to the Chase', p. 270",
+      "Owsinski 2013, ch. 2 'Monitoring', 'Listening in Mono', pdf p. 47"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: fold widened parts to mono; code measures each part's level drop and flags any over the set limit."
+    },
+    {
+     "id": "MIX.9.11",
+     "title": "The correlation meter",
+     "teaches": "A correlation meter shows how alike left and right are and warns of phase trouble. Read one while widening.",
+     "does": "lab",
+     "requires": [
+      "MIX.9.10"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', p. 270"
+     ],
+     "status": "partly",
+     "interaction": "C-METER + C-QUIZ: read a correlation meter while widening and predict mono trouble; code checks your predictions."
+    },
+    {
+     "id": "MIX.9.12",
+     "title": "Checkpoint: width",
+     "teaches": "Pick widening methods for four parts and predict what each does in mono.",
+     "does": "quiz",
+     "requires": [
+      "MIX.9.10",
+      "MIX.9.07",
+      "MIX.9.08"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', pp. 270-271"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: pick widening methods for four parts and predict each in mono; code scores choices and plays the mono result."
+    }
+   ],
+   "interactive": "A stereo-field picture (a goniometer with a correlation meter) shows how wide each part is, while a mono button folds the mix at a click. You try mid/side, Haas, detune and modulation widening, then code measures width, correlation and the level each part loses in mono. A part that drops more than a set amount in mono is flagged."
+  },
+  {
+   "id": "MIX.10",
+   "title": "Automation and the mix buss",
+   "summary": "Bus processing, groups and moving the mix through time.",
+   "lessons": [
+    {
+     "id": "MIX.10.01",
+     "title": "What buss compression does",
+     "teaches": "Gentle compression on the whole mix can glue parts and set how the track breathes. Hear it with slow and fast settings.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Buss Compression', pp. 273-276",
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'Compression on the Mix Buss', pdf pp. 169-174"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-ABX: hear bus compression with slow and fast settings; code shows gain reduction over time; you describe how the track breathes."
+    },
+    {
+     "id": "MIX.10.02",
+     "title": "When to add buss compression",
+     "teaches": "Adding it early means you balance into it; adding it late can upset the balance. Try both and compare.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', pp. 273-276",
+      "Owsinski 2013, ch. 36 interview with Robert Orton (one engineer's view), on buss compression and groove, pdf p. 368"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-MIXER: add bus compression early and late; code shows how your faders changed in each case."
+    },
+    {
+     "id": "MIX.10.03",
+     "title": "Buss EQ",
+     "teaches": "Broad EQ on the whole mix can fix overall tone late in the mix. Make one gentle buss EQ move and justify it.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.01",
+      "MIX.5.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Buss EQ', pp. 284-286"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-QUIZ: make one gentle bus EQ move under 2 dB and type why; code checks the move size and width."
+    },
+    {
+     "id": "MIX.10.04",
+     "title": "Loudness processing while mixing",
+     "teaches": "A limiter on the mix lets you compare with loud releases fairly, but it should come off before the mix is printed. Set up a switchable reference limiter.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Loudness Matching for Referencing', pp. 276-281",
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Cut to the Chase', pp. 76-77"
+     ],
+     "status": "sourced",
+     "interaction": "C-MASTER + C-METER: set up a switchable reference limiter; code checks it bypasses cleanly and that loudness matches when compared."
+    },
+    {
+     "id": "MIX.10.05",
+     "title": "Loudness maximizing basics for mixers",
+     "teaches": "Why limiters raise loudness and what they cost in punch and distortion, so you can judge a mix under one.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.04",
+      "FX.2"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Basic Concepts of Loudness Maximization; Suggested Processing Strategies', pp. 277-280"
+     ],
+     "status": "sourced",
+     "interaction": "C-MASTER + C-SCOPE: push a limiter and see peaks flatten; code measures loudness gained and crest factor lost."
+    },
+    {
+     "id": "MIX.10.06",
+     "title": "Buses and groups: processing families",
+     "teaches": "Drums, bass and music buses let you process families together and balance them with few faders. Route a track to three buses.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.03",
+      "MIX.10.01"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Subgroups', pdf pp. 209-212",
+      "Roads 2015, ch. 12 'The art of mixing', 'Submixing and stems', pp. 376-377"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-MIXER: route a track to drum, bass and music buses; code reads the routing and checks every part is in a bus."
+    },
+    {
+     "id": "MIX.10.07",
+     "title": "Fader automation",
+     "teaches": "Automation writes fader and parameter moves into the song. Record and edit a fader ride.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.06"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Automation; Fader Automation', pdf pp. 204-207"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: record a fader ride and edit two points; code checks automation exists and shows the level changes it made."
+    },
+    {
+     "id": "MIX.10.08",
+     "title": "Drawing or riding automation",
+     "teaches": "Drawing is precise, riding is musical; most mixers use both. Do one move each way.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.07"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Drawing the Automation', pdf p. 207"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-CURVE: draw one move and ride another; code compares the two automation curves side by side."
+    },
+    {
+     "id": "MIX.10.09",
+     "title": "Automation for section changes",
+     "teaches": "Broad level and effect changes between sections keep energy moving over the whole track. Automate the drop and breakdown.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.07"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Automation for Long-term Mix Dynamics', pp. 283-286"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: automate level and effect changes at the drop and breakdown; code checks the moves land on section boundaries."
+    },
+    {
+     "id": "MIX.10.10",
+     "title": "Using automation to add dynamics",
+     "teaches": "Automation can build a track's rise and fall where compression flattened it. Add a build into a drop.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.09"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Using Automation to Add Dynamics', pdf pp. 207-208"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-METER: automate a build into a drop; code measures the level rise across the build on the energy curve."
+    },
+    {
+     "id": "MIX.10.11",
+     "title": "Detailed rides",
+     "teaches": "Small rides on single notes and words fix what processors miss. Ride a lead phrase by phrase.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.07"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Detailed Rides', pp. 286-288"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-METER: ride a lead phrase by phrase; code measures how much more even the phrase levels became."
+    },
+    {
+     "id": "MIX.10.12",
+     "title": "Fixing bad compression with automation",
+     "teaches": "Rides before a compressor can stop it over-reacting to a few loud moments. Fix one over-squashed passage.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.11",
+      "MIX.6.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Fixing Bad Compression With Automation', p. 288"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-STUDIO: ride loud moments before a compressor; code shows the gain reduction spikes shrink."
+    },
+    {
+     "id": "MIX.10.13",
+     "title": "Perfecting the balance with rides",
+     "teaches": "Late rides tidy the balance section by section. Do a pass that only adjusts balance.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.11"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Perfecting the Mix Balance', pp. 288-290"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-METER: do a balance-only ride pass section by section; code logs each change and the part levels in each section."
+    },
+    {
+     "id": "MIX.10.14",
+     "title": "Directing the listener's attention",
+     "teaches": "Small level and effect moves guide the ear to what matters at each moment. Plan a moment-by-moment focus map.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.13"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Directing the Listener's Attention', pp. 290-292"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-QUIZ: mark the focus part for each moment on a timeline; code checks each marked part is the loudest of its kind there."
+    },
+    {
+     "id": "MIX.10.15",
+     "title": "Riding the lead",
+     "teaches": "The lead usually needs the most automation so it is clear throughout. Ride a lead through a full track.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.11",
+      "MIX.6.14"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Vocal Rides', pp. 292-293"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-METER: ride a lead through a full track; code measures the lead's level against the backing and flags where it drops under."
+    },
+    {
+     "id": "MIX.10.16",
+     "title": "Automating mutes, sends and plug-ins",
+     "teaches": "Beyond faders, automate mutes, send levels, filters and effect parameters for movement. Automate a delay throw.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.07"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Automation Techniques', pdf pp. 208-209"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: automate a delay throw with send and mute lanes; code checks the throw lands on the target word or note."
+    },
+    {
+     "id": "MIX.10.17",
+     "title": "Multiscale mixing",
+     "teaches": "In electronic music, mixing happens at every scale, from a single sound to the whole piece. Map mix decisions onto time scales in a track.",
+     "does": "read",
+     "requires": [
+      "MIX.10.09"
+     ],
+     "sources": [
+      "Roads 2015, ch. 12 'The art of mixing', 'Multiscale mixing', pp. 375-377"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort ten mix decisions into time scales from one sound to whole piece; code scores the sort."
+    },
+    {
+     "id": "MIX.10.18",
+     "title": "Articulating time with silence and dynamics",
+     "teaches": "Gaps, drop-outs and level contrast shape a piece as much as added sounds. Add two silences that strengthen a section.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.17"
+     ],
+     "sources": [
+      "Roads 2015, ch. 12 'The art of mixing', 'Articulating time with silence; Articulating amplitude (dynamics)', pp. 377-379"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: add two silences or drop-outs to a track; code checks they exist and measures the contrast; you judge whether they help."
+    },
+    {
+     "id": "MIX.10.19",
+     "title": "Project: automate a whole track",
+     "teaches": "Add long-term, detailed and attention-guiding automation to a full track, then compare before and after.",
+     "does": "project",
+     "requires": [
+      "MIX.10.09",
+      "MIX.10.11",
+      "MIX.10.14",
+      "MIX.10.16"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Assignment', p. 299"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-ARRANGE: automate a full track at three scales; code counts the long-term, detail and focus moves and compares before and after levels."
+    }
+   ],
+   "interactive": "A full track opens in the arrangement view (C-ARRANGE) with an energy curve and automation lanes under each part. You draw or ride fader, send and effect moves; code checks that moves land on the right bars and measures how the level of each section changed. A bus compressor and reference limiter can be switched in and out at matched loudness so you can hear what they do."
+  },
+  {
+   "id": "MIX.11",
+   "title": "Low end for bass music",
+   "summary": "Getting kick, sub and mid-bass clear, heavy and dependable.",
+   "lessons": [
+    {
+     "id": "MIX.11.01",
+     "title": "Why the low end is hardest",
+     "teaches": "Small rooms and speakers are least reliable in the bass, where bass music lives. Learn the workarounds this unit builds on.",
+     "does": "read",
+     "requires": [
+      "MIX.1.04",
+      "MIX.1.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', pp. 47-48",
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Cut to the Chase', pp. 54-55"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: see how room modes and small speakers distort the bass; answer which workarounds help; code checks your answers."
+    },
+    {
+     "id": "MIX.11.02",
+     "title": "Where kick and snare live",
+     "teaches": "Kick weight, kick click, snare body and snare crack sit in different bands. Find each band on your drums with an analyser.",
+     "does": "lab",
+     "requires": [
+      "MIX.5.03",
+      "RHYTHM.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', 'Drum Kick; Snare Drum', pp. 366, 385-386"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM: find kick weight, kick click, snare body and snare crack; code checks each frequency you mark against the drum's measured peaks."
+    },
+    {
+     "id": "MIX.11.03",
+     "title": "Kick and bass sharing the low end",
+     "teaches": "When kick and bass hit the same frequencies they blur; choose which one owns the lowest band at each moment. Fix a muddy kick-and-bass loop.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.02",
+      "MIX.5.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', pp. 387-388",
+      "Owsinski 2013, ch. 7 'The Frequency Element', 'The Relationship between Bass and Drums', pdf pp. 114-116"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-EQ: decide which of kick or bass owns the lowest band and fix a muddy loop; code measures the overlap before and after."
+    },
+    {
+     "id": "MIX.11.04",
+     "title": "Low-frequency gaps",
+     "teaches": "Long bass notes leave no space for the kick; shorter or ducked notes make room. Shorten bass notes around kicks.",
+     "does": "lab",
+     "requires": [
+      "MIX.11.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', p. 387"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-SPECTRO: shorten bass notes around kicks; code checks the gap at each kick on the spectrogram."
+    },
+    {
+     "id": "MIX.11.05",
+     "title": "EQ on bass: fundamental or harmonics",
+     "teaches": "Bass is heard both through its fundamental and its harmonics; boosting harmonics helps small speakers. Compare both approaches on a sub bass.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 11 'Equalizing for a Reason', 'Equalizing Bass Instruments', pp. 176-177",
+      "Katz 2002, ch. 8 'Equalization Techniques', 'Fundamental or Harmonic?', pp. 105-106"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-ABX: boost a sub bass's fundamental, then its harmonics, and compare on a small speaker; code shows which is audible there."
+    },
+    {
+     "id": "MIX.11.06",
+     "title": "Fewer parts below 100 Hz",
+     "teaches": "The fewer parts carry deep bass, the easier it is to control. Cut the lows from everything but kick and bass.",
+     "does": "daw",
+     "requires": [
+      "MIX.3.05",
+      "MIX.11.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Preemptive Strikes at the Low End; Simplify the Problem', pp. 53-54"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: cut lows from everything but kick and bass; code counts parts with energy below 100 Hz."
+    },
+    {
+     "id": "MIX.11.07",
+     "title": "Clearing subsonic energy",
+     "teaches": "Energy below what anyone can hear wastes headroom and moves cones. Find and filter it with an analyser.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.06",
+      "MIX.1.17"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', pp. 51-54",
+      "Snoman 2009, ch. 20 'Mastering', p. 403"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-EQ: find and filter energy below 30 Hz; code measures how much headroom you recovered."
+    },
+    {
+     "id": "MIX.11.08",
+     "title": "Sub and mid-bass as two layers",
+     "teaches": "Splitting a bass into a clean sub and a separate mid-bass lets each be processed for its job. Build a two-layer bass and balance the layers.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.05",
+      "DESIGN.2"
+     ],
+     "sources": [
+      "Senior 2011, ch. 12 'Beyond EQ', 'Low-end Enhancements; Incorporating a MIDI Subsynth', pp. 195-199"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-MIXER: build a two-layer bass and balance sub and mid-bass; code checks the crossover and the level of each layer."
+    },
+    {
+     "id": "MIX.11.09",
+     "title": "Subharmonic plug-ins versus a sub layer",
+     "teaches": "Synthesising subharmonics works sometimes, but an added sub part is usually more controllable. Compare both.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.08"
+     ],
+     "sources": [
+      "Senior 2011, ch. 12 'Beyond EQ', 'Low-end Enhancements', pp. 195-197"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: compare a subharmonic plug-in with an added sub layer; code shows how steady each sub's level is note to note."
+    },
+    {
+     "id": "MIX.11.10",
+     "title": "A MIDI-driven sub under a bass",
+     "teaches": "Programming a sine sub to follow a bass line gives a solid, controllable bottom. Program one under a growl.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.08"
+     ],
+     "sources": [
+      "Senior 2011, ch. 12 'Beyond EQ', 'Incorporating a MIDI Subsynth', pp. 197-199"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-RACK: program a sine sub to follow a growl bass; code checks every sub note matches the bass note's pitch and timing."
+    },
+    {
+     "id": "MIX.11.11",
+     "title": "Making bass audible on small speakers",
+     "teaches": "Harmonics from distortion let the bass line be heard where the sub cannot play. Check a driven bass on a small speaker.",
+     "does": "lab",
+     "requires": [
+      "MIX.7.14",
+      "MIX.1.09"
+     ],
+     "sources": [
+      "Senior 2011, ch. 12 'Beyond EQ', pp. 191-195",
+      "Senior 2011, ch. 2 'Supplementary Monitoring', 'Midrange Focus', pp. 33-34"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: drive a bass and check it on a simulated small speaker; code shows the harmonics that carry the line there."
+    },
+    {
+     "id": "MIX.11.12",
+     "title": "Bass in mono",
+     "teaches": "A mono switch below a set frequency keeps the low end centred and safe in clubs and on vinyl. Measure what the bass-mono switch changes below its frequency.",
+     "does": "daw",
+     "requires": [
+      "MIX.9.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', p. 264",
+      "Snoman 2009, ch. 20 'Mastering', pp. 417-418"
+     ],
+     "status": "partly",
+     "interaction": "C-METER + C-SPECTRUM: switch bass-mono on below a set frequency; code measures side energy before and after below that point."
+    },
+    {
+     "id": "MIX.11.13",
+     "title": "Ducking kick against bass in bass music",
+     "teaches": "Choose subtle ducking for clarity or hard pumping as a style. Set two versions and compare on a big system and headphones.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.10",
+      "MIX.11.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 14 'The Power of Side Chains', pp. 221-222",
+      "Snoman 2009, ch. 19 'Mixing', pp. 387-390"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-ABX: set subtle and hard ducking and compare on big-system and headphone simulations; code measures duck depth for each."
+    },
+    {
+     "id": "MIX.11.14",
+     "title": "Where bass notes end",
+     "teaches": "Note endings and timing in the bass shape the groove as much as starts. Tighten bass note ends to the drums.",
+     "does": "daw",
+     "requires": [
+      "MIX.2.08",
+      "MIX.11.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'Cut to the Chase', pp. 105-106"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL + C-SCOPE: tighten bass note ends to the drums; code shows each note's end against the next drum hit."
+    },
+    {
+     "id": "MIX.11.15",
+     "title": "Room and port traps for bass judgement",
+     "teaches": "Knowing your port frequency and room peaks lets you mentally correct for them. Map your room's worst bass notes with a sine sweep.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.04",
+      "MIX.1.19"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Coping With Cheap Ported Speakers', pp. 48-49"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ROOM: play a sine sweep and mark the loudest and quietest bass notes; code maps them to note names for your room chart."
+    },
+    {
+     "id": "MIX.11.16",
+     "title": "Low end in breaks, glitch-hop and psydub",
+     "teaches": "Use reference tracks from these styles to see how much sub, how much mid-bass and how much space each leaves. Compare three references on an analyser.",
+     "does": "lab",
+     "requires": [
+      "MIX.11.03",
+      "MIX.12.01",
+      "GENRE.13",
+      "GENRE.14"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM: compare low ends of three references from breaks, glitch-hop and psydub; code draws their sub and mid-bass levels side by side."
+    },
+    {
+     "id": "MIX.11.17",
+     "title": "The sub on a club system",
+     "teaches": "Large systems reveal sub-bass that home speakers hide. Learn what to check before a track is played loud.",
+     "does": "read",
+     "requires": [
+      "MIX.1.21",
+      "ROOM.7"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: list what to check before a club play; code checks your list includes sub level, mono low end and subsonic energy."
+    },
+    {
+     "id": "MIX.11.18",
+     "title": "Project: a bass-music low end on three systems",
+     "teaches": "Mix the kick, sub and mid-bass of your own track and check it on nearfields, headphones and a small speaker; note what changed.",
+     "does": "project",
+     "requires": [
+      "MIX.11.03",
+      "MIX.11.08",
+      "MIX.11.13",
+      "MIX.1.15"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Assignment', p. 55"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-SPECTRUM: mix your own low end and check on three system simulations; code measures overlap, mono bass and sub energy; you note what changed."
+    }
+   ],
+   "interactive": "A low-end view stacks the kick, sub and mid-bass on a zoomed spectrum below 300 Hz, with each part in its own colour and overlap shaded. You shorten notes, set ducking, split layers and filter subsonic energy; code measures the overlap, the mono content below a set frequency and wasted energy below 30 Hz. A small-speaker simulation lets you check whether the bass line can still be heard."
+  },
+  {
+   "id": "MIX.12",
+   "title": "References and translation",
+   "summary": "Comparing with released music fairly and making mixes sound right everywhere.",
+   "lessons": [
+    {
+     "id": "MIX.12.01",
+     "title": "Why reference",
+     "teaches": "Comparing your mix with finished records turns vague impressions into specific decisions. Learn why every pro references.",
+     "does": "read",
+     "requires": [
+      "MIX.1.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-66"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: compare a mix with a reference and turn three vague impressions into specific decisions; code checks each names a part and a change."
+    },
+    {
+     "id": "MIX.12.02",
+     "title": "Choosing reference tracks",
+     "teaches": "Pick well-made tracks in your style that you know well, for different jobs: low end, vocals, width. Build a reference list.",
+     "does": "lab",
+     "requires": [
+      "MIX.12.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Choosing Your Material; What Makes a Good Reference?', pp. 64-69"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: build a reference list with one track each for low end, lead and width; code checks every job is covered and files are lossless."
+    },
+    {
+     "id": "MIX.12.03",
+     "title": "References in lossy formats",
+     "teaches": "Data-reduced files can hide detail and change highs, so use the best copy you can get. Compare a lossy and a lossless copy.",
+     "does": "lab",
+     "requires": [
+      "MIX.12.02"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Data-Compressed Formats', p. 69"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-SPECTRUM: compare lossy and lossless copies; code shows the high-frequency loss and runs an ABX to test whether you hear it."
+    },
+    {
+     "id": "MIX.12.04",
+     "title": "Matching levels before comparing",
+     "teaches": "Louder always sounds better, so references must be matched in loudness. Match a reference to your mix.",
+     "does": "lab",
+     "requires": [
+      "MIX.12.02",
+      "HEAR.4"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Getting the Best out of Your References', pp. 69-71",
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Loudness Matching for Referencing', pp. 276-281",
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Equal-Loudness Comparisons', p. 123"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: match a reference's loudness to your mix; code checks the two are within 0.5 LU."
+    },
+    {
+     "id": "MIX.12.05",
+     "title": "Instant switching",
+     "teaches": "Differences are clearest when you switch instantly. Set up a one-click A/B in your DAW.",
+     "does": "daw",
+     "requires": [
+      "MIX.12.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', pp. 69-71",
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Cut to the Chase', p. 76"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-ABX: set up one-click A/B in your DAW; code checks the switch is instant and both sources are loudness-matched."
+    },
+    {
+     "id": "MIX.12.06",
+     "title": "A referencing checklist",
+     "teaches": "Go through low end, lead level, brightness, width, depth and dynamics against each reference. Run the checklist on a mix.",
+     "does": "lab",
+     "requires": [
+      "MIX.12.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Referencing Checklist', pp. 281-283"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-PROJECT: run the six-point checklist against a reference; code fills in measured values and you note your decision on each."
+    },
+    {
+     "id": "MIX.12.07",
+     "title": "Other uses of references",
+     "teaches": "References also calibrate your ears, test monitors and settle arguments. Use one to check a new pair of headphones.",
+     "does": "read",
+     "requires": [
+      "MIX.12.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Beyond Mixing: Other Advantages of Reference Material', pp. 71-72"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: use a familiar reference to check a pair of headphones; code shows the response difference you heard."
+    },
+    {
+     "id": "MIX.12.08",
+     "title": "A jury of your peers",
+     "teaches": "Other listeners hear what you have become used to. Learn how to ask for useful opinions.",
+     "does": "read",
+     "requires": [
+      "MIX.12.01"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'A Jury of Your Peers', pp. 62-64"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: choose the more useful of paired feedback questions; code scores your choices and saves a question sheet."
+    },
+    {
+     "id": "MIX.12.09",
+     "title": "Translation: small speakers and mono",
+     "teaches": "A mix translates when its balance holds on every system; check on a small speaker and in mono. Fix one thing found that way.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.15",
+      "MIX.1.16"
+     ],
+     "sources": [
+      "Senior 2011, ch. 2 'Supplementary Monitoring', pp. 32-40",
+      "Owsinski 2013, ch. 2 'Monitoring', 'Listening Techniques', pdf pp. 45-48"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: check a mix on a small speaker and in mono, then fix one thing; code measures the change in the part you fixed."
+    },
+    {
+     "id": "MIX.12.10",
+     "title": "Hearing your mix anew",
+     "teaches": "Changing something drastic for a moment, such as level, speaker or room, can reset your ears. Try three shock tactics.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.14"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Shock Tactics', pp. 58-59"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: try three shock tactics on one mix and write what you noticed; code logs each tactic used; the noticing is yours."
+    },
+    {
+     "id": "MIX.12.11",
+     "title": "Comparing spectra with a reference",
+     "teaches": "An analyser comparison shows broad tone differences between your mix and a reference. Read one and decide what is a real problem.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.17",
+      "MIX.12.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', p. 406",
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', pp. 49-51"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: overlay your mix and a reference and mark which differences are real problems; code shows the gaps and asks for your reason."
+    },
+    {
+     "id": "MIX.12.12",
+     "title": "Studying a reference track closely",
+     "teaches": "Listen to a reference section by section and write down its balance, space, width and automation moves. Make a full study sheet.",
+     "does": "project",
+     "requires": [
+      "MIX.12.06"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', pp. 64-72",
+      "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'Conceptualizing the Mix', pdf pp. 64-70"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-PROJECT: study a reference section by section and fill a study sheet; code checks every section has balance, space, width and automation notes."
+    }
+   ],
+   "interactive": "A reference player sits beside your mix with one-click switching and automatic loudness matching (C-METER). Spectrum, width and loudness readings for both are drawn side by side, and a checklist walks you through low end, lead level, brightness, width, depth and dynamics. Code shows the measured differences; it says plainly that a difference is not always a problem and asks you to decide."
+  },
+  {
+   "id": "MIX.13",
+   "title": "Making a mix interesting, and finishing it",
+   "summary": "Turning a correct mix into a compelling one, then delivering it.",
+   "lessons": [
+    {
+     "id": "MIX.13.01",
+     "title": "The interest element",
+     "teaches": "A good mix is balanced; a great one has a point of interest that holds attention. Find it in three tracks.",
+     "does": "read",
+     "requires": [
+      "MIX.3.01"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 10 'The Interest Element', 'The Interest Element', pdf pp. 182-186",
+      "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'The Intangibles of a Mix', pdf pp. 68-70"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ARRANGE: mark the point of interest in three tracks; code shows where other listeners and the energy curve pointed."
+    },
+    {
+     "id": "MIX.13.02",
+     "title": "The direction of the track",
+     "teaches": "Decide whether a track should feel close, huge, dark or wild before mixing toward it. Write a one-line direction for your track.",
+     "does": "read",
+     "requires": [
+      "MIX.13.01"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 10 'The Interest Element', 'The Direction of the Song', pdf p. 182"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: write a one-line direction for your track from a word list; code checks it names a feel; you compare it with references."
+    },
+    {
+     "id": "MIX.13.03",
+     "title": "Developing the groove",
+     "teaches": "Find the parts that make the groove and make them clear and strong. Bring out the groove of a break-based track.",
+     "does": "daw",
+     "requires": [
+      "MIX.13.02",
+      "RHYTHM.6"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 10 'The Interest Element', 'Develop the Groove', pdf pp. 182-185"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-TAP: bring out the groove parts in a break-based track; code shows the level of the groove parts against the rest."
+    },
+    {
+     "id": "MIX.13.04",
+     "title": "Emphasise the most important element",
+     "teaches": "Each moment has one most important element; the mix should make it obvious. Map and emphasise it section by section.",
+     "does": "daw",
+     "requires": [
+      "MIX.13.02"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 10 'The Interest Element', 'Find the Most Important Element and Emphasize It', pdf pp. 185-186"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-METER: mark the most important element in each section and emphasise it; code checks it is the most prominent part there."
+    },
+    {
+     "id": "MIX.13.05",
+     "title": "Tension and release in the mix",
+     "teaches": "Mix moves can build and release tension with the arrangement. Mark tension points and support them.",
+     "does": "read",
+     "requires": [
+      "MIX.13.02",
+      "ARRANGE.3"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 5 'The Balance Element', 'Tension and Release', pdf pp. 71-72"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-QUIZ: mark tension points on a timeline and choose a supporting mix move; code checks marks against the arrangement's changes."
+    },
+    {
+     "id": "MIX.13.06",
+     "title": "Dropping parts out",
+     "teaches": "Removing a part for a section can make its return hit harder. Try a drop-out before the main drop.",
+     "does": "daw",
+     "requires": [
+      "MIX.13.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 7 'Comping and Arrangement', 'The Drop Chorus', pp. 113-114"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-METER: drop a part out before the main drop; code measures the contrast in level when it returns."
+    },
+    {
+     "id": "MIX.13.07",
+     "title": "Contrast and clarity",
+     "teaches": "A crowded mix lacks energy; leave room so each part can be heard. Remove parts until the section breathes.",
+     "does": "lab",
+     "requires": [
+      "MIX.2.14"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', 'Common Mixing Problems', pp. 392-395"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-MIXER: mute parts until a section breathes; code measures spectral fill and shows space opening."
+    },
+    {
+     "id": "MIX.13.08",
+     "title": "A fifteen-point mix check",
+     "teaches": "One author's checklist of questions to ask before calling a mix done. Run it on your mix.",
+     "does": "quiz",
+     "requires": [
+      "MIX.12.06"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 10 'The Interest Element', 'Fifteen Steps to a Better Mix', pdf pp. 186-188"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-METER: run a fifteen-point check on your mix; code answers the measurable points and you answer the rest."
+    },
+    {
+     "id": "MIX.13.09",
+     "title": "How to tell a mix is finished",
+     "teaches": "Signs include a steady balance, a clear groove, no distracting moments and nothing left you would change. Check your mix against them.",
+     "does": "read",
+     "requires": [
+      "MIX.13.08"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Eight Indicators That Your Mix Is Finished', pdf pp. 213-214"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: tick the finish signs against your mix; code checks the measurable ones (no clicks, steady levels) and leaves the rest to you."
+    },
+    {
+     "id": "MIX.13.10",
+     "title": "Alternate mixes as a safety net",
+     "teaches": "Printing versions with the lead up or down, or parts removed, saves a remix later. Print a standard set.",
+     "does": "daw",
+     "requires": [
+      "MIX.13.09"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Everyone Needs a Safety Net; Alternate Balances', pp. 72-75",
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Alternative Mixes', pdf pp. 224-226"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: print lead-up, lead-down and part-removed versions; code checks each file exists and differs only where intended."
+    },
+    {
+     "id": "MIX.13.11",
+     "title": "Instrumentals, a cappellas and stems",
+     "teaches": "Instrumental and stem versions serve DJs, remixers, live sets and mastering. Export a stem set that sums to the mix.",
+     "does": "daw",
+     "requires": [
+      "MIX.13.10"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Instrumentals and A Capellas; Mix Stems', pp. 75-77",
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Stems', pdf pp. 226-227",
+      "Katz 2002, ch. 13 'Other Processing', 'Mastering from Multitrack Stems', p. 149"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-METER: export stems that sum to the mix; code nulls the summed stems against the mix and reports any difference."
+    },
+    {
+     "id": "MIX.13.12",
+     "title": "Take the loudness processing off",
+     "teaches": "A mix sent for mastering should not carry the reference limiter. Print the final mix without it and check its peaks.",
+     "does": "daw",
+     "requires": [
+      "MIX.10.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Master-Buss Processing', pp. 75, 77",
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Things to Remember before Mastering', pdf pp. 219-221"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: print the final mix without the reference limiter; code checks no limiter is active and peaks are below -1 dBFS."
+    },
+    {
+     "id": "MIX.13.13",
+     "title": "Nailing down the final version",
+     "teaches": "Make final decisions, document settings and name files so the right version is never lost. Archive a finished mix.",
+     "does": "read",
+     "requires": [
+      "MIX.13.09"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Nailing Down the Final Version', pp. 293-294",
+      "Owsinski 2013, ch. 10 'The Interest Element', pdf p. 188"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-PROJECT: name files and settings for an archive from a rule set; code checks names and that every file is included."
+    },
+    {
+     "id": "MIX.13.14",
+     "title": "The final detail pass",
+     "teaches": "Listen top to bottom just for small faults: clicks, cut tails, level jumps. Do a snagging pass with a list.",
+     "does": "lab",
+     "requires": [
+      "MIX.13.13"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Effective Snagging', pp. 294-296"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-PROJECT: do a snagging pass on a mix with planted clicks, cut tails and level jumps; code scores how many you found."
+    },
+    {
+     "id": "MIX.13.15",
+     "title": "Revision requests and mix notes",
+     "teaches": "Notes from others need translating into mix moves; recall and versions make revisions easy. Apply a set of written notes.",
+     "does": "read",
+     "requires": [
+      "MIX.13.13"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Revision Requests', pp. 296-298"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: translate five written notes into specific mix moves; code checks each move targets the right part and parameter."
+    },
+    {
+     "id": "MIX.13.16",
+     "title": "Fresh ears and knowing when to stop",
+     "teaches": "Endless tweaking rarely helps; rest, re-listen and stop when changes stop improving things.",
+     "does": "read",
+     "requires": [
+      "MIX.13.15",
+      "MIX.1.14"
+     ],
+     "sources": [
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Cut to the Chase', p. 298",
+      "Owsinski 2013, ch. 12 'The Master Mix', pdf p. 213",
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', pp. 59-60"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: decide whether to keep tweaking in five scenarios; code scores the answers against the lesson's stopping rules."
+    },
+    {
+     "id": "MIX.13.17",
+     "title": "Choreographing the mix",
+     "teaches": "Movement, space and timbre changes across a track can be composed like a dance. Plan the motion of three parts.",
+     "does": "read",
+     "requires": [
+      "MIX.4.10",
+      "MIX.10.17"
+     ],
+     "sources": [
+      "Roads 2015, ch. 12 'The art of mixing', 'Articulating motion: choreographing the mix', p. 385"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-QUIZ: draw the motion of three parts across a track as lines on the timeline; code checks each line changes over time."
+    },
+    {
+     "id": "MIX.13.18",
+     "title": "Final project: mix a full track in your style",
+     "teaches": "Mix a complete glitch-hop, breaks or psydub track from prepared session to printed mix, stems and notes, then compare it with your references.",
+     "does": "project",
+     "requires": [
+      "MIX.13.11",
+      "MIX.12.06",
+      "MIX.11.13",
+      "MIX.10.14",
+      "MIX.8.11",
+      "MIX.9.09"
+     ],
+     "sources": [
+      "Senior 2011, ch. 20 'Conclusion', pp. 301-302",
+      "Owsinski 2013, ch. 10 'The Interest Element', pdf pp. 186-188"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-STUDIO: mix a full track to printed mix, stems and notes; code checks headroom, clicks, stems and references; the comparison verdict is yours."
+    }
+   ],
+   "interactive": "Your own track opens in the built-in DAW with a project brief (C-PROJECT) and a finishing checklist. Code runs the checks it can, such as clicks, clipped peaks, cut tails, stems that sum back to the mix and a limiter left on the master. Questions about interest, direction and whether the mix is finished are asked as prompts for you to answer, with a reference to compare against."
+  },
+  {
+   "id": "MIX.14",
+   "title": "Learning from engineers' methods",
+   "summary": "How mixing grew up, and methods described by working engineers, each taught as one person's view.",
+   "lessons": [
+    {
+     "id": "MIX.14.01",
+     "title": "A short history of mixing",
+     "teaches": "From live-to-tape balances to consoles to the computer: how the job of mixing appeared and changed.",
+     "does": "read",
+     "requires": [
+      "MIX.1.01"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 1 'Some Background', 'The Evolution of Mixing', pdf pp. 24-26",
+      "Roads 2015, ch. 12 'The art of mixing', 'Sound mixing: historical background; The technology of sound mixing', pp. 372-375"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place mixing tools and milestones on a timeline in order; code checks your order."
+    },
+    {
+     "id": "MIX.14.02",
+     "title": "Mixing styles by city",
+     "teaches": "Engineers once described New York, Los Angeles, London and Nashville mixing styles. Learn what was said about each, as a description of habits, not rules.",
+     "does": "read",
+     "requires": [
+      "MIX.14.01"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 1 'Some Background', 'Different Mixing Styles', pdf pp. 26-29"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match described habits to the four cities; code scores the matches and notes these are descriptions, not rules."
+    },
+    {
+     "id": "MIX.14.03",
+     "title": "Studio mixing versus live mixing",
+     "teaches": "Twelve ways mixing a record differs from mixing a show, from time to listening conditions.",
+     "does": "read",
+     "requires": [
+      "MIX.14.01"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 1 'Some Background', 'Twelve Ways Studio Mixing Is Different from Live Mixing', pdf pp. 29-31"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort twelve statements into studio or live mixing; code scores the sort."
+    },
+    {
+     "id": "MIX.14.04",
+     "title": "How mixers learn",
+     "teaches": "Mixing skill comes from many hours of mixing, mistakes and comparison. Plan your own practice routine.",
+     "does": "read",
+     "requires": [
+      "MIX.14.01"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 1 'Some Background', 'Learning How to Mix', pdf pp. 31-32",
+      "Senior 2011, ch. 15 'Toward Fluent Balancing', p. 227"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: plan a weekly practice routine; code checks it includes mixing time, comparison and review, and schedules reminders."
+    },
+    {
+     "id": "MIX.14.05",
+     "title": "Where engineers start a mix: several views",
+     "teaches": "Some engineers start from the kick, some from the bass, some from the voice; compare their reasons.",
+     "does": "read",
+     "requires": [
+      "MIX.3.03"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 13 interview with Bob Brockman (one engineer's view), on where to start, pdf pp. 230-231",
+      "Owsinski 2013, ch. 14 interview with Bob Bullock (one engineer's view), on where to start, pdf p. 234",
+      "Owsinski 2013, ch. 31 interview with Ed Seay (one engineer's view), on building a mix, pdf pp. 336-337"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match engineers' starting points to their reasons; code scores your matches."
+    },
+    {
+     "id": "MIX.14.06",
+     "title": "One engineer on mixing electronic dance music",
+     "teaches": "One mixer describes immersing himself in a style before mixing it and keeping his tools current. Discuss what carries over to your own genre.",
+     "does": "read",
+     "requires": [
+      "MIX.3.04"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 27 interview with Dave Pensado (one engineer's view), on EDM and EQ, pdf pp. 305-308"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: answer which of one mixer's dance-music habits carry over to your genre; code checks recall of the habits."
+    },
+    {
+     "id": "MIX.14.07",
+     "title": "One engineer on parallel processing",
+     "teaches": "One mixer explains why so much of his processing runs in parallel. Compare with the parallel lessons.",
+     "does": "read",
+     "requires": [
+      "MIX.6.11"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 29 interview with Andrew Scheps (one engineer's view), on parallel processing, pdf pp. 322-325"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match one mixer's parallel moves to the course's parallel lessons; code checks your links."
+    },
+    {
+     "id": "MIX.14.08",
+     "title": "One engineer on listening levels and systems",
+     "teaches": "One engineer listens loud, at a normal level and barely above the room noise, on many speakers, each for a different reason.",
+     "does": "read",
+     "requires": [
+      "MIX.1.12",
+      "MIX.1.15"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 25 interview with George Massenburg (one engineer's view), on monitoring, pdf pp. 297-298"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match three listening levels to what one engineer uses each for; code checks your matches."
+    },
+    {
+     "id": "MIX.14.09",
+     "title": "One engineer on mixing hip-hop",
+     "teaches": "One mixer describes how sequenced, sample-based tracks differ to mix from band recordings.",
+     "does": "read",
+     "requires": [
+      "MIX.3.04"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 17 interview with Jimmy Douglass (one engineer's view), on mixing rap and in the box, pdf pp. 252-256"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort differences between sample-based and band tracks as one mixer described them; code scores the sort."
+    },
+    {
+     "id": "MIX.14.10",
+     "title": "Effects templates: several views",
+     "teaches": "Some engineers start every mix with the same returns; others build effects per song. Compare their reasons.",
+     "does": "read",
+     "requires": [
+      "MIX.8.02"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 14 interview with Bob Bullock (one engineer's view), on an effects template, pdf p. 237",
+      "Owsinski 2013, ch. 20 interview with Jon Gass (one engineer's view), on effects, pdf pp. 272-273",
+      "Owsinski 2013, ch. 29 interview with Andrew Scheps (one engineer's view), on a template, pdf p. 322"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort engineers' reasons into template or per-song effects; code scores the sort."
+    },
+    {
+     "id": "MIX.14.11",
+     "title": "One engineer on mixing in the computer",
+     "teaches": "One mixer's tricks for getting a good result entirely inside a DAW.",
+     "does": "read",
+     "requires": [
+      "MIX.10.06"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 24 interview with Nathaniel Kunkel (one engineer's view), on mixing in a DAW, pdf pp. 289-291"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match one mixer's in-the-box tricks to the problem each solves; code checks your matches."
+    },
+    {
+     "id": "MIX.14.12",
+     "title": "Dry mixes versus wet mixes",
+     "teaches": "Some engineers keep mixes dry and close; others want depth from early reflections. Compare two views.",
+     "does": "read",
+     "requires": [
+      "MIX.8.14"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 28 interview with Elliot Scheiner (one engineer's view), on dry mixes, pdf pp. 317, 320",
+      "Owsinski 2013, ch. 35 interview with Bruce Swedien (one engineer's view), on early reflections, pdf p. 360"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: hear a dry and a wet version of one mix and match each to an engineer's view; code checks your matches."
+    }
+   ],
+   "interactive": "Each lesson is a short reading card (C-READ) with a figure drawn by code, such as a timeline of mixing tools or a chart comparing engineers' starting points. A quick check (C-QUIZ) asks you to match a method to the engineer who described it or to sort claims into habits and rules. Code scores the answers; you are asked to note which view you will try in your own mixes."
+  }
+ ],
+ "gaps": [
+  "Current loudness and translation practice: how streaming normalisation changes the case for loud mixes, and modern reference-matching tools. Needs a post-2015 mixing text or the services' own documentation.",
+  "Bass-music low end: sub management, mono sub, kick-sub ownership and sidechain style in glitch-hop, breaks and psydub are only covered by general dance-music advice (Snoman 2009) and general mixing books. Needs a bass-music mixing text or interviews with engineers in these styles.",
+  "Club and large-system translation: what a big sound system reveals and how to prepare for it. Needs a sound-reinforcement or DJ-engineering text (links to ROOM.7).",
+  "Correlation and phase metering: only touched on in Senior. Needs a metering text.",
+  "Headphone-only and room-correction workflows that have appeared since 2011 (calibration software, headphone correction). Needs a current monitoring text.",
+  "Immersive and spatial mixing (Dolby Atmos, binaural): absent from the 2011-2013 books. Needs a current immersive-mixing text.",
+  "Mixing a vocal is covered only in passing; X2 vocals in the old plan still needs a vocal-mixing source."
+ ]
+}

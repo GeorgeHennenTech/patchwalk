@@ -1,0 +1,1929 @@
+{
+ "track": "ROOM",
+ "title": "Rooms, monitoring and sound systems",
+ "summary": "How to hear honestly in your own room and through headphones, how rooms are treated, isolated and designed, how loudspeakers work, and how big club and festival systems are laid out, so the learner can trust their monitoring and understand the systems their music is played on.",
+ "units": [
+  {
+   "id": "ROOM.1",
+   "title": "Speakers and where you sit",
+   "summary": "Placing monitors and yourself so the room does as little harm as possible, and setting a fixed listening level.",
+   "lessons": [
+    {
+     "id": "ROOM.1.01",
+     "title": "The listening triangle",
+     "teaches": "Set the two monitors and your head at the corners of an equal-sided triangle, tweeters pointed at your ears, so the stereo image forms between them.",
+     "does": "lab",
+     "requires": [
+      "ACOU.4.06"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §7.1.1 'Loudspeaker arrangements for critical listening', pp. 367-368",
+      "Everest and Pohlmann 2022, ch. 20 'Loudspeaker Placement', pdf pp. 662-664"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: drag two monitors and a chair into an equal-sided triangle with tweeters aimed at your ears; code shows the angles and scores how close you are."
+    },
+    {
+     "id": "ROOM.1.02",
+     "title": "Symmetry from left to right",
+     "teaches": "A room and setup that mirror left and right give both speakers the same reflections and bass, which keeps the centre image steady.",
+     "does": "read",
+     "requires": [
+      "ROOM.1.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'Design Criteria of a Control Room; Key Points', pdf pp. 757-758, 766-768",
+      "Everest and Pohlmann 2022, ch. 20 'Listening Room Plan', pdf pp. 664-670"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: move the setup off-centre and see left and right reflections differ; pick the symmetrical layout, code checks."
+    },
+    {
+     "id": "ROOM.1.03",
+     "title": "Boundary gain: walls and corners add bass",
+     "teaches": "Moving a speaker towards a wall, and further into a corner, raises its bass by several decibels; this can help a small speaker or swamp a mix.",
+     "does": "lab",
+     "requires": [
+      "ACOU.7.05",
+      "ACOU.8.02"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §6.6 'The Effect of Room Boundaries on Loudspeaker Output', pp. 356-358",
+      "Everest and Pohlmann 2022, ch. 20 'Loudspeaker Placement', pdf pp. 662-664"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SPECTRUM: slide a speaker toward a wall and into a corner; code redraws the bass boost and you predict its size first."
+    },
+    {
+     "id": "ROOM.1.04",
+     "title": "The boundary dip",
+     "teaches": "The reflection off the wall behind a speaker comes back late enough to cancel a band in the low mids; its frequency depends on the distance to the wall.",
+     "does": "lab",
+     "requires": [
+      "ROOM.1.03",
+      "ACOU.10.12"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §6.6 'The Effect of Room Boundaries on Loudspeaker Output', pp. 356-358",
+      "Everest and Pohlmann 2022, ch. 10 'Comb Filtering of Direct and Reflected Sound', pdf pp. 239-244"
+     ],
+     "status": "partly",
+     "interaction": "C-ROOM + C-SPECTRUM: change the distance to the wall behind a speaker and predict the dip frequency; code computes and draws it."
+    },
+    {
+     "id": "ROOM.1.05",
+     "title": "Desk and console reflections",
+     "teaches": "Sound bouncing off the desk in front of you arrives a millisecond or two late and combs the direct sound; raising, angling or moving the speakers reduces it.",
+     "does": "lab",
+     "requires": [
+      "ACOU.10.13"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 10 'Comb-Filter Effects in Practice: Six Examples', pdf pp. 249-254",
+      "Everest and Pohlmann 2022, ch. 24 'Loudspeaker Placement, Reflection Paths, and Near-Field Monitoring', pdf pp. 750-752"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SPECTRUM: tilt and raise speakers over a desk and watch the comb-filter ripples shrink; code shows the reflection delay in milliseconds."
+    },
+    {
+     "id": "ROOM.1.06",
+     "title": "Near-field monitoring",
+     "teaches": "Small monitors close to you raise the direct sound against the room's reflections, which is why most home studios mix near-field.",
+     "does": "read",
+     "requires": [
+      "ACOU.9.10"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'Loudspeaker Placement, Reflection Paths, and Near-Field Monitoring', pdf pp. 750-752",
+      "Everest and Pohlmann 2022, ch. 3 'Sound Fields in Enclosed Spaces', pdf pp. 81"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: move the listener closer and see the direct-to-reflected ratio rise on a meter; predict the value, code checks."
+    },
+    {
+     "id": "ROOM.1.07",
+     "title": "Tweeter height and aiming",
+     "teaches": "Speakers sound different above and below their axis, so put the tweeters at ear height or tilt the speaker so you sit on its axis.",
+     "does": "lab",
+     "requires": [
+      "ROOM.1.01",
+      "ROOM.6.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 26 'Monitor Loudspeakers and Early Sound; Mixing Engineer's Workstation', pdf pp. 808-812, 818-820"
+     ],
+     "status": "partly",
+     "interaction": "C-ROOM + C-SPECTRUM: raise and tilt a speaker and see on- and off-axis responses at your ear; code flags when you are off-axis."
+    },
+    {
+     "id": "ROOM.1.08",
+     "title": "Where to sit: modes at the listening position",
+     "teaches": "The listening position sits in the room's mode pattern; moving your chair even half a metre can fill or empty a bass note.",
+     "does": "lab",
+     "requires": [
+      "ACOU.10.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 20 'Low-Frequency Considerations; Modal Anomalies', pdf pp. 647-653",
+      "Everest and Pohlmann 2022, ch. 13 'Mode Pressure Plots', pdf pp. 406-411"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SPECTRUM: move the chair in half-metre steps and watch bass peaks and nulls change; code scores the evenest seat you find."
+    },
+    {
+     "id": "ROOM.1.09",
+     "title": "Placing a subwoofer",
+     "teaches": "Corners excite the most modes and give the most bass; swap the sub and your chair (reciprocity) to find a spot that sounds even.",
+     "does": "lab",
+     "requires": [
+      "ROOM.1.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 20 'Loudspeaker Placement', pdf pp. 664",
+      "Everest and Pohlmann 2022, ch. 20 'Key Points', pdf pp. 679-680"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SPECTRUM: try sub positions or swap sub and chair; code draws the bass response at the seat and scores its evenness."
+    },
+    {
+     "id": "ROOM.1.10",
+     "title": "Polarity and time alignment between speakers",
+     "teaches": "Check every driver and speaker has the same polarity, and delay the closer of two sources about 2.9 ms per metre so their sounds arrive together.",
+     "does": "lab",
+     "requires": [
+      "ACOU.4.07",
+      "ACOU.2.02"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §6.3 'Loudspeaker polarity', lib. pp. 90-92",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.3.3 'Compensating for positional offsets', lib. pp. 87",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 4 'Loudspeaker phase', PB pp. 14-15"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SCOPE: flip polarity and set delay per metre for two sources; code checks your delay against 2.9 ms per metre and shows arrivals line up."
+    },
+    {
+     "id": "ROOM.1.11",
+     "title": "One fixed monitoring level",
+     "teaches": "Calibrate your monitors so a reference signal always plays at the same SPL; working at one level keeps your judgement of balance and loudness steady.",
+     "does": "lab",
+     "requires": [
+      "ACOU.3.09",
+      "ACOU.12.09",
+      "HEAR.4"
+     ],
+     "sources": [
+      "Katz 2002, ch. 6 'Monitoring', pdf pp. 73-86",
+      "Katz 2002, ch. 15 'The K-System', pdf pp. 181-187"
+     ],
+     "status": "partly",
+     "interaction": "C-METER: play a reference signal and set monitor gain to the target level with a phone or mic reading; code stores and checks the level each session."
+    },
+    {
+     "id": "ROOM.1.12",
+     "title": "A measurement microphone as a second opinion",
+     "teaches": "Measure your setup with a measurement microphone and sweeps or noise; the graph shows dips, peaks and ringing your ears have got used to.",
+     "does": "lab",
+     "requires": [
+      "ROOM.1.08",
+      "ACOU.11.12"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Measuring Equipment; Measurement Procedure', pdf pp. 272-274",
+      "Everest and Pohlmann 2022, ch. App. A 'Overview of TDS and MLS Analysis', pdf pp. 867-874"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ROOM: play a sweep and capture it with a measurement mic; code draws the response and marks peaks, dips and ringing."
+    },
+    {
+     "id": "ROOM.1.13",
+     "title": "Checkpoint: set up your desk",
+     "teaches": "Set up and measure your own monitors: triangle, height, distance from walls, polarity and a fixed level, and note what moved the most.",
+     "does": "project",
+     "requires": [
+      "ROOM.1.01",
+      "ROOM.1.03",
+      "ROOM.1.05",
+      "ROOM.1.11",
+      "ROOM.1.12"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 20 'Key Points', pdf pp. 679-680",
+      "Everest and Pohlmann 2022, ch. 24 'Key Points', pdf pp. 766-768"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-ROOM: set up and measure your desk to a checklist; code checks triangle, distances, polarity and level, and you note what changed most."
+    }
+   ],
+   "interactive": "A top-down room lab (C-ROOM) shows the learner's own room size with two monitors, a sub and a chair. The learner drags them and sees the triangle angles, wall distances, reflection paths and predicted bass response update at once; code scores the layout against the lesson's rules. A measurement lab reads a sweep from the learner's microphone and draws the measured response next to the prediction."
+  },
+  {
+   "id": "ROOM.2",
+   "title": "Headphones and in-ears",
+   "summary": "What headphones and in-ear monitors do differently from speakers, and how their drivers work.",
+   "lessons": [
+    {
+     "id": "ROOM.2.01",
+     "title": "Headphones skip the room",
+     "teaches": "Headphones remove room modes and reflections, so they reveal details and low-end problems a small room hides, but they also remove the room cues you are used to.",
+     "does": "read",
+     "requires": [
+      "ACOU.10.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 4 'The Outer Ear-Pinna; A Demonstration of Directional Cues', pdf pp. 88-89"
+     ],
+     "status": "partly",
+     "interaction": "C-ROOM + C-QUIZ: compare drawn speaker-in-room and headphone paths and tick what each removes or adds; code checks."
+    },
+    {
+     "id": "ROOM.2.02",
+     "title": "Why headphone images sit inside your head",
+     "teaches": "With headphones each ear gets only its own channel and none of the cues from your head and outer ears, so sounds tend to be placed inside the head rather than in front.",
+     "does": "read",
+     "requires": [
+      "ROOM.2.01",
+      "HEAR.8.10"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 4 'The Outer Ear-Pinna; Binaural Localization', pdf pp. 88-89, 116-117"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: label the missing head and outer-ear cues on a drawn headphone path; code checks each label."
+    },
+    {
+     "id": "ROOM.2.03",
+     "title": "Open, closed and in-ear designs",
+     "teaches": "Open-backed phones leak sound both ways, closed ones isolate, in-ears seal the canal; each changes bass, isolation and comfort.",
+     "does": "read",
+     "requires": [
+      "ROOM.2.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: match open, closed and in-ear designs to bass, isolation and leakage traits; code checks each match."
+    },
+    {
+     "id": "ROOM.2.04",
+     "title": "The seal and the ear canal",
+     "teaches": "An in-ear sits in a canal that is a resonant tube; how well it seals decides how much bass you get, and a vent changes that balance.",
+     "does": "read",
+     "requires": [
+      "ACOU.6.11"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 4 'The Outer Ear-Auditory Canal', pdf pp. 89-90",
+      "Knowles WP03 (a maker's view), p. 2"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-QUIZ: change seal quality and vent size on a drawn in-ear and watch the bass curve move; predict the change, code checks."
+    },
+    {
+     "id": "ROOM.2.05",
+     "title": "Moving coil against balanced armature",
+     "teaches": "A dynamic driver moves a coil and cone; a balanced armature moves a tiny reed between magnets and drives a stiff diaphragm; Knowles, a maker of armatures, sets out its case for them.",
+     "does": "read",
+     "requires": [
+      "ROOM.2.04"
+     ],
+     "sources": [
+      "Knowles WP03 (a maker's view), p. 1"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: label the parts of code-drawn dynamic and armature cutaways; code checks labels and notes the maker's claims are the maker's own."
+    },
+    {
+     "id": "ROOM.2.06",
+     "title": "Back volume and vents in tiny drivers",
+     "teaches": "Small drivers need air behind them to make bass; the maker says a vented armature needs much less back volume than a small dynamic driver.",
+     "does": "read",
+     "requires": [
+      "ROOM.2.05",
+      "ACOU.6.08"
+     ],
+     "sources": [
+      "Knowles WP03 (a maker's view), p. 2"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare drawn back volumes for a vented armature and a small dynamic driver; answer what the maker claims, code checks."
+    },
+    {
+     "id": "ROOM.2.07",
+     "title": "Efficiency, impedance and battery life",
+     "teaches": "A driver's impedance changes with frequency, and its efficiency decides how much power the amplifier spends; the maker reports large power savings for armatures.",
+     "does": "read",
+     "requires": [
+      "ROOM.2.05",
+      "ACOU.3.06"
+     ],
+     "sources": [
+      "Knowles WP03 (a maker's view), p. 3-4"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: read a drawn impedance-versus-frequency curve and find the impedance at three frequencies; code checks the values."
+    },
+    {
+     "id": "ROOM.2.08",
+     "title": "Switching amplifiers and drivers",
+     "teaches": "Class-D amplifiers switch at hundreds of kilohertz; according to the maker, an armature's rising impedance at those frequencies acts as a built-in filter.",
+     "does": "read",
+     "requires": [
+      "ROOM.2.07"
+     ],
+     "sources": [
+      "Knowles WP03 (a maker's view), p. 3-4"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: see a drawn impedance curve rising toward switching frequencies and say why the maker calls it a built-in filter; code checks."
+    },
+    {
+     "id": "ROOM.2.09",
+     "title": "Noise-cancelling headphones",
+     "teaches": "A microphone on the cup hears outside noise and the headphone plays an inverted copy, which works best on steady low drones.",
+     "does": "read",
+     "requires": [
+      "ACOU.4.09"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §7.6 'Noise-reducing Headphones', pp. 415-417"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-QUIZ: add an inverted copy to a drawn drone and a click; predict which cancels better, code shows the summed waves."
+    },
+    {
+     "id": "ROOM.2.10",
+     "title": "Multiple drivers and crossovers in in-ears",
+     "teaches": "High-end in-ears split the range between several drivers with small crossovers, like miniature loudspeakers.",
+     "does": "read",
+     "requires": [
+      "ROOM.2.05",
+      "ROOM.6.05"
+     ],
+     "sources": [
+      "Knowles WP03 (a maker's view), p. 1-2"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-QUIZ: drag crossover points between three in-ear drivers on a drawn response; code checks for gaps and overlaps."
+    },
+    {
+     "id": "ROOM.2.11",
+     "title": "Headphone level and your hearing",
+     "teaches": "Sealed headphones can reach dangerous levels without feeling loud; keep levels moderate and take breaks.",
+     "does": "read",
+     "requires": [
+      "HEAR.12"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-QUIZ + C-METER: estimate safe listening time for sealed headphones at three levels; code checks against the dose rule."
+    },
+    {
+     "id": "ROOM.2.12",
+     "title": "What headphones and speakers each hide",
+     "teaches": "Speakers in a room smear bass and stereo; headphones exaggerate width and hide how a mix sounds in air; check on both.",
+     "does": "lab",
+     "requires": [
+      "ROOM.2.01",
+      "ROOM.2.02",
+      "ROOM.1.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 4 'The Outer Ear-Pinna', pdf pp. 88-89"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-ROOM: hear one mix through simulated speaker-in-room and headphone paths at a capped level; say what changed, code shows the differences."
+    },
+    {
+     "id": "ROOM.2.13",
+     "title": "Checkpoint: headphones",
+     "teaches": "Explain the trade-offs of open, closed and in-ear designs, how an armature differs from a cone, and what a maker's efficiency claims do and do not tell you.",
+     "does": "quiz",
+     "requires": [
+      "ROOM.2.03",
+      "ROOM.2.05",
+      "ROOM.2.09",
+      "ROOM.2.12"
+     ],
+     "sources": [
+      "Knowles WP03 (a maker's view), p. 1-4"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: explain headphone design trade-offs and what a maker's efficiency claim does and does not show; code checks each answer."
+    }
+   ],
+   "interactive": "A side-by-side view compares a speaker-in-room path with a headphone path, drawing what each adds or removes (room modes, reflections, crosstalk, ear-canal seal). Reading lessons use label-the-diagram checks (C-QUIZ) on code-drawn driver and earpiece cutaways. The one lab plays the same mix through simulated speaker and headphone paths at a capped level and asks the learner what changed."
+  },
+  {
+   "id": "ROOM.3",
+   "title": "Treating a home studio",
+   "summary": "Making an ordinary room usable for mixing: priorities, reflection points, bass traps and measuring as you go.",
+   "lessons": [
+    {
+     "id": "ROOM.3.01",
+     "title": "What a small room does to sound",
+     "teaches": "In a small room, modes rule the bass and strong early reflections rule the mids and highs, with a messy region in between.",
+     "does": "read",
+     "requires": [
+      "ACOU.10.07",
+      "ACOU.8.05"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 22 'Acoustical Characteristics of Small Studios; Role of Room Treatment', pdf pp. 700-702",
+      "Everest and Pohlmann 2022, ch. 20 'Peculiarities of Small-Room Acoustics', pdf pp. 645-647"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: see a small room's modes and early reflections drawn; mark the bass, transition and mid-high regions, code checks."
+    },
+    {
+     "id": "ROOM.3.02",
+     "title": "Budget and priorities",
+     "teaches": "Spend first on placement, then on bass control and first reflections, and only then on diffusion and looks.",
+     "does": "read",
+     "requires": [
+      "ROOM.3.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 21 'Home Studio Budget; Home Studio Treatment', pdf pp. 684-688"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: put placement, bass control, first reflections and diffusion in spending order; code checks the order."
+    },
+    {
+     "id": "ROOM.3.03",
+     "title": "Find first reflection points with a mirror",
+     "teaches": "Sit at the mix position while someone slides a mirror along the side wall; wherever you see a speaker, that is a first reflection point.",
+     "does": "lab",
+     "requires": [
+      "ACOU.8.01",
+      "ROOM.1.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 20 'Identification and Treatment of Reflection Points', pdf pp. 660-661"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: slide a virtual mirror along the side wall and stop where the speaker shows; code checks your point against the computed reflection."
+    },
+    {
+     "id": "ROOM.3.04",
+     "title": "Treat side walls and the ceiling",
+     "teaches": "Absorbers at the side-wall and ceiling reflection points cut the combing from early reflections and sharpen the stereo image.",
+     "does": "lab",
+     "requires": [
+      "ROOM.3.03",
+      "ACOU.8.09"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 21 'Home Studio Treatment', pdf pp. 685-688",
+      "Everest and Pohlmann 2022, ch. 20 'Mid/High-Frequency Considerations', pdf pp. 655-662"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SPECTRUM: place absorbers at side and ceiling reflection points; code shows the comb ripples shrink at the seat."
+    },
+    {
+     "id": "ROOM.3.05",
+     "title": "Bass traps in the corners",
+     "teaches": "Corners are where all modes have high pressure, so thick absorbers or resonant traps there do the most for uneven bass.",
+     "does": "lab",
+     "requires": [
+      "ACOU.10.10",
+      "ACOU.8.10"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 20 'Bass Traps for Playback Rooms', pdf pp. 653-655",
+      "Everest and Pohlmann 2022, ch. 21 'Home Studio Treatment', pdf pp. 685-688",
+      "Howard and Angus 2009, §6.3.2 'Resonant absorbers', pp. 341-343"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SPECTRUM: place bass traps in corners and on walls; code compares bass response and scores where they helped most."
+    },
+    {
+     "id": "ROOM.3.06",
+     "title": "Thin walls already absorb bass",
+     "teaches": "Drywall on studs flexes and absorbs some low bass by itself, so a light-built room may need less trapping than a concrete one.",
+     "does": "read",
+     "requires": [
+      "ROOM.3.05"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 21 'Home Acoustics: Modes; Key Points', pdf pp. 682, 696-697"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare drawn bass decay for a drywall room and a concrete room and pick which needs more trapping; code checks."
+    },
+    {
+     "id": "ROOM.3.07",
+     "title": "Do not over-deaden the room",
+     "teaches": "Covering every wall in thin foam kills the highs and leaves the bass ringing; aim for a short but even decay across frequency.",
+     "does": "read",
+     "requires": [
+      "ACOU.9.08",
+      "ROOM.3.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 20 'Reverberation Time', pdf pp. 646-647",
+      "Everest and Pohlmann 2022, ch. 22 'Reverberation in Small Rooms; Optimal Reverberation Time', pdf pp. 706-708",
+      "Howard and Angus 2009, §7.1.2 'IEC listening rooms', pp. 368"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: cover a room in thin foam and see decay time by frequency; spot the over-deadened highs and ringing bass, code checks."
+    },
+    {
+     "id": "ROOM.3.08",
+     "title": "Diffusion on the back wall",
+     "teaches": "A diffuser behind you returns energy as a spread of weak reflections, keeping the room lively without strong echoes.",
+     "does": "read",
+     "requires": [
+      "ACOU.8.13",
+      "ROOM.3.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 20 'Lateral Reflections and Control of Spaciousness', pdf pp. 661-662",
+      "Everest and Pohlmann 2022, ch. 21 'Home Studio Plan', pdf pp. 688-693"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: swap a back-wall absorber for a diffuser and see reflections spread on an energy-time plot; code asks which keeps life."
+    },
+    {
+     "id": "ROOM.3.09",
+     "title": "A reflection-free zone at home",
+     "teaches": "Arrange absorbers so that no strong early reflection reaches the mix position in the first few milliseconds.",
+     "does": "read",
+     "requires": [
+      "ROOM.3.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 21 'Home Studio Plan', pdf pp. 688-693",
+      "Everest and Pohlmann 2022, ch. 24 'The Reflection-Free-Zone Control Room', pdf pp. 752-755"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: arrange absorbers until no strong reflection reaches the seat in the first few milliseconds; code checks the reflection-free window."
+    },
+    {
+     "id": "ROOM.3.10",
+     "title": "Measure, treat a little, listen again",
+     "teaches": "Add treatment one piece at a time, measuring and listening after each step, because it is easy to overdo it.",
+     "does": "lab",
+     "requires": [
+      "ROOM.1.12",
+      "ROOM.3.05"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 20 'Key Points', pdf pp. 679-680",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 40 'Soundspace investigations', PB pp. 109-110"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SPECTRUM: add treatment one piece at a time, measuring after each; code shows each step's change and warns when it is overdone."
+    },
+    {
+     "id": "ROOM.3.11",
+     "title": "Basements, garages and one-room studios",
+     "teaches": "Basements isolate well from outside, garages can be split into two rooms, and a single room can serve for recording and mixing with care.",
+     "does": "read",
+     "requires": [
+      "ROOM.3.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 21 'Recording in the Home Studio; Garage Studio', pdf pp. 693-696"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match basement, garage and one-room setups to their strengths and problems; code checks each match."
+    },
+    {
+     "id": "ROOM.3.12",
+     "title": "Project: plan your room's treatment",
+     "teaches": "Draw your room, calculate its modes, mark reflection points, choose positions for speakers and seat, and price a treatment plan in stages.",
+     "does": "project",
+     "requires": [
+      "ACOU.10.03",
+      "ROOM.3.03",
+      "ROOM.3.05",
+      "ROOM.3.10",
+      "ROOM.1.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 21 'Home Studio Plan', pdf pp. 688-693",
+      "Everest and Pohlmann 2022, ch. 20 'Listening Room Plan', pdf pp. 664-670"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-ROOM: draw your room, compute modes, mark reflection points and stage a priced plan; code checks modes, points and costs."
+    }
+   ],
+   "interactive": "The room lab (C-ROOM) lets the learner place absorbers, bass traps and diffusers on a plan of their room. After each piece code recalculates reflection levels, decay time by frequency and bass response, and shows a before-and-after graph. The learner sees the effect of one change at a time and is warned when the room is becoming over-deadened."
+  },
+  {
+   "id": "ROOM.4",
+   "title": "Keeping sound in and out",
+   "summary": "Sound isolation: why absorbers do not stop noise, and what mass, separation and airtightness do.",
+   "lessons": [
+    {
+     "id": "ROOM.4.01",
+     "title": "Isolation is not absorption",
+     "teaches": "Foam and fibre on a wall change the sound inside the room but do almost nothing to stop sound passing through to the neighbours.",
+     "does": "read",
+     "requires": [
+      "ACOU.8.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Approaches to Noise Control', pdf pp. 485-488",
+      "Everest and Pohlmann 2022, ch. 17 'The Role of Porous Absorbers', pdf pp. 526",
+      "Howard and Angus 2009, §6.5 'Sound Isolation', pp. 351-353"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: predict how much foam reduces sound to the neighbours versus inside the room; code shows both numbers on a drawn wall."
+    },
+    {
+     "id": "ROOM.4.02",
+     "title": "Airborne and structure-borne sound",
+     "teaches": "Sound reaches the next room through the air and through the building itself; footsteps and bass shaking the floor travel as vibration.",
+     "does": "read",
+     "requires": [
+      "ROOM.4.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Airborne Noise; Structureborne Noise', pdf pp. 488, 497-499"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: label airborne and structure-borne paths on a drawn building section; code checks each label."
+    },
+    {
+     "id": "ROOM.4.03",
+     "title": "Air leaks: the smallest gap ruins a wall",
+     "teaches": "Any crack lets sound straight through, so seal every gap; a wall is only as good as its weakest part.",
+     "does": "lab",
+     "requires": [
+      "ROOM.4.01",
+      "ACOU.7.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Propagation through Barriers', pdf pp. 485-488",
+      "Everest and Pohlmann 2022, ch. 17 'Weak Links', pdf pp. 548-549"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: add a small gap to a drawn wall and predict the isolation loss; code computes and redraws the curve."
+    },
+    {
+     "id": "ROOM.4.04",
+     "title": "The mass law",
+     "teaches": "Doubling a wall's mass, or the frequency, adds about 6 dB of isolation in theory and about 5 in practice, which is why bass gets through.",
+     "does": "quiz",
+     "requires": [
+      "ROOM.4.01",
+      "ACOU.3.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Transmission Loss; Effect of Mass and Frequency', pdf pp. 488-492",
+      "Everest and Pohlmann 2022, ch. 17 'The Mass Law and Wall Design', pdf pp. 526-529"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-CURVE: predict isolation when mass or frequency doubles; code checks your dB answers against the mass-law line."
+    },
+    {
+     "id": "ROOM.4.05",
+     "title": "The coincidence dip",
+     "teaches": "At some frequency bending waves in a panel match the sound in air and isolation drops sharply, by 10 to 15 dB.",
+     "does": "read",
+     "requires": [
+      "ROOM.4.04",
+      "ACOU.1.07"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Coincidence Effect', pdf pp. 492-493"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: change panel stiffness and watch the coincidence dip move on the isolation curve; predict its frequency, code checks."
+    },
+    {
+     "id": "ROOM.4.06",
+     "title": "Separate layers: double walls and decoupling",
+     "teaches": "Two leaves with an unbridged air gap, filled with fibre, beat one heavy leaf, as long as studs and screws do not connect them.",
+     "does": "read",
+     "requires": [
+      "ROOM.4.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Separation of Mass', pdf pp. 493-494",
+      "Everest and Pohlmann 2022, ch. 17 'Separation of Mass in Wall Design; Wall Design Summary', pdf pp. 529-539",
+      "Howard and Angus 2009, §6.5.2 'Independent partitions', pp. 353-354"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: build a single heavy wall and a decoupled double wall; code compares their curves and shows what a bridging stud does."
+    },
+    {
+     "id": "ROOM.4.07",
+     "title": "STC and IIC ratings",
+     "teaches": "STC rates a partition against airborne noise and IIC rates a floor against impacts; both are single numbers that hide poor bass performance.",
+     "does": "read",
+     "requires": [
+      "ROOM.4.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Sound Transmission Class', pdf pp. 495-497",
+      "Everest and Pohlmann 2022, ch. 17 'Summary of Wall STC Ratings; Floor/Ceiling Structures', pdf pp. 549-551, 558-570"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: see a drawn isolation curve and its STC rating, and find the bass weakness the number hides; code checks."
+    },
+    {
+     "id": "ROOM.4.08",
+     "title": "Flanking paths",
+     "teaches": "Sound goes round a good wall through ducts, floors, ceilings and back-to-back sockets; isolation fails at the flanks.",
+     "does": "read",
+     "requires": [
+      "ROOM.4.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 17 'Flanking Sound', pdf pp. 541-544",
+      "Howard and Angus 2009, §6.5.3 'Flanking paths', pp. 354-356"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: find flanking paths on a drawn floor plan by clicking ducts, sockets and joists; code checks each click."
+    },
+    {
+     "id": "ROOM.4.09",
+     "title": "Why bass gets through everything",
+     "teaches": "Long wavelengths need huge mass to stop, slip through gaps and shake whole structures, so bass is what the neighbours hear.",
+     "does": "quiz",
+     "requires": [
+      "ROOM.4.04",
+      "ROOM.4.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Effect of Mass and Frequency', pdf pp. 490-492",
+      "Everest and Pohlmann 2022, ch. 17 'Masonry Walls as Sound Barriers', pdf pp. 544-548",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 20 'Short questions: Boom car acoustics', PB pp. 58"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-CURVE: explain why bass gets through, using the drawn wavelength and mass-law chart; code checks your answers."
+    },
+    {
+     "id": "ROOM.4.10",
+     "title": "Windows and doors are weak links",
+     "teaches": "A window or door must isolate nearly as well as the wall around it; double panes of different thickness, wide gaps and gasketed doors help.",
+     "does": "read",
+     "requires": [
+      "ROOM.4.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 18 'Single-Pane Windows; Double-Pane Windows', pdf pp. 573-582",
+      "Everest and Pohlmann 2022, ch. 18 'Sound-Isolating Doors; Sound Locks', pdf pp. 596-603"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: choose glass thickness, gap and seals for a window and see its isolation against the wall's; code checks the match."
+    },
+    {
+     "id": "ROOM.4.11",
+     "title": "Floating floors and the room within a room",
+     "teaches": "A floor floated on resilient pads, walls on it and a ceiling hung on isolators make a box inside the building, the strongest isolation there is.",
+     "does": "read",
+     "requires": [
+      "ROOM.4.06",
+      "ROOM.4.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 17 'Floating Floors; Floating Walls and Ceilings; Resilient Hangers', pdf pp. 551-558",
+      "Everest and Pohlmann 2022, ch. 23 'Wall Sections', pdf pp. 721-726"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label the layers of a drawn room-within-a-room section; code checks each label."
+    },
+    {
+     "id": "ROOM.4.12",
+     "title": "Quiet air: ventilation noise",
+     "teaches": "Fans, fast airflow and ducts carry noise into a quiet room; big slow ducts, lined bends and silencers keep it down.",
+     "does": "read",
+     "requires": [
+      "ROOM.4.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 19 'Fan Noise; Air Velocity; Duct Lining; Plenum Silencers', pdf pp. 615-629",
+      "Everest and Pohlmann 2022, ch. 19 'Key Points', pdf pp. 637-640"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: pick duct sizes, lined bends and silencers to meet a noise target; code checks the predicted noise against the target."
+    },
+    {
+     "id": "ROOM.4.13",
+     "title": "How quiet is quiet enough",
+     "teaches": "Noise criteria curves set target background levels by band; a studio needs far lower noise than an office, and the last few decibels cost the most.",
+     "does": "read",
+     "requires": [
+      "ACOU.12.10"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Recommended Practices', pdf pp. 511-512",
+      "Everest and Pohlmann 2022, ch. 19 'Selection of Noise Criteria', pdf pp. 608-615",
+      "Everest and Pohlmann 2022, ch. 22 'Ambient Noise Requirements', pdf pp. 699"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: plot a measured background noise spectrum against NC curves and read its rating; code checks."
+    },
+    {
+     "id": "ROOM.4.14",
+     "title": "Practical fixes at home",
+     "teaches": "Improve an existing wall by adding a separate layer, block a window with a sealed plug, and keep the loudest gear off shared walls and floors.",
+     "does": "read",
+     "requires": [
+      "ROOM.4.06",
+      "ROOM.4.10"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 17 'Improving an Existing Wall', pdf pp. 539-541",
+      "Everest and Pohlmann 2022, ch. 21 'Home Acoustics: Noise Control', pdf pp. 682-684"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: choose the best practical fix for four home leaks; code checks each with its reason."
+    },
+    {
+     "id": "ROOM.4.15",
+     "title": "Checkpoint: isolation",
+     "teaches": "Say which fix stops which leak, estimate the effect of doubling mass, and explain why your neighbour hears your kick but not your hi-hat.",
+     "does": "quiz",
+     "requires": [
+      "ROOM.4.03",
+      "ROOM.4.06",
+      "ROOM.4.08",
+      "ROOM.4.09"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Key Points', pdf pp. 519-521",
+      "Everest and Pohlmann 2022, ch. 17 'Key Points', pdf pp. 570-573"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-CURVE: match fixes to leaks, estimate a mass doubling and explain kick versus hi-hat; code checks each answer."
+    }
+   ],
+   "interactive": "A wall builder shows a cross-section of a wall, floor or door; the learner picks mass, layers, air gap, studs and seals, and code draws the predicted isolation curve by frequency with the mass-law line behind it. Leaks and flanking paths appear as arrows when present. Quizzes (C-QUIZ) ask the learner to predict the decibel change before code reveals it."
+  },
+  {
+   "id": "ROOM.5",
+   "title": "How studios and control rooms are designed",
+   "summary": "The ideas behind professional rooms: time gaps, live and dead ends, reflection-free zones and shells.",
+   "lessons": [
+    {
+     "id": "ROOM.5.01",
+     "title": "What a control room is for",
+     "teaches": "A control room exists to play monitors accurately to one mixing position, because every recording decision is made through that room.",
+     "does": "read",
+     "requires": [
+      "ROOM.1.06",
+      "ACOU.9.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'Acoustics of Control Rooms; Key Points', pdf pp. 739, 766-768"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: answer three questions on what a control room must do for one mixing position; code checks."
+    },
+    {
+     "id": "ROOM.5.02",
+     "title": "The initial time-delay gap in a control room",
+     "teaches": "A clean gap between the direct sound and the first strong reflections lets you hear the recording rather than the room.",
+     "does": "lab",
+     "requires": [
+      "ROOM.5.01",
+      "ACOU.9.11"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'Initial Time-Delay Gap; Initial Time-Delay Gaps in Practice', pdf pp. 739-743, 748-750"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: move absorbers until the energy-time curve shows a clean gap after the direct sound; code measures the gap in milliseconds."
+    },
+    {
+     "id": "ROOM.5.03",
+     "title": "Live end, dead end",
+     "teaches": "An absorbent front and a reflective, diffusing back give a clean start to each sound and a later, spacious tail.",
+     "does": "read",
+     "requires": [
+      "ROOM.5.02",
+      "ACOU.8.13"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'Live End-Dead End', pdf pp. 743-744",
+      "Howard and Angus 2009, §7.1.4 'Reflection-controlled rooms', pp. 370-373"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: switch a room between live-front and live-end designs and compare drawn arrivals; pick which gives a clean start, code checks."
+    },
+    {
+     "id": "ROOM.5.04",
+     "title": "Specular reflections against diffusion",
+     "teaches": "Single mirror reflections cause combing; the same energy spread by diffusers in time and angle sounds like pleasant ambience.",
+     "does": "read",
+     "requires": [
+      "ROOM.5.03",
+      "ACOU.10.13"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'Specular Reflections versus Diffusion', pdf pp. 744-746"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: replace a mirror reflection with a diffuser and see the arrival spread in time; predict the comb change, code checks."
+    },
+    {
+     "id": "ROOM.5.05",
+     "title": "Reflection-free zone rooms",
+     "teaches": "Angled front surfaces steer early reflections away from the listener so none arrive in the first critical milliseconds.",
+     "does": "read",
+     "requires": [
+      "ROOM.5.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'The Reflection-Free-Zone Control Room', pdf pp. 752-755",
+      "Howard and Angus 2009, §7.1.5-7.1.6 'Absorption level and position for reflection-free zones', pp. 373-375"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: angle front walls and see reflections steered away from the seat; code checks the reflection-free window."
+    },
+    {
+     "id": "ROOM.5.06",
+     "title": "Non-environment rooms",
+     "teaches": "Some control rooms are made almost anechoic behind the monitors, which are flush-mounted in a hard front wall.",
+     "does": "read",
+     "requires": [
+      "ROOM.5.05"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §7.1.7 'Non-environment rooms', pp. 375-376"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label the parts of a drawn non-environment room plan; code checks each label."
+    },
+    {
+     "id": "ROOM.5.07",
+     "title": "Diffuse reflection rooms",
+     "teaches": "Another approach fills the room with diffusing surfaces so reflections arrive as an even, dense field rather than strong single paths.",
+     "does": "read",
+     "requires": [
+      "ROOM.5.04"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §7.1.8 'The diffuse reflection room', pp. 376-381"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare drawn energy-time curves of a diffuse room and a plain room and pick which is which; code checks."
+    },
+    {
+     "id": "ROOM.5.08",
+     "title": "Outer shell and inner shell",
+     "teaches": "A heavy outer shell holds the bass in and controls modes; a lighter inner shell shapes reflections.",
+     "does": "read",
+     "requires": [
+      "ROOM.5.01",
+      "ROOM.4.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'Low-Frequency Resonances in Control Rooms; Outer Shell and Inner Shell', pdf pp. 746-748, 756-757"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label the outer and inner shells on a drawn section and say what each controls; code checks."
+    },
+    {
+     "id": "ROOM.5.09",
+     "title": "Flush-mounted monitors",
+     "teaches": "Building monitors into the wall removes the reflection from the wall behind them and the cabinet-edge diffraction.",
+     "does": "read",
+     "requires": [
+      "ROOM.1.04",
+      "ROOM.6.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 26 'Monitor Loudspeakers and Early Sound', pdf pp. 808-812",
+      "Howard and Angus 2009, §6.7 'Reduction of Enclosure Diffraction Effects', pp. 358-362"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SPECTRUM: move a monitor from free-standing to flush-mounted; code redraws the response without the wall dip and edge ripple."
+    },
+    {
+     "id": "ROOM.5.10",
+     "title": "Three control rooms compared",
+     "teaches": "Compare a rectangular room, a double-shell splayed room and a single-shell splayed room and see which problems each design solves.",
+     "does": "read",
+     "requires": [
+      "ROOM.5.03",
+      "ROOM.5.05",
+      "ROOM.5.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'Design Examples 1-3', pdf pp. 759-766"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match three drawn control-room designs to the problems each solves; code checks each match."
+    },
+    {
+     "id": "ROOM.5.11",
+     "title": "Energy-time curves: reflections in time",
+     "teaches": "An energy-time display shows each reflection's arrival and level, so you can check for a time gap and find which surface causes a problem.",
+     "does": "lab",
+     "requires": [
+      "ROOM.5.02",
+      "ROOM.1.12"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'Key Points', pdf pp. 766-768",
+      "Everest and Pohlmann 2022, ch. App. A 'Overview of TDS and MLS Analysis', pdf pp. 867-874"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: read an energy-time curve and click the surface causing each reflection; code checks your picks against the traced paths."
+    },
+    {
+     "id": "ROOM.5.12",
+     "title": "Small recording studios",
+     "teaches": "Small studios fight mode problems and need careful proportions, a reasoned reverb time and plenty of diffusion.",
+     "does": "read",
+     "requires": [
+      "ROOM.3.01",
+      "ACOU.10.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 22 'Acoustics of Small Recording Studios', pdf pp. 698-716"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: check proposed small-studio proportions for even mode spacing; code computes the modes and checks your verdict."
+    },
+    {
+     "id": "ROOM.5.13",
+     "title": "Large studios, booths and sound locks",
+     "teaches": "A large tracking room has its own drum booth, vocal booth and sound-lock corridor on floated floors, with variable panels for local sound.",
+     "does": "read",
+     "requires": [
+      "ROOM.5.12",
+      "ROOM.4.11"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 23 'Acoustics of Large Recording Studios', pdf pp. 718-738"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label booths, sound lock and floated floors on a drawn large-studio plan; code checks each label."
+    },
+    {
+     "id": "ROOM.5.14",
+     "title": "Isolation booths: the small-room problem",
+     "teaches": "A tiny booth has few, widely spaced modes at voice frequencies; three designs show dead, cylindrical-trap and diffuser treatments.",
+     "does": "read",
+     "requires": [
+      "ROOM.5.12"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 25 'Acoustics of Isolation Booths', pdf pp. 769-799"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compute a tiny booth's lowest modes and match three treatments to their drawings; code checks."
+    },
+    {
+     "id": "ROOM.5.15",
+     "title": "Post-production rooms",
+     "teaches": "Rooms for picture and sound must allow good monitoring with compromises for screens, desks and many uses.",
+     "does": "read",
+     "requires": [
+      "ROOM.5.09"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 26 'Acoustics of Audiovisual Postproduction Rooms', pdf pp. 799-822"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: name the compromise each feature forces in a drawn post-production room; code checks."
+    },
+    {
+     "id": "ROOM.5.16",
+     "title": "Checkpoint: room designs",
+     "teaches": "Match each design idea to the problem it solves, and say which of them you could borrow for a home room.",
+     "does": "quiz",
+     "requires": [
+      "ROOM.5.03",
+      "ROOM.5.05",
+      "ROOM.5.08",
+      "ROOM.5.11"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 24 'Key Points', pdf pp. 766-768",
+      "Howard and Angus 2009, §7.1 'Critical Listening Room Design: Summary', pp. 381"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match design ideas to the problems they solve and tick which suit a home room; code checks each match."
+    }
+   ],
+   "interactive": "A plan-and-section view of control rooms (C-ROOM) lets the learner switch between design types and see reflection paths and an energy-time curve at the mix position. The learner drags surfaces or toggles absorbers and diffusers; code redraws the arrivals and marks whether a clean time gap is present. Reading lessons end with label-the-plan checks (C-QUIZ)."
+  },
+  {
+   "id": "ROOM.6",
+   "title": "Loudspeakers and drivers",
+   "summary": "How speakers make sound: drivers, boxes, directivity, crossovers and horns.",
+   "lessons": [
+    {
+     "id": "ROOM.6.01",
+     "title": "How a cone driver makes sound",
+     "teaches": "A coil in a magnet pushes a cone in and out with the signal, and the cone pushes the air; the coil's mass and the cone's size set its range.",
+     "does": "read",
+     "requires": [
+      "ACOU.1.01"
+     ],
+     "sources": [
+      "Knowles WP03 (a maker's view), p. 1",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §6.3 'Loudspeaker polarity', lib. pp. 90"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: label coil, magnet and cone on a code-drawn driver cutaway and predict how cone size affects range; code checks."
+    },
+    {
+     "id": "ROOM.6.02",
+     "title": "Why a bare driver makes no bass",
+     "teaches": "Air pushed out by the front of a cone rushes round to the back and cancels at low frequencies; a baffle or box stops that short circuit.",
+     "does": "lab",
+     "requires": [
+      "ROOM.6.01",
+      "ACOU.4.06"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 5 'Horn simulation (dipole source)', PB pp. 16-17",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 4 'Loudspeaker phase', PB pp. 14-15"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-SPECTRUM: grow a baffle around a bare driver and watch bass return on the drawn response; code checks your predicted cutoff."
+    },
+    {
+     "id": "ROOM.6.03",
+     "title": "Sealed and ported boxes",
+     "teaches": "A sealed box uses its air as a spring; a ported box adds a Helmholtz resonance that extends the bass at the cost of a faster roll-off and ringing.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.02",
+      "ACOU.6.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 12 'Helmholtz (Volume) Resonators', pdf pp. 355-359"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-QUIZ: switch between sealed and ported boxes and compare the drawn bass roll-off; predict the port tuning, code checks."
+    },
+    {
+     "id": "ROOM.6.04",
+     "title": "Directivity: big sources beam",
+     "teaches": "A driver spreads sound widely when it is small against the wavelength and beams it forward when it is large, so every speaker narrows at high frequencies.",
+     "does": "lab",
+     "requires": [
+      "ACOU.2.09",
+      "ACOU.7.07"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §A6.5 'The Effect of Mouth, or Array, Size on Beamwidth', pp. 468-470",
+      "Everest and Pohlmann 2022, ch. 7 'Diffraction by Loudspeaker Cabinet Edges', pdf pp. 201-203"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-SPECTRUM: change driver size and watch the drawn polar pattern narrow with frequency; predict where it beams, code checks."
+    },
+    {
+     "id": "ROOM.6.05",
+     "title": "Crossovers: sharing the range between drivers",
+     "teaches": "Filters split the signal so each driver plays only the band it handles well; crossover frequency and slope set how they meet.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.04",
+      "ACOU.6.12"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Audio Filters', pdf pp. 165-169",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §7.5 'Crossover settings', lib. pp. 105-106"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: drag crossover frequency and slope between woofer and tweeter; code shows the summed response and flags gaps."
+    },
+    {
+     "id": "ROOM.6.06",
+     "title": "Cabinet edge diffraction",
+     "teaches": "Sharp cabinet edges re-radiate sound and ripple the response; rounded edges and flush mounting reduce it.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.04",
+      "ACOU.7.09"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §6.7 'Reduction of Enclosure Diffraction Effects', pp. 358-362",
+      "Everest and Pohlmann 2022, ch. 7 'Diffraction by Loudspeaker Cabinet Edges', pdf pp. 201-203"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare drawn responses for sharp and rounded cabinet edges and pick which ripples more; code checks."
+    },
+    {
+     "id": "ROOM.6.07",
+     "title": "Horns: an acoustic transformer",
+     "teaches": "A horn matches a small high-pressure driver to the open air, so more of the driver's motion becomes sound, and it also controls where the sound goes.",
+     "does": "read",
+     "requires": [
+      "ACOU.1.12",
+      "ROOM.6.01"
+     ],
+     "sources": [
+      "Kolbrek 2008, 'Horn Theory: An Introduction', part 1 (repo library 'kolbrek-horn-theory'), lib. pp. 1-3",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.3.1 'Directional bass arrays and why you may not need to use them', lib. pp. 84"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label throat, flare and mouth on a code-drawn horn and say what it matches; code checks."
+    },
+    {
+     "id": "ROOM.6.08",
+     "title": "Horn shapes",
+     "teaches": "Conical, exponential, hyperbolic and tractrix horns expand at different rates and load the driver differently; waveguides trade loading for even coverage.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.07"
+     ],
+     "sources": [
+      "Kolbrek 2008, 'Horn Theory: An Introduction', part 1 (repo library 'kolbrek-horn-theory'), lib. pp. 2-9",
+      "Kolbrek 2008, 'Horn Theory: An Introduction', part 2 (repo library 'kolbrek-horn-theory'), lib. pp. 10-12"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: compare drawn flare curves for four horn shapes and match each name; code checks."
+    },
+    {
+     "id": "ROOM.6.09",
+     "title": "The mouth sets the lowest note",
+     "teaches": "A horn only loads the driver above a cutoff set by its flare, and only controls direction down to where its mouth is about a wavelength across.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.08",
+      "ROOM.6.04"
+     ],
+     "sources": [
+      "Kolbrek 2008, 'Horn Theory: An Introduction', part 1 (repo library 'kolbrek-horn-theory'), lib. pp. 5-8",
+      "Howard and Angus 2009, §A6.4-A6.5 'Constant directivity horns; mouth size and beamwidth', pp. 467-470"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: compute a horn's lowest controlled frequency from its mouth size; code checks your answer."
+    },
+    {
+     "id": "ROOM.6.10",
+     "title": "Constant-directivity horns",
+     "teaches": "Some horns are shaped to keep the same coverage angle over a wide band, at the cost of other compromises.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.09"
+     ],
+     "sources": [
+      "Kolbrek 2008, 'Horn Theory: An Introduction', part 2 (repo library 'kolbrek-horn-theory'), lib. pp. 12-15",
+      "Howard and Angus 2009, §A6.4 'Application to Constant Directivity Horns', pp. 467-468"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare drawn coverage angle versus frequency for a plain and a constant-directivity horn; code checks."
+    },
+    {
+     "id": "ROOM.6.11",
+     "title": "Distortion inside horns",
+     "teaches": "At very high pressure the air in a horn's throat stops behaving linearly and adds second-harmonic distortion that grows with path length.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.08",
+      "ACOU.12.11"
+     ],
+     "sources": [
+      "Kolbrek 2008, 'Horn Theory: An Introduction', part 2 (repo library 'kolbrek-horn-theory'), lib. pp. 16"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: see drawn second-harmonic distortion grow with throat pressure and path length; answer which grows faster, code checks."
+    },
+    {
+     "id": "ROOM.6.12",
+     "title": "Reading a patent: a low-mid horn with a central plug",
+     "teaches": "Read a real loudspeaker patent and pick out its claim: a cone driver loaded by a channel with a central plug; the patent is the inventors' own account.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.08"
+     ],
+     "sources": [
+      "US Patent 6,650,760, Andrews, Hunt and Newsham 2003 (assigned to Funktion One; a maker's view; repo library), lib. pp. 1-8"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read a patent extract and highlight its main claim; code checks your highlight and notes it is the inventors' account."
+    },
+    {
+     "id": "ROOM.6.13",
+     "title": "Arrays: many sources acting as one",
+     "teaches": "Several sources side by side combine into a narrower beam; spacing and wavelength decide where side lobes appear.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.04",
+      "ACOU.4.06"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §A6.1-A6.3 'An array of point sources; Application to array loudspeakers', pp. 459-467"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: add sources to a drawn array and change spacing; predict where side lobes appear, code redraws the beam."
+    },
+    {
+     "id": "ROOM.6.14",
+     "title": "Sensitivity, power handling and maximum SPL",
+     "teaches": "Sensitivity is SPL for one watt at one metre; adding the power rating in dB gives a maximum SPL claim, which the maker warns is easy to inflate.",
+     "does": "quiz",
+     "requires": [
+      "ACOU.3.06",
+      "ROOM.6.01"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), Appendix C 'Maximum spl specifications', lib. pp. 124-130",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §7.2 'Choosing a power amplifier', lib. pp. 95-97"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: compute maximum SPL from sensitivity and power rating for three speakers; code checks the arithmetic and flags inflated claims."
+    },
+    {
+     "id": "ROOM.6.15",
+     "title": "Amplifiers, clipping and burnt tweeters",
+     "teaches": "A clipped amplifier sends square-ish waves with up to twice the power and extra highs into speakers, which can overheat voice coils, especially tweeters.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.14",
+      "ACOU.11.07"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), Appendix A 'Clipping', lib. pp. 111-115"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-SPECTRUM: clip a sine on a drawn amplifier and watch power and high harmonics rise; answer why tweeters burn, code checks."
+    },
+    {
+     "id": "ROOM.6.16",
+     "title": "Checkpoint: loudspeakers",
+     "teaches": "Explain baffles, boxes, ports, crossovers, beaming and horns, and read a speaker spec sheet critically.",
+     "does": "quiz",
+     "requires": [
+      "ROOM.6.03",
+      "ROOM.6.05",
+      "ROOM.6.09",
+      "ROOM.6.14"
+     ],
+     "sources": [
+      "Funktion-One Res2 and F221 spec sheets (a maker's view; repo library 'funktion-one-documents'), spec sheets, lib. pp. 537, 529",
+      "Kolbrek 2008, 'Horn Theory: An Introduction', part 1 (repo library 'kolbrek-horn-theory'), lib. pp. 1-9"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: read a speaker spec sheet and answer questions on baffles, ports, crossovers and beaming; code checks each answer."
+    }
+   ],
+   "interactive": "A loudspeaker workbench draws a driver, box and horn from numbers. The learner changes baffle size, box type, driver size or crossover point and sees the frequency response and polar coverage redraw at once, with a capped-level sound preview (C-CURVE, C-SPECTRUM). Spec-sheet quizzes (C-QUIZ) have code do the decibel arithmetic to check the learner's answer."
+  },
+  {
+   "id": "ROOM.7",
+   "title": "Large sound systems",
+   "summary": "How club and festival systems are laid out, aimed, aligned and run, read mainly through one maker's guides.",
+   "lessons": [
+    {
+     "id": "ROOM.7.01",
+     "title": "Point source and vertical arrays",
+     "teaches": "Large systems use either clusters of wide boxes acting as point sources or tall arrays of narrow-angle boxes; Funktion-One, which makes both, sets out its reasons.",
+     "does": "read",
+     "requires": [
+      "ROOM.6.13"
+     ],
+     "sources": [
+      "Funktion-One Evolution brochure (a maker's view; repo library 'funktion-one-documents'), 'The Ultimate Point Source System', lib. pp. 307-311",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), Vero brochure, lib. pp. 155-176",
+      "Howard and Angus 2009, §A6.3 'Application to Array Loudspeakers', pp. 465-467"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare drawn coverage of a point-source cluster and a vertical array; answer the maker's reasons, labelled as theirs, code checks."
+    },
+    {
+     "id": "ROOM.7.02",
+     "title": "Adding up coverage angles",
+     "teaches": "Total horizontal coverage is one box's angle plus the splay angles between boxes; vertical coverage works the same way with the tilt settings.",
+     "does": "quiz",
+     "requires": [
+      "ROOM.7.01"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.2.1-5.2.2 'Horizontal coverage; Vertical coverage', lib. pp. 67-71"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: add box angles and splays to find total coverage for three arrays; code checks your numbers."
+    },
+    {
+     "id": "ROOM.7.03",
+     "title": "Aiming at the audience, not the walls",
+     "teaches": "Use a side view of the venue to aim each row: low boxes into the near crowd, high boxes to the back, avoiding the rear wall to stop slapback.",
+     "does": "lab",
+     "requires": [
+      "ROOM.7.02",
+      "ACOU.8.01"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.2.3 'Vertical coverage to suit venue profiles', lib. pp. 72-76",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide §6.3 'Multiple plane venues', lib. pp. 65-66"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: aim each row of an array on a venue side view; code draws coverage on the crowd and flags any energy hitting the back wall."
+    },
+    {
+     "id": "ROOM.7.04",
+     "title": "Fighting the inverse square law with geometry",
+     "teaches": "By aiming more boxes at the far audience, an array lets several overlap there to offset the 6 dB per doubling loss; the maker calls this Geometric Energy Summation.",
+     "does": "read",
+     "requires": [
+      "ROOM.7.03",
+      "ACOU.7.02"
+     ],
+     "sources": [
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide Appendix A 'Geometric Energy Summation', lib. pp. 119-130"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ROOM: compute the inverse-square loss to the back row and see how overlapping boxes offset it; code checks."
+    },
+    {
+     "id": "ROOM.7.05",
+     "title": "How many subs and where",
+     "teaches": "The maker suggests about one double bass cabinet per top box and placing bass blocks to match the tops, adding inner blocks to fill gaps.",
+     "does": "read",
+     "requires": [
+      "ROOM.7.02"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.3 'Typical bass systems and alignment', lib. pp. 77-83",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide §6.6 'V221 bass system and alignment', lib. pp. 69-72"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: choose sub counts and block positions for a drawn system using the maker's guide; code checks against it."
+    },
+    {
+     "id": "ROOM.7.06",
+     "title": "Bass alley and power alley",
+     "teaches": "Left and right bass stacks interfere, making a loud strip down the middle and uneven bass elsewhere; spacing and alignment choices smooth it.",
+     "does": "lab",
+     "requires": [
+      "ROOM.7.05",
+      "ACOU.4.06"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.3 'Smoothing bass coverage; Point destination and Planar alignment', lib. pp. 81-83"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: space left and right sub stacks and watch the drawn interference map; code scores how even the bass is across the crowd."
+    },
+    {
+     "id": "ROOM.7.07",
+     "title": "Cardioid and end-fired subs",
+     "teaches": "Delayed and reversed rear subs cancel bass behind the stack; the maker argues that in-phase end-fire keeps more forward impact with less rear rejection.",
+     "does": "read",
+     "requires": [
+      "ROOM.7.06",
+      "ACOU.4.11"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.3.2 'Types of cardioid/end-fired systems', lib. pp. 85-86",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide §6.7.1 'Types of cardioid/end-fired systems', lib. pp. 74-81"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: set rear sub delay and polarity for cardioid and end-fire layouts; code draws the polar plot and rear rejection."
+    },
+    {
+     "id": "ROOM.7.08",
+     "title": "The maker's case for horn-loaded bass",
+     "teaches": "Funktion-One argues for efficient, horn-loaded bass with pressure and particle velocity in phase; this is the maker's design view, not a measured listener result.",
+     "does": "read",
+     "requires": [
+      "ROOM.7.07",
+      "ROOM.6.07",
+      "ACOU.1.12"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.3.1 'Directional bass arrays and why you may not need to use them', lib. pp. 84",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide §6.7 'Directional bass arrays', lib. pp. 73"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort statements into the maker's design view or measured listener results; code checks each sort."
+    },
+    {
+     "id": "ROOM.7.09",
+     "title": "Delay-aligning bass and tops",
+     "teaches": "Measure the distance difference from bass and tops to the mix position, delay the nearer one about 2.9 ms per metre, then fine-tune the phase by measurement.",
+     "does": "lab",
+     "requires": [
+      "ROOM.7.05",
+      "ROOM.1.10"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.3.3 'Compensating for positional offsets', lib. pp. 87",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide §6.7.2 'Compensating for positional offsets', lib. pp. 82"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-SCOPE: measure distances from bass and tops to the mix position and set the delay; code checks it against 2.9 ms per metre."
+    },
+    {
+     "id": "ROOM.7.10",
+     "title": "Mid-bass in arrays",
+     "teaches": "Mid-bass boxes combine smoothly when close together, and the number stacked sets their vertical coverage at each frequency.",
+     "does": "read",
+     "requires": [
+      "ROOM.7.04",
+      "ROOM.6.13"
+     ],
+     "sources": [
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide §6.4 'V315 mid-bass considerations', lib. pp. 67",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide Appendix B 'Mid-bass directivity', lib. pp. 131-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: stack mid-bass boxes and see vertical coverage change by frequency; predict the coverage, code checks."
+    },
+    {
+     "id": "ROOM.7.11",
+     "title": "Steering bass nulls away from the stage",
+     "teaches": "Spacing bass sources can place a cancellation under an array to reduce low-frequency feedback on stage.",
+     "does": "read",
+     "requires": [
+      "ROOM.7.10",
+      "ACOU.4.06"
+     ],
+     "sources": [
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide Appendix C 'Achieving under-array bass attenuation', lib. pp. 133"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: space two bass sources to put a null under the stage; code draws the pressure map and checks the null position."
+    },
+    {
+     "id": "ROOM.7.12",
+     "title": "Gain structure from console to amplifier",
+     "teaches": "Keep the signal well above noise and well below clipping at every stage, from desk channel to processor to amplifier.",
+     "does": "lab",
+     "requires": [
+      "ACOU.11.06"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), Appendix B 'Gain structure', lib. pp. 116-123",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide Appendix E 'Gain structure', lib. pp. 139-146"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-FLOW: set gains along a desk-processor-amp chain so each meter sits between noise and clipping; code flags any stage out of range."
+    },
+    {
+     "id": "ROOM.7.13",
+     "title": "Limiters and balance at full level",
+     "teaches": "Driver limiters protect each band; if the bass limits first the mids and highs keep rising, so the maker advises trimming those thresholds to keep the balance.",
+     "does": "read",
+     "requires": [
+      "ROOM.7.12",
+      "ROOM.6.15"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §7.6-7.7 'Limiter settings; Final limiter adjustments', lib. pp. 106-110",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide §8 'In-concert limiter considerations', lib. pp. 105-107"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-QUIZ: push a three-band system to limiting and watch the balance shift; set thresholds to keep it, code checks the result."
+    },
+    {
+     "id": "ROOM.7.14",
+     "title": "Hearing safety for crowds and crew",
+     "teaches": "The maker's guide suggests exposure limits by duration and C-weighted peaks, and warns that bass-heavy sound reads far higher unweighted than in dBA.",
+     "does": "read",
+     "requires": [
+      "ACOU.3.10",
+      "ACOU.3.12",
+      "HEAR.12"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.1 'Hearing safety', lib. pp. 65-66",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide §6.1 'Hearing safety', lib. pp. 25-26"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: compare dBA and C-weighted readings of a bass-heavy show and check exposure times against the guide; code checks the numbers."
+    },
+    {
+     "id": "ROOM.7.15",
+     "title": "Designing with prediction software",
+     "teaches": "Prediction software models a venue, arrays and coverage before the show, and produces rigging, amplifier and kit lists.",
+     "does": "read",
+     "requires": [
+      "ROOM.7.03"
+     ],
+     "sources": [
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide §6.2 'Typical array design using Funktion One Projection software', lib. pp. 27-64"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: put the steps of a prediction-software design in order, from venue model to kit list; code checks the order."
+    },
+    {
+     "id": "ROOM.7.16",
+     "title": "Very low bass: big drivers and infrabass",
+     "teaches": "Systems add 21-inch and larger drivers, infrabass cabinets and horns to reach 30 Hz and below; read the maker's specs for range and sensitivity.",
+     "does": "read",
+     "requires": [
+      "ROOM.7.05",
+      "ROOM.6.14"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.3 (Resolution 18, F218, Infrabass, Infrahorn, F121, F221), lib. pp. 77-79",
+      "Funktion-One Vero documents (a maker's view; repo library 'funktion-one-vero'), user guide §3 and §6.8 'V221, V124, V132', lib. pp. 11, 83"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: read three code-drawn spec sheets and pick which reaches 30 Hz with the highest sensitivity; code checks."
+    },
+    {
+     "id": "ROOM.7.17",
+     "title": "Club systems: the maker's view",
+     "teaches": "A maker's nightclub guide stresses speaker placement, distributed fills and room treatment as much as the boxes themselves.",
+     "does": "read",
+     "requires": [
+      "ROOM.7.01"
+     ],
+     "sources": [
+      "Funktion-One Nightclub guide (a maker's view; repo library 'funktion-one-documents'), whole guide, lib. pp. 292-303"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: rank placement, fills, room treatment and box choice by the maker's guide; code checks, noting it is the maker's view."
+    },
+    {
+     "id": "ROOM.7.18",
+     "title": "Public address and speech intelligibility",
+     "teaches": "For speech systems reverberation, noise and several speakers all cut intelligibility; directive speakers and delays help.",
+     "does": "read",
+     "requires": [
+      "ACOU.9.13",
+      "ACOU.9.10"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §7.5 'Public Address Systems', pp. 402-415"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: predict which of three speech-system changes most improves intelligibility; code checks against the cited factors."
+    },
+    {
+     "id": "ROOM.7.19",
+     "title": "Project: sketch a system for a 500-person bass night",
+     "teaches": "Choose tops and subs, place and aim them, plan bass alignment and limiter balance, and set a safe level target for a 500-capacity room.",
+     "does": "project",
+     "requires": [
+      "ROOM.7.03",
+      "ROOM.7.06",
+      "ROOM.7.09",
+      "ROOM.7.13",
+      "ROOM.7.14"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5 'System design', lib. pp. 65-87",
+      "Funktion-One Nightclub guide (a maker's view; repo library 'funktion-one-documents'), venue examples, lib. pp. 295-301"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-ROOM: place and aim tops and subs for a 500-person room; code checks coverage, bass evenness, alignment and the safe level target."
+    },
+    {
+     "id": "ROOM.7.20",
+     "title": "Checkpoint: large systems",
+     "teaches": "Calculate coverage, choose a subwoofer layout, delay-align it and explain which claims in the guides are the maker's own.",
+     "does": "quiz",
+     "requires": [
+      "ROOM.7.02",
+      "ROOM.7.06",
+      "ROOM.7.08",
+      "ROOM.7.09"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5 'System design', lib. pp. 65-87"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ROOM: compute coverage, pick a sub layout and set alignment delay; code checks numbers and marks which claims are the maker's."
+    }
+   ],
+   "interactive": "A venue designer shows a side view and plan of a club or field. The learner places and aims tops and subs, sets splay angles and delays, and code draws coverage, the level map across the audience and bass interference stripes. Checks are numeric: coverage angle, level spread, alignment in milliseconds, and a safe level target. Claims from the maker's guides are labelled as the maker's own."
+  },
+  {
+   "id": "ROOM.8",
+   "title": "Halls and other spaces",
+   "summary": "Large halls, listening rooms and other spaces: what makes them good for speech or music.",
+   "lessons": [
+    {
+     "id": "ROOM.8.01",
+     "title": "Halls for speech and halls for music",
+     "teaches": "Speech halls need clarity and short reverberation; music halls need fullness and longer reverberation; the same physics serves both.",
+     "does": "read",
+     "requires": [
+      "ACOU.9.14"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 28 'Design Criteria; Hall Design for Speech', pdf pp. 833-842"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort target reverberation times and qualities into speech hall or music hall; code checks each."
+    },
+    {
+     "id": "ROOM.8.02",
+     "title": "Echo control in large halls",
+     "teaches": "Long path differences in big rooms can produce real echoes from rear walls and ceilings; absorption or diffusion there prevents them.",
+     "does": "read",
+     "requires": [
+      "ROOM.8.01",
+      "ACOU.8.05"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 28 'Reverberation and Echo Control', pdf pp. 833-837"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: find which drawn rear-wall path makes an echo at a given seat; code checks the path difference."
+    },
+    {
+     "id": "ROOM.8.03",
+     "title": "Measuring speech intelligibility",
+     "teaches": "Intelligibility can be scored with listeners or estimated from measurements such as articulation index and consonant loss.",
+     "does": "read",
+     "requires": [
+      "ROOM.8.01",
+      "ACOU.9.13"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 28 'Speech Intelligibility: Subject-Based and Analytical Measures', pdf pp. 842-846",
+      "Howard and Angus 2009, §7.3.3 'Speech intelligibility: Articulation loss', pp. 392-394"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match intelligibility measures to what they score; code checks each match."
+    },
+    {
+     "id": "ROOM.8.04",
+     "title": "Clarity, warmth, brilliance and loudness",
+     "teaches": "Concert-hall qualities are tied to measurable things: early against late energy, bass ratio, high-frequency reflections and gain.",
+     "does": "read",
+     "requires": [
+      "ROOM.8.01",
+      "ACOU.9.11"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 28 'Concert Hall Acoustical Design: Reverberation; Clarity; Brilliance; Gain', pdf pp. 846-848",
+      "Everest and Pohlmann 2022, ch. 28 'Bass Ratio and Warmth', pdf pp. 852"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match clarity, warmth, brilliance and loudness to their measures; code checks each match."
+    },
+    {
+     "id": "ROOM.8.05",
+     "title": "Spaciousness and apparent source width",
+     "teaches": "Side reflections in the first 80 ms widen the sound and envelop listeners; hall shape decides how much arrives.",
+     "does": "read",
+     "requires": [
+      "ROOM.8.04",
+      "ACOU.9.12"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 28 'Diffusion; Spaciousness; Apparent Source Width', pdf pp. 850-851"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: change hall width and see side reflections in the first 80 ms; predict which shape envelops more, code checks."
+    },
+    {
+     "id": "ROOM.8.06",
+     "title": "Intimacy and the time gap",
+     "teaches": "Halls rated best tend to have a short initial time-delay gap, about 20 ms or less, which makes them feel intimate.",
+     "does": "read",
+     "requires": [
+      "ROOM.8.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 28 'Initial Time-Delay Gap', pdf pp. 851-852"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: move a seat and change ceiling height to bring the initial time gap under 20 ms; code measures the gap."
+    },
+    {
+     "id": "ROOM.8.07",
+     "title": "Balconies, ceilings and raked floors",
+     "teaches": "Balconies bring seats closer but can shadow those beneath; ceiling reflectors and raked floors bring more direct and early sound to listeners.",
+     "does": "read",
+     "requires": [
+      "ROOM.8.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 28 'Concert Hall Architectural Design: Balcony; Ceiling and Walls; Raked Floor', pdf pp. 852-856"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: add a balcony and ceiling reflector to a drawn section and find which seats lose early sound; code checks."
+    },
+    {
+     "id": "ROOM.8.08",
+     "title": "Image sources: modelling reflections",
+     "teaches": "Each reflection can be treated as sound from a mirror-image source behind the wall, a simple way to predict early reflections.",
+     "does": "read",
+     "requires": [
+      "ACOU.8.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 28 'Virtual Image Source Analysis', pdf pp. 856-858"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: place mirror-image sources behind walls for a given seat; code checks each position against the true reflection path."
+    },
+    {
+     "id": "ROOM.8.09",
+     "title": "Case studies of halls",
+     "teaches": "Real halls show how the design ideas played out, including successes and expensive failures.",
+     "does": "read",
+     "requires": [
+      "ROOM.8.04",
+      "ROOM.8.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 28 'Hall Design Procedure; Case Studies', pdf pp. 858-864"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match drawn hall plans to the design success or failure each case study reports; code checks."
+    },
+    {
+     "id": "ROOM.8.10",
+     "title": "Listening rooms and home theatres",
+     "teaches": "A good playback room has low noise, controlled modes and early reflections, and a balance of side reflections and rear diffusion.",
+     "does": "read",
+     "requires": [
+      "ROOM.3.01",
+      "ROOM.1.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 20 'Playback Criteria; Listening Room Plan; Home-Theater Plan', pdf pp. 641-679"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: check a drawn listening room for noise, modes and early reflections and tick what needs fixing; code checks."
+    },
+    {
+     "id": "ROOM.8.11",
+     "title": "Teleconference and small speech rooms",
+     "teaches": "Rooms for speech over a link must be quiet and fairly dead, with proportions that spread modes at speech frequencies.",
+     "does": "read",
+     "requires": [
+      "ROOM.8.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 27 'Acoustics of Teleconference Rooms', pdf pp. 822-832"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: pick proportions and finish for a small speech room; code computes mode spacing and checks against the target."
+    },
+    {
+     "id": "ROOM.8.12",
+     "title": "Adjustable acoustics",
+     "teaches": "Drapes, hinged and louvred panels, rotating elements and portable bass traps let one room be live or dead as needed.",
+     "does": "read",
+     "requires": [
+      "ACOU.8.08",
+      "ACOU.8.10"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 15 'Draperies; Portable Absorptive Panels; Hinged and Louvered Panels; Rotating Elements; Modular Low-Frequency Devices', pdf pp. 465-483"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM: open and close drapes and panels in a drawn room; code shows reverberation time change and checks you hit live and dead targets."
+    },
+    {
+     "id": "ROOM.8.13",
+     "title": "Electronic enhancement of rooms",
+     "teaches": "Microphones, processing and loudspeakers can add reverberation to a dry hall, coupling the room to an electronic one.",
+     "does": "read",
+     "requires": [
+      "ACOU.9.15"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Electroacoustically Coupled Spaces', pdf pp. 286"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label microphones, processor and speakers on a drawn enhancement system; code checks each label."
+    },
+    {
+     "id": "ROOM.8.14",
+     "title": "Outdoor events and festivals",
+     "teaches": "Outdoors there is no reverberation to help, wind and temperature bend sound, and level carries off-site; arrays are aimed to keep sound on the field.",
+     "does": "read",
+     "requires": [
+      "ACOU.7.11",
+      "ROOM.7.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 8 'Refraction in the Atmosphere', pdf pp. 209-213",
+      "Funktion-One Evolution brochure (a maker's view; repo library 'funktion-one-documents'), directivity and festival use, lib. pp. 309"
+     ],
+     "status": "partly",
+     "interaction": "C-ROOM + C-QUIZ: aim arrays on a drawn festival field and see level off-site; predict the effect of wind, code checks."
+    },
+    {
+     "id": "ROOM.8.15",
+     "title": "Checkpoint: spaces",
+     "teaches": "Say what makes a good lecture hall, concert hall, club and listening room, and which measurements tell them apart.",
+     "does": "quiz",
+     "requires": [
+      "ROOM.8.01",
+      "ROOM.8.04",
+      "ROOM.8.06",
+      "ROOM.8.10"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 28 'Key Points', pdf pp. 864-867"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match lecture hall, concert hall, club and listening room to their measures and needs; code checks each match."
+    }
+   ],
+   "interactive": "A hall model (C-ROOM) draws a hall's plan and section with image sources and reflection paths to a chosen seat. The learner moves the seat or changes a surface and code updates the time gap, early-to-late ratio and reverberation time. Reading lessons end with matching checks (C-QUIZ) that pair a hall quality with the measure that describes it."
+  }
+ ],
+ "gaps": [
+  "Headphones and in-ears (ROOM.2): only the Knowles white paper (a maker's view) and a few pages of Howard and Angus and Everest and Pohlmann cover them. Lessons on open, closed and in-ear designs, target responses, and headphone listening levels need Borwick's 'Loudspeaker and Headphone Handbook', the Harman in-ear target papers (Olive and colleagues) and a hearing-safety text.",
+  "Loudspeaker drivers and boxes (ROOM.6.01-6.03): no text in the folder explains cone drivers, Thiele-Small parameters, sealed and ported boxes in depth; Dickason's 'Loudspeaker Design Cookbook' or Borwick would fill it. Heller chs. 7 and 13 (baffles, dipoles, ported loudspeakers) are missing from the Heller PDF.",
+  "Large systems (ROOM.7) rest almost entirely on one maker's guides (Funktion-One), so every claim there is the maker's view; an independent text (McCarthy, 'Sound Systems: Design and Optimization', or Davis, Patronis and Brown, 'Sound System Engineering') is needed for line arrays, subwoofer arrays, system tuning and measurement. The Vero VX brochure and rigging manual are pictures of text and were not read.",
+  "Home-listening fidelity and how speakers and rooms interact as heard (ROOM.1, ROOM.3) would be much stronger with Toole's 'Sound Reproduction: The Acoustics and Psychoacoustics of Loudspeakers and Rooms'.",
+  "Monitor calibration (ROOM.1.11) cites Katz, whose OCR page numbers are approximate; the HEAR and MIX tracks hold the listening-level and checking lessons (mono, small speakers, references, the car test) planned in CURRICULUM.md 'Room and monitoring', which are not repeated here.",
+  "Festivals and sound outdoors (ROOM.8.14): Heller ch. 28 'Sound Outdoors' is missing from the PDF, and no text covers off-site noise management at events.",
+  "No text in the folder covers measurement software practice (sweeps, smoothing, room-correction DSP); a measurement guide such as the REW documentation would let ROOM.1.12 and ROOM.3.10 be taught step by step."
+ ]
+}

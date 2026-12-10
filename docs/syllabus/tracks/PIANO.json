@@ -1,0 +1,3730 @@
+{
+ "track": "PIANO",
+ "title": "Piano, played along on a MIDI keyboard",
+ "summary": "A complete play-along piano method, from finding middle C to fugues and concert pieces, with reading, chords, accompaniment, playing by ear, jazz, improvising and performing parts into the DAW. The app hears every note, so each lesson checks pitch, timing, note length, velocity and pedal; it cannot see the hands, so fingering is taught and then checked indirectly through evenness and speed.",
+ "units": [
+  {
+   "id": "PIANO.1",
+   "title": "Getting set up and finding the notes",
+   "summary": "Connect the keyboard, sit well, and find any note fast.",
+   "interactive": "A full-width on-screen keyboard mirrors your MIDI keyboard: every key you press lights up with its note name and a velocity bar. The app calls out a note, an octave or a loudness and you play it; a green or red flash and your reaction time appear at once. Timing drills add a metronome and a dot showing how many milliseconds early or late each note was.",
+   "lessons": [
+    {
+     "id": "PIANO.1.01",
+     "title": "Plug in and play",
+     "teaches": "Connect the MIDI keyboard and press any keys. The app shows each note as it arrives and checks that note-on, note-off and velocity are all received.",
+     "does": "piano",
+     "interaction": "C-PIANO: press any keys and watch each one light up; the app confirms it receives note-on, note-off and velocity, and passes once all three arrive from ten keys.",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 40-41"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.1.02",
+     "title": "Sitting at the keys",
+     "teaches": "Set bench height and distance, then play one key softly eight times with a loose arm. The app checks the eight notes are even in time and loudness.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-READ: follow the drawn bench-height card, then play one key softly eight times; passes when timing and velocity spread stay small. Posture itself you check against the figure.",
+     "requires": [
+      "PIANO.1.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 41-42",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.1.03",
+     "title": "Hand shape and finger numbers",
+     "teaches": "Learn fingers 1 to 5 and a curved hand; play the finger number the app calls on C to G. The app checks the right key and the reaction time (it cannot see which finger you used).",
+     "does": "piano",
+     "interaction": "C-PIANO + C-QUIZ: label finger numbers on a drawn hand, then play the called finger's key on C to G; scored on right key and reaction time, not which finger.",
+     "requires": [
+      "PIANO.1.02"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.1.04",
+     "title": "Twos and threes",
+     "teaches": "Play every group of two black keys from bottom to top, then every group of three. The app checks each group in order.",
+     "does": "piano",
+     "interaction": "C-PIANO: play every two-black-key group bottom to top, then every three-group; each group lights as found, passing when all groups come in order with no misses.",
+     "requires": [
+      "PIANO.1.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 40-41"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.1.05",
+     "title": "Find every C and every F",
+     "teaches": "Play all the Cs, then all the Fs, using the black-key groups as landmarks. The app checks pitch class and order.",
+     "does": "piano",
+     "interaction": "C-PIANO: play every C, then every F, low to high; the app checks pitch class and order, highlights skipped octaves, and passes when both runs are complete.",
+     "requires": [
+      "PIANO.1.04",
+      "THEORY.1.02"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 42",
+      "Allen 2018, ch. 3.2 'Locating C', pp. 32-33 (contents list only; chapter not in the preview)"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.1.06",
+     "title": "Middle C and the registers",
+     "teaches": "Find middle C, then play the C an octave and two octaves above and below. The app checks exact pitches (C2 to C6).",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: play middle C, then the Cs one and two octaves above and below as called; exact pitch from C2 to C6 checked, passing at five of five.",
+     "requires": [
+      "PIANO.1.05"
+     ],
+     "sources": [
+      "Allen 2018, ch. 3.3-3.4 'Middle C; Why Do We Care about Middle C?', pp. 34-35 (contents list only; chapter not in the preview)",
+      "Gotham et al 2022, Open Music Theory, 'American Standard Pitch Notation (ASPN)', pp. 56-57"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.1.07",
+     "title": "White-key race",
+     "teaches": "The app names a white key; play it anywhere on the keyboard as fast as you can. The app checks pitch class and reaction time, and repeats the notes you miss.",
+     "does": "quiz",
+     "interaction": "C-PIANO + C-QUIZ: race to play each named white key anywhere; the app checks pitch class, times you, repeats misses, and passes at 90 per cent under two seconds each.",
+     "requires": [
+      "PIANO.1.05",
+      "THEORY.1.03"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 42"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.1.08",
+     "title": "Black-key race",
+     "teaches": "The app names a sharp or flat; play it. The app checks pitch class and accepts either spelling.",
+     "does": "quiz",
+     "interaction": "C-PIANO + C-QUIZ: play each named sharp or flat; either spelling counts, misses come back later, and you pass at 90 per cent correct under two seconds each.",
+     "requires": [
+      "PIANO.1.07",
+      "THEORY.1.06"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Half Steps, Whole Steps, and Accidentals', pp. 50-54"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.1.09",
+     "title": "Same note, other octaves",
+     "teaches": "Play a note, then the same note in three other octaves. The app checks every note shares the pitch class.",
+     "does": "piano",
+     "interaction": "C-PIANO: play a note, then the same note in three other octaves; the app checks all four share a pitch class in different octaves, passing after ten clean rounds.",
+     "requires": [
+      "PIANO.1.06",
+      "THEORY.1.01"
+     ],
+     "sources": [
+      "Allen 2018, ch. 4 'Octaves', pp. 38-45 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.1.10",
+     "title": "Playing with the click",
+     "teaches": "Play middle C on every beat with the metronome at 60, 80 and 100. The app measures how early or late each note is, in milliseconds.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-TAP: play middle C on every beat at 60, 80 and 100 bpm; a dot shows milliseconds early or late, passing when average error stays under 50 ms.",
+     "requires": [
+      "PIANO.1.01",
+      "THEORY.2.04"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Simple Meter and Time Signatures', pp. 77-80",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.1.11",
+     "title": "Loud and soft",
+     "teaches": "Play soft, medium and loud on command. The app reads each note's velocity and checks it falls in the asked band.",
+     "does": "piano",
+     "interaction": "C-PIANO: play soft, medium or loud on command; a velocity bar shows where each note landed, passing when 8 of 10 notes fall inside the asked band.",
+     "requires": [
+      "PIANO.1.02"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 59-61",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.1.12",
+     "title": "Checkpoint: find it fast",
+     "teaches": "A timed mix of named notes, octaves and loudness, on the beat. The app scores accuracy, timing and speed.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-PIANO: a timed mix of named notes, octaves and loudness levels, played on the beat; scored on pitch, timing and speed, passing at 85 per cent overall.",
+     "requires": [
+      "PIANO.1.08",
+      "PIANO.1.09",
+      "PIANO.1.10",
+      "PIANO.1.11"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 40-45"
+     ],
+     "status": "partly"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.2",
+   "title": "First tunes in one hand position",
+   "summary": "Five fingers on five keys, first right hand, then left, then other positions.",
+   "interactive": "Falling notes or a simple staff scroll toward a five-key zone with finger numbers on each key. Wait mode pauses until you press the right key, so first tries are only about finding notes; then the app plays a backing at a set tempo and scores each note's pitch and timing. Each tune goes right hand, then left hand, then up to the target tempo, with a progress bar for each.",
+   "lessons": [
+    {
+     "id": "PIANO.2.01",
+     "title": "C position, right hand",
+     "teaches": "Rest fingers 1 to 5 on C to G and play up and down in quarter notes. The app checks pitch order and evenly spaced notes.",
+     "does": "piano",
+     "interaction": "C-PIANO: right hand plays C to G and back in quarter notes, first in wait mode, then at 60 bpm; passes at 90 per cent pitch with evenly spaced notes.",
+     "requires": [
+      "PIANO.1.03",
+      "PIANO.1.10"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.2.02",
+     "title": "C position, left hand",
+     "teaches": "Left hand on C3 to G3, fifth finger on C, up and down. The app checks pitches and evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO: left hand, finger 5 on C3, plays up and down in wait mode, then at 60 bpm; scored on pitch and evenness, passing at 90 per cent.",
+     "requires": [
+      "PIANO.2.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.2.03",
+     "title": "Steps and skips in five notes",
+     "teaches": "Play patterns that step to the next key or skip one. The app checks each move is the asked size.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: play called patterns of steps and skips within C to G; the app checks each move's size and passes after twelve correct moves in a row.",
+     "requires": [
+      "PIANO.2.01",
+      "THEORY.1.04"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 45-47"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.2.04",
+     "title": "Mary Had a Little Lamb",
+     "teaches": "Play the traditional tune in C position with the right hand. The app checks pitches and rhythm.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: Mary Had a Little Lamb right hand, wait mode first, then at 70 bpm with backing; passes at 90 per cent pitch and timing within 80 ms.",
+     "requires": [
+      "PIANO.2.03"
+     ],
+     "sources": [
+      "Score: Mary Had a Little Lamb, traditional (public domain; not in the folder, an edition has to be engraved for the app)",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.2.05",
+     "title": "Ode to Joy, right hand",
+     "teaches": "Play Beethoven's theme in C position with the app's backing. The app checks pitches, rhythm and the held last note.",
+     "does": "piano",
+     "interaction": "C-PIANO: play Ode to Joy right hand over the app's backing at 72 bpm; scored on pitch, rhythm and holding the last note full length, passing at 90 per cent.",
+     "requires": [
+      "PIANO.2.04"
+     ],
+     "sources": [
+      "Score: Beethoven, 'Ode to Joy' theme (public domain; not in the folder, an edition has to be engraved for the app)",
+      "Patchwalk built lesson CN.11 (src/course/lessons/theory.ts)"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.2.06",
+     "title": "Holding notes for their value",
+     "teaches": "Play quarters, halves and wholes and release on time. The app checks note-on and note-off against the beat.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: play quarters, halves and wholes and release on time; a bar shows held versus written length, passing when 90 per cent release within 100 ms.",
+     "requires": [
+      "PIANO.2.01",
+      "THEORY.2.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Rhythmic and Rest Values', pp. 68-71"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.2.07",
+     "title": "Lifting for rests",
+     "teaches": "Play a tune with rests and lift your hand through each one. The app checks no note sounds during a rest.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: play a tune with rests and lift through each one; any key held into a rest flashes red, passing with silent rests twice in a row.",
+     "requires": [
+      "PIANO.2.06",
+      "THEORY.2.02"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Rhythmic and Rest Values', pp. 71-73"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.2.08",
+     "title": "Ode to Joy in the left hand",
+     "teaches": "Play the same tune an octave lower with the left hand. The app checks pitches and timing.",
+     "does": "piano",
+     "interaction": "C-PIANO: play Ode to Joy an octave lower with the left hand, wait mode then 72 bpm; scored on pitch and timing, passing at 90 per cent.",
+     "requires": [
+      "PIANO.2.05",
+      "PIANO.2.02"
+     ],
+     "sources": [
+      "Score: Beethoven, 'Ode to Joy' theme (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.2.09",
+     "title": "Frere Jacques as a round",
+     "teaches": "Play the tune while the app enters with the same tune two bars later. The app checks you keep your part steady against the second voice.",
+     "does": "piano",
+     "interaction": "C-PIANO: play Frere Jacques while the app enters two bars later; your pitch and timing are scored against the click, passing at 90 per cent without drifting.",
+     "requires": [
+      "PIANO.2.05",
+      "PIANO.2.06"
+     ],
+     "sources": [
+      "Score: Frere Jacques, traditional (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.2.10",
+     "title": "G position",
+     "teaches": "Move both hands to G and play tunes there. The app checks pitches in the new position.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: move both hands to G position and play two short tunes hands separately; pitches in the new zone are checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.2.08"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.2.11",
+     "title": "Twinkle Twinkle with a stretch",
+     "teaches": "Play the traditional tune, stretching finger 5 to A. The app checks pitches and rhythm.",
+     "does": "piano",
+     "interaction": "C-PIANO: play Twinkle Twinkle, stretching finger 5 to A, wait mode then 80 bpm; the stretch note is highlighted, and you pass at 90 per cent pitch and rhythm.",
+     "requires": [
+      "PIANO.2.05"
+     ],
+     "sources": [
+      "Score: Twinkle, Twinkle, Little Star, traditional (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.2.12",
+     "title": "Middle C position",
+     "teaches": "Both thumbs share middle C; play tunes that pass between the hands. The app splits the keyboard at middle C to tell the hands apart.",
+     "does": "piano",
+     "interaction": "C-PIANO: play tunes passing between hands that share middle C; the keyboard splits at middle C and colours each hand, passing at 90 per cent right notes.",
+     "requires": [
+      "PIANO.2.10"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.2.13",
+     "title": "When the Saints Go Marching In",
+     "teaches": "Play the traditional tune with its pickup and long notes. The app checks the pickup lands before beat 1.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: play When the Saints at 80 bpm; scored on pitch, the pickup landing before beat 1 and full-length long notes, passing at 90 per cent.",
+     "requires": [
+      "PIANO.2.07",
+      "PIANO.2.12"
+     ],
+     "sources": [
+      "Score: When the Saints Go Marching In, traditional (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.2.14",
+     "title": "Checkpoint: three tunes",
+     "teaches": "Play three five-finger tunes at 80 BPM. The app needs 90 per cent of notes right in pitch and within 60 ms.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-PIANO: play three five-finger tunes at 80 bpm with no wait mode; passes when 90 per cent of notes are right in pitch and within 60 ms.",
+     "requires": [
+      "PIANO.2.13",
+      "PIANO.2.09",
+      "PIANO.2.11"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.3",
+   "title": "Reading while playing",
+   "summary": "Playing straight from the staff, from landmarks to key signatures.",
+   "interactive": "The staff becomes the main view: notes scroll on a grand staff under a moving cursor, and the on-screen keyboard can be faded out. Drills flash single notes to time your reading, then short pieces play with a click, and each note you play is coloured right, early, late or wrong on the score itself. Key signatures, dynamics and repeats are checked from what you play, so a slip shows as a mark on the exact bar.",
+   "lessons": [
+    {
+     "id": "PIANO.3.01",
+     "title": "Treble landmarks",
+     "teaches": "Play middle C, treble G and high C as they flash on the staff, then the notes around them. The app checks pitch and reaction time.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: play middle C, treble G and high C as they flash, then neighbours; scored on pitch and reaction time, passing at 90 per cent within two seconds.",
+     "requires": [
+      "PIANO.1.06",
+      "THEORY.1.10"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Reading Clefs', pp. 33-34"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.02",
+     "title": "Bass landmarks",
+     "teaches": "Play bass F, low C and middle C from the bass staff, then their neighbours. The app checks pitch and time.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: play bass F, low C and middle C as they flash, then neighbours; scored on pitch and reaction time, passing at 90 per cent within two seconds.",
+     "requires": [
+      "PIANO.3.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Reading Clefs', pp. 34-35"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.03",
+     "title": "Reading by shape",
+     "teaches": "Read steps, skips and leaps from how notes sit on the staff, not by naming each one. The app checks the moves.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: unnamed note pairs appear; play the step, skip or leap shown from a given start; the app checks interval size, passing at fifteen correct moves.",
+     "requires": [
+      "PIANO.3.02",
+      "THEORY.1.14"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 45-47"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.04",
+     "title": "Reading the grand staff",
+     "teaches": "Play short pieces that use both staves. The app checks pitches and which hand's zone each note is in.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: short grand-staff pieces in wait mode, then at 60 bpm; scored on pitch and each note being in the right hand's zone, passing at 90 per cent.",
+     "requires": [
+      "PIANO.3.03",
+      "THEORY.1.12"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 42-45"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.05",
+     "title": "Reading rhythm while playing",
+     "teaches": "Read quarters, halves, wholes and rests from the page with the click. The app checks onsets and lengths.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: read quarters, halves, wholes and rests with the click at 70 bpm; onsets and releases drawn against the beat, passing at 90 per cent within 80 ms.",
+     "requires": [
+      "PIANO.2.07",
+      "PIANO.3.01",
+      "THEORY.2.07"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Simple Meter and Time Signatures', pp. 80-82"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.06",
+     "title": "Eighth notes",
+     "teaches": "Read and play pairs of eighths counted 1 & 2 &. The app checks every eighth lands on its half beat.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: play eighth-note pairs counting 1 & 2 &; each must land on its half beat, passing at 90 per cent within 50 ms at 70 bpm.",
+     "requires": [
+      "PIANO.3.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Simple Meter and Time Signatures', pp. 80-85"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.07",
+     "title": "Dotted notes and ties",
+     "teaches": "Read dotted halves, dotted quarters and tied notes. The app checks each held note's length.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: play dotted halves, dotted quarters and ties; a length bar shows held versus written duration, passing when 90 per cent release within 100 ms.",
+     "requires": [
+      "PIANO.3.06",
+      "THEORY.2.03"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Rhythmic and Rest Values', pp. 73-75"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.08",
+     "title": "Reading in 3/4",
+     "teaches": "Play a waltz tune written for the app, feeling one strong beat in three. The app checks timing and that beat 1 is the loudest.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: play a 3/4 waltz tune at 90 bpm; scored on timing, and on beat 1 having the highest velocity in at least 80 per cent of bars.",
+     "requires": [
+      "PIANO.3.07",
+      "THEORY.2.06"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)",
+      "Gotham et al 2022, Open Music Theory, 'Simple Meter and Time Signatures', pp. 79-80"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.09",
+     "title": "Accidentals in a tune",
+     "teaches": "Play a tune with sharps, flats and naturals that last to the bar line. The app checks every altered note.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: play a tune whose accidentals last to the bar line; every altered note is checked and wrong ones circled, passing with all altered notes right.",
+     "requires": [
+      "PIANO.3.04",
+      "THEORY.1.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Half Steps, Whole Steps, and Accidentals', pp. 50-52"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.10",
+     "title": "Ledger lines",
+     "teaches": "Read notes on ledger lines above, below and between the staves. The app checks pitch.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: ledger-line notes flash above, below and between the staves; play each, scored on pitch and reaction time, passing at 90 per cent under three seconds.",
+     "requires": [
+      "PIANO.3.04",
+      "THEORY.1.11"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Reading Clefs', pp. 36-37"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.11",
+     "title": "Playing in G and F",
+     "teaches": "Read tunes in G major and F major, remembering the key signature. The app flags every F natural or B natural played by mistake.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: play tunes in G and F major; any F natural or B natural played by mistake is flagged on its bar, passing with no key-signature slips.",
+     "requires": [
+      "PIANO.3.09",
+      "THEORY.3.06"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Major Scales, Scale Degrees, and Key Signatures', pp. 103-107"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.12",
+     "title": "Dynamics and articulation from the page",
+     "teaches": "Play a piece obeying p, f, crescendo, staccato and slurs. The app checks velocity levels and note lengths.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: play a piece marked p, f, crescendo, staccato and slurs; velocity and note length are checked against each mark, passing at 80 per cent obeyed.",
+     "requires": [
+      "PIANO.3.04",
+      "THEORY.1.15",
+      "THEORY.1.16",
+      "PIANO.1.11"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 59-63"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.13",
+     "title": "Following repeats and endings",
+     "teaches": "Play a piece with repeat signs and first and second endings. The app checks the bars come in the right order.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: play through repeat signs and first and second endings; the app tracks which bar you are in and passes when the bar order is exactly right.",
+     "requires": [
+      "PIANO.3.04",
+      "THEORY.1.18"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 64-66"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.3.14",
+     "title": "Eyes on the page",
+     "teaches": "Play with the on-screen keyboard hidden so your eyes stay on the music. The app checks accuracy with no key highlights.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: the on-screen keyboard and key highlights are hidden; play a piece at 70 bpm, scored on pitch and timing, passing at 90 per cent.",
+     "requires": [
+      "PIANO.3.11"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.3.15",
+     "title": "Checkpoint: read a new tune",
+     "teaches": "Play an unseen 8-bar piece on the grand staff with a key signature and marks. The app scores pitch, rhythm and dynamics.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-STAFF + C-PIANO: play an unseen 8-bar grand-staff piece once, first attempt only; scored on pitch, rhythm and dynamics, passing at 85 per cent.",
+     "requires": [
+      "PIANO.3.14",
+      "PIANO.3.12",
+      "PIANO.3.13",
+      "PIANO.3.10",
+      "PIANO.3.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Fundamentals', pp. 23-85"
+     ],
+     "status": "partly"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.4",
+   "title": "Scales and fingering",
+   "summary": "Every scale and arpeggio, with fingerings the app checks by evenness and speed.",
+   "interactive": "A scale strip shows the keys of the current scale with the fingering above each key and a marker where the thumb crosses. You play along with a click, and the app draws the gap between every pair of notes as a bar chart, so an uneven crossing shows up as one bar too tall or too short. A tempo ladder raises the click by 4 bpm whenever your timing spread stays small, and wait mode is there for first learning the notes. The app cannot see your fingers, so it judges fingering only through evenness and speed.",
+   "lessons": [
+    {
+     "id": "PIANO.4.01",
+     "title": "Thumb under, fingers over",
+     "teaches": "Play C major one octave right hand, passing the thumb under after E. The app checks the notes are evenly spaced; a lumpy gap usually means a bad crossing.",
+     "does": "piano",
+     "interaction": "C-PIANO: C major one octave right hand, thumb under after E, eighths at 60 bpm; the gap chart flags a lumpy crossing, passing with timing spread under 30 ms.",
+     "requires": [
+      "PIANO.2.01",
+      "THEORY.3.03"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.02",
+     "title": "C major, left hand",
+     "teaches": "One octave left hand, crossing finger 3 over the thumb. The app checks evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO: C major one octave left hand, finger 3 over the thumb, eighths at 60 bpm; scored on evenness through the crossing, passing with spread under 30 ms.",
+     "requires": [
+      "PIANO.4.01",
+      "PIANO.2.02"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.03",
+     "title": "C major, two octaves",
+     "teaches": "Each hand separately over two octaves. The app checks evenness and the top and bottom notes.",
+     "does": "piano",
+     "interaction": "C-PIANO: C major two octaves, each hand separately, eighths at 72 bpm; checks evenness and clean turns at top and bottom, passing with spread under 30 ms.",
+     "requires": [
+      "PIANO.4.02"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.04",
+     "title": "G and D major",
+     "teaches": "Play G and D major with the same fingering as C. The app flags any wrong white or black key.",
+     "does": "piano",
+     "interaction": "C-PIANO: G and D major hands separately over two octaves; a wrong white or black key turns red, passing with every note right and spread under 30 ms.",
+     "requires": [
+      "PIANO.4.03",
+      "THEORY.3.05"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.05",
+     "title": "F major",
+     "teaches": "Learn F major's right-hand fingering, where the thumb waits until after B flat. The app checks evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO: F major right hand, thumb waiting until after B flat; the gap chart checks that late crossing, passing with spread under 30 ms at 72 bpm.",
+     "requires": [
+      "PIANO.4.04",
+      "THEORY.3.06"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.06",
+     "title": "A, E and B major",
+     "teaches": "More sharp keys, same groups of three and four fingers. The app checks pitches and evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO: A, E and B major hands separately, two octaves at 72 bpm; scored on pitch and evenness, passing with every note right and spread under 30 ms.",
+     "requires": [
+      "PIANO.4.04"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.07",
+     "title": "The flat keys",
+     "teaches": "B flat, E flat, A flat, D flat and G flat major, fingered by where the black keys fall. The app checks pitches and evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CIRCLE: B flat, E flat, A flat, D flat and G flat major hands separately; passes with every note right and spread under 35 ms at 72 bpm.",
+     "requires": [
+      "PIANO.4.05",
+      "PIANO.4.06"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.08",
+     "title": "A minor in three forms",
+     "teaches": "Play natural, harmonic and melodic A minor. The app checks the sixth and seventh in each form.",
+     "does": "piano",
+     "interaction": "C-PIANO: play A minor natural, harmonic and melodic in turn; the app checks the sixth and seventh of each form going up and down, passing when all three are right.",
+     "requires": [
+      "PIANO.4.03",
+      "THEORY.3.10"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Minor Scales, Scale Degrees, and Key Signatures', pp. 112-114"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.4.09",
+     "title": "Every minor scale",
+     "teaches": "Harmonic minor in all twelve keys, in circle-of-fifths order. The app checks pitches and evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CIRCLE: harmonic minor in all twelve keys, following the circle of fifths; scored on pitch and evenness, passing with spread under 35 ms.",
+     "requires": [
+      "PIANO.4.08",
+      "PIANO.4.07",
+      "THEORY.3.13"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Minor Scales, Scale Degrees, and Key Signatures', pp. 117-119",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.4.10",
+     "title": "The chromatic scale",
+     "teaches": "Play the chromatic scale with its standard fingering. The app checks every semitone, evenly.",
+     "does": "piano",
+     "interaction": "C-PIANO: chromatic scale two octaves each hand, eighths at 60 bpm; every semitone checked, passing with no skipped notes and spread under 30 ms.",
+     "requires": [
+      "PIANO.4.03",
+      "THEORY.3.18"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.11",
+     "title": "Contrary-motion scales",
+     "teaches": "Both hands start on C and move apart and back. The app checks both hands land together within 40 ms.",
+     "does": "piano",
+     "interaction": "C-PIANO: contrary-motion C major from a shared C, hands together; scored on pitch and both hands landing within 40 ms, passing at 90 per cent of pairs.",
+     "requires": [
+      "PIANO.4.03",
+      "PIANO.6.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.12",
+     "title": "Scales hands together",
+     "teaches": "Both hands an octave apart, then a third and a sixth apart. The app checks the hands stay together.",
+     "does": "piano",
+     "interaction": "C-PIANO: scales hands together an octave, then a third, then a sixth apart; passes when 90 per cent of note pairs land within 40 ms at 72 bpm.",
+     "requires": [
+      "PIANO.4.11"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.13",
+     "title": "Arpeggios in C",
+     "teaches": "C major arpeggio, one then two octaves, each hand. The app checks pitches and evenness across the crossing.",
+     "does": "piano",
+     "interaction": "C-PIANO: C major arpeggio, one then two octaves, each hand; the gap chart checks evenness across the crossing, passing with spread under 35 ms at 60 bpm.",
+     "requires": [
+      "PIANO.4.03",
+      "THEORY.5.02"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.14",
+     "title": "Arpeggios in every key",
+     "teaches": "Major and minor arpeggios in all keys over four octaves. The app checks pitches, evenness and speed.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CIRCLE: major and minor arpeggios in every key over four octaves; scored on pitch, evenness and speed, passing key by key at 72 bpm.",
+     "requires": [
+      "PIANO.4.13",
+      "PIANO.4.09"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.15",
+     "title": "Pentatonic and blues-scale patterns",
+     "teaches": "Play the black-key pentatonic, then minor pentatonic and blues scales from several notes. The app checks the notes belong to the scale.",
+     "does": "piano",
+     "interaction": "C-PIANO: black-key pentatonic, then minor pentatonic and blues scales from called notes; any note outside the scale flashes red, passing when every scale is clean.",
+     "requires": [
+      "PIANO.4.03",
+      "THEORY.3.20"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', pp. 574-576",
+      "Gotham et al 2022, Open Music Theory, 'Collections', pp. 681-682"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.4.16",
+     "title": "Modes under the fingers",
+     "teaches": "Play Dorian, Phrygian, Lydian and Mixolydian from D, E, F and G, then from C. The app checks the altered degrees.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-QUIZ: play Dorian, Phrygian, Lydian and Mixolydian from D, E, F, G, then from C; the altered degrees are checked, then you name modes the app plays.",
+     "requires": [
+      "PIANO.4.07",
+      "THEORY.3.16"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Introduction to Diatonic Modes and the Chromatic 'Scale'', pp. 123-127"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.4.17",
+     "title": "The speed ladder",
+     "teaches": "Play any scale four notes to a beat; when your timing spread is small enough the app raises the tempo by 4 BPM.",
+     "does": "piano",
+     "interaction": "C-PIANO: any scale, four notes to a beat; each time your timing spread stays under 25 ms the click rises 4 bpm, and your top steady tempo is logged daily.",
+     "requires": [
+      "PIANO.4.13"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.4.18",
+     "title": "Checkpoint: scale exam",
+     "teaches": "All major and harmonic minor scales two octaves hands together, and their arpeggios, at four notes per beat at 72 BPM. The app scores pitch, evenness and togetherness.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-PIANO: all major and harmonic minor scales and arpeggios, two octaves hands together, sixteenths at 72 bpm; passes with spread under 30 ms and hands within 40 ms.",
+     "requires": [
+      "PIANO.4.14",
+      "PIANO.4.12",
+      "PIANO.4.10",
+      "PIANO.4.17"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.5",
+   "title": "Chords under the hand",
+   "summary": "Finding, shaping and moving between chords quickly.",
+   "interactive": "The chord builder sits above the keyboard: whatever you hold down is named at once, with its notes, intervals and bass note drawn on a staff. Drills show a chord symbol or play a chord, then wait for you to hold it; the app checks the pitch classes, that the notes started together, and how long you took. Voice-leading lessons draw a line from each note to the next so you can see how far your hand moved.",
+   "lessons": [
+    {
+     "id": "PIANO.5.01",
+     "title": "Major and minor triads",
+     "teaches": "Play major and minor triads in root position on any note the app names. The app checks the three pitch classes and that they start within 30 ms of each other.",
+     "does": "piano",
+     "interaction": "C-CHORD + C-PIANO: hold the major or minor triad on each named root; checks the three pitch classes start within 30 ms, passing at 90 per cent under three seconds.",
+     "requires": [
+      "THEORY.5.01",
+      "PIANO.1.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Triads', pp. 152-154"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.5.02",
+     "title": "Triads up the scale",
+     "teaches": "Walk a triad shape up the C major scale and name each chord's quality. The app checks each chord.",
+     "does": "piano",
+     "interaction": "C-CHORD + C-PIANO + C-QUIZ: walk a triad shape up the C major scale and pick each chord's quality; notes and names both checked, passing at seven of seven.",
+     "requires": [
+      "PIANO.5.01",
+      "THEORY.6.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Triads', pp. 155-156"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.5.03",
+     "title": "Diminished and augmented triads",
+     "teaches": "Shrink or stretch a triad's fifth. The app checks quality.",
+     "does": "piano",
+     "interaction": "C-CHORD + C-PIANO: make named triads diminished or augmented by moving the fifth; the app checks the resulting quality, passing at 90 per cent.",
+     "requires": [
+      "PIANO.5.01",
+      "THEORY.5.03"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Triads', pp. 154"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.5.04",
+     "title": "All twelve major triads",
+     "teaches": "Play every major triad, grouped by their white-black patterns. The app checks each chord and the time taken.",
+     "does": "piano",
+     "interaction": "C-CHORD + C-PIANO: all twelve major triads, grouped by white-black shape; scored on notes and time per chord, passing with all twelve under two seconds each.",
+     "requires": [
+      "PIANO.5.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Triads', pp. 156-158",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.5.05",
+     "title": "Inversions at the keys",
+     "teaches": "Play C major in root position, first and second inversion, up and down. The app checks the bass note of each.",
+     "does": "piano",
+     "interaction": "C-CHORD + C-PIANO: C major in root position, first and second inversion, up and down; the bass note of each is checked, passing after two clean runs.",
+     "requires": [
+      "PIANO.5.04",
+      "THEORY.5.07"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Inversion and Figured Bass', pp. 170-174"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.5.06",
+     "title": "Moving to the nearest chord",
+     "teaches": "Join I, IV and V by keeping common notes and moving the rest a step. The app checks the total movement is small.",
+     "does": "piano",
+     "interaction": "C-CHORD + C-PIANO: join I, IV and V keeping common notes; lines show each voice's move, passing when total motion is three semitones or fewer per change.",
+     "requires": [
+      "PIANO.5.05",
+      "THEORY.7.25"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Roman Numerals and SATB Chord Construction', pp. 189-193",
+      "Huron 2016, Voice Leading, ch. 2 'The Canon', pp. 9-12"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.5.07",
+     "title": "Seventh chords",
+     "teaches": "Play major 7, dominant 7, minor 7, half-diminished and diminished 7 on one root. The app checks quality.",
+     "does": "piano",
+     "interaction": "C-CHORD + C-PIANO: build major 7, dominant 7, minor 7, half-diminished and diminished 7 on one root as called; all four notes checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.5.03",
+      "THEORY.5.10"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Seventh Chords', pp. 161-164"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.5.08",
+     "title": "Seventh chords in every position",
+     "teaches": "Play a dominant seventh in all four positions. The app checks the bass note and all four notes.",
+     "does": "piano",
+     "interaction": "C-CHORD + C-PIANO: dominant sevenths in root position and three inversions on several roots; bass note and all four notes checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.5.07",
+      "THEORY.5.12"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Inversion and Figured Bass', pp. 176-180"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.5.09",
+     "title": "Sus and add chords",
+     "teaches": "Turn triads into sus2, sus4 and add9 and back. The app checks the notes.",
+     "does": "piano",
+     "interaction": "C-CHORD + C-PIANO: turn named triads into sus2, sus4 or add9 and back; the exact notes are checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.5.01",
+      "THEORY.5.17"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Chord Symbols', pp. 534-536"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.5.10",
+     "title": "Open fifths and octaves in the left hand",
+     "teaches": "Play root-fifth and root-octave shapes up and down in the left hand. The app checks both notes and evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO: left hand plays root-fifth, then root-octave shapes up the scale at 72 bpm; both notes and evenness checked, passing at 90 per cent with spread under 40 ms.",
+     "requires": [
+      "PIANO.5.01",
+      "THEORY.4.12"
+     ],
+     "sources": [
+      "Allen 2018, ch. 5 'The Perfect 5th', pp. 46-53 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.5.11",
+     "title": "Broken chords",
+     "teaches": "Play triads one note at a time, up and down, in all inversions. The app checks order and evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO: broken triads up and down in all inversions; scored on note order and evenness, passing with order right every time and spread under 35 ms.",
+     "requires": [
+      "PIANO.5.05"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.5.12",
+     "title": "Chord race",
+     "teaches": "The app shows a chord symbol; play it in any voicing. The app checks the pitch classes and your speed.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-CHORD + C-PIANO: a chord symbol appears and you play it in any voicing; pitch classes and speed checked, passing at 90 per cent under three seconds.",
+     "requires": [
+      "PIANO.5.07",
+      "THEORY.5.04",
+      "PIANO.5.09"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Triads', pp. 154-155",
+      "Gotham et al 2022, Open Music Theory, 'Chord Symbols', pp. 530-534"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.5.13",
+     "title": "Chord echo",
+     "teaches": "The app plays a chord; play it back. The app checks quality first, then exact notes.",
+     "does": "lab",
+     "interaction": "C-PIANO + C-CHORD: the app plays a chord and you play it back; scored on quality first, then exact notes, passing at 80 per cent quality, 60 per cent exact.",
+     "requires": [
+      "PIANO.5.12",
+      "THEORY.5.03"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Triads', pp. 154",
+      "Gotham et al 2022, Open Music Theory, 'Seventh Chords', pp. 164"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.5.14",
+     "title": "Checkpoint: chords",
+     "teaches": "A timed set of triads, sevenths and inversions from symbols and by ear. The app scores accuracy and speed.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-CHORD + C-PIANO: timed triads, sevenths and inversions from symbols and by ear; scored on accuracy and speed, passing at 85 per cent.",
+     "requires": [
+      "PIANO.5.08",
+      "PIANO.5.06",
+      "PIANO.5.13",
+      "PIANO.5.11"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Fundamentals', pp. 152-182"
+     ],
+     "status": "partly"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.6",
+   "title": "Hands together",
+   "summary": "Two hands, two jobs, one beat.",
+   "interactive": "The keyboard is split into two coloured zones, left hand and right hand, with the split point drawn as a line you can drag. Each piece is practised hands separately first, then together at a lower tempo, and wait mode waits until both hands' notes are down. After each run a timeline shows every pair of notes that should have started together and how many milliseconds apart they really were.",
+   "lessons": [
+    {
+     "id": "PIANO.6.01",
+     "title": "Same notes, both hands",
+     "teaches": "Play five-finger patterns with both hands an octave apart. The app checks both notes start within 40 ms.",
+     "does": "piano",
+     "interaction": "C-PIANO: five-finger patterns, both hands an octave apart, at 60 bpm; each note pair must start within 40 ms, passing at 90 per cent of pairs.",
+     "requires": [
+      "PIANO.2.14"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.6.02",
+     "title": "Mirror moves",
+     "teaches": "Hands move away from and toward each other from C. The app checks togetherness.",
+     "does": "piano",
+     "interaction": "C-PIANO: hands move apart from C and back in mirror image; scored on pitch and on pairs landing within 40 ms, passing at 90 per cent.",
+     "requires": [
+      "PIANO.6.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.6.03",
+     "title": "Hold one hand, move the other",
+     "teaches": "Hold a left-hand fifth while the right plays a tune. The app checks the held notes stay down for the whole bar.",
+     "does": "piano",
+     "interaction": "C-PIANO: hold a left-hand fifth through each bar while the right hand plays a tune; a bar shows the held notes, passing when they stay down every full bar.",
+     "requires": [
+      "PIANO.6.01",
+      "PIANO.5.10"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.6.04",
+     "title": "Tune plus one bass note a bar",
+     "teaches": "Right-hand tune, left hand plays the chord root on beat 1. The app checks the bass lands with the beat.",
+     "does": "piano",
+     "interaction": "C-PIANO: right-hand tune with a left-hand root on each beat 1; scored on the tune and the bass landing within 60 ms of beat 1, passing at 90 per cent.",
+     "requires": [
+      "PIANO.6.03"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.6.05",
+     "title": "Ode to Joy with I and V",
+     "teaches": "Right hand plays the tune, left hand holds C or G chords. The app checks the chord changes land on time.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: Ode to Joy in the right hand over held C and G chords at 72 bpm; chord notes and change timing checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.6.04",
+      "PIANO.5.05",
+      "PIANO.2.05"
+     ],
+     "sources": [
+      "Score: Beethoven, 'Ode to Joy' theme (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.6.06",
+     "title": "Different rhythms in each hand",
+     "teaches": "Half notes in one hand against quarters, then eighths, in the other. The app checks each hand's rhythm.",
+     "does": "piano",
+     "interaction": "C-PIANO: half notes in one hand against quarters, then eighths, in the other; each hand's rhythm is scored separately, passing at 90 per cent per hand.",
+     "requires": [
+      "PIANO.6.04",
+      "PIANO.3.06"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.6.07",
+     "title": "How the app tells the hands apart",
+     "teaches": "Set a split point or let the app learn your hands' ranges; see where it guesses wrong when hands cross.",
+     "does": "read",
+     "interaction": "C-READ + C-PIANO + C-QUIZ: set a split point or let the app learn your hand ranges, play a hand-crossing passage, then answer when the app's guess goes wrong.",
+     "requires": [
+      "PIANO.6.01"
+     ],
+     "sources": [],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.6.08",
+     "title": "Separately, then together",
+     "teaches": "Learn a passage hands separately at full speed, then together slowly. The app tracks tempo and accuracy over your attempts.",
+     "does": "piano",
+     "interaction": "C-PIANO: learn a passage hands separately at full speed, then together slowly; a chart tracks tempo and accuracy per attempt, passing together at 90 per cent at target tempo.",
+     "requires": [
+      "PIANO.6.06"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.6.09",
+     "title": "Minuet in G, first half",
+     "teaches": "Play the opening eight bars of the Minuet in G attributed to Petzold, hands together. The app checks pitches and timing in each hand.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: Minuet in G bars 1 to 8 hands together, wait mode then 80 bpm; pitch and timing scored for each hand, passing at 90 per cent.",
+     "requires": [
+      "PIANO.6.08",
+      "PIANO.3.08",
+      "PIANO.3.11"
+     ],
+     "sources": [
+      "Score: Petzold (attr.), Minuet in G major, BWV Anh. 114 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.6.10",
+     "title": "Burgmüller: La candeur",
+     "teaches": "Play the first study of Op. 100, melody over broken chords. The app checks that the melody is louder than the accompaniment.",
+     "does": "piano",
+     "interaction": "C-PIANO: La candeur, melody over broken chords; velocities compared, passing when the melody is louder on 80 per cent of beats. Tone you judge by recording against a reference.",
+     "requires": [
+      "PIANO.6.08",
+      "PIANO.5.11"
+     ],
+     "sources": [
+      "Score: Burgmüller, 25 Etudes Op. 100, No. 1 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.6.11",
+     "title": "Checkpoint: hands together",
+     "teaches": "Play the whole Minuet in G at 90 BPM. The app needs both hands right and together.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-PIANO: the whole Minuet in G at 90 bpm, no wait mode; passes at 90 per cent pitch and timing in both hands, with pairs within 50 ms.",
+     "requires": [
+      "PIANO.6.09",
+      "PIANO.6.02",
+      "PIANO.3.13"
+     ],
+     "sources": [
+      "Score: Petzold (attr.), Minuet in G major (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.7",
+   "title": "Accompaniment patterns",
+   "summary": "The left-hand and two-hand patterns that turn chords into music.",
+   "interactive": "A pattern card shows each accompaniment shape as a small piano-roll loop on one chord, and the app supplies the melody and drums. You play the pattern through a chord chart as the chords change; the app checks the chord notes, the order of broken-chord notes and the timing against the beat. A velocity graph shows whether bass, chord and melody sit at the right loudness, and each pattern goes from one chord to I-IV-V-I to a new key.",
+   "lessons": [
+    {
+     "id": "PIANO.7.01",
+     "title": "Block chords on the beat",
+     "teaches": "Play I-IV-V-I as block chords on every beat while the app sings the tune. The app checks chord and timing.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: block I-IV-V-I on every beat while the app plays the tune; scored on chord notes and timing within 50 ms, passing at 90 per cent.",
+     "requires": [
+      "PIANO.5.06",
+      "PIANO.6.04"
+     ],
+     "sources": [
+      "Allen 2018, ch. 21.4 'Steady Rhythm', pp. 193 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.7.02",
+     "title": "Bass and chord",
+     "teaches": "Root on beat 1, chord on beat 2, alternating roots and fifths. The app checks the bass alternates as asked.",
+     "does": "piano",
+     "interaction": "C-PIANO: root on beat 1, chord on beat 2, alternating root and fifth in the bass; the app checks the alternation and timing, passing at 90 per cent.",
+     "requires": [
+      "PIANO.7.01",
+      "PIANO.5.10"
+     ],
+     "sources": [
+      "Allen 2018, ch. 21.5 'Alternating Bass Note Rhythms', pp. 193-194 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.7.03",
+     "title": "Waltz pattern",
+     "teaches": "Bass on 1, chord on 2 and 3. The app checks the bass is loudest.",
+     "does": "piano",
+     "interaction": "C-PIANO: waltz pattern, bass then chord, chord, through a chart; scored on timing and on the bass being the loudest note in each bar, passing at 85 per cent.",
+     "requires": [
+      "PIANO.7.02",
+      "PIANO.3.08"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.7.04",
+     "title": "Alberti bass",
+     "teaches": "Low-high-middle-high broken chords in the left hand. The app checks order and evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO: Alberti bass, low-high-middle-high, through I-IV-V-I; scored on note order and evenness, passing with order always right and spread under 35 ms.",
+     "requires": [
+      "PIANO.5.11",
+      "PIANO.7.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.7.05",
+     "title": "Arpeggiated accompaniment",
+     "teaches": "Spread chords up and down across two octaves under a melody. The app checks the notes and their spacing in time.",
+     "does": "piano",
+     "interaction": "C-PIANO: spread chords up and down two octaves under the app's melody; checks notes and even spacing in time, passing at 90 per cent with spread under 40 ms.",
+     "requires": [
+      "PIANO.7.04"
+     ],
+     "sources": [
+      "Allen 2018, ch. 21.1 'Arpeggios', pp. 188-189 (contents list only; chapter not in the preview)",
+      "Allen 2018, ch. 21.3 'Arpeggiated Inversions', pp. 191-192 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.7.06",
+     "title": "Eighth-note pulse chords",
+     "teaches": "Right-hand chords on every eighth, left-hand roots on the beat: a pop and house staple. The app checks steadiness.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-GRID: right-hand chords on every eighth, left-hand roots on the beat, over a drum loop at 110 bpm; passes when timing spread stays under 30 ms.",
+     "requires": [
+      "PIANO.7.01",
+      "PIANO.3.06"
+     ],
+     "sources": [
+      "Allen 2018, ch. 21.4 'Steady Rhythm', pp. 193 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.7.07",
+     "title": "Syncopated pop comping",
+     "teaches": "Push chord changes an eighth early (anticipation) over a straight beat. The app checks the early changes.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-GRID: push each chord change an eighth early over a straight beat; each anticipation is marked on the timeline, passing at 85 per cent landing on time.",
+     "requires": [
+      "PIANO.7.06",
+      "THEORY.12.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Rhythm and Meter in Pop Music', pp. 579-581"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.7.08",
+     "title": "Ballad pattern",
+     "teaches": "Left hand root-fifth-octave, right hand chord in close position. The app checks the shape and the voicing balance.",
+     "does": "piano",
+     "interaction": "C-PIANO: left hand root-fifth-octave, right hand close chord; checks the shape and that the top note is louder than inner notes, passing at 85 per cent.",
+     "requires": [
+      "PIANO.7.05"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.7.09",
+     "title": "Stride basics",
+     "teaches": "Bass note on 1 and 3, chord in the middle of the keyboard on 2 and 4. The app checks the jumps land on time.",
+     "does": "piano",
+     "interaction": "C-PIANO: stride, bass note on 1 and 3, middle chord on 2 and 4, from 60 bpm; scored on the jumps landing within 50 ms, passing at 90 per cent.",
+     "requires": [
+      "PIANO.7.02",
+      "PIANO.12.07"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.7.10",
+     "title": "Moving bass under held chords",
+     "teaches": "Left hand plays a stepwise bass line while the right holds chords. The app checks the bass notes and the inversions they create.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: left hand walks a stepwise bass under held right-hand chords; bass notes checked and each inversion formed is named, passing at 90 per cent.",
+     "requires": [
+      "PIANO.7.01",
+      "THEORY.5.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Inversion and Figured Bass', pp. 170-176"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.7.11",
+     "title": "Tresillo accompaniment",
+     "teaches": "Play chords on the 3+3+2 rhythm. The app checks the rhythm against the click.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-TAP: chords on the 3+3+2 tresillo rhythm against the click; each hit is marked early or late, passing at 90 per cent within 50 ms.",
+     "requires": [
+      "PIANO.7.07",
+      "THEORY.12.02"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Rhythm and Meter in Pop Music', pp. 581-582"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.7.12",
+     "title": "Checkpoint: accompany a tune",
+     "teaches": "Accompany an app melody through four progressions in three different patterns of your choice. The app checks chords and timing.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-PIANO: accompany the app's melody through four progressions using three patterns you choose; scored on chords and timing, passing at 85 per cent.",
+     "requires": [
+      "PIANO.7.03",
+      "PIANO.7.08",
+      "PIANO.7.11",
+      "PIANO.7.10"
+     ],
+     "sources": [
+      "Allen 2018, ch. 21 'Accompaniment Styles', pp. 187-194 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.8",
+   "title": "Progressions and lead sheets",
+   "summary": "Playing common progressions in any key and reading chord symbols.",
+   "interactive": "A chord chart scrolls in time, with chord symbols or Roman numerals above each bar and the current chord highlighted. You play each chord as it arrives in your own voicing; the app checks root, quality and bass, and draws voice-leading lines so you can see whether your hand jumped or moved smoothly. A key picker reruns the same progression in a new key, and the circle of fifths traces the path of each progression.",
+   "lessons": [
+    {
+     "id": "PIANO.8.01",
+     "title": "I-IV-V-I",
+     "teaches": "Play I-IV-V-I in C, G and F with smooth voicings. The app checks chord and voice movement.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: I-IV-V-I in C, G and F with smooth voicings; chords checked and total voice movement kept small, passing with every chord right in all three keys.",
+     "requires": [
+      "PIANO.5.06",
+      "THEORY.6.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Introduction to Harmony, Cadences, and Phrase Endings', pp. 376-377"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.8.02",
+     "title": "The four-chord loop in four keys",
+     "teaches": "Play I-V-vi-IV in C, G, D and F. The app checks every chord.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: loop I-V-vi-IV in C, G, D and F at 90 bpm; every chord checked on time, passing at 90 per cent in each key.",
+     "requires": [
+      "PIANO.8.01",
+      "THEORY.6.04"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Four-Chord Schemas', pp. 614-616"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.8.03",
+     "title": "Doo-wop at the keys",
+     "teaches": "Loop I-vi-IV-V and the ii version. The app checks chord order.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: loop I-vi-IV-V, then I-vi-ii-V; chord order is checked, passing after four clean loops of each.",
+     "requires": [
+      "PIANO.8.02",
+      "THEORY.12.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Four-Chord Schemas', pp. 612-613"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.8.04",
+     "title": "Hopscotch at the keys",
+     "teaches": "Loop IV-V-vi-I, then the minor version with V. The app checks chords.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: loop IV-V-vi-I, then the minor version with a major V; every chord checked, passing after four clean loops.",
+     "requires": [
+      "PIANO.8.03",
+      "THEORY.12.07"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Four-Chord Schemas', pp. 616-618"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.8.05",
+     "title": "Minor-key loops",
+     "teaches": "Play i-VI-III-VII, i-iv-v and i-bVII-bVI-V. The app checks each chord's quality.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: play i-VI-III-VII, i-iv-v and i-bVII-bVI-V; each chord's quality is checked, including the major V, passing at 90 per cent.",
+     "requires": [
+      "PIANO.8.01",
+      "THEORY.12.11"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 630-631",
+      "Gotham et al 2022, Open Music Theory, 'Classical Schemas (in a Pop Context)', pp. 619-620"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.8.06",
+     "title": "Reading chord symbols",
+     "teaches": "Play from a chart of chord symbols, including sevenths and slash chords. The app checks root, quality and bass.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: play from a chart with sevenths and slash chords; root, quality and bass note each checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.5.12",
+      "THEORY.11.02"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Chord Symbols', pp. 530-537"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.8.07",
+     "title": "Lead sheet: tune and chords",
+     "teaches": "Right hand plays the melody, left hand the chords from a lead sheet written for the app. The app checks both.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: melody in the right hand and chords in the left from a lead sheet at 72 bpm; both parts scored, passing at 90 per cent each.",
+     "requires": [
+      "PIANO.8.06",
+      "PIANO.6.05"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.8.08",
+     "title": "Lead sheet: accompanying a singer",
+     "teaches": "Chords in the right hand, roots in the left, while the app plays the melody. The app checks chords and timing.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: right-hand chords and left-hand roots while the app plays the melody; scored on chords and timing, passing at 90 per cent.",
+     "requires": [
+      "PIANO.8.07",
+      "PIANO.7.06"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.8.09",
+     "title": "Cadences at the keys",
+     "teaches": "Play authentic, half, plagal and deceptive cadences in several keys. The app checks the final two chords.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-QUIZ: play authentic, half, plagal and deceptive cadences in several keys, then name cadences you hear; final two chords checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.8.01",
+      "THEORY.6.07",
+      "THEORY.6.21",
+      "THEORY.6.22"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Introduction to Harmony, Cadences, and Phrase Endings', pp. 377-384"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.8.10",
+     "title": "Circle-of-fifths progressions",
+     "teaches": "Play vi-ii-V-I and the full diatonic circle with alternating inversions. The app checks every chord.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CIRCLE: vi-ii-V-I and the full diatonic circle with alternating inversions; the circle traces your path and every chord is checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.5.08",
+      "THEORY.6.27"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Galant schemas - The Rule of the Octave and Harmonizing the Scale with Sequences', pp. 295-300"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.8.11",
+     "title": "Lament bass",
+     "teaches": "Play a bass falling by step from i to V with chords above. The app checks the bass line.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: a bass falling by step from i to V with chords above; each bass note and chord is checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.8.05",
+      "THEORY.12.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Classical Schemas (in a Pop Context)', pp. 619-620"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.8.12",
+     "title": "Checkpoint: a full lead sheet",
+     "teaches": "Play a lead sheet written for the app from start to finish with melody and chords, then transposed up a tone. The app scores both.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-PIANO: play a full lead sheet with melody and chords, then again up a tone; both versions scored on pitch and timing, passing at 85 per cent each.",
+     "requires": [
+      "PIANO.8.08",
+      "PIANO.8.09",
+      "PIANO.8.10",
+      "PIANO.8.04",
+      "PIANO.8.11"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)"
+     ],
+     "status": "partly"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.9",
+   "title": "Sight-reading",
+   "summary": "Playing unseen music in time, without stopping.",
+   "interactive": "A fresh, never-seen piece appears on the staff and the click starts after a short count-in; there is no wait mode, so the music keeps moving whether you are right or not. The app scores wrong notes, late notes and every stop or hesitation, and a keep-going meter drops whenever you pause. Pieces are chosen a little below your playing level, and only your first attempt at each counts.",
+   "lessons": [
+    {
+     "id": "PIANO.9.01",
+     "title": "Keep going",
+     "teaches": "Play an easy unseen piece and never stop to fix a mistake. The app counts stops and hesitations as well as wrong notes.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: play an easy unseen piece without stopping; stops longer than a beat and wrong notes are counted, passing with no stops and 80 per cent notes.",
+     "requires": [
+      "PIANO.3.15"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Basics of Sight-Singing and Dictation', pp. 129-131"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.9.02",
+     "title": "Look before you play",
+     "teaches": "Spend thirty seconds checking key, meter, hand positions and hard spots, then play. The app compares results with and without the scan.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-QUIZ + C-PIANO: answer four quick questions on key, meter, hand positions and hard spots, then play; the app compares your scores with and without the scan.",
+     "requires": [
+      "PIANO.9.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Basics of Sight-Singing and Dictation', pp. 130-131"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.9.03",
+     "title": "Reading patterns, not notes",
+     "teaches": "Read scale runs, chord shapes and repeated figures as whole units. The app shows a piece one bar at a time and speeds up.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: bars appear one at a time and the window speeds up; read runs and chord shapes as units, passing at 85 per cent at the fastest step.",
+     "requires": [
+      "PIANO.9.02",
+      "PIANO.3.03"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.9.04",
+     "title": "Rhythm first",
+     "teaches": "Tap an unseen rhythm on one key, then play the notes. The app checks the rhythm pass before the pitches.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-TAP + C-PIANO: tap an unseen rhythm on one key, then play its notes; pitches unlock once the rhythm passes at 90 per cent within 60 ms.",
+     "requires": [
+      "PIANO.9.01",
+      "THEORY.2.24"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Basics of Sight-Singing and Dictation', pp. 130-131",
+      "Gotham et al 2022, Open Music Theory, 'Examples for Sight-counting and Sight-singing: Level 1', pp. 1148-1160"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.9.05",
+     "title": "Daily reading, level 1",
+     "teaches": "Play the level 1 sight-singing examples on the keys, one new line a day. The app scores each first attempt.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: one new level 1 line a day, first attempt only; scored on pitch and timing against a target of 85 per cent, with a streak counter.",
+     "requires": [
+      "PIANO.9.04"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Examples for Sight-counting and Sight-singing: Level 1', pp. 1148-1160"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.9.06",
+     "title": "Daily reading, level 2",
+     "teaches": "Level 2 examples, with more keys and rhythms. The app scores first attempts.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: one new level 2 line a day with more keys and rhythms, first attempt only; scored on pitch and timing against a target of 85 per cent.",
+     "requires": [
+      "PIANO.9.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Examples for Sight-counting and Sight-singing: Level 2', pp. 1161-1175"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.9.07",
+     "title": "Sight-reading hands together",
+     "teaches": "Unseen two-hand pieces written for the app, easier than your playing level. The app scores pitches, timing and stops.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: unseen two-hand pieces below your level, played once at a set tempo; scored on pitch, timing and stops, passing at 85 per cent with no stops.",
+     "requires": [
+      "PIANO.9.03",
+      "PIANO.6.11"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.9.08",
+     "title": "Sight-reading in new keys",
+     "teaches": "Unseen pieces in keys up to four sharps and flats. The app flags key-signature slips.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: unseen pieces in keys up to four sharps or flats; key-signature slips are flagged on the bar, passing at 85 per cent with at most one slip.",
+     "requires": [
+      "PIANO.9.07",
+      "THEORY.3.13"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.9.09",
+     "title": "Reading chords from the staff",
+     "teaches": "Read block-chord accompaniments and name each chord as you play it. The app checks chords.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-CHORD + C-PIANO: play block-chord accompaniments and pick each chord's name as you go; chords and names both checked, passing at 85 per cent.",
+     "requires": [
+      "PIANO.9.07",
+      "THEORY.5.15"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Roman Numerals and SATB Chord Construction', pp. 187-189"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.9.10",
+     "title": "Reading real music",
+     "teaches": "Sight-read short chorale and song excerpts from the harmony anthology on the grand staff. The app scores pitches and timing.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: sight-read short chorale and song excerpts on the grand staff at a slow set tempo; scored on pitch and timing, passing at 80 per cent.",
+     "requires": [
+      "PIANO.9.09"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Harmony Anthology', pp. 774-837"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.9.11",
+     "title": "Checkpoint: three unseen pieces",
+     "teaches": "Sight-read three unseen pieces at a set tempo. The app scores accuracy and never stopping.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-STAFF + C-PIANO: sight-read three unseen pieces at a set tempo, first attempt only; passes at 85 per cent notes with no stops.",
+     "requires": [
+      "PIANO.9.08",
+      "PIANO.9.06",
+      "PIANO.9.10"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.10",
+   "title": "Playing by ear and transposing",
+   "summary": "Finding what you hear on the keys, and moving music to any key.",
+   "interactive": "The app plays a phrase, chord or loop with no notation on screen, and you find it on the keys. Echo drills grow by one note each time you succeed, and longer tunes are split into phrases you can loop. The app compares your notes with the hidden answer and shows the notation only after you get it or ask for a hint; transposing drills pick a random key and check that every interval stayed the same.",
+   "lessons": [
+    {
+     "id": "PIANO.10.01",
+     "title": "Echo three notes",
+     "teaches": "The app plays three notes; play them back. The app checks pitches and grows the pattern as you succeed.",
+     "does": "lab",
+     "interaction": "C-PIANO: the app plays three notes and you play them back; pitches checked, and the pattern grows by one note after three successes, passing at six notes.",
+     "requires": [
+      "PIANO.2.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Basics of Sight-Singing and Dictation', pp. 131-133"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.10.02",
+     "title": "Find the first note and the key",
+     "teaches": "Hear a short tune, find its first note and its home note on the keys. The app checks both.",
+     "does": "lab",
+     "interaction": "C-PIANO: hear a short tune, then play its first note and its home note; both are checked by pitch class, passing at eight of ten tunes.",
+     "requires": [
+      "PIANO.10.01",
+      "THEORY.3.14"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Minor Scales, Scale Degrees, and Key Signatures', pp. 119-122"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.10.03",
+     "title": "Pick out a tune",
+     "teaches": "Find a whole folk tune by ear, phrase by phrase. The app checks your version against the tune.",
+     "does": "lab",
+     "interaction": "C-PIANO: find a folk tune by ear phrase by phrase, looping each phrase; your notes are compared with the hidden tune, passing when every phrase matches.",
+     "requires": [
+      "PIANO.10.02",
+      "THEORY.3.23"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Basics of Sight-Singing and Dictation', pp. 131-136"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.10.04",
+     "title": "Find the bass line",
+     "teaches": "Hear a loop and play its bass line. The app checks each bass note.",
+     "does": "lab",
+     "interaction": "C-PIANO + C-SPECTRUM: hear a loop and play its bass line, with the spectrum view as an optional hint; each bass note is checked, passing when the line matches twice.",
+     "requires": [
+      "PIANO.10.02"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.10.05",
+     "title": "Hear and play I, IV and V",
+     "teaches": "Play along with a tune, choosing I, IV or V by ear as it goes. The app checks your chord against the tune's.",
+     "does": "lab",
+     "interaction": "C-PIANO + C-CHORD: play along, choosing I, IV or V by ear as the tune goes; each chord is compared with the tune's, passing at 85 per cent.",
+     "requires": [
+      "PIANO.10.04",
+      "PIANO.8.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Introduction to Harmony, Cadences, and Phrase Endings', pp. 376-381"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.10.06",
+     "title": "Hear and play minor loops",
+     "teaches": "Find the chords of minor-key loops written for the app. The app checks each chord.",
+     "does": "lab",
+     "interaction": "C-PIANO + C-CHORD: find the chords of minor-key loops by ear; each chord's root and quality are checked, passing at 85 per cent.",
+     "requires": [
+      "PIANO.10.05",
+      "PIANO.8.05"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.10.07",
+     "title": "Transposing a five-finger tune",
+     "teaches": "Play a five-finger tune starting on each of the twelve notes. The app checks the intervals stay the same.",
+     "does": "piano",
+     "interaction": "C-PIANO: play a five-finger tune starting on each of the twelve notes; the app checks every interval stays the same, passing with all twelve correct.",
+     "requires": [
+      "PIANO.5.04",
+      "THEORY.3.15"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Major Scales, Scale Degrees, and Key Signatures', pp. 100-103"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.10.08",
+     "title": "Transposing chords by numeral",
+     "teaches": "Play a progression given in Roman numerals in any key the app picks. The app checks every chord.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CIRCLE: play a Roman-numeral progression in keys the app picks at random; every chord checked, passing at 90 per cent across five keys.",
+     "requires": [
+      "PIANO.10.07",
+      "THEORY.5.14"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Roman Numerals and SATB Chord Construction', pp. 183-187"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.10.09",
+     "title": "Transposing a lead sheet at sight",
+     "teaches": "Read a lead sheet and play it a tone or a third away. The app checks pitches in the new key.",
+     "does": "piano",
+     "interaction": "C-STAFF + C-PIANO: read a lead sheet and play it a tone or a third away; pitches are checked in the new key, passing at 85 per cent.",
+     "requires": [
+      "PIANO.10.08",
+      "PIANO.8.07"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.10.10",
+     "title": "Play a bass-music loop by ear",
+     "teaches": "Hear a psychedelic bass loop written for the app and play its bass and lead. The app checks notes and rhythm.",
+     "does": "lab",
+     "interaction": "C-PIANO + C-ROLL: hear a psychedelic bass loop and play its bass, then its lead; notes and rhythm checked against the hidden part, passing at 85 per cent.",
+     "requires": [
+      "PIANO.10.04",
+      "THEORY.12.11"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.10.11",
+     "title": "Checkpoint: by ear",
+     "teaches": "Find a tune, its chords and its bass by ear, then play them in two other keys. The app scores each part.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-PIANO: find a tune, its chords and its bass by ear, then play them in two other keys; each part scored, passing at 80 per cent.",
+     "requires": [
+      "PIANO.10.03",
+      "PIANO.10.06",
+      "PIANO.10.09",
+      "PIANO.10.10"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.11",
+   "title": "Touch: dynamics, articulation, pedal",
+   "summary": "Controlling how loud, how long and how connected every note is.",
+   "interactive": "A touch panel sits under the keyboard: a velocity graph for every note, a bar showing how long each note was held and the gap to the next, and a pedal lane drawing the sustain pedal going down and up. Exercises set coloured target bands (pp to ff, legato, staccato, pedal changes) and show at once whether each note landed in its band. Code can measure velocity, length and pedal timing but not tone or musical shape, so piece lessons end with a recording you compare against a reference and rate yourself.",
+   "lessons": [
+    {
+     "id": "PIANO.11.01",
+     "title": "Five dynamic levels",
+     "teaches": "Play pp, p, mf, f and ff on command. The app checks velocity against each band and shows your spread.",
+     "does": "piano",
+     "interaction": "C-PIANO: play pp, p, mf, f and ff on command; each velocity is checked against its band and your spread drawn, passing at 8 of 10 per level.",
+     "requires": [
+      "PIANO.1.11",
+      "THEORY.1.15"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 59-61"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.11.02",
+     "title": "Crescendo and diminuendo",
+     "teaches": "Grow and fade across a phrase. The app plots velocity and checks the trend is smooth.",
+     "does": "piano",
+     "interaction": "C-PIANO: grow then fade across an eight-note phrase; the velocity plot must rise then fall smoothly, passing when no step goes against the trend.",
+     "requires": [
+      "PIANO.11.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 60-61"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.11.03",
+     "title": "Melody over accompaniment",
+     "teaches": "Play a melody louder than the chords in the same hand and the other hand. The app compares the top note's velocity with the rest.",
+     "does": "piano",
+     "interaction": "C-PIANO: melody over chords, in one hand, then across both; the top note's velocity is compared with the rest, passing when the melody leads 80 per cent of the time.",
+     "requires": [
+      "PIANO.11.01",
+      "PIANO.6.10"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.11.04",
+     "title": "Legato",
+     "teaches": "Connect each note to the next with no gap. The app checks the time from one note-off to the next note-on.",
+     "does": "piano",
+     "interaction": "C-PIANO: play a legato line; the app measures the gap or overlap from each note-off to the next note-on, passing when gaps stay under 20 ms.",
+     "requires": [
+      "PIANO.2.01",
+      "THEORY.1.16"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 61-63",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.11.05",
+     "title": "Staccato",
+     "teaches": "Short, detached notes in a steady pulse. The app checks each note lasts under half its written value.",
+     "does": "piano",
+     "interaction": "C-PIANO: staccato notes in a steady pulse at 80 bpm; each must last under half its written value and stay on the beat, passing at 90 per cent.",
+     "requires": [
+      "PIANO.11.04"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 61-63",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.11.06",
+     "title": "Accents and tenuto",
+     "teaches": "Play accented notes clearly louder and tenuto notes full length. The app checks velocity and duration.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: play marked accents clearly louder and tenuto notes full length; velocity and duration checked per mark, passing at 85 per cent.",
+     "requires": [
+      "PIANO.11.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 61-63"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.11.07",
+     "title": "Slurs and phrase endings",
+     "teaches": "Play two-note slurs (down-up) and lift at phrase ends. The app checks the second note is softer and shorter.",
+     "does": "piano",
+     "interaction": "C-PIANO: two-note slurs, down-up, and lifts at phrase ends; checks each second note is softer and shorter, passing at 85 per cent of slurs.",
+     "requires": [
+      "PIANO.11.06"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.11.08",
+     "title": "The sustain pedal",
+     "teaches": "Press and release the pedal on the beat over a held chord. The app reads the pedal messages (MIDI CC 64).",
+     "does": "piano",
+     "interaction": "C-PIANO: press and release the sustain pedal on the beat over a held chord; the pedal lane reads CC 64, passing at 90 per cent within 80 ms.",
+     "requires": [
+      "PIANO.5.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.11.09",
+     "title": "Changing the pedal cleanly",
+     "teaches": "Lift and press the pedal just after each new chord so harmonies do not blur. The app checks pedal timing against your note-ons.",
+     "does": "piano",
+     "interaction": "C-PIANO: change the pedal just after each new chord; lifts and presses are drawn against note-ons, passing when 90 per cent of changes come 20 to 150 ms after.",
+     "requires": [
+      "PIANO.11.08",
+      "PIANO.5.06"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.11.10",
+     "title": "Half pedal and clarity",
+     "teaches": "On keyboards with a continuous pedal, use partial depths to thin the sound. The app reads the pedal depth.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-ABX: on a continuous pedal, hold target depths, then compare full and half pedal by ear; depth checked against bands. Switch pedals skip this.",
+     "requires": [
+      "PIANO.11.09"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.11.11",
+     "title": "Soft and sostenuto pedals",
+     "teaches": "If your keyboard has them, use the soft pedal and the sostenuto pedal to hold one bass note. The app reads their messages.",
+     "does": "piano",
+     "interaction": "C-PIANO: if your keyboard has them, use the soft pedal and sostenuto to hold one bass note; the app reads their messages and checks the bass sustains, otherwise skips.",
+     "requires": [
+      "PIANO.11.09"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.11.12",
+     "title": "Rubato",
+     "teaches": "Bend the tempo inside a phrase and come back. The app draws your tempo curve against a steady one.",
+     "does": "piano",
+     "interaction": "C-PIANO: bend the tempo inside a phrase; your tempo curve is drawn over steady time and must return within 5 per cent. Musicality you judge against a reference.",
+     "requires": [
+      "PIANO.11.02",
+      "PIANO.11.09"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Creating Groove', pp. 219-221",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.11.13",
+     "title": "Schumann: Melody",
+     "teaches": "Play the first piece of Album for the Young with a singing top line, legato and pedal. The app checks voicing and pedal changes.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: Schumann's Melody; top-line velocity, legato gaps and pedal changes checked, passing at 85 per cent, then record and rate your tone against a reference.",
+     "requires": [
+      "PIANO.11.03",
+      "PIANO.11.09",
+      "PIANO.11.04"
+     ],
+     "sources": [
+      "Score: Schumann, Album for the Young Op. 68, No. 1 'Melody' (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.11.14",
+     "title": "Checkpoint: touch",
+     "teaches": "Play a short piece written for the app twice: once as marked, once with the marks the app chooses. The app scores dynamics, articulation and pedal.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-PIANO: play a short piece as marked, then with new marks the app chooses; scored on dynamics, articulation and pedal, passing at 80 per cent each.",
+     "requires": [
+      "PIANO.11.13",
+      "PIANO.11.07",
+      "PIANO.11.12"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.12",
+   "title": "Speed and independence",
+   "summary": "Fast, even fingers and hands that do different things.",
+   "interactive": "Exercise mode loops a short pattern on a tempo ladder: each time your note spacing and velocity spread stay inside the target, the click goes up a few bpm. A per-note chart shows evenness in time and loudness, and for cross-rhythms each hand gets its own lane with the ideal grid drawn underneath. The app keeps a daily log of your top steady tempo for each exercise, so progress over weeks is visible.",
+   "lessons": [
+    {
+     "id": "PIANO.12.01",
+     "title": "Hanon, first exercises",
+     "teaches": "Play Hanon's first exercise slowly and evenly, then faster. The app checks note spacing and velocity spread.",
+     "does": "piano",
+     "interaction": "C-PIANO: Hanon No. 1 in sixteenths from 60 bpm; note spacing and velocity spread checked, the click rising 4 bpm when both stay in target, passing at 80 bpm.",
+     "requires": [
+      "PIANO.4.03"
+     ],
+     "sources": [
+      "Score: Hanon, The Virtuoso Pianist (1873), Part 1, No. 1 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.02",
+     "title": "Hanon, more patterns",
+     "teaches": "Exercises 2 to 5 at a rising tempo. The app checks evenness and raises the tempo when you are steady.",
+     "does": "piano",
+     "interaction": "C-PIANO: Hanon Nos. 2 to 5 on a tempo ladder; evenness checked every pass and the tempo raised when steady, passing each at 88 bpm with spread under 25 ms.",
+     "requires": [
+      "PIANO.12.01",
+      "PIANO.4.17"
+     ],
+     "sources": [
+      "Score: Hanon, The Virtuoso Pianist, Part 1, Nos. 2-5 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.03",
+     "title": "Repeated notes",
+     "teaches": "Play fast repeated notes changing fingers (3-2-1). The app checks speed and evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO: fast repeated notes with changing fingers 3-2-1; scored on speed and evenness, passing at four notes per beat at 100 bpm with spread under 25 ms.",
+     "requires": [
+      "PIANO.12.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.04",
+     "title": "Trills, mordents and turns",
+     "teaches": "Play ornaments in time with the beat. The app checks the notes and how many fit in the beat.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: trills, mordents and turns in time with the beat; the notes are checked and the app counts how many fit each beat, passing when counts match.",
+     "requires": [
+      "PIANO.12.03"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.05",
+     "title": "Scales in sixteenths",
+     "teaches": "All scales four notes to a beat, climbing toward 120 BPM. The app checks evenness at each tempo.",
+     "does": "piano",
+     "interaction": "C-PIANO: every scale in sixteenths on a tempo ladder toward 120 bpm; evenness checked at each step, passing per scale at 100 bpm with spread under 25 ms.",
+     "requires": [
+      "PIANO.4.18"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.06",
+     "title": "Octaves and broken octaves",
+     "teaches": "Play octave scales and broken octaves from the wrist. The app checks both notes of each octave.",
+     "does": "piano",
+     "interaction": "C-PIANO: octave scales and broken octaves from the wrist; both notes of each octave checked and together within 30 ms, passing at 90 per cent at 80 bpm.",
+     "requires": [
+      "PIANO.12.05"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.07",
+     "title": "Leaps",
+     "teaches": "Jump the left hand between a low bass note and a middle chord. The app checks the bass lands on time.",
+     "does": "piano",
+     "interaction": "C-PIANO: left hand leaps from a low bass note to a middle chord; the bass must land within 40 ms of the beat, passing at 90 per cent, 90 bpm.",
+     "requires": [
+      "PIANO.6.06"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.08",
+     "title": "Two against three",
+     "teaches": "Play two notes in one hand while the other plays three in the same time. The app checks each hand's spacing.",
+     "does": "piano",
+     "interaction": "C-PIANO: two against three, each hand in its own lane over the ideal grid; spacing checked per hand, passing at 90 per cent within 40 ms at 60 bpm.",
+     "requires": [
+      "PIANO.6.08",
+      "THEORY.2.13"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Other Rhythmic Essentials', pp. 96-97",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.12.09",
+     "title": "Three against four",
+     "teaches": "The harder polyrhythm, slowly then in time. The app checks both hands.",
+     "does": "piano",
+     "interaction": "C-PIANO: three against four, slowly then in time; each hand's spacing is checked against the grid, passing at 85 per cent within 40 ms at 50 bpm.",
+     "requires": [
+      "PIANO.12.08"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.10",
+     "title": "Legato in one hand, staccato in the other",
+     "teaches": "Play a legato tune over a staccato bass, then swap. The app checks note lengths in each hand.",
+     "does": "piano",
+     "interaction": "C-PIANO: a legato tune over a staccato bass, then swapped; note lengths are checked in each hand, passing at 85 per cent right lengths per hand.",
+     "requires": [
+      "PIANO.11.05",
+      "PIANO.6.08"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.11",
+     "title": "Czerny studies",
+     "teaches": "Play chosen studies from Op. 599 and Op. 299. The app checks evenness and speed.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: chosen Czerny studies on a tempo ladder; scored on evenness and speed, passing at 90 per cent pitch at the study's target tempo.",
+     "requires": [
+      "PIANO.12.02",
+      "PIANO.12.10"
+     ],
+     "sources": [
+      "Score: Czerny, Op. 599 and Op. 299 (selected) (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.12",
+     "title": "Burgmüller: Arabesque",
+     "teaches": "Fast left-hand chords under right-hand runs. The app checks speed and togetherness.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: Burgmüller's Arabesque, runs over fast left-hand chords; scored on speed and hands together within 40 ms, passing at 90 per cent at 120 bpm.",
+     "requires": [
+      "PIANO.12.11"
+     ],
+     "sources": [
+      "Score: Burgmüller, 25 Etudes Op. 100, No. 2 'Arabesque' (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.13",
+     "title": "How to practise",
+     "teaches": "Slow practice, small chunks, loops and rests. The app loops a hard bar and tracks your progress across days.",
+     "does": "read",
+     "interaction": "C-READ + C-PIANO + C-QUIZ: read the practice method, then loop one hard bar slowly over several days; the app charts accuracy and tempo, then quizzes the method.",
+     "requires": [
+      "PIANO.6.08"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.12.14",
+     "title": "Checkpoint: speed and independence",
+     "teaches": "Play scales at 108 BPM in sixteenths, a 3-against-2 passage and an étude. The app scores evenness and timing.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-PIANO: scales in sixteenths at 108 bpm, a 3-against-2 passage and an étude; scored on evenness and timing, passing at 85 per cent overall.",
+     "requires": [
+      "PIANO.12.12",
+      "PIANO.12.09",
+      "PIANO.12.06",
+      "PIANO.12.04"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.13",
+   "title": "Pieces and styles",
+   "summary": "Public-domain repertoire from Baroque to ragtime, each tied to the theory it shows.",
+   "interactive": "Each piece opens with a short card on its form and the theory it shows, then a score with the structure drawn above the bars that lights up as you play. You learn it in sections, hands separately then together, with wait mode and a tempo slider that rises toward the marked tempo as your accuracy holds. Code scores pitch, timing, velocity balance and pedal; it cannot judge tone or feeling, so every piece ends with a recording you play beside a reference performance and rate yourself.",
+   "lessons": [
+    {
+     "id": "PIANO.13.01",
+     "title": "The two Minuets in G",
+     "teaches": "Play the Minuet in G major and its G minor partner complete. The app checks pitches and timing, and names the binary form as you go.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF + C-QUIZ: both Minuets complete at 100 bpm, scored on pitch and timing at 90 per cent; then label each Minuet's A and B sections.",
+     "requires": [
+      "PIANO.6.11",
+      "THEORY.9.10"
+     ],
+     "sources": [
+      "Score: Petzold (attr.), Minuets in G major and G minor, BWV Anh. 114-115 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.02",
+     "title": "Bach: Prelude in C",
+     "teaches": "Play the Prelude in C major from Book 1 of the Well-Tempered Clavier, one broken chord per bar. The app checks evenness and shows the chord of each bar.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: Bach's Prelude in C at 66 bpm; evenness checked bar by bar as each chord is named, passing with spread under 30 ms; then record and self-review.",
+     "requires": [
+      "PIANO.5.11",
+      "PIANO.11.09",
+      "THEORY.6.18"
+     ],
+     "sources": [
+      "Score: J. S. Bach, Prelude in C major BWV 846 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.03",
+     "title": "Clementi: Sonatina in C, first movement",
+     "teaches": "Play Op. 36 No. 1, first movement. The app checks pitches and timing and marks the sonatina form.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: Clementi Op. 36 No. 1, first movement at target tempo; pitch and timing scored at 90 per cent while the sonatina sections light up as you play.",
+     "requires": [
+      "PIANO.7.04",
+      "PIANO.12.05",
+      "THEORY.9.12"
+     ],
+     "sources": [
+      "Score: Clementi, Sonatina Op. 36 No. 1 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.04",
+     "title": "Mozart: Sonata in C, K. 545, opening",
+     "teaches": "Melody over Alberti bass, then scale runs. The app checks evenness of the bass and the runs.",
+     "does": "piano",
+     "interaction": "C-PIANO: K. 545 opening; Alberti bass and scale runs checked for evenness, passing with spread under 30 ms; melody balance you rate against a reference recording.",
+     "requires": [
+      "PIANO.13.03"
+     ],
+     "sources": [
+      "Score: Mozart, Piano Sonata K. 545, first movement (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.05",
+     "title": "Beethoven: Für Elise",
+     "teaches": "Play the refrain and first episode. The app checks pitches, pedal and the returning refrain (rondo).",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: Für Elise refrain and first episode; pitch, pedal changes and each refrain return checked, passing at 90 per cent; then compare your recording with a reference.",
+     "requires": [
+      "PIANO.11.09",
+      "PIANO.4.08",
+      "THEORY.9.13"
+     ],
+     "sources": [
+      "Score: Beethoven, Bagatelle WoO 59 'Für Elise' (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.06",
+     "title": "Beethoven: 'Moonlight' Sonata, first movement",
+     "teaches": "Triplets in the right hand, a quiet top line, long pedal. The app checks the triplets are even and the melody stands out.",
+     "does": "piano",
+     "interaction": "C-PIANO: Moonlight first movement; checks triplet evenness and the melody louder than the triplets on 80 per cent of notes; the mood you rate against a reference.",
+     "requires": [
+      "PIANO.11.03",
+      "PIANO.11.09",
+      "PIANO.12.08"
+     ],
+     "sources": [
+      "Score: Beethoven, Piano Sonata Op. 27 No. 2, first movement (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.07",
+     "title": "Schumann: Album for the Young",
+     "teaches": "Soldier's March and The Wild Rider: crisp staccato and quick hand changes. The app checks articulation.",
+     "does": "piano",
+     "interaction": "C-PIANO: Soldier's March and The Wild Rider; staccato lengths and quick hand changes are checked, passing at 85 per cent articulation at the marked tempo.",
+     "requires": [
+      "PIANO.11.13",
+      "PIANO.12.10"
+     ],
+     "sources": [
+      "Score: Schumann, Album for the Young Op. 68, Nos. 2 and 8 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.08",
+     "title": "Chopin: Prelude in E minor",
+     "teaches": "Slow left-hand chords that move one note at a time under a held melody. The app checks voicing and pedal.",
+     "does": "piano",
+     "interaction": "C-PIANO: Chopin's E minor Prelude; checks the held melody stays louder than the moving chords and pedal changes are clean; pacing you rate against a reference.",
+     "requires": [
+      "PIANO.11.09",
+      "THEORY.7.25"
+     ],
+     "sources": [
+      "Score: Chopin, Prelude Op. 28 No. 4 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.09",
+     "title": "Chopin: Waltz in A minor",
+     "teaches": "A posthumous waltz with a singing melody over a waltz bass. The app checks bass, chords and melody balance.",
+     "does": "piano",
+     "interaction": "C-PIANO: Chopin's Waltz in A minor; checks the waltz bass and that melody, chords and bass keep their velocity order, passing at 85 per cent; then record and self-review.",
+     "requires": [
+      "PIANO.7.03",
+      "PIANO.11.03"
+     ],
+     "sources": [
+      "Score: Chopin, Waltz in A minor B. 150 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.10",
+     "title": "Tchaikovsky: Old French Song",
+     "teaches": "A melody in G minor from the Album for the Young. The app checks legato and dynamics.",
+     "does": "piano",
+     "interaction": "C-PIANO: Tchaikovsky's Old French Song; legato gaps and the marked dynamics are checked, passing at 85 per cent; singing tone you judge against a reference.",
+     "requires": [
+      "PIANO.11.04",
+      "PIANO.11.02"
+     ],
+     "sources": [
+      "Score: Tchaikovsky, Album for the Young Op. 39, No. 16 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.11",
+     "title": "Grieg: Arietta",
+     "teaches": "The first Lyric Piece: melody shared between the hands over broken chords. The app checks the melody line.",
+     "does": "piano",
+     "interaction": "C-PIANO: Grieg's Arietta; the app follows the melody as it passes between hands and checks it is louder than the broken chords, passing at 85 per cent.",
+     "requires": [
+      "PIANO.11.03",
+      "PIANO.7.05"
+     ],
+     "sources": [
+      "Score: Grieg, Lyric Pieces Op. 12 No. 1 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.12",
+     "title": "Satie: Gymnopédie No. 1",
+     "teaches": "Slow major-seventh chords over a swinging bass. The app checks the leaps and soft, even chords.",
+     "does": "piano",
+     "interaction": "C-PIANO: Satie's Gymnopédie No. 1; checks bass leaps land on time and chords stay soft and even in velocity, passing at 85 per cent; the atmosphere you rate yourself.",
+     "requires": [
+      "PIANO.12.07",
+      "PIANO.5.07"
+     ],
+     "sources": [
+      "Score: Satie, Gymnopédie No. 1 (1888) (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.13",
+     "title": "Debussy: The Little Shepherd",
+     "teaches": "A free, modal melody from Children's Corner. The app checks rhythm and the soft dynamics.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: Debussy's Little Shepherd; free rhythm checked within a loose window and soft dynamics by velocity, passing at 85 per cent; phrasing you self-review.",
+     "requires": [
+      "PIANO.11.12",
+      "THEORY.3.16"
+     ],
+     "sources": [
+      "Score: Debussy, Children's Corner, 'The Little Shepherd' (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.14",
+     "title": "Joplin: The Entertainer",
+     "teaches": "Ragtime: stride bass and syncopated right hand. The app checks the syncopations and the bass jumps.",
+     "does": "piano",
+     "interaction": "C-PIANO: The Entertainer from 72 bpm upward; syncopations checked against the beat and bass jumps within 50 ms, passing at 90 per cent.",
+     "requires": [
+      "PIANO.7.09",
+      "THEORY.2.14"
+     ],
+     "sources": [
+      "Score: Joplin, 'The Entertainer' (1902) (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.15",
+     "title": "Bartók: For Children",
+     "teaches": "A short folk-song piece using modes and open fifths. The app checks pitches and accents.",
+     "does": "piano",
+     "interaction": "C-PIANO: a Bartók For Children piece; pitches and accented notes (by velocity) checked, passing at 90 per cent pitch and 85 per cent of accents.",
+     "requires": [
+      "PIANO.4.16",
+      "PIANO.11.06"
+     ],
+     "sources": [
+      "Score: Bartók, For Children (1908-09), selected piece; check public-domain status per country (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.16",
+     "title": "Debussy: Clair de lune, opening",
+     "teaches": "Soft parallel thirds and sixths and careful pedal. The app checks voicing, pedal and the 9/8 timing.",
+     "does": "piano",
+     "interaction": "C-PIANO: Clair de lune opening in 9/8; checks the top voice leads, pedal changes and the dotted-quarter pulse, passing at 85 per cent; colour you rate against a reference.",
+     "requires": [
+      "PIANO.13.13",
+      "PIANO.11.10",
+      "THEORY.2.12"
+     ],
+     "sources": [
+      "Score: Debussy, Suite bergamasque, 'Clair de lune' (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.13.17",
+     "title": "Checkpoint project: a short recital",
+     "teaches": "Play three contrasting pieces from this unit back to back. The app records and scores each and keeps the recording.",
+     "does": "project",
+     "interaction": "C-PROJECT + C-PIANO: play three contrasting pieces back to back; each is recorded and scored on pitch, timing and balance, then you rate musicality against references.",
+     "requires": [
+      "PIANO.13.06",
+      "PIANO.13.08",
+      "PIANO.13.14",
+      "PIANO.13.04"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.14",
+   "title": "Jazz and blues piano",
+   "summary": "Blues forms, swing, jazz voicings and comping, from symbols.",
+   "interactive": "A lead-sheet view shows chord symbols over a swinging drums-and-bass backing, with a swing meter measuring the long-short ratio of your eighth notes as you play. Voicing drills label which chord tones you are holding (3, 7, 9, 13) in colour, and comping is checked against the chart's changes and the beat. Code checks notes, swing ratio and timing; whether a solo says something is for you to judge against reference recordings.",
+   "lessons": [
+    {
+     "id": "PIANO.14.01",
+     "title": "A 12-bar blues in C",
+     "teaches": "Left hand plays roots and fifths, right hand plays triads through the 12-bar form. The app checks each change.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: 12-bar blues in C, left-hand roots and fifths, right-hand triads, at 80 bpm; each chord change is checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.7.02",
+      "THEORY.11.14"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Harmony', pp. 568-570"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.14.02",
+     "title": "Boogie-woogie bass",
+     "teaches": "A walking eighth-note left-hand figure through the blues. The app checks the pattern and steadiness.",
+     "does": "piano",
+     "interaction": "C-PIANO: boogie-woogie eighth-note bass through the blues; pattern and steadiness checked, passing at 90 per cent notes with spread under 30 ms at 100 bpm.",
+     "requires": [
+      "PIANO.14.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.14.03",
+     "title": "Blues-scale licks",
+     "teaches": "Right-hand phrases from the blues scale over the 12-bar form. The app checks the notes are from the scale.",
+     "does": "piano",
+     "interaction": "C-PIANO: right-hand blues-scale licks over the 12-bar backing; notes outside the scale are marked, passing at 95 per cent in-scale notes.",
+     "requires": [
+      "PIANO.14.01",
+      "PIANO.4.15",
+      "THEORY.11.16"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', pp. 573-576"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.14.04",
+     "title": "Swinging eighths",
+     "teaches": "Play eighths long-short with the app's ride cymbal. The app measures your swing ratio and how steady it is.",
+     "does": "piano",
+     "interaction": "C-PIANO: swung eighths against the app's ride cymbal; the swing meter shows your long-short ratio and steadiness, passing when it holds between 1.6 and 2.2.",
+     "requires": [
+      "PIANO.3.06",
+      "THEORY.11.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Swing Rhythms', pp. 526-529"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.14.05",
+     "title": "Shell voicings",
+     "teaches": "Left hand plays root plus 3 or 7 for every chord in a chart. The app checks the notes.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: left hand plays root plus 3 or 7 for every chord in a chart; notes and timing checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.5.07",
+      "THEORY.11.06"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Jazz Voicings', pp. 538-540"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.14.06",
+     "title": "ii-V-I in every key",
+     "teaches": "Play ii-V-I with shells around the circle of fifths. The app checks each chord and the time taken.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CIRCLE: shell-voiced ii-V-I around the circle of fifths; each chord checked and time per key logged, passing with all twelve keys under four seconds each.",
+     "requires": [
+      "PIANO.14.05",
+      "THEORY.11.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'ii-V-I', pp. 545-547"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.14.07",
+     "title": "Rootless voicings",
+     "teaches": "Two-hand and left-hand voicings built on 3 and 7 with 9 and 13 added. The app checks the notes.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: rootless voicings built on 3 and 7 with 9 and 13 added; chord tones shown as labels and checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.14.06",
+      "THEORY.11.07"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Jazz Voicings', pp. 540-544"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.14.08",
+     "title": "Guide-tone lines",
+     "teaches": "Play just the thirds and sevenths through a progression as a line. The app checks each step is to the nearest note.",
+     "does": "piano",
+     "interaction": "C-PIANO: play just the thirds and sevenths through a progression as one line; each move must go to the nearest guide tone, passing at 90 per cent.",
+     "requires": [
+      "PIANO.14.05",
+      "THEORY.11.07"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Jazz Voicings', pp. 541-543"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.14.09",
+     "title": "Comping rhythms",
+     "teaches": "Play voicings on off-beat rhythms against a swing groove. The app checks the rhythms and swing.",
+     "does": "piano",
+     "interaction": "C-PIANO: voicings on off-beat comping rhythms over a swing groove; rhythm and swing ratio checked, passing at 85 per cent of hits within 50 ms.",
+     "requires": [
+      "PIANO.14.07",
+      "PIANO.14.04"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.14.10",
+     "title": "Walking bass",
+     "teaches": "A left-hand line of quarter notes outlining chords, approaching each new root by step. The app checks each beat 1.",
+     "does": "piano",
+     "interaction": "C-PIANO: walking quarter-note bass approaching each root by step; checks every beat-1 root and steady quarters, passing at 90 per cent at 100 bpm.",
+     "requires": [
+      "PIANO.14.06",
+      "THEORY.7.07"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.14.11",
+     "title": "Tritone substitution",
+     "teaches": "Swap V7 for the dominant a tritone away in ii-V-Is. The app checks the substitute chord.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: swap V7 for the dominant a tritone away in ii-V-Is; the substitute chord is checked, passing at 90 per cent across six keys.",
+     "requires": [
+      "PIANO.14.06",
+      "THEORY.11.12"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Substitutions', pp. 558-559"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.14.12",
+     "title": "Turnarounds and applied ii-Vs",
+     "teaches": "Play I-vi-ii-V and applied ii-Vs into IV and vi. The app checks every chord.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: I-vi-ii-V turnarounds and applied ii-Vs into IV and vi; every chord checked, passing at 90 per cent.",
+     "requires": [
+      "PIANO.14.06",
+      "THEORY.11.10",
+      "THEORY.11.09"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'ii-V-I', pp. 547-550"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.14.13",
+     "title": "Jazz blues",
+     "teaches": "Play a 12-bar jazz blues with ii-Vs and comping. The app checks the changes.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: a 12-bar jazz blues with ii-Vs, comping at 100 bpm; every change checked on time, passing at 90 per cent.",
+     "requires": [
+      "PIANO.14.12",
+      "PIANO.14.09",
+      "THEORY.11.15"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Harmony', pp. 570-572"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.14.14",
+     "title": "A lead sheet in jazz style",
+     "teaches": "Play a tune written for the app with melody and rootless voicings, then comp under the app's melody. The app checks melody, chords and swing.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: play a tune with melody and rootless voicings, then comp under the app's melody; melody, chords and swing scored, passing at 85 per cent; feel self-reviewed.",
+     "requires": [
+      "PIANO.14.13",
+      "PIANO.8.07"
+     ],
+     "sources": [
+      "Music written for the app (to be composed)",
+      "Gotham et al 2022, Open Music Theory, 'Substitutions', pp. 559-561"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.14.15",
+     "title": "Voicings in fourths",
+     "teaches": "Stack fourths for a modal, open sound and move them in parallel. The app checks the stack.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: stack fourths and move them in parallel over a modal vamp; the app checks each stack is built in fourths, passing at 90 per cent.",
+     "requires": [
+      "PIANO.14.07",
+      "THEORY.11.13"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.14.16",
+     "title": "Checkpoint: a jazz blues chorus",
+     "teaches": "Play two choruses of a jazz blues: one comping, one with a melody and a short solo. The app scores changes, swing and timing.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-PIANO: two jazz-blues choruses, one comping, one melody plus a short solo; changes, swing and timing scored at 85 per cent; the solo you self-review.",
+     "requires": [
+      "PIANO.14.13",
+      "PIANO.14.10",
+      "PIANO.14.11",
+      "PIANO.14.03"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Jazz', pp. 526-576"
+     ],
+     "status": "partly"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.15",
+   "title": "Improvising and composing at the keys",
+   "summary": "Making up music in the moment and writing it down.",
+   "interactive": "Over a drone, loop or progression, a live map draws every note you play as a dot on a pitch-and-time grid, coloured by whether it is in the scale or a chord tone. Some rules are checked by code, such as staying on five notes, landing on a chord tone at each change or ending on home; the rest the app only shows, because whether an idea is good is yours to judge. Composing lessons save your playing into the piano roll, where the app names the chords and checks the cadences and key plan.",
+   "lessons": [
+    {
+     "id": "PIANO.15.01",
+     "title": "Five notes over a drone",
+     "teaches": "Improvise with five notes while the app holds a drone. The app checks you stay on the five notes and in time.",
+     "does": "piano",
+     "interaction": "C-PIANO: improvise on five notes over a drone; the note map marks any note outside the five and your timing against the pulse, passing at 95 per cent in-set notes.",
+     "requires": [
+      "PIANO.2.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.15.02",
+     "title": "Black-key pentatonic over a loop",
+     "teaches": "Improvise on the black keys over an app loop. The app shows your note choices and rhythm density.",
+     "does": "piano",
+     "interaction": "C-PIANO: improvise on the black keys over a loop; the app maps your note choices and rhythm density with no score, and you rate two takes against a reference.",
+     "requires": [
+      "PIANO.15.01",
+      "PIANO.4.15"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Collections', pp. 681-682",
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.03",
+     "title": "Call and response with the app",
+     "teaches": "The app plays a short phrase; answer it with your own. The app checks your answer starts on time and ends on a home note.",
+     "does": "piano",
+     "interaction": "C-PIANO: answer the app's short phrase with your own; checks your answer starts within a beat and ends on a home note, passing at eight of ten.",
+     "requires": [
+      "PIANO.15.02",
+      "THEORY.7.05"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Creating Melodies/Motifs', pp. 221-222"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.04",
+     "title": "Landing on chord tones",
+     "teaches": "Improvise over a progression, landing on a chord note at each change. The app marks every downbeat hit.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: improvise over a progression, landing on a chord tone at each change; downbeat hits are marked, passing at 80 per cent.",
+     "requires": [
+      "PIANO.15.03",
+      "THEORY.7.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Embellishing Tones', pp. 395-397"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.05",
+     "title": "Developing a motif",
+     "teaches": "Take a three-note idea and repeat it, sequence it, invert it and change its rhythm. The app recognises each variation.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-ROLL: repeat, sequence, invert and re-rhythm a three-note motif; the app recognises and names each variation, passing when all four are found.",
+     "requires": [
+      "PIANO.15.04",
+      "THEORY.9.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Foundational Concepts for Phrase-Level Forms', pp. 302-304"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.06",
+     "title": "Moving a motif in the bar",
+     "teaches": "Start the same motif on different beats and off-beats. The app shows where each version starts.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-ROLL: start the same motif on different beats and off-beats; each start is marked on the grid, passing at six different start points.",
+     "requires": [
+      "PIANO.15.05",
+      "THEORY.2.14"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Metrical Dissonance', pp. 1181-1186"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.07",
+     "title": "A Dorian vamp",
+     "teaches": "Comp a minor chord to the IV chord with your left hand and improvise in Dorian. The app checks the sixth degree.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: left hand comps i to IV while the right improvises in Dorian; the raised sixth is checked and flat sixths flagged, passing at 90 per cent.",
+     "requires": [
+      "PIANO.15.04",
+      "THEORY.12.12"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 631-633"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.08",
+     "title": "Phrygian and the dark sound",
+     "teaches": "Improvise over a low pedal in Phrygian and Phrygian dominant, common colours in psychedelic bass music. The app checks the flat second.",
+     "does": "piano",
+     "interaction": "C-PIANO: improvise over a low pedal in Phrygian, then Phrygian dominant; the flat second and each mode's notes are checked, passing at 90 per cent in mode.",
+     "requires": [
+      "PIANO.15.07",
+      "THEORY.3.09"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Introduction to Diatonic Modes and the Chromatic 'Scale'', pp. 123-127"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.09",
+     "title": "Improvising a bass line",
+     "teaches": "Make up a bass line over the app's breakbeat, locking with the kick. The app shows your notes against the drums.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-GRID: make up a bass line over a breakbeat; your notes are drawn against the kicks with a lock score for hits within 30 ms of a kick.",
+     "requires": [
+      "PIANO.15.02",
+      "THEORY.16.09"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Creating Groove', pp. 219-221"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.10",
+     "title": "Free improvisation",
+     "teaches": "Improvise with register, density and silence rather than a key. The app draws your playing as a map of pitch and time.",
+     "does": "piano",
+     "interaction": "C-PIANO: free improvisation; the app draws your register, density and silence as a map with no score, and you compare it with a reference and note what you hear.",
+     "requires": [
+      "PIANO.15.05",
+      "THEORY.15.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.15.11",
+     "title": "Compose an 8-bar tune",
+     "teaches": "Write a sentence or a period, play it and save it. The app checks the form's cadences land where planned.",
+     "does": "project",
+     "interaction": "C-PROJECT + C-ROLL + C-PIANO: write and play an 8-bar sentence or period; the app checks cadences land where planned. How good the tune is, you judge.",
+     "requires": [
+      "PIANO.15.05",
+      "THEORY.9.04",
+      "THEORY.9.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'The Phrase, Archetypes, and Unique Forms', pp. 311-316"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.12",
+     "title": "Compose with a borrowed chord",
+     "teaches": "Write a progression with one chord from the parallel minor and a melody over it. The app names your chords.",
+     "does": "project",
+     "interaction": "C-PROJECT + C-CHORD + C-ROLL: write a progression with one chord from the parallel minor and a melody over it; the app names each chord and confirms the borrowed one.",
+     "requires": [
+      "PIANO.15.11",
+      "THEORY.10.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Modal Mixture', pp. 458-461"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.13",
+     "title": "Compose a binary piece",
+     "teaches": "Write a 16-bar piece in two halves that moves to the dominant and back. The app checks the key plan.",
+     "does": "project",
+     "interaction": "C-PROJECT + C-ROLL + C-PIANO: write a 16-bar binary piece; the app checks the first half cadences in the dominant and the second half returns home.",
+     "requires": [
+      "PIANO.15.12",
+      "THEORY.9.10",
+      "THEORY.10.04"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Binary Form', pp. 345-354"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.15.14",
+     "title": "Checkpoint: improvise and compose",
+     "teaches": "Improvise two choruses over a loop of your choice, then play a piece you composed. The app keeps both and scores time and form.",
+     "does": "project",
+     "interaction": "C-PROJECT + C-PIANO: improvise two choruses over a loop, then play your own piece; both are recorded and scored on time and form, and you self-review musical interest.",
+     "requires": [
+      "PIANO.15.13",
+      "PIANO.15.08",
+      "PIANO.15.09",
+      "PIANO.15.10"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.16",
+   "title": "Keys for producers: performing parts into the DAW",
+   "summary": "Playing bass, chords, leads and drums into the DAW with feel.",
+   "interactive": "The built-in DAW opens with a lesson project, a count-in and armed tracks; you play parts in from your keyboard and they appear on the piano roll. After each take the app shows each note's offset from the grid, your velocity range and the controller lanes (pedal, pitch bend, mod wheel), and lets you compare quantize amounts side by side. Feel and fit are partly taste, so the app shows the numbers and asks you to choose against a reference loop.",
+   "lessons": [
+    {
+     "id": "PIANO.16.01",
+     "title": "Recording MIDI with a count-in",
+     "teaches": "Arm a track, count in and record four bars of chords. The app shows your timing against the grid.",
+     "does": "daw",
+     "interaction": "C-STUDIO + C-ROLL: arm a track, count in and record four bars of chords; each note's offset from the grid is drawn, passing with average error under 40 ms.",
+     "requires": [
+      "PIANO.7.12"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.16.02",
+     "title": "How much to quantize",
+     "teaches": "Record a part, then quantize at 100, 50 and 0 per cent and compare. The app shows the timing spread at each.",
+     "does": "daw",
+     "interaction": "C-STUDIO + C-ROLL + C-ABX: quantize one take at 100, 50 and 0 per cent; the app shows each timing spread, then you pick by ear which feels best.",
+     "requires": [
+      "PIANO.16.01",
+      "THEORY.2.23"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Creating Groove', pp. 219-221"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.16.03",
+     "title": "Playing a bass line in with feel",
+     "teaches": "Record a syncopated bass line by hand, slightly behind or ahead of the beat on purpose. The app measures your average offset.",
+     "does": "daw",
+     "interaction": "C-STUDIO + C-ROLL: record a syncopated bass line deliberately behind or ahead of the beat; your average offset is measured, passing at 10 to 30 ms in your chosen direction.",
+     "requires": [
+      "PIANO.16.02",
+      "THEORY.16.10"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Creating Groove', pp. 219-221"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.16.04",
+     "title": "Chord stabs",
+     "teaches": "Short, tight chords on off-beats. The app checks the chord notes start together and stop together.",
+     "does": "daw",
+     "interaction": "C-STUDIO + C-PIANO: short off-beat chord stabs; chord notes must start within 20 ms and stop within 30 ms of each other, passing at 90 per cent.",
+     "requires": [
+      "PIANO.16.01",
+      "PIANO.11.05"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.16.05",
+     "title": "Playing pads",
+     "teaches": "Long voicings with smooth changes and the sustain pedal. The app checks voice movement and overlaps.",
+     "does": "daw",
+     "interaction": "C-STUDIO + C-PIANO: long pad voicings with the sustain pedal; voice movement and overlaps between chords checked, passing with no gaps and small movement.",
+     "requires": [
+      "PIANO.16.01",
+      "PIANO.5.06",
+      "THEORY.15.03"
+     ],
+     "sources": [
+      "Allen 2018, ch. 25 'Texture & Density', pp. 215-219 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.16.06",
+     "title": "Pitch bend and mod wheel",
+     "teaches": "Play a lead with bends to target notes and vibrato from the mod wheel. The app reads the bend and wheel messages.",
+     "does": "synth",
+     "interaction": "C-RACK + C-PIANO: play a lead with bends to target notes and mod-wheel vibrato; each bend's landing pitch is checked within 20 cents and the wheel lane read.",
+     "requires": [
+      "PIANO.16.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.16.07",
+     "title": "Velocity as sound design",
+     "teaches": "With velocity routed to filter or wavetable position, play a line where loudness shapes tone. The app shows velocity against brightness.",
+     "does": "synth",
+     "interaction": "C-RACK + C-SPECTRUM: with velocity routed to the filter, play a line where loudness shapes tone; velocity is plotted against brightness, passing when you use 60 velocity steps.",
+     "requires": [
+      "PIANO.11.01"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.16.08",
+     "title": "Playing an arpeggiator",
+     "teaches": "Hold and change chords into an arpeggiator, with latch on and off. The app checks the chords you fed it.",
+     "does": "synth",
+     "interaction": "C-RACK + C-PIANO: feed chords into an arpeggiator with latch on and off; the app checks each chord you held and that changes land on the bar.",
+     "requires": [
+      "PIANO.16.01",
+      "THEORY.16.12"
+     ],
+     "sources": [
+      "Allen 2018, ch. 21.2 'Automatic Arpeggiators', pp. 190 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.16.09",
+     "title": "Mono legato and glide",
+     "teaches": "On a mono synth, overlap notes to slide and separate them to retrigger. The app checks overlaps.",
+     "does": "synth",
+     "interaction": "C-RACK + C-PIANO: on a mono synth, overlap notes to glide and separate them to retrigger as marked; overlaps checked note by note, passing at 90 per cent.",
+     "requires": [
+      "PIANO.11.04",
+      "SYNTH.9"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.16.10",
+     "title": "Drums on the keys",
+     "teaches": "Play kick, snare and hats on keys or pads to a breakbeat pattern. The app checks hits against the pattern.",
+     "does": "daw",
+     "interaction": "C-STUDIO + C-GRID: play kick, snare and hats on keys or pads to a breakbeat; each hit is checked against the pattern within 30 ms, passing at 90 per cent.",
+     "requires": [
+      "PIANO.16.01",
+      "THEORY.2.21"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Drumbeats', pp. 1187-1197"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.16.11",
+     "title": "Ghost notes and accents on drum keys",
+     "teaches": "Add soft ghost snares and accented hits. The app checks velocity layers.",
+     "does": "daw",
+     "interaction": "C-STUDIO + C-GRID: add ghost snares below velocity 40 and accents above 100; each hit's velocity layer is checked, passing at 85 per cent.",
+     "requires": [
+      "PIANO.16.10",
+      "PIANO.11.06"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.16.12",
+     "title": "Building a loop in layers",
+     "teaches": "Overdub drums, bass, chords and a lead, one pass each. The app keeps each take and checks timing.",
+     "does": "daw",
+     "interaction": "C-STUDIO + C-MIXER: overdub drums, bass, chords and lead, one pass each; every take is kept and timed against the grid, passing with each under 30 ms average error.",
+     "requires": [
+      "PIANO.16.10",
+      "PIANO.16.03",
+      "PIANO.16.04"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.16.13",
+     "title": "Parts in odd meters and cross-rhythms",
+     "teaches": "Record a synth riff in 7/8 and one that groups in threes over 4/4. The app checks against the grid.",
+     "does": "daw",
+     "interaction": "C-STUDIO + C-ROLL: record a 7/8 riff and a riff grouped in threes over 4/4; both are checked against the grid, passing at 90 per cent within 40 ms.",
+     "requires": [
+      "PIANO.16.12",
+      "THEORY.2.17",
+      "THEORY.2.16"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Twentieth-Century Rhythmic Techniques', pp. 1130-1135",
+      "Gotham et al 2022, Open Music Theory, 'Metrical Dissonance', pp. 1181-1186"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.16.14",
+     "title": "Project: a psydub or glitch-hop part, played live",
+     "teaches": "Perform bass, chords and lead for a 32-bar section in one take each, using bend, velocity and glide. The app keeps the takes and scores timing.",
+     "does": "project",
+     "interaction": "C-PROJECT + C-STUDIO + C-RACK: perform bass, chords and lead for 32 bars in single takes using bend, velocity and glide; timing scored, groove self-reviewed against a reference.",
+     "requires": [
+      "PIANO.16.12",
+      "PIANO.16.06",
+      "PIANO.16.09",
+      "THEORY.16.17"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.16.15",
+     "title": "Checkpoint: producer's keyboard",
+     "teaches": "Record a quantized-to-taste loop of four parts in under twenty minutes. The app scores timing, velocity range and controller use.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-STUDIO: record and quantize a four-part loop in under twenty minutes; scored on timing, velocity range and controller use, passing at 80 per cent.",
+     "requires": [
+      "PIANO.16.14",
+      "PIANO.16.11",
+      "PIANO.16.13",
+      "PIANO.16.05"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  },
+  {
+   "id": "PIANO.17",
+   "title": "Advanced playing: counterpoint, fugue and concert repertoire",
+   "summary": "Two- and more-voice playing, keyboard harmony, and concert pieces.",
+   "interactive": "Multi-voice scores show each voice in its own colour, and the app follows every voice separately even when it passes between the hands. Keyboard-harmony drills give a bass, a figure or a schema and check the chords you add, flagging forbidden intervals or wrong figures. Concert pieces add memory runs with the score hidden and a single-take performance mode; code scores notes, timing, voicing, pedal and tempo curve, while interpretation you judge by recording and comparing with reference performances.",
+   "lessons": [
+    {
+     "id": "PIANO.17.01",
+     "title": "Playing species counterpoint",
+     "teaches": "Play a cantus in one hand and your counterpoint in the other. The app checks each vertical interval is allowed.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: play a cantus in one hand and your counterpoint in the other; every vertical interval is checked and forbidden ones flagged, passing with none.",
+     "requires": [
+      "PIANO.12.10",
+      "THEORY.8.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'First-Species Counterpoint', pp. 210-214",
+      "Gotham et al 2022, Open Music Theory, 'Second-Species Counterpoint', pp. 215-222"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.17.02",
+     "title": "Bach: Invention No. 1 in C",
+     "teaches": "Two-voice imitation, each hand with its own phrasing. The app checks both voices and the evenness of the sixteenths.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: Invention No. 1 hands separately, then together; both voices tracked, passing at 90 per cent pitch with sixteenth spread under 25 ms at target tempo.",
+     "requires": [
+      "PIANO.17.01",
+      "PIANO.12.05",
+      "THEORY.8.10"
+     ],
+     "sources": [
+      "Score: J. S. Bach, Invention No. 1 BWV 772 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.17.03",
+     "title": "Bach: Inventions in F and D minor",
+     "teaches": "Invention No. 8 and No. 4, faster imitation and longer lines. The app checks both voices.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: Inventions No. 8 and No. 4; each voice is checked for pitch and timing, passing at 90 per cent at the marked tempo.",
+     "requires": [
+      "PIANO.17.02"
+     ],
+     "sources": [
+      "Score: J. S. Bach, Inventions No. 8 BWV 779 and No. 4 BWV 775 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.17.04",
+     "title": "Playing four-part chorales",
+     "teaches": "Play SATB chorale harmonisations, tenor in the left hand. The app checks all four voices.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: SATB chorales with the tenor in the left hand; all four voices are checked on every beat, passing at 90 per cent.",
+     "requires": [
+      "PIANO.9.10",
+      "THEORY.5.16"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Roman Numerals and SATB Chord Construction', pp. 189-193",
+      "Gotham et al 2022, Open Music Theory, 'Harmony Anthology', pp. 774-837"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.17.05",
+     "title": "Realising figured bass",
+     "teaches": "Play a bass line with figures and fill in the chords with the right hand. The app checks the chords match the figures.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: realise a figured bass by adding right-hand chords; the app checks each chord matches its figure, passing at 90 per cent.",
+     "requires": [
+      "PIANO.17.04",
+      "THEORY.5.13"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Inversion and Figured Bass', pp. 170-182"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.17.06",
+     "title": "The Rule of the Octave at the keys",
+     "teaches": "Play the standard chords over a rising and falling scale in the bass, in several keys. The app checks each chord.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-CHORD: Rule of the Octave rising and falling in several keys; each chord over the bass is checked, passing at 90 per cent per key.",
+     "requires": [
+      "PIANO.17.05",
+      "THEORY.6.26"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Galant schemas - The Rule of the Octave and Harmonizing the Scale with Sequences', pp. 293-295"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.17.07",
+     "title": "Galant schemas at the keys",
+     "teaches": "Play Romanesca, Prinner, Fonte, Monte and cadences, then join them into a short piece. The app recognises each schema.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-QUIZ: play Romanesca, Prinner, Fonte, Monte and cadences, then join them into a short piece; the app recognises and labels each schema.",
+     "requires": [
+      "PIANO.17.06",
+      "THEORY.8.18"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Galant Schemas - Summary', pp. 274-292"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "PIANO.17.08",
+     "title": "Playing a fugue subject and answer",
+     "teaches": "Play a subject, its answer and a countersubject against each other. The app checks the voices.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: play a fugue subject, its answer and a countersubject against each other; each voice is checked separately, passing at 90 per cent.",
+     "requires": [
+      "PIANO.17.03",
+      "THEORY.8.13"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'High Baroque Fugal Exposition', pp. 255-261"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "PIANO.17.09",
+     "title": "Bach: Fugue in C minor",
+     "teaches": "Three-voice fugue from Book 1 of the Well-Tempered Clavier, voices shared between the hands. The app checks each voice entry.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: the C minor Fugue; each voice entry lights up as you play it and pitch and timing are checked per voice, passing at 90 per cent.",
+     "requires": [
+      "PIANO.17.08"
+     ],
+     "sources": [
+      "Score: J. S. Bach, Fugue in C minor BWV 847 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.17.10",
+     "title": "Chopin: Nocturne in E flat",
+     "teaches": "Wide left-hand arpeggios, ornaments and rubato. The app checks ornaments, pedal and the tempo curve.",
+     "does": "piano",
+     "interaction": "C-PIANO: Chopin's Nocturne in E flat; ornaments, pedal and your tempo curve are checked, passing at 85 per cent; rubato and tone you judge against references.",
+     "requires": [
+      "PIANO.12.04",
+      "PIANO.11.12",
+      "PIANO.13.09"
+     ],
+     "sources": [
+      "Score: Chopin, Nocturne Op. 9 No. 2 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.17.11",
+     "title": "Beethoven: 'Pathétique', second movement",
+     "teaches": "A singing melody with inner-voice accompaniment in one hand. The app checks voicing within the hand.",
+     "does": "piano",
+     "interaction": "C-PIANO: Pathétique second movement; checks the top melody is louder than the inner voices in the same hand on 80 per cent of beats; singing quality self-reviewed.",
+     "requires": [
+      "PIANO.13.06",
+      "PIANO.11.03"
+     ],
+     "sources": [
+      "Score: Beethoven, Piano Sonata Op. 13, second movement (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.17.12",
+     "title": "Debussy: Arabesque No. 1",
+     "teaches": "Flowing triplets against duplets across the hands. The app checks the two-against-three.",
+     "does": "piano",
+     "interaction": "C-PIANO: Debussy's Arabesque No. 1; two-against-three checked per hand against the grid within 40 ms, passing at 85 per cent; flow you self-review.",
+     "requires": [
+      "PIANO.12.08",
+      "PIANO.13.16"
+     ],
+     "sources": [
+      "Score: Debussy, Deux Arabesques, No. 1 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.17.13",
+     "title": "A Chopin étude",
+     "teaches": "Op. 10 No. 3: a melody and accompaniment in one hand at concert standard. The app checks voicing and evenness.",
+     "does": "piano",
+     "interaction": "C-PIANO: Chopin's Op. 10 No. 3; melody-over-accompaniment voicing within one hand and evenness are checked, passing at 85 per cent; tone self-reviewed against references.",
+     "requires": [
+      "PIANO.17.10",
+      "PIANO.12.14"
+     ],
+     "sources": [
+      "Score: Chopin, Étude Op. 10 No. 3 (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.17.14",
+     "title": "Rachmaninoff: Prelude in C sharp minor",
+     "teaches": "Big chords across the keyboard, triple-stave writing, full dynamic range. The app checks chords and dynamics.",
+     "does": "piano",
+     "interaction": "C-PIANO: Rachmaninoff's C sharp minor Prelude; chords checked across the keyboard and velocities must span pp to fff, passing at 85 per cent; sound self-reviewed.",
+     "requires": [
+      "PIANO.17.13",
+      "PIANO.12.06"
+     ],
+     "sources": [
+      "Score: Rachmaninoff, Prelude Op. 3 No. 2 (1892) (public domain; not in the folder, an edition has to be engraved for the app)"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.17.15",
+     "title": "Memorising and preparing a programme",
+     "teaches": "Learn a piece from memory by harmony, shape and hands, then play it with the score hidden. The app compares your memory run with the score.",
+     "does": "piano",
+     "interaction": "C-PIANO + C-STAFF: play a piece from memory with the score hidden; your run is compared with the score bar by bar, passing at 95 per cent of notes.",
+     "requires": [
+      "PIANO.17.09"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.17.16",
+     "title": "Playing under pressure",
+     "teaches": "Play a piece straight through once, as a performance, with no restarts. The app records and scores only that take.",
+     "does": "piano",
+     "interaction": "C-PIANO: one performance take with no restarts; only that take is recorded and scored on pitch, timing and stops, then you self-review the recording.",
+     "requires": [
+      "PIANO.17.15"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    },
+    {
+     "id": "PIANO.17.17",
+     "title": "Final project: a concert programme",
+     "teaches": "Perform a 20-minute programme with a fugue, a classical movement, a Romantic piece and one of your own, from memory. The app records and scores the whole programme.",
+     "does": "project",
+     "interaction": "C-PROJECT + C-PIANO: a 20-minute memorised programme; the whole performance is recorded and scored on notes, timing, voicing and pedal; interpretation you judge against references.",
+     "requires": [
+      "PIANO.17.16",
+      "PIANO.17.09",
+      "PIANO.17.11",
+      "PIANO.17.14",
+      "PIANO.17.07",
+      "PIANO.15.14"
+     ],
+     "sources": [
+      "No piano method in the folder: needs a piano technique method"
+     ],
+     "status": "needs-source"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Piano technique (posture, hand shape, fingering, thumb-under, arm weight, pedalling, practice method, memorising, performing): no piano method is in the folder. Needs a graded piano method for adult beginners plus a technique text (for example a scale-and-arpeggio fingering manual and a book on pedalling and touch).",
+  "Repertoire: every piece named is public domain by date (composers dead well over 70 years, published before 1931), but no scores are in the folder. Needs public-domain editions (for example from IMSLP or Mutopia) checked and engraved for the app; Bartok's For Children should be checked country by country.",
+  "Jazz and blues piano technique (shell and rootless voicings at the keys, comping rhythms, walking bass, boogie-woogie, stride): Open Music Theory gives the harmony only. Needs a jazz piano method; all tunes used should be written for the app, since most standards are still in copyright.",
+  "Sight-reading and playing by ear as keyboard skills: Open Music Theory covers sight-singing and dictation, not sight-reading at the keys. Needs a keyboard sight-reading course with graded material.",
+  "Improvising and composing at the keyboard: needs an improvisation method (modal, pentatonic and free).",
+  "Keys for producers (recording MIDI, quantize, pitch bend and mod wheel, finger drumming): needs the DAW and synth manuals planned for the DAW and SERUM tracks, and a finger-drumming method.",
+  "Partimento, figured-bass realisation and galant improvisation at the keys: Open Music Theory gives the schemas; needs a partimento collection with exercises."
+ ]
+}

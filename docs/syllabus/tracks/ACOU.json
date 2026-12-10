@@ -1,0 +1,2715 @@
+{
+ "track": "ACOU",
+ "title": "Sound and acoustics",
+ "summary": "What sound physically is and how it behaves: waves, levels, phase, spectra, resonance, sound outdoors and in rooms, reverberation, modes and digital audio, so the learner can reason about any sound, room or tool from first principles.",
+ "units": [
+  {
+   "id": "ACOU.1",
+   "title": "What sound is",
+   "summary": "Sound as a travelling pressure disturbance in an elastic medium, and the quantities that describe it.",
+   "interactive": "A particle simulation shows a row of air molecules rocking back and forth while the pressure wave they carry moves across the screen, with an oscilloscope trace of the same wave underneath. You drag sliders for frequency, medium or temperature and see and hear the change, and quick checks ask you to predict what will happen before code shows the answer. A clap-echo lab uses your microphone to measure the speed of sound from a real recording.",
+   "lessons": [
+    {
+     "id": "ACOU.1.01",
+     "title": "Sound is a pressure wave",
+     "teaches": "Sound is a travelling ripple of tiny pressure changes in air or any other elastic material; with no medium, as in a vacuum, there is no sound.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: watch particles carry a pressure ripple, then pump the air out of the box; a quiz on what a vacuum does passes at four of five.",
+     "requires": [],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Sound in Media', pdf pp. 29-30",
+      "Howard and Angus 2009, §1.1.1 'The nature of sound waves', pp. 2-3",
+      "Heller 2013, §1 'How Sound Propagates', pp. 3-6"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.02",
+     "title": "Air moves a little, the wave goes far",
+     "teaches": "Each bit of air only rocks back and forth around its resting place, passing momentum on to the next, while the disturbance itself travels across the room.",
+     "does": "lab",
+     "interaction": "C-WAVESIM: follow one highlighted particle while the wave crosses the screen, then enter how far each moved; code checks your answers within 10 per cent.",
+     "requires": [
+      "ACOU.1.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Particle Motion; Propagation of Sound', pdf pp. 30-35",
+      "Howard and Angus 2009, §1.1.1 'The nature of sound waves', pp. 3"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.03",
+     "title": "Simple harmonic motion and the sine",
+     "teaches": "A mass on a spring swings in the simplest possible way, and tracing that swing over time draws a sine wave, the basic building block of every sound.",
+     "does": "lab",
+     "interaction": "C-MODEL + C-SCOPE: pull a mass on a spring and watch its trace draw a sine; change mass and spring to match a target sine within 5 per cent.",
+     "requires": [],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Simple Harmonic Motion and the Sine Wave', pdf pp. 27-29"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.04",
+     "title": "Compressions and rarefactions",
+     "teaches": "A sound wave is a pattern of squeezed and stretched regions of air sitting on top of normal air pressure; a scope trace shows the pressure going above and below that resting value.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-SCOPE + C-QUIZ: label compressions and rarefactions on a particle picture and on its matching scope trace; code checks every label.",
+     "requires": [
+      "ACOU.1.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Propagation of Sound', pdf pp. 32-35",
+      "Howard and Angus 2009, §1.1.1 'The nature of sound waves', pp. 3"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.05",
+     "title": "Longitudinal and transverse waves",
+     "teaches": "In air the particles move along the direction of travel; on a string they move across it; surface waves on water move in loops. Each kind obeys the same wave ideas.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: switch between air, string and water views, then sort six animated waves into longitudinal, transverse or surface; passes at five of six.",
+     "requires": [
+      "ACOU.1.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Particle Motion', pdf pp. 31-32",
+      "Howard and Angus 2009, §1.1.4-1.1.5 'Transverse and other types of wave; The velocity of transverse waves', pp. 9-10"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.06",
+     "title": "The speed of sound and what changes it",
+     "teaches": "Sound travels about 343 m per second in room-temperature air, faster in warm air, faster still in water and steel; stiffness speeds it up and density slows it down.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: change medium and temperature and watch the wave speed change; then predict speeds in four cases, checked by code within 10 per cent.",
+     "requires": [
+      "ACOU.1.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Speed of Sound', pdf pp. 35-36",
+      "Howard and Angus 2009, §1.1.2-1.1.3 'The velocity of sound waves; in air', pp. 3-9"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.07",
+     "title": "Sound in solids: bars and panels",
+     "teaches": "In solids sound can travel as bending waves whose speed depends on frequency, which is why plates, panels and cabinet walls behave unlike air.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: tap a simulated bar and panel and watch high-frequency bending waves outrun low ones; a quiz checks how panels differ from air.",
+     "requires": [
+      "ACOU.1.05",
+      "ACOU.1.06"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.1.6 'Waves in bars and panels', pp. 10-14",
+      "Everest and Pohlmann 2022, ch. 1 'Speed of Sound (Table 1-1)', pdf pp. 35-36"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.08",
+     "title": "Measure the speed of sound with a clap",
+     "teaches": "Record a clap near a wall, find the echo on the waveform and use the delay and the distance to work out the speed of sound yourself.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-QUIZ: record a clap near a wall, mark the echo and enter the distance; code computes your speed, passing within 10 per cent of 343 m/s.",
+     "requires": [
+      "ACOU.1.06"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 2 'Measure the speed of sound', PB pp. 10-11",
+      "Heller 2013, §2.3 'Measuring the Speed of Sound', pp. 26-27"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.09",
+     "title": "How small sound pressures are",
+     "teaches": "The quietest audible sound is a pressure change of about 20 micropascals, billions of times smaller than air pressure itself, and even loud music is a tiny ripple.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: a drawn log scale compares 20 micropascals with air pressure; put five sounds in order of pressure, checked by code.",
+     "requires": [
+      "ACOU.1.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Propagation of Sound', pdf pp. 34",
+      "Heller 2013, §2.10 'Measures of Sound Power (box 'How Big?')', pp. 44-48"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.10",
+     "title": "Impedance: push and pushback",
+     "teaches": "Impedance says how hard a medium pushes back when you try to move it; where impedance changes, part of a wave reflects instead of passing through.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: send a pulse into a change of medium and watch part of it bounce back; predict which of four joins reflects most, checked against the simulation.",
+     "requires": [
+      "ACOU.1.02"
+     ],
+     "sources": [
+      "Heller 2013, §1.1 'Push and Pushback: Impedance', pp. 6-12",
+      "Howard and Angus 2009, §1.1.9 'The relationship between pressure, velocity and impedance', pp. 18-21"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.11",
+     "title": "The impedance of air, and waves in pipes",
+     "teaches": "Air has its own characteristic impedance; in a pipe, a closed end, an open end or a change of diameter each reflects sound in its own way.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: send pulses down a simulated pipe with a closed end, open end or wider section; predict each reflection before code shows it.",
+     "requires": [
+      "ACOU.1.10"
+     ],
+     "sources": [
+      "Heller 2013, §1.2-1.3 'Impedance of Air; Propagation of Sound in Pipes', pp. 13-19"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.12",
+     "title": "Pressure and particle velocity",
+     "teaches": "A sound wave carries both pressure and air movement; together they make up the power it carries, which matters later for horns and large bass systems.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: see pressure and particle-velocity traces of a travelling wave side by side; label which is which and mark where power peaks.",
+     "requires": [
+      "ACOU.1.10"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.1.9 'The relationship between pressure, velocity and impedance', pp. 18-21",
+      "Everest and Pohlmann 2022, ch. 1 'Speed of Sound', pdf pp. 35-36"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.1.13",
+     "title": "Checkpoint: what sound is",
+     "teaches": "Answer questions on medium, particle motion, speed, pressure size and impedance, and predict what a vacuum, a steel rail and warm air do to sound.",
+     "does": "quiz",
+     "interaction": "C-QUIZ: questions on medium, particle motion, speed, pressure size and impedance, plus predictions for a vacuum, a steel rail and warm air; passes at 80 per cent.",
+     "requires": [
+      "ACOU.1.03",
+      "ACOU.1.06",
+      "ACOU.1.09",
+      "ACOU.1.10"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 7 'Quiz questions (Sound Itself)', PB pp. 20-22",
+      "Everest and Pohlmann 2022, ch. 1 'Key Points', pdf pp. 53"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.2",
+   "title": "Frequency, period and wavelength",
+   "summary": "How fast a wave repeats, how long each cycle takes, and how much space one cycle takes up.",
+   "interactive": "One frequency slider drives a tone, an oscilloscope and a to-scale wavelength ruler at once, so raising the pitch shows the period shrinking and the wavelength drawn beside a person, a room and a speaker. Spectrum views switch between a linear hertz axis and a log axis of notes. Each step asks you to calculate or predict a value, and code checks the number before revealing it.",
+   "lessons": [
+    {
+     "id": "ACOU.2.01",
+     "title": "Frequency and period",
+     "teaches": "Frequency is how many cycles happen each second, in hertz; period is the time one cycle takes; each is one divided by the other.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-QUIZ: change the frequency and measure one period on the frozen trace; code checks your period and frequency agree within 5 per cent.",
+     "requires": [
+      "ACOU.1.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Wavelength and Frequency', pdf pp. 36-37",
+      "Howard and Angus 2009, §1.1.7 'The wavelength and frequency of sound waves', pp. 14-15"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.2.02",
+     "title": "Wavelength equals speed over frequency",
+     "teaches": "One cycle of sound takes up a length of air equal to the speed of sound divided by the frequency, the most used relation in audio.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: read the wavelength rule beside a drawn ruler, then work out wavelengths for five frequencies; code checks each within 5 per cent.",
+     "requires": [
+      "ACOU.2.01",
+      "ACOU.1.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Wavelength and Frequency', pdf pp. 36-38",
+      "Howard and Angus 2009, §1.1.7 'The wavelength and frequency of sound waves', pp. 14-17",
+      "Heller 2013, §2.1 'Relation between Speed, Frequency, and Wavelength', pp. 21-23"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.2.03",
+     "title": "Why low notes are physically huge",
+     "teaches": "A 40 Hz bass note is over 8 m long while a 10 kHz hiss is about 3 cm, so bass and treble meet rooms, heads and speakers at completely different scales.",
+     "does": "lab",
+     "interaction": "C-WAVESIM + C-QUIZ: drag a tone from 40 Hz to 10 kHz and watch its wavelength drawn against a room; then match five sounds to same-sized objects.",
+     "requires": [
+      "ACOU.2.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Wavelength and Frequency (Fig. 1-8)', pdf pp. 37-38",
+      "Heller 2013, §2.1 'Relation between Speed, Frequency, and Wavelength', pp. 21-23"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.2.04",
+     "title": "The audible range",
+     "teaches": "Hearing is usually given as about 20 Hz to 20 kHz; the edges vary between people and fall with age, and the details belong to the hearing track.",
+     "does": "read",
+     "interaction": "C-ABX + C-READ: a staircase test finds the highest tone you can hear on your speakers, with a note that equipment limits it; a quiz checks the typical range.",
+     "requires": [
+      "ACOU.2.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Key Points', pdf pp. 53"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.2.05",
+     "title": "Octaves: doubling the frequency",
+     "teaches": "Going up an octave doubles the frequency, so each octave covers twice as many hertz as the one below, and the audible range spans about ten octaves.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-QUIZ: step a tone up octave by octave and read the doubling hertz; then count the octaves in the audible range, checked by code.",
+     "requires": [
+      "ACOU.2.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Octaves', pdf pp. 45-48",
+      "Puckette 2006, §1.4 'Frequency', pp. 6-7"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.2.06",
+     "title": "Two rulers for one spectrum: hertz and notes",
+     "teaches": "On a linear hertz axis harmonics are evenly spaced; on a log axis of notes or octaves they bunch together at the top. Learn to read both kinds of graph.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-QUIZ: switch a saw wave's spectrum between linear and log axes; click given harmonics on each axis, checked by code.",
+     "requires": [
+      "ACOU.2.05"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Octaves; Spectrum', pdf pp. 45-53",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 13 'Short questions: Log plotting', PB pp. 33",
+      "Puckette 2006, §1.4 'Frequency', pp. 6-7"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.2.07",
+     "title": "Writing a sine down: amplitude, frequency and phase",
+     "teaches": "A sine is fully described by three numbers: how big, how fast and where it starts; angular frequency is just frequency times two pi.",
+     "does": "read",
+     "interaction": "C-SCOPE + C-MATCH: set amplitude, frequency and phase to make your sine match a target trace; code scores the match and passes within 5 per cent.",
+     "requires": [
+      "ACOU.2.01"
+     ],
+     "sources": [
+      "Puckette 2006, §1.1-1.5 'Measures of Amplitude to Synthesizing a sinusoid', pp. 1-10",
+      "Howard and Angus 2009, §1.1.8 'The wavenumber of sound waves', pp. 17"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.2.08",
+     "title": "Wavenumber: cycles per metre",
+     "teaches": "Wavenumber counts how much the phase of a wave turns per metre, the spatial twin of frequency; it makes interference and room maths shorter.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: a wave frozen in space shows phase turning metre by metre; work out the wavenumber for three frequencies, checked by code.",
+     "requires": [
+      "ACOU.2.02",
+      "ACOU.2.07"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.1.8 'The wavenumber of sound waves', pp. 17-18"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.2.09",
+     "title": "Size against wavelength: the key to what follows",
+     "teaches": "Whether a wall, a head, a panel or a gap affects a sound depends on its size compared with the wavelength; this one comparison explains diffraction, absorption and speaker beaming.",
+     "does": "quiz",
+     "interaction": "C-WAVESIM + C-QUIZ: drag an object's size against the wavelength and see when it blocks or ignores the wave; then judge six cases as large or small.",
+     "requires": [
+      "ACOU.2.03"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 3 'Tsunami', PB pp. 12-13",
+      "Everest and Pohlmann 2022, ch. 7 'Diffraction and Wavelength', pdf pp. 191"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.2.10",
+     "title": "Checkpoint: frequency and wavelength",
+     "teaches": "Convert between frequency, period and wavelength, place bass, voice and cymbal on a log axis, and say which objects in your room are large or small at 50 Hz and at 5 kHz.",
+     "does": "quiz",
+     "interaction": "C-QUIZ: convert between frequency, period and wavelength, place sounds on a log axis, and judge room objects at 50 Hz and 5 kHz; passes at 80 per cent.",
+     "requires": [
+      "ACOU.2.03",
+      "ACOU.2.06",
+      "ACOU.2.09"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Key Points', pdf pp. 53",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 6 'Short questions', PB pp. 18-19"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.3",
+   "title": "Level and decibels",
+   "summary": "Measuring how strong a sound is, and why audio uses logarithmic decibels.",
+   "interactive": "A level panel shows one signal three ways at once: a linear pressure bar, a decibel meter and a log scale, all moved by one gain knob. You type a decibel answer or set the gain to hit a target, and code checks the number against the meter. Labs compare peak and RMS, A and C weighting, and slow and fast meters on real signals, and a listening test shows why the same level is not the same loudness.",
+   "lessons": [
+    {
+     "id": "ACOU.3.01",
+     "title": "Ratios, not differences",
+     "teaches": "Hearing and audio gear deal with huge ranges, so it is easier to compare sounds by how many times bigger one is than by how much bigger.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: a drawn chart compares quiet and loud sounds by difference and by ratio; pick which comparison stays readable, checked by code.",
+     "requires": [],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Ratios versus Differences; Expressing Numbers', pdf pp. 54-57"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.02",
+     "title": "Logarithms in five minutes",
+     "teaches": "A logarithm counts how many times you multiply by ten; it turns huge ratios into small, addable numbers.",
+     "does": "quiz",
+     "interaction": "C-QUIZ: six quick logarithm questions, including counting powers of ten on a slider; code checks each answer and brings misses back later.",
+     "requires": [
+      "ACOU.3.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Logarithms', pdf pp. 57",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 6 'Short questions: Logs & exponentials', PB pp. 18-19"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.03",
+     "title": "Decibels count ratios",
+     "teaches": "A decibel is ten times the log of a power ratio, or twenty times the log of a pressure or voltage ratio; 6 dB is about double the pressure and 20 dB ten times.",
+     "does": "lab",
+     "interaction": "C-METER + C-QUIZ: set a gain that reads plus 6 dB and then plus 20 dB on the meter, then convert ratios; code checks each within 0.5 dB.",
+     "requires": [
+      "ACOU.3.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Decibels', pdf pp. 57-59",
+      "Howard and Angus 2009, §1.2 'Sound Intensity, Power and Pressure Level', pp. 21-26",
+      "Puckette 2006, §1.2 'Units of Amplitude', pp. 4-5"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.04",
+     "title": "Reference levels: dB SPL and friends",
+     "teaches": "A decibel number only means something against a stated reference: 20 micropascals for dB SPL, a fixed voltage for dBu, full scale for dBFS.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: match five readings to their dB SPL, dBu or dBFS reference on a drawn ladder; code checks each match.",
+     "requires": [
+      "ACOU.3.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Reference Levels', pdf pp. 59-61",
+      "Howard and Angus 2009, §1.2.3 'Sound pressure level', pp. 23-26"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.05",
+     "title": "Intensity, power and pressure",
+     "teaches": "Sound power is what a source puts out, intensity is power per square metre at a place, and pressure is what a microphone or ear senses; each has its own decibel level.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: a source sends power out through spheres; read power, intensity and pressure at three distances and label each, checked by code.",
+     "requires": [
+      "ACOU.3.03"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.2.1-1.2.2 'Sound intensity level; Sound power level', pp. 21-23",
+      "Everest and Pohlmann 2022, ch. 2 'Acoustic Power', pdf pp. 62-65",
+      "Heller 2013, §2.10 'Measures of Sound Power', pp. 44-47"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.06",
+     "title": "Decibel rules of thumb",
+     "teaches": "Remember a few anchors: 3 dB is double power, 6 dB double pressure, 10 dB ten times power, and adding decibels means multiplying ratios.",
+     "does": "quiz",
+     "interaction": "C-QUIZ: rapid-fire decibel rules of thumb against a timer; passes at 90 per cent and comes back in the review queue.",
+     "requires": [
+      "ACOU.3.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Using Decibels; Logarithmic and Exponential Forms Compared', pdf pp. 61-68"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.07",
+     "title": "Peak, average, RMS and crest factor",
+     "teaches": "The same signal has a peak value and an RMS value; their ratio, the crest factor, is about 3 dB for a sine and much more for drums.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-METER: compare a sine and a drum loop on peak and RMS meters; work out each crest factor, checked by code within 1 dB.",
+     "requires": [
+      "ACOU.3.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Sine-Wave Measurements', pdf pp. 70-71",
+      "Puckette 2006, §1.1 'Measures of Amplitude', pp. 3-4",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §7.2 'Choosing a power amplifier', lib. pp. 95"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.08",
+     "title": "Same meter reading, not the same loudness",
+     "teaches": "A low sine and a bright saw set to the same RMS level do not sound equally loud: level is a measurement, loudness is a sensation.",
+     "does": "lab",
+     "interaction": "C-METER + C-ABX: a low sine and a bright saw are set to the same RMS; judge which sounds louder, then see your answer beside the meter.",
+     "requires": [
+      "ACOU.3.07"
+     ],
+     "sources": [
+      "Puckette 2006, §1.2 'Units of Amplitude', pp. 5-6",
+      "Everest and Pohlmann 2022, ch. 4 'Loudness versus Sound-Pressure Level', pdf pp. 101-103"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.09",
+     "title": "The sound level meter",
+     "teaches": "A sound level meter turns pressure into dB SPL using a calibrated microphone, a weighting filter and a time setting; you learn what each switch changes.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: label the microphone, weighting filter and time setting on a drawn sound level meter; code checks each label.",
+     "requires": [
+      "ACOU.3.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Measuring Sound-Pressure Level', pdf pp. 68-70"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.10",
+     "title": "A and C weighting",
+     "teaches": "A-weighting turns down the lows and extreme highs to mimic quiet listening; C-weighting is almost flat, so a bass-heavy sound reads much higher in dBC than in dBA.",
+     "does": "lab",
+     "interaction": "C-METER + C-SPECTRUM: play a bass-heavy loop and a hi-hat through A and C weighting; predict which reads higher, then code shows the difference.",
+     "requires": [
+      "ACOU.3.09"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Measuring Sound-Pressure Level', pdf pp. 68-70",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.1 'Hearing safety', lib. pp. 65-66"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.11",
+     "title": "The meter needs time",
+     "teaches": "Meters average over a time window, so a short click reads lower than its true peak; check what a meter shows before trusting it on drums.",
+     "does": "lab",
+     "interaction": "C-METER + C-SCOPE: compare a click's true peak with slow and fast meter readings; predict how far short the meter falls, checked within 3 dB.",
+     "requires": [
+      "ACOU.3.07"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Sine-Wave Measurements', pdf pp. 70-71",
+      "Everest and Pohlmann 2022, ch. 4 'Loudness of Impulses', pdf pp. 107-109"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "ACOU.3.12",
+     "title": "Leq: averaging level over time",
+     "teaches": "Leq is the steady level with the same energy as a varying sound over a period; noise surveys and hearing-safety limits use it with Lmax and peak.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: a drawn level-over-time plot; pick out Leq, Lmax and peak on three graphs, checked by code.",
+     "requires": [
+      "ACOU.3.09"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 16 'Assessment of Environmental Noise', pdf pp. 506-510",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.1 'Hearing safety', lib. pp. 66"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.13",
+     "title": "Electrical, mechanical and acoustical analogs",
+     "teaches": "Voltage, force and pressure play the same role, as do current, velocity and air flow, so circuit ideas carry over to acoustics.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: match electrical, mechanical and acoustical quantities in a drawn table; code checks each pair.",
+     "requires": [
+      "ACOU.3.05"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Electrical, Mechanical, and Acoustical Analogs', pdf pp. 71-73"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.3.14",
+     "title": "Checkpoint: decibel arithmetic",
+     "teaches": "Convert ratios to decibels and back, add levels, read a meter in dBA and dBC, and explain why two sounds at the same level can differ in loudness.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-METER: convert and add levels and read dBA against dBC on a live meter; passes at 80 per cent.",
+     "requires": [
+      "ACOU.3.06",
+      "ACOU.3.07",
+      "ACOU.3.10",
+      "ACOU.3.12"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 2 'Key Points', pdf pp. 73"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.4",
+   "title": "Phase, interference and adding sounds",
+   "summary": "What happens when waves meet: phase, polarity, adding levels, interference and cancellation.",
+   "interactive": "Two sine generators feed an oscilloscope that draws each wave and their sum, with sliders for phase, polarity, delay and level. As you drag, the sum trace and a level meter update at once, and listening tests ask you to hear cancellation, beats or a polarity flip. A ripple simulation shows the same adding happening in space, with two speakers you can drag around a room.",
+   "lessons": [
+    {
+     "id": "ACOU.4.01",
+     "title": "Phase: where a wave is in its cycle",
+     "teaches": "Phase gives the position within a cycle in degrees; two equal sines can be in step, half a cycle apart or anything between.",
+     "does": "lab",
+     "interaction": "C-SCOPE: slide one sine's phase against another and set it to 90 and then 180 degrees; code reads the offset and passes within 5 degrees.",
+     "requires": [
+      "ACOU.2.07"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Phase', pdf pp. 41-45",
+      "Howard and Angus 2009, §1.6.3 'The effect of phase', pp. 62"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.4.02",
+     "title": "Superposition: waves add point by point",
+     "teaches": "When two sounds meet, the pressures simply add at every instant and then carry on unchanged, which is why mixing works at all.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-QUIZ: predict the sum of two waves at three marked instants; code checks your values, then draws the real sum trace.",
+     "requires": [
+      "ACOU.4.01"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.5.1 'Superposition', pp. 41",
+      "Heller 2013, §2.4 'Interference and Superposition', pp. 27-29",
+      "Everest and Pohlmann 2022, ch. 10 'Superposition of Sound', pdf pp. 233"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.4.03",
+     "title": "Polarity is not the same as phase",
+     "teaches": "Flipping polarity turns a wave upside down at every frequency at once; a phase shift depends on frequency. Most 'phase' buttons are polarity switches.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-SPECTRUM + C-ABX: compare a polarity flip with a phase shift on a complex wave; tell them apart by picture and by ear, passing at four of five.",
+     "requires": [
+      "ACOU.4.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Phase', pdf pp. 41-45",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §6.3 'Loudspeaker polarity', lib. pp. 90-92"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "ACOU.4.04",
+     "title": "Adding two sounds: +6, +3 or nothing",
+     "teaches": "Two identical sounds in step add 6 dB, two unrelated sounds add 3 dB, and two identical sounds in opposite polarity cancel.",
+     "does": "lab",
+     "interaction": "C-METER + C-SCOPE: layer identical, unrelated and inverted copies; predict the meter change before code shows plus 6 dB, plus 3 dB or silence.",
+     "requires": [
+      "ACOU.4.02",
+      "ACOU.3.06"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.3.1-1.3.2 'The level when correlated and uncorrelated sounds add', pp. 26-34",
+      "Puckette 2006, §1.6 'Superposing Signals', pp. 10-11"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.4.05",
+     "title": "Adding decibels",
+     "teaches": "Levels in decibels cannot be added directly; convert to power, add, and convert back, or use the quick table for two sources.",
+     "does": "quiz",
+     "interaction": "C-QUIZ: add decibel levels by converting to power and with the quick table; code checks each answer within 0.5 dB.",
+     "requires": [
+      "ACOU.4.04"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.3.3 'Adding decibels together', pp. 34-36",
+      "Everest and Pohlmann 2022, ch. 2 'Using Decibels', pdf pp. 65-68"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.4.06",
+     "title": "Interference in space",
+     "teaches": "Two sources playing the same tone make a pattern of loud and quiet spots in the room, because path differences change the phase at each place.",
+     "does": "lab",
+     "interaction": "C-WAVESIM + C-ROOM: drag two sources playing one tone and see the loud and quiet spots; move the listener into a quiet spot, checked by code.",
+     "requires": [
+      "ACOU.4.02",
+      "ACOU.2.02"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.5.6 'Sound interference', pp. 47-49",
+      "Heller 2013, §2.4 'Interference and Superposition', pp. 27-29"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.4.07",
+     "title": "Two speakers out of polarity",
+     "teaches": "With one speaker wired backwards, bass and the centre image collapse; hear it, see it on a ripple simulation and learn to check polarity.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-ABX: flip one speaker's polarity and hear the bass and centre collapse; find the flipped pair in a blind test, passing at four of five.",
+     "requires": [
+      "ACOU.4.03",
+      "ACOU.4.06"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 4 'Loudspeaker phase', PB pp. 14-15",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §6.3 'Loudspeaker polarity', lib. pp. 90-92"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.4.08",
+     "title": "Beats: two close tones",
+     "teaches": "Two tones a few hertz apart drift in and out of step, so their sum swells and fades at the difference frequency.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-QUIZ: detune two tones and count the beats per second; code checks your count equals the difference in frequency.",
+     "requires": [
+      "ACOU.4.02"
+     ],
+     "sources": [
+      "Heller 2013, §24.2 'Amplitude and Timbre Beats', pp. 483-484"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.4.09",
+     "title": "Active noise cancellation",
+     "teaches": "Playing an inverted copy of a noise cancels it where the two meet, which works best for steady low-frequency noise and in small spaces like an ear cup.",
+     "does": "read",
+     "interaction": "C-READ + C-SCOPE + C-QUIZ: add an inverted copy of a noise and watch the sum flatten; a quiz checks why steady low noise cancels best.",
+     "requires": [
+      "ACOU.4.04"
+     ],
+     "sources": [
+      "Heller 2013, §2.4 'Active Noise Cancellation', pp. 29",
+      "Everest and Pohlmann 2022, ch. 19 'Active Noise Control', pdf pp. 636-637",
+      "Howard and Angus 2009, §7.6 'Noise-reducing Headphones', pp. 415-417"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.4.10",
+     "title": "Same harmonics, different picture",
+     "teaches": "Shifting the phases of a wave's harmonics changes its shape on the scope but not its spectrum, and usually changes the sound only a little.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-SPECTRUM + C-ABX: shift harmonic phases and watch the wave shape change while the spectrum stays put; then say whether you hear a difference.",
+     "requires": [
+      "ACOU.4.01",
+      "ACOU.5.02"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.6.3 'The effect of phase', pp. 62-63",
+      "Heller 2013, §24.1 'Timbre and Phase', pp. 480-482"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.4.11",
+     "title": "A delay is a phase shift that grows with frequency",
+     "teaches": "Delaying a sound by a fixed time shifts low frequencies by a little phase and high ones by a lot, which sets up comb filtering.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-SPECTRUM: set a delay and predict the phase shift it causes at three frequencies; code checks each prediction.",
+     "requires": [
+      "ACOU.4.01",
+      "ACOU.2.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 10 'Tonal Signals and Comb Filters', pdf pp. 233-238"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.4.12",
+     "title": "Checkpoint: adding sounds",
+     "teaches": "Predict the level of layered and doubled sounds, spot polarity faults, and explain beats and cancellation.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-ABX: predict layered and doubled levels, spot polarity faults by ear and explain beats; passes at 80 per cent.",
+     "requires": [
+      "ACOU.4.04",
+      "ACOU.4.07",
+      "ACOU.4.08",
+      "ACOU.4.11"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.3 'Adding Sounds Together', pp. 26-36"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.5",
+   "title": "Harmonics and spectra",
+   "summary": "Breaking sounds into sine components, and reading spectra, spectrograms and analysers.",
+   "interactive": "A harmonic builder stacks one sine slider per harmonic and draws the summed wave on an oscilloscope beside its spectrum, so you see and hear each harmonic change the shape. Analyser lessons turn the spectrum and spectrogram settings (window, block length, axis) into controls with a test sound, and ask you to find a feature by clicking on it. Code checks your clicks against the measured peaks.",
+   "lessons": [
+    {
+     "id": "ACOU.5.01",
+     "title": "Any repeating wave is a sum of sines",
+     "teaches": "Fourier showed that any periodic wave can be built from sines at whole-number multiples of its repetition rate, each with its own size and phase.",
+     "does": "lab",
+     "interaction": "C-RACK + C-SCOPE + C-MATCH: add sines at whole-number multiples to rebuild a target wave; code scores the shape match, passing at 90 per cent.",
+     "requires": [
+      "ACOU.1.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Complex Waveforms', pdf pp. 39-41",
+      "Howard and Angus 2009, §1.6.1 'What is Fourier theory?', pp. 59",
+      "Howard and Angus 2009, §A1.1 'Fourier's Theorem', pp. 437-439"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.02",
+     "title": "Harmonics and the harmonic series",
+     "teaches": "The sines in a pitched sound sit at 1, 2, 3, 4 times the fundamental; their pattern of strengths is a big part of tone colour.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-QUIZ: click each harmonic peak of a played note and enter its multiple; code checks each against the measured peaks.",
+     "requires": [
+      "ACOU.5.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Harmonics', pdf pp. 39-41",
+      "Howard and Angus 2009, §1.6.2 'The spectrum of periodic sound waves', pp. 60-62",
+      "Puckette 2006, §1.7 'Periodic Signals', pp. 12-15"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.03",
+     "title": "Partials, overtones and inharmonic sounds",
+     "teaches": "Partial is any sine component; overtones are those above the lowest; bells, bars and drums have partials that do not sit on the harmonic series.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-QUIZ: compare a string, a bell and a drum on the analyser; mark the partials that sit off the harmonic series, checked by code.",
+     "requires": [
+      "ACOU.5.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Partials', pdf pp. 45",
+      "Everest and Pohlmann 2022, ch. 5 'Nonharmonic Overtones', pdf pp. 146"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.04",
+     "title": "Build a square and a saw from sines",
+     "teaches": "Stack odd harmonics at one over their number to approach a square; all harmonics at one over their number make a saw.",
+     "does": "synth",
+     "interaction": "C-RACK + C-SCOPE + C-MATCH: set harmonic sliders to build a square and then a saw; code scores the spectrum match, passing at 90 per cent.",
+     "requires": [
+      "ACOU.5.02"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.6.2 'The spectrum of periodic sound waves', pp. 60-62",
+      "Puckette 2006, §9.1 'Fourier analysis of periodic signals', pp. 263-265",
+      "Puckette 2006, §10.3 'Fourier series of the elementary waveforms', pp. 302-307"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.05",
+     "title": "Brightness lives in jumps and corners",
+     "teaches": "A sudden jump in a wave makes harmonics fall slowly, as one over their number; a corner makes them fall faster, as one over the square.",
+     "does": "synth",
+     "interaction": "C-CURVE + C-SPECTRUM: drag a wave's sudden jump into a corner and watch the harmonics fall faster; predict the new slope, checked by code.",
+     "requires": [
+      "ACOU.5.04"
+     ],
+     "sources": [
+      "Puckette 2006, §10, 10.3 'Classical waveforms; Fourier series of the elementary waveforms', pp. 295-296, 302-307"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.06",
+     "title": "Reading a spectrum",
+     "teaches": "A spectrum plots level against frequency at one moment; learn its axes, its scales and what peaks, slopes and noise floors mean.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-QUIZ: label the axes, peaks, slope and noise floor on a live spectrum; code checks each label.",
+     "requires": [
+      "ACOU.5.02",
+      "ACOU.2.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Spectrum', pdf pp. 48-53",
+      "Howard and Angus 2009, §1.6.2 'The spectrum of periodic sound waves', pp. 60-62"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.07",
+     "title": "Spectra of sounds that do not repeat",
+     "teaches": "Clicks, noise and one-off events have continuous spectra spread over a band rather than separate lines.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-QUIZ: compare a tone, a click and noise on the analyser; sort five sounds into line or continuous spectra, checked by code.",
+     "requires": [
+      "ACOU.5.06"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.6.4 'The spectrum of non-periodic sound waves', pp. 63-64",
+      "Howard and Angus 2009, §A1.4 'Frequency Analysis of Non-periodic Signals', pp. 441-442",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 8 'Audio-periodic exploration', PB pp. 25"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.08",
+     "title": "Time against frequency: you cannot have both sharp",
+     "teaches": "The shorter a sound, the wider its spectrum; a precise frequency needs a long stretch of signal, a limit every analyser obeys.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-SCOPE: shorten a tone burst and watch its spectrum widen; predict the width for two lengths, checked within 20 per cent.",
+     "requires": [
+      "ACOU.5.07"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.7.4 'Time and frequency representations of sounds', pp. 69-72",
+      "Howard and Angus 2009, §A1.6 'A Fourier Transform Example: The Single Pulse', pp. 443-445",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 9 'Fourier analysis & time/frequency uncertainty', PB pp. 26-27"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.09",
+     "title": "Why a pure tone has skirts on the analyser",
+     "teaches": "An analyser looks at a short slice of sound through a window, so even a pure sine shows a peak with sloping skirts; the window type trades sharpness for leakage.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-QUIZ: switch analyser windows on a pure sine and compare the skirts; pick the right window for three jobs, checked by code.",
+     "requires": [
+      "ACOU.5.08"
+     ],
+     "sources": [
+      "Puckette 2006, §9.3 'Fourier analysis of non-periodic signals', pp. 269-273",
+      "Howard and Angus 2009, §A1.7 'The Discrete Fourier Transform', pp. 445-446"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.10",
+     "title": "Seeing bass needs a long look",
+     "teaches": "To separate low harmonics an analyser needs several cycles of the bass in each slice; short slices blur a sub into one hump.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM: lengthen the analysis block until two close bass harmonics show as separate peaks; code checks your setting resolves them.",
+     "requires": [
+      "ACOU.5.08"
+     ],
+     "sources": [
+      "Puckette 2006, §9.3-9.4 'Fourier analysis of non-periodic signals; analysis and reconstruction of audio signals', pp. 273-275",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 13 'Short questions: Low frequency', PB pp. 41"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.11",
+     "title": "Reading a spectrogram",
+     "teaches": "A spectrogram shows time across and frequency up with level as colour; find an envelope, a vibrato, a filter sweep and a drum hit in one picture.",
+     "does": "lab",
+     "interaction": "C-SPECTRO + C-QUIZ: click the envelope, vibrato, filter sweep and drum hit in one spectrogram; each click is checked against its true position.",
+     "requires": [
+      "ACOU.5.06",
+      "ACOU.5.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Sound Spectrograph', pdf pp. 131-136",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 11 'First I was afraid of sonograms', PB pp. 29-31",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 13 'Short questions: Matching sounds with sonograms', PB pp. 36-39"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.12",
+     "title": "Hunting partials with a narrow band",
+     "teaches": "Sweep a narrow band-pass filter up a held note and each harmonic pops out in turn; the ear can follow what the analyser shows.",
+     "does": "synth",
+     "interaction": "C-RACK + C-SPECTRUM: sweep a narrow band-pass up a held note and stop on each harmonic; code checks each stop is within a quarter tone.",
+     "requires": [
+      "ACOU.5.02"
+     ],
+     "sources": [
+      "Puckette 2006, §8.5 'Examples (narrow band-pass on a held note)', pp. 257-258",
+      "Howard and Angus 2009, §1.7.1 'Filters and filter types', pp. 64-65"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.5.13",
+     "title": "Checkpoint: name the sound from its pictures",
+     "teaches": "Given a scope trace, a spectrum and a spectrogram, pick which of four sounds made them and say what each picture showed.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-SCOPE + C-SPECTRO: match a scope trace, spectrum and spectrogram to one of four sounds and say what each showed; passes at 80 per cent.",
+     "requires": [
+      "ACOU.5.05",
+      "ACOU.5.09",
+      "ACOU.5.11"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 13 'Short questions: Matching waveforms with spectra; soundtraces with sonograms', PB pp. 34-39"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.6",
+   "title": "Resonance and damping",
+   "summary": "Why things ring at their own frequencies, how quickly they stop, and how rooms, pipes and bottles resonate.",
+   "interactive": "A mass-spring and string model lets you change mass, stiffness and damping, strike it, and see its ringing trace and its resonance peak together. A drive slider sweeps a force through the natural frequency while a response curve draws itself, so Q and bandwidth can be measured by dragging markers. Pipe and bottle labs use the same controls with air columns, and code checks every predicted frequency against the model.",
+   "lessons": [
+    {
+     "id": "ACOU.6.01",
+     "title": "Natural frequency: mass and springiness",
+     "teaches": "Anything with mass and springiness has a natural frequency at which it vibrates when struck; more mass lowers it and more stiffness raises it.",
+     "does": "lab",
+     "interaction": "C-MODEL + C-QUIZ: change mass and stiffness and strike; predict the new natural frequency before code measures it, passing within 10 per cent.",
+     "requires": [
+      "ACOU.1.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 1 'Simple Harmonic Motion and the Sine Wave', pdf pp. 27-29",
+      "Everest and Pohlmann 2022, ch. 5 'Resonance', pdf pp. 163-165"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.02",
+     "title": "Damping: how ringing dies away",
+     "teaches": "Friction and radiation drain energy, so free vibration fades; heavy damping stops it fast, light damping lets it ring.",
+     "does": "lab",
+     "interaction": "C-MODEL + C-SCOPE: raise and lower damping and watch the ring die away; match a target decay time, checked within 10 per cent.",
+     "requires": [
+      "ACOU.6.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Resonance', pdf pp. 163-165",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 20 'Short questions: Damping and Q', PB pp. 57"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.03",
+     "title": "Driving a resonator",
+     "teaches": "Push a resonator at different rates and it answers most strongly at its natural frequency; a small push there gives a large swing.",
+     "does": "lab",
+     "interaction": "C-MODEL + C-SPECTRUM: sweep a driving force through a resonator and watch the response rise; mark the frequency of the biggest swing, checked against the model.",
+     "requires": [
+      "ACOU.6.01"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 16 'Driven damped oscillator', PB pp. 47-48",
+      "Everest and Pohlmann 2022, ch. 5 'Resonance', pdf pp. 163-165"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.04",
+     "title": "Q: how sharp a resonance is",
+     "teaches": "Q measures how narrow a resonance peak is and how long it rings; high Q means a narrow peak and a long ring.",
+     "does": "lab",
+     "interaction": "C-MODEL + C-CURVE: drag markers to measure a resonance's bandwidth and work out its Q; code checks your Q within 10 per cent.",
+     "requires": [
+      "ACOU.6.02",
+      "ACOU.6.03"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 20 'Short questions: Damping and Q; Q & decibels', PB pp. 57",
+      "Howard and Angus 2009, §1.7.2 'Filter time responses', pp. 65-69"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.05",
+     "title": "A narrow resonance rings",
+     "teaches": "A click through a narrow band-pass becomes a pitched ping; narrower bandwidth means longer ringing, the same trade-off as in the spectrum lessons.",
+     "does": "synth",
+     "interaction": "C-RACK + C-SCOPE: send a click through a band-pass and narrow it until it pings; match a target ring time by setting bandwidth, scored by code.",
+     "requires": [
+      "ACOU.6.04",
+      "ACOU.5.08"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.7.2-1.7.3 'Filter time responses; Time responses of acoustic systems', pp. 65-69",
+      "Puckette 2006, §8.3-8.4 'Designing filters; Applications', pp. 246-249"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.06",
+     "title": "Standing waves in a pipe",
+     "teaches": "A wave reflecting between the ends of a pipe sets up standing waves at fixed frequencies that depend on the length.",
+     "does": "lab",
+     "interaction": "C-WAVESIM: change a pipe's length and watch standing waves form; set the length that sounds a target note, checked within a quarter tone.",
+     "requires": [
+      "ACOU.2.02",
+      "ACOU.1.11"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Resonance in a Pipe', pdf pp. 380-384",
+      "Howard and Angus 2009, §1.5.7 'Standing waves at hard boundaries (modes)', pp. 49-53",
+      "Heller 2013, §1.3 'Propagation of Sound in Pipes', pp. 16-19"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.07",
+     "title": "Open and closed ends",
+     "teaches": "A pipe closed at one end resonates at odd multiples of its lowest note; open or closed at both ends, at all multiples.",
+     "does": "quiz",
+     "interaction": "C-WAVESIM + C-QUIZ: compare an open and a closed pipe's harmonics, then predict which multiples each pipe has; checked by code.",
+     "requires": [
+      "ACOU.6.06"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.5.8 'Standing waves at other boundaries', pp. 53-55",
+      "Heller 2013, §1.3 'Reflection of Sound at a Closed End; at an Open End', pp. 17-19"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.08",
+     "title": "Helmholtz resonators: the bottle note",
+     "teaches": "A volume of air with a neck acts as a spring with a plug of air as the mass, giving a single low resonance; blow across a bottle to hear it.",
+     "does": "lab",
+     "interaction": "C-MODEL + C-SPECTRUM: blow across a bottle into the microphone, or use the model; code measures the note and compares it with your Helmholtz estimate.",
+     "requires": [
+      "ACOU.6.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 12 'Helmholtz (Volume) Resonators', pdf pp. 355-359",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 18 'Simulation of a Helmholtz resonator', PB pp. 50-51",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 19 'Four Helmholtz resonators', PB pp. 52-53"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.09",
+     "title": "Scale a jar up to a room",
+     "teaches": "Work out a jar's Helmholtz note, then scale every dimension by a hundred and find that a room with an open window resonates at a few hertz.",
+     "does": "quiz",
+     "interaction": "C-QUIZ: work out a jar's Helmholtz note, then scale every size up a hundred times to a room; code checks both answers within 10 per cent.",
+     "requires": [
+      "ACOU.6.08"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 20 'Short questions: Jar room', PB pp. 57-58"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.10",
+     "title": "A boom car outside your window",
+     "teaches": "Use resonance to explain why one bass note from a car outside is much louder indoors than another, and why opening a second window changes it.",
+     "does": "quiz",
+     "interaction": "C-ROOM + C-QUIZ: play a car-bass sweep into a modelled room with a window; explain which notes swell and what opening a second window does.",
+     "requires": [
+      "ACOU.6.09"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 20 'Short questions: Inside the car; Boom car acoustics', PB pp. 58"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.11",
+     "title": "The ear canal is a quarter-wave pipe",
+     "teaches": "Your ear canal is a tube closed by the eardrum, so it resonates around 3 kHz and lifts that region of every sound you hear.",
+     "does": "read",
+     "interaction": "C-READ + C-WAVESIM + C-QUIZ: a drawn ear canal as a quarter-wave pipe; set its length and work out its resonance near 3 kHz, checked by code.",
+     "requires": [
+      "ACOU.6.07"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 4 'The Outer Ear-Auditory Canal', pdf pp. 89-90"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.12",
+     "title": "Filters are designed resonances",
+     "teaches": "Low-pass, high-pass, band-pass and band-reject filters shape a spectrum the way resonances do; crossovers and equalisers are built from them.",
+     "does": "read",
+     "interaction": "C-READ + C-CURVE + C-QUIZ: drag filter curves and match low-pass, high-pass, band-pass and band-reject to their shapes; code checks each.",
+     "requires": [
+      "ACOU.6.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Audio Filters', pdf pp. 165-169",
+      "Howard and Angus 2009, §1.7.1 'Filters and filter types', pp. 64-65"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.6.13",
+     "title": "Checkpoint: resonance",
+     "teaches": "Predict natural frequencies, ring times and Q, and explain bottle notes, pipe notes and a car's bass in a room.",
+     "does": "quiz",
+     "interaction": "C-QUIZ: predict natural frequencies, ring times and Q, and explain bottle notes, pipe notes and a car's bass in a room; passes at 80 per cent.",
+     "requires": [
+      "ACOU.6.05",
+      "ACOU.6.07",
+      "ACOU.6.10",
+      "ACOU.6.12"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 21 'Quiz questions: Resonance; Helmholtz resonator', PB pp. 61-63"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.7",
+   "title": "Sound in the open: spreading, diffraction, refraction",
+   "summary": "How sound behaves before walls get involved: spreading loss, bending round things, bending in air.",
+   "interactive": "A top-down outdoor field shows a source with expanding wavefronts and a level map that updates as you drag the listener, barriers and gaps. Sliders change frequency, air temperature layers and wind, so you can watch sound bend round a wall or curve back down at night. Each step asks for a predicted level in decibels or a yes or no on shadowing, and code checks it against the simulation.",
+   "lessons": [
+    {
+     "id": "ACOU.7.01",
+     "title": "The free field and the point source",
+     "teaches": "Far from any surface, a small source sends sound out in expanding spheres; this ideal free field is the starting point for every room calculation.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: watch a point source send out spheres with no surfaces near; a quiz checks what a free field is and when it applies.",
+     "requires": [
+      "ACOU.1.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 3 'The Free Field; Sound Divergence', pdf pp. 74-77"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.02",
+     "title": "The inverse square law: minus 6 dB per doubling",
+     "teaches": "In a free field the intensity falls with the square of distance, so each doubling of distance drops the level about 6 dB.",
+     "does": "lab",
+     "interaction": "C-WAVESIM + C-METER: drag the listener from 1 m to 8 m and read the level at each doubling; predict each drop first, checked within 1 dB.",
+     "requires": [
+      "ACOU.7.01",
+      "ACOU.3.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 3 'Sound Intensity and Pressure in the Free Field', pdf pp. 77-80",
+      "Howard and Angus 2009, §1.4 'The Inverse Square Law', pp. 36-39",
+      "Heller 2013, §2.2 'Falloff with Distance from the Source', pp. 23-25"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.03",
+     "title": "Line sources fall off more slowly",
+     "teaches": "A long row of sources, like a busy road, spreads as a cylinder and loses about 3 dB per doubling of distance instead of 6.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: compare a point source and a line source on the level map; predict the drop per doubling for each, checked by code.",
+     "requires": [
+      "ACOU.7.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 3 'Free-Field Sound Divergence', pdf pp. 80"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.04",
+     "title": "Near field and far field",
+     "teaches": "Very close to a large source the level jumps about unpredictably; the inverse square law only works once you are further away than the source is big.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: move a microphone close to a large source and watch levels jump about; mark where the inverse square law starts to work.",
+     "requires": [
+      "ACOU.7.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 3 'Sound Fields in Enclosed Spaces', pdf pp. 81",
+      "Howard and Angus 2009, §1.4 'The Inverse Square Law', pp. 39"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.05",
+     "title": "Boundaries add level: half-space and corners",
+     "teaches": "A source on the floor radiates into half the space and gains about 3 dB in power; each extra nearby boundary adds more, mostly at low frequencies.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: place a source in open space, on a floor and in a corner; predict the level gain each time, checked by code.",
+     "requires": [
+      "ACOU.7.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 3 'Hemispherical Field and Propagation', pdf pp. 83-84",
+      "Howard and Angus 2009, §1.4.1 'The effect of boundaries', pp. 39-40"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.06",
+     "title": "Diffraction: sound bends round obstacles",
+     "teaches": "Waves spread round edges and through openings; every point on a wavefront acts like a new small source (Huygens).",
+     "does": "lab",
+     "interaction": "C-WAVESIM: send a wave through an opening and watch the small wavelets spread; set the opening size that gives a target spread, checked by code.",
+     "requires": [
+      "ACOU.2.09"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 7 'Diffraction and Wavefront Propagation; and Wavelength', pdf pp. 190-191",
+      "Howard and Angus 2009, §1.5.9 'Sound diffraction', pp. 55-58",
+      "Heller 2013, §2.7 'Diffraction', pp. 34-37"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.07",
+     "title": "Big objects cast shadows, small ones do not",
+     "teaches": "An obstacle much larger than the wavelength casts a sound shadow; one much smaller is almost invisible, which is why bass ignores furniture.",
+     "does": "lab",
+     "interaction": "C-WAVESIM + C-QUIZ: change frequency behind a barrier and watch its shadow form or vanish; then judge six object-and-pitch cases.",
+     "requires": [
+      "ACOU.7.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 7 'Diffraction by Obstacles', pdf pp. 191-196",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 3 'Tsunami', PB pp. 12-13"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.08",
+     "title": "Gaps and slits leak sound",
+     "teaches": "Sound pours through openings and spreads out behind them, so a small gap in a wall or barrier lets through far more than its size suggests.",
+     "does": "lab",
+     "interaction": "C-WAVESIM + C-METER: open a small gap in a wall and read the level behind it; predict the leak before code shows it.",
+     "requires": [
+      "ACOU.7.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 7 'Diffraction by Apertures; by a Slit', pdf pp. 196-200",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 1 'Narrow escape', PB pp. 9"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.09",
+     "title": "Diffraction round heads and speaker cabinets",
+     "teaches": "Your head and a speaker cabinet are about the size of mid-range wavelengths, so diffraction round them shapes what you hear and what a speaker sends out.",
+     "does": "read",
+     "interaction": "C-READ + C-WAVESIM + C-QUIZ: see wavefronts bend round a head and a speaker cabinet; pick the frequency band most affected, checked by code.",
+     "requires": [
+      "ACOU.7.07"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 7 'Diffraction around the Human Head; by Loudspeaker Cabinet Edges', pdf pp. 200-203",
+      "Howard and Angus 2009, §6.7 'Reduction of Enclosure Diffraction Effects', pp. 358-362"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.10",
+     "title": "Refraction: sound bends in warm and cold air",
+     "teaches": "Sound travels faster in warm air, so temperature layers tilt wavefronts and bend sound up or down; wind gradients do something similar.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: add warm and cold air layers and wind, and watch sound bend; predict up or down for four set-ups, checked by code.",
+     "requires": [
+      "ACOU.1.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 8 'The Nature of Refraction; Refraction in the Atmosphere', pdf pp. 206-213",
+      "Howard and Angus 2009, §1.5.2 'Sound refraction', pp. 42-44",
+      "Heller 2013, §2.6 'Refraction', pp. 32-34"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.11",
+     "title": "Why an outdoor party carries at night",
+     "teaches": "On a still evening cool air near the ground bends sound back down, so music carries much further than at midday; downwind it carries further too.",
+     "does": "quiz",
+     "interaction": "C-WAVESIM + C-QUIZ: compare a midday and a still-night temperature profile over a field; choose why the party carries, checked by code.",
+     "requires": [
+      "ACOU.7.10"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 8 'Refraction in the Atmosphere', pdf pp. 209-213",
+      "Everest and Pohlmann 2022, ch. 8 'Key Points', pdf pp. 216"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.12",
+     "title": "Air soaks up the highs over distance",
+     "teaches": "Over long paths the air itself absorbs high frequencies, above about 2 kHz, so distant sound gets duller as well as quieter.",
+     "does": "read",
+     "interaction": "C-SPECTRUM + C-QUIZ: hear and see music after 10 m to 1 km of air; predict which band drops most, checked by code.",
+     "requires": [
+      "ACOU.7.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Air Absorption', pdf pp. 269-270",
+      "Everest and Pohlmann 2022, ch. 12 'Sound Absorption in Air', pdf pp. 339-340",
+      "Howard and Angus 2009, §6.1.23 'The effect of air absorption', pp. 321"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.13",
+     "title": "Rays, mirrors and the corner reflector",
+     "teaches": "At short wavelengths sound can be drawn as rays; a corner of three surfaces sends sound straight back to where it came from.",
+     "does": "read",
+     "interaction": "C-ROOM + C-QUIZ: draw rays off flat surfaces and a three-surface corner; predict where the corner sends sound, checked by code.",
+     "requires": [
+      "ACOU.7.06"
+     ],
+     "sources": [
+      "Heller 2013, §2.9 'Ray Tracing; Corner (Retro-) Reflector', pp. 39-43",
+      "Everest and Pohlmann 2022, ch. 6 'Corner Reflectors', pdf pp. 180"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.14",
+     "title": "Seeing sound: schlieren and ripple tanks",
+     "teaches": "Pictures of sound waves in air and simulations of ripples make spreading, diffraction and interference visible.",
+     "does": "lab",
+     "interaction": "C-WAVESIM + C-QUIZ: run ripple views of spreading, diffraction and interference; label which effect each moving picture shows.",
+     "requires": [
+      "ACOU.7.06"
+     ],
+     "sources": [
+      "Heller 2013, §2.8 'Schlieren Photography', pp. 38",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 1 'Narrow escape (Ripple simulation)', PB pp. 9"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.7.15",
+     "title": "Checkpoint: sound in the open",
+     "teaches": "Predict level at distance, say what a barrier or gap will do at bass and treble, and explain why sound carries further at night.",
+     "does": "quiz",
+     "interaction": "C-QUIZ: predict level at distance, what a barrier or gap does to bass and treble, and night-time carry; passes at 80 per cent.",
+     "requires": [
+      "ACOU.7.02",
+      "ACOU.7.05",
+      "ACOU.7.08",
+      "ACOU.7.11"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 3 'Key Points', pdf pp. 84",
+      "Everest and Pohlmann 2022, ch. 7 'Key Points', pdf pp. 204",
+      "Everest and Pohlmann 2022, ch. 8 'Key Points', pdf pp. 216"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.8",
+   "title": "Reflection, absorption and diffusion",
+   "summary": "What surfaces do to sound: bounce it, soak it up or scatter it.",
+   "interactive": "A room cross-section shows rays or wavefronts striking a surface you can swap between hard, absorbing, curved and diffusing. A chart shows how much the surface reflects, absorbs or scatters at each frequency, and you hear a clap off it. You pick a material or build an absorber with thickness and air-gap sliders, and code computes the absorption curve and checks it reaches the target band.",
+   "lessons": [
+    {
+     "id": "ACOU.8.01",
+     "title": "Specular reflection",
+     "teaches": "Sound hitting a hard flat surface that is large compared with the wavelength leaves at the same angle it arrived, like light from a mirror.",
+     "does": "lab",
+     "interaction": "C-ROOM: aim a source at a flat wall and drag the listener to where the reflection lands; code checks the angle within 5 degrees.",
+     "requires": [
+      "ACOU.7.13"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 6 'Specular Reflections', pdf pp. 171-174",
+      "Heller 2013, §2.5 'Reflection', pp. 29-31",
+      "Howard and Angus 2009, §1.5.4 'Sound reflection from hard boundaries', pp. 44-46"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.02",
+     "title": "Pressure doubles at a hard wall",
+     "teaches": "Right at a rigid wall the arriving and reflected waves add, doubling the pressure; this is why bass builds up at walls and in corners.",
+     "does": "read",
+     "interaction": "C-WAVESIM + C-QUIZ: move a probe toward a hard wall and watch the pressure double; predict the level gain at the wall, checked by code.",
+     "requires": [
+      "ACOU.8.01",
+      "ACOU.4.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 6 'Doubling of Pressure at Reflection', pdf pp. 175",
+      "Howard and Angus 2009, §1.5.4 'Sound reflection from hard boundaries', pp. 44-46"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.03",
+     "title": "Convex surfaces scatter, concave ones focus",
+     "teaches": "A bulging surface spreads reflections out; a hollow one gathers them to a hot spot, which is how domes and whispering galleries work.",
+     "does": "read",
+     "interaction": "C-ROOM + C-QUIZ: swap a flat wall for bulging and hollow shapes and see rays spread or focus; click the focus spot, checked by code.",
+     "requires": [
+      "ACOU.8.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 6 'Reflections from Convex, Concave and Parabolic Surfaces; Whispering Galleries', pdf pp. 175-180"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.04",
+     "title": "Flutter echo between parallel walls",
+     "teaches": "A clap between two parallel hard walls bounces back and forth as a fast buzzing flutter; clap in a hallway to hear it.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-SCOPE: clap between two parallel walls and see the flutter train; work out the repeat time from the spacing, checked within 10 per cent.",
+     "requires": [
+      "ACOU.8.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 6 'Flutter Echoes', pdf pp. 174",
+      "Everest and Pohlmann 2022, ch. 14 'Flutter Echo', pdf pp. 451-452"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.05",
+     "title": "When a reflection is heard as colour, space or echo",
+     "teaches": "A single reflection can change tone, add spaciousness, shift the image or be heard as a separate echo, depending on its delay, level and direction.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-ABX: change one reflection's delay and level and say whether you hear colour, space or echo; the app logs where each change happens for you.",
+     "requires": [
+      "ACOU.8.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 6 'Perception of Sound Reflections', pdf pp. 183-188",
+      "Everest and Pohlmann 2022, ch. 4 'Perception of Reflected Sound', pdf pp. 121-123"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.06",
+     "title": "Absorption coefficient and sabins",
+     "teaches": "Each material absorbs a fraction of the sound that hits it, from 0 to 1 and different at each frequency; area times coefficient gives absorption in sabins.",
+     "does": "quiz",
+     "interaction": "C-QUIZ: work out sabins from areas and coefficients for four materials in several bands; code checks each within 5 per cent.",
+     "requires": [
+      "ACOU.8.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 12 'Dissipation of Sound Energy; Absorption Coefficients', pdf pp. 306-310",
+      "Howard and Angus 2009, §1.5.3 'Sound absorption', pp. 44"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.07",
+     "title": "How absorption is measured, and what NRC hides",
+     "teaches": "Coefficients come from reverberation rooms or impedance tubes; the single-number NRC averages four mid bands and says nothing about bass.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: compare coefficient charts for two materials with the same NRC; pick which helps bass, checked by code.",
+     "requires": [
+      "ACOU.8.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 12 'Reverberation Chamber, Impedance Tube and Tone-Burst Methods', pdf pp. 310-316"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.08",
+     "title": "Porous absorbers",
+     "teaches": "Fibreglass, mineral wool and open foam turn sound into heat by friction as air moves through their pores; they work well at mid and high frequencies.",
+     "does": "read",
+     "interaction": "C-READ + C-CURVE + C-QUIZ: see drawn absorption curves for fibreglass, mineral wool and foam; mark where each works well, checked by code.",
+     "requires": [
+      "ACOU.8.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 12 'Mid/High-Frequency Absorption by Porosity; Glass-Fiber; Open-Cell Foams', pdf pp. 317-328",
+      "Howard and Angus 2009, §6.3.1 'Porous absorbers', pp. 339-341"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.09",
+     "title": "Thickness and air gap: the quarter-wave rule",
+     "teaches": "A porous absorber works best where air moves most, a quarter wavelength from the wall, so thicker panels and an air gap behind reach lower frequencies.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-CURVE: change panel thickness and air gap and watch the absorption curve move down; reach a target low frequency, checked by code.",
+     "requires": [
+      "ACOU.8.08",
+      "ACOU.2.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 12 'Effect of Thickness; of Airspace; of Density', pdf pp. 323-326",
+      "Everest and Pohlmann 2022, ch. 12 'Mounting of Absorbents', pdf pp. 316-317"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.10",
+     "title": "Panel absorbers for the low end",
+     "teaches": "A sealed panel over an air space vibrates at a low resonance and absorbs a band of bass; filling the space with fibre widens the band.",
+     "does": "read",
+     "interaction": "C-READ + C-CURVE + C-QUIZ: drag a panel absorber's mass and air depth to tune its resonance; predict the band it absorbs, checked within 10 per cent.",
+     "requires": [
+      "ACOU.8.06",
+      "ACOU.6.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 12 'Panel (Diaphragmatic) Absorbers', pdf pp. 340-348",
+      "Howard and Angus 2009, §6.3.2 'Resonant absorbers', pp. 341-343"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.11",
+     "title": "Helmholtz, perforated and slat absorbers",
+     "teaches": "Holes or slots over a cavity form many small Helmholtz resonators that absorb a chosen band, useful against a single room mode.",
+     "does": "read",
+     "interaction": "C-READ + C-CURVE + C-QUIZ: set hole size and cavity depth to aim a slotted absorber at a given room mode; checked within 10 per cent.",
+     "requires": [
+      "ACOU.8.10",
+      "ACOU.6.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 12 'Helmholtz Resonators; Perforated Panel Absorbers; Slat Absorbers', pdf pp. 355-369",
+      "Howard and Angus 2009, §6.3.3-6.3.4 'Helmholtz absorbers; Wideband absorbers', pp. 343"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.12",
+     "title": "People, carpet, drapes and air as absorbers",
+     "teaches": "Audiences, carpets and curtains absorb mostly mids and highs; too much of them leaves a room dull and boomy.",
+     "does": "read",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: add people, carpet and drapes to a modelled room; predict which bands lose most reverb before code shows them.",
+     "requires": [
+      "ACOU.8.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 12 'Drapes; Carpet; Sound Absorption by People; in Air', pdf pp. 328-340"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.13",
+     "title": "Diffusion: scattering instead of soaking up",
+     "teaches": "A diffuser breaks one strong reflection into many weaker ones spread in angle and time, keeping energy in the room without a single echo.",
+     "does": "read",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: replace a mirror reflection with a diffuser and see many weaker paths appear; a quiz checks how this differs from absorption.",
+     "requires": [
+      "ACOU.8.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 9 'The Perfectly Diffuse Sound Field; Geometrical Irregularities', pdf pp. 217-230",
+      "Howard and Angus 2009, §6.4.1-6.4.2 'How diffusers work; Discussion', pp. 346-348"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.14",
+     "title": "Schroeder diffusers",
+     "teaches": "Rows of wells of carefully chosen depths, a quadratic residue sequence, scatter sound evenly over a designed band; well depth sets the lowest frequency.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: work out Schroeder well depths for a target lowest frequency; code checks each depth within 10 per cent.",
+     "requires": [
+      "ACOU.8.13",
+      "ACOU.4.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 14 'Reflection Phase-Grating; Quadratic Residue; Primitive Root Diffusers', pdf pp. 436-446",
+      "Howard and Angus 2009, §6.4.3 'Amplitude reflection gratings', pp. 348-351",
+      "Howard and Angus 2009, §A6.2 'Application to Diffuser Design', pp. 464"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.15",
+     "title": "Measuring how well a surface diffuses",
+     "teaches": "A diffusion coefficient compares scattered and mirror-direction energy; diffusers can be tested and compared rather than taken on looks.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: read drawn polar plots of a flat panel and two diffusers; rank them by diffusion, checked by code.",
+     "requires": [
+      "ACOU.8.14"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 14 'Measuring Diffusion Efficiency', pdf pp. 459-463"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.8.16",
+     "title": "Checkpoint: surfaces",
+     "teaches": "Choose between reflection, absorption and diffusion for six surfaces in a room, and say which absorber type reaches which frequencies.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-ROOM: choose reflection, absorption or diffusion for six surfaces and match absorber types to frequency bands; passes at 80 per cent.",
+     "requires": [
+      "ACOU.8.04",
+      "ACOU.8.09",
+      "ACOU.8.11",
+      "ACOU.8.13"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 12 'Key Points', pdf pp. 376-378",
+      "Everest and Pohlmann 2022, ch. 6 'Key Points', pdf pp. 188-189"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.9",
+   "title": "Reverberation",
+   "summary": "How sound builds up and dies away in a room, how to measure it and what it does to music and speech.",
+   "interactive": "A room lab shows a top-down room and its impulse response: direct sound, early reflections and the tail, drawn as a decay plot in decibels that you can zoom and read. Change the room's size and materials and the reverberation time is recomputed and heard, or record a balloon pop or clap to measure a real room. Code fits the decay slope and gives RT60 per octave band; whether a room sounds right for music is left to your ears, with references.",
+   "lessons": [
+    {
+     "id": "ACOU.9.01",
+     "title": "Direct sound, early reflections and the tail",
+     "teaches": "In a room you hear the direct sound first, then a few distinct early reflections, then a dense tail of later reflections that fades away.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-SCOPE: play a click and mark the direct sound, early reflections and tail on the impulse response; code checks each mark's time.",
+     "requires": [
+      "ACOU.8.01"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §6.1.1-6.1.4 'The direct sound; Early reflections; The reverberant sound', pp. 279-288",
+      "Everest and Pohlmann 2022, ch. 11 'Growth and Decay of Sound in a Room', pdf pp. 258-263"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.02",
+     "title": "Growth and decay of sound in a room",
+     "teaches": "When a source starts, sound builds up to a steady level; when it stops, the room decays; we notice the decay far more than the build-up.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-METER: start and stop a noise in a modelled room and watch build-up and decay; a quick question checks which one you notice more.",
+     "requires": [
+      "ACOU.9.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Growth of Sound; Decay of Sound; Idealized Growth and Decay', pdf pp. 259-263"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.03",
+     "title": "RT60: the reverberation time",
+     "teaches": "RT60 is the time a sound takes to fall by 60 dB after it stops; it is the most used number for a room.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-QUIZ: read a decay plot and mark where it has fallen 60 dB; code checks your RT60 within 10 per cent.",
+     "requires": [
+      "ACOU.9.02",
+      "ACOU.3.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Calculating Reverberation Time', pdf pp. 263-265",
+      "Howard and Angus 2009, §6.1.10 'Reverberation time', pp. 299-300"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.04",
+     "title": "Sabine's equation",
+     "teaches": "Reverberation time grows with room volume and shrinks with total absorption; Sabine's formula estimates it from the room's size and surfaces.",
+     "does": "quiz",
+     "interaction": "C-ROOM + C-QUIZ: work out Sabine's RT60 for a room, then change one material and redo it; code checks both within 10 per cent.",
+     "requires": [
+      "ACOU.9.03",
+      "ACOU.8.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Sabine Equation', pdf pp. 265-268",
+      "Howard and Angus 2009, §6.1.11-6.1.12 'Calculating and predicting reverberation time; room size', pp. 300-304",
+      "Howard and Angus 2009, §A4 'Deriving the Reverberation Time Equation', pp. 451-454"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.05",
+     "title": "Eyring's equation for dead rooms",
+     "teaches": "Sabine overestimates the time in very absorbent rooms; Eyring's version stays accurate when absorption is high.",
+     "does": "read",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: compare Sabine and Eyring estimates for a very dead room against the simulation; pick which is closer, checked by code.",
+     "requires": [
+      "ACOU.9.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Eyring-Norris Equation', pdf pp. 268-269",
+      "Howard and Angus 2009, §6.1.13-6.1.14 'The problem of short reverberation times; A simpler equation', pp. 304-305"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.06",
+     "title": "Mean free path",
+     "teaches": "The average distance sound travels between reflections is four times the volume over the surface area; it links room size to how fast reflections pile up.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: work out the mean free path for three rooms and order them by how fast reflections arrive; checked by code.",
+     "requires": [
+      "ACOU.9.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 6 'Mean Free Path', pdf pp. 181-183",
+      "Everest and Pohlmann 2022, ch. 11 'Key Points', pdf pp. 304"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.07",
+     "title": "Measure a room with a balloon pop",
+     "teaches": "Record an impulse, view the decay in decibels, read the slope and calculate RT60; compare it with a Sabine estimate of the same room.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-ROOM: record a balloon pop or clap, fit the decay slope and compare with a Sabine estimate; code checks your RT60 against its own fit.",
+     "requires": [
+      "ACOU.9.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Measuring Reverberation Time: Impulse Sources; Measurement Procedure', pdf pp. 270-274",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 40 'Soundspace investigations', PB pp. 109-110"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.08",
+     "title": "Reverberation time changes with frequency",
+     "teaches": "Most materials absorb unevenly, so a room can ring long in the bass and short in the treble; you need RT60 per octave band.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-SPECTRUM: view RT60 per octave band for a modelled room; swap materials to flatten it to a target, checked by code.",
+     "requires": [
+      "ACOU.9.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Frequency Effect; Reverberation Characteristic', pdf pp. 280-284",
+      "Howard and Angus 2009, §6.1.16-6.1.17 'Reverberation time variation with frequency; mixed surfaces', pp. 308-312",
+      "Howard and Angus 2009, §A5 'Reverberation Time Equation for Different Frequencies and Surfaces', pp. 455-458"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.09",
+     "title": "Decay traces, beats and modes",
+     "teaches": "In small rooms low-frequency decays are uneven and wobbly because a few modes dominate; measurements change with microphone position.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-SPECTRO: move a microphone round a small room and watch low-band decays wobble; mark the mode that dominates, checked by code.",
+     "requires": [
+      "ACOU.9.07",
+      "ACOU.10.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Reverberation and Normal Modes; Analysis of Decay Traces; Mode Decay Variations', pdf pp. 274-281",
+      "Everest and Pohlmann 2022, ch. 9 'Decay Beats; Exponential Decay', pdf pp. 220-223"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.10",
+     "title": "Critical distance",
+     "teaches": "Close to a source the direct sound wins; far away the reverberant sound wins; the critical distance is where they are equal.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-METER: drag the listener until direct and reverberant levels match; code checks your critical distance within 10 per cent.",
+     "requires": [
+      "ACOU.9.04",
+      "ACOU.7.02"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §6.1.6-6.1.9 'The balance of reverberant to direct sound; critical distance; source directivity', pp. 289-299",
+      "Everest and Pohlmann 2022, ch. 3 'Sound Fields in Enclosed Spaces', pdf pp. 80-83"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.11",
+     "title": "Early decay time and the initial time-delay gap",
+     "teaches": "How fast the first 10 dB of decay happens, and the gap between the direct sound and the first reflections, shape how big and close a room feels.",
+     "does": "read",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: read early decay time and the initial gap from two impulse responses; pick which room feels closer, checked by code.",
+     "requires": [
+      "ACOU.9.03"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §6.1.20 'Early decay time', pp. 316",
+      "Everest and Pohlmann 2022, ch. 11 'Initial Time-Delay Gap', pdf pp. 295-296"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.12",
+     "title": "Lateral reflections and spaciousness",
+     "teaches": "Reflections arriving from the sides in the first tens of milliseconds widen the sound and give a sense of envelopment.",
+     "does": "read",
+     "interaction": "C-READ + C-ROOM + C-ABX: move early reflections from front to sides and hear the width change; a quiz checks the timing window for spaciousness.",
+     "requires": [
+      "ACOU.9.01",
+      "ACOU.8.05"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §6.1.21 'Lateral reflections', pp. 317",
+      "Everest and Pohlmann 2022, ch. 6 'Perception of Spaciousness, Images, and Echoes', pdf pp. 186-188"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.13",
+     "title": "Reverberation and speech",
+     "teaches": "Too much reverberation smears speech because the tails of loud vowels cover the quieter consonants that follow.",
+     "does": "read",
+     "interaction": "C-READ + C-SPECTRO + C-ABX: hear speech with rising reverberation and see consonants buried on the spectrogram; a quiz checks why clarity drops.",
+     "requires": [
+      "ACOU.9.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Influence of Reverberation on Speech', pdf pp. 287-289",
+      "Howard and Angus 2009, §7.5.2 'The effect of reverberation on intelligibility', pp. 403-404"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.14",
+     "title": "Reverberation and music: how long is right",
+     "teaches": "Ideal reverberation time depends on room size and use: short for speech and mixing, longer for orchestras, often with a bass rise for warmth.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: match target RT60s to a mix room, a club and a concert hall on a drawn chart; checked by code, with taste left to you.",
+     "requires": [
+      "ACOU.9.08"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Influence of Reverberation on Music; Optimum Reverberation Time; Bass Rise', pdf pp. 289-296",
+      "Howard and Angus 2009, §6.1.18-6.1.19 'Reverberation time design; Ideal characteristics', pp. 312-316"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.15",
+     "title": "Coupled spaces and double-slope decays",
+     "teaches": "Two connected rooms with different reverberation give a decay that drops fast and then hangs on, a sound designers sometimes want and sometimes fight.",
+     "does": "read",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: join two rooms and watch a double-slope decay form; mark the bend in the decay, checked by code.",
+     "requires": [
+      "ACOU.9.07"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Acoustically Coupled Spaces; Electroacoustically Coupled Spaces', pdf pp. 285-286"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.16",
+     "title": "Reverberation faults",
+     "teaches": "Learn the common faults: flutter, echoes, uneven decay and colouration, and what in the room causes each.",
+     "does": "read",
+     "interaction": "C-READ + C-ABX + C-QUIZ: hear four faulty rooms and name flutter, echo, uneven decay or colouration; passes at three of four.",
+     "requires": [
+      "ACOU.9.08",
+      "ACOU.8.04"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §6.1.15 'Reverberation faults', pp. 305-308"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.17",
+     "title": "Artificial reverberation and impulse responses",
+     "teaches": "Digital reverbs imitate a room's build-up and decay; convolution reverbs apply a measured impulse response so you can hear a room that is not there.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-ABX: put a dry loop through three impulse responses and match each result to its room picture; checked by code.",
+     "requires": [
+      "ACOU.9.01",
+      "ACOU.11.12"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Artificial Reverberation', pdf pp. 298-300",
+      "Everest and Pohlmann 2022, ch. App. B 'Room Auralization', pdf pp. 875-893"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.9.18",
+     "title": "Checkpoint: reverberation",
+     "teaches": "Estimate a room's RT60, explain critical distance, and say what reverb time suits a mix room, a club and a concert hall.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-ROOM: estimate a room's RT60, find its critical distance and pick reverb times for three spaces; passes at 80 per cent.",
+     "requires": [
+      "ACOU.9.04",
+      "ACOU.9.10",
+      "ACOU.9.14"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 11 'Key Points', pdf pp. 304-306",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 40 'Soundspace investigations', PB pp. 109-110"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.10",
+   "title": "Room modes and comb filtering",
+   "summary": "Why bass is uneven in small rooms, and what a delayed copy of a sound does to its spectrum.",
+   "interactive": "A room-mode calculator draws a box room with its modes as glowing pressure maps and a chart of where they fall in frequency; type in your own room's size to see its modes. A listener dot can be walked round while a low sine plays, showing the loud spots and the nulls. A comb-filter lab adds a delayed copy to music and draws the notches on the spectrum as you drag the delay.",
+   "lessons": [
+    {
+     "id": "ACOU.10.01",
+     "title": "Standing waves between two walls",
+     "teaches": "Sound bouncing between two parallel walls reinforces itself at frequencies where a whole number of half wavelengths fits between them.",
+     "does": "lab",
+     "interaction": "C-WAVESIM: change the spacing of two walls and find the frequencies where standing waves lock in; code checks your first three within 2 Hz.",
+     "requires": [
+      "ACOU.6.06",
+      "ACOU.8.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Indoor Reflections; Two-Wall Resonance', pdf pp. 384-388",
+      "Howard and Angus 2009, §6.2.1 'Axial modes', pp. 322-324"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.02",
+     "title": "Axial, tangential and oblique modes",
+     "teaches": "A box-shaped room has modes along each length (axial), across pairs of walls (tangential) and through all six surfaces (oblique); axial modes are strongest.",
+     "does": "read",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: view axial, tangential and oblique mode maps and label each type; code checks the labels.",
+     "requires": [
+      "ACOU.10.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Room-Mode Equation', pdf pp. 390-392",
+      "Howard and Angus 2009, §6.2.1-6.2.3 'Axial, tangential and oblique modes', pp. 322-326"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.03",
+     "title": "Calculate your own room's modes",
+     "teaches": "Use the room-mode equation with your room's length, width and height to list its lowest modes and spot ones that pile up.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-QUIZ: enter your room's size, list its lowest modes and flag any that pile up; code checks your list against its own.",
+     "requires": [
+      "ACOU.10.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Mode Calculations-An Example; Experimental Verification', pdf pp. 392-398",
+      "Howard and Angus 2009, §6.2.4 'A universal modal frequency equation', pp. 326"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.04",
+     "title": "Walk the room with a sine",
+     "teaches": "Play a low sine at a mode frequency and walk around: loud at walls and corners, almost gone at the nulls, so where you sit decides your bass.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-METER: play a sine at a mode and walk the listener; mark the loudest and quietest spots, checked against the mode map.",
+     "requires": [
+      "ACOU.10.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Mode Pressure Plots', pdf pp. 406-411",
+      "Everest and Pohlmann 2022, ch. 13 'Key Points', pdf pp. 431-433"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.05",
+     "title": "Mode bandwidth and decay",
+     "teaches": "Each mode is a resonance a few hertz wide that keeps ringing after the note stops, which is why some bass notes boom and hang on.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-SPECTRO: play bass notes on and off a mode and watch the decays; measure the ring time, checked within 10 per cent.",
+     "requires": [
+      "ACOU.10.01",
+      "ACOU.6.04"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Mode Decay; Mode Bandwidth', pdf pp. 398-406",
+      "Howard and Angus 2009, §6.2.6-6.2.8 'The behavior of modes; decay times', pp. 329-334"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.06",
+     "title": "Mode density: why small rooms are lumpy",
+     "teaches": "Modes get closer together as frequency rises and as rooms get bigger; in a small room the lowest modes stand apart and make the bass uneven.",
+     "does": "read",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: grow a room and watch mode density rise; predict whether the bass gets smoother, checked by code.",
+     "requires": [
+      "ACOU.10.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Frequency Regions; Mode Density; Mode Spacing and Timbral Defects', pdf pp. 388-390, 411-416"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.07",
+     "title": "The Schroeder frequency: small against large rooms",
+     "teaches": "Below a crossover frequency a room behaves as separate modes; above it, as rays and reflections; in small studios the change falls roughly between 300 and 500 Hz.",
+     "does": "read",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: work out the Schroeder frequency for two rooms; code checks each within 10 per cent.",
+     "requires": [
+      "ACOU.10.06",
+      "ACOU.9.04"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §6.2.9-6.2.11 'Critical frequency; acoustically large and small rooms', pp. 334-339",
+      "Everest and Pohlmann 2022, ch. 22 'Acoustical Characteristics of Small Studios; Room Modes and Room Volume', pdf pp. 700-703"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.08",
+     "title": "Room proportions: Bolt and Bonello",
+     "teaches": "Rooms whose length, width and height are equal or simple multiples stack their modes; proportion charts and Bonello's test pick better shapes.",
+     "does": "quiz",
+     "interaction": "C-ROOM + C-QUIZ: try room proportions and run Bonello's test on each; pick the better shape, checked by code.",
+     "requires": [
+      "ACOU.10.03",
+      "ACOU.10.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Optimal Room Proportions; Bonello Criterion', pdf pp. 416-422",
+      "Howard and Angus 2009, §6.2.5 'The Bonello criteria', pp. 327-329"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.09",
+     "title": "Splayed walls do not cure modes",
+     "teaches": "Angling walls breaks up flutter and moves modes a little but does not remove them; low-frequency problems need other tools.",
+     "does": "read",
+     "interaction": "C-READ + C-ROOM + C-QUIZ: splay one wall and compare mode maps before and after; a quiz checks what changed and what did not.",
+     "requires": [
+      "ACOU.10.02"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Splaying Room Surfaces; Nonrectangular Rooms', pdf pp. 422-427"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.10",
+     "title": "Controlling problem modes",
+     "teaches": "Bass traps must sit where a mode's pressure is high, usually corners; placement of speakers and listener matters as much as treatment.",
+     "does": "read",
+     "interaction": "C-ROOM + C-QUIZ: place bass traps, speakers and the listener to tame one mode at the seat; code measures the level change you achieved.",
+     "requires": [
+      "ACOU.10.04",
+      "ACOU.8.10"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Controlling Problem Modes; Simplified Axial-Mode Analysis', pdf pp. 427-431",
+      "Everest and Pohlmann 2022, ch. 12 'Reducing Room Modes with Absorbers', pdf pp. 371-373"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.11",
+     "title": "Comb filtering: a sound plus its delayed copy",
+     "teaches": "Adding a sound to a slightly delayed copy cuts a row of evenly spaced notches in its spectrum, shaped like the teeth of a comb.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-ABX: add a delayed copy to noise and watch notches appear; match a target comb by ear and eye, checked within 0.1 ms.",
+     "requires": [
+      "ACOU.4.11",
+      "ACOU.5.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 10 'Comb Filters; Tonal Signals and Comb Filters', pdf pp. 232-238"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.12",
+     "title": "Where the notches fall",
+     "teaches": "The first notch sits at one over twice the delay and the rest repeat every one-over-delay hertz; a 1 ms delay notches 500 Hz, 1.5 kHz and so on.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-SPECTRUM: work out notch frequencies for given delays, then check them on the analyser; code checks each within 5 per cent.",
+     "requires": [
+      "ACOU.10.11"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 10 'Tonal Signals and Comb Filters; Estimating Comb-Filter Response', pdf pp. 233-238, 254-256"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.13",
+     "title": "Combs from reflections in a room",
+     "teaches": "A strong early reflection from a desk, wall or ceiling combs the direct sound at your ears; music and noise show it, steady single tones do not.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-SPECTRUM: drag a desk reflection closer and watch the comb shift at the listener; predict the first notch, checked by code.",
+     "requires": [
+      "ACOU.10.12",
+      "ACOU.8.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 10 'Comb Filtering of Music and Speech; of Direct and Reflected Sound', pdf pp. 238-244"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.14",
+     "title": "When combing is audible",
+     "teaches": "Because hearing's frequency bands are narrow at low frequencies, comb notches can be more audible there; long delays in big halls matter less.",
+     "does": "read",
+     "interaction": "C-READ + C-ABX + C-QUIZ: blind-test combs in the low and high range; a quiz checks why low-frequency combs can be more audible.",
+     "requires": [
+      "ACOU.10.13",
+      "HEAR.3"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 10 'Comb Filters and Critical Bands', pdf pp. 244-247"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.15",
+     "title": "Combs between microphones and between speakers",
+     "teaches": "Two microphones at different distances, or the same sound from two speakers, comb filter each other; six worked examples show how to spot and avoid it.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-SPECTRUM: place two microphones or speakers and read the comb they make; fix it by moving one, checked by notch depth.",
+     "requires": [
+      "ACOU.10.13"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 10 'Comb Filters in Multichannel Playback; in Microphone Placement; Six Examples', pdf pp. 247-254"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.16",
+     "title": "Repetition pitch from regular echoes",
+     "teaches": "A train of evenly spaced echoes, like a clap off a staircase, is heard as a pitch at one over the spacing; a comb filter is the same idea.",
+     "does": "lab",
+     "interaction": "C-ROOM + C-SPECTRUM + C-QUIZ: hear a clap off a staircase and work out the pitch from the echo spacing; code checks within 5 per cent.",
+     "requires": [
+      "ACOU.10.12"
+     ],
+     "sources": [
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 34 'Staircase reflections', PB pp. 99",
+      "Heller 2013, §23.17 'Repetition Pitch', pp. 466-471"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.10.17",
+     "title": "Checkpoint: modes and combs",
+     "teaches": "Find the modes of a room, predict where bass will be weak, and calculate comb notches from a reflection path.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-ROOM: find a room's modes, predict weak bass spots and work out comb notches from a reflection path; passes at 80 per cent.",
+     "requires": [
+      "ACOU.10.04",
+      "ACOU.10.08",
+      "ACOU.10.12",
+      "ACOU.10.15"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 13 'Key Points', pdf pp. 431-433",
+      "Everest and Pohlmann 2022, ch. 10 'Key Points', pdf pp. 256-257"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.11",
+   "title": "Digital audio",
+   "summary": "How sound becomes numbers and back, and the limits and faults that come with it.",
+   "interactive": "A sampling viewer draws a smooth wave with sample dots on top and the rebuilt wave beside it; sliders change sample rate and bit depth and you hear the result. An aliasing lab sweeps a tone past the Nyquist limit and shows the folded tone moving the wrong way on the spectrum. Each step asks for a predicted frequency or noise level, and code checks it before playing the answer.",
+   "lessons": [
+    {
+     "id": "ACOU.11.01",
+     "title": "Sampling: sound as a list of numbers",
+     "teaches": "A converter measures the signal many thousands of times a second and stores each measurement as a number; playback joins them back into a smooth wave.",
+     "does": "read",
+     "interaction": "C-READ + C-SCOPE + C-QUIZ: see a wave turned into sample dots and joined back up; count the samples in one cycle, checked by code.",
+     "requires": [
+      "ACOU.1.04"
+     ],
+     "sources": [
+      "Puckette 2006, §3.1 'The sampling theorem', pp. 59-61",
+      "Everest and Pohlmann 2022, ch. 5 'Dynamic Range of Speech and Music', pdf pp. 146-147"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "ACOU.11.02",
+     "title": "The sampling theorem and the Nyquist limit",
+     "teaches": "A sample rate can only hold frequencies below half its value; 44.1 kHz holds up to about 22 kHz.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: set several sample rates and enter the highest frequency each can hold; code checks each answer.",
+     "requires": [
+      "ACOU.11.01",
+      "ACOU.2.01"
+     ],
+     "sources": [
+      "Puckette 2006, §3.1 'The sampling theorem', pp. 59-61"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.11.03",
+     "title": "Foldover: aliasing",
+     "teaches": "A frequency above half the sample rate does not vanish; it folds back down as a false tone that moves the wrong way when the pitch bends.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-QUIZ: sweep a tone past the Nyquist limit and watch the alias fold back; predict the alias for three tones, checked by code.",
+     "requires": [
+      "ACOU.11.02",
+      "ACOU.5.11"
+     ],
+     "sources": [
+      "Puckette 2006, §3.1 'The sampling theorem', pp. 59-61",
+      "Puckette 2006, §3.10 'Examples: foldover', pp. 78"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.11.04",
+     "title": "Bit depth: each bit is about 6 dB",
+     "teaches": "Each sample is rounded to the nearest available step; every extra bit halves the step and lowers the rounding noise by about 6 dB, so 16 bits gives about 96 dB.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-METER: lower the bit depth step by step and read the noise floor; predict it for each step, checked within 2 dB.",
+     "requires": [
+      "ACOU.11.01",
+      "ACOU.3.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Dynamic Range of Speech and Music (Table 5-1)', pdf pp. 146-147",
+      "Howard and Angus 2009, §7.8.9 'Quantization and adaptive quantization', pp. 429-432",
+      "Dattorro 1997, 'Effect Design Part 1 (bit depth and noise)', pp. 20-24"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.11.05",
+     "title": "Dither: noise that removes distortion",
+     "teaches": "Adding a little random noise before reducing bit depth turns the rounding error into smooth hiss instead of distortion that follows the music.",
+     "does": "lab",
+     "interaction": "C-ABX + C-SPECTRUM: reduce a slow fade to 8 bits with and without dither; tell them apart by ear and see the distortion turn into hiss.",
+     "requires": [
+      "ACOU.11.04"
+     ],
+     "sources": [
+      "Katz 2002, ch. 4 'Wordlengths and Dither', pdf pp. 45-60",
+      "Howard and Angus 2009, §7.8.9 'Quantization and adaptive quantization', pp. 429"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "ACOU.11.06",
+     "title": "dBFS, headroom and the digital ceiling",
+     "teaches": "Digital level is measured down from full scale, 0 dBFS, above which nothing can go; headroom is the room you leave below it.",
+     "does": "lab",
+     "interaction": "C-METER: set a mix's peak to a target headroom below 0 dBFS; code checks the peak within 0.5 dB.",
+     "requires": [
+      "ACOU.11.04",
+      "ACOU.3.04"
+     ],
+     "sources": [
+      "Katz 2002, ch. 5 'Decibels for Dummies', pdf pp. 57-70",
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), Appendix B 'Gain structure', lib. pp. 116-123"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "ACOU.11.07",
+     "title": "Clipping makes new harmonics",
+     "teaches": "When a peak hits the ceiling it is flattened, adding harmonics and, in digital systems, aliasing; heavy clipping also pushes more power into speakers.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-SPECTRUM: clip a sine harder and harder and watch new harmonics and aliases appear; predict the first new harmonic, checked by code.",
+     "requires": [
+      "ACOU.11.06",
+      "ACOU.5.04"
+     ],
+     "sources": [
+      "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), Appendix A 'Clipping', lib. pp. 111-115",
+      "Heller 2013, §25.5 'Nonlinear Harmonic Generation', pp. 501-504"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.11.08",
+     "title": "Peaks between the samples",
+     "teaches": "The smooth wave rebuilt between samples can peak higher than any stored sample, so a file that never reads 0 dBFS can still clip a converter.",
+     "does": "read",
+     "interaction": "C-READ + C-SCOPE + C-QUIZ: see samples below 0 dBFS rebuild into a wave that peaks above it; pick which of three files will clip, checked by code.",
+     "requires": [
+      "ACOU.11.06"
+     ],
+     "sources": [
+      "Katz 2002, ch. 4 'Wordlengths and Dither (the myth of the magic clip)', pdf pp. 60-61"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "ACOU.11.09",
+     "title": "Sample rates: 44.1, 48, 96 kHz",
+     "teaches": "Higher rates raise the ceiling and ease filter design; what they change and what they do not is still argued.",
+     "does": "read",
+     "interaction": "C-READ + C-ABX + C-QUIZ: blind-test one loop at 44.1, 48 and 96 kHz; a quiz checks what changes and which claims are still argued.",
+     "requires": [
+      "ACOU.11.02"
+     ],
+     "sources": [
+      "Katz 2002, ch. 18 'High Sample Rates', pdf pp. 215-218"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "ACOU.11.10",
+     "title": "Jitter in brief",
+     "teaches": "Timing wobble in the sample clock turns into noise and distortion on conversion; it does not change the stored numbers.",
+     "does": "read",
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: add clock wobble to a tone and see noise skirts form; a quiz checks that the stored numbers stay the same.",
+     "requires": [
+      "ACOU.11.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 19 'Jitter', pdf pp. 219-229"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "ACOU.11.11",
+     "title": "How the analyser sees: the DFT",
+     "teaches": "A spectrum analyser cuts the signal into blocks and runs a discrete Fourier transform on each; block length sets the frequency resolution.",
+     "does": "read",
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: change the DFT block length and read the bin width; work out the resolution for two settings, checked by code.",
+     "requires": [
+      "ACOU.5.09",
+      "ACOU.11.02"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §A1.7 'The Discrete Fourier Transform', pp. 445-446",
+      "Howard and Angus 2009, §A1.2-A1.3 'Fourier Analysis; The Complex Fourier Series', pp. 439-441"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.11.12",
+     "title": "Impulse response and convolution",
+     "teaches": "A room, speaker or filter is fully described by its response to a click; convolving any sound with that response predicts what you would hear.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-ABX: put a dry sound through three impulse responses and match each result to its room, speaker or filter, checked by code.",
+     "requires": [
+      "ACOU.11.11",
+      "ACOU.5.07"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §A1.5 'The Convolution Theorem', pp. 442-443",
+      "Everest and Pohlmann 2022, ch. App. A 'Overview of TDS and MLS Analysis', pdf pp. 867-874",
+      "Everest and Pohlmann 2022, ch. App. B 'Room Auralization', pdf pp. 875-893"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.11.13",
+     "title": "What an MP3 throws away",
+     "teaches": "Lossy codecs remove parts of the spectrum judged to be masked; comparing spectrograms of a WAV and an MP3 shows the missing high band and holes.",
+     "does": "lab",
+     "interaction": "C-SPECTRO + C-ABX: compare WAV and MP3 spectrograms and mark the missing top band and holes; then try to hear the difference blind.",
+     "requires": [
+      "ACOU.11.11",
+      "HEAR.3"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §7.8.8-7.8.11 'Psychoacoustic quantization and noise shaping', pp. 428-434",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 10 'What's not on your iPod', PB pp. 28"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.11.14",
+     "title": "Lossless coding: redundancy and entropy",
+     "teaches": "Lossless formats shrink files by removing predictable information and coding the rest efficiently; the audio comes back bit for bit.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: losslessly pack a predictable file and a noisy one and compare sizes; a quiz checks why they differ.",
+     "requires": [
+      "ACOU.11.04"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §7.8.1-7.8.7 'The archetypical audio coder to Entropy coding', pp. 418-428"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.11.15",
+     "title": "Checkpoint: digital audio",
+     "teaches": "Pick a sample rate and bit depth for a job, predict an alias frequency, explain dither and say why a master can clip after conversion.",
+     "does": "quiz",
+     "interaction": "C-QUIZ: choose rate and bit depth for jobs, predict an alias, explain dither and clipping after conversion; passes at 80 per cent.",
+     "requires": [
+      "ACOU.11.03",
+      "ACOU.11.05",
+      "ACOU.11.08",
+      "ACOU.11.13"
+     ],
+     "sources": [
+      "Puckette 2006, §3.1 'The sampling theorem', pp. 59-61",
+      "Howard and Angus 2009, §7.8 'Audio Coding Systems', pp. 418-434"
+     ],
+     "status": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "ACOU.12",
+   "title": "Signals: speech, music and noise",
+   "summary": "The sounds acoustics deals with: their spectra, levels, ranges, noise and distortion.",
+   "interactive": "A signal library feeds a scope, a spectrum analyser with octave and third-octave bands, and a spectrogram together, with your microphone as an extra input. You load speech, instruments, noise and drum breaks, then find features by clicking on the pictures or measuring with markers. Code checks each feature you find; distortion labs add a nonlinearity knob and show harmonics and intermodulation products as they appear.",
+   "lessons": [
+    {
+     "id": "ACOU.12.01",
+     "title": "Speech as a moving spectrum",
+     "teaches": "Speech is a fast-changing mix of voiced and noisy sounds; a spectrogram shows its formant bands moving from syllable to syllable.",
+     "does": "lab",
+     "interaction": "C-SPECTRO + C-QUIZ: speak into the microphone and watch formant bands move; click the formants of two vowels, checked against the measured peaks.",
+     "requires": [
+      "ACOU.5.11"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Speech', pdf pp. 136-138"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.02",
+     "title": "The vocal tract as a resonator",
+     "teaches": "The vocal folds buzz and the throat and mouth act as resonators that shape vowels; hiss and bursts at the lips and teeth make the unvoiced sounds.",
+     "does": "read",
+     "interaction": "C-READ + C-MODEL + C-QUIZ: shape a simple vocal-tract model to make three vowels; code checks the formant positions within 10 per cent.",
+     "requires": [
+      "ACOU.12.01",
+      "ACOU.6.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Vocal Tract Molding; Formation of Voiced and Unvoiced Sounds', pdf pp. 138-140"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.03",
+     "title": "Where speech energy lives, and where it points",
+     "teaches": "Most speech power is below 500 Hz but intelligibility lives in the consonants higher up; voices beam forward at high frequencies.",
+     "does": "read",
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: filter speech to lows only and highs only, then answer where power and clarity live; checked by code.",
+     "requires": [
+      "ACOU.12.01"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Frequency Response of Speech; Directionality of Speech', pdf pp. 140-143"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.04",
+     "title": "How instruments make their spectra",
+     "teaches": "Strings and winds produce near-harmonic spectra shaped by their bodies; percussion and bells produce inharmonic partials.",
+     "does": "read",
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: compare string, wind and bell spectra and sort them as harmonic or inharmonic; checked by code.",
+     "requires": [
+      "ACOU.5.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Music: String Instruments; Wind Instruments; Nonharmonic Overtones', pdf pp. 143-146"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.05",
+     "title": "Dynamic range of speech and music",
+     "teaches": "Music can span about 100 dB from quietest to loudest, close to the range of hearing; recording and playback systems all trim it.",
+     "does": "read",
+     "interaction": "C-READ + C-METER + C-QUIZ: read a piece's quietest and loudest levels on a meter history; work out its dynamic range, checked by code.",
+     "requires": [
+      "ACOU.3.03"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Dynamic Range of Speech and Music', pdf pp. 146-147"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.06",
+     "title": "How much power voices and instruments make",
+     "teaches": "A talking voice puts out microwatts and a full orchestra at its peak tens of watts: acoustic power is far smaller than amplifier power.",
+     "does": "read",
+     "interaction": "C-READ + C-QUIZ: place a voice, a piano and an orchestra by acoustic power on a drawn log chart; checked by code.",
+     "requires": [
+      "ACOU.3.05"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Power in Speech and Music', pdf pp. 147-148"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.07",
+     "title": "Frequency ranges of instruments and voices",
+     "teaches": "Each source covers its own band, and together speech and music fill most of the area of hearing; this map guides EQ and speaker choice.",
+     "does": "read",
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: drag instruments and voices onto their frequency ranges on a drawn map; code checks each placement.",
+     "requires": [
+      "ACOU.2.05"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Frequency Range of Speech and Music; Auditory Area', pdf pp. 148-151"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.08",
+     "title": "Noise: random signals",
+     "teaches": "Noise has no repeating pattern; it is described by its spread of energy over frequency and by its level statistics rather than by pitch.",
+     "does": "lab",
+     "interaction": "C-SCOPE + C-SPECTRUM: compare noise with a tone on the scope and analyser; label the level statistics shown, checked by code.",
+     "requires": [
+      "ACOU.5.07"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Noise; Noise Measurements; Random Noise', pdf pp. 151-155"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.09",
+     "title": "White and pink noise",
+     "teaches": "White noise has equal power per hertz and sounds hissy; pink noise has equal power per octave and sounds balanced, which makes it the usual test signal.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-ABX: switch white and pink noise between linear and octave views; identify each blind and on screen, passing at four of five.",
+     "requires": [
+      "ACOU.12.08",
+      "ACOU.2.06"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'White and Pink Noise', pdf pp. 155-157"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.10",
+     "title": "Octave and third-octave bands",
+     "teaches": "Measurements are often grouped into octave or third-octave bands; learn to read band levels and why pink noise looks flat on them.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-QUIZ: read octave and third-octave band levels for pink noise and a loop; answer band questions, checked by code.",
+     "requires": [
+      "ACOU.12.09"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Noise Measurements', pdf pp. 152-155",
+      "Everest and Pohlmann 2022, ch. 2 'Measuring Sound-Pressure Level', pdf pp. 68-70"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.11",
+     "title": "Harmonic and intermodulation distortion",
+     "teaches": "A system that is not perfectly linear adds harmonics of each tone and sum and difference tones between tones; the second kind is usually more objectionable.",
+     "does": "lab",
+     "interaction": "C-SPECTRUM + C-ABX: raise a nonlinearity on one tone, then two; mark harmonic and intermodulation products, and code checks each frequency.",
+     "requires": [
+      "ACOU.5.02",
+      "ACOU.11.07"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Signal Distortion; Harmonic Distortion', pdf pp. 157-163",
+      "Heller 2013, §25.5 'Nonlinear Harmonic Generation (box 25.1)', pp. 501-503"
+     ],
+     "status": "sourced"
+    },
+    {
+     "id": "ACOU.12.12",
+     "title": "Transients and steady state",
+     "teaches": "The first milliseconds of a sound are spread across the spectrum and carry much of its identity; the steady part that follows has a clearer spectrum.",
+     "does": "lab",
+     "interaction": "C-SPECTRO + C-ABX: cut the first milliseconds off instrument notes and try to name them; then mark the onset spread on the spectrogram.",
+     "requires": [
+      "ACOU.5.08",
+      "ACOU.5.11"
+     ],
+     "sources": [
+      "Howard and Angus 2009, §1.6.4 'The spectrum of non-periodic sound waves', pp. 63-64",
+      "Everest and Pohlmann 2022, ch. 5 'Sound Spectrograph', pdf pp. 131-136"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "ACOU.12.13",
+     "title": "Project: take apart a breakbeat",
+     "teaches": "Load a drum break, read its spectrogram and spectrum, find the kick's low note, the snare's noise band and the transients, and measure its crest factor.",
+     "does": "project",
+     "interaction": "C-PROJECT + C-SPECTRO + C-METER: take apart a break, marking the kick's note, snare noise band and transients, and measure crest factor; code checks each measurement.",
+     "requires": [
+      "ACOU.12.12",
+      "ACOU.12.09",
+      "ACOU.3.07"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Sound Spectrograph', pdf pp. 131-136",
+      "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 13 'Short questions: Matching sounds with sonograms', PB pp. 36-39"
+     ],
+     "status": "partly"
+    },
+    {
+     "id": "ACOU.12.14",
+     "title": "Checkpoint: signals",
+     "teaches": "Identify speech, music, white and pink noise and distortion from their spectra, and give typical ranges of level and frequency for each.",
+     "does": "quiz",
+     "interaction": "C-QUIZ + C-SPECTRUM: identify speech, music, white and pink noise and distortion from spectra, and give typical ranges; passes at 80 per cent.",
+     "requires": [
+      "ACOU.12.03",
+      "ACOU.12.07",
+      "ACOU.12.09",
+      "ACOU.12.11"
+     ],
+     "sources": [
+      "Everest and Pohlmann 2022, ch. 5 'Key Points', pdf pp. 169-170"
+     ],
+     "status": "sourced"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Heller 2013: the PDF in the folder holds only chapters 1-2 (Part I, pp. 3-48), chapters 23-25 (pp. 437-504) and the separate Problem Book. The chapters of Parts II, III and VI (3-15, 27-28: sinusoids, autocorrelation, sonograms, recording, sources of sound, strings, resonance, damping, impulse response, Helmholtz resonators, membranes, architectural acoustics, sound outdoors) are missing, so those lessons cite the Problem Book or other texts. A complete copy of the book would fill this.",
+  "Digital audio (ACOU.11): no acoustics text in the folder teaches sampling, quantisation, dither, inter-sample peaks, sample rates and jitter in full; lessons lean on Puckette ch. 3 and Katz chs. 4, 5, 18, 19 (whose OCR page numbers are approximate). Pohlmann's 'Principles of Digital Audio' or Watkinson's 'The Art of Digital Audio' would fill it.",
+  "Polarity against phase (ACOU.4.03) and the boundary dip are taught only in passing; a loudspeaker-and-room text (Toole, 'Sound Reproduction') would give a firm source.",
+  "Transients and the meter's time constant (ACOU.3.11, ACOU.12.12) rest on general passages; a measurement or metering text (for example a broadcast-metering standard or Katz's metering chapters read in full) would firm them up.",
+  "Everest and Pohlmann 2022 is an ebook without printed page numbers, so every citation gives pdf pages of the whole-book file.",
+  "Everest and Pohlmann ch. 4 (perception of sound, pdf pp. 85-130) and Heller chs. 23-25 were left to the HEAR track; ACOU cites them only where a lesson needs one fact.",
+  "Instrument acoustics in Everest and Pohlmann ch. 5 and Howard and Angus ch. 4 are left to the MODEL track; ACOU.12 keeps only the overview of spectra and ranges."
+ ]
+}

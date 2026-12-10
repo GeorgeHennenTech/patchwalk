@@ -1,0 +1,3468 @@
+{
+ "track": "RHYTHM",
+ "title": "Rhythm and drums",
+ "summary": "From counting a pulse to chopping breakbeats, swing, tal cycles and real drummers' timing: how to build, hear and vary drum parts, with what the groove studies did and did not find kept in view.",
+ "units": [
+  {
+   "id": "RHYTHM.1",
+   "title": "Pulse, tempo and the grid",
+   "summary": "Count, set and see time in the DAW before any drum is placed.",
+   "lessons": [
+    {
+     "id": "RHYTHM.1.01",
+     "title": "The pulse you tap",
+     "teaches": "A steady pulse is the beat you would tap your foot to; rhythm is the pattern of sounds laid over it.",
+     "does": "daw",
+     "requires": [],
+     "sources": [
+      "Hockman 2013, '4.1 Rhythm and meter', pp. 135-136"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: tap the pulse of a loop for eight bars; code scores each tap early or late and passes when most land within 40 ms."
+    },
+    {
+     "id": "RHYTHM.1.02",
+     "title": "Tempo in beats per minute",
+     "teaches": "Tempo is how many pulses fit in a minute; set it in the DAW and hear the same loop at 90 and at 140.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.01"
+     ],
+     "sources": [
+      "Hockman 2013, '4.1 Rhythm and meter', pp. 135-136",
+      "Clayton 2000, '6.1 The concept of lay', pp. 75-76"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-TAP: set one loop to 90 then 140 BPM and tap each; code checks the tempo setting and your tapped tempo within 3 BPM."
+    },
+    {
+     "id": "RHYTHM.1.03",
+     "title": "Beats grouped into bars",
+     "teaches": "Meter groups beats into bars; a time signature says how many beats a bar holds and which note gets the beat.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.01",
+      "THEORY.2"
+     ],
+     "sources": [
+      "Hockman 2013, '4.1 Rhythm and meter', pp. 135-136"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: set time signatures and count beats per bar in three loops; code checks each answer."
+    },
+    {
+     "id": "RHYTHM.1.04",
+     "title": "The grid: quarters, eighths, sixteenths",
+     "teaches": "Each beat splits into two eighths or four sixteenths; a bar of 4/4 is sixteen steps on a drum grid.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.03"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 5-6",
+      "Senn et al 2018, 'Three layers', pp. 16"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: place hits on quarters, then eighths, then sixteenths of a 4/4 bar; code checks every hit is on the asked step."
+    },
+    {
+     "id": "RHYTHM.1.05",
+     "title": "Counting sixteenths aloud",
+     "teaches": "Say '1 e and a' for each beat and point to every step on the grid while the loop plays.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-TAP: count '1 e and a' and tap each sixteenth as the playhead moves; code scores the taps against the steps."
+    },
+    {
+     "id": "RHYTHM.1.06",
+     "title": "Pulse layer and slower layers",
+     "teaches": "Meter is several regular layers at once: a fast pulse layer and slower layers that group it into beats and bars.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 5-6"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label the pulse, beat and bar layers on a drawn grid; code checks each label."
+    },
+    {
+     "id": "RHYTHM.1.07",
+     "title": "The downbeat: where the bar starts",
+     "teaches": "The first beat of the bar anchors everything; finding it is a separate skill from finding the pulse.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.03"
+     ],
+     "sources": [
+      "Hockman 2013, '4 Rhythm and meter: downbeat', p. 161",
+      "Hockman 2013, '3.2.5 Downbeat preservation', pp. 130-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: hear five loops and tap on each bar's downbeat; code checks you found beat one, not just the pulse."
+    },
+    {
+     "id": "RHYTHM.1.08",
+     "title": "The triplet grid",
+     "teaches": "Splitting a beat into three instead of four gives a triplet grid; switch the grid and place hits on it.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Câmara 2016, '2.1 Methods: swing ratio', pp. 22-25"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: switch to the triplet grid and place hits on every triplet of beat 2; code checks the positions."
+    },
+    {
+     "id": "RHYTHM.1.09",
+     "title": "Half-time and double-time feel",
+     "teaches": "The same tempo can feel half as fast when the snare moves from beats 2 and 4 to beat 3.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.3 Jungle', pp. 53-54",
+      "Snoman 2009, ch. 18, pp. 349"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: move the snare from 2 and 4 to 3 and say which feels half-time; code checks the move and the answer."
+    },
+    {
+     "id": "RHYTHM.1.10",
+     "title": "Tempo ranges of your styles",
+     "teaches": "Look up where your styles sit: about 90-115 for glitch-hop, about 140 for dubstep, 160-180 for drum and bass, a range for psychill.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.1.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349",
+      "Charles 2020, Dancecult 12(1), pp. 29, 35-36",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: drag each style onto its tempo range on a BPM line; code checks each placement."
+    },
+    {
+     "id": "RHYTHM.1.11",
+     "title": "One pattern at four tempos",
+     "teaches": "Play one pattern at 85, 110, 140 and 170 and note what changes; one large study found no best tempo for groove ratings.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.02",
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Tempo', pp. 12, 20-21"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: play one pattern at 85, 110, 140 and 170 and answer what changed; code checks the tempos and the study fact."
+    },
+    {
+     "id": "RHYTHM.1.12",
+     "title": "Phrases of 4, 8 and 16 bars",
+     "teaches": "Dance tracks change things on 4-, 8-, 16- and 32-bar boundaries; mark them in the arrangement view.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12, pp. 268-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: mark 4-, 8- and 16-bar boundaries on a track; code checks each marker sits on the right bar."
+    },
+    {
+     "id": "RHYTHM.1.13",
+     "title": "Checkpoint: tap the tempo",
+     "teaches": "Tap along to five loops, set each tempo by ear and mark each downbeat, then check against the DAW.",
+     "does": "quiz",
+     "requires": [
+      "RHYTHM.1.02",
+      "RHYTHM.1.07",
+      "RHYTHM.1.08"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TAP + C-QUIZ: tap the tempo of five loops and mark downbeats; code checks tempos within 3 BPM and downbeats within 50 ms."
+    }
+   ],
+   "interactive": "A drum grid (C-GRID) of sixteen steps plays a loop, with a moving playhead and a beat counter above it. The learner taps along (C-TAP), sets tempos, switches between straight and triplet grids, and marks downbeats and phrase ends. Code scores every tap as early or late in milliseconds and checks tempos and markers against the loop's real values."
+  },
+  {
+   "id": "RHYTHM.2",
+   "title": "The parts of a drum kit",
+   "summary": "What each drum does in a pattern, where it sits in frequency, and how kits differ.",
+   "lessons": [
+    {
+     "id": "RHYTHM.2.01",
+     "title": "Kick, snare, hat: three roles",
+     "teaches": "Most beats in the studies split into three layers: kick on the downbeats, snare on the backbeat, hat keeping the pulse.",
+     "does": "daw",
+     "requires": [],
+     "sources": [
+      "Senn et al 2018, 'Three layers', pp. 16"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: hear a beat with one layer muted and name the missing role; code checks each answer."
+    },
+    {
+     "id": "RHYTHM.2.02",
+     "title": "The kick",
+     "teaches": "The kick carries the low end and the downbeats; in sampled breaks its useful features sit roughly between 50 and 325 Hz.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "Hockman and Davies 2015, pp. 2-3",
+      "Snoman 2009, ch. 11, pp. 238"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-SPECTRUM: solo the kick in a break and mark its band; code checks your band overlaps about 50 to 325 Hz."
+    },
+    {
+     "id": "RHYTHM.2.03",
+     "title": "Snare and clap",
+     "teaches": "The snare marks the backbeat; its body and rattle sit roughly from 430 to 5000 Hz, and a clap can double or replace it.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "Hockman and Davies 2015, pp. 4-5",
+      "Snoman 2009, ch. 11, pp. 238-239"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-SPECTRUM: mark the snare's band and layer a clap; code checks the band and that the clap lines up with the snare."
+    },
+    {
+     "id": "RHYTHM.2.04",
+     "title": "Closed and open hats, and the choke",
+     "teaches": "A closed hat is short, an open hat rings; set a choke group so a closed hat cuts the open one off.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 235-236"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: set a choke group so a closed hat cuts the open hat; code plays it and checks the open hat stops on the closed hit."
+    },
+    {
+     "id": "RHYTHM.2.05",
+     "title": "Ride and crash",
+     "teaches": "Rides keep time, crashes mark arrivals; a crash ringing over other hits makes a recorded break hard to cut up.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.2 Selection', pp. 113-115"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: add a ride and a crash, then pick which break would be harder to slice; code checks the pattern and answer."
+    },
+    {
+     "id": "RHYTHM.2.06",
+     "title": "Toms and fills",
+     "teaches": "Toms are tuned drums used mostly in fills at the end of a phrase; hear where drummers in real takes put them.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: hear real takes and mark the bars where tom fills fall; code checks your marks against the take."
+    },
+    {
+     "id": "RHYTHM.2.07",
+     "title": "Percussion and tops",
+     "teaches": "Shakers, congas, bongos and other tops fill the space above the kit; many breaks and techno loops lean on them.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 33",
+      "Snoman 2009, ch. 14, pp. 285-287",
+      "Snoman 2009, ch. 18, pp. 350-352"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: add shaker and conga parts above a kit pattern; code checks the parts sit on distinct steps and above the kit's band."
+    },
+    {
+     "id": "RHYTHM.2.08",
+     "title": "Why one kit sounds unlike another",
+     "teaches": "A recorded kit's sound comes from the drums, the room, the microphones and the tape, not only from what is played.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 37"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: hear one pattern on two recorded kits and pick drums, room, mics or tape as the difference; code checks."
+    },
+    {
+     "id": "RHYTHM.2.09",
+     "title": "Where kick and snare live in the spectrum",
+     "teaches": "Look at a break on the spectrum view and find the kick and snare bands the breakbeat study used.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.2.02",
+      "RHYTHM.2.03"
+     ],
+     "sources": [
+      "Hockman and Davies 2015, pp. 2-5"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: drag markers onto the kick and snare bands of a break; code checks them against the study's bands."
+    },
+    {
+     "id": "RHYTHM.2.10",
+     "title": "Drums from a synth, in a pattern",
+     "teaches": "Swap sampled hits for synthesized ones and hear how a pattern changes when only the sounds change.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.01",
+      "DESIGN.6"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 238-239"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-RACK: swap sampled hits for synthesized ones in one pattern; code checks the pattern is unchanged while you compare sounds."
+    },
+    {
+     "id": "RHYTHM.2.11",
+     "title": "Two kicks on one step",
+     "teaches": "Layer two kicks and listen for what happens to level and low end; a manual recommends it, but check phase by ear.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 241"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-METER: layer two kicks on one step; code shows the level and low-end change and flags phase cancellation for you to hear."
+    },
+    {
+     "id": "RHYTHM.2.12",
+     "title": "Tune a drum to the key",
+     "teaches": "Pitch a kick or tom so its note fits the track's key, using the tuner.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.02",
+      "THEORY.2"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-SPECTRUM: pitch a kick or tom to the track's key; code reads the drum's note and checks it is in the key."
+    },
+    {
+     "id": "RHYTHM.2.13",
+     "title": "A first look at tabla strokes",
+     "teaches": "The tabla has a right-hand drum and a left-hand bass drum; strokes are named by spoken syllables called bols.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "Clayton 2000, '4.1 An outline of tal theory', pp. 43-44"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match tabla strokes to the right or left drum and their bols; code checks each match."
+    },
+    {
+     "id": "RHYTHM.2.14",
+     "title": "Quiz: name the drum",
+     "teaches": "Hear single hits and short loops and name each part of the kit and what job it is doing.",
+     "does": "quiz",
+     "requires": [
+      "RHYTHM.2.02",
+      "RHYTHM.2.03",
+      "RHYTHM.2.04",
+      "RHYTHM.2.05",
+      "RHYTHM.2.07"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Three layers', pp. 16"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: hear single hits and loops, then name each drum and its job; code marks each answer at once."
+    }
+   ],
+   "interactive": "A drum kit is laid out as pads, each linked to a spectrum view (C-SPECTRUM) that lights up the band that drum fills. The learner plays and swaps single hits in a pattern, tunes drums and sets choke groups. Code checks the measurable parts (frequency bands, pitch, choke behaviour), and listening quizzes ask the learner to name drums by ear, with instant right or wrong."
+  },
+  {
+   "id": "RHYTHM.3",
+   "title": "Core patterns",
+   "summary": "The common shapes of dance and bass-music drums, written for this app and not copied from records.",
+   "lessons": [
+    {
+     "id": "RHYTHM.3.01",
+     "title": "Four on the floor",
+     "teaches": "A kick on every beat is the base of house and techno; program it, then add hats and a snare.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.01",
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 235-236",
+      "Senn et al 2018, 'Kick patterns', pp. 16-19"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program a kick on every beat, then add hats and a snare; code checks each hit's step and the tempo."
+    },
+    {
+     "id": "RHYTHM.3.02",
+     "title": "The backbeat",
+     "teaches": "Snare or clap on beats 2 and 4 is the most common backbeat in the studied patterns.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.01",
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Three layers', pp. 16",
+      "Snoman 2009, ch. 11, pp. 235"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: put snare or clap on 2 and 4 over a kick; code checks the backbeat positions."
+    },
+    {
+     "id": "RHYTHM.3.03",
+     "title": "Four kick patterns",
+     "teaches": "Program the four kick types the groove study sorted beats into: beats 1 and 3, every beat, eighths, and sixteenth-note kicks.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.01"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Kick patterns', pp. 16-19"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: program the four kick types and sort unknown beats into them; code checks your patterns and sorting."
+    },
+    {
+     "id": "RHYTHM.3.04",
+     "title": "Hats in quarters, eighths and sixteenths",
+     "teaches": "Change only the hat rate and hear how the same kick and snare feel busier or calmer.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.02",
+      "RHYTHM.2.04"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Hi-hat patterns', pp. 16-17, 22"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: change only the hat rate from quarters to sixteenths; code checks kick and snare stay put and the hat rate is right."
+    },
+    {
+     "id": "RHYTHM.3.05",
+     "title": "The off-beat open hat",
+     "teaches": "An open hat between the kicks is a house habit; place it on the 'and' of each beat.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.01",
+      "RHYTHM.2.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 235-236"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: place an open hat on the 'and' of each beat; code checks all four off-beat positions."
+    },
+    {
+     "id": "RHYTHM.3.06",
+     "title": "A busy snare",
+     "teaches": "A snare that plays sixteenth-note figures around the backbeat is one of the pattern types in the study's set.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.02"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Snare patterns', pp. 17-19"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: write sixteenth-note snare figures around the backbeat; code checks the backbeat stays and extra hits are on sixteenths."
+    },
+    {
+     "id": "RHYTHM.3.07",
+     "title": "Half-time at 140",
+     "teaches": "Put the snare on beat 3 at 140 BPM and hear the half-time feel used in dubstep and halftime.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.09",
+      "RHYTHM.3.02"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 56",
+      "Snoman 2009, ch. 18, pp. 349"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: set 140 BPM and put the snare on beat 3; code checks tempo and snare position."
+    },
+    {
+     "id": "RHYTHM.3.08",
+     "title": "2-step: kicks taken out",
+     "teaches": "Remove the second and fourth kicks of a four-on-the-floor bar and shift what remains to get the garage 2-step shape.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 272-274"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: remove kicks 2 and 4 and shift what remains into a 2-step shape; code checks against the 2-step rules."
+    },
+    {
+     "id": "RHYTHM.3.09",
+     "title": "Skipping snares",
+     "teaches": "Garage patterns add snares just before or after the backbeat so the bar seems to skip.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 274"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: add snares just before or after the backbeat; code checks the extra hits are one sixteenth from 2 or 4."
+    },
+    {
+     "id": "RHYTHM.3.10",
+     "title": "The drum and bass pattern",
+     "teaches": "At 165-185 BPM the snare stays on 2 and 4 while the kick moves around it; program three variations.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.02",
+      "RHYTHM.1.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18, pp. 349-352"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: write three drum and bass variations at 165-185 BPM; code checks snare on 2 and 4 and that the kicks differ."
+    },
+    {
+     "id": "RHYTHM.3.11",
+     "title": "A hip-hop beat over two bars",
+     "teaches": "At 80-110 BPM a hip-hop pattern often repeats over two bars, with the second bar varied.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15, pp. 299-301"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program a two-bar hip-hop beat at 80-110 BPM with a varied second bar; code checks tempo and that bar two differs."
+    },
+    {
+     "id": "RHYTHM.3.12",
+     "title": "A sparse trip-hop beat",
+     "teaches": "Fewer hits, a kick-led bar and room between the hits: build a slow pattern around 90 BPM.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16, pp. 317-319"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: build a sparse kick-led trip-hop bar near 90 BPM; code checks tempo and hit count stays low."
+    },
+    {
+     "id": "RHYTHM.3.13",
+     "title": "Techno loops layered",
+     "teaches": "Stack short percussion loops with no kicks over a plain kick and shift them against each other.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.01",
+      "RHYTHM.2.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 14, pp. 285-287"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: stack kickless percussion loops over a kick and offset them; code checks the offsets and that loops have no kick."
+    },
+    {
+     "id": "RHYTHM.3.14",
+     "title": "Trance drums",
+     "teaches": "A full-strength kick on every beat with off-beat hats; a manual's recipe for trance.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12, pp. 253-254"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program a full kick on every beat with off-beat hats; code checks positions and kick velocity at maximum."
+    },
+    {
+     "id": "RHYTHM.3.15",
+     "title": "Chill-out drums",
+     "teaches": "Slower patterns that leave space, as one manual describes them for ambient and chill-out.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 331-333"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: build a slow chill-out pattern with space; code checks tempo and empty steps; whether it breathes is your judgement."
+    },
+    {
+     "id": "RHYTHM.3.16",
+     "title": "The shape of a breakbeat",
+     "teaches": "Breaks keep the snare near 2 and 4 but put kicks on weak sixteenths; write one such bar for your own kit.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.02",
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 33-35",
+      "Butler 2001, 'Turning the beat around', paras 21"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: write a break-shaped bar with snares near 2 and 4 and kicks on weak sixteenths; code checks both rules."
+    },
+    {
+     "id": "RHYTHM.3.17",
+     "title": "Glitch-hop drums at 90-115",
+     "teaches": "Hip-hop drums at a slightly faster tempo with edits and stutters; the report's tempo range is unchecked.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.11"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1, 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: program glitch-hop drums at 90-115 BPM with stutters; code checks tempo and finds the stutter repeats."
+    },
+    {
+     "id": "RHYTHM.3.18",
+     "title": "Electro drum-machine patterns",
+     "teaches": "Early-1980s electro used drum machines in syncopated patterns; program one stiffly on the grid.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.16"
+     ],
+     "sources": [
+      "Wikipedia, 'Electro (music)' (read for CURRICULUM.md plan as S7; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: program a stiff syncopated electro pattern; code checks hits sit exactly on grid and count the syncopations."
+    },
+    {
+     "id": "RHYTHM.3.19",
+     "title": "Fills: the last bar changes",
+     "teaches": "A fill changes the last bar of a phrase; compare beats and fills by the same drummer.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.02",
+      "RHYTHM.1.12"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-ARRANGE: write a fill in the last bar of a four-bar phrase; code checks only that bar differs from the beat."
+    },
+    {
+     "id": "RHYTHM.3.20",
+     "title": "Snare rolls for a build",
+     "teaches": "Rolls that speed up from eighths to thirty-seconds before a drop are one of the build-up devices described for EDM.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.02",
+      "RHYTHM.1.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12, pp. 267-268",
+      "Solberg 2014, Dancecult 6(1), pp. 70"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: write a snare roll speeding from eighths to thirty-seconds before a drop; code checks each section's note rate."
+    },
+    {
+     "id": "RHYTHM.3.21",
+     "title": "A psybreaks pattern",
+     "teaches": "Psybreaks is named for breakbeat rhythms in the percussion of psychedelic downtempo; sketch one at 100-110 BPM.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.16"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: sketch a psybreaks pattern at 100-110 BPM; code checks tempo and the break-shape rules."
+    },
+    {
+     "id": "RHYTHM.3.22",
+     "title": "Project: four patterns, four styles",
+     "teaches": "Write eight bars each of four-on-the-floor, 2-step, half-time and a break pattern, at each style's tempo.",
+     "does": "project",
+     "requires": [
+      "RHYTHM.3.01",
+      "RHYTHM.3.08",
+      "RHYTHM.3.07",
+      "RHYTHM.3.16"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235-352"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-PROJECT: write eight bars each of four styles at their tempos; code checks tempo and each style's pattern rules."
+    }
+   ],
+   "interactive": "Each lesson loads an empty C-GRID at the style's tempo with a goal card, such as 'kick on every beat, snare on 2 and 4'. The learner programs the pattern step by step and hears it loop. Code checks hit positions and tempo against the pattern rules and shows missing or extra hits on the grid; whether the beat feels right is left to the learner, with a reference loop to compare."
+  },
+  {
+   "id": "RHYTHM.4",
+   "title": "Accents, velocity and ghost notes",
+   "summary": "How hard each hit is played, and what that does to the shape of a bar.",
+   "lessons": [
+    {
+     "id": "RHYTHM.4.01",
+     "title": "Velocity: how hard a hit is",
+     "teaches": "Velocity sets how loud each hit plays; draw a velocity lane and hear a flat bar take on a shape.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 236"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: draw a velocity lane to give a flat hat bar a shape; code checks velocities now vary as the goal asks."
+    },
+    {
+     "id": "RHYTHM.4.02",
+     "title": "Four strengths: loud, medium, soft, ghost",
+     "teaches": "The groove study coded each hit with one of four strengths; set your hits to the same four levels.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4.01"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Coding the patterns', pp. 6"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: set every hit to loud, medium, soft or ghost to match a chart; code checks each hit's level band."
+    },
+    {
+     "id": "RHYTHM.4.03",
+     "title": "Hi-hat accent patterns",
+     "teaches": "A manual gives loudness orders for hats such as medium, soft, weak, soft; try several and compare.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4.01",
+      "RHYTHM.3.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 236",
+      "Snoman 2009, ch. 12, pp. 253-254"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ABX: try several hat accent orders and pick one by ear; code checks each order was set correctly."
+    },
+    {
+     "id": "RHYTHM.4.04",
+     "title": "Ghost notes",
+     "teaches": "Ghost notes are very quiet snare hits between the loud ones; look at how quiet real drummers play them.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4.02"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)",
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 34"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: add ghost snares between backbeats at a real drummer's level; code checks they are quiet enough and on the right steps."
+    },
+    {
+     "id": "RHYTHM.4.05",
+     "title": "Accents on weak beats",
+     "teaches": "Funk drummers of the late 1960s put accents on weak sixteenths while keeping beat one strong.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4.01",
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 34-35"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: accent weak sixteenths while keeping beat one strong; code checks accent positions and that beat one is loudest."
+    },
+    {
+     "id": "RHYTHM.4.06",
+     "title": "The One",
+     "teaches": "In funk the first beat of the bar is the shared meeting point; hear the band land together on it.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.1.07"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 34-35"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-TAP: tap where a funk band lands together; code checks your taps fall on beat one."
+    },
+    {
+     "id": "RHYTHM.4.07",
+     "title": "Play velocity on pads",
+     "teaches": "Record a hat part on velocity-sensitive pads instead of drawing it, one layer at a time.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4.01",
+      "PIANO.16"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15, pp. 299-301"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO + C-GRID: record a hat part on velocity pads; code scores timing and shows how many velocity levels you used."
+    },
+    {
+     "id": "RHYTHM.4.08",
+     "title": "An accent can move the downbeat",
+     "teaches": "A simple tick-tock can be heard as starting on either sound; accents and timbre decide which one we hear as strong.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.1.07"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 16-19"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP + C-QUIZ: hear a tick-tock with accents moved and tap the strong sound; code checks which sound you tapped."
+    },
+    {
+     "id": "RHYTHM.4.09",
+     "title": "Accents that group 3+3+2",
+     "teaches": "Accent the 1st, 4th and 7th of eight steps and the bar splits into 3+3+2 even though the grid is straight.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4.01",
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 21"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: accent steps 1, 4 and 7 of eight to hear 3+3+2; code checks the accent positions."
+    },
+    {
+     "id": "RHYTHM.4.10",
+     "title": "Same note, different sample",
+     "teaches": "Real drums never sound the same twice; cycle two or three samples on one pad so repeats do not sound identical.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4.01",
+      "SAMPLE.2"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: put two or three samples on one pad in round-robin; code checks repeats cycle and no sample plays twice in a row."
+    },
+    {
+     "id": "RHYTHM.4.11",
+     "title": "The loudness spread of a real take",
+     "teaches": "Plot the velocities of one drummer's snare and see the two groups of loud hits and ghosts.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.4.04"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: plot one drummer's snare velocities and mark the loud and ghost groups; code checks your split point."
+    },
+    {
+     "id": "RHYTHM.4.12",
+     "title": "Checkpoint: shape a flat bar",
+     "teaches": "Take a bar with every hit at one strength and give it accents and ghosts until it matches a reference by ear.",
+     "does": "quiz",
+     "requires": [
+      "RHYTHM.4.02",
+      "RHYTHM.4.04",
+      "RHYTHM.4.03"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Coding the patterns', pp. 6",
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-MATCH: add accents and ghosts until a flat bar matches a reference; code scores velocity closeness per hit."
+    }
+   ],
+   "interactive": "The drum grid gains a velocity lane under each row, drawn as bars of different heights. The learner draws or plays hits at four strengths and shapes accents and ghost notes, sometimes on velocity-sensitive pads. Code reads the velocities, groups them into loud, medium, soft and ghost, and checks the shape against the goal or a real drummer's take."
+  },
+  {
+   "id": "RHYTHM.5",
+   "title": "Swing and microtiming",
+   "summary": "Long-short pairs and small timing shifts, with what the studies found about them.",
+   "lessons": [
+    {
+     "id": "RHYTHM.5.01",
+     "title": "Swing: long-short pairs",
+     "teaches": "Swing makes the first note of each pair longer than the second; set a swing amount and hear it.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Câmara 2016, 'Abstract', pp. vii",
+      "Câmara 2016, '2.1 Methods', pp. 22-25"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: set swing to 60% and hear the long-short pairs; code checks the setting and shows the pair lengths."
+    },
+    {
+     "id": "RHYTHM.5.02",
+     "title": "Swing ratios in numbers",
+     "teaches": "A 2:1 ratio is the triplet feel, 1:1 is straight; one study counted a ratio of 1.2:1 or more as swing.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.01",
+      "RHYTHM.1.08"
+     ],
+     "sources": [
+      "Câmara 2016, 'Abstract', pp. vii",
+      "Câmara 2016, '2.1 Methods', pp. 22-25"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: set 1:1, 1.2:1 and 2:1 swing and name each; code measures the ratios and checks your names."
+    },
+    {
+     "id": "RHYTHM.5.03",
+     "title": "Swinging sixteenths or eighths",
+     "teaches": "Swing can apply to eighths or to sixteenths; funk swings sixteenths, so try both on one pattern.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.01"
+     ],
+     "sources": [
+      "Câmara 2016, '1.5 Traits of funk', pp. 9-11"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: apply swing to eighths, then sixteenths on one pattern; code checks which notes moved each time."
+    },
+    {
+     "id": "RHYTHM.5.04",
+     "title": "Straight and swung at the same time",
+     "teaches": "In early funk one instrument can play swung while another plays straight; set two parts to different swing.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.03"
+     ],
+     "sources": [
+      "Câmara 2016, 'Abstract', pp. vii",
+      "Câmara 2016, '3 Results', pp. 33-50"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: give two parts different swing amounts; code checks one part is straight and the other swung."
+    },
+    {
+     "id": "RHYTHM.5.05",
+     "title": "Swing changes with tempo",
+     "teaches": "In the funk recordings measured, how much a band swung related to tempo; compare swing at slow and fast tempos.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.5.02"
+     ],
+     "sources": [
+      "Câmara 2016, '3 Results: global swing', pp. 33-50"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read a chart of swing against tempo and answer what the funk data showed; code checks answers."
+    },
+    {
+     "id": "RHYTHM.5.06",
+     "title": "Each instrument swings its own way",
+     "teaches": "Drums, bass and guitar in the same band were measured with different amounts of swing.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.5.02"
+     ],
+     "sources": [
+      "Câmara 2016, '3 Results: inter-instrument swing', pp. 33-50"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: rank drums, bass and guitar by measured swing from a chart; code checks the order."
+    },
+    {
+     "id": "RHYTHM.5.07",
+     "title": "Swing in milliseconds or as a ratio",
+     "teaches": "The same ratio is fewer milliseconds at a fast tempo; learn both ways of stating swing.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.5.02"
+     ],
+     "sources": [
+      "Câmara 2016, '2.1 Methods', pp. 25",
+      "Senn et al 2016, 'Discussion', pp. 13-14"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: convert swing ratios to milliseconds at two tempos; code computes the right answers and checks yours."
+    },
+    {
+     "id": "RHYTHM.5.08",
+     "title": "How small a swing can you hear?",
+     "teaches": "Listeners in earlier work needed about a 20% or 10 ms change to hear a swing difference; test yourself.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.02"
+     ],
+     "sources": [
+      "Câmara 2016, '2.1 Methods', pp. 22"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: a staircase test shrinks swing differences until you miss; code finds your threshold and shows it beside the study's."
+    },
+    {
+     "id": "RHYTHM.5.09",
+     "title": "Microtiming: milliseconds off the grid",
+     "teaches": "Microtiming is the small early or late placement of hits; nudge single hits and read the offset.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Senn et al 2016, 'Introduction', pp. 2-5"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: nudge single hits early or late by set amounts; code reads each offset and checks it matches the target."
+    },
+    {
+     "id": "RHYTHM.5.10",
+     "title": "Quantized or as played: can you tell?",
+     "teaches": "Listen blind to a played take and its snapped copy; one study found listeners rated them the same.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.09"
+     ],
+     "sources": [
+      "Senn et al 2016, 'Results', pp. 8-9, 15"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: pick the played take from its snapped copy blind; code scores your hit rate against chance."
+    },
+    {
+     "id": "RHYTHM.5.11",
+     "title": "The looseness dial",
+     "teaches": "Scale a take's timing from snapped to exaggerated; in one study ratings fell only at 40% exaggeration or more.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.09"
+     ],
+     "sources": [
+      "Senn et al 2016, 'Method and results', pp. 3, 5, 8-10"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ABX: turn the looseness dial and say where it starts to feel wrong; code records the point beside the study's 40%."
+    },
+    {
+     "id": "RHYTHM.5.12",
+     "title": "One drum early or late",
+     "teaches": "Move only the kick or only the snare by 15 or 25 ms; one study found early worse than late and snare worse than kick.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.09"
+     ],
+     "sources": [
+      "Frühauf et al 2013, 'Abstract; method', pp. 246, 249-250"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: rate bars with kick or snare 15 or 25 ms early or late; code compares your ratings with the study's pattern."
+    },
+    {
+     "id": "RHYTHM.5.13",
+     "title": "A fixed shift is not a played feel",
+     "teaches": "Shifting one drum by a fixed amount is not how drummers vary timing; one study found fixed shifts irritated listeners more.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.5.12"
+     ],
+     "sources": [
+      "Senn et al 2017, 'Studies A and C', pp. 1, 7, 11-13"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: compare a fixed shift with a played feel blind; code checks whether you told them apart."
+    },
+    {
+     "id": "RHYTHM.5.14",
+     "title": "Timing as a share of the beat",
+     "teaches": "Measuring timing against how dense the rhythm is let one study compare swing and funk; the same ms means more at fast tempos.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.5.07"
+     ],
+     "sources": [
+      "Senn et al 2017, 'Study B', pp. 9-11"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: express the same ms offset as a share of the beat at two tempos; code checks your answers."
+    },
+    {
+     "id": "RHYTHM.5.15",
+     "title": "Claps a tick early: advice to test",
+     "teaches": "A manual suggests placing claps slightly early; try it and compare with the study that rated early snares lower.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 236",
+      "Frühauf et al 2013, 'Results', pp. 250-255"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-ABX: move claps a few ms early and rate blind against on-grid; code records your preference beside the study's."
+    },
+    {
+     "id": "RHYTHM.5.16",
+     "title": "The unquantized hip-hop habit",
+     "teaches": "A manual advises leaving hip-hop parts unquantized; record a hat part live and decide what to keep.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.09",
+      "RHYTHM.4.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15, pp. 299-301"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP + C-GRID: record a hat part live and keep or snap hits; code shows each hit's offset so you can decide."
+    },
+    {
+     "id": "RHYTHM.5.17",
+     "title": "Which early note do you catch?",
+     "teaches": "When a low and a high note are meant to be together and one comes 50 ms early, one study's listeners caught the low one more.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.09"
+     ],
+     "sources": [
+      "Hove et al 2014, 'Introduction; results', pp. 1-2, 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: say which of a low and high note came 50 ms early; code scores you on low-early and high-early trials."
+    },
+    {
+     "id": "RHYTHM.5.18",
+     "title": "Taps follow the lower note",
+     "teaches": "In the same study taps shifted a few milliseconds more toward the lower note; try a tap-along test.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.17"
+     ],
+     "sources": [
+      "Hove et al 2014, 'Results', pp. 2, 5-6"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: tap along to low-high pairs; code measures whether your taps lean toward the lower note."
+    },
+    {
+     "id": "RHYTHM.5.19",
+     "title": "A low-first flam sounds like one hit",
+     "teaches": "The study's model explains why a low sound just before a high one fuses; hear it on kick and hat.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.17"
+     ],
+     "sources": [
+      "Hove et al 2014, 'Model', pp. 3-4"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ABX: put kick a few ms before hat and say one hit or two; code finds where they fuse for you."
+    },
+    {
+     "id": "RHYTHM.5.20",
+     "title": "Tight low, loose top",
+     "teaches": "Many producers keep bass and kick tight and let the top move; this is a habit, not something the study tested.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.17",
+      "RHYTHM.5.09"
+     ],
+     "sources": [
+      "Hove et al 2014, 'Discussion', pp. 1, 3"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: keep kick and bass on grid while nudging the top parts; code checks the low parts stay within 2 ms of grid."
+    },
+    {
+     "id": "RHYTHM.5.21",
+     "title": "Swing per hit, not per track",
+     "teaches": "The glitch-hop report says producers set timing hit by hit; try it, and treat the claim as unchecked.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.01",
+      "RHYTHM.5.09"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: set timing hit by hit instead of a track swing; code checks offsets vary per hit; the report's claim stays unchecked."
+    },
+    {
+     "id": "RHYTHM.5.22",
+     "title": "Pickups and anticipations",
+     "teaches": "Funk lines often start before the beat or land early on a strong beat; mark the pickups in a bar.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.03"
+     ],
+     "sources": [
+      "Câmara 2016, 'Part II: pickups; anticipations', pp. 62-79"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: mark pickups and anticipations in a funk bar; code checks each mark against the bar's notes."
+    },
+    {
+     "id": "RHYTHM.5.23",
+     "title": "Checkpoint: what the timing studies found",
+     "teaches": "Answer what each study measured, how many people, and how big the effects were.",
+     "does": "quiz",
+     "requires": [
+      "RHYTHM.5.10",
+      "RHYTHM.5.11",
+      "RHYTHM.5.12",
+      "RHYTHM.5.17",
+      "RHYTHM.5.08"
+     ],
+     "sources": [
+      "Senn et al 2016, 'Results', pp. 8-10",
+      "Frühauf et al 2013, 'Results', pp. 250-255",
+      "Hove et al 2014, 'Results', pp. 5-6"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: answer what each timing study measured, sample size and effect size; code checks each answer."
+    }
+   ],
+   "interactive": "A swing knob and per-hit timing nudges sit on the drum grid, and an offset picture shows each hit's distance from the grid in milliseconds. The learner sets swing, nudges hits, and takes blind listening tests (C-ABX) on timing changes. Code measures swing ratios and offsets exactly and finds the learner's own hearing threshold; the studies' findings are shown beside each result."
+  },
+  {
+   "id": "RHYTHM.6",
+   "title": "What groove research found",
+   "summary": "What the studies measured, how large the effects were, and why taste mattered most.",
+   "lessons": [
+    {
+     "id": "RHYTHM.6.01",
+     "title": "What 'groove' means in the studies",
+     "teaches": "The studies define groove as the wish to move with music, and measure it by asking people to rate clips.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.1.01"
+     ],
+     "sources": [
+      "Frühauf et al 2013, 'Definitions of groove', pp. 247",
+      "Senn et al 2018, 'Introduction', pp. 2",
+      "Witek et al 2014, 'Introduction', pp. 1-2"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: pick the studies' definition of groove from four options; code checks the choice."
+    },
+    {
+     "id": "RHYTHM.6.02",
+     "title": "How a groove study works",
+     "teaches": "Listeners rate short clips on scales; the researchers then look for links between features and ratings.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.6.01"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Method', pp. 6-12",
+      "Witek et al 2014, 'Method', pp. 3-4"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: put the steps of a groove study in order; code checks the order."
+    },
+    {
+     "id": "RHYTHM.6.03",
+     "title": "What syncopation is",
+     "teaches": "A syncopation is a hit on a weak position with nothing on the strong one that follows; find them in a bar.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.04",
+      "RHYTHM.3.02"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Syncopation', pp. 2, 13-14",
+      "Witek et al 2014, 'Method', pp. 3"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: click every syncopation in a bar; code finds them with the weak-then-empty-strong rule and checks yours."
+    },
+    {
+     "id": "RHYTHM.6.04",
+     "title": "Counting syncopation",
+     "teaches": "One study scored each pattern with a syncopation index built from metre weights; score two bars by hand.",
+     "does": "quiz",
+     "requires": [
+      "RHYTHM.6.03"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Method: syncopation index', pp. 3-4"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: score two bars with metre weights by hand; code computes the syncopation index and checks your totals."
+    },
+    {
+     "id": "RHYTHM.6.05",
+     "title": "Medium syncopation rated highest, once",
+     "teaches": "In one web study of 50 programmed breaks, medium syncopation got the highest ratings; the shape was an upside-down U.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.6.04"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Results; discussion', pp. 6-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sketch the rating curve over syncopation on a chart; code checks for the upside-down U shape."
+    },
+    {
+     "id": "RHYTHM.6.06",
+     "title": "Syncopation across 248 real patterns",
+     "teaches": "In a larger study of real drum patterns, syncopation explained about 1% of ratings, with more interest but a harder beat.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.6.03",
+      "RHYTHM.6.02"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Results', pp. 13-14, 21"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: say how much of the ratings syncopation explained; code checks your answer against the study's 1%."
+    },
+    {
+     "id": "RHYTHM.6.07",
+     "title": "More hits per beat",
+     "teaches": "Density, the number of hits per beat, also explained about 1% of ratings in that study.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.6.02",
+      "RHYTHM.3.04"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Density', pp. 13, 21-22, 25"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: count hits per beat in three patterns and give the study's effect size; code checks both."
+    },
+    {
+     "id": "RHYTHM.6.08",
+     "title": "Swing in 248 real patterns",
+     "teaches": "The same study found swing ratio explained well under 1% of ratings.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.5.02",
+      "RHYTHM.6.02"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Swing', pp. 13, 20"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: rank syncopation, density and swing by effect size; code checks the order."
+    },
+    {
+     "id": "RHYTHM.6.09",
+     "title": "Taste and familiarity explained most",
+     "teaches": "Liking the style and knowing the music explained about 15% of ratings, more than any pattern feature.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.6.02"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Style bias and familiarity', pp. 16, 23-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: drag factors onto a bar chart of what explained ratings; code checks taste comes out largest."
+    },
+    {
+     "id": "RHYTHM.6.10",
+     "title": "Musicians heard it differently",
+     "teaches": "Effects were stronger in professional musicians in one study; another found no effect of expertise; a third found dancers rated higher.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.6.09"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Musicians', pp. 22-23, 26",
+      "Frühauf et al 2013, 'Results', pp. 250-255",
+      "Witek et al 2014, 'Discussion', pp. 7"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match each finding on expertise to its study; code checks each match."
+    },
+    {
+     "id": "RHYTHM.6.11",
+     "title": "A link is not a cause",
+     "teaches": "The studies found correlations; none shows that a pattern feature causes the wish to move, so never say a pattern 'makes' groove.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.6.09"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Discussion', pp. 23-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: mark statements as supported link or unsupported cause claim; code checks each mark."
+    },
+    {
+     "id": "RHYTHM.6.12",
+     "title": "Wanting to move is not moving",
+     "teaches": "Rating the wish to move is a different measure from moving; the studies asked, they did not track bodies.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.6.02"
+     ],
+     "sources": [
+      "Senn et al 2016, 'Discussion', pp. 11-14"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort measures into 'wish to move' and 'actual movement'; code checks each sort."
+    },
+    {
+     "id": "RHYTHM.6.13",
+     "title": "Does your taste decide? A self-test",
+     "teaches": "Rate clips from styles you like and dislike, then see whether your ratings follow style more than pattern.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.6.09"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Style bias', pp. 16, 23-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: rate clips from liked and disliked styles; code works out whether your ratings follow style or pattern."
+    },
+    {
+     "id": "RHYTHM.6.14",
+     "title": "How far a study reaches",
+     "teaches": "One duo, one rock pattern, 50 programmed breaks: learn to ask what was tested before trusting a result.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.6.11"
+     ],
+     "sources": [
+      "Senn et al 2016, 'Limitations', pp. 2-5, 14",
+      "Frühauf et al 2013, 'Method', pp. 249-250",
+      "Witek et al 2014, 'Method', pp. 3-4"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: for three studies, pick what was tested and how far the result reaches; code checks each pick."
+    },
+    {
+     "id": "RHYTHM.6.15",
+     "title": "Metrical dissonance in dance music",
+     "teaches": "When one layer's accents sit a few sixteenths off another's, the layers conflict; one theorist calls this displacement dissonance.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.06"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 5-9"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: shift one layer's accents by two or three sixteenths against another; code checks the offset and marks clashing accents."
+    },
+    {
+     "id": "RHYTHM.6.16",
+     "title": "Equal layers, no lead part",
+     "teaches": "Dance music builds meter from layers of equal weight, which leaves more room for conflicts between them.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.6.15"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 12-15"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: pick which drawn arrangement has equal layers and no lead; code checks the choice."
+    },
+    {
+     "id": "RHYTHM.6.17",
+     "title": "Checkpoint: what groove research found",
+     "teaches": "Answer what was measured, how big each effect was, and which claims the studies do not support.",
+     "does": "quiz",
+     "requires": [
+      "RHYTHM.6.06",
+      "RHYTHM.6.07",
+      "RHYTHM.6.09",
+      "RHYTHM.6.11",
+      "RHYTHM.6.05"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Results', pp. 13-27",
+      "Witek et al 2014, 'Results', pp. 6-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: answer what was measured, effect sizes and unsupported claims; code checks each answer."
+    }
+   ],
+   "interactive": "Reading cards summarise each groove study with code-drawn charts of what was measured and how big the effect was. The learner scores syncopation by hand on a grid, rates clips in a mini study of their own, and answers checks on what each study does and does not show. Code computes syncopation scores and effect sizes, so every answer has an exact check."
+  },
+  {
+   "id": "RHYTHM.7",
+   "title": "Breakbeats",
+   "summary": "Where breaks come from, what sets one apart, and how producers chose and prepared them.",
+   "lessons": [
+    {
+     "id": "RHYTHM.7.01",
+     "title": "What a breakbeat is",
+     "teaches": "A break is a short drum solo from a 1960s-80s funk, soul or jazz record, sampled and looped as the base of a new track.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Hockman 2013, '1 Introduction', p. 1",
+      "Hockman and Davies 2015, pp. 1"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: pick the breakbeat definition and the decades breaks came from; code checks answers."
+    },
+    {
+     "id": "RHYTHM.7.02",
+     "title": "Funk drumming: where breaks start",
+     "teaches": "Records from 1967 and 1970 set out sixteenth-note funk drumming with little swing and accents on weak beats.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.7.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 33-34",
+      "Câmara 2016, '1.4 History', pp. 3-9"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-GRID + C-QUIZ: mark the weak-beat accents in a funk bar; code checks each mark."
+    },
+    {
+     "id": "RHYTHM.7.03",
+     "title": "New Orleans: eighths into sixteenths",
+     "teaches": "A 1950s New Orleans street beat subdivided eighths into sixteenths, a step toward funk drumming.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.7.02"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 34"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: say which notes of a New Orleans beat split eighths into sixteenths; code checks answers."
+    },
+    {
+     "id": "RHYTHM.7.04",
+     "title": "Space in a groove",
+     "teaches": "Funk players talked about leaving space; count the empty steps in a break and hear how much is silence.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.02",
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 35-36"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: count the empty steps in a break and enter the number; code counts them and checks yours."
+    },
+    {
+     "id": "RHYTHM.7.05",
+     "title": "Repetition with variation",
+     "teaches": "A long funk break repeats one bar with small changes over about 16 bars; sketch eight bars with three changes.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.04"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 36"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: write eight bars of one bar plus three small changes; code checks exactly three bars differ."
+    },
+    {
+     "id": "RHYTHM.7.06",
+     "title": "Two copies of one record",
+     "teaches": "Hip-hop DJs extended breaks by cutting between two copies of a record, years before samplers.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.7.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.1 Hip hop', pp. 37-38",
+      "Snoman 2009, ch. 15, pp. 295-296"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: place two-copy break extension on a timeline before samplers; code checks the order."
+    },
+    {
+     "id": "RHYTHM.7.07",
+     "title": "Compilations made for DJs",
+     "teaches": "A 25-volume series of break records, 1986-91, gathered breaks in one place for DJs and producers.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.7.06"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.1 Hip hop', pp. 38-39"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: place the break compilation series on the timeline; code checks the years."
+    },
+    {
+     "id": "RHYTHM.7.08",
+     "title": "The Amen break",
+     "teaches": "The most sampled break, from a 1969 B-side; read its transcription and program a pattern of the same kind for your kit.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.16"
+     ],
+     "sources": [
+      "Hockman 2013, '5 Classification', pp. 173-174",
+      "Hockman and Davies 2015, pp. 1",
+      "Christodoulou 2020, Dancecult 12(1), pp. 10"
+     ],
+     "status": "sourced",
+     "interaction": "C-STAFF + C-GRID: read the Amen transcription and program a pattern of the same kind; code checks kick and snare placement rules."
+    },
+    {
+     "id": "RHYTHM.7.09",
+     "title": "Apache: a break with bongos",
+     "teaches": "A 1973 break with bongos over the kit; read its transcription and note what the bongos add.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.16",
+      "RHYTHM.2.07"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 33",
+      "Hockman 2013, '5 Classification', pp. 173-174"
+     ],
+     "status": "sourced",
+     "interaction": "C-STAFF + C-GRID: read the Apache transcription and add a bongo layer; code checks the bongo positions."
+    },
+    {
+     "id": "RHYTHM.7.10",
+     "title": "Funky Mule and Think",
+     "teaches": "Two more breaks in the studies; compare their kick and snare placement with the Amen.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.08"
+     ],
+     "sources": [
+      "Hockman 2013, '5 Classification', pp. 173-174",
+      "Hockman 2013, '3.2.3 Segmentation', p. 122",
+      "Christodoulou 2020, Dancecult 12(1), pp. 10-11"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: compare Funky Mule and Think with the Amen; code checks your marked kick and snare differences."
+    },
+    {
+     "id": "RHYTHM.7.11",
+     "title": "Breaks have fingerprints",
+     "teaches": "A computer could tell the Amen from other breaks about 84% of the time, mostly from the kick drum's sound.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.7.08",
+      "RHYTHM.2.09"
+     ],
+     "sources": [
+      "Hockman and Davies 2015, pp. 2-4",
+      "Hockman 2013, '5 Classification', pp. 173-174"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: try to pick the Amen kick from other kicks; code scores you beside the computer's 84%."
+    },
+    {
+     "id": "RHYTHM.7.12",
+     "title": "Choosing a break to work with",
+     "teaches": "Producers said they chose sparse breaks with clean hits that are easy to edit, and avoided ones with long crashes.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.2.05",
+      "RHYTHM.7.01"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.2 Selection', pp. 113-116"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: choose the best of four breaks to edit and say why; code checks the pick on sparseness and crashes."
+    },
+    {
+     "id": "RHYTHM.7.13",
+     "title": "Avoid the famous ones; build your own",
+     "teaches": "Some producers avoided overused breaks and recorded or built their own; render a break from a credited drummer's take.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.12"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.2 Selection', p. 116",
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: render a credited drummer's take as your own break; code checks the credit line is filled and the render plays."
+    },
+    {
+     "id": "RHYTHM.7.14",
+     "title": "Where breaks came from: vinyl, CDs, the internet",
+     "teaches": "Producers found breaks on records, then sample CDs, then online; each source has legal questions.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.7.01",
+      "SAMPLE.7"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.1 Sourcing', pp. 111-113"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: order vinyl, sample CDs and online sources and match each to its legal question; code checks."
+    },
+    {
+     "id": "RHYTHM.7.15",
+     "title": "Preparing a break before cutting",
+     "teaches": "EQ, compression and transient shaping were applied to a break before slicing; try each on a rendered break.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.13",
+      "FX.3"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.3 Segmentation', pp. 116-117"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-COMP: prepare a rendered break with EQ, compression and transient shaping; code checks peaks and levels; the sound is yours to judge."
+    },
+    {
+     "id": "RHYTHM.7.16",
+     "title": "Speeding breaks up",
+     "teaches": "Hardcore DJs played records at 45 instead of 33 rpm; raising a break's speed also raises its pitch.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.13",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', pp. 45-46"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-SPECTRUM: speed a break from 33 to 45 rpm; code checks the tempo and the pitch rise in semitones."
+    },
+    {
+     "id": "RHYTHM.7.17",
+     "title": "A break over a four-on-the-floor kick",
+     "teaches": "Early hardcore laid sped-up breaks over a steady kick; layer the two at 130 BPM.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.01",
+      "RHYTHM.7.16"
+     ],
+     "sources": [
+      "Hockman 2013, '1 Introduction', p. 1",
+      "Hockman 2013, '2.4.2 Hardcore', pp. 41-44"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: layer a sped-up break over a steady kick at 130 BPM; code checks both run at 130 and stay in sync."
+    },
+    {
+     "id": "RHYTHM.7.18",
+     "title": "A fast break with a slow feel",
+     "teaches": "At jungle tempos the break runs fast while bass and pads move at half the rate.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.09",
+      "RHYTHM.7.17"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.3 Jungle', pp. 53-54",
+      "Christodoulou 2020, Dancecult 12(1), pp. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ROLL: run a jungle-tempo break under half-rate bass and pads; code checks the half-rate relation."
+    },
+    {
+     "id": "RHYTHM.7.19",
+     "title": "Live breaks against two-step programming",
+     "teaches": "Drum and bass argues over sampled live breaks versus simpler programmed two-step beats; hear both.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.7.18"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 2-5, 13-15"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: hear a live break and a programmed two-step beat and name each; code checks your answers."
+    },
+    {
+     "id": "RHYTHM.7.20",
+     "title": "Checkpoint: breaks",
+     "teaches": "Identify break-type patterns by kick placement and order the main events from 1967 to 1994.",
+     "does": "quiz",
+     "requires": [
+      "RHYTHM.7.08",
+      "RHYTHM.7.09",
+      "RHYTHM.7.10",
+      "RHYTHM.7.12"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 33-41",
+      "Hockman and Davies 2015, pp. 1-4"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: name break-type patterns by kick placement and order events from 1967 to 1994; code checks both."
+    }
+   ],
+   "interactive": "Breaks are shown as transcriptions on the drum grid next to a C-TIMELINE of their history, from 1960s records to 1990s jungle. The learner programs break-type patterns for their own kit, prepares a rendered break with EQ and compression, and layers it over other parts. Code checks kick and snare placement, tempo and pitch shifts; history checks are put-in-order quizzes."
+  },
+  {
+   "id": "RHYTHM.8",
+   "title": "Chopping and resequencing",
+   "summary": "The ways producers cut breaks into pieces and built new bars from them.",
+   "lessons": [
+    {
+     "id": "RHYTHM.8.01",
+     "title": "Trigger the whole loop",
+     "teaches": "The simplest method plays the whole break from one key and loops it to the tempo.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.13",
+      "SAMPLE.2"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.3 Segmentation', pp. 118-119"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: trigger a whole break from one key and loop it to tempo; code checks the loop length matches the bar."
+    },
+    {
+     "id": "RHYTHM.8.02",
+     "title": "Change the root note: speed and pitch together",
+     "teaches": "On a sampler, playing the loop from another key changes speed and pitch at once; fit a break to a tempo this way.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.01",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.3 Segmentation', p. 119",
+      "Hockman 2013, '3.1 Samplers', p. 81"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO: play the loop from other keys to fit a target tempo; code checks the tempo and reports the pitch change."
+    },
+    {
+     "id": "RHYTHM.8.03",
+     "title": "Cut the break in two",
+     "teaches": "Split the first kick from the rest so the kick can be placed on its own.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.01"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.3 Segmentation', p. 119"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: cut the first kick from the rest of the break; code checks the cut point sits at the kick's end."
+    },
+    {
+     "id": "RHYTHM.8.04",
+     "title": "Copy, then remove the first hit",
+     "teaches": "Copy the loop to a second pad and cut its first hit, so it can start later in the bar.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.03"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.3 Segmentation', p. 120"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: copy the loop, cut its first hit and start it later; code checks the cut and new start step."
+    },
+    {
+     "id": "RHYTHM.8.05",
+     "title": "One slice per hit",
+     "teaches": "Cut the break into single hits, one pad each.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.03",
+      "SAMPLE.3"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.3 Segmentation', pp. 121",
+      "Hockman and Davies 2015, pp. 1, 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: slice the break into single hits, one per pad; code checks each slice starts on a hit's onset."
+    },
+    {
+     "id": "RHYTHM.8.06",
+     "title": "Slices with a MIDI map",
+     "teaches": "Software from 1994 sliced a break and wrote a MIDI part that played it back in order; do it with the slicer.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.05"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.3 Segmentation', pp. 121-123"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ROLL: auto-slice and write a MIDI part that plays it back; code checks the playback matches the original."
+    },
+    {
+     "id": "RHYTHM.8.07",
+     "title": "Resequence: a new bar from old hits",
+     "teaches": "Reorder, repeat and leave out slices to build a new bar; producers rated this the most used technique.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.05"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 123-125",
+      "Hockman and Davies 2015, pp. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: reorder, repeat and drop slices into a new bar; code checks it differs from the source and stays one bar long."
+    },
+    {
+     "id": "RHYTHM.8.08",
+     "title": "Short slice, long gap",
+     "teaches": "Shorten a slice and leave the gap after it silent; the bar gets a choppier shape.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07"
+     ],
+     "sources": [
+      "Hockman and Davies 2015, pp. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: shorten slices and leave silent gaps; code checks slice lengths and that gaps are silent."
+    },
+    {
+     "id": "RHYTHM.8.09",
+     "title": "Tighten slices that overlap",
+     "teaches": "When one slice rings into the next, a shorter envelope stops the clash.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07",
+      "SYNTH.4"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Arrangement and modification', p. 128"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-CURVE: shorten envelopes on overlapping slices; code checks no slice rings into the next."
+    },
+    {
+     "id": "RHYTHM.8.10",
+     "title": "Pitch single slices",
+     "teaches": "Raise or lower the pitch of single hits; the producers rated pitch change second only to resequencing.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 124-126"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: pitch single slices up or down; code reads each slice's pitch change in semitones and checks the targets."
+    },
+    {
+     "id": "RHYTHM.8.11",
+     "title": "Pitch a break up and the kick changes",
+     "teaches": "Raising a whole break raises the kick out of the sub range, which can leave room for a bass.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.02",
+      "RHYTHM.2.09"
+     ],
+     "sources": [
+      "Hockman and Davies 2015, pp. 1, 6"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-SPECTRUM: raise a whole break and watch the kick leave the sub range; code checks the kick's new band."
+    },
+    {
+     "id": "RHYTHM.8.12",
+     "title": "Distort a break",
+     "teaches": "Distortion was among the nine techniques producers rated; try it on one slice and then the whole break.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07",
+      "FX.3"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-SPECTRUM: distort one slice, then the whole break; code shows the added harmonics and checks for clipping."
+    },
+    {
+     "id": "RHYTHM.8.13",
+     "title": "Reverse a slice",
+     "teaches": "A reversed snare or cymbal swells into the next hit; reverse one slice per bar.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: reverse one slice per bar so it swells into the next hit; code checks one reversed slice per bar."
+    },
+    {
+     "id": "RHYTHM.8.14",
+     "title": "Two breaks layered",
+     "teaches": "Layer a second break under the first, often with its kick or snare taken from the other.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman and Davies 2015, pp. 2"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: layer a second break under the first, taking its kick or snare; code checks the two stay aligned."
+    },
+    {
+     "id": "RHYTHM.8.15",
+     "title": "Switch between breaks",
+     "teaches": "Alternate bars or half-bars between two different breaks.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.14"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: alternate bars or half-bars between two breaks; code checks the switch points fall on bar or half-bar lines."
+    },
+    {
+     "id": "RHYTHM.8.16",
+     "title": "Timestretch and its traces",
+     "teaches": "Changing speed without pitch leaves audible traces; early samplers' stretching became a sound of its own in the early 1990s.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.02",
+      "SAMPLE.4"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2 Breakbeat usage', pp. 108-110",
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ABX: stretch a break without pitch change and spot the traces; code checks the tempo and scores your picks."
+    },
+    {
+     "id": "RHYTHM.8.17",
+     "title": "Filter and reverb on a break",
+     "teaches": "Filters and reverb were the least used of the nine rated techniques; still, try each on the break.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07",
+      "FX.4"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-SPECTRUM: put a filter and then reverb on the break; code checks the cutoff and reverb tail length."
+    },
+    {
+     "id": "RHYTHM.8.18",
+     "title": "Half and double tempo from slices",
+     "teaches": "Spread slices over twice the steps, or squeeze them, to get half- and double-time versions.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07",
+      "RHYTHM.1.09"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: spread slices over twice the steps, then squeeze them; code checks half- and double-time spacing."
+    },
+    {
+     "id": "RHYTHM.8.19",
+     "title": "Resample a chopped break",
+     "teaches": "Record the chopped break to audio and chop the result again.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07",
+      "SAMPLE.5"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 128-129"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-GRID: record the chop to audio and slice it again; code checks the new slices match the new hits."
+    },
+    {
+     "id": "RHYTHM.8.20",
+     "title": "Old samplers as colour",
+     "teaches": "Some producers kept old hardware samplers for their low bit depth and rate; reduce bits and rate and compare.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.19"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 129-130",
+      "Hockman 2013, '3.1 Samplers', pp. 80-97"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-SPECTRUM: reduce bit depth and sample rate; code shows the lost high end and added noise; whether it suits is your call."
+    },
+    {
+     "id": "RHYTHM.8.21",
+     "title": "Keep the downbeat, or break it",
+     "teaches": "Most producers kept the first kick on the downbeat; some avoided downbeats on purpose; try both.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07",
+      "RHYTHM.1.07"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.5 Downbeat preservation', pp. 130-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: make one bar with a kick on the downbeat and one without; code checks each bar's first step."
+    },
+    {
+     "id": "RHYTHM.8.22",
+     "title": "The transformation chain",
+     "teaches": "Breaks pass through a chain: resequence, pitch, filter, distort, resample; build the chain in order.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07",
+      "RHYTHM.8.10",
+      "RHYTHM.8.12"
+     ],
+     "sources": [
+      "Hockman and Davies 2015, pp. 1, 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-FLOW: build the resequence-pitch-filter-distort-resample chain in order; code checks the chain order."
+    },
+    {
+     "id": "RHYTHM.8.23",
+     "title": "Step editing as in trackers",
+     "teaches": "Early-1990s producers used tracker software that showed slices as rows of numbers; edit a break row by row.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07"
+     ],
+     "sources": [
+      "Hockman 2013, '3.1.3 Trackers', pp. 103-108"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: edit a break row by row in a tracker view; code checks each row's slice number and pitch against the target."
+    },
+    {
+     "id": "RHYTHM.8.24",
+     "title": "Stutters and repeats from the beat",
+     "teaches": "Repeat a slice faster and faster, or retrigger it, to make a fill from the beat itself.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07",
+      "FX.9"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: repeat a slice faster and faster into a fill; code checks the repeat rate speeds up across the fill."
+    },
+    {
+     "id": "RHYTHM.8.25",
+     "title": "Gating and cuts",
+     "teaches": "Chop silence into a break with a gate pattern; the report lists such edits for glitch-hop.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.24"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-128"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: draw a gate pattern to chop silence into a break; code checks the silent steps match your gate."
+    },
+    {
+     "id": "RHYTHM.8.26",
+     "title": "Comparing a chop with its source",
+     "teaches": "The thesis compared a 1990s track's break with its source, hit by hit; do the same for your own chop.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.8.07",
+      "RHYTHM.7.10"
+     ],
+     "sources": [
+      "Hockman 2013, '5.3 Rhythmic modification', pp. 201-212"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: line up your chop with its source hit by hit; code shows which slices moved, repeated or vanished."
+    },
+    {
+     "id": "RHYTHM.8.27",
+     "title": "Project: chop and rebuild eight bars",
+     "teaches": "From one credited break, build eight bars using at least four of the techniques, keeping or breaking the downbeat on purpose.",
+     "does": "project",
+     "requires": [
+      "RHYTHM.8.22",
+      "RHYTHM.8.21",
+      "RHYTHM.8.24"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.3-3.2.5', pp. 116-132",
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-PROJECT: build eight bars using four techniques; code detects the techniques used and the downbeat choice; groove is yours to judge."
+    }
+   ],
+   "interactive": "A rendered break is shown as a waveform cut into slices, each on its own pad, with the drum grid underneath for resequencing. The learner slices, reorders, pitches, reverses and processes the break, one technique per lesson. Code checks slice points against the hits, the new order, pitch amounts and timing; whether the new bar grooves is the learner's call, with the source break to compare."
+  },
+  {
+   "id": "RHYTHM.9",
+   "title": "Polyrhythm and odd meters",
+   "summary": "Uneven groupings, cross-rhythms and cycles that do not fit four beats.",
+   "lessons": [
+    {
+     "id": "RHYTHM.9.01",
+     "title": "Three against four",
+     "teaches": "Play a row of triplets over a row of straight quarters and hear where they meet.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.08"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-TAP: play triplets over quarters and tap where they meet; code checks your taps fall on beat one."
+    },
+    {
+     "id": "RHYTHM.9.02",
+     "title": "3+3+2 in a straight bar",
+     "teaches": "A bar of eight eighths split 3+3+2 is common in dance music; program it on kick or bass.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4.09"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 21-22"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program 3+3+2 on kick or bass; code checks hits on eighths 1, 4 and 7."
+    },
+    {
+     "id": "RHYTHM.9.03",
+     "title": "3+3+3+3+4 over sixteen steps",
+     "teaches": "Sixteen steps can also be grouped 3+3+3+3+4; program it on a hat or a synth.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.9.02"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 22"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: group sixteen steps 3+3+3+3+4 on a hat or synth; code checks the five hit positions."
+    },
+    {
+     "id": "RHYTHM.9.04",
+     "title": "Maximally even patterns",
+     "teaches": "Patterns that spread their hits as evenly as an uneven count allows have a special place in one theory; find them for 3, 5 and 7 hits in 8, 12 and 16 steps.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.9.02"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 29-31"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: find maximally even patterns for 3, 5 and 7 hits; code checks your hits are spread as evenly as possible."
+    },
+    {
+     "id": "RHYTHM.9.05",
+     "title": "Meter or syncopation? Two ways to hear 3+3+2",
+     "teaches": "Scholars disagree whether 3+3+2 is a meter of its own or syncopation over 4/4; the layering of dance music invites the first.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.9.02"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 22-28"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match each view of 3+3+2 (meter or syncopation) to its argument; code checks each match."
+    },
+    {
+     "id": "RHYTHM.9.06",
+     "title": "Shift a layer by a sixteenth",
+     "teaches": "Move one loop a few sixteenths later and hear a conflict with the others.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.6.15"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 5-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: shift one loop a few sixteenths later; code checks the shift and marks where it now clashes."
+    },
+    {
+     "id": "RHYTHM.9.07",
+     "title": "Patterns you can hear two ways",
+     "teaches": "A repeating figure between beats can be heard with its accent on different notes as you listen.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.4.08"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 16-19"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP + C-QUIZ: tap the accent you hear in a repeating figure, then the other one; code checks you heard both."
+    },
+    {
+     "id": "RHYTHM.9.08",
+     "title": "A three-beat loop over 4/4",
+     "teaches": "Run a 3/4 loop against 4/4 drums; it lines up again every 12 beats.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.13"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 14, pp. 285-287"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: run a 3/4 loop over 4/4 drums; enter when they realign, and code checks the 12-beat answer."
+    },
+    {
+     "id": "RHYTHM.9.09",
+     "title": "Additive and divisive meter",
+     "teaches": "A meter can be a whole split into parts, or parts added into a whole; tal is often described in the second way.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.1.03"
+     ],
+     "sources": [
+      "Clayton 2000, '3.5 Additive or complex metre', pp. 37-41"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort meters into additive or divisive; code checks each sort."
+    },
+    {
+     "id": "RHYTHM.9.10",
+     "title": "Fives, sevens and nines",
+     "teaches": "Groups of 5, 7 and 9 usually split as 2+3, 3+2+2 or 3+4, and 4+5 or 4+2+3.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.9.09"
+     ],
+     "sources": [
+      "Clayton 2000, '10.2.4 Grouping structure', pp. 160-161"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-TAP: program 5, 7 and 9 with their usual splits and tap them back; code checks splits and tap timing."
+    },
+    {
+     "id": "RHYTHM.9.11",
+     "title": "Odd meters in electronic music",
+     "teaches": "Write a full pattern in 7/8 and in 5/4; the folder has no study of odd meters in bass music.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.9.10"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: write a full pattern in 7/8 and in 5/4; code checks bar lengths and that every bar is filled."
+    },
+    {
+     "id": "RHYTHM.9.12",
+     "title": "Counter-rhythm in funk",
+     "teaches": "Funk lines set cross-rhythms against the beat; one study counts these among funk's main traits.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.03"
+     ],
+     "sources": [
+      "Câmara 2016, 'Part II: counter-rhythm', pp. 79",
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 35"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: set a cross-rhythm bass line against a funk beat; code checks the line's grouping crosses the beat."
+    },
+    {
+     "id": "RHYTHM.9.13",
+     "title": "Beginnings, continuations, upbeats",
+     "teaches": "One theory hears each event as a beginning, a continuation or an upbeat into the next; label a bar that way.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.9.05"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 33-35"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label each event in a bar as beginning, continuation or upbeat; code checks the labels."
+    },
+    {
+     "id": "RHYTHM.9.14",
+     "title": "Project: a glitch bar with an odd layer",
+     "teaches": "Over a 4/4 glitch-hop beat, add one layer grouped 3+3+2 or in 7 and keep it for 16 bars.",
+     "does": "project",
+     "requires": [
+      "RHYTHM.9.02",
+      "RHYTHM.9.08",
+      "RHYTHM.3.17"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 21-22",
+      "Snoman 2009, ch. 14, pp. 285-287"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-PROJECT: add a 3+3+2 or 7-group layer over a glitch-hop beat for 16 bars; code checks the grouping holds."
+    }
+   ],
+   "interactive": "The drum grid can show several layers with different lengths, and a circle view draws each cycle as a ring so the learner sees where they meet. The learner programs groupings such as 3+3+2, cross-rhythms and odd meters, and taps them back. Code checks the groupings, counts how often layers line up and scores tapped timing."
+  },
+  {
+   "id": "RHYTHM.10",
+   "title": "Tal: rhythm in North Indian music",
+   "summary": "The cycles, strokes, tempos and rhythmic play of Hindustani music, from one scholar's study.",
+   "lessons": [
+    {
+     "id": "RHYTHM.10.01",
+     "title": "What a tal is",
+     "teaches": "A tal is a cycle of fixed length made of beats (matras) grouped into sections (vibhags) that repeats through a piece.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.1.03"
+     ],
+     "sources": [
+      "Clayton 2000, '4.1 An outline of tal theory', pp. 43-44"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label matras and vibhags on a drawn tal circle; code checks each label."
+    },
+    {
+     "id": "RHYTHM.10.02",
+     "title": "Sam: the first beat of the cycle",
+     "teaches": "Sam is the first beat of the cycle, where phrases and improvisations aim to land.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.01"
+     ],
+     "sources": [
+      "Clayton 2000, '4.1 An outline of tal theory', pp. 43",
+      "Clayton 2000, '2.4.2 Images of cyclicity', pp. 18-23"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: tap sam each time the cycle returns; code scores each tap's timing against sam."
+    },
+    {
+     "id": "RHYTHM.10.03",
+     "title": "Tali and khali: claps and waves",
+     "teaches": "Each section starts with a clap (tali) or a wave (khali); the pattern of claps lets you count the tal.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.02"
+     ],
+     "sources": [
+      "Clayton 2000, '4.1 An outline of tal theory', pp. 43",
+      "Clayton 2000, '5.2.1 Clap patterns', pp. 61"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: clap on tali and wave on khali as the cycle plays; code checks each clap and wave position."
+    },
+    {
+     "id": "RHYTHM.10.04",
+     "title": "Bols: strokes as syllables",
+     "teaches": "Tabla strokes have spoken names such as dha, dhin, na and tin; reciting them is how a pattern is taught.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.2.13"
+     ],
+     "sources": [
+      "Clayton 2000, '4.1 Table 4.1', pp. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match bols to their sounds by ear; code checks each match."
+    },
+    {
+     "id": "RHYTHM.10.05",
+     "title": "Full and empty strokes",
+     "teaches": "Strokes with the bass drum are 'full', those without are 'empty'; the empty ones mark the khali part of the cycle.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.04",
+      "RHYTHM.10.03"
+     ],
+     "sources": [
+      "Clayton 2000, '4.1 Table 4.1', pp. 44",
+      "Clayton 2000, '5.2.3 Clap pattern and theka', pp. 64-66"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: sort strokes into full and empty and find the khali section; code checks both."
+    },
+    {
+     "id": "RHYTHM.10.06",
+     "title": "Theka: the basic drum pattern",
+     "teaches": "Each tal has a theka, a set pattern of bols that names the tal and keeps time.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.04"
+     ],
+     "sources": [
+      "Clayton 2000, '4.1 An outline of tal theory', pp. 43-44",
+      "Clayton 2000, '5.2.2 Theka and time measurement', pp. 62-64"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program a theka bol by bol; code checks each stroke against the theka."
+    },
+    {
+     "id": "RHYTHM.10.07",
+     "title": "Tintal: 16 beats",
+     "teaches": "Sixteen matras in four sections of four, with khali on beat 9; program its theka in the drum grid.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.06"
+     ],
+     "sources": [
+      "Clayton 2000, '5.1.1 Common tals', pp. 57-59",
+      "Clayton 2000, '5.4.1 Theka and cyclicity', pp. 71-73"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program tintal's theka over 16 matras with khali on 9; code checks every stroke and section."
+    },
+    {
+     "id": "RHYTHM.10.08",
+     "title": "Jhaptal: 10 beats as 2+3+2+3",
+     "teaches": "Ten matras grouped 2+3+2+3 with clap, clap, wave, clap; program and clap it.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.06"
+     ],
+     "sources": [
+      "Clayton 2000, '4.1 Example 4.1', pp. 43-44",
+      "Clayton 2000, '5.3.1 Ten-matra tals', pp. 68"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-TAP: program jhaptal 2+3+2+3 and clap it; code checks strokes and clap-clap-wave-clap timing."
+    },
+    {
+     "id": "RHYTHM.10.09",
+     "title": "Rupak: 7 beats starting on a wave",
+     "teaches": "Seven matras as 3+2+2, unusual because sam is marked with a wave, not a clap.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.06"
+     ],
+     "sources": [
+      "Clayton 2000, '4.1 An outline of tal theory', pp. 43",
+      "Clayton 2000, '5.1.1 Common tals', pp. 59",
+      "Clayton 2000, '5.3.1 Seven-matra tals', pp. 67"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-TAP: program rupak 3+2+2 and wave on sam; code checks the strokes and the wave on beat one."
+    },
+    {
+     "id": "RHYTHM.10.10",
+     "title": "Ektal: 12 beats in pairs",
+     "teaches": "Twelve matras in six sections of two; compare its feel with 12 beats grouped in threes.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.06"
+     ],
+     "sources": [
+      "Clayton 2000, '5.1.1 Common tals', pp. 58",
+      "Clayton 2000, '5.3.1 Twelve-matra tals', pp. 69"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ABX: program ektal in pairs and compare with 12 in threes; code checks the grouping and your pick."
+    },
+    {
+     "id": "RHYTHM.10.11",
+     "title": "Dadra and kaharva: 6 and 8",
+     "teaches": "Two short tals of light music: dadra in 3+3 and kaharva in 4+4.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.06"
+     ],
+     "sources": [
+      "Clayton 2000, '5.1.1 Common tals', pp. 58-59"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program dadra 3+3 and kaharva 4+4; code checks each theka's strokes and sections."
+    },
+    {
+     "id": "RHYTHM.10.12",
+     "title": "Fourteen-beat tals",
+     "teaches": "Dhamar (5+2+3+4), jhumra and dipcandi (3+4+3+4) all have 14 matras, grouped differently.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.06"
+     ],
+     "sources": [
+      "Clayton 2000, '5.1.1 Common tals', pp. 57-59"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: program dhamar and match three 14-beat groupings to their tals; code checks both."
+    },
+    {
+     "id": "RHYTHM.10.13",
+     "title": "Rare and long tals",
+     "teaches": "About 20 tals are common; others such as matta (9) and brahma (14) are rarer and used mainly in solos.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.01"
+     ],
+     "sources": [
+      "Clayton 2000, '5.1.1 Common tals', pp. 57-59"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match rare tals to their lengths; code checks each match."
+    },
+    {
+     "id": "RHYTHM.10.14",
+     "title": "Cycles, not lines",
+     "teaches": "Clayton reads the tal as a cycle that returns to sam, set against the forward motion of a performance.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.02"
+     ],
+     "sources": [
+      "Clayton 2000, '2.4 Cyclicity in musical and cosmic time', pp. 15-26",
+      "Clayton 2000, '5.4 Cyclicity', pp. 71-73"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: mark sam on a cycle diagram and on a straight timeline; code checks both marks."
+    },
+    {
+     "id": "RHYTHM.10.15",
+     "title": "Lay: slow, medium and fast",
+     "teaches": "Tempo bands run from very slow (ati-vilambit) through medium (madhya) to very fast (ati-drut).",
+     "does": "read",
+     "requires": [
+      "RHYTHM.1.02",
+      "RHYTHM.10.01"
+     ],
+     "sources": [
+      "Clayton 2000, '6.1 Table 6.1', pp. 75-76"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: put the lay bands in order from slowest to fastest; code checks the order."
+    },
+    {
+     "id": "RHYTHM.10.16",
+     "title": "Lay ratios: double, triple, four times",
+     "teaches": "Players double, triple or quadruple the density against the tal: dugun, tigun, caugun and more.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.15"
+     ],
+     "sources": [
+      "Clayton 2000, '6.1 Table 6.2', pp. 76-77",
+      "Clayton 2000, '10.2.1 Terminology', pp. 155-157"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: play dugun, tigun and caugun against the tal; code checks two, three and four strokes per matra."
+    },
+    {
+     "id": "RHYTHM.10.17",
+     "title": "How fast tals are played, and speeding up",
+     "teaches": "Clayton measured tempo ranges for common tals and found performances usually speed up as they go.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.10.15"
+     ],
+     "sources": [
+      "Clayton 2000, '6.2 The measurement of lay', pp. 80-91",
+      "Clayton 2000, '7.3.2 Acceleration', pp. 108-111"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: tap the matras through a performance; code plots your tempo over time and checks you caught the speed-up."
+    },
+    {
+     "id": "RHYTHM.10.18",
+     "title": "Before the tal: alap and jor",
+     "teaches": "A performance often opens without tal; a pulse then appears in the jor before the drum enters.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.01"
+     ],
+     "sources": [
+      "Clayton 2000, '7.2 Alap and jor', pp. 95-106"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: put alap, jor and the drum's entry in order; code checks the order."
+    },
+    {
+     "id": "RHYTHM.10.19",
+     "title": "Laykari: rhythmic play",
+     "teaches": "Laykari is the set of ways players vary rhythm against the tal, starting from subdividing the matra.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.16"
+     ],
+     "sources": [
+      "Clayton 2000, '10.1 The concept of laykari', pp. 153-155"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: subdivide one matra in several ways; code checks each subdivision count."
+    },
+    {
+     "id": "RHYTHM.10.20",
+     "title": "Groups of 3, 4, 5, 7 and 9",
+     "teaches": "The jati names say how pulses are grouped; fives tend to split 2+3 and sevens 3+4.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.19",
+      "RHYTHM.9.10"
+     ],
+     "sources": [
+      "Clayton 2000, '10.2.4 Table 10.2', pp. 160-161"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: group pulses in 3, 4, 5, 7 and 9 using the usual splits; code checks each grouping."
+    },
+    {
+     "id": "RHYTHM.10.21",
+     "title": "Grouping against the beat",
+     "teaches": "Accenting pulses in groups of three across a four-based tal sets a cross-grouping against the cycle.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.20"
+     ],
+     "sources": [
+      "Clayton 2000, '10.2.4 Grouping structure', pp. 160-162"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: accent pulses in threes across tintal; code checks the accents and marks where they meet sam."
+    },
+    {
+     "id": "RHYTHM.10.22",
+     "title": "Tihai: three times to sam",
+     "teaches": "A tihai is a phrase played three times so that it ends on sam or another target point.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.02",
+      "RHYTHM.10.19"
+     ],
+     "sources": [
+      "Clayton 2000, '10.3.4 Tihai', pp. 169-170"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: write a tihai that ends on sam; code checks the phrase repeats three times and the last note lands on sam."
+    },
+    {
+     "id": "RHYTHM.10.23",
+     "title": "Tihais with and without a breath",
+     "teaches": "A tihai with rests between its parts is damdar, one without is bedam; write one of each.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.22"
+     ],
+     "sources": [
+      "Clayton 2000, '10.3.4 Tihai', pp. 169"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: write one damdar and one bedam tihai; code checks rests and that both land on sam."
+    },
+    {
+     "id": "RHYTHM.10.24",
+     "title": "A tihai made of tihais",
+     "teaches": "In a chakradar tihai each of the three parts is itself a short tihai, and only the third lands on sam.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.23"
+     ],
+     "sources": [
+      "Clayton 2000, '10.3.5 Cakkardar and nauhar tihais', pp. 170-172"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: build a chakradar tihai; code checks each part is a tihai and only the third lands on sam."
+    },
+    {
+     "id": "RHYTHM.10.25",
+     "title": "Working out a tihai",
+     "teaches": "Count phrase length, rests and start point so the third repeat lands on sam.",
+     "does": "quiz",
+     "requires": [
+      "RHYTHM.10.22"
+     ],
+     "sources": [
+      "Clayton 2000, '10.4.2 Computation in laykari', pp. 176-177"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: work out phrase length, rests and start point so a tihai lands on sam; code computes the right start and checks yours."
+    },
+    {
+     "id": "RHYTHM.10.26",
+     "title": "Landing just off sam",
+     "teaches": "Ending on purpose a little before or after sam is called visam.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.22"
+     ],
+     "sources": [
+      "Clayton 2000, '10.3.6 Sam and visam', pp. 172-173"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: end a phrase just before and just after sam; code checks each ending's distance from sam."
+    },
+    {
+     "id": "RHYTHM.10.27",
+     "title": "Mukhra: the run-in to sam",
+     "teaches": "The mukhra is a short phrase of the composition that leads into sam and is often where a tihai ends.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.02"
+     ],
+     "sources": [
+      "Clayton 2000, '8.4.1 Mukhras', pp. 131-132",
+      "Clayton 2000, '10.3.4 Tihai', pp. 169-170"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: mark where a mukhra starts and lands in a played cycle; code checks your marks."
+    },
+    {
+     "id": "RHYTHM.10.28",
+     "title": "What the tabla player does",
+     "teaches": "In metred sections the drummer keeps the theka, fills between phrases and takes solos.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.06"
+     ],
+     "sources": [
+      "Clayton 2000, '7.3.3 The percussion accompaniment', pp. 111-112"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: label theka, fills and solos on a performance timeline; code checks each label."
+    },
+    {
+     "id": "RHYTHM.10.29",
+     "title": "Tal and Western meter compared",
+     "teaches": "Clayton sets out six statements on meter and asks how far tal fits them.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.14",
+      "RHYTHM.9.09"
+     ],
+     "sources": [
+      "Clayton 2000, '3.6 Six statements on metre', pp. 41-42",
+      "Clayton 2000, '12.2 Metre and tal', pp. 199-203"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: say for each of six meter statements whether tal fits it; code checks against Clayton's answers."
+    },
+    {
+     "id": "RHYTHM.10.30",
+     "title": "Recite a theka with the claps",
+     "teaches": "Speak tintal and jhaptal while clapping and waving, with the app keeping time.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.07",
+      "RHYTHM.10.08"
+     ],
+     "sources": [
+      "Clayton 2000, '4.1 An outline of tal theory', pp. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: recite tintal and jhaptal while clapping and waving; code checks clap and wave timing; your spoken bols are yours to check."
+    },
+    {
+     "id": "RHYTHM.10.31",
+     "title": "Checkpoint: name the tal",
+     "teaches": "Hear clap patterns and thekas and name the tal, its length and where khali falls.",
+     "does": "quiz",
+     "requires": [
+      "RHYTHM.10.07",
+      "RHYTHM.10.08",
+      "RHYTHM.10.09",
+      "RHYTHM.10.10",
+      "RHYTHM.10.11"
+     ],
+     "sources": [
+      "Clayton 2000, '5.1.1 Example 5.1', pp. 57-59"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: hear clap patterns and thekas and name the tal, length and khali; code checks each answer."
+    },
+    {
+     "id": "RHYTHM.10.32",
+     "title": "Project: a tihai into a drop",
+     "teaches": "Over a 4/4 bass-music beat, write a tihai that lands on the first beat of a drop.",
+     "does": "project",
+     "requires": [
+      "RHYTHM.10.25",
+      "RHYTHM.3.20"
+     ],
+     "sources": [
+      "Clayton 2000, '10.3.4 Tihai', pp. 169-170"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-PROJECT: write a tihai over a 4/4 beat that lands on a drop's first beat; code checks the landing."
+    }
+   ],
+   "interactive": "A tal is drawn as a circle of matras, with sam at the top, claps and waves marked, and a playhead going round. The learner programs thekas on the grid, recites and claps along while code keeps time, and builds tihais that must land on sam. Code checks stroke positions, clap and wave timing, and whether the third tihai repeat lands exactly on sam."
+  },
+  {
+   "id": "RHYTHM.11",
+   "title": "Rhythms of other traditions",
+   "summary": "African, Afro-Caribbean, Middle Eastern and other drumming, most of it still waiting for texts.",
+   "lessons": [
+    {
+     "id": "RHYTHM.11.01",
+     "title": "A shared downbeat as meeting point",
+     "teaches": "The thesis points to West African drumming's use of a shared downbeat as a root of funk's 'One'.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.4.06"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 35"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: pick the claim the thesis makes about a shared downbeat; code checks the pick."
+    },
+    {
+     "id": "RHYTHM.11.02",
+     "title": "Cross-rhythm from the African diaspora",
+     "teaches": "Funk's cross-rhythms are read by scholars as an African-diaspora inheritance.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.9.12"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 35",
+      "Christodoulou 2020, Dancecult 12(1), pp. 2-5"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: match cross-rhythm traits to their claimed source; code checks each match."
+    },
+    {
+     "id": "RHYTHM.11.03",
+     "title": "Timelines and the grid debate",
+     "teaches": "Scholars of African music disagree whether patterns should be heard against a metric grid or on their own.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.9.05"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 23-26"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match each side of the grid debate to its argument; code checks each match."
+    },
+    {
+     "id": "RHYTHM.11.04",
+     "title": "Uneven bars in Balkan folk music",
+     "teaches": "Balkan folk music uses bars with a prime number of pulses, so beats must be uneven.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.9.10"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 22"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: split prime-length bars like 7 and 11 into uneven beats; code checks each split adds up."
+    },
+    {
+     "id": "RHYTHM.11.05",
+     "title": "Afro-Cuban grooves in real takes",
+     "teaches": "The drum dataset holds songo, bembe and rhumba takes; load one and mark its repeating figure.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: load a songo, bembe or rhumba take and mark its repeating figure; code checks the figure's length and position."
+    },
+    {
+     "id": "RHYTHM.11.06",
+     "title": "Samba and baiao in real takes",
+     "teaches": "Load the dataset's samba and baiao takes and compare their kick placement with a breakbeat.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: compare samba and baiao kick placement with a break; code checks your marked differences."
+    },
+    {
+     "id": "RHYTHM.11.07",
+     "title": "Afrobeat and highlife in real takes",
+     "teaches": "Load the dataset's afrobeat and highlife takes and count how many layers are moving.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: count the moving layers in afrobeat and highlife takes; code counts them and checks yours."
+    },
+    {
+     "id": "RHYTHM.11.08",
+     "title": "Reggae drums: one drop and steppers",
+     "teaches": "In the one drop the kick and snare fall together on beat 3; steppers puts a kick on every beat; both feed dub and psydub.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.02"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: program a one drop and a steppers beat; code checks kick and snare on beat 3, then kicks on every beat."
+    },
+    {
+     "id": "RHYTHM.11.09",
+     "title": "South Indian tala in brief",
+     "teaches": "Karnatak music has its own tala system and names the jati groupings explicitly.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.20"
+     ],
+     "sources": [
+      "Clayton 2000, '10.2.4 Grouping structure', pp. 161-162",
+      "Clayton 2000, 'Glossary', pp. 211-215"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: match Karnatak jati names to their group sizes; code checks each match."
+    },
+    {
+     "id": "RHYTHM.11.10",
+     "title": "Arabic rhythmic modes: maqsum, baladi, saidi",
+     "teaches": "Arabic music organizes rhythm in named cycles of low and high strokes; learn three common ones.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.04"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: program maqsum, baladi and saidi in low and high strokes; code checks each stroke position."
+    },
+    {
+     "id": "RHYTHM.11.11",
+     "title": "Darbuka strokes: dum, tek, ka",
+     "teaches": "The goblet drum has a low centre stroke and high edge strokes, named in speech like tabla bols.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.11.10"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-QUIZ: name dum, tek and ka by ear, then program them; code checks your names and positions."
+    },
+    {
+     "id": "RHYTHM.11.12",
+     "title": "Turkish usul and aksak 9/8",
+     "teaches": "Turkish rhythmic cycles include 'limping' bars such as 9/8 grouped 2+2+2+3.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.9.10"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-TAP: program 9/8 as 2+2+2+3 and tap it; code checks the grouping and your tap timing."
+    },
+    {
+     "id": "RHYTHM.11.13",
+     "title": "Frame drums: daf, riq, bendir",
+     "teaches": "Frame drums across North Africa, the Middle East and Central Asia, and how they are struck.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: match daf, riq and bendir to region and strike style; code checks each match."
+    },
+    {
+     "id": "RHYTHM.11.14",
+     "title": "Persian tombak and 6/8 cycles",
+     "teaches": "The tombak and the rhythms of Persian classical music.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: label the tombak's strokes and count a 6/8 cycle; code checks both."
+    },
+    {
+     "id": "RHYTHM.11.15",
+     "title": "Dhol and the bhangra chaal",
+     "teaches": "The Punjabi dhol and the swung pattern at the root of bhangra.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: program the swung bhangra chaal on dhol; code checks the stroke positions and swing amount."
+    },
+    {
+     "id": "RHYTHM.11.16",
+     "title": "Dholak and qawwali clapping",
+     "teaches": "The dholak and the hand-clap patterns of qawwali.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.03"
+     ],
+     "sources": [
+      "Clayton 2000, '2.4.2 Images of cyclicity', pp. 17-18"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ + C-TAP: clap along to a qawwali pattern; code checks your clap timing."
+    },
+    {
+     "id": "RHYTHM.11.17",
+     "title": "Using another tradition's rhythms with care",
+     "teaches": "Name the tradition and its terms, learn the cycle before borrowing it, and credit players and recordings.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: fill in tradition, terms and credits for a borrowed rhythm; code checks no required field is empty."
+    },
+    {
+     "id": "RHYTHM.11.18",
+     "title": "Project: a cycle under a breakbeat",
+     "teaches": "Run a 7-beat rupak or a 9/8 cycle under a 4/4 break and mark where they line up.",
+     "does": "project",
+     "requires": [
+      "RHYTHM.10.09",
+      "RHYTHM.9.08"
+     ],
+     "sources": [
+      "Clayton 2000, '5.1.1 Common tals', pp. 59",
+      "Snoman 2009, ch. 14, pp. 285-287"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-PROJECT: run rupak or 9/8 under a 4/4 break and mark where they line up; code checks your markers."
+    }
+   ],
+   "interactive": "A world map (C-TIMELINE) links to short cycles from each tradition, each shown as a ring with its strokes in low and high rows. The learner loads real dataset takes, marks repeating figures and programs cycles such as maqsum or 9/8. Code checks stroke positions and groupings against the named pattern; reading-only topics end with a quick check, and the credit rules are part of each lesson."
+  },
+  {
+   "id": "RHYTHM.12",
+   "title": "Learning from real drummers' performances",
+   "summary": "Ten drummers' recorded MIDI, used to see and borrow timing and loudness.",
+   "lessons": [
+    {
+     "id": "RHYTHM.12.01",
+     "title": "The drummers' dataset",
+     "teaches": "About 1,150 takes and 13.6 hours of MIDI from ten drummers, almost all in 4/4; it must be credited whenever it is used.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.2.01"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: answer how big the dataset is, its meters and credit rule; code checks each answer."
+    },
+    {
+     "id": "RHYTHM.12.02",
+     "title": "One beat, four drummers",
+     "teaches": "Ten set grooves were each played by four drummers; compare their timing and loudness.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.12.01",
+      "RHYTHM.5.09"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: load one groove by four drummers; code plots their timing and loudness side by side, and you rank who plays behind."
+    },
+    {
+     "id": "RHYTHM.12.03",
+     "title": "The offset picture",
+     "teaches": "See each hit's distance from the grid as a picture and spot who plays ahead and who behind.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.12.02"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: read the offset picture and say who plays ahead and who behind; code checks against the measured averages."
+    },
+    {
+     "id": "RHYTHM.12.04",
+     "title": "Snap it, and listen",
+     "teaches": "Blind test: a real take, its snapped copy, and a copy at one loudness.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.10",
+      "RHYTHM.12.01"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)",
+      "Senn et al 2016, 'Results', pp. 8-9"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX: pick the real take from snapped and one-loudness copies blind; code scores your hit rate against chance."
+    },
+    {
+     "id": "RHYTHM.12.05",
+     "title": "Ghost notes in real takes",
+     "teaches": "Find how quiet the drummers' ghost notes are compared with their backbeats.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.4.11"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: measure ghost notes against backbeats in decibels; code computes the gap and checks your reading."
+    },
+    {
+     "id": "RHYTHM.12.06",
+     "title": "Hi-hat accents in real takes",
+     "teaches": "Measure the loudness pattern of hats inside a bar across several takes.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.4.03",
+      "RHYTHM.12.01"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: read the hat loudness pattern across takes and name the accented steps; code checks your answer."
+    },
+    {
+     "id": "RHYTHM.12.07",
+     "title": "Measure the swing in a real shuffle",
+     "teaches": "The dataset has shuffle takes; measure their swing ratio and compare with the studies.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.02",
+      "RHYTHM.12.01"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)",
+      "Câmara 2016, '2.1 Methods', pp. 22-25"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: measure a shuffle take's swing ratio; code computes it and checks yours within 0.05."
+    },
+    {
+     "id": "RHYTHM.12.08",
+     "title": "Borrow a feel",
+     "teaches": "Move timing and loudness from a real take onto your own pattern with an amount control.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.12.03"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: move a real take's feel onto your pattern with an amount control; code checks offsets scale with the amount."
+    },
+    {
+     "id": "RHYTHM.12.09",
+     "title": "A browser of fills",
+     "teaches": "Most takes in the dataset are fills; sort them by length and reuse their shapes.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.19",
+      "RHYTHM.12.01"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: sort fills by length and reuse one shape; code checks your fill keeps the chosen shape."
+    },
+    {
+     "id": "RHYTHM.12.10",
+     "title": "A real half-time take",
+     "teaches": "Find a half-time take in the dataset and compare it with a programmed half-time bar.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.07",
+      "RHYTHM.12.01"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: compare a real half-time take with a programmed bar; code shows offset and velocity differences for you to name."
+    },
+    {
+     "id": "RHYTHM.12.11",
+     "title": "Triplets and 6/8 in real takes",
+     "teaches": "The few non-4/4 takes show what the step grid presets cannot hold.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.08",
+      "RHYTHM.12.01"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: load a 6/8 or triplet take and find the hits off the straight grid; code checks each one."
+    },
+    {
+     "id": "RHYTHM.12.12",
+     "title": "New Orleans funk next to straight rock",
+     "teaches": "Compare a New Orleans funk take with a rock take: density, ghosts and swing.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.12.01",
+      "RHYTHM.7.03"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)",
+      "Hockman 2013, '2.4 Origins of breakbeats', p. 34"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-QUIZ: compare a New Orleans funk take with a rock take; code measures density, ghosts and swing and checks your comparisons."
+    },
+    {
+     "id": "RHYTHM.12.13",
+     "title": "Trained ears notice sooner",
+     "teaches": "Repeat the looseness test after a few weeks of practice; one study found experts noticed timing changes sooner.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.11"
+     ],
+     "sources": [
+      "Senn et al 2016, 'Results', pp. 10, 12-13",
+      "Senn et al 2017, 'Study C', pp. 11-13"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: repeat the looseness test after practice; code compares your new threshold with your first one."
+    },
+    {
+     "id": "RHYTHM.12.14",
+     "title": "Checkpoint: rebuild a played bar by ear",
+     "teaches": "Hear a real take, then place and weight the hits in an empty bar until it matches.",
+     "does": "quiz",
+     "requires": [
+      "RHYTHM.12.08",
+      "RHYTHM.12.05",
+      "EAR.8"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-MATCH: rebuild a played bar by ear; code scores each hit's position and velocity against the take."
+    },
+    {
+     "id": "RHYTHM.12.15",
+     "title": "Project: a break of your own",
+     "teaches": "Render a credited take on your own kit, then chop it as producers chopped breaks.",
+     "does": "project",
+     "requires": [
+      "RHYTHM.8.27",
+      "RHYTHM.12.08"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)",
+      "Hockman and Davies 2015, pp. 1, 5"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-PROJECT: render a credited take on your kit and chop it; code checks credit, slices and resequencing; groove is yours to judge."
+    }
+   ],
+   "interactive": "Real drummers' MIDI takes load into the grid with an offset picture and a velocity plot for every hit. The learner measures swing, ghost levels and hat accents, runs blind tests, and borrows a feel onto their own pattern with an amount control. Code does all the measuring and scoring, and shows the learner's numbers next to the dataset's."
+  }
+ ],
+ "gaps": [
+  "Middle Eastern and Central Asian drumming (iqa'at, Turkish usul, darbuka, frame drums, tombak): nothing in the folder. Needs a scholarly text on Arab and Turkish rhythmic modes and a darbuka or frame-drum method.",
+  "South Asian drumming beyond Hindustani theory: Clayton covers tal theory and practice but not tabla technique, Karnatak tala, dhol or dholak. Needs a tabla method with notation and a Karnatak rhythm text (solkattu, konnakol).",
+  "Tabla and other non-kit sounds: lessons in RHYTHM.10 and 11 need recorded or modelled tabla, darbuka and frame-drum hits we may ship (see MODEL.6).",
+  "Reggae, dub and steppers drumming: only the dataset's few reggae takes; needs a text on Jamaican drumming and dub.",
+  "Odd meters and polyrhythm in electronic music: Butler covers 3+3+2 and layering; nothing on 5/4, 7/8 or three-against-four in bass music.",
+  "Basics with no text: counting aloud, triplet grids, sample round-robin, tuning drums to a key, choke groups. A drum-programming textbook would cover them.",
+  "Groove MIDI Dataset: the zip was listed but not unzipped; no lesson may state a measured figure until the takes are measured. Every use needs the CC BY 4.0 credit.",
+  "The famous breaks are copyrighted recordings; lessons use transcriptions and patterns written for the app, or breaks rendered from credited dataset takes.",
+  "Groove research: the studies are small (one duo; one rock pattern; 50 programmed breaks) and found small pattern effects next to a large effect of taste; lessons must keep that in view and never say a pattern 'makes' groove.",
+  "Glitch-hop technique claims come from an AI-written report and are unchecked; they need a producer interview, tutorial or academic source before teaching.",
+  "Snoman 2009 is a practitioner manual: its drum recipes are one author's advice, not findings."
+ ]
+}

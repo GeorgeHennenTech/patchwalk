@@ -1,0 +1,2492 @@
+{
+ "track": "MASTER",
+ "title": "Mastering",
+ "summary": "What mastering does, how to hear and measure a finished mix, and how EQ, dynamics, limiting, sequencing and delivery turn mixes into a release. The books date from 2002 and 2008, so every place where streaming, loudness normalisation or current formats have changed the practice is marked as a gap.",
+ "units": [
+  {
+   "id": "MASTER.1",
+   "title": "What mastering is",
+   "summary": "The job, its history and who should do it.",
+   "lessons": [
+    {
+     "id": "MASTER.1.01",
+     "title": "What mastering is and is not",
+     "teaches": "Mastering is the last creative and technical step between a finished mix and a release: final polish and consistency, not a rescue for a weak mix.",
+     "does": "read",
+     "requires": [
+      "MIX.1.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', pp. 3-4",
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'The Record Album: From Tape or Disc', pp. 17-18",
+      "Snoman 2009, ch. 20 'Mastering', 'Mastering Theory', pp. 399-400"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort ten problems into 'fix in the mix' or 'fix in mastering'; code scores the sort and explains each."
+    },
+    {
+     "id": "MASTER.1.02",
+     "title": "From cutting lathe to computer",
+     "teaches": "Mastering began as cutting records, moved to tape and CD, and now to files. Learn why the job kept its name while its tools changed.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', 'Some History; From Vinyl to the CD and Beyond', pp. 4-5"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-QUIZ: place lathe, tape, CD and file mastering in order on a timeline; code checks your order."
+    },
+    {
+     "id": "MASTER.1.03",
+     "title": "Why master at all",
+     "teaches": "A fresh pair of ears on accurate monitors, level and tone matched across tracks, and correct delivery files.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', 'Why Master Anyway?', pp. 5-6",
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Why Do I Have to Master, Anyway?', pdf pp. 218-219"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match three reasons to master with the problems they solve; code scores your matches."
+    },
+    {
+     "id": "MASTER.1.04",
+     "title": "Why professional mastering sounds good",
+     "teaches": "Accurate rooms and monitors, specialised tools and, above all, experience across thousands of records.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.03"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', 'Why It Sounds So Good When the Pros Do It; Experience Is the Key', pp. 6-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: rank what makes professional mastering sound good and answer why; code checks against the reading."
+    },
+    {
+     "id": "MASTER.1.05",
+     "title": "Premastering and plant mastering",
+     "teaches": "The studio makes the premaster; the factory makes the parts. Learn the old split and what remains of it.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'Editing and Premastering; At the Plant', p. 18"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-QUIZ: label a drawn chain from studio premaster to factory parts; code checks each label."
+    },
+    {
+     "id": "MASTER.1.06",
+     "title": "The mastering engineer as quality control",
+     "teaches": "The mastering studio checks and documents the audio before it leaves for release. Learn what it is responsible for.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', pp. 19-21"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: tick which checks a mastering studio is responsible for from a list; code scores your picks."
+    },
+    {
+     "id": "MASTER.1.07",
+     "title": "Attended or unattended sessions",
+     "teaches": "Being present at a mastering session helps communication; sending notes and references works too. Weigh both.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'Mastering With or Without a Producer Present?', pp. 24-25"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: weigh attended and unattended sessions in four scenarios; code checks your choice against the reading's reasons."
+    },
+    {
+     "id": "MASTER.1.08",
+     "title": "A mastering workflow from start to finish",
+     "teaches": "Listen, plan, process, sequence, check and deliver: the steps one engineer follows on every project.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'The Mastering Workflow', pp. 25-34"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-QUIZ: put six workflow steps in order on a drawn chart; code checks the order."
+    },
+    {
+     "id": "MASTER.1.09",
+     "title": "Should you master your own music?",
+     "teaches": "Self-mastering is possible but you lose the fresh ears; another person's view often finds what you cannot.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', pp. 400, 420",
+      "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', p. 7"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: decide self-master or send out in four situations; code checks your answers against the reading."
+    },
+    {
+     "id": "MASTER.1.10",
+     "title": "Learning mastering by doing",
+     "teaches": "Mastering judgement grows from comparing many records over time. Plan a habit of comparative listening.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.04"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', 'Experience Is the Key', p. 7",
+      "Katz 2002, ch. 21 'Education, Education, Education', 'What Have We Learned?', pp. 263-264"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-REVIEW: set a weekly comparative-listening habit; code schedules it and logs each session you complete."
+    },
+    {
+     "id": "MASTER.1.11",
+     "title": "Mastering choices in electronic music",
+     "teaches": "For electronic music, mastering is part of the composition: choices about level, tone and monitoring shape the work.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01"
+     ],
+     "sources": [
+      "Roads 2015, ch. 12 'The art of mixing', 'Observations on mastering; Mastering choices; Production values in mastering', pp. 387-391"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match mastering choices in electronic pieces to their musical effects; code scores your matches."
+    },
+    {
+     "id": "MASTER.1.12",
+     "title": "Checkpoint: what mastering is",
+     "teaches": "Questions on the job, its limits and when to hand it to someone else.",
+     "does": "quiz",
+     "requires": [
+      "MASTER.1.03",
+      "MASTER.1.08",
+      "MASTER.1.09"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', pp. 3-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: answer questions on the job, its limits and handing it off; code scores each and sends misses to review."
+    }
+   ],
+   "interactive": "Each lesson is a short reading card (C-READ) with a figure drawn by code, such as a timeline from cutting lathe to streaming file or a flow chart of a mastering workflow. A quick check (C-QUIZ) follows: put steps in order, match jobs to who does them, or decide whether a problem belongs to the mix or the master. Code scores every answer and sends missed ideas to the review queue."
+  },
+  {
+   "id": "MASTER.2",
+   "title": "Monitoring and metering",
+   "summary": "Hearing and measuring a finished mix accurately.",
+   "lessons": [
+    {
+     "id": "MASTER.2.01",
+     "title": "The mastering monitor chain",
+     "teaches": "Room, speakers, amplifiers and converters together decide what a mastering engineer hears. Learn why each link matters more here than in mixing.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01",
+      "MIX.1.03"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 3 'Tools for Mastering', 'The Monitor System', pp. 16-22",
+      "Katz 2002, ch. 6 'Monitoring', 'Elements of a High-Resolution Monitor System', pp. 75-77"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-QUIZ: label room, speakers, amplifier and converter on a drawn monitor chain; code checks labels and why each matters."
+    },
+    {
+     "id": "MASTER.2.02",
+     "title": "Why accurate monitors matter most here",
+     "teaches": "Mastering changes affect every playback system, so the monitors must not flatter or hide. Learn the cost of inaccurate monitoring.",
+     "does": "read",
+     "requires": [
+      "MASTER.2.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 6 'Monitoring', 'Why Accurate Monitors Are Needed', pp. 77-85"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: hear a master on a flattering speaker model and predict the fault on others; code checks your prediction."
+    },
+    {
+     "id": "MASTER.2.03",
+     "title": "Hearing the bottom octave",
+     "teaches": "Mastering needs to hear the lowest octave to find rumble and sub problems. Learn the role of full-range speakers and subwoofers.",
+     "does": "read",
+     "requires": [
+      "MASTER.2.01",
+      "MIX.1.08"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 3 'Tools for Mastering', 'On the Bottom; Subwoofers', pp. 20-21",
+      "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'Bass Management', pp. 174-176"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: see a track's bottom octave and answer which speakers can play it; code checks against the speaker curves."
+    },
+    {
+     "id": "MASTER.2.04",
+     "title": "Calibrating the monitor level",
+     "teaches": "A fixed, calibrated listening level lets you judge loudness by ear and compare projects. Calibrate your system with pink noise and a meter.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.13"
+     ],
+     "sources": [
+      "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'What is a Calibrated Monitor System?; Monitor Controls', pp. 165-170"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: play pink noise and set your volume to the target level on the meter; code confirms the reading and saves the knob mark."
+    },
+    {
+     "id": "MASTER.2.05",
+     "title": "Placing speakers and checking the centre",
+     "teaches": "Symmetry and a phantom-centre test reveal setup errors before they affect a master.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'Placing the Main Loudspeakers; Phantom Center Check', pp. 170-174"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-ABX: check speaker symmetry on a drawn room and run a phantom-centre test; code checks distances and your centre answer."
+    },
+    {
+     "id": "MASTER.2.06",
+     "title": "Peak meters and the digital over",
+     "teaches": "Sample peak meters show the highest sample, and digital full scale is a hard ceiling. Learn what an 'over' is and why it matters.",
+     "does": "lab",
+     "requires": [
+      "MASTER.1.01",
+      "ACOU.11"
+     ],
+     "sources": [
+      "Katz 2002, ch. 5 'Decibels for Dummies', 'The Paradox of the Digital OVER', pp. 61-63"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-SCOPE: read sample peaks on test files and spot the digital overs; code checks each reading."
+    },
+    {
+     "id": "MASTER.2.07",
+     "title": "Peaks between the samples",
+     "teaches": "Real waveforms can rise above the sample peaks after conversion; oversampled meters show this. Measure a hot master with and without oversampling.",
+     "does": "lab",
+     "requires": [
+      "MASTER.2.06"
+     ],
+     "sources": [
+      "Katz 2002, ch. 5 'Decibels for Dummies', 'Oversampled Meters: Even More Sophisticated', p. 63"
+     ],
+     "status": "partly",
+     "interaction": "C-METER + C-SCOPE: measure a hot master with and without oversampling; code shows the peaks between samples and checks your values."
+    },
+    {
+     "id": "MASTER.2.08",
+     "title": "VU, PPM and average meters",
+     "teaches": "Average-reading meters relate better to loudness than peak meters, but each type reads differently. Compare three meter types on one track.",
+     "does": "lab",
+     "requires": [
+      "MASTER.2.06"
+     ],
+     "sources": [
+      "Katz 2002, ch. 5 'Decibels for Dummies', 'Analog PPMs', pp. 67-73",
+      "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', 'Summary of VU Inconsistencies and Errors', pp. 185-188"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: read VU, PPM and average meters on one track; code checks each reading and asks why they differ."
+    },
+    {
+     "id": "MASTER.2.09",
+     "title": "The K-System",
+     "teaches": "One engineer's 2002 proposal to tie meter, monitor level and headroom together so loudness is chosen on purpose. Learn the idea and its three scales.",
+     "does": "lab",
+     "requires": [
+      "MASTER.2.08",
+      "MASTER.2.04"
+     ],
+     "sources": [
+      "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', 'The K-System', pp. 185-196",
+      "Katz 2002, appendix 9 'Footnotes on the K-System', pp. 296-298"
+     ],
+     "status": "partly",
+     "interaction": "C-METER + C-QUIZ: set a K-14 scale and match monitor level; code checks the meter scale and your answers on the three scales."
+    },
+    {
+     "id": "MASTER.2.10",
+     "title": "Loudness meters in LUFS",
+     "teaches": "Today loudness is measured in LUFS with standard meters; learn short-term, integrated and loudness-range readings on your own track.",
+     "does": "lab",
+     "requires": [
+      "MASTER.2.09",
+      "HEAR.4"
+     ],
+     "sources": [
+      "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', 'Equal Loudness', pp. 190-192"
+     ],
+     "status": "needs-source",
+     "interaction": "C-METER: read short-term, integrated and loudness-range values on your own track; code checks your readings."
+    },
+    {
+     "id": "MASTER.2.11",
+     "title": "Analysers in mastering",
+     "teaches": "An FFT analyser shows tonal balance but its weighting and resolution can mislead. Read one on two masters.",
+     "does": "lab",
+     "requires": [
+      "MIX.1.17"
+     ],
+     "sources": [
+      "Katz 2002, ch. 16 'Analog and Digital Processing', 'FFT Measurements; FFT for Music', pp. 197-199"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: change an analyser's weighting and resolution on two masters; answer which differences are real; code checks."
+    },
+    {
+     "id": "MASTER.2.12",
+     "title": "What makes a master sound bright",
+     "teaches": "Brightness depends on more than high-frequency level; measurements and ears often disagree.",
+     "does": "read",
+     "requires": [
+      "MASTER.2.11"
+     ],
+     "sources": [
+      "Katz 2002, ch. 16 'Analog and Digital Processing', 'What Makes it Sound Bright?; The Fallacy of Typical Weighting Curves', pp. 197-198"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: rank three masters by brightness by ear, then compare with measured high-frequency level; code shows where they disagree."
+    },
+    {
+     "id": "MASTER.2.13",
+     "title": "Describing what you hear",
+     "teaches": "A shared vocabulary for tone and space makes notes to and from a mastering engineer useful. Match words to example sounds.",
+     "does": "lab",
+     "requires": [
+      "MASTER.1.01",
+      "EAR.1"
+     ],
+     "sources": [
+      "Katz 2002, ch. 3 'An Earientation Session', 'Speaking the Language', pp. 41-44"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: match words like 'boxy' and 'airy' to example sounds; code checks your matches against the filters applied."
+    },
+    {
+     "id": "MASTER.2.14",
+     "title": "Recognising frequency ranges and comb filtering",
+     "teaches": "Ear training for mastering: name the band of a boost and hear comb filtering. Practise with test tracks.",
+     "does": "lab",
+     "requires": [
+      "MASTER.2.13",
+      "ACOU.10"
+     ],
+     "sources": [
+      "Katz 2002, ch. 3 'An Earientation Session', 'Learn to Recognize the Frequency Ranges; Learn to Identify Comb Filtering', pp. 44-46"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-ABX: name the band of a boost and spot comb filtering in test tracks; code scores your band within an octave."
+    },
+    {
+     "id": "MASTER.2.15",
+     "title": "Hearing dynamics, space and depth",
+     "teaches": "Learn to hear compression, reverb and depth changes in a finished mix.",
+     "does": "lab",
+     "requires": [
+      "MASTER.2.13",
+      "EAR.2"
+     ],
+     "sources": [
+      "Katz 2002, ch. 3 'An Earientation Session', 'Dynamics, Space and Depth', p. 46"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: hear a finished mix with added compression, reverb or depth change and say which; code checks your answer."
+    },
+    {
+     "id": "MASTER.2.16",
+     "title": "Recognising bad edits, wow and polarity faults",
+     "teaches": "Learn the sound of faulty edits, unstable speed and inverted polarity so you catch them before release.",
+     "does": "lab",
+     "requires": [
+      "MASTER.2.13"
+     ],
+     "sources": [
+      "Katz 2002, ch. 3 'An Earientation Session', 'Recognize Bad Edits, Wow and Flutter, Polarity Problems', pp. 47-48"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SCOPE: find bad edits, wow and polarity faults in test files; code checks the fault and its time position."
+    },
+    {
+     "id": "MASTER.2.17",
+     "title": "Choosing a monitoring system for mastering",
+     "teaches": "One composer's view of choosing monitors for mastering electronic music, and why one system you know beats many.",
+     "does": "read",
+     "requires": [
+      "MASTER.2.02"
+     ],
+     "sources": [
+      "Roads 2015, ch. 12 'The art of mixing', 'Choice of monitoring system', pp. 389-391"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: answer why one known system beats many, as one composer argues; code checks your recall."
+    },
+    {
+     "id": "MASTER.2.18",
+     "title": "Checkpoint: metering",
+     "teaches": "Read peak, true-peak, average and loudness meters on test files and explain each reading.",
+     "does": "quiz",
+     "requires": [
+      "MASTER.2.06",
+      "MASTER.2.07",
+      "MASTER.2.08",
+      "MASTER.2.10"
+     ],
+     "sources": [
+      "Katz 2002, ch. 5 'Decibels for Dummies', pp. 61-73",
+      "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', pp. 185-196"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: read peak, true-peak, average and LUFS meters on test files and explain each; code scores the readings."
+    }
+   ],
+   "interactive": "A metering desk (C-METER) shows sample peak, true peak, VU, LUFS and a spectrum for the same file side by side. You play test files and your own track, calibrate your monitor level with pink noise, and read each meter; code checks your readings and explains differences. Ear-training steps (C-ABX) ask you to name boosted bands, hear comb filtering or spot polarity faults, with scores from code."
+  },
+  {
+   "id": "MASTER.3",
+   "title": "Digital audio for mastering",
+   "summary": "Wordlength, dither, levels, formats and clocks.",
+   "lessons": [
+    {
+     "id": "MASTER.3.01",
+     "title": "Sample rate and word length",
+     "teaches": "Sample rate sets the frequency range, word length the dynamic range. Review both for mastering decisions.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01",
+      "ACOU.11"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 2 'Some Digital Audio Basics', 'Sample Rate and Word Length', pp. 9-10"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-QUIZ: change sample rate and word length on a drawn wave and answer what each limits; code checks your answers."
+    },
+    {
+     "id": "MASTER.3.02",
+     "title": "Processing makes words longer",
+     "teaches": "Every gain change or EQ creates extra bits that must be kept or reduced carefully. Learn why this is the first secret of digital audio.",
+     "does": "read",
+     "requires": [
+      "MASTER.3.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 4 'Wordlengths and Dither', 'The First Secret of Digital Audio', pp. 52-53"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: count the bits a gain change creates in a worked example; code checks your answer."
+    },
+    {
+     "id": "MASTER.3.03",
+     "title": "Truncation versus dither",
+     "teaches": "Cutting off bits adds distortion on quiet sounds; adding dither turns it into smooth noise. Hear a fade truncated and dithered to 8 bits.",
+     "does": "lab",
+     "requires": [
+      "MASTER.3.02"
+     ],
+     "sources": [
+      "Katz 2002, ch. 4 'Wordlengths and Dither', 'Something For Nothing?; How Dither Works', pp. 53-55",
+      "Owsinski 2008, ch. 6 'Mastering for CD', 'Dither', pp. 55-56"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: hear a fade truncated and dithered to 8 bits; code shows the distortion and checks you can tell them apart."
+    },
+    {
+     "id": "MASTER.3.04",
+     "title": "Shaped dither",
+     "teaches": "Noise shaping moves dither noise to where the ear is least sensitive. Compare flat and shaped dither.",
+     "does": "lab",
+     "requires": [
+      "MASTER.3.03"
+     ],
+     "sources": [
+      "Katz 2002, ch. 4 'Wordlengths and Dither', 'Improved Dithering Techniques', pp. 55-57"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: compare flat and shaped dither; code draws where the noise moves and runs a same-or-different test."
+    },
+    {
+     "id": "MASTER.3.05",
+     "title": "Dither once, at the end",
+     "teaches": "Reduce word length only at the final step, with one dither. Set up an export chain that does this.",
+     "does": "daw",
+     "requires": [
+      "MASTER.3.04"
+     ],
+     "sources": [
+      "Katz 2002, ch. 4 'Wordlengths and Dither', pp. 56-60",
+      "Owsinski 2008, ch. 6 'Mastering for CD', 'Dither', pp. 55-56"
+     ],
+     "status": "sourced",
+     "interaction": "C-MASTER + C-FLOW: build an export chain with one dither at the end; code checks dither appears once, last."
+    },
+    {
+     "id": "MASTER.3.06",
+     "title": "The sound of faulty digital processing",
+     "teaches": "Low-precision or faulty processors leave distortion you can learn to hear. Listen to examples.",
+     "does": "lab",
+     "requires": [
+      "MASTER.3.03"
+     ],
+     "sources": [
+      "Katz 2002, ch. 4 'Wordlengths and Dither', 'The Sound Effects of Defective Digital Processors', pp. 57-58"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: hear faulty and clean processing on one file; code checks your pick and shows the added distortion."
+    },
+    {
+     "id": "MASTER.3.07",
+     "title": "Headroom, cushion and the normalise myth",
+     "teaches": "Normalising to the top does not make music better and costs a requantisation. Learn why engineers avoid it.",
+     "does": "lab",
+     "requires": [
+      "MASTER.2.06"
+     ],
+     "sources": [
+      "Katz 2002, ch. 5 'Decibels for Dummies', 'The Myths of Normalization; Headroom and Cushion', pp. 64-66",
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'To Normalize or Not to Normalize', p. 41"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: normalise a file to 0 dBFS and answer what it gained and cost; code checks your answer against the meters."
+    },
+    {
+     "id": "MASTER.3.08",
+     "title": "Safe levels and the clip-removal myth",
+     "teaches": "Clipped peaks cannot be truly restored; leave headroom while working. Find and avoid overs in a session.",
+     "does": "read",
+     "requires": [
+      "MASTER.2.06"
+     ],
+     "sources": [
+      "Katz 2002, ch. 5 'Decibels for Dummies', 'The Myth of the Magic Clip Removal; Practice Safe Levels', p. 64"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-SCOPE: find the overs in a session and set gains so none remain; code checks every stage peaks below full scale."
+    },
+    {
+     "id": "MASTER.3.09",
+     "title": "Are high sample rates worth it?",
+     "teaches": "One engineer's 2002 case for working at higher rates, based on filter design rather than hearing above 20 kHz. Learn the argument and why it is still debated.",
+     "does": "read",
+     "requires": [
+      "MASTER.3.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 18 'High Sample Rates', 'High Sample Rates', pp. 221-226"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: answer questions on one engineer's case for high sample rates and the counter-arguments; code scores them."
+    },
+    {
+     "id": "MASTER.3.10",
+     "title": "Jitter: what matters and what does not",
+     "teaches": "Clock timing errors affect conversion, not the data in a file. Learn when jitter matters in a home studio.",
+     "does": "read",
+     "requires": [
+      "MASTER.3.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 19 'Jitter', 'Jitter', pp. 227-244"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: decide whether jitter matters in five home-studio cases; code checks each answer."
+    },
+    {
+     "id": "MASTER.3.11",
+     "title": "Analog and digital processing",
+     "teaches": "Both can sound excellent or poor; design quality matters more than the domain. Learn the measurements behind that view.",
+     "does": "read",
+     "requires": [
+      "MASTER.3.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 16 'Analog and Digital Processing', 'Analog and Digital Processing', pp. 199-210"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match measurements to good and poor analog and digital designs; code scores your matches."
+    },
+    {
+     "id": "MASTER.3.12",
+     "title": "The source-quality rule",
+     "teaches": "A process should do no harm to a source of higher quality than itself. Apply the rule to a plug-in chain.",
+     "does": "read",
+     "requires": [
+      "MASTER.3.11"
+     ],
+     "sources": [
+      "Katz 2002, ch. 16 'Analog and Digital Processing', 'The Source-Quality Rule', p. 210"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-QUIZ: flag which plug-ins in a chain break the source-quality rule; code checks your flags."
+    },
+    {
+     "id": "MASTER.3.13",
+     "title": "Audio file formats",
+     "teaches": "WAV, AIFF and their variants, and what the differences mean for delivery.",
+     "does": "read",
+     "requires": [
+      "MASTER.3.01"
+     ],
+     "sources": [
+      "Katz 2002, appendix 2 'The Tower of Babel: Audio File Formats', pp. 279-282",
+      "Owsinski 2008, ch. 2 'Some Digital Audio Basics', 'Standard Audio File Formats', pp. 10-12"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match file formats to delivery needs; code checks each match."
+    },
+    {
+     "id": "MASTER.3.14",
+     "title": "Lossy and lossless coding",
+     "teaches": "Lossy codecs discard data the ear is less likely to miss; lossless codecs keep everything. Hear a lossy encode against the original.",
+     "does": "lab",
+     "requires": [
+      "MASTER.3.13"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 2 'Some Digital Audio Basics', 'Data Compression', p. 12",
+      "Owsinski 2008, ch. 12 'Internet Delivery Formats', 'Lossy Codecs; Lossless Codecs', pp. 129-133"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-SPECTRUM: try to pick out a lossy encode against the original; code scores the test and shows the discarded data."
+    },
+    {
+     "id": "MASTER.3.15",
+     "title": "The mastering signal path",
+     "teaches": "The order of devices from source to capture, and why mastering chains stay short and clean.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 3 'Tools for Mastering', 'Common Elements; The Signal Path', pp. 13-16",
+      "Katz 2002, ch. 2 'Connecting It All Together', 'Connecting It All Together', pp. 35-40"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-QUIZ: put devices of a mastering path in order on a drawn chain; code checks the order."
+    },
+    {
+     "id": "MASTER.3.16",
+     "title": "Removing DC offset",
+     "teaches": "A constant offset wastes headroom and causes clicks at edits. Find and remove one.",
+     "does": "daw",
+     "requires": [
+      "MASTER.3.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 13 'Other Processing', 'DC Offset Removal', p. 148"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-METER: find a DC offset and remove it; code checks the measured offset is near zero."
+    },
+    {
+     "id": "MASTER.3.17",
+     "title": "Checkpoint: digital audio for mastering",
+     "teaches": "Questions on word length, dither, normalising, file formats and codecs.",
+     "does": "quiz",
+     "requires": [
+      "MASTER.3.05",
+      "MASTER.3.07",
+      "MASTER.3.14"
+     ],
+     "sources": [
+      "Katz 2002, ch. 4 'Wordlengths and Dither', pp. 49-60",
+      "Owsinski 2008, ch. 2 'Some Digital Audio Basics', pp. 9-12"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: answer questions on word length, dither, normalising, formats and codecs; code scores each and schedules review."
+    }
+   ],
+   "interactive": "A waveform and noise-floor view (C-SCOPE and C-SPECTRUM) zooms in on the quietest part of a fade so you can see and hear truncation, dither and noise shaping. You set word length, dither and export steps, and code checks that dither happens once, at the end, with no overs or DC offset. Listening tests (C-ABX) check whether you can hear a lossy encode or a faulty process against the original."
+  },
+  {
+   "id": "MASTER.4",
+   "title": "EQ in mastering",
+   "summary": "Broad, gentle tone shaping for a whole mix.",
+   "lessons": [
+    {
+     "id": "MASTER.4.01",
+     "title": "How mastering EQ differs from mix EQ",
+     "teaches": "Mastering EQ is broad and gentle because every move affects every part. Compare a mix move and a mastering move on one problem.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01",
+      "MIX.5.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 8 'Equalization Techniques', pp. 99-100",
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Frequency Balance', p. 42"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-QUIZ: fix one problem with a narrow mix move and a broad mastering move; code shows the effect on every part."
+    },
+    {
+     "id": "MASTER.4.02",
+     "title": "What a good tonal balance is",
+     "teaches": "Balanced records share a broad, even spread from lows to highs, judged against references. Compare three references on an analyser and by ear.",
+     "does": "lab",
+     "requires": [
+      "MASTER.4.01",
+      "MIX.12.04"
+     ],
+     "sources": [
+      "Katz 2002, ch. 8 'Equalization Techniques', pp. 99-100",
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', p. 42"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: compare three references and mark which fits the shaded balance range; code checks your mark."
+    },
+    {
+     "id": "MASTER.4.03",
+     "title": "The domino effect",
+     "teaches": "Fixing one band changes how others sound, so each EQ move needs checking against the whole. Follow one change through a master.",
+     "does": "lab",
+     "requires": [
+      "MASTER.4.02"
+     ],
+     "sources": [
+      "Katz 2002, ch. 7 'Putting the Album Together', 'The Domino Effect', p. 98"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-ABX: make one cut and answer which other band now sounds different; code checks your answer against the change."
+    },
+    {
+     "id": "MASTER.4.04",
+     "title": "Styles have different balances",
+     "teaches": "Some styles are meant to be bass-heavy or dark; master to the style, not to a single curve.",
+     "does": "read",
+     "requires": [
+      "MASTER.4.02",
+      "GENRE.1"
+     ],
+     "sources": [
+      "Katz 2002, ch. 8 'Equalization Techniques', 'Specialized Music Genres', p. 100"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: match tonal curves to the styles they come from; code checks your matches."
+    },
+    {
+     "id": "MASTER.4.05",
+     "title": "Q and bandwidth in mastering",
+     "teaches": "Wide Q sounds most natural on a whole mix; narrow Q is for surgical fixes. Convert between Q and octaves.",
+     "does": "daw",
+     "requires": [
+      "MASTER.4.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 8 'Equalization Techniques', 'Parametric Equalizers; Q's and Bandwidth', pp. 101-102",
+      "Katz 2002, appendix 6 'Q vs. Bandwidth', p. 293",
+      "Snoman 2009, ch. 20 'Mastering', pp. 404-405"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-QUIZ: convert five Q values to octaves and set them; code checks each conversion."
+    },
+    {
+     "id": "MASTER.4.06",
+     "title": "Shelves and broad tilts",
+     "teaches": "Gentle shelves at both ends can tilt a whole mix brighter or warmer. Try a tilt on a dull mix.",
+     "does": "daw",
+     "requires": [
+      "MASTER.4.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 8 'Equalization Techniques', 'Shelving Equalizers', pp. 102-103"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: tilt a dull mix with two gentle shelves; code measures the tilt and checks loudness matched on bypass."
+    },
+    {
+     "id": "MASTER.4.07",
+     "title": "High- and low-pass filters in mastering",
+     "teaches": "Filters can remove rumble and ultrasonic junk, but a fixed rule like cutting everything below 40 Hz can harm bass music. Test where a filter starts to cost you weight.",
+     "does": "daw",
+     "requires": [
+      "MASTER.4.06",
+      "MIX.11.07"
+     ],
+     "sources": [
+      "Katz 2002, ch. 8 'Equalization Techniques', 'High-Pass and Low-Pass Filters', p. 103",
+      "Snoman 2009, ch. 20 'Mastering', pp. 403, 406"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-ABX: raise a high-pass on a bass-music master until you hear weight go; code logs the cut-off and the low energy removed."
+    },
+    {
+     "id": "MASTER.4.08",
+     "title": "Fundamental or harmonic?",
+     "teaches": "A problem heard at one frequency may be fixed better at its harmonic or its fundamental. Practise on a bass-heavy mix.",
+     "does": "lab",
+     "requires": [
+      "MASTER.4.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 8 'Equalization Techniques', 'Fundamental or Harmonic?', pp. 105-106"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: fix a bass problem at its fundamental, then its harmonic; code shows what each move changed."
+    },
+    {
+     "id": "MASTER.4.09",
+     "title": "Frequency feathering",
+     "teaches": "Several small boosts or cuts spread around a frequency can sound smoother than one large one. Compare both.",
+     "does": "daw",
+     "requires": [
+      "MASTER.4.05"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Frequency Feathering', pp. 42-43"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-ABX: compare one big boost with several small spread boosts; code checks total gain matches; you pick the smoother."
+    },
+    {
+     "id": "MASTER.4.10",
+     "title": "Small moves are audible",
+     "teaches": "Half-decibel changes can be heard and ears adapt fast, so compare often with the unprocessed mix at matched level.",
+     "does": "lab",
+     "requires": [
+      "MASTER.4.05",
+      "MIX.12.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', pp. 405-406"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: run a staircase test on half-decibel changes; code finds your threshold and logs it."
+    },
+    {
+     "id": "MASTER.4.11",
+     "title": "Linear-phase EQ in mastering",
+     "teaches": "Linear-phase EQ keeps timing intact but can add pre-echo on transients. Compare it with minimum-phase EQ on drums.",
+     "does": "lab",
+     "requires": [
+      "MIX.5.17",
+      "MASTER.4.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 8 'Equalization Techniques', 'Linear-phase Equalizers', p. 107"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: compare linear-phase and minimum-phase EQ on drums; code shows pre-echo and runs an ABX."
+    },
+    {
+     "id": "MASTER.4.12",
+     "title": "Dynamic EQ in mastering",
+     "teaches": "A band that acts only when needed can tame harshness or boom without dulling the whole mix.",
+     "does": "daw",
+     "requires": [
+      "MIX.7.07",
+      "MASTER.4.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 8 'Equalization Techniques', 'Dynamic Equalization', p. 108"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-METER: tame harshness with a dynamic band; code checks the band acts only when the harshness flares."
+    },
+    {
+     "id": "MASTER.4.13",
+     "title": "One author's EQ guide for mastering dance music",
+     "teaches": "A band-by-band list of what boosts and cuts tend to do in dance masters. Test three of its claims on your own track rather than following it blindly.",
+     "does": "read",
+     "requires": [
+      "MASTER.4.05"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', pp. 406-407"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-PROJECT: test three of one author's EQ claims on your track; code measures each move; you note whether the claim held."
+    },
+    {
+     "id": "MASTER.4.14",
+     "title": "EQ on mid and side",
+     "teaches": "Equalising the centre and the sides separately can fix a dull vocal or a muddy wide pad within a stereo mix.",
+     "does": "daw",
+     "requires": [
+      "MIX.9.03",
+      "MASTER.4.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 13 'Other Processing', 'MS Mastering', p. 149"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-METER: lift a dull vocal in the mid channel and clear a muddy side; code checks each move hits its channel only."
+    },
+    {
+     "id": "MASTER.4.15",
+     "title": "Analog and digital equalisers compared",
+     "teaches": "Two fine equalisers, one analog and one digital, can both serve; what differs is design. One engineer's comparison.",
+     "does": "read",
+     "requires": [
+      "MASTER.3.11",
+      "MASTER.4.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 16 'Analog and Digital Processing', 'Two Fine Equalizers, One Analog, One Digital', pp. 202-204"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: answer questions on one engineer's analog-digital comparison; code checks your recall."
+    },
+    {
+     "id": "MASTER.4.16",
+     "title": "Checkpoint: EQ in mastering",
+     "teaches": "Listening tests: identify broad boosts and cuts on finished mixes and choose a fix.",
+     "does": "quiz",
+     "requires": [
+      "MASTER.4.06",
+      "MASTER.4.08",
+      "MASTER.4.10"
+     ],
+     "sources": [
+      "Katz 2002, ch. 8 'Equalization Techniques', pp. 99-108"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-ABX: identify broad boosts and cuts on finished mixes and choose a fix; code scores each answer."
+    }
+   ],
+   "interactive": "A mastering EQ (C-EQ) sits over the spectrum of a whole mix, with three reference tracks drawn as a shaded target range. You make broad, small moves, and code measures how the tilt changed and keeps loudness matched on bypass so louder never wins. Find-the-boost tests use half-decibel changes, and code scores your answers; whether the tone suits the style is checked against references, not by code."
+  },
+  {
+   "id": "MASTER.5",
+   "title": "Dynamics in mastering",
+   "summary": "Shaping the dynamics of a whole mix without flattening it.",
+   "lessons": [
+    {
+     "id": "MASTER.5.01",
+     "title": "Macrodynamics and microdynamics",
+     "teaches": "Macrodynamics are level changes between sections and songs; microdynamics are the punch of individual hits. Learn to hear both in a master.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01",
+      "MIX.6.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', 'The Art of Decreasing Dynamic Range', pp. 109-112"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: see section-level and hit-level dynamics of a master and label each; code checks your labels."
+    },
+    {
+     "id": "MASTER.5.02",
+     "title": "Dynamics in musical history",
+     "teaches": "Music has always used loud and soft for expression; mastering choices can keep or lose that.",
+     "does": "read",
+     "requires": [
+      "MASTER.5.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', 'Dynamics in Musical History', pp. 110-111"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: match pieces from different eras to their dynamic range; code checks against measured loudness range."
+    },
+    {
+     "id": "MASTER.5.03",
+     "title": "Four ways to change dynamic range",
+     "teaches": "Downward and upward compression and expansion: the four families of dynamics processing. Sort tools into them.",
+     "does": "read",
+     "requires": [
+      "MASTER.5.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', 'The Four Varieties of Dynamic Range Modification', pp. 112-113"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-QUIZ: sort tools into four families by their drawn transfer curves; code scores the sort."
+    },
+    {
+     "id": "MASTER.5.04",
+     "title": "Changing levels inside a song",
+     "teaches": "Riding sections up or down by small amounts can shape a song better than compression. Ride a breakdown.",
+     "does": "daw",
+     "requires": [
+      "MASTER.5.03"
+     ],
+     "sources": [
+      "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', 'Macrodynamic Manipulation; The Art of Changing Internal Levels of a Song', pp. 113-115"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-METER: ride a breakdown up or down; code measures the section-level change you made."
+    },
+    {
+     "id": "MASTER.5.05",
+     "title": "How and when to move the fader",
+     "teaches": "Timing and size of mastering rides, so changes feel musical rather than heard as moves.",
+     "does": "daw",
+     "requires": [
+      "MASTER.5.04"
+     ],
+     "sources": [
+      "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', 'How and When to Move the Fader', pp. 114-115"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-ABX: time and size three rides; code checks each lands at a phrase boundary and stays within 2 dB."
+    },
+    {
+     "id": "MASTER.5.06",
+     "title": "Attack and release in mastering",
+     "teaches": "Attack and release decide whether a mastering compressor keeps or softens punch. Set both on a full mix.",
+     "does": "daw",
+     "requires": [
+      "MASTER.5.03",
+      "MIX.6.06"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Objective Characteristics; Attack and Release Times', pp. 117-121"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SCOPE: set attack and release on a full mix; code shows how much punch on each hit was kept."
+    },
+    {
+     "id": "MASTER.5.07",
+     "title": "Keeping the impact of the mix",
+     "teaches": "The mix engineer's dynamics are part of the art; mastering should keep impact rather than flatten it.",
+     "does": "read",
+     "requires": [
+      "MASTER.5.06"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Adjusting the Impact of Music; The Mixing Engineer as Artist', p. 121"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: compare a master that kept the mix's impact with one that flattened it; code measures crest factor for each."
+    },
+    {
+     "id": "MASTER.5.08",
+     "title": "Typical ratios and thresholds",
+     "teaches": "Mastering compression usually works with low ratios and small gain reduction. One engineer's typical ranges.",
+     "does": "daw",
+     "requires": [
+      "MASTER.5.06"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Typical Ratios and Thresholds; Fancy Compressor Controls', pp. 124-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP: set a mastering compressor within typical ratio and reduction ranges; code checks your settings stay inside them."
+    },
+    {
+     "id": "MASTER.5.09",
+     "title": "Compression and monitoring",
+     "teaches": "What you hear depends on monitor level, so compression choices need a calibrated level.",
+     "does": "lab",
+     "requires": [
+      "MASTER.5.08",
+      "MASTER.2.04"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Program Compression; Compression and Monitoring', p. 125"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-METER: judge compression at two monitor levels; code confirms the levels and logs how your setting changed."
+    },
+    {
+     "id": "MASTER.5.10",
+     "title": "Equal-loudness comparisons",
+     "teaches": "Always compare processed and unprocessed at the same loudness, or louder will win. Set up matched bypass.",
+     "does": "lab",
+     "requires": [
+      "MASTER.5.08",
+      "MIX.12.04"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Equal-Loudness Comparisons', p. 123",
+      "Snoman 2009, ch. 20 'Mastering', p. 416"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: set up a matched bypass; code checks processed and unprocessed are within 0.5 LU."
+    },
+    {
+     "id": "MASTER.5.11",
+     "title": "EQ or multiband compression?",
+     "teaches": "Some tonal problems are fixed better with EQ, others with a multiband compressor. Learn how to choose.",
+     "does": "daw",
+     "requires": [
+      "MASTER.5.08",
+      "MASTER.4.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Equalization or Multiband Compression?', p. 126"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-SPECTRO: for five tonal problems, choose EQ or multiband; code checks whether each problem is steady or comes and goes."
+    },
+    {
+     "id": "MASTER.5.12",
+     "title": "Multiband compression on a mix",
+     "teaches": "One author's three-, four- and five-band starting settings for dance masters. Use them as starting points and listen to what each band does.",
+     "does": "daw",
+     "requires": [
+      "MASTER.5.11",
+      "MIX.7.05"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', 'Dynamics', pp. 410-416"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SPECTRUM: load one author's band settings and solo each band; code shows the reduction per band for you to listen to."
+    },
+    {
+     "id": "MASTER.5.13",
+     "title": "Compression, stereo image and depth",
+     "teaches": "Heavy compression can narrow the image and flatten depth. Hear it on a spacious mix.",
+     "does": "lab",
+     "requires": [
+      "MASTER.5.08",
+      "MIX.8.14"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Compression, Stereo Image, and Depth', p. 127"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-METER: compress a spacious mix heavily; code measures how width and correlation change."
+    },
+    {
+     "id": "MASTER.5.14",
+     "title": "Upward compression and parallel compression",
+     "teaches": "Raising quiet detail instead of lowering peaks keeps punch; parallel compression is one way to do it. Try it on a master.",
+     "does": "daw",
+     "requires": [
+      "MASTER.5.08",
+      "MIX.6.11"
+     ],
+     "sources": [
+      "Katz 2002, ch. 11 'Dynamic Range, Part Three: The Lost Processes', 'The Parallel Compression', pp. 133-138"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-MIXER: set up parallel compression on a master; code checks quiet detail rose while peaks stayed put."
+    },
+    {
+     "id": "MASTER.5.15",
+     "title": "Restoring life with upward expansion",
+     "teaches": "Upward expansion can return some liveliness to an over-compressed mix. Learn its limits.",
+     "does": "daw",
+     "requires": [
+      "MASTER.5.14"
+     ],
+     "sources": [
+      "Katz 2002, ch. 11 'Dynamic Range, Part Three: The Lost Processes', pp. 133-137"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-METER: apply upward expansion to an over-compressed mix; code measures crest factor regained."
+    },
+    {
+     "id": "MASTER.5.16",
+     "title": "Glue without flattening",
+     "teaches": "Gentle mastering compression can hold a mix together; too much drains it. Find the point on a full track.",
+     "does": "daw",
+     "requires": [
+      "MASTER.5.08"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Compression', pp. 39-41",
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', pp. 121-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-ABX: find the glue point on a full track with matched bypass; code logs gain reduction; you judge where it starts to drain."
+    },
+    {
+     "id": "MASTER.5.17",
+     "title": "Harmonic exciters",
+     "teaches": "Exciters add generated harmonics for brightness or presence; they are easy to overdo. Try one at a low setting.",
+     "does": "daw",
+     "requires": [
+      "MASTER.4.01",
+      "FX.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', 'Harmonic Exciters', pp. 416-417"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: add an exciter at a low setting; code shows the new harmonics and checks loudness matched."
+    },
+    {
+     "id": "MASTER.5.18",
+     "title": "Checkpoint: dynamics in mastering",
+     "teaches": "Listening tests on over-compression, matched comparisons and choosing EQ or multiband.",
+     "does": "quiz",
+     "requires": [
+      "MASTER.5.10",
+      "MASTER.5.11",
+      "MASTER.5.16"
+     ],
+     "sources": [
+      "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', pp. 109-115",
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', pp. 117-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: spot over-compression, set a matched comparison and choose EQ or multiband; code scores each."
+    }
+   ],
+   "interactive": "A whole-mix compressor (C-COMP) shows its transfer curve, gain reduction and a section-by-section loudness graph of the track. You set low ratios, attacks and releases, or ride sections by hand, while code measures crest factor and level between sections so you can see what was kept or lost. Every comparison is loudness-matched by code; the final call on punch and feel is yours."
+  },
+  {
+   "id": "MASTER.6",
+   "title": "Loudness and limiting",
+   "summary": "How loud, how to get there, and what it costs.",
+   "lessons": [
+    {
+     "id": "MASTER.6.01",
+     "title": "Competitive level and what it costs",
+     "teaches": "Making masters as loud as others costs dynamics and can add distortion. Learn the trade.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01",
+      "MASTER.2.06"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Competitive Level', pp. 33-34",
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Competitive Level', pdf pp. 214-215"
+     ],
+     "status": "sourced",
+     "interaction": "C-MASTER + C-METER: push a limiter in steps; code plots loudness gained against peaks and distortion added."
+    },
+    {
+     "id": "MASTER.6.02",
+     "title": "Hypercompression",
+     "teaches": "Over-limited masters tire listeners and lose punch. Hear the stages from healthy to crushed.",
+     "does": "lab",
+     "requires": [
+      "MASTER.6.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Hypercompression: Don't Go There!', pp. 34-38",
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Hypercompression', pdf pp. 215-216",
+      "Katz 2002, ch. 21 'Education, Education, Education', pp. 264-266"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-METER: rank five versions from healthy to crushed; code checks your order against measured crest factor."
+    },
+    {
+     "id": "MASTER.6.03",
+     "title": "Limiting versus compression",
+     "teaches": "A limiter stops peaks, a compressor shapes the body; mastering uses both differently. Compare on one mix.",
+     "does": "daw",
+     "requires": [
+      "MASTER.6.01",
+      "MASTER.5.08"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Limiting Versus Compression In Mastering', pp. 121-122",
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Limiting', pp. 38-39"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-MASTER: compare a limiter and a compressor on one mix; code shows what each changed on the waveform."
+    },
+    {
+     "id": "MASTER.6.04",
+     "title": "A limiter's ceiling: peaks versus average",
+     "teaches": "A limiter's ceiling caps peaks; the loudness comes from how far the input is driven. Measure both as you push a limiter.",
+     "does": "daw",
+     "requires": [
+      "MASTER.6.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', 'Loudness Maximizers', pp. 418-419"
+     ],
+     "status": "sourced",
+     "interaction": "C-MASTER + C-METER: drive a limiter and read peak and loudness at each step; code checks your readings."
+    },
+    {
+     "id": "MASTER.6.05",
+     "title": "Limiter controls: threshold, output and release",
+     "teaches": "How the main loudness-maximiser controls interact, and safe starting points. Set a limiter by ear.",
+     "does": "daw",
+     "requires": [
+      "MASTER.6.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', 'Threshold; Make-Up Gain; Release', pp. 418-419"
+     ],
+     "status": "sourced",
+     "interaction": "C-MASTER: set threshold, output and release by ear; code checks the true peak stays under the ceiling."
+    },
+    {
+     "id": "MASTER.6.06",
+     "title": "Brickwall and soft limiting",
+     "teaches": "Hard limits catch every peak; softer limits sound gentler but let some through. Compare both.",
+     "does": "daw",
+     "requires": [
+      "MASTER.6.05"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', 'Brickwall/Soft Limiting', p. 419"
+     ],
+     "status": "sourced",
+     "interaction": "C-MASTER + C-SCOPE: compare brickwall and soft limiting; code counts the peaks that pass through each."
+    },
+    {
+     "id": "MASTER.6.07",
+     "title": "Clipping, soft clipping and oversampled clipping",
+     "teaches": "Some engineers clip peaks on purpose; how it is done decides whether it is heard. Compare three kinds.",
+     "does": "lab",
+     "requires": [
+      "MASTER.6.06",
+      "MASTER.2.07"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Clipping, Soft Clipping and Oversampled Clipping', pp. 127-128"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: compare hard, soft and oversampled clipping; code measures distortion and runs an ABX."
+    },
+    {
+     "id": "MASTER.6.08",
+     "title": "The mastering engineer's dilemma",
+     "teaches": "Clients ask for loud; music asks for dynamics. One engineer's way of handling the conflict.",
+     "does": "read",
+     "requires": [
+      "MASTER.6.02"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'The Mastering Engineer's Dilemma', pp. 127-129"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: choose a response to a client asking for loud in three scenarios; code checks against one engineer's approach."
+    },
+    {
+     "id": "MASTER.6.09",
+     "title": "Loud masters on the radio",
+     "teaches": "Broadcast processors already limit heavily, so very hot masters gain nothing on air. Learn the 2002 evidence.",
+     "does": "read",
+     "requires": [
+      "MASTER.6.08"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'The Real Recipe for Radio-Ready Masters', pp. 129-132",
+      "Katz 2002, appendix 1 'Radio Ready: The Truth', pp. 271-278"
+     ],
+     "status": "partly",
+     "interaction": "C-MASTER + C-QUIZ: put hot and moderate masters through a radio processor model; answer which sounds louder on air; code checks."
+    },
+    {
+     "id": "MASTER.6.10",
+     "title": "Stop imitating squashed records",
+     "teaches": "Copying the loudness of over-limited records spreads the problem. Choose references for quality, not level.",
+     "does": "read",
+     "requires": [
+      "MASTER.6.08"
+     ],
+     "sources": [
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Stop Emulating Squashed CDs', p. 132"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: rank references by quality and by level; code measures loudness so you can see the difference."
+    },
+    {
+     "id": "MASTER.6.11",
+     "title": "Compromises when a hot master is required",
+     "teaches": "If loudness is demanded, there are ways to lose less. One engineer's list.",
+     "does": "read",
+     "requires": [
+      "MASTER.6.08"
+     ],
+     "sources": [
+      "Katz 2002, ch. 11 'Dynamic Range, Part Three: The Lost Processes', 'Compromises When Making Hot Masters', p. 137"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: put one engineer's compromises for hot masters in priority order; code checks your order."
+    },
+    {
+     "id": "MASTER.6.12",
+     "title": "Loudness normalisation on streaming services",
+     "teaches": "Most services now turn loud tracks down to a common loudness, so extra limiting can make a track sound smaller. Measure a track's integrated loudness and predict the turn-down.",
+     "does": "lab",
+     "requires": [
+      "MASTER.2.10",
+      "MASTER.6.02"
+     ],
+     "sources": [
+      "Katz 2002, ch. 21 'Education, Education, Education', 'The Cure for Hypercompression: How Loud Should I Make It?', p. 266"
+     ],
+     "status": "needs-source",
+     "interaction": "C-MASTER + C-METER: measure a track's integrated loudness and predict each service's turn-down; code checks your prediction."
+    },
+    {
+     "id": "MASTER.6.13",
+     "title": "How loud should I make it?",
+     "teaches": "Choose a level for the music and the release format rather than for a loudness race. Decide targets for a club track and a listening track.",
+     "does": "lab",
+     "requires": [
+      "MASTER.6.12"
+     ],
+     "sources": [
+      "Katz 2002, ch. 21 'Education, Education, Education', 'How Loud Should I Make It?', p. 266",
+      "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', pp. 190-193"
+     ],
+     "status": "partly",
+     "interaction": "C-MASTER + C-METER: set loudness targets for a club and a listening track; code checks each master hits its target."
+    },
+    {
+     "id": "MASTER.6.14",
+     "title": "Trading punch for level",
+     "teaches": "Every decibel of limiting trades some punch for loudness; the ear judges loudness by average level. Find your track's best trade.",
+     "does": "lab",
+     "requires": [
+      "MASTER.6.04",
+      "MASTER.5.10"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'How to Get Hot Levels', pp. 38-41",
+      "Snoman 2009, ch. 20 'Mastering', p. 421",
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Tips for Hot Levels', pdf pp. 216-217"
+     ],
+     "status": "sourced",
+     "interaction": "C-MASTER + C-ABX: limit in 1 dB steps and pick your best trade; code plots punch lost against loudness gained."
+    },
+    {
+     "id": "MASTER.6.15",
+     "title": "Checkpoint: loudness and limiting",
+     "teaches": "Measure and compare loudness, peaks and punch on three versions of one master.",
+     "does": "quiz",
+     "requires": [
+      "MASTER.6.04",
+      "MASTER.6.07",
+      "MASTER.6.12"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', pp. 33-41",
+      "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', pp. 121-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: measure loudness, peaks and punch on three versions of one master; code checks each reading."
+    }
+   ],
+   "interactive": "A mastering chain (C-MASTER) with a limiter shows input drive, ceiling, gain reduction, LUFS and true peak, plus a preview of how streaming services would turn the track down. You push a master from healthy to crushed and back, and code plots loudness gained against punch (crest factor) lost. Targets for club and listening tracks are checked by code; how loud is right is your decision."
+  },
+  {
+   "id": "MASTER.7",
+   "title": "Depth and dimension",
+   "summary": "Space, width and depth in a finished stereo mix.",
+   "lessons": [
+    {
+     "id": "MASTER.7.01",
+     "title": "Depth in real rooms",
+     "teaches": "How early reflections and level tell the ear how far away a sound is, as background for judging depth in a master.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01",
+      "HEAR.8"
+     ],
+     "sources": [
+      "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Depth Perception in Real Rooms', pp. 211-213"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: move a sound source in a drawn room and answer how reflections change distance; code checks your answers."
+    },
+    {
+     "id": "MASTER.7.02",
+     "title": "The Haas effect",
+     "teaches": "Early arrivals win the direction even when later ones are louder. Hear the effect with a click and a delay.",
+     "does": "lab",
+     "requires": [
+      "MASTER.7.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'The Haas Effect', pp. 213-214"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-ABX: delay one side of a click and point to the direction; code checks your answer against the delay."
+    },
+    {
+     "id": "MASTER.7.03",
+     "title": "Haas in mixing and mastering",
+     "teaches": "Using short delays to add depth and spaciousness, and the risks in mono. One engineer's techniques.",
+     "does": "lab",
+     "requires": [
+      "MASTER.7.02",
+      "MIX.1.16"
+     ],
+     "sources": [
+      "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Haas in Mastering; Haas in Mixing', p. 214"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ABX: add a short delay for space and fold to mono; code measures the comb filtering in mono."
+    },
+    {
+     "id": "MASTER.7.04",
+     "title": "Depth starts in the recording",
+     "teaches": "Distance, room and microphone choices create depth that processing cannot fully add later.",
+     "does": "read",
+     "requires": [
+      "MASTER.7.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Front-To-Back Depth; Directivity of Musical Instruments', pp. 215-219"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: match recordings to the mic distance and room that made them; code scores your matches."
+    },
+    {
+     "id": "MASTER.7.05",
+     "title": "The control room changes perceived depth",
+     "teaches": "A room's own reflections can hide or invent depth in what you hear.",
+     "does": "read",
+     "requires": [
+      "MASTER.7.01",
+      "MIX.1.06"
+     ],
+     "sources": [
+      "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Influence of the Control Room Environment on Perceived Depth', p. 219"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM + C-QUIZ: change control-room reflections and answer how perceived depth changes; code checks your answer."
+    },
+    {
+     "id": "MASTER.7.06",
+     "title": "What destroys depth",
+     "teaches": "Low resolution, heavy compression and missing early reflections flatten a recording. Spot each in examples.",
+     "does": "read",
+     "requires": [
+      "MASTER.7.04"
+     ],
+     "sources": [
+      "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Technological Impediments to Capturing Recorded Depth', p. 220"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: spot low resolution, heavy compression and missing reflections in examples; code checks your labels."
+    },
+    {
+     "id": "MASTER.7.07",
+     "title": "Reverb on a whole master",
+     "teaches": "A little filtered reverb can glue a sparse mix, though fixing it in the mix is better. One author's method.",
+     "does": "daw",
+     "requires": [
+      "MASTER.7.01",
+      "MIX.8.15"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', 'Mastering Reverb', pp. 407-409",
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Effects', pp. 47-48"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-EQ: add a little filtered reverb to a sparse mix; code checks the send level and return filtering."
+    },
+    {
+     "id": "MASTER.7.08",
+     "title": "Width in mastering",
+     "teaches": "Widening the highs more than the mids and leaving the bass alone keeps a master safe. Try frequency-dependent width.",
+     "does": "daw",
+     "requires": [
+      "MIX.9.04",
+      "MASTER.4.14"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', 'Stereo Width', pp. 417-418",
+      "Katz 2002, ch. 13 'Other Processing', 'MS Mastering', p. 149"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-SPECTRUM: widen highs more than mids and leave bass alone; code measures width per band."
+    },
+    {
+     "id": "MASTER.7.09",
+     "title": "Stereo balance of the programme",
+     "teaches": "Check the left-right balance of a mix before anything else and correct it gently.",
+     "does": "daw",
+     "requires": [
+      "MASTER.2.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 13 'Other Processing', 'First Check the Monitor Balance; Stereo Balance of the Program Material', pp. 145-146"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: check left-right balance and correct it gently; code measures the channel difference before and after."
+    },
+    {
+     "id": "MASTER.7.10",
+     "title": "Ambience extraction (one designer's device)",
+     "teaches": "Katz describes a processor of his own design that recovers ambience from stereo; read it as the maker's view.",
+     "does": "read",
+     "requires": [
+      "MASTER.7.08"
+     ],
+     "sources": [
+      "Katz 2002, ch. 13 'Other Processing', 'K-Stereo Ambience', p. 154"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: answer questions on one designer's ambience-extraction device; code checks your recall."
+    },
+    {
+     "id": "MASTER.7.11",
+     "title": "Stereo and low-end checks",
+     "teaches": "Before limiting, confirm the bass is centred, the width is mono-safe and nothing below hearing wastes headroom.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.12",
+      "MASTER.7.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', pp. 403, 417-418",
+      "Senior 2011, ch. 18 'Stereo Enhancements', p. 264"
+     ],
+     "status": "partly",
+     "interaction": "C-METER + C-SPECTRUM: confirm centred bass, mono-safe width and no sub-20 Hz waste; code checks each and ticks the list."
+    },
+    {
+     "id": "MASTER.7.12",
+     "title": "Checkpoint: depth and dimension",
+     "teaches": "Listening tests on depth, Haas tricks and safe width in masters.",
+     "does": "quiz",
+     "requires": [
+      "MASTER.7.03",
+      "MASTER.7.08",
+      "MASTER.7.11"
+     ],
+     "sources": [
+      "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', pp. 211-220"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: answer listening tests on depth, Haas tricks and safe width; code scores each."
+    }
+   ],
+   "interactive": "A stereo picture (goniometer and correlation meter) and a depth map show a finished mix's width and space. You set Haas delays, frequency-dependent width and bass mono, and code measures correlation, left-right balance and the level lost in mono. Depth is judged by ear in listening tests, with code checking your answers against the change it made."
+  },
+  {
+   "id": "MASTER.8",
+   "title": "Putting an album together",
+   "summary": "Order, spacing, fades and matching levels across a release.",
+   "lessons": [
+    {
+     "id": "MASTER.8.01",
+     "title": "Sequencing is an art",
+     "teaches": "Track order shapes how a release is heard, from the opener to the closer. Sequence five tracks and explain why.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 7 'Putting the Album Together', 'Putting the Album Together', pp. 87-89"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-QUIZ: sequence five tracks and type why for each slot; code checks all tracks are placed and each has a reason."
+    },
+    {
+     "id": "MASTER.8.02",
+     "title": "The odd one out",
+     "teaches": "A track that does not fit can be placed so it helps the flow, or left off. Find the odd one in a set.",
+     "does": "lab",
+     "requires": [
+      "MASTER.8.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 7 'Putting the Album Together', 'The Odd Man Out', p. 89"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: find the odd one in a set; code shows each track's loudness, tempo and tone so you can explain your pick."
+    },
+    {
+     "id": "MASTER.8.03",
+     "title": "The right ending",
+     "teaches": "How a track ends shapes the gap and the next start. Match endings to the following track.",
+     "does": "lab",
+     "requires": [
+      "MASTER.8.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 7 'Putting the Album Together', 'The Right Kind of Ending', p. 89"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-ABX: match three endings to the tracks that follow; code checks your matches."
+    },
+    {
+     "id": "MASTER.8.04",
+     "title": "Gaps between tracks",
+     "teaches": "The silence between tracks is part of the music. Set gaps by ear, not by default.",
+     "does": "daw",
+     "requires": [
+      "MASTER.8.03"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Spreads', p. 46",
+      "Katz 2002, ch. 7 'Putting the Album Together', pp. 94-96"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: set gaps between tracks by ear; code measures each gap and shows it against the default."
+    },
+    {
+     "id": "MASTER.8.05",
+     "title": "Fade-ins and fade-outs",
+     "teaches": "Fade shape and length change the feel of a start or ending. Make three fade-outs and compare.",
+     "does": "daw",
+     "requires": [
+      "MASTER.8.04"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Fades; Fade-Ins; Fade-Outs', pp. 44-46"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-ABX: make three fade-outs with different shapes and lengths; code checks each meets its target."
+    },
+    {
+     "id": "MASTER.8.06",
+     "title": "Heads and tails",
+     "teaches": "Clean starts and ends, without clipped attacks or cut reverb, matter in every format. Trim a set of tracks.",
+     "does": "daw",
+     "requires": [
+      "MASTER.8.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 7 'Putting the Album Together', 'The Tale of the Head and Tail', pp. 94-96"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-STUDIO: trim heads and tails of a set; code checks no attack is clipped and no tail is cut."
+    },
+    {
+     "id": "MASTER.8.07",
+     "title": "Adding room tone",
+     "teaches": "Filling gaps with low ambient sound can make transitions seamless where digital silence would jar.",
+     "does": "daw",
+     "requires": [
+      "MASTER.8.06"
+     ],
+     "sources": [
+      "Katz 2002, ch. 7 'Putting the Album Together', 'Adding Room Tone', p. 96"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE + C-METER: fill gaps with low room tone; code checks its level sits below a set limit."
+    },
+    {
+     "id": "MASTER.8.08",
+     "title": "Matching levels across tracks",
+     "teaches": "Tracks should feel right next to each other, which is not the same as equal meters. Balance an EP by ear.",
+     "does": "daw",
+     "requires": [
+      "MASTER.8.01",
+      "MASTER.5.10"
+     ],
+     "sources": [
+      "Katz 2002, ch. 7 'Putting the Album Together', pp. 97-98",
+      "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', pp. 113-115",
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Level', p. 33"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-ARRANGE: balance an EP by ear; code shows each track's loudness so you see where ears and meters differ."
+    },
+    {
+     "id": "MASTER.8.09",
+     "title": "Editing in mastering",
+     "teaches": "Edits for length, repeats and clean-up, and how to note them so they can be repeated.",
+     "does": "daw",
+     "requires": [
+      "MASTER.8.06",
+      "MIX.2.09"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Editing; Edit Decision Lists (EDLs)', pp. 43-47"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + C-PROJECT: make a length edit and note it on an edit sheet; code checks the edit is clean and logged."
+    },
+    {
+     "id": "MASTER.8.10",
+     "title": "Mastering from stems and level versions",
+     "teaches": "Stems or lead-up and lead-down mixes let a mastering engineer adjust balance late. Master from four stems.",
+     "does": "daw",
+     "requires": [
+      "MIX.13.11",
+      "MASTER.8.08"
+     ],
+     "sources": [
+      "Katz 2002, ch. 13 'Other Processing', 'Vocal Up and Vocal Down Mixes; Mastering from Multitrack Stems', p. 149"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-MASTER: master from four stems; code checks the stems sum to the mix and logs the balance changes."
+    },
+    {
+     "id": "MASTER.8.11",
+     "title": "Sequencing an EP or a DJ release",
+     "teaches": "Bass-music releases are often EPs and club tools rather than albums; sequencing and level choices differ.",
+     "does": "read",
+     "requires": [
+      "MASTER.8.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: choose sequencing and level choices for an EP and a DJ release; code checks your answers."
+    },
+    {
+     "id": "MASTER.8.12",
+     "title": "Project: master a three-track EP",
+     "teaches": "Sequence, space, fade, match and master three of your tracks, export them correctly and write notes for each.",
+     "does": "project",
+     "requires": [
+      "MASTER.8.08",
+      "MASTER.8.05",
+      "MASTER.6.14",
+      "MASTER.3.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 7 'Putting the Album Together', pp. 87-98",
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', pp. 33-48"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-MASTER: master a three-track EP; code checks order, gaps, fades, loudness match and export files; the notes are yours."
+    }
+   ],
+   "interactive": "An album timeline (C-ARRANGE) lays several tracks end to end with gaps, fades and a loudness bar for each. You drag tracks into order, set gaps and fades, and balance levels across the set; code measures gaps, fade lengths, clean heads and tails, and loudness differences. Whether the order flows is your judgement, and the app asks you to write why."
+  },
+  {
+   "id": "MASTER.9",
+   "title": "Delivery: streaming, vinyl, CD",
+   "summary": "Producing correct files and parts for each release format.",
+   "lessons": [
+    {
+     "id": "MASTER.9.01",
+     "title": "Exporting the master",
+     "teaches": "Choose sample rate, bit depth and dither for each target, and export without overs. Export one master three ways.",
+     "does": "daw",
+     "requires": [
+      "MASTER.3.05",
+      "MASTER.3.13"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 2 'Some Digital Audio Basics', pp. 9-12",
+      "Owsinski 2008, ch. 6 'Mastering for CD', 'Dither', pp. 55-56",
+      "Katz 2002, ch. 4 'Wordlengths and Dither', pp. 56-60"
+     ],
+     "status": "sourced",
+     "interaction": "C-MASTER + C-METER: export one master three ways; code reads each file back and checks rate, depth, dither and true peak."
+    },
+    {
+     "id": "MASTER.9.02",
+     "title": "Find the loudest moment, fix it, export again",
+     "teaches": "Read the export's peak and loudness, fix the worst moment and re-export. Repeat until it passes.",
+     "does": "daw",
+     "requires": [
+      "MASTER.9.01",
+      "MASTER.2.07"
+     ],
+     "sources": [
+      "Katz 2002, ch. 5 'Decibels for Dummies', pp. 61-64"
+     ],
+     "status": "partly",
+     "interaction": "C-METER + C-SCOPE: read the export's peak and loudness, fix the worst moment and re-export; code passes it when limits are met."
+    },
+    {
+     "id": "MASTER.9.03",
+     "title": "The CD standard",
+     "teaches": "CD audio is 44.1 kHz, 16-bit stereo with limits on track count and length. Learn the Red Book basics.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 13 'Optical Discs: CDs', 'Red Book', pp. 135-136",
+      "Katz 2002, ch. 7 'Putting the Album Together', 'The CD Redbook; Redbook Limits', pp. 91-93"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: check four files against Red Book rules; code scores which pass."
+    },
+    {
+     "id": "MASTER.9.04",
+     "title": "Track marks, PQ codes and the pregap",
+     "teaches": "CD track starts, gaps and indexes are set by PQ data. Learn what a PQ list contains.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.03"
+     ],
+     "sources": [
+      "Katz 2002, ch. 7 'Putting the Album Together', 'PQ Offsets; Hidden Tracks in Pregap', pp. 91-94",
+      "Owsinski 2008, ch. 6 'Mastering for CD', 'PQ Subcodes', pp. 57-59"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: label a drawn PQ list with starts, gaps and indexes; code checks each label."
+    },
+    {
+     "id": "MASTER.9.05",
+     "title": "ISRC codes",
+     "teaches": "Each recording gets an ISRC that identifies it in sales and plays; it is still used for downloads and streams.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 6 'Mastering for CD', 'ISRC', pp. 56-57",
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'PQ Lists', p. 22"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: spot valid and invalid ISRC codes and match them to tracks; code checks each."
+    },
+    {
+     "id": "MASTER.9.06",
+     "title": "CD master formats",
+     "teaches": "Factories need an exact master, such as a DDP image; an ordinary burned CD-R is a poor master. Learn why.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.04"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 6 'Mastering for CD', 'Replication Master Formats', pp. 60-63",
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'Mastering Output Formats', pp. 23-24"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: pick a correct factory master for four cases; code checks your choices."
+    },
+    {
+     "id": "MASTER.9.07",
+     "title": "Checking and verifying a master",
+     "teaches": "Error checks, reference discs and approval before the factory. Make a verification checklist.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.06"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 6 'Mastering for CD', 'Error Checking; Client Refs; Master Verification', pp. 63-66"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: build a verification checklist from a list of checks; code checks it covers errors, reference disc and approval."
+    },
+    {
+     "id": "MASTER.9.08",
+     "title": "How CDs are made",
+     "teaches": "From glass master to pressed disc, the steps a CD goes through.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.03"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 6 'Mastering for CD', 'How CDs (and DVDs) Work; How CDs Are Made', pp. 66-73"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-QUIZ: put the steps from glass master to pressed CD in order; code checks the order."
+    },
+    {
+     "id": "MASTER.9.09",
+     "title": "Vinyl: physics and limits",
+     "teaches": "Groove width, side length, stereo bass and sibilance all limit what can be cut. Learn the limits.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 7 'Mastering for Vinyl', 'A Brief History of Vinyl; The Physics of Vinyl', pp. 75-84"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: decide which drawn waveforms would be hard to cut to vinyl; code checks against groove-width rules."
+    },
+    {
+     "id": "MASTER.9.10",
+     "title": "Preparing a mix for vinyl",
+     "teaches": "Mono bass, controlled highs and sensible side lengths help a cut. One author suggests leaving vinyl to a specialist cutting engineer.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.09",
+      "MIX.11.12"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 7 'Mastering for Vinyl', pp. 76-84",
+      "Snoman 2009, ch. 21 'Publishing and Promotion', p. 437"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: check a mix's low-end mono and high-frequency peaks for vinyl; code shows the measurements for each answer."
+    },
+    {
+     "id": "MASTER.9.11",
+     "title": "The vinyl cutting chain",
+     "teaches": "Lacquer, cutting stylus, lathe and console: how the cut is made.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.09"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 7 'Mastering for Vinyl', 'The Vinyl Signal Chain', pp. 84-88",
+      "Roads 2015, ch. 12 'The art of mixing', 'Analog mastering for vinyl', pp. 387-388"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-QUIZ: label lacquer, stylus, lathe and console on a drawn cutting chain; code checks each label."
+    },
+    {
+     "id": "MASTER.9.12",
+     "title": "How records are pressed",
+     "teaches": "From lacquer to stamper to pressed record, in four steps.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.11"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 7 'Mastering for Vinyl', 'How Records Are Pressed', pp. 88-89"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-QUIZ: order the four steps from lacquer to pressed record; code checks your order."
+    },
+    {
+     "id": "MASTER.9.13",
+     "title": "Encoding for the internet: source and encoder",
+     "teaches": "Encode from the best source with a good encoder; a master meant for lossy coding needs headroom. The 2008 advice and what still applies.",
+     "does": "lab",
+     "requires": [
+      "MASTER.3.14"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 8 'Mastering for Internet Distribution', 'The Source File; The Encoder', pp. 91-93"
+     ],
+     "status": "partly",
+     "interaction": "C-METER + C-ABX: encode from a good source with and without headroom; code measures clipping after decoding."
+    },
+    {
+     "id": "MASTER.9.14",
+     "title": "Bit rates and encoder settings",
+     "teaches": "Higher bit rates keep more; constant, average and variable rate modes trade size for quality. Mostly dated for streaming today.",
+     "does": "lab",
+     "requires": [
+      "MASTER.9.13"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 8 'Mastering for Internet Distribution', 'Bit Rate; Bit Rate Settings; Other Settings', pp. 93-95",
+      "Owsinski 2013, ch. 12 'The Master Mix', 'MP3 Encoding', pdf pp. 221-222"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-QUIZ: compare bit rates and rate modes; code runs the listening test and checks file sizes you predict."
+    },
+    {
+     "id": "MASTER.9.15",
+     "title": "Mastering for one store's format",
+     "teaches": "A 2013 programme asked for high-resolution masters with no clipping after encoding; learn the idea and check what each service asks for now.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.13"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Mastered for iTunes', pdf pp. 222-224"
+     ],
+     "status": "partly",
+     "interaction": "C-METER + C-QUIZ: check a master for clipping after encoding; code measures it and asks what each service requires now."
+    },
+    {
+     "id": "MASTER.9.16",
+     "title": "Delivering for streaming today",
+     "teaches": "Which file each distributor wants, how services encode and normalise, and how to check before upload.",
+     "does": "read",
+     "requires": [
+      "MASTER.6.12",
+      "MASTER.9.14"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 12 'Internet Delivery Formats', 'Streaming Audio', p. 133"
+     ],
+     "status": "needs-source",
+     "interaction": "C-MASTER + C-QUIZ: match files to distributors and preview normalisation; code checks your file choices."
+    },
+    {
+     "id": "MASTER.9.17",
+     "title": "Metadata inside the files",
+     "teaches": "Titles, codes and other data can travel with the audio; learn what metadata a release needs.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.05"
+     ],
+     "sources": [
+      "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', 'Metadata Control Words', p. 195"
+     ],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: tick the metadata a release needs; code checks your list."
+    },
+    {
+     "id": "MASTER.9.18",
+     "title": "Mastering for film and television",
+     "teaches": "Music for picture has its own level and format needs. An overview.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 11 'Mastering for Film and Television', 'Mastering Music for Film; Mastering for Television', pp. 123-126"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: answer questions on level and format needs for picture; code scores them."
+    },
+    {
+     "id": "MASTER.9.19",
+     "title": "Surround and immersive masters",
+     "teaches": "Surround delivery adds channels, an LFE and bass management; current immersive formats need a newer source.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 9 'Mastering in Surround', 'Mastering in Surround', pp. 97-108",
+      "Owsinski 2008, ch. 10 'Surround Tools', 'Surround Tools', pp. 109-122"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: label channels and the LFE on a drawn surround layout; code checks each label."
+    },
+    {
+     "id": "MASTER.9.20",
+     "title": "Checkpoint: delivery",
+     "teaches": "Pick the right file, dither and level for CD, vinyl, download and streaming in four scenarios.",
+     "does": "quiz",
+     "requires": [
+      "MASTER.9.01",
+      "MASTER.9.10",
+      "MASTER.9.16"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 6 'Mastering for CD', pp. 55-73",
+      "Owsinski 2008, ch. 7 'Mastering for Vinyl', pp. 75-89"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: pick file, dither and level for four release scenarios; code scores each choice."
+    }
+   ],
+   "interactive": "An export desk lists each format (streaming, CD, vinyl, download) with its rules: sample rate, bit depth, dither, peak limits and codes. You export your master, and code reads the file back to check its format, true peak, loudness and metadata, flagging anything that fails. Reading lessons on CD and vinyl use drawn figures and quizzes scored by code."
+  },
+  {
+   "id": "MASTER.10",
+   "title": "Working with a mastering engineer",
+   "summary": "Preparing and sending mixes, and learning from mastering engineers.",
+   "lessons": [
+    {
+     "id": "MASTER.10.01",
+     "title": "Things to do before mastering",
+     "teaches": "Finish the mix, remove loudness processing, leave headroom, check for clicks and gather notes. Prepare one track.",
+     "does": "read",
+     "requires": [
+      "MIX.13.12"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 12 'The Master Mix', 'Things to Remember before Mastering', pdf pp. 219-221",
+      "Owsinski 2008, ch. 5 'Preparation for Mastering', pp. 49-51"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-METER: prepare one track for mastering; code checks no limiter, headroom and no clicks, and asks for your notes."
+    },
+    {
+     "id": "MASTER.10.02",
+     "title": "Preparing files: level, handles, sample rate",
+     "teaches": "Send full-resolution files at the mix's own rate, with peaks below full scale and a little space at each end.",
+     "does": "read",
+     "requires": [
+      "MASTER.10.01"
+     ],
+     "sources": [
+      "Katz 2002, appendix 3 'Preparing Tapes and Files', 'Level Check; Give Handles; What Sample Rate?', pp. 283-288"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-QUIZ: check five files for rate, peaks and handles; code reads each file and checks your pass or fail."
+    },
+    {
+     "id": "MASTER.10.03",
+     "title": "Names, labels and logs",
+     "teaches": "Clear file names and notes on order, fades and versions prevent mistakes. Write a mastering sheet.",
+     "does": "read",
+     "requires": [
+      "MASTER.10.02"
+     ],
+     "sources": [
+      "Katz 2002, appendix 4 'Tape Label/Log', pp. 289-291",
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'Preparation Logs', pp. 21-22"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: write a mastering sheet with order, fades and versions; code checks every field is filled and names match files."
+    },
+    {
+     "id": "MASTER.10.04",
+     "title": "Telling the engineer what you want",
+     "teaches": "References, words about the feel and the release format help a mastering engineer serve the music.",
+     "does": "read",
+     "requires": [
+      "MASTER.10.01",
+      "MASTER.2.13"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 5 'Preparation for Mastering', pp. 50-51",
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', p. 24"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: choose the clearer brief from pairs of notes to an engineer; code scores your choices."
+    },
+    {
+     "id": "MASTER.10.05",
+     "title": "One engineer on preparing for mastering",
+     "teaches": "A mastering engineer's advice on what to send and how to prepare, as one person's view.",
+     "does": "read",
+     "requires": [
+      "MASTER.10.01"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 5 'Preparation for Mastering', 'Interview with Gannon Kashiwa', pp. 52-54"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: answer questions on one engineer's preparation advice; code checks your recall."
+    },
+    {
+     "id": "MASTER.10.06",
+     "title": "Reference copies and approval",
+     "teaches": "Listen to the reference master on several systems and approve or ask for changes in clear words.",
+     "does": "read",
+     "requires": [
+      "MASTER.10.04"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 6 'Mastering for CD', 'Client Refs', p. 65",
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', pp. 27-30"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: turn vague reactions to a reference master into clear change requests; code checks each names a part and a change."
+    },
+    {
+     "id": "MASTER.10.07",
+     "title": "One engineer on the first listen",
+     "teaches": "One mastering engineer listens through the whole project before deciding anything. Compare with your habit.",
+     "does": "read",
+     "requires": [
+      "MASTER.1.08"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 17 interview with Greg Calbi (one engineer's view), on listening and level, pp. 161-165"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: compare one engineer's first-listen habit with yours in a short check; code scores the recall questions."
+    },
+    {
+     "id": "MASTER.10.08",
+     "title": "Mono in mastering: several views",
+     "teaches": "Several mastering engineers explain how much they listen in mono and why.",
+     "does": "read",
+     "requires": [
+      "MIX.1.16",
+      "MASTER.1.08"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 17 interview with Greg Calbi (one engineer's view), on mono, p. 167",
+      "Owsinski 2008, ch. 19 interview with Dave Collins (one engineer's view), on mono, p. 181",
+      "Owsinski 2008, ch. 20 interview with Bernie Grundman (one engineer's view), on mono, p. 195"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match mono-listening views to the engineers who hold them; code checks your matches."
+    },
+    {
+     "id": "MASTER.10.09",
+     "title": "One cutting engineer on heavy low end",
+     "teaches": "One vinyl cutting engineer describes the problems of very bass-heavy music on disc.",
+     "does": "read",
+     "requires": [
+      "MASTER.9.09"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 18 interview with David Cheppa (one engineer's view), on low end on vinyl, pp. 175-177"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: answer questions on bass-heavy music on disc, as one cutting engineer describes; code scores them."
+    },
+    {
+     "id": "MASTER.10.10",
+     "title": "One engineer on the control-room level",
+     "teaches": "Katz describes how he sets and uses his monitor level while mastering.",
+     "does": "read",
+     "requires": [
+      "MASTER.2.04"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 21 interview with Bob Katz (one engineer's view), on monitor level, pp. 205-207"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-METER: read Katz's monitor-level method, then set your level the same way; code confirms the reading."
+    },
+    {
+     "id": "MASTER.10.11",
+     "title": "One engineer on the loudness race",
+     "teaches": "One mastering engineer's account of where the loudness race came from and where it might stop.",
+     "does": "read",
+     "requires": [
+      "MASTER.6.02"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 22 interview with Bob Ludwig (one engineer's view), on the dynamics wars, pp. 211-212"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place loudness-race events on a timeline as one engineer tells them; code checks the order."
+    },
+    {
+     "id": "MASTER.10.12",
+     "title": "Mastering your own track at home",
+     "teaches": "Put the unit's lessons into a home routine: rest, references, gentle EQ, dynamics, limiting, checks and export.",
+     "does": "project",
+     "requires": [
+      "MASTER.6.14",
+      "MASTER.9.01",
+      "MASTER.4.01",
+      "MASTER.5.16"
+     ],
+     "sources": [
+      "Owsinski 2008, ch. 4 'The Mechanics of Mastering', pp. 33-48",
+      "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', pp. 25-34"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-MASTER: master your own track at home in order; code checks EQ size, gain reduction, true peak and export; the sound is yours to judge."
+    },
+    {
+     "id": "MASTER.10.13",
+     "title": "Checkpoint: working with a mastering engineer",
+     "teaches": "Prepare a complete mastering package for one track: files, sheet, references and notes.",
+     "does": "quiz",
+     "requires": [
+      "MASTER.10.02",
+      "MASTER.10.03",
+      "MASTER.10.04"
+     ],
+     "sources": [
+      "Katz 2002, appendix 3 'Preparing Tapes and Files', pp. 283-288",
+      "Owsinski 2008, ch. 5 'Preparation for Mastering', pp. 49-54"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-QUIZ: assemble a complete mastering package for one track; code checks files, sheet and references are present and correct."
+    }
+   ],
+   "interactive": "A mastering-package builder (C-PROJECT) holds your files, a mastering sheet, references and notes. Code checks the files themselves: sample rate, peaks below full scale, no limiter, handles at each end, clear names. Notes about feel and references are prompts for you to fill in, and reading lessons end with a short quiz."
+  },
+  {
+   "id": "MASTER.11",
+   "title": "Repair and restoration",
+   "summary": "Finding and fixing noise, clicks and other faults in a finished mix.",
+   "lessons": [
+    {
+     "id": "MASTER.11.01",
+     "title": "Listening for noise before mastering",
+     "teaches": "Hiss, hum, rumble and clicks are easiest to find on headphones and full-range speakers. Do a noise hunt.",
+     "does": "lab",
+     "requires": [
+      "MASTER.1.01",
+      "MIX.1.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', 'Noise Reduction', pp. 400-401"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-ABX: hunt for hiss, hum, rumble and clicks in a mix; code checks each fault you mark and its time."
+    },
+    {
+     "id": "MASTER.11.02",
+     "title": "Simple and complex filtering",
+     "teaches": "Filters and notches can remove some noises with little side effect. Remove hum with notches.",
+     "does": "daw",
+     "requires": [
+      "MASTER.11.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 12 'Noise Reduction', 'Simple Filtering; Complex Filtering', pp. 140-141"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: remove hum with notches at its harmonics; code checks each notch frequency and the hum left."
+    },
+    {
+     "id": "MASTER.11.03",
+     "title": "Noise reduction with a noise profile",
+     "teaches": "Broadband reducers learn a noise print and subtract it; too much leaves watery artefacts. Clean a noisy intro.",
+     "does": "daw",
+     "requires": [
+      "MASTER.11.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', pp. 401-402",
+      "Katz 2002, ch. 12 'Noise Reduction', 'Noise Reduction', pp. 141-143"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-ABX: clean a noisy intro with a noise profile; code measures noise removed and flags watery artefacts."
+    },
+    {
+     "id": "MASTER.11.04",
+     "title": "When to leave noise alone",
+     "teaches": "Noise that is masked by music is often best left; gating silences can cause clicks. Decide for three cases.",
+     "does": "lab",
+     "requires": [
+      "MASTER.11.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 20 'Mastering', p. 422",
+      "Katz 2002, ch. 12 'Noise Reduction', pp. 142-143"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-QUIZ: decide whether to remove noise in three cases; code shows how much music masks the noise in each."
+    },
+    {
+     "id": "MASTER.11.05",
+     "title": "Fixing polarity in a master",
+     "teaches": "A whole mix or one channel can be inverted; check and fix it before processing.",
+     "does": "daw",
+     "requires": [
+      "MASTER.2.16"
+     ],
+     "sources": [
+      "Katz 2002, ch. 13 'Other Processing', 'Fixing Relative Polarity', p. 146"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE + C-METER: check a master's polarity and fix one inverted channel; code checks correlation is positive after."
+    },
+    {
+     "id": "MASTER.11.06",
+     "title": "Pitch and speed correction",
+     "teaches": "Masters made from mis-speed sources may need pitch and time correction. Learn when it is needed.",
+     "does": "read",
+     "requires": [
+      "MASTER.2.16"
+     ],
+     "sources": [
+      "Katz 2002, ch. 13 'Other Processing', 'Pitch and Time Correction', p. 148"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: find a mis-speed master by its pitch; code checks your answer against the measured tuning offset."
+    },
+    {
+     "id": "MASTER.11.07",
+     "title": "The order of mastering processes",
+     "teaches": "Where EQ, dynamics, noise reduction and limiting sit in a chain changes the result. Try two orders.",
+     "does": "daw",
+     "requires": [
+      "MASTER.5.16",
+      "MASTER.4.01"
+     ],
+     "sources": [
+      "Katz 2002, ch. 13 'Other Processing', 'Patching Order of Processes', pp. 151-152"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-ABX: try two orders of EQ, dynamics, noise reduction and limiting; code shows gain reduction for each order."
+    },
+    {
+     "id": "MASTER.11.08",
+     "title": "Specialised processors: one person's meat",
+     "teaches": "Restoration and enhancement tools help one record and spoil another; judge each by ear.",
+     "does": "read",
+     "requires": [
+      "MASTER.11.03"
+     ],
+     "sources": [
+      "Katz 2002, ch. 12 'Noise Reduction', 'Specialized Processors', p. 142"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-QUIZ: hear an enhancer help one record and spoil another; code checks which version you preferred is the processed one."
+    }
+   ],
+   "interactive": "A spectrogram (C-SPECTRO) of a finished mix highlights hum lines, hiss, clicks and rumble so you can find and fix them. You place notches, set noise reduction and reorder the chain; code measures how much noise was removed and flags watery artefacts or new clicks. Whether a noise is worth removing is your call, helped by a before-and-after comparison."
+  }
+ ],
+ "gaps": [
+  "Loudness normalisation and LUFS: the books predate ITU-R BS.1770 loudness metering in common use and EBU R128, and they assume a loudness race that streaming normalisation has changed. Needs the standards themselves and a post-2015 mastering text (for example a later edition of Owsinski or Katz).",
+  "True-peak limits and codec headroom for streaming: only touched on through oversampled meters (Katz 2002). Needs current service and standards documentation.",
+  "Current delivery: distributor file specs, streaming codecs, Apple Digital Masters (formerly Mastered for iTunes), high-resolution and immersive (Dolby Atmos) delivery. Needs current service documentation and a current mastering text.",
+  "CD-era formats (DDP on Exabyte, PCM-1630, 74-minute CD-R advice, DLT) are taught as history only; CD replication today needs a current plant's specification.",
+  "Mastering electronic and bass music for clubs and DJs, and EP or DJ-pack sequencing: not covered. Needs a dance-music mastering source.",
+  "Metadata and identifiers beyond ISRC (UPC/EAN, ISWC, embedded credits): needs a current release-metadata source.",
+  "Katz describes his own K-System and K-Stereo processor: these are the designer's views and need an independent source."
+ ]
+}

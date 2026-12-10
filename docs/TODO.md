@@ -3,6 +3,14 @@
 The working list for the owner and the assistant. Tick a box when a thing is done. The owner's live copy is the "Patchwalk To-Do" page
 (https://claude.ai/artifact/7sHF6r2vvBuxa8DSkcfcPz); keep the two in step. `docs/HANDOFF.md` has the background.
 
+## The syllabus (10 Dec 2026)
+- [x] Full syllabus in `docs/syllabus/`: 5,039 lessons in 24 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
+- [ ] Owner and assistant go through it track by track (cut, merge, reorder) before building from it
+- [ ] Owner: download the Serum presets for the 74 DECON recipes (kept private)
+- [ ] Owner: decide whether history lessons may name artists (GENRE.14 title names one)
+- [ ] Check the 19 DAW/SERUM lessons marked `app: unknown` against the app
+- [ ] Literature for the weak spots: a piano method (Chang's free book first), Hewitt's theory book, a LUFS/streaming loudness guide
+
 ## The queue ("proceed with the next task")
 Agreed with the owner on 14 Nov 2026: they prompt from their phone with "proceed with the next task" and the
 assistant does the first unticked item here, start to finish (build, test, check in a browser, push), ticks

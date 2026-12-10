@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patchwalk syllabus</title>
+<meta name="claude:search" content="A searchable syllabus for a music production course: tracks, units and thousands of lessons, each with a short description, its prerequisites as clickable links, sources and how well the literature covers it. Dark page with a track list on the left. Also a curriculum map or course catalogue.">
+<style>
+:root{color-scheme:dark}
+:root{--bg:#14121a;--panel:#1e1b26;--line:#332e40;--text:#ece8f4;--dim:#a49dba;--accent:#ff5fa2;--cyan:#4fd8e8;--ok:#7be38a;--warn:#ffc857;--no:#ff7a6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+h1{font-size:18px;margin:0 12px 0 0}.counts{color:var(--dim);font-size:13px}
+input,select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font:inherit}
+input{flex:1;min-width:180px}
+.wrap{display:grid;grid-template-columns:240px 1fr;gap:0}
+nav{position:sticky;top:62px;height:calc(100vh - 62px);overflow:auto;border-right:1px solid var(--line);padding:10px}
+nav a{display:flex;justify-content:space-between;color:var(--text);text-decoration:none;padding:6px 8px;border-radius:6px;font-size:14px}
+nav a:hover,nav a.on{background:var(--panel)}nav a span{color:var(--dim)}nav .later{color:var(--dim);padding:6px 8px;font-size:13px}
+main{padding:16px 20px 80px;max-width:980px}
+.track>h2{margin:8px 0 4px}.track>p{color:var(--dim);margin:0 0 12px}
+details.unit{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:8px 0}
+details.unit>summary{cursor:pointer;padding:10px 14px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:8px}
+details.unit>summary span{color:var(--dim);font-weight:400;font-size:13px}
+.usum{color:var(--dim);padding:0 14px 6px;margin:0;font-size:14px}
+.lesson{border-top:1px solid var(--line);padding:10px 14px}
+.lesson .t{font-weight:600}.lesson .id{color:var(--dim);font-size:12px;margin-right:6px;font-family:ui-monospace,monospace}
+.lesson .d{margin:2px 0 6px}
+.meta{font-size:13px;color:var(--dim);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-size:12px;color:var(--text);text-decoration:none;cursor:pointer;background:transparent}
+.chip.req{border-color:var(--cyan)}.chip.unl{border-color:var(--accent)}
+.st-sourced{color:var(--ok)}.st-partly{color:var(--warn)}.st-needs-source{color:var(--no)}
+.start{color:var(--ok);font-size:12px}.src{font-size:12px;color:var(--dim);margin-top:4px}
+.inter{border-left:3px solid var(--cyan);padding:6px 10px;margin:4px 14px 8px;font-size:14px;background:#191623;border-radius:6px}
+.lesson .ix{font-size:13px;margin:2px 0 6px;color:#cfe9ee}.cc{color:var(--cyan);font-weight:600;cursor:help}
+nav .grp{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin:12px 8px 4px}
+.app{color:var(--warn)}
+.legend{columns:2;font-size:13px;color:var(--dim)}.legend b{color:var(--cyan)}
+.gaps{background:#2a1f2a;border:1px solid #4a3040;border-radius:10px;padding:8px 14px;margin:12px 0 28px;font-size:14px}
+.flash{outline:2px solid var(--accent);border-radius:6px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{display:none}main{padding:12px}}
+</style></head><body>
+<header><h1>Patchwalk syllabus</h1><span class="counts" id="counts"></span>
+<input id="q" placeholder="Search lessons…"><select id="st"><option value="">Any status</option><option value="sourced">Sourced</option><option value="partly">Partly sourced</option><option value="needs-source">Needs a source</option></select>
+<label class="counts"><input type="checkbox" id="startonly"> Places to start only</label></header>
+<div class="wrap"><nav id="nav"></nav><main id="main"></main></div>
+<script>
+const DATA=/*DATA*/null;
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const index={};DATA.tracks.forEach(t=>t.units.forEach(u=>{index[u.id]={unit:u};u.lessons.forEach(l=>index[l.id]={lesson:l,unit:u})}));
+const c=DATA.counts;$("#counts").textContent=`${c.total} lessons · ${c.starts} places to start · ${c.sourced||0} sourced · ${c.partly||0} partly · ${c["needs-source"]||0} need a source`;
+function nameOf(id){const x=index[id];if(!x)return id+" (missing)";return x.lesson?x.lesson.title:x.unit.title+" (whole unit)"}
+function chip(id,cls){return `<a class="chip ${cls}" data-go="${esc(id)}" title="${esc(nameOf(id))}">${esc(id)}</a>`}
+function codes(s){return esc(s).replace(/C-[A-Z]+/g,m=>`<span class="cc" title="${esc((DATA.components||{})[m]||"")}">${(DATA.components||{})[m]||m}</span>`)}
+function render(){
+ const q=$("#q").value.trim().toLowerCase(),st=$("#st").value,so=$("#startonly").checked;
+ let navh="",mh="";
+ DATA.tracks.forEach(t=>{
+  let th="",n=0;
+  t.units.forEach(u=>{
+   const ls=u.lessons.filter(l=>(!st||l.status===st)&&(!so||!(l.requires||[]).length)&&(!q||(l.title+" "+l.teaches+" "+(l.sources||[]).join(" ")+" "+(l.interaction||"")+" "+l.id).toLowerCase().includes(q)));
+   if(!ls.length)return;n+=ls.length;
+   th+=`<details class="unit" id="${esc(u.id)}" ${q||so||st?"open":""}><summary>${esc(u.id)} ${esc(u.title)}<span>${ls.length} lessons</span></summary><p class="usum">${esc(u.summary)}</p>${u.interactive?`<div class="inter"><b>Interactive:</b> ${esc(u.interactive)}</div>`:""}`+
+   ls.map(l=>{const req=l.requires||[],un=(DATA.unlocks[l.id]||[]);
+    return `<div class="lesson" id="${esc(l.id)}"><div><span class="id">${esc(l.id)}</span><span class="t">${esc(l.title)}</span></div><div class="d">${esc(l.teaches)}</div>${l.interaction?`<div class="ix">▶ ${codes(l.interaction)}</div>`:""}${l.preset?`<div class="ix">Preset: ${esc(l.preset)}</div>`:""}${l.app?`<div class="ix app">In Patchwalk today: ${esc(l.app)}</div>`:""}
+    <div class="meta">${req.length?"First: "+req.map(r=>chip(r,"req")).join(""):'<span class="start">● A place to start</span>'}
+    <span>· ${esc(l.does)}</span><span class="st-${esc(l.status)}">· ${esc(l.status)}</span>${l.built?"<span>· built</span>":""}
+    ${un.length?`<span>· Unlocks ${un.length}</span>`:""}</div>
+    ${(l.sources||[]).length?`<div class="src">${l.sources.map(esc).join(" · ")}</div>`:""}</div>`}).join("")+`</details>`;
+  });
+  if(!n)return;
+  if((DATA.groups||{})[t.track])navh+=`<div class="grp">${esc(DATA.groups[t.track])}</div>`;
+  navh+=`<a href="#T-${t.track}"><b>${esc(t.title)}</b><span>${n}</span></a>`;
+  mh+=`<section class="track" id="T-${t.track}"><h2>${esc(t.title)}</h2><p>${esc(t.summary)}</p>${th}${!q&&!st&&!so&&(t.gaps||[]).length?`<div class="gaps"><b>Still needs a text:</b><ul>${t.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul></div>`:""}</section>`;
+ });
+ if(!q&&!st&&!so)mh+=`<section class="track" id="T-PIECES"><h2>The interactive pieces</h2><p>Every lesson is built from these reusable pieces. Diagrams are drawn by code and move with the sound; code does the scoring.</p><div class="legend">${Object.entries(DATA.components||{}).map(([k,v])=>`<div><b>${esc(v)}</b></div>`).join("")}</div></section>`;
+ navh+=`<div class="grp">Reference</div><a href="#T-PIECES"><b>The interactive pieces</b></a>`;
+ navh+=DATA.later.map(l=>`<div class="later">${esc(l[1])} · later</div>`).join("");
+ $("#nav").innerHTML=navh;$("#main").innerHTML=mh||"<p>No lessons match.</p>";
+}
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(!g)return;e.preventDefault();
+ $("#q").value="";$("#st").value="";$("#startonly").checked=false;render();
+ const el=document.getElementById(g.dataset.go);if(!el)return;const d=el.closest("details")||el;d.open=true;
+ el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)});
+["q","st","startonly"].forEach(i=>$("#"+i).addEventListener("input",render));render();
+</script></body></html>

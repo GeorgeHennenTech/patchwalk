@@ -1,0 +1,3533 @@
+{
+ "track": "STUDIO",
+ "title": "Genre studios: write in a style",
+ "summary": "One studio per genre, each running from history and a listening map through drums, bass, signature sounds, harmony, arrangement and mix to a finished track and a variation of the learner's own; it ends with blending genres into a personal sound.",
+ "units": [
+  {
+   "id": "STUDIO.1",
+   "title": "Funk and breaks foundations",
+   "summary": "The played funk groove and the drum break that later styles cut up, ending with a break the learner owns.",
+   "interactive": "The drum grid opens on a sixteenth-note funk groove with accent, ghost-note and swing lanes visible. Code checks where the One falls, how soft the ghost notes are and the swing ratio, and the finished break is bounced for later studios to chop.",
+   "lessons": [
+    {
+     "id": "STUDIO.1.01",
+     "title": "Where it came from",
+     "teaches": "Funk grew out of soul-jazz and gave later dance music its drum breaks; this card recaps the history unit before the studio starts.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.13"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4', pp. 33-41",
+      "Câmara 2016, '1.4', pp. 3-9"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: place six events from the history unit on a line; code checks the order and shows the source for each."
+    },
+    {
+     "id": "STUDIO.1.02",
+     "title": "Listening map: the One and the break",
+     "teaches": "Mark where the band stops for the drums, where the One lands and which part plays against the beat in three references you choose.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "GENRE.3.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349",
+      "Câmara 2016, '1.5 Traits', pp. 9-11"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-TAP: mark sections on a reference you load (it stays in the browser) and tap the One; code checks taps against the grid and that marks sit on bar lines; whether a passage is a break is your call."
+    },
+    {
+     "id": "STUDIO.1.03",
+     "title": "Drums: a played funk groove",
+     "teaches": "Program a sixteenth-note groove with an accented One, soft ghost notes and swung sixteenths.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.02",
+      "RHYTHM.4.06",
+      "RHYTHM.5.03"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 33-34",
+      "Câmara 2016, '1.4 History', pp. 3-9",
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 34-35",
+      "Câmara 2016, '1.5 Traits of funk', pp. 9-11"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: build the bar; code checks the beat-1 accent, ghost-note velocities under a set level and a swing ratio inside the target window."
+    },
+    {
+     "id": "STUDIO.1.04",
+     "title": "Drums: space and counter-rhythm",
+     "teaches": "Take hits out so the groove breathes, and add a percussion line that pushes against the beat.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.1.03",
+      "RHYTHM.7.04",
+      "RHYTHM.9.12"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 35-36",
+      "Câmara 2016, 'Part II: counter-rhythm', pp. 79",
+      "Hockman 2013, '2.4 Origins of breakbeats', pp. 35"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-ABX: remove hits and add a counter-line; code counts empty steps and off-beat onsets; an A/B with the busy version lets you judge which grooves more."
+    },
+    {
+     "id": "STUDIO.1.05",
+     "title": "Bass: locking to the kick",
+     "teaches": "Write a syncopated bass line that shares some accents with the kick and leaves gaps.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.1.03",
+      "ARRANGE.1.08",
+      "RHYTHM.5.22"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Musical relationship', pp. 213-214",
+      "Câmara 2016, 'Part II: pickups; anticipations', pp. 62-79"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-GRID: write two bars against the groove; code reports how many bass notes land with the kick, how many anticipate it and how much of the bar is silent."
+    },
+    {
+     "id": "STUDIO.1.06",
+     "title": "Signature sounds: a kit and a stab",
+     "teaches": "Build a drum kit and a short chord stab from the recipes; the folder has no text naming funk's signature sounds, so your listening map decides.",
+     "does": "synth",
+     "requires": [
+      "DECON.8",
+      "DECON.6",
+      "STUDIO.1.02"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE, C-MATCH: rebuild each sound step by step from a plain wave; code scores the match against the recipe's target; whether it fits funk is judged against your map."
+    },
+    {
+     "id": "STUDIO.1.07",
+     "title": "Harmony, form and mix: a vamp with a break",
+     "teaches": "Write a one-chord vamp in Dorian or the blues scale, place an eight-bar drum break in it, and balance drums against bass.",
+     "does": "daw",
+     "requires": [
+      "THEORY.12.12",
+      "THEORY.3.20",
+      "STUDIO.1.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 631-633",
+      "Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', pp. 574-576",
+      "Patchwalk docs/CURRICULUM.md, track I lesson I11"
+     ],
+     "status": "partly",
+     "interaction": "C-CHORD, C-ARRANGE, C-MIXER: code checks the vamp's notes are in the chosen mode, the break is eight bars on a phrase line and nothing clips; the balance is your judgement."
+    },
+    {
+     "id": "STUDIO.1.08",
+     "title": "Write one: a break of your own",
+     "teaches": "Write, play and bounce an eight-bar funk break you own outright, ready to chop in the later studios.",
+     "does": "project",
+     "requires": [
+      "STUDIO.1.04",
+      "STUDIO.1.05",
+      "RHYTHM.12.15",
+      "DAW.4"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)",
+      "Hockman and Davies 2015, pp. 1, 5"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-GRID: the brief checks tempo, eight bars, a bounced file with no clipping and timing looser than the grid; feel is yours to judge."
+    },
+    {
+     "id": "STUDIO.1.09",
+     "title": "Make it your own: chop your break",
+     "teaches": "Slice your own break and rebuild eight new bars from it, keeping or breaking the downbeat on purpose.",
+     "does": "project",
+     "requires": [
+      "STUDIO.1.08",
+      "RHYTHM.8.27",
+      "DAW.4"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.3-3.2.5', pp. 116-132",
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT, C-GRID: code checks one slice per hit, eight resequenced bars and whether the downbeat slice starts each bar; you say why you kept or broke it."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.2",
+   "title": "Dub",
+   "summary": "Riddim, echo and the mixing desk as an instrument: the root of psydub and much bass music.",
+   "interactive": "The mixer view is the main instrument: parts can be muted live, single hits thrown into a tempo-synced echo and the feedback ridden. Code logs every move as automation and checks timing to the bar; the drum grid and synth handle the riddim underneath. The folder holds only a footnote on dub, so most traits come from the learner's own listening map.",
+   "lessons": [
+    {
+     "id": "STUDIO.2.01",
+     "title": "Where it came from",
+     "teaches": "Dub began as remixing reggae on the mixing desk, and its name for the bare rhythm section, 'drum and bass', passed into later dance music; the folder holds only a footnote on dub.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.11",
+      "GENRE.3.10"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 44",
+      "Hockman 2013, '2.4.4 Drum and bass', p. 61",
+      "Christodoulou 2020, Dancecult 12(1), pp. 5"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: read the card and its sources; a three-question check asks which claims rest on one footnote."
+    },
+    {
+     "id": "STUDIO.2.02",
+     "title": "Listening map: what drops out",
+     "teaches": "Mark every place a part drops out or an echo is thrown in three dub references; the map is your evidence, not a claim from a text.",
+     "does": "lab",
+     "requires": [
+      "STUDIO.2.01",
+      "GENRE.15.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-SPECTRO: mark drop-outs and echo throws on a reference you load; code checks marks sit on beats and counts them per section; naming what dropped out is yours."
+    },
+    {
+     "id": "STUDIO.2.03",
+     "title": "Drums: one drop and steppers",
+     "teaches": "Program the one drop, with kick and snare together on beat 3, and steppers, with a kick on every beat.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.11.08",
+      "STUDIO.2.02"
+     ],
+     "sources": [
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: build both bars; code checks kick and snare placement for each pattern and plays them side by side."
+    },
+    {
+     "id": "STUDIO.2.04",
+     "title": "Drums: rims and hats into the echo",
+     "teaches": "Send single rim and hat hits to a tempo-synced delay so the echoes fill the bar.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.2.03",
+      "FX.4.05",
+      "ARRANGE.5.24"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 8 'Timing delays to the track', pdf pp. 125-127",
+      "Senior 2011, 17.1, pp. 257-258",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Echoes as rhythmic elements', pp. 190-192",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Tape echo feedback', pp. 192"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-FLOW: route hits to a delay; code checks the delay time is a note value of the tempo and shows each echo on the grid."
+    },
+    {
+     "id": "STUDIO.2.05",
+     "title": "Bass: round and dark",
+     "teaches": "Build a dark, rounded bass from detuned oscillators under a low resonant filter, as the manual gives for dub-influenced styles.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.28",
+      "DECON.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16 Trip-Hop (bass), pp. 325-326",
+      "Snoman 2009, ch. 17 Bass, pp. 340-342"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE, C-SPECTRUM: rebuild the bass in steps; code checks energy sits low with little above the cutoff and scores the match."
+    },
+    {
+     "id": "STUDIO.2.06",
+     "title": "Bass line: space between notes",
+     "teaches": "Write a slow bass melody with rests, so the line and the gaps carry the riddim together.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.2.05",
+      "DESIGN.2.30",
+      "ARRANGE.6.18"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): IMPACTS.md T3.8",
+      "Snoman 2009, ch. 4 Timbre Effects (gaps between hits), pp. 79",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The special case of bass melodies', pp. 233-234"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL: write four bars; code reports note density, rest share and range; whether it sings is yours to judge."
+    },
+    {
+     "id": "STUDIO.2.07",
+     "title": "Signature sound: the dub chord",
+     "teaches": "Play a short chord into delay feedback with a filter inside the loop, so each echo is darker than the last.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.12",
+      "DECON.4",
+      "FX.4.08"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U20",
+      "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Echo' (low and high cut), 'Delay' (band-pass on the echoes)",
+      "Snoman 2009, ch. 2 'Digital delay', p. 55"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK, C-SPECTRO: set chord, delay and loop filter; code checks each echo loses high energy compared with the one before."
+    },
+    {
+     "id": "STUDIO.2.08",
+     "title": "Signature sound: siren and spring",
+     "teaches": "Play an LFO on pitch by hand into delay and a spring-type reverb; no text in the folder ties these to dub yet.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.9.16",
+      "DECON.7"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U21"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK, C-CURVE: play the siren with the mod wheel; code checks pitch moves and the delay is tempo-synced; the dub link is marked unsourced."
+    },
+    {
+     "id": "STUDIO.2.09",
+     "title": "The desk as instrument: mutes and throws",
+     "teaches": "Perform a mix live: mute parts, throw hits into the echo and ride the feedback, then keep the moves as automation.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.2.04",
+      "MIX.10.16",
+      "FX.4.09"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 11 'Advanced Techniques', 'Automation Techniques', pdf pp. 208-209",
+      "Owsinski 2013, ch. 8 'Types of delays' (tape), pdf p. 124",
+      "Senior 2011, 17 (figure 17.1, tape-style delays), p. 256",
+      "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Echo'"
+     ],
+     "status": "partly",
+     "interaction": "C-MIXER, C-STUDIO: record a live pass; code logs mutes and sends, checks they land near beat lines and that feedback never runs away; the musical choices are yours."
+    },
+    {
+     "id": "STUDIO.2.10",
+     "title": "Harmony and melody: one or two chords",
+     "teaches": "Try a one- or two-chord loop in Aeolian, then check what your references use; no text describes dub harmony.",
+     "does": "daw",
+     "requires": [
+      "THEORY.12.11",
+      "STUDIO.2.02"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 630-631"
+     ],
+     "status": "partly",
+     "interaction": "C-CHORD, C-ROLL: build the loop; code checks the notes fit the mode and names the chords; comparing with references is yours."
+    },
+    {
+     "id": "STUDIO.2.11",
+     "title": "Arrangement: a version, not a song",
+     "teaches": "Build a full riddim first, then a second 'version' made only by taking parts away and echoing what is left.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.2.09",
+      "ARRANGE.4.04"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 292",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: lay out both halves; code checks the version adds no new notes, only mutes, sends and effects."
+    },
+    {
+     "id": "STUDIO.2.12",
+     "title": "Mix traits: deep echo, ruling low end",
+     "teaches": "Compare your mix with three references on the analyser: how much low end, how long the echoes, how dry the drums.",
+     "does": "lab",
+     "requires": [
+      "MIX.8.20",
+      "MIX.11.06",
+      "MIX.12.12"
+     ],
+     "sources": [
+      "Senior 2011, ch. 17 'Mixing with Delays', p. 257",
+      "Owsinski 2013, ch. 16 interview with Lee DeCarlo (one engineer's view), on tempo delays, pdf pp. 247-248",
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Preemptive Strikes at the Low End; Simplify the Problem', pp. 53-54",
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', pp. 64-72",
+      "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'Conceptualizing the Mix', pdf pp. 64-70"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM, C-METER: load references; code compares band energy and echo tails with your mix after matching loudness; what to change is yours."
+    },
+    {
+     "id": "STUDIO.2.13",
+     "title": "Write one: a riddim and its dub",
+     "teaches": "Write a riddim, then perform and bounce its dub version from the desk.",
+     "does": "project",
+     "requires": [
+      "STUDIO.2.11",
+      "STUDIO.2.07",
+      "STUDIO.2.12",
+      "DAW.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 44"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-STUDIO: the brief checks tempo, both halves present, logged desk moves and no clipping; feel and space are yours to judge."
+    },
+    {
+     "id": "STUDIO.2.14",
+     "title": "Make it your own: dub something else",
+     "teaches": "Apply the dub moves to one of your own tracks from another style and bounce the result.",
+     "does": "project",
+     "requires": [
+      "STUDIO.2.13",
+      "DAW.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 44"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-MIXER: code checks the source is one of your earlier projects and lists the mutes and throws added; the result is yours to judge."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.3",
+   "title": "Hip-hop beats",
+   "summary": "A sampler kit played by hand, a long kick-like bass and the same bars made to move.",
+   "interactive": "Pads in the sampler are played in real time and left off the grid, with code showing each hit's offset. The arrangement view checks that the bars stay the same while parts drop and return.",
+   "lessons": [
+    {
+     "id": "STUDIO.3.01",
+     "title": "Where it came from",
+     "teaches": "DJs looping breaks in the Bronx and drum samplers with pads shaped hip-hop production.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.01",
+      "GENRE.8.04"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.1 Hip hop', pp. 37-38",
+      "Snoman 2009, ch. 15, pp. 295-296",
+      "Hockman 2013, '3.1 SP-12, SP-1200 and MPC', pp. 97-99"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: dJs looping breaks in the Bronx and drum samplers with pads shaped hip-hop production; order the events; code checks the order."
+    },
+    {
+     "id": "STUDIO.3.02",
+     "title": "Listening map: two bars, one feel",
+     "teaches": "Map tempo, bar count, drop-outs and the swing of the hats in three references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.3.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-TAP: tap the hats over a reference you load; code estimates the swing ratio from your taps."
+    },
+    {
+     "id": "STUDIO.3.03",
+     "title": "Drums: a kit on the pads",
+     "teaches": "Load your own one-shots into the sampler and play a two-bar beat on pads with velocity, keeping the human timing.",
+     "does": "daw",
+     "requires": [
+      "GENRE.8.07",
+      "SAMPLE.2.19"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15, pp. 299-303",
+      "Pejrolo and Metcalfe 2017, ch. 7 'Creating an acoustic drum library' to 'Mapping', pp. 217-233",
+      "Pejrolo and Metcalfe 2017, ch. 7 'Sample parameters and effects', pp. 249-252"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP, C-GRID: play the beat; code shows each hit's offset in ms and velocity spread; it does not quantize unless you ask."
+    },
+    {
+     "id": "STUDIO.3.04",
+     "title": "Bass: the long kick",
+     "teaches": "Make a long sine bass that drops in pitch and holds under the kick.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.22",
+      "DESIGN.2.22",
+      "DECON.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15 The Rhythms, pp. 299-304",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U11",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E6.5",
+      "Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SCOPE: rebuild the sound; code checks the pitch drop and the hold, and tunes it to the track's key."
+    },
+    {
+     "id": "STUDIO.3.05",
+     "title": "Signature sounds: chops and chords",
+     "teaches": "Chop a phrase you recorded or cleared onto pads and play a short chord loop from it.",
+     "does": "daw",
+     "requires": [
+      "SAMPLE.6.03",
+      "SAMPLE.7.07",
+      "DECON.4"
+     ],
+     "sources": [
+      "Patchwalk plan (docs/CURRICULUM.md), 'X2. Vocals'",
+      "Hockman 2013, 3.2.3 'Segmentation', pp. 116-122",
+      "Snoman 2009, ch. 6 (everyday objects as drums), p. 135",
+      "Snoman 2009, ch. 6 'Creating professional loops from records', pp. 144-145"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL, C-QUIZ: map chops to pads; code checks slice starts at zero crossings; a quiz confirms the source is yours or cleared."
+    },
+    {
+     "id": "STUDIO.3.06",
+     "title": "Arrangement and mix: same bars, moving parts",
+     "teaches": "Keep the loop the whole way and make movement by dropping the beat and changing what plays over it.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.13",
+      "MIX.14.09"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 15, 'Arrangements', pp. 311-312",
+      "Owsinski 2013, ch. 17 interview with Jimmy Douglass (one engineer's view), on mixing rap and in the box, pdf pp. 252-256"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-MIXER: code checks the loop length is constant and at least three drop-outs fall on bar lines."
+    },
+    {
+     "id": "STUDIO.3.07",
+     "title": "Write one: a beat tape track",
+     "teaches": "Write a full hip-hop instrumental from your kit, bass and chops.",
+     "does": "project",
+     "requires": [
+      "STUDIO.3.03",
+      "STUDIO.3.04",
+      "STUDIO.3.06",
+      "GENRE.15.08",
+      "DAW.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 15, pp. 299-303",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 15, 'Arrangements', pp. 311-312"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: the brief checks tempo, length, drop-outs and no clipping; feel is yours."
+    },
+    {
+     "id": "STUDIO.3.08",
+     "title": "Make it your own: off the grid",
+     "teaches": "Push the timing further off the grid, toward the 'wonky' feel the report describes, and keep it playable.",
+     "does": "project",
+     "requires": [
+      "STUDIO.3.07",
+      "GENRE.8.14",
+      "RHYTHM.5.11",
+      "DAW.4"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2",
+      "Senn et al 2016, 'Method and results', pp. 3, 5, 8-10"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-GRID: code measures average offset and spread per drum against your first version; you judge where it stops grooving."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.4",
+   "title": "Trip-hop",
+   "summary": "Slow breaks, low-bit drums, dark bass and verse-chorus form.",
+   "interactive": "A slow break is built, crushed through old-sampler settings and set under a dark bass, with code checking tempo, bit depth and section lengths. The mix lab compares the learner's lo-fi choices with references they load.",
+   "lessons": [
+    {
+     "id": "STUDIO.4.01",
+     "title": "Where it came from",
+     "teaches": "A Bristol sound of the early 1990s was named trip-hop in the press in 1994, and some producers placed it next to psychill.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.10",
+      "GENRE.14.05"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16, pp. 313",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3",
+      "Charles 2020, Dancecult 12(1), pp. 40-41"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE, C-QUIZ: order the events and say which come from an AI-written report."
+    },
+    {
+     "id": "STUDIO.4.02",
+     "title": "Listening map: slow, dark, sampled",
+     "teaches": "Map tempo, form, drum sound and surface noise in three references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.4.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: mark sections on a reference you load; code checks bar counts and sums section lengths."
+    },
+    {
+     "id": "STUDIO.4.03",
+     "title": "Drums: break variations and a fill",
+     "teaches": "Take the slow break from the history unit and write three variations and a fill for it.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.12",
+      "GENRE.8.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16, pp. 317-319",
+      "Snoman 2009, ch. 16, pp. 315-319"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: code checks each variation differs from the main bar by at least two hits and the fill sits in the phrase's last bar."
+    },
+    {
+     "id": "STUDIO.4.04",
+     "title": "Drums: low-bit and old-sampler colour",
+     "teaches": "Resample the drums at lower bit depth and sample rate to get the grit of old samplers.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.6.23",
+      "RHYTHM.8.20"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16 Trip-Hop: Musical Analysis (drums), pp. 315-318",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 129-130",
+      "Hockman 2013, '3.1 Samplers', pp. 80-97"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX, C-SPECTRUM: set the crusher; code reports bit depth and the lost highs; an ABX tests whether you can hear each step."
+    },
+    {
+     "id": "STUDIO.4.05",
+     "title": "Bass: dark and round",
+     "teaches": "Build the dark, moody bass the manual gives for trip-hop.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.28",
+      "DECON.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16 Trip-Hop (bass), pp. 325-326",
+      "Snoman 2009, ch. 17 Bass, pp. 340-342"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE, C-MATCH: build the dark, moody bass the manual gives for trip-hop; rebuild the bass; code scores the match."
+    },
+    {
+     "id": "STUDIO.4.06",
+     "title": "Bass line under a slow break",
+     "teaches": "Write a bass line that leaves room for the snare and moves on the phrase.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.4.05",
+      "STUDIO.4.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16 Trip-Hop (bass), pp. 325-326",
+      "Snoman 2009, ch. 17 Bass, pp. 340-342"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: write a bass line that leaves room for the snare and moves on the phrase; code reports bass notes landing on snare hits and flags them."
+    },
+    {
+     "id": "STUDIO.4.07",
+     "title": "Signature sounds: surface noise and texture",
+     "teaches": "Add a pad and a surface-noise layer; whether these are typical is for your map to show, not a text.",
+     "does": "synth",
+     "requires": [
+      "DECON.5",
+      "FX.3.19"
+     ],
+     "sources": [
+      "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Vinyl distortion'"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SPECTRUM: code checks the noise layer sits below the music by a set margin; style fit is yours."
+    },
+    {
+     "id": "STUDIO.4.08",
+     "title": "Signature sounds: a sampled-sounding instrument",
+     "teaches": "Make a synth or recorded keys part sound sampled by bouncing it, gritting it and replaying it.",
+     "does": "synth",
+     "requires": [
+      "SAMPLE.5.06",
+      "DECON.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 6 'Gritty sounds', p. 147"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE, C-ABX: compare clean and bounced versions; code shows the changed spectrum."
+    },
+    {
+     "id": "STUDIO.4.09",
+     "title": "Harmony and melody: dark minor loops",
+     "teaches": "Build a minor loop with inversions that move smoothly, then check your references; no text describes trip-hop harmony.",
+     "does": "daw",
+     "requires": [
+      "THEORY.12.11",
+      "THEORY.12.24"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 630-631",
+      "Allen 2018, ch. 8.3 'Moby, Porcelain', pp. 91-92 (contents list only; chapter not in the preview)",
+      "Allen 2018, ch. 10.3 'Moby, Porcelain, Take Two', pp. 107 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly",
+     "interaction": "C-CHORD, C-ROLL: code names chords and inversions and measures voice movement in semitones."
+    },
+    {
+     "id": "STUDIO.4.10",
+     "title": "Arrangement: verse and chorus",
+     "teaches": "Lay out verse, chorus and bridge, and make the second verse differ from the first.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.14",
+      "ARRANGE.4.15"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 16, 'Trip-Hop', pp. 326",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 17, 'Arrangement', pp. 344-345",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 18, 'Arrangement', pp. 357-358",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 17, 'Arrangement', pp. 345"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: code checks section labels and that verse 2 differs from verse 1 in at least one part."
+    },
+    {
+     "id": "STUDIO.4.11",
+     "title": "Mix traits: lo-fi on purpose",
+     "teaches": "Compare your mix's highs, noise and width with three references and decide how lo-fi to go.",
+     "does": "lab",
+     "requires": [
+      "MIX.12.12",
+      "STUDIO.4.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', pp. 64-72",
+      "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'Conceptualizing the Mix', pdf pp. 64-70"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM, C-METER: code compares top-end energy and correlation with level-matched references."
+    },
+    {
+     "id": "STUDIO.4.12",
+     "title": "Write one: a full trip-hop track",
+     "teaches": "Grow the trip-hop sketch into a full verse-chorus track with your studio parts.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.14",
+      "STUDIO.4.10",
+      "STUDIO.4.06",
+      "DAW.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16, pp. 313-327"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: the brief checks tempo, sections, length and no clipping; mood is yours."
+    },
+    {
+     "id": "STUDIO.4.13",
+     "title": "Make it your own: toward psychill or dub",
+     "teaches": "Push the track toward psychill or dub, the neighbours one article places trip-hop between.",
+     "does": "project",
+     "requires": [
+      "STUDIO.4.12",
+      "STUDIO.2.09",
+      "DAW.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 40-41"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT, C-MIXER: code lists what changed from the first version; you explain the choice."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.5",
+   "title": "House",
+   "summary": "Four on the floor, a round bass, loops arranged from pads.",
+   "interactive": "The drum grid loads the four-on-the-floor bar and the learner varies it every four bars, with code checking the kick stays steady. Loops are then triggered from pads into an arrangement.",
+   "lessons": [
+    {
+     "id": "STUDIO.5.01",
+     "title": "Where it came from",
+     "teaches": "House grew in Chicago clubs after disco and reached Britain as acid house.",
+     "does": "read",
+     "requires": [
+      "GENRE.4.04",
+      "GENRE.4.05"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 233-234",
+      "Hockman 2013, '2.3 UK dance origins', pp. 30-31"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: house grew in Chicago clubs after disco and reached Britain as acid house; order the events; code checks."
+    },
+    {
+     "id": "STUDIO.5.02",
+     "title": "Listening map",
+     "teaches": "Map tempo, intro length, hat pattern and loop changes in three references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.5.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-TAP: mark sections on a reference you load; code checks bar counts."
+    },
+    {
+     "id": "STUDIO.5.03",
+     "title": "Drums: shaping the kit and the variations",
+     "teaches": "Shape kick, snare and hats, and add a percussion change every four bars.",
+     "does": "daw",
+     "requires": [
+      "GENRE.4.08",
+      "DESIGN.6.18"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 235-237",
+      "Snoman 2009, ch. 11 House Rhythms, pp. 235-241"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: code checks a kick on every beat and a change at each four-bar line."
+    },
+    {
+     "id": "STUDIO.5.04",
+     "title": "Bass for a steady kick",
+     "teaches": "Shape a round bass that grooves with the kick and keep it moving with an LFO.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.29",
+      "DECON.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11 Bass, pp. 241-245"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE, C-SCOPE: code checks bass notes avoid the kick's attack and scores the match."
+    },
+    {
+     "id": "STUDIO.5.05",
+     "title": "Signature sounds: stab and keys",
+     "teaches": "Program a chord stab and a keys part; your map decides whether your references use them.",
+     "does": "synth",
+     "requires": [
+      "DECON.6",
+      "DECON.4",
+      "DESIGN.5.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13 Chords, pp. 279-280",
+      "Snoman 2009, ch. 18 Chords, pp. 355-357",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E5.5"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-MATCH: program a chord stab and a keys part; code scores each rebuild."
+    },
+    {
+     "id": "STUDIO.5.06",
+     "title": "Harmony and arrangement: loops on pads",
+     "teaches": "Write a short modal chord loop and arrange the track by triggering loop versions from pads.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.16",
+      "THEORY.12.23"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 11, 'House', pp. 247",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 13, 'Arrangements', pp. 281-282",
+      "Allen 2018, ch. 28 'Song Analysis: Get Lucky (Daft Punk)', pp. 234-239 (contents list only; chapter not in the preview)"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL, C-ARRANGE: code names the mode and checks each section starts on a phrase line."
+    },
+    {
+     "id": "STUDIO.5.07",
+     "title": "Mix traits: kick first",
+     "teaches": "Balance with the kick loudest and central, then set ducking between kick and bass.",
+     "does": "lab",
+     "requires": [
+      "MIX.3.12",
+      "MIX.11.13"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments; Drum Kick; Snare Drum; Hi-Hats and Cymbals', pp. 381-386",
+      "Senior 2011, ch. 14 'The Power of Side Chains', pp. 221-222",
+      "Snoman 2009, ch. 19 'Mixing', pp. 387-390"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER, C-COMP: code checks kick peak level against the others and shows gain reduction on the bass."
+    },
+    {
+     "id": "STUDIO.5.08",
+     "title": "Write one",
+     "teaches": "Write a full house track from your parts.",
+     "does": "project",
+     "requires": [
+      "STUDIO.5.03",
+      "STUDIO.5.04",
+      "STUDIO.5.06",
+      "GENRE.15.08",
+      "DAW.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 235-237",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 11, 'House', pp. 247",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 13, 'Arrangements', pp. 281-282"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: the brief checks tempo, a DJ-mixable intro, sections and no clipping."
+    },
+    {
+     "id": "STUDIO.5.09",
+     "title": "Make it your own: organic house",
+     "teaches": "Take your track toward acoustic percussion and recorded textures; no text in the folder covers organic house yet.",
+     "does": "project",
+     "requires": [
+      "STUDIO.5.08",
+      "GENRE.4.09",
+      "DAW.4"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: code lists the parts you replaced; whether it reads as organic house is yours to judge."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.6",
+   "title": "Techno",
+   "summary": "Layered drum loops, a timbre that evolves and an arrangement on one level.",
+   "interactive": "Loops are stacked on the grid, including a three-beat loop over four, and the arrangement is made only by filtering and muting. Code checks there is no single climax and that knob moves were recorded.",
+   "lessons": [
+    {
+     "id": "STUDIO.6.01",
+     "title": "Where it came from",
+     "teaches": "Techno was named on a 1988 compilation of Detroit records; British bleep added breaks.",
+     "does": "read",
+     "requires": [
+      "GENRE.5.03",
+      "GENRE.5.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 14, pp. 284",
+      "Hockman 2013, '2.4.2 Hardcore', p. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: techno was named on a 1988 compilation of Detroit records; order the events; code checks."
+    },
+    {
+     "id": "STUDIO.6.02",
+     "title": "Listening map: one level that warps",
+     "teaches": "Map where parts enter and leave and where the timbre changes in three references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.6.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-SPECTRO: mark changes on a reference you load; code counts them per 16 bars."
+    },
+    {
+     "id": "STUDIO.6.03",
+     "title": "Drums: layered loops",
+     "teaches": "Layer kick, percussion and hat loops into a driving bar.",
+     "does": "daw",
+     "requires": [
+      "GENRE.5.06",
+      "DESIGN.6.21"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 14, pp. 285-287",
+      "Snoman 2009, ch. 14 Techno: Musical Analysis, pp. 284-291"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: code checks each loop's length and that layers do not double the same steps."
+    },
+    {
+     "id": "STUDIO.6.04",
+     "title": "Drums: a three-beat loop over four",
+     "teaches": "Run a three-beat loop against the four-beat bar and hear the pattern shift.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.9.08",
+      "STUDIO.6.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 14, pp. 285-287"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: code shows where the loops realign and checks the cycle is 3 against 4."
+    },
+    {
+     "id": "STUDIO.6.05",
+     "title": "Bass and timbre that evolves",
+     "teaches": "Record slow knob moves on a bass and an effect so the sound changes over minutes.",
+     "does": "synth",
+     "requires": [
+      "DECON.2",
+      "DECON.7",
+      "ARRANGE.4.08"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288-289"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK, C-CURVE: record automation; code checks moves span at least 32 bars."
+    },
+    {
+     "id": "STUDIO.6.06",
+     "title": "Arrangement: filter and mute, no climax",
+     "teaches": "Arrange by filtering and muting on one steady level.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.12",
+      "ARRANGE.4.09"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288-289",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 292",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-METER: code plots loudness by section and flags a single large peak."
+    },
+    {
+     "id": "STUDIO.6.07",
+     "title": "Write one",
+     "teaches": "Write a full techno track from your loops and moves.",
+     "does": "project",
+     "requires": [
+      "STUDIO.6.04",
+      "STUDIO.6.05",
+      "STUDIO.6.06",
+      "GENRE.15.08",
+      "DAW.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 14, pp. 285-287",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288-289",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 292"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: the brief checks tempo, length, recorded moves and no clipping."
+    },
+    {
+     "id": "STUDIO.6.08",
+     "title": "Make it your own: dub techno",
+     "teaches": "Put dub chords and echo throws over your techno; no text in the folder covers dub techno yet.",
+     "does": "project",
+     "requires": [
+      "STUDIO.6.07",
+      "STUDIO.2.07",
+      "GENRE.5.07",
+      "DAW.4"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT, C-MIXER: put dub chords and echo throws over your techno; code lists added throws; fit is yours to judge."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.7",
+   "title": "Trance and psytrance",
+   "summary": "The long breakdown, wide leads and forest psytrance tempos.",
+   "interactive": "The arrangement view draws the energy curve of breakdown, build and drop, and the learner matches it with rolls and filters. Code checks bar lengths and tempo; the drum grid offers trance and forest psytrance tempos side by side.",
+   "lessons": [
+    {
+     "id": "STUDIO.7.01",
+     "title": "Where it came from",
+     "teaches": "Trance in one manual, and psytrance's full-on and progressive branches in one article.",
+     "does": "read",
+     "requires": [
+      "GENRE.6.01",
+      "GENRE.6.05"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12, pp. 251-254",
+      "Charles 2020, Dancecult 12(1), pp. 29"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: trance in one manual, and psytrance's full-on and progressive branches in one article; order the events; code checks."
+    },
+    {
+     "id": "STUDIO.7.02",
+     "title": "Listening map: breakdown, build, drop",
+     "teaches": "Mark breakdown, build and drop in three references and time each.",
+     "does": "lab",
+     "requires": [
+      "GENRE.6.03",
+      "GENRE.15.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12, pp. 268-270",
+      "Solberg 2014, Dancecult 6(1), pp. 61, 67-70",
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: mark breakdown, build and drop in three references and time each; code measures each section in bars."
+    },
+    {
+     "id": "STUDIO.7.03",
+     "title": "Drums: trance and forest tempos",
+     "teaches": "Program trance drums, then the same kit at the 148-150 the article gives for forest psytrance.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.14",
+      "DESIGN.6.19",
+      "GENRE.6.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12, pp. 253-254",
+      "Snoman 2009, ch. 12 Rhythm Timbres, pp. 254-257",
+      "Charles 2020, Dancecult 12(1), pp. 30-31"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program trance drums, then the same kit at the 148-150 the article gives for forest psytrance; code checks tempo and kick placement at both speeds."
+    },
+    {
+     "id": "STUDIO.7.04",
+     "title": "Bass: rolling under the kick",
+     "teaches": "Write a bass that fills the off-beats around the kick; no text in the folder describes it, so check references.",
+     "does": "synth",
+     "requires": [
+      "DECON.2",
+      "STUDIO.7.03"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ROLL, C-GRID: write a bass that fills the off-beats around the kick; code checks bass notes avoid kick steps."
+    },
+    {
+     "id": "STUDIO.7.05",
+     "title": "Signature sounds: wide leads and effects",
+     "teaches": "Design a bright, wide lead and two psychedelic effects.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.19",
+      "DECON.3",
+      "DECON.7"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 12 Melodic Timbres, pp. 263-264"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-METER: code scores the match and checks width stays mono-safe."
+    },
+    {
+     "id": "STUDIO.7.06",
+     "title": "Harmony and melody: a lead that carries",
+     "teaches": "Write a minor-mode lead over a pedal; check references for what they use.",
+     "does": "daw",
+     "requires": [
+      "THEORY.12.11",
+      "STUDIO.7.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 630-631"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL, C-CHORD: write a minor-mode lead over a pedal; code checks notes fit the mode."
+    },
+    {
+     "id": "STUDIO.7.07",
+     "title": "Arrangement: the long breakdown",
+     "teaches": "Build a 32-bar breakdown, roll and drop.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.11",
+      "ARRANGE.3.16"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 268-270",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226-228",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: build a 32-bar breakdown, roll and drop; code checks phrase lengths and the roll's final bar."
+    },
+    {
+     "id": "STUDIO.7.08",
+     "title": "Write one: trance or forest psytrance",
+     "teaches": "Grow the 16-bar forest sketch into a full track, or write a trance track.",
+     "does": "project",
+     "requires": [
+      "GENRE.6.11",
+      "STUDIO.7.07",
+      "STUDIO.7.04",
+      "DAW.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 30-31"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: grow the 16-bar forest sketch into a full track, or write a trance track; the brief checks tempo, sections and no clipping."
+    },
+    {
+     "id": "STUDIO.7.09",
+     "title": "Make it your own: a tag of your own",
+     "teaches": "Invent a tag for your track and change drums, bass and timbre to fit it, as the article shows scenes doing.",
+     "does": "project",
+     "requires": [
+      "STUDIO.7.08",
+      "GENRE.6.08",
+      "DAW.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 33-35"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: invent a tag for your track and change drums, bass and timbre to fit it, as the article shows scenes doing; code lists the changes; you write what the tag means."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.8",
+   "title": "Ambient",
+   "summary": "No beat or a soft one, slow change, pads and drones.",
+   "interactive": "The arrangement view plots slow change over minutes and code checks that no section repeats exactly. Pads and drones are built on the synth with long envelopes.",
+   "lessons": [
+    {
+     "id": "STUDIO.8.01",
+     "title": "Where it came from",
+     "teaches": "Ambient music was named in the 1970s; chill-out rooms and listening music followed in the early 1990s.",
+     "does": "read",
+     "requires": [
+      "GENRE.9.03",
+      "GENRE.9.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 330",
+      "Alwakeel 2009, Dancecult 1(1), pp. 2-5"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: ambient music was named in the 1970s; order the events; code checks."
+    },
+    {
+     "id": "STUDIO.8.02",
+     "title": "Listening map: slow change",
+     "teaches": "Mark every change you hear in three references and how long it took.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.8.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-SPECTRO: code timestamps your marks and shows the spectrum between them."
+    },
+    {
+     "id": "STUDIO.8.03",
+     "title": "Drums, if any",
+     "teaches": "Write soft, small drums, or decide to leave them out.",
+     "does": "daw",
+     "requires": [
+      "GENRE.9.05",
+      "DESIGN.6.24"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 331-333",
+      "Snoman 2009, ch. 17 Rhythm Timbres, pp. 333-336"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: write soft, small drums, or decide to leave them out; code checks drum level sits below the pads by a set margin."
+    },
+    {
+     "id": "STUDIO.8.04",
+     "title": "Pads, drones and textures",
+     "teaches": "Build warm pads and an evolving drone.",
+     "does": "synth",
+     "requires": [
+      "DECON.5",
+      "DESIGN.4.21",
+      "DESIGN.4.20"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17 Chords/Pads, pp. 342-344",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U19",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E4.2"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SPECTRO: build warm pads and an evolving drone; code checks the drone changes over a minute."
+    },
+    {
+     "id": "STUDIO.8.05",
+     "title": "Melody and harmony: slow and open",
+     "teaches": "Write a melody over a weak or absent tonic with a soft wind-like lead.",
+     "does": "daw",
+     "requires": [
+      "THEORY.12.15",
+      "DESIGN.3.20"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Fragile, Absent, and Emergent Tonics', pp. 639-643",
+      "Snoman 2009, ch. 17 Wind Instruments, pp. 338-340"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL, C-CHORD: write a melody over a weak or absent tonic with a soft wind-like lead; code names chords and marks where the tonic appears."
+    },
+    {
+     "id": "STUDIO.8.06",
+     "title": "Arrangement: change you barely notice",
+     "teaches": "Arrange as slowly shifting clouds rather than sections.",
+     "does": "daw",
+     "requires": [
+      "GENRE.9.06",
+      "ARRANGE.8.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 344-345",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'New mesostructures: masses, clusters, streams, and clouds', pp. 308-314"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: arrange as slowly shifting clouds rather than sections; code checks no two minutes are identical."
+    },
+    {
+     "id": "STUDIO.8.07",
+     "title": "Write one: a chill-out piece in full",
+     "teaches": "Grow the chill-out sketch into a full piece.",
+     "does": "project",
+     "requires": [
+      "GENRE.9.11",
+      "STUDIO.8.04",
+      "STUDIO.8.06",
+      "DAW.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 331-345"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: grow the chill-out sketch into a full piece; the brief checks length, no clipping and slow change."
+    },
+    {
+     "id": "STUDIO.8.08",
+     "title": "Make it your own: space or tribal ambient",
+     "teaches": "Take the piece toward space ambient or tribal ambient; no text covers them yet.",
+     "does": "project",
+     "requires": [
+      "STUDIO.8.07",
+      "GENRE.9.09",
+      "DAW.4"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: take the piece toward space ambient or tribal ambient; code lists changes; fit is yours."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.9",
+   "title": "Jungle and drum and bass",
+   "summary": "Chopped breaks at 160-plus, a half-time bass, atmospheric pads and the strands of the 1990s.",
+   "interactive": "The learner chops a break they own into the drum and bass pattern, then edits with rolls and switches while code checks slice timing and tempo. The low-end lab shows break against sub on an analyser, and a strand quiz plays written examples of each 1990s strand.",
+   "lessons": [
+    {
+     "id": "STUDIO.9.01",
+     "title": "Where it came from",
+     "teaches": "Recap: from hardcore at the wrong speed to drum and bass named in 1994, techstep and the strands after 1996.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.30"
+     ],
+     "sources": [
+      "Hockman 2013, '2.2-2.4.4', pp. 22-75"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: place twelve events from 1988 to 1997; code checks the order."
+    },
+    {
+     "id": "STUDIO.9.02",
+     "title": "Listening map: breaks at 160-plus",
+     "teaches": "Map tempo, break edits, intro length and drops in three references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "GENRE.10.13"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349",
+      "Hockman 2013, '2.4.3 Jungle', pp. 52-54",
+      "Christodoulou 2020, Dancecult 12(1), pp. 5"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-TAP: code estimates tempo from your taps and checks section bar counts."
+    },
+    {
+     "id": "STUDIO.9.03",
+     "title": "Mark the traits: fast drums, slow bass",
+     "teaches": "Tap the drums and then the bass to hear a fast break over a slower-feeling bass.",
+     "does": "lab",
+     "requires": [
+      "STUDIO.9.02",
+      "RHYTHM.7.18"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.3 Jungle', pp. 53-54",
+      "Christodoulou 2020, Dancecult 12(1), pp. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: tap the drums and then the bass to hear a fast break over a slower-feeling bass; code compares your two tap rates and shows the ratio."
+    },
+    {
+     "id": "STUDIO.9.04",
+     "title": "Drums: the pattern from your break",
+     "teaches": "Chop the break you wrote in the funk studio into the drum and bass pattern.",
+     "does": "daw",
+     "requires": [
+      "GENRE.10.26",
+      "RHYTHM.8.27",
+      "STUDIO.1.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18, pp. 349-352",
+      "Hockman 2013, '3.2.3-3.2.5', pp. 116-132",
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: chop the break you wrote in the funk studio into the drum and bass pattern; code checks slice placement against the pattern and tempo."
+    },
+    {
+     "id": "STUDIO.9.05",
+     "title": "Drums: rolls, switches and half-time bars",
+     "teaches": "Add rolls, switch between two breaks and drop a half-time bar.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.9.04",
+      "RHYTHM.8.15",
+      "RHYTHM.8.18"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: code checks each edit sits inside its bar and counts edits per eight bars."
+    },
+    {
+     "id": "STUDIO.9.06",
+     "title": "Drums: live breaks or two-step",
+     "teaches": "Compare a chopped live break with two-step programming at the same tempo.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.19",
+      "GENRE.10.24"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 2-5, 13-15",
+      "Christodoulou 2020, Dancecult 12(1), pp. 2-5"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-ABX: compare a chopped live break with two-step programming at the same tempo; code checks both bars; you judge the feel in an A/B."
+    },
+    {
+     "id": "STUDIO.9.07",
+     "title": "Bass: the sub",
+     "teaches": "Build a clean sub that sits under a fast break.",
+     "does": "synth",
+     "requires": [
+      "DECON.2",
+      "MIX.11.08",
+      "GENRE.15.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 12 'Beyond EQ', 'Low-end Enhancements; Incorporating a MIDI Subsynth', pp. 195-199",
+      "Snoman 2009, ch. 18, pp. 352",
+      "Snoman 2009, ch. 11, pp. 241"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SPECTRUM: code checks the sub's energy is below 100 Hz and in mono."
+    },
+    {
+     "id": "STUDIO.9.08",
+     "title": "Bass: reese",
+     "teaches": "Detune saws into a moving reese and keep long notes alive.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.13",
+      "STUDIO.9.07"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U3 levels 3-5"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RECIPE, C-MATCH: detune saws into a moving reese and keep long notes alive; code scores the match and shows the beating rate."
+    },
+    {
+     "id": "STUDIO.9.09",
+     "title": "Signature sounds: atmospheric pads and stabs",
+     "teaches": "Design pads and stabs of the kind the thesis's atmospheric strand used.",
+     "does": "synth",
+     "requires": [
+      "DECON.5",
+      "DECON.6",
+      "GENRE.10.18"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.4.1 Atmospheric', pp. 62-67",
+      "Snoman 2009, ch. 13 Chords, pp. 279-280",
+      "Snoman 2009, ch. 18 Chords, pp. 355-357",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E5.5"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE: design pads and stabs of the kind the thesis's atmospheric strand used; code scores each rebuild."
+    },
+    {
+     "id": "STUDIO.9.10",
+     "title": "Signature sounds: effects between sections",
+     "teaches": "Design effects and processed vocal sounds to bridge sections.",
+     "does": "synth",
+     "requires": [
+      "DECON.7",
+      "DESIGN.7.22"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18 Vocals and Sound FX, pp. 357"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE, C-ARRANGE: design effects and processed vocal sounds to bridge sections; code checks each effect ends on a phrase line."
+    },
+    {
+     "id": "STUDIO.9.11",
+     "title": "Harmony and melody: pads over a fast beat",
+     "teaches": "Write slow chords under fast drums; check references for what they use.",
+     "does": "daw",
+     "requires": [
+      "THEORY.12.16",
+      "STUDIO.9.09"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Fragile, Absent, and Emergent Tonics', pp. 639-643",
+      "Allen 2018, ch. 24 'Song Analysis: No Way Back (Richie Hawtin)', pp. 208-214 (contents list only; chapter not in the preview)",
+      "Patchwalk docs/CURRICULUM.md, track I lesson I15"
+     ],
+     "status": "partly",
+     "interaction": "C-CHORD, C-ROLL: write slow chords under fast drums; code names chords and counts changes per 8 bars."
+    },
+    {
+     "id": "STUDIO.9.12",
+     "title": "Arrangement: two paths",
+     "teaches": "Arrange once in song form and once as one level that warps.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.15",
+      "GENRE.10.27"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 18, 'Arrangement', pp. 357-358",
+      "Snoman 2009, ch. 18, pp. 357"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: arrange once in song form and once as one level that warps; code compares the two energy curves."
+    },
+    {
+     "id": "STUDIO.9.13",
+     "title": "Mix traits: break against sub",
+     "teaches": "Compress the break, keep the sub mono and compare with references.",
+     "does": "lab",
+     "requires": [
+      "MIX.6.13",
+      "MIX.11.16",
+      "MIX.3.12"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 9 'The Dynamics Element', 'Compressing Loops', pdf p. 169",
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72",
+      "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments; Drum Kick; Snare Drum; Hi-Hats and Cymbals', pp. 381-386"
+     ],
+     "status": "partly",
+     "interaction": "C-COMP, C-SPECTRUM: code shows gain reduction and band balance against level-matched references."
+    },
+    {
+     "id": "STUDIO.9.14",
+     "title": "Checkpoint: which strand?",
+     "teaches": "Name ragga, atmospheric, techstep and drumfunk from written examples and the thesis's descriptions.",
+     "does": "quiz",
+     "requires": [
+      "STUDIO.9.03",
+      "GENRE.10.21",
+      "GENRE.10.18",
+      "GENRE.10.16"
+     ],
+     "sources": [
+      "Hockman 2013, '2.2-2.4.4', pp. 22-75",
+      "Christodoulou 2020, Dancecult 12(1), pp. 13-15"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: name ragga, atmospheric, techstep and drumfunk from written examples and the thesis's descriptions; code scores answers and links each to its source page."
+    },
+    {
+     "id": "STUDIO.9.15",
+     "title": "Write one: a full atmospheric jungle track",
+     "teaches": "Grow the atmospheric jungle sketch into a full track with your studio parts.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.12",
+      "STUDIO.9.12",
+      "STUDIO.9.08",
+      "STUDIO.9.13",
+      "DAW.4"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.4.1', pp. 62-67",
+      "Snoman 2009, ch. 18, pp. 349-357"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: the brief checks tempo, sections, mono sub and no clipping."
+    },
+    {
+     "id": "STUDIO.9.16",
+     "title": "Make it your own: push one strand",
+     "teaches": "Take your track toward techstep or drumfunk and name what changed.",
+     "does": "project",
+     "requires": [
+      "STUDIO.9.15",
+      "GENRE.10.23",
+      "GENRE.10.21",
+      "DAW.4"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 13-15",
+      "Hockman 2013, '2.4.4.3 Techstep', pp. 72-75"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: take your track toward techstep or drumfunk and name what changed; code lists changed parts; you explain the choice."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.10",
+   "title": "UK garage",
+   "summary": "Shuffled 2-step drums, chopped vocals and loop arranging.",
+   "interactive": "The drum grid shows the kicks taken out of the four-on-the-floor bar and the skipping snares, with code checking both. Chops are played from pads into a loop arrangement.",
+   "lessons": [
+    {
+     "id": "STUDIO.10.01",
+     "title": "Where it came from",
+     "teaches": "Recap: from speed garage in 1996 to 2-step in 1997 and on to dubstep.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.14"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 271-273",
+      "Mouraviev 2024, Dancecult 16(1), pp. 51-61"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: recap: from speed garage in 1996 to 2-step in 1997 and on to dubstep; order the events; code checks."
+    },
+    {
+     "id": "STUDIO.10.02",
+     "title": "Listening map: shuffle and skip",
+     "teaches": "Map the kick gaps, snare skips and vocal chops in three references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "GENRE.7.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349",
+      "Snoman 2009, ch. 13, pp. 272-273"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-TAP: map the kick gaps, snare skips and vocal chops in three references; code checks your tapped kicks against the grid."
+    },
+    {
+     "id": "STUDIO.10.03",
+     "title": "Drums: 2-step with skipping snares",
+     "teaches": "Program 2-step with kicks removed and skipping snares, shaped with garage drum sounds.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.08",
+      "RHYTHM.3.09",
+      "DESIGN.6.20"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 272-274",
+      "Snoman 2009, ch. 13, pp. 274",
+      "Snoman 2009, ch. 13 Drum Rhythms, pp. 274-276"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program 2-step with kicks removed and skipping snares, shaped with garage drum sounds; code checks kick and snare placement."
+    },
+    {
+     "id": "STUDIO.10.04",
+     "title": "Bass and signature sounds: chops and stabs",
+     "teaches": "Chop a vocal you own and program a bass and a stab.",
+     "does": "synth",
+     "requires": [
+      "GENRE.7.04",
+      "DECON.2",
+      "DECON.6"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 272",
+      "Snoman 2009, ch. 13 Chords, pp. 279-280",
+      "Snoman 2009, ch. 18 Chords, pp. 355-357",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E5.5"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-RECIPE: chop a vocal you own and program a bass and a stab; code checks chop starts and scores the stab."
+    },
+    {
+     "id": "STUDIO.10.05",
+     "title": "Arrangement: loops and effects",
+     "teaches": "Arrange from loop versions and punctuate with short effects.",
+     "does": "daw",
+     "requires": [
+      "GENRE.7.13",
+      "DESIGN.7.21",
+      "ARRANGE.2.16"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 282",
+      "Snoman 2009, ch. 13 Sound Effects, pp. 280-281",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 11, 'House', pp. 247",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 13, 'Arrangements', pp. 281-282"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: arrange from loop versions and punctuate with short effects; code checks section lengths."
+    },
+    {
+     "id": "STUDIO.10.06",
+     "title": "Mix traits",
+     "teaches": "Compare your drum and vocal balance with references.",
+     "does": "lab",
+     "requires": [
+      "MIX.12.12",
+      "MIX.3.12"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', pp. 64-72",
+      "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'Conceptualizing the Mix', pdf pp. 64-70",
+      "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments; Drum Kick; Snare Drum; Hi-Hats and Cymbals', pp. 381-386"
+     ],
+     "status": "partly",
+     "interaction": "C-METER, C-SPECTRUM: compare your drum and vocal balance with references; code compares level-matched balance."
+    },
+    {
+     "id": "STUDIO.10.07",
+     "title": "Write one",
+     "teaches": "Write a full 2-step track.",
+     "does": "project",
+     "requires": [
+      "STUDIO.10.03",
+      "STUDIO.10.04",
+      "STUDIO.10.05",
+      "GENRE.15.08",
+      "DAW.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 272-274",
+      "Snoman 2009, ch. 13, pp. 282"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: write a full 2-step track; the brief checks tempo, sections and no clipping."
+    },
+    {
+     "id": "STUDIO.10.08",
+     "title": "Make it your own: toward breakstep",
+     "teaches": "Trade drums with a breaks pattern, as the breaks history describes.",
+     "does": "project",
+     "requires": [
+      "STUDIO.10.07",
+      "GENRE.11.10",
+      "DAW.4"
+     ],
+     "sources": [
+      "Wikipedia, 'UK garage' (read for CURRICULUM.md plan as S8; not in the folder)",
+      "Snoman 2009, ch. 13, pp. 273"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-GRID: trade drums with a breaks pattern, as the breaks history describes; code lists drum changes."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.11",
+   "title": "Early dubstep",
+   "summary": "Half-time at 140, sub weight, space and stillness.",
+   "interactive": "The low-end lab shows the sub alone, in mono, against a reference the learner loads, and the arrangement view checks how much space is left. Drums run half-time at 140 with code checking snare placement.",
+   "lessons": [
+    {
+     "id": "STUDIO.11.01",
+     "title": "Where it came from",
+     "teaches": "London dubstep grew from garage between 2001 and 2006.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.07",
+      "GENRE.7.06"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 51-54, 60-61",
+      "Snoman 2009, ch. 13, pp. 273",
+      "Wikipedia, 'UK garage; Dubstep' (read for CURRICULUM.md plan as S8; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE, C-QUIZ: london dubstep grew from garage between 2001 and 2006; order the events; code checks."
+    },
+    {
+     "id": "STUDIO.11.02",
+     "title": "Listening map: space and stillness",
+     "teaches": "Map where the sub plays, where nothing plays and how long each lasts.",
+     "does": "lab",
+     "requires": [
+      "GENRE.7.08",
+      "GENRE.15.01"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 55, 58",
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-SPECTRO: map where the sub plays, where nothing plays and how long each lasts; code times your silence marks."
+    },
+    {
+     "id": "STUDIO.11.03",
+     "title": "Mark the traits: where the sub lives",
+     "teaches": "Measure sub and mid-bass in three references on an analyser.",
+     "does": "lab",
+     "requires": [
+      "STUDIO.11.02",
+      "MIX.11.16"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM: measure sub and mid-bass in three references on an analyser; code reports band energy per reference."
+    },
+    {
+     "id": "STUDIO.11.04",
+     "title": "Drums: half-time at 140",
+     "teaches": "Program the half-time pattern at 140.",
+     "does": "daw",
+     "requires": [
+      "GENRE.7.09",
+      "RHYTHM.3.07"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 56",
+      "Snoman 2009, ch. 18, pp. 349"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: program the half-time pattern at 140; code checks the snare on beat 3."
+    },
+    {
+     "id": "STUDIO.11.05",
+     "title": "Drums: garage shuffle in the tops",
+     "teaches": "Add shuffled garage hats over half-time.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.11.04",
+      "STUDIO.10.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 274",
+      "Snoman 2009, ch. 13, pp. 273",
+      "Wikipedia, 'UK garage; Dubstep' (read for CURRICULUM.md plan as S8; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: add shuffled garage hats over half-time; code checks swing on hats only."
+    },
+    {
+     "id": "STUDIO.11.06",
+     "title": "Bass: the sub",
+     "teaches": "Build a clean sub that stays in mono.",
+     "does": "synth",
+     "requires": [
+      "DECON.2",
+      "DESIGN.2.02",
+      "MIX.11.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sub-Bass, pp. 103-104",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U1",
+      "Senior 2011, ch. 18 'Stereo Enhancements', p. 264",
+      "Snoman 2009, ch. 20 'Mastering', pp. 417-418"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-METER: build a clean sub that stays in mono; code checks mono correlation and low-band energy."
+    },
+    {
+     "id": "STUDIO.11.07",
+     "title": "Bass: a slowly moving mid",
+     "teaches": "Add a mid layer that moves slowly; compare with the stillness the article describes.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.15",
+      "STUDIO.11.06"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U6",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E2.4",
+      "Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70",
+      "Mouraviev 2024, Dancecult 16(1), pp. 55, 58"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK, C-CURVE: add a mid layer that moves slowly; code checks LFO rate and depth."
+    },
+    {
+     "id": "STUDIO.11.08",
+     "title": "Signature sounds: sirens, echoes and sparse stabs",
+     "teaches": "Add a siren and an echoed stab; no text ties these to dubstep yet.",
+     "does": "synth",
+     "requires": [
+      "DECON.7",
+      "STUDIO.2.08"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE: add a siren and an echoed stab; code scores rebuilds; fit is yours."
+    },
+    {
+     "id": "STUDIO.11.09",
+     "title": "Harmony: minor key, one chord",
+     "teaches": "Hear why a track sits in minor and write a one-chord loop.",
+     "does": "daw",
+     "requires": [
+      "THEORY.12.18",
+      "THEORY.12.16"
+     ],
+     "sources": [
+      "Allen 2018, ch. 16 'Song Analysis: Skrillex, 'Scary Monsters and Nice Sprites'', pp. 153-158 (contents list only; chapter not in the preview)",
+      "Gotham et al 2022, Open Music Theory, 'Fragile, Absent, and Emergent Tonics', pp. 639-643",
+      "Allen 2018, ch. 24 'Song Analysis: No Way Back (Richie Hawtin)', pp. 208-214 (contents list only; chapter not in the preview)",
+      "Patchwalk docs/CURRICULUM.md, track I lesson I15"
+     ],
+     "status": "partly",
+     "interaction": "C-CHORD: hear why a track sits in minor and write a one-chord loop; code names the chord and mode."
+    },
+    {
+     "id": "STUDIO.11.10",
+     "title": "Arrangement: intro, drop, second drop",
+     "teaches": "Arrange with rests as part of the drop.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.12",
+      "ARRANGE.3.14"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Narrative repose', pp. 335-336",
+      "Mouraviev 2024, Dancecult 16(1), pp. 55, 58"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: arrange with rests as part of the drop; code checks section lengths."
+    },
+    {
+     "id": "STUDIO.11.11",
+     "title": "Mix traits: weight without loudness",
+     "teaches": "Set the low end on three systems and leave headroom.",
+     "does": "lab",
+     "requires": [
+      "MIX.11.18",
+      "STUDIO.11.03"
+     ],
+     "sources": [
+      "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Assignment', p. 55"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER, C-SPECTRUM: set the low end on three systems and leave headroom; code reports LUFS and low-band share."
+    },
+    {
+     "id": "STUDIO.11.12",
+     "title": "Write one: a full early dubstep track",
+     "teaches": "Grow the early dubstep sketch into a full track.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.13",
+      "STUDIO.11.10",
+      "STUDIO.11.07",
+      "STUDIO.11.11",
+      "DAW.4"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 55-56",
+      "Snoman 2009, ch. 13, pp. 273"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: grow the early dubstep sketch into a full track; the brief checks tempo, mono sub and no clipping."
+    },
+    {
+     "id": "STUDIO.11.13",
+     "title": "Make it your own: deep or psychedelic",
+     "teaches": "Take the track toward deep dubstep or psystep, away from the brostep traits the article contrasts.",
+     "does": "project",
+     "requires": [
+      "STUDIO.11.12",
+      "GENRE.7.12",
+      "GENRE.7.10",
+      "DAW.4"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 55-56"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: take the track toward deep dubstep or psystep, away from the brostep traits the article contrasts; code lists changes; fit is yours."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.12",
+   "title": "IDM and glitch",
+   "summary": "Edited breaks, odd layers, clicks and cuts, granular texture and form built from moments.",
+   "interactive": "Glitch effects are chained on a break and automated, with code logging every move. Grains and wavesets are shown on the waveform as they are cut, and the learner chooses where on the pitch-to-noise line the piece sits.",
+   "lessons": [
+    {
+     "id": "STUDIO.12.01",
+     "title": "Where it came from",
+     "teaches": "Recap: the IDM name and its argument, an album series, and glitch from damaged CDs.",
+     "does": "read",
+     "requires": [
+      "GENRE.12.14"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 2-7",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-2"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE, C-QUIZ: recap: the IDM name and its argument, an album series, and glitch from damaged CDs; code checks order and flags AI-report claims."
+    },
+    {
+     "id": "STUDIO.12.02",
+     "title": "Listening map: for listening, not dancing",
+     "teaches": "Map tempo, density and form in three references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.12.03",
+      "GENRE.15.01"
+     ],
+     "sources": [
+      "Alwakeel 2009, Dancecult 1(1), pp. 2, 5-6",
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: map tempo, density and form in three references; code times sections."
+    },
+    {
+     "id": "STUDIO.12.03",
+     "title": "Mark the traits: where the errors are",
+     "teaches": "Mark clicks, cuts, stutters and drop-outs.",
+     "does": "lab",
+     "requires": [
+      "STUDIO.12.02",
+      "GENRE.12.12"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRO: mark clicks, cuts, stutters and drop-outs; code timestamps your marks."
+    },
+    {
+     "id": "STUDIO.12.04",
+     "title": "Drums: drill 'n' bass edits",
+     "teaches": "Chop and re-edit a break at high density.",
+     "does": "daw",
+     "requires": [
+      "GENRE.12.10",
+      "RHYTHM.8.27"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2 Breakbeat usage', p. 110",
+      "Hockman 2013, '3.2.3-3.2.5', pp. 116-132",
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: chop and re-edit a break at high density; code counts slices per bar."
+    },
+    {
+     "id": "STUDIO.12.05",
+     "title": "Drums: odd layers and grids",
+     "teaches": "Add a layer in an odd grouping over a straight bar.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.9.14",
+      "RHYTHM.9.04"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 21-22",
+      "Snoman 2009, ch. 14, pp. 285-287",
+      "Butler 2001, 'Turning the beat around', paras 29-31"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: add a layer in an odd grouping over a straight bar; code checks the grouping."
+    },
+    {
+     "id": "STUDIO.12.06",
+     "title": "Clicks and cuts: microsound percussion",
+     "teaches": "Make clicks and zaps from impulses and fast pitch envelopes.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.26",
+      "DECON.9",
+      "GRAIN.3"
+     ],
+     "sources": [
+      "Farnell 2010, '7.3 Suddenly Moving Signals', pp. 137-139",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U13"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SCOPE: make clicks and zaps from impulses and fast pitch envelopes; code checks envelope lengths in ms."
+    },
+    {
+     "id": "STUDIO.12.07",
+     "title": "Bass: a bass that breaks",
+     "teaches": "Crush a bass with bit and rate reduction.",
+     "does": "synth",
+     "requires": [
+      "DECON.2",
+      "FX.3.10",
+      "FX.3.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 5 'Bit rates' and 'Bit depth', pp. 129-133",
+      "Dattorro 1997, 3.3.2 'Truncation noise', pp. 679-681",
+      "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Crusher' (2 bits gave 5 levels)",
+      "Snoman 2009, ch. 5 'Digital audio' (sampling rate and aliasing), pp. 127-129",
+      "Snoman 2009, ch. 6 'Gritty sounds', p. 147",
+      "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Crusher' (keep one sample in N)"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK, C-SPECTRUM: crush a bass with bit and rate reduction; code shows aliasing."
+    },
+    {
+     "id": "STUDIO.12.08",
+     "title": "Signature technique: a glitch chain",
+     "teaches": "Chain repeat, gate, crusher and grains on a break.",
+     "does": "daw",
+     "requires": [
+      "FX.9.16",
+      "DECON.9"
+     ],
+     "sources": [
+      "Roads 2001, 5 'Transformation of microsound', pp. 179-233",
+      "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Beat repeat', 'Crusher'"
+     ],
+     "status": "partly",
+     "interaction": "C-FLOW: chain repeat, gate, crusher and grains on a break; code logs automated moves."
+    },
+    {
+     "id": "STUDIO.12.09",
+     "title": "Signature technique: grains and wavesets",
+     "teaches": "Shuffle and omit wavesets and granulate a sound.",
+     "does": "synth",
+     "requires": [
+      "FX.9.12",
+      "GRAIN.7.01"
+     ],
+     "sources": [
+      "Roads 2001, 5 'Waveset transformations' (table), pp. 207-208",
+      "Roads 2001, Microsound, ch. 7, 'Microsound in Composition', pp. 301"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN: shuffle and omit wavesets and granulate a sound; code shows grains on the waveform."
+    },
+    {
+     "id": "STUDIO.12.10",
+     "title": "Harmony and melody: tonal, atonal, unpitched",
+     "teaches": "Choose where the piece sits between pitch and noise.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.6.14",
+      "ARRANGE.6.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Tonal, atonal, and unpitched systems', pp. 224-226",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The pitch-noise continuum', pp. 208-209",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The pitch-noise continuum as a function of modulation', pp. 209",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The pitch-noise continuum as a function of additive spectrum', pp. 209-210",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The pitch-noise continuum as a function of granular density', pp. 210-211"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-SPECTRUM: choose where the piece sits between pitch and noise; code measures pitch clarity."
+    },
+    {
+     "id": "STUDIO.12.11",
+     "title": "Arrangement: moments and generated parts",
+     "teaches": "Build form from moments and edit generated parts.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.11",
+      "ARRANGE.9.17"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Moment form', pp. 314-315",
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Economy of selection and human intervention', pp. 353-356"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: build form from moments and edit generated parts; code checks moment lengths."
+    },
+    {
+     "id": "STUDIO.12.12",
+     "title": "Mix traits: detail at low level",
+     "teaches": "Compare quiet detail with references.",
+     "does": "lab",
+     "requires": [
+      "MIX.12.12",
+      "MIX.13.14"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', pp. 64-72",
+      "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'Conceptualizing the Mix', pdf pp. 64-70",
+      "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Effective Snagging', pp. 294-296"
+     ],
+     "status": "partly",
+     "interaction": "C-METER: compare quiet detail with references; code compares level-matched references."
+    },
+    {
+     "id": "STUDIO.12.13",
+     "title": "Write one: an IDM piece",
+     "teaches": "Write a full IDM piece from your parts.",
+     "does": "project",
+     "requires": [
+      "STUDIO.12.04",
+      "STUDIO.12.08",
+      "STUDIO.12.11",
+      "GENRE.15.08",
+      "DAW.4"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2 Breakbeat usage', p. 110",
+      "Roads 2001, 5 'Transformation of microsound', pp. 179-233",
+      "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Beat repeat', 'Crusher'",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Moment form', pp. 314-315"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: write a full IDM piece from your parts; the brief checks length and no clipping."
+    },
+    {
+     "id": "STUDIO.12.14",
+     "title": "Make it your own: microsound or braindance",
+     "teaches": "Take it toward microsound or braindance; no text yet.",
+     "does": "project",
+     "requires": [
+      "STUDIO.12.13",
+      "GENRE.12.09",
+      "DAW.4"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: take it toward microsound or braindance; code lists changes."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.13",
+   "title": "Nu-skool breaks",
+   "summary": "Chopped breaks at breaks tempo, a dominant bass line, technical synth sounds and DJ-friendly form.",
+   "interactive": "The learner chops their own break, layers it with programmed hits and writes a bass line against it, with code checking slice timing and where bass and kick meet. The history behind it rests on pages not in the folder, so each trait card shows its source and how weak it is.",
+   "lessons": [
+    {
+     "id": "STUDIO.13.01",
+     "title": "Where it came from",
+     "teaches": "Recap of the breaks lineage to the late-1990s London nights, with every disputed date shown both ways.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.23"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)",
+      "Hockman and Davies 2015, pp. 1"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE, C-QUIZ: recap of the breaks lineage to the late-1990s London nights, with every disputed date shown both ways; code checks order and shows each event's source."
+    },
+    {
+     "id": "STUDIO.13.02",
+     "title": "Listening map: tempo and a dominant bass line",
+     "teaches": "Map tempo, bass role and form in three references against the 125-140 the one description read gives.",
+     "does": "lab",
+     "requires": [
+      "GENRE.11.06",
+      "GENRE.15.01"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)",
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-TAP: map tempo, bass role and form in three references against the 125-140 the one description read gives; code estimates tempo from taps."
+    },
+    {
+     "id": "STUDIO.13.03",
+     "title": "Mark the traits: sample-led or synth-led",
+     "teaches": "Sort references by how sample-led or synth-led they sound.",
+     "does": "lab",
+     "requires": [
+      "STUDIO.13.02"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: sort references by how sample-led or synth-led they sound; code records your sorting; no right answer is claimed."
+    },
+    {
+     "id": "STUDIO.13.04",
+     "title": "Drums: your break at breaks tempo",
+     "teaches": "Chop your own break and resequence it at 130-135.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.27",
+      "RHYTHM.1.11",
+      "STUDIO.1.08"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.3-3.2.5', pp. 116-132",
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)",
+      "Senn et al 2018, 'Tempo', pp. 12, 20-21"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: chop your own break and resequence it at 130-135; code checks tempo and slice placement."
+    },
+    {
+     "id": "STUDIO.13.05",
+     "title": "Drums: break with programmed hits",
+     "teaches": "Layer programmed kick and snare under the break.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.13.04",
+      "RHYTHM.8.14",
+      "DESIGN.6.17"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman and Davies 2015, pp. 2",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E6.6",
+      "Patchwalk plan (not a book): IMPACTS.md T6.4"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID, C-SCOPE: layer programmed kick and snare under the break; code checks layered hits align within a few ms."
+    },
+    {
+     "id": "STUDIO.13.06",
+     "title": "Drums: borrowing the 2-step",
+     "teaches": "Blend a 2-step pattern into a breaks bar.",
+     "does": "daw",
+     "requires": [
+      "GENRE.11.10",
+      "STUDIO.10.03"
+     ],
+     "sources": [
+      "Wikipedia, 'UK garage' (read for CURRICULUM.md plan as S8; not in the folder)",
+      "Snoman 2009, ch. 13, pp. 273"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: blend a 2-step pattern into a breaks bar; code compares the two patterns."
+    },
+    {
+     "id": "STUDIO.13.07",
+     "title": "Bass: the driving bass",
+     "teaches": "Build a layered bass with a moving mid.",
+     "does": "synth",
+     "requires": [
+      "DECON.2",
+      "DESIGN.2.12",
+      "DESIGN.2.23"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U3 levels 1-2",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E2.2",
+      "Snoman 2009, ch. 18 The Bass, pp. 353-355",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U2",
+      "Patchwalk plan (not a book): IMPACTS.md T3.6",
+      "Snoman 2009, ch. 4 Generic Bass Guidelines, pp. 108-109"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: build a layered bass with a moving mid; code scores the match."
+    },
+    {
+     "id": "STUDIO.13.08",
+     "title": "Bass line: writing against the break",
+     "teaches": "Write a bass line that answers the break.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.13.07",
+      "STUDIO.13.04",
+      "ARRANGE.1.08"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Musical relationship', pp. 213-214"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: write a bass line that answers the break; code reports bass-kick overlaps."
+    },
+    {
+     "id": "STUDIO.13.09",
+     "title": "Signature sounds: acid, stabs and technical sounds",
+     "teaches": "Design an acid line, a stab and a technical lead.",
+     "does": "synth",
+     "requires": [
+      "DECON.3",
+      "DECON.6",
+      "DESIGN.2.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 TB303, pp. 104-105",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U5",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E2.3",
+      "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: design an acid line, a stab and a technical lead; code scores rebuilds."
+    },
+    {
+     "id": "STUDIO.13.10",
+     "title": "Signature sounds: transitions",
+     "teaches": "Design risers and tape stops for section changes.",
+     "does": "synth",
+     "requires": [
+      "DECON.7",
+      "DESIGN.7.12",
+      "DESIGN.7.19"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Rising Speed/Filter FX, pp. 120",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U22",
+      "Patchwalk plan (not a book): IMPACTS.md T6.1",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E7.1",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U25"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: design risers and tape stops for section changes; code checks lengths."
+    },
+    {
+     "id": "STUDIO.13.11",
+     "title": "Harmony and melody: the cinematic strand",
+     "teaches": "Write pads and strings over a break, as in the progressive strand.",
+     "does": "daw",
+     "requires": [
+      "GENRE.11.11",
+      "DECON.5"
+     ],
+     "sources": [
+      "Wikipedia, 'Breakbeat' (read for CURRICULUM.md plan as S2; not in the folder)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-CHORD, C-ROLL: write pads and strings over a break, as in the progressive strand; code names chords."
+    },
+    {
+     "id": "STUDIO.13.12",
+     "title": "Arrangement: a DJ-friendly breaks track",
+     "teaches": "Arrange with a mixable intro and a 32-bar build.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.05",
+      "ARRANGE.3.16"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226-228",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266-270"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: arrange with a mixable intro and a 32-bar build; code checks intro length and phrase lines."
+    },
+    {
+     "id": "STUDIO.13.13",
+     "title": "Mix traits: break, bass and kick",
+     "teaches": "Balance the break against kick and bass and compare with references.",
+     "does": "lab",
+     "requires": [
+      "MIX.3.12",
+      "MIX.11.16"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments; Drum Kick; Snare Drum; Hi-Hats and Cymbals', pp. 381-386",
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-MIXER, C-SPECTRUM: balance the break against kick and bass and compare with references; code compares band balance."
+    },
+    {
+     "id": "STUDIO.13.14",
+     "title": "Write one: a full nu-skool breaks track",
+     "teaches": "Grow the breaks sketch into a full track.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.10",
+      "STUDIO.13.12",
+      "STUDIO.13.08",
+      "STUDIO.13.13",
+      "DAW.4"
+     ],
+     "sources": [
+      "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)",
+      "Hockman 2013, '3.2.4', pp. 123-130"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: grow the breaks sketch into a full track; the brief checks tempo, sections and no clipping."
+    },
+    {
+     "id": "STUDIO.13.15",
+     "title": "Make it your own: tech-funk, electro breaks or nu-funk",
+     "teaches": "Take the track toward a neighbour style; no text yet.",
+     "does": "project",
+     "requires": [
+      "STUDIO.13.14",
+      "GENRE.11.20",
+      "GENRE.11.21",
+      "DAW.4"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: take the track toward a neighbour style; code lists changes."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.14",
+   "title": "Psybreaks",
+   "summary": "Breakbeat percussion under psychill textures, with movement in space.",
+   "interactive": "The drum grid runs the psybreaks pattern under textures built on the synth, and the panner draws movement in space. Code checks the pattern, tempo and mono safety.",
+   "lessons": [
+    {
+     "id": "STUDIO.14.01",
+     "title": "Where it came from",
+     "teaches": "Psybreaks joins breakbeat percussion with psychedelic downtempo, per one article.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.19",
+      "GENRE.14.03"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: psybreaks joins breakbeat percussion with psychedelic downtempo, per one article; code checks answers."
+    },
+    {
+     "id": "STUDIO.14.02",
+     "title": "Listening map: breaks under psychill",
+     "teaches": "Map tempo, drums and textures in three references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.14.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349",
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: map tempo, drums and textures in three references; code times sections."
+    },
+    {
+     "id": "STUDIO.14.03",
+     "title": "Drums: the pattern, developed",
+     "teaches": "Develop the psybreaks pattern with your chopped break.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.21",
+      "STUDIO.13.04"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: develop the psybreaks pattern with your chopped break; code checks the pattern."
+    },
+    {
+     "id": "STUDIO.14.04",
+     "title": "Drums: a cycle-based fill",
+     "teaches": "Borrow a tihai for a fill; this is a borrowing, not a genre trait.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.10.22",
+      "STUDIO.14.03"
+     ],
+     "sources": [
+      "Clayton 2000, '10.3.4 Tihai', pp. 169-170"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: borrow a tihai for a fill; code checks the three repeats land on the downbeat."
+    },
+    {
+     "id": "STUDIO.14.05",
+     "title": "Bass: rolling under a break",
+     "teaches": "Build a rolling bass under the break; check references.",
+     "does": "synth",
+     "requires": [
+      "DECON.2",
+      "STUDIO.14.03"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: build a rolling bass under the break; code scores the match."
+    },
+    {
+     "id": "STUDIO.14.06",
+     "title": "Signature sounds: psychill textures",
+     "teaches": "Design liquid textures with several slow modulators.",
+     "does": "synth",
+     "requires": [
+      "DECON.5",
+      "DESIGN.8.14",
+      "DESIGN.11.02"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E8.1",
+      "Pejrolo and Metcalfe 2017, 'Liquid', pp. 197",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U19"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: design liquid textures with several slow modulators; code checks modulation rates."
+    },
+    {
+     "id": "STUDIO.14.07",
+     "title": "Signature sounds: squelches, zaps and swirls",
+     "teaches": "Design alien tones and zaps.",
+     "does": "synth",
+     "requires": [
+      "DECON.3",
+      "DECON.9",
+      "DESIGN.11.11"
+     ],
+     "sources": [
+      "Farnell 2010, '20 Technique 4 - Modulation', pp. 291-303",
+      "Pejrolo and Metcalfe 2017, 'Ring Modulation', pp. 84-85"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: design alien tones and zaps; code scores rebuilds."
+    },
+    {
+     "id": "STUDIO.14.08",
+     "title": "Movement in space",
+     "teaches": "Move textures with pan and Doppler.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.11.10",
+      "MIX.4.10"
+     ],
+     "sources": [
+      "Farnell 2010, '5.3 The Doppler Effect', pp. 67",
+      "Pejrolo and Metcalfe 2017, 'Doppler Shift', pp. 41-42",
+      "Owsinski 2013, ch. 6 'The Panorama Element', 'Beyond Panning for Placement', pdf pp. 88-89",
+      "Roads 2015, ch. 12 'The art of mixing', 'Articulating motion: choreographing the mix', p. 385"
+     ],
+     "status": "partly",
+     "interaction": "C-MIXER: move textures with pan and Doppler; code checks mono safety."
+    },
+    {
+     "id": "STUDIO.14.09",
+     "title": "Harmony and melody: modes and drones",
+     "teaches": "Write over a drone in Dorian or a mode from beyond Europe.",
+     "does": "daw",
+     "requires": [
+      "THEORY.12.12",
+      "THEORY.3.21"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 631-633",
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 678-679"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL: write over a drone in Dorian or a mode from beyond Europe; code checks mode."
+    },
+    {
+     "id": "STUDIO.14.10",
+     "title": "Arrangement: long builds over a break",
+     "teaches": "Build with interweaving filters over the break.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.4.06",
+      "ARRANGE.3.16"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 227-228",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226-228",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266-270"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: build with interweaving filters over the break; code checks phrase lines."
+    },
+    {
+     "id": "STUDIO.14.11",
+     "title": "Mix traits",
+     "teaches": "Compare low end and width with references.",
+     "does": "lab",
+     "requires": [
+      "MIX.11.16",
+      "MIX.9.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72",
+      "Senior 2011, ch. 18 'Stereo Enhancements', p. 264",
+      "Snoman 2009, ch. 20 'Mastering', 'Stereo Width', pp. 417-418"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM, C-METER: compare low end and width with references; code compares."
+    },
+    {
+     "id": "STUDIO.14.12",
+     "title": "Write one: a full psybreaks track",
+     "teaches": "Grow the psybreaks sketch into a full track.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.15",
+      "STUDIO.14.10",
+      "STUDIO.14.11",
+      "STUDIO.14.07",
+      "DAW.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: grow the psybreaks sketch into a full track; the brief checks tempo and no clipping."
+    },
+    {
+     "id": "STUDIO.14.13",
+     "title": "Make it your own",
+     "teaches": "Push toward forest psytrance tempo or toward psydub.",
+     "does": "project",
+     "requires": [
+      "STUDIO.14.12",
+      "STUDIO.7.03",
+      "DAW.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 30-31",
+      "Charles 2020, Dancecult 12(1), pp. 35-38"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: push toward forest psytrance tempo or toward psydub; code lists changes."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.15",
+   "title": "Glitch-hop",
+   "summary": "Swung hip-hop drums edited into stutters, a moving mid bass and granular texture.",
+   "interactive": "Each drum hit gets its own swing on the grid, then stutters and gates are drawn over it, with code logging every edit. The bass is split into sub and moving mid, shown on an analyser. All genre facts here rest on an AI-written report and are marked partly.",
+   "lessons": [
+    {
+     "id": "STUDIO.15.01",
+     "title": "Where it came from",
+     "teaches": "Recap: two meanings of glitch-hop, from abstract hip-hop with glitch to a later festival bass music.",
+     "does": "read",
+     "requires": [
+      "GENRE.13.15",
+      "GENRE.8.17"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-11",
+      "Hockman 2013, '2.4.1', pp. 37-41",
+      "Snoman 2009, ch. 15-16, pp. 295-313",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-5"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE, C-QUIZ: recap: two meanings of glitch-hop, from abstract hip-hop with glitch to a later festival bass music; code checks order and flags unchecked claims."
+    },
+    {
+     "id": "STUDIO.15.02",
+     "title": "Listening map: two meanings, two maps",
+     "teaches": "Map one early abstract reference and one later festival reference.",
+     "does": "lab",
+     "requires": [
+      "GENRE.13.01",
+      "GENRE.15.01"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-4, 10",
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: map one early abstract reference and one later festival reference; code times sections."
+    },
+    {
+     "id": "STUDIO.15.03",
+     "title": "Mark the traits: edits and bass movement",
+     "teaches": "Mark stutters, gates and bass changes.",
+     "does": "lab",
+     "requires": [
+      "STUDIO.15.02",
+      "RHYTHM.8.24"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRO: mark stutters, gates and bass changes; code timestamps marks."
+    },
+    {
+     "id": "STUDIO.15.04",
+     "title": "Drums: swing per hit",
+     "teaches": "Give each drum its own swing.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5.21",
+      "GENRE.13.12",
+      "STUDIO.3.03"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1, 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: give each drum its own swing; code shows per-hit offsets."
+    },
+    {
+     "id": "STUDIO.15.05",
+     "title": "Drums: stutters, gates and cuts",
+     "teaches": "Add stutters, gates and cuts for builds.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.25",
+      "FX.9.04",
+      "STUDIO.15.04"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-128",
+      "Snoman 2009, ch. 6 'Working with loops' (stuttering a groove for a break or build), p. 142"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID, C-FLOW: add stutters, gates and cuts for builds; code logs edits."
+    },
+    {
+     "id": "STUDIO.15.06",
+     "title": "Drums: resampled hits",
+     "teaches": "Resample and mangle hits.",
+     "does": "daw",
+     "requires": [
+      "SAMPLE.5.13",
+      "DESIGN.6.26"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 6 'Creative sampling and effects', pp. 145-147",
+      "Patchwalk plan (docs/CURRICULUM.md), 'X6. Resampling'",
+      "Farnell 2010, '7.3 Suddenly Moving Signals', pp. 137-139",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U13"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO: resample and mangle hits; code checks generations."
+    },
+    {
+     "id": "STUDIO.15.07",
+     "title": "Bass: clean sub, moving mid",
+     "teaches": "Split the bass into sub and mid.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.23",
+      "DECON.2",
+      "GENRE.13.13"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U2",
+      "Patchwalk plan (not a book): IMPACTS.md T3.6",
+      "Snoman 2009, ch. 4 Generic Bass Guidelines, pp. 108-109",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SPECTRUM: split the bass into sub and mid; code checks the split."
+    },
+    {
+     "id": "STUDIO.15.08",
+     "title": "Bass: stepped modulation and talk",
+     "teaches": "Add stepped modulation and formants.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.20",
+      "STUDIO.15.07"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U9",
+      "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK, C-CURVE: add stepped modulation and formants; code checks steps."
+    },
+    {
+     "id": "STUDIO.15.09",
+     "title": "Signature sounds: glitch and bass recipes",
+     "teaches": "Rebuild glitch and lead sounds.",
+     "does": "synth",
+     "requires": [
+      "DECON.9",
+      "DECON.3"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: rebuild glitch and lead sounds; code scores rebuilds."
+    },
+    {
+     "id": "STUDIO.15.10",
+     "title": "Signature sounds: granular textures",
+     "teaches": "Build granular textures.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3",
+      "DECON.5",
+      "GENRE.13.13"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7",
+      "Pejrolo and Metcalfe 2017, 'Building Granular Synthesizer Pads', pp. 318-324"
+     ],
+     "status": "partly",
+     "interaction": "C-GRAIN: build granular textures; code shows grains."
+    },
+    {
+     "id": "STUDIO.15.11",
+     "title": "Harmony and melody: little harmony, lots of motion",
+     "teaches": "Write a bass melody with few chords.",
+     "does": "daw",
+     "requires": [
+      "THEORY.12.16",
+      "ARRANGE.6.18"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Fragile, Absent, and Emergent Tonics', pp. 639-643",
+      "Allen 2018, ch. 24 'Song Analysis: No Way Back (Richie Hawtin)', pp. 208-214 (contents list only; chapter not in the preview)",
+      "Patchwalk docs/CURRICULUM.md, track I lesson I15",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The special case of bass melodies', pp. 233-234"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL: write a bass melody with few chords; code names notes."
+    },
+    {
+     "id": "STUDIO.15.12",
+     "title": "Arrangement: festival form",
+     "teaches": "Arrange intro, drop, switch-up and second drop.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.16",
+      "ARRANGE.4.03"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226-228",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266-270",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269-270",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: arrange intro, drop, switch-up and second drop; code checks lengths."
+    },
+    {
+     "id": "STUDIO.15.13",
+     "title": "Mix traits: mid-bass up front, sub in mono",
+     "teaches": "Compare low end with references.",
+     "does": "lab",
+     "requires": [
+      "MIX.11.16",
+      "MIX.11.12",
+      "MIX.9.04"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72",
+      "Senior 2011, ch. 18 'Stereo Enhancements', p. 264",
+      "Snoman 2009, ch. 20 'Mastering', pp. 417-418",
+      "Snoman 2009, ch. 20 'Mastering', 'Stereo Width', pp. 417-418"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM, C-METER: compare low end with references; code compares."
+    },
+    {
+     "id": "STUDIO.15.14",
+     "title": "Write one: a full glitch-hop track",
+     "teaches": "Grow the glitch-hop sketch into a full track.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.09",
+      "STUDIO.15.12",
+      "STUDIO.15.13",
+      "STUDIO.15.08",
+      "DAW.4"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1, 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: grow the glitch-hop sketch into a full track; the brief checks tempo and no clipping."
+    },
+    {
+     "id": "STUDIO.15.15",
+     "title": "Make it your own: neurohop, halftime or wonky",
+     "teaches": "Take the track toward a neighbour style.",
+     "does": "project",
+     "requires": [
+      "STUDIO.15.14",
+      "GENRE.13.10",
+      "GENRE.8.16",
+      "DAW.4"
+     ],
+     "sources": [
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 10",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 5",
+      "Gilbert 2009, Dancecult 1(1), pp. 119"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: take the track toward a neighbour style; code lists changes."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.16",
+   "title": "Psydub and downtempo",
+   "summary": "Dub bass and echo written as dub from the start, with psychedelic textures and slow arcs.",
+   "interactive": "Dub moves from the desk and psychedelic textures from the synth are combined, with the mixer logging throws and the analyser checking the low end. Percussion can follow a cycle from the tal unit.",
+   "lessons": [
+    {
+     "id": "STUDIO.16.01",
+     "title": "Where it came from",
+     "teaches": "Psydub joins psytrance sounds with dub and is usually written as dub from the start.",
+     "does": "read",
+     "requires": [
+      "GENRE.14.06",
+      "GENRE.14.02"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 41-42",
+      "Charles 2020, Dancecult 12(1), pp. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: psydub joins psytrance sounds with dub and is usually written as dub from the start; code checks answers."
+    },
+    {
+     "id": "STUDIO.16.02",
+     "title": "Listening map: dub plus psychedelic",
+     "teaches": "Map tempo, dub moves and textures.",
+     "does": "lab",
+     "requires": [
+      "GENRE.14.01",
+      "GENRE.15.01"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 35-38",
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: map tempo, dub moves and textures; code times sections."
+    },
+    {
+     "id": "STUDIO.16.03",
+     "title": "Mark the traits: dub moves, psy textures",
+     "teaches": "Mark echo throws and texture changes.",
+     "does": "lab",
+     "requires": [
+      "STUDIO.16.02",
+      "STUDIO.2.02"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 35-38"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO: mark echo throws and texture changes; code timestamps marks."
+    },
+    {
+     "id": "STUDIO.16.04",
+     "title": "Drums: slow and steppy",
+     "teaches": "Program slow drums with a steppers kick.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.2.03",
+      "RHYTHM.3.15"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17, pp. 331-333",
+      "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: program slow drums with a steppers kick; code checks placement."
+    },
+    {
+     "id": "STUDIO.16.05",
+     "title": "Drums: percussion on a cycle",
+     "teaches": "Put percussion on a tal cycle under the beat.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.11.18",
+      "RHYTHM.10.07"
+     ],
+     "sources": [
+      "Clayton 2000, '5.1.1 Common tals', pp. 59",
+      "Snoman 2009, ch. 14, pp. 285-287",
+      "Clayton 2000, '5.1.1 Common tals', pp. 57-59",
+      "Clayton 2000, '5.4.1 Theka and cyclicity', pp. 71-73"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: put percussion on a tal cycle under the beat; code checks the cycle."
+    },
+    {
+     "id": "STUDIO.16.06",
+     "title": "Bass: dub bass, psychedelic filter",
+     "teaches": "Build a dub bass with slow filter movement.",
+     "does": "synth",
+     "requires": [
+      "STUDIO.2.05",
+      "DECON.2",
+      "DESIGN.2.28"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16 Trip-Hop (bass), pp. 325-326",
+      "Snoman 2009, ch. 17 Bass, pp. 340-342"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE: build a dub bass with slow filter movement; code scores the match."
+    },
+    {
+     "id": "STUDIO.16.07",
+     "title": "Bass line with space and echo",
+     "teaches": "Write a spacious bass line with echoed notes.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.16.06",
+      "STUDIO.2.06"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The special case of bass melodies', pp. 233-234"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: write a spacious bass line with echoed notes; code reports rest share."
+    },
+    {
+     "id": "STUDIO.16.08",
+     "title": "Signature sounds: liquid textures",
+     "teaches": "Build liquid textures.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.8.14",
+      "DECON.5",
+      "DECON.9"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E8.1",
+      "Pejrolo and Metcalfe 2017, 'Liquid', pp. 197"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: build liquid textures; code checks modulation."
+    },
+    {
+     "id": "STUDIO.16.09",
+     "title": "Signature sounds: dub chords and throws",
+     "teaches": "Use dub chords and delay throws.",
+     "does": "synth",
+     "requires": [
+      "STUDIO.2.07",
+      "DECON.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U20",
+      "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Echo' (low and high cut), 'Delay' (band-pass on the echoes)",
+      "Snoman 2009, ch. 2 'Digital delay', p. 55"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK: use dub chords and delay throws; code checks echoes darken."
+    },
+    {
+     "id": "STUDIO.16.10",
+     "title": "Signature technique: designer dub",
+     "teaches": "Write parts meant to be dubbed from the start.",
+     "does": "daw",
+     "requires": [
+      "GENRE.14.02",
+      "STUDIO.2.09"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER: write parts meant to be dubbed from the start; code logs moves."
+    },
+    {
+     "id": "STUDIO.16.11",
+     "title": "Movement and illusion",
+     "teaches": "Design a texture that bends a rule of hearing.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.11.19",
+      "DESIGN.11.08"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R5.C",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U23",
+      "Patchwalk plan (not a book): BIOACOUSTICS.md R5.1"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK: design a texture that bends a rule of hearing; code checks the illusion's parameters."
+    },
+    {
+     "id": "STUDIO.16.12",
+     "title": "Harmony and melody: modes, drones, microtones",
+     "teaches": "Write over a drone with a mode or microtones.",
+     "does": "daw",
+     "requires": [
+      "THEORY.12.12",
+      "ARRANGE.6.12"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 631-633",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Microtonality', pp. 219-220",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Number of steps per gamut', pp. 220",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Equal division versus unequal division', pp. 220-221",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Octaviating versus nonoctaviating', pp. 221",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Cyclic versus non-cyclic tunings', pp. 221-222"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL: write over a drone with a mode or microtones; code checks tuning."
+    },
+    {
+     "id": "STUDIO.16.13",
+     "title": "Arrangement: slow arcs",
+     "teaches": "Arrange as a slow narrative with reverb tails as cadences.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.13",
+      "ARRANGE.5.22"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Abstract sonic narrative', pp. 323-325",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Reverberant space as a cadence', pp. 189-190"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: arrange as a slow narrative with reverb tails as cadences; code plots energy."
+    },
+    {
+     "id": "STUDIO.16.14",
+     "title": "Mix traits: deep space, clear low end",
+     "teaches": "Compare space and low end with references.",
+     "does": "lab",
+     "requires": [
+      "MIX.8.24",
+      "MIX.11.16"
+     ],
+     "sources": [
+      "Roads 2015, ch. 12 'The art of mixing', 'Articulating space', pp. 384-385",
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM: compare space and low end with references; code compares."
+    },
+    {
+     "id": "STUDIO.16.15",
+     "title": "Write one: a full psydub track",
+     "teaches": "Grow the psydub sketch into a full track.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.11",
+      "STUDIO.16.10",
+      "STUDIO.16.13",
+      "STUDIO.16.14",
+      "DAW.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 35-44"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: grow the psydub sketch into a full track; the brief checks tempo and no clipping."
+    },
+    {
+     "id": "STUDIO.16.16",
+     "title": "Make it your own: psybient, psychill or psybass",
+     "teaches": "Take the track toward a related tag.",
+     "does": "project",
+     "requires": [
+      "STUDIO.16.15",
+      "GENRE.14.03",
+      "DAW.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 36"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: take the track toward a related tag; code lists changes."
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.17",
+   "title": "Blending genres and finding your own sound",
+   "summary": "Genres as tags to combine, a palette of your own and capstone projects.",
+   "interactive": "The learner tags favourite tracks with studio traits and code counts which recur, then builds blends by swapping layers between finished studio tracks. Capstones are checked by the project brief, and the learner names every borrowed idea and how well-sourced it is.",
+   "lessons": [
+    {
+     "id": "STUDIO.17.01",
+     "title": "Genres as tags you combine",
+     "teaches": "Genres work like tags rather than a family tree.",
+     "does": "read",
+     "requires": [
+      "GENRE.1.02",
+      "GENRE.6.08"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 26-28, 39-41",
+      "Charles 2020, Dancecult 12(1), pp. 33-35"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: genres work like tags rather than a family tree; code checks answers."
+    },
+    {
+     "id": "STUDIO.17.02",
+     "title": "Map your own taste",
+     "teaches": "Tag twenty tracks you love with studio traits.",
+     "does": "lab",
+     "requires": [
+      "STUDIO.17.01",
+      "GENRE.15.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: tag twenty tracks you love with studio traits; code counts recurring traits."
+    },
+    {
+     "id": "STUDIO.17.03",
+     "title": "Learn structure, not sounds",
+     "teaches": "Borrow structure while making every sound your own.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.10.11",
+      "ARRANGE.11.06"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 268",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 15, 'Arrangements', pp. 311-312",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 17, 'Arrangement', pp. 344",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'The principle of economy of selection', pp. 14-15"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: borrow structure while making every sound your own; code checks answers."
+    },
+    {
+     "id": "STUDIO.17.04",
+     "title": "Swap one layer",
+     "teaches": "Put drums from one style under bass from another.",
+     "does": "project",
+     "requires": [
+      "STUDIO.17.02",
+      "GENRE.15.08",
+      "DAW.4"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235-358"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: put drums from one style under bass from another; code checks tempo match."
+    },
+    {
+     "id": "STUDIO.17.05",
+     "title": "Tempo bridges: half-time and double-time",
+     "teaches": "Link styles through half and double time.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1.09",
+      "ARRANGE.3.13",
+      "RHYTHM.1.11"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.3 Jungle', pp. 53-54",
+      "Snoman 2009, ch. 18, pp. 349",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Anatomy of beat pulsation', pp. 160-162",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)",
+      "Senn et al 2018, 'Tempo', pp. 12, 20-21"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: link styles through half and double time; code checks tempo ratios."
+    },
+    {
+     "id": "STUDIO.17.06",
+     "title": "Blend: breaks meet garage",
+     "teaches": "Blend breaks and 2-step drums.",
+     "does": "project",
+     "requires": [
+      "STUDIO.13.06",
+      "STUDIO.10.07",
+      "DAW.4"
+     ],
+     "sources": [
+      "Wikipedia, 'UK garage' (read for CURRICULUM.md plan as S8; not in the folder)",
+      "Snoman 2009, ch. 13, pp. 273"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: blend breaks and 2-step drums; code lists blended patterns."
+    },
+    {
+     "id": "STUDIO.17.07",
+     "title": "Blend: dub moves on any genre",
+     "teaches": "Dub a track from another studio.",
+     "does": "project",
+     "requires": [
+      "STUDIO.2.13",
+      "STUDIO.17.04",
+      "DAW.4"
+     ],
+     "sources": [
+      "Charles 2020, Dancecult 12(1), pp. 44"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT, C-MIXER: dub a track from another studio; code logs moves."
+    },
+    {
+     "id": "STUDIO.17.08",
+     "title": "Blend: a cycle under bass music",
+     "teaches": "Put a tal cycle under a bass track with care.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.16",
+      "RHYTHM.11.17",
+      "DAW.4"
+     ],
+     "sources": [
+      "Clayton 2000, '5.1.1; 10.3.4', pp. 57-59, 169-170"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: put a tal cycle under a bass track with care; code checks the cycle."
+    },
+    {
+     "id": "STUDIO.17.09",
+     "title": "A sound palette that is yours",
+     "teaches": "Build a palette of sounds you will reuse.",
+     "does": "project",
+     "requires": [
+      "DESIGN.12.19",
+      "DECON.2",
+      "DAW.4"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E9",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U1-U28"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-RECIPE: build a palette of sounds you will reuse; code checks each sound is saved and tagged."
+    },
+    {
+     "id": "STUDIO.17.10",
+     "title": "Your rules: limits on purpose",
+     "teaches": "Set limits that make your sound.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.10.04",
+      "ARRANGE.11.06"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 2, 'The principle of economy of selection', pp. 14-15",
+      "Patchwalk docs/CURRICULUM.md plan item F4 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-READ: set limits that make your sound; code saves your rules."
+    },
+    {
+     "id": "STUDIO.17.11",
+     "title": "Capstone: an EP in your blend",
+     "teaches": "Write three tracks in your blend.",
+     "does": "project",
+     "requires": [
+      "STUDIO.17.09",
+      "STUDIO.17.10",
+      "STUDIO.17.04",
+      "DAW.4"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 224-228",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Multiscale planning', pp. 298-305"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: write three tracks in your blend; the brief checks three tracks and no clipping."
+    },
+    {
+     "id": "STUDIO.17.12",
+     "title": "Capstone: the psychedelic bass track, revisited",
+     "teaches": "Revise the earlier capstone with the studios' tools.",
+     "does": "project",
+     "requires": [
+      "GENRE.15.17",
+      "STUDIO.15.14",
+      "STUDIO.16.15",
+      "DAW.4"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-11",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: revise the earlier capstone with the studios' tools; code lists changes."
+    },
+    {
+     "id": "STUDIO.17.13",
+     "title": "Checkpoint: name your influences honestly",
+     "teaches": "Name where each idea came from and how well it is sourced.",
+     "does": "quiz",
+     "requires": [
+      "STUDIO.17.11"
+     ],
+     "sources": [
+      "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-11",
+      "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-11"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: name where each idea came from and how well it is sourced; code checks each element has a source label."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "STUDIO.1 Funk: Câmara and Hockman cover the drums; funk bass lines, harmony and signature sounds need a funk musicology text or method book.",
+  "STUDIO.2 Dub: only a footnote in Charles 2020. Needs Veal 2007 'Dub' or a similar book, plus a source on one drop and steppers patterns.",
+  "STUDIO.3 Hip-hop: needs a text on boom bap and sampler workflow (e.g. Schloss 2004 'Making Beats').",
+  "STUDIO.4 Trip-hop: Snoman ch. 16 only; needs a scholarly Bristol history.",
+  "STUDIO.5 House and STUDIO.6 Techno: Snoman only; needs a club-music history and sources on organic house and dub techno.",
+  "STUDIO.7 Trance: needs a text on psytrance production and on bass and lead conventions.",
+  "STUDIO.8 Ambient: needs texts on space ambient, drone and tribal ambient.",
+  "STUDIO.9 Jungle/DnB: Hockman is strong on drums; bass and harmony need a text.",
+  "STUDIO.10 Garage and STUDIO.11 Dubstep: Snoman and Mouraviev only; needs texts on deep dubstep, psystep and dubstep harmony.",
+  "STUDIO.12 IDM/glitch: needs Cascone 2000 and other academic works named in the AI report, plus sources on microsound and braindance.",
+  "STUDIO.13 Nu-skool breaks: rests on Wikipedia pages not in the folder; needs the Resident Advisor 2002 feature, the 2019 retrospectives and Reynolds 'Energy Flash'.",
+  "STUDIO.14 Psybreaks: one paragraph in Charles 2020; needs more.",
+  "STUDIO.15 Glitch-hop: every trait rests on an AI-written report; needs primary sources.",
+  "STUDIO.16 Psydub: Charles 2020 covers history; needs texts on psydub production.",
+  "STUDIO.17 Blending: needs a text on genre hybridity and personal style.",
+  "Harmony and melody per genre: nothing in the folder describes them; every harmony lesson teaches general tools and asks the learner to check references.",
+  "Signature sounds per genre depend on the DECON track (not yet written); until it exists those requirements do not resolve."
+ ]
+}

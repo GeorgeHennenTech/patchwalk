@@ -1,0 +1,1977 @@
+{
+ "track": "DECON",
+ "title": "Sound recipes: taking presets apart",
+ "summary": "Learn why sounds work by taking well-made presets apart: the patch analyser reads each preset in the browser, and a lesson rebuilds it on our synth from a plain oscillator, one decision at a time, checking each step by ear and by match score, until the learner can rebuild sounds from a recording alone.",
+ "units": [
+  {
+   "id": "DECON.1",
+   "title": "Taking a preset apart",
+   "summary": "The method: listen first, read the analyser, rebuild in a fixed order, check each step by ear and by score, and write it down.",
+   "interactive": "The preset rebuild stepper (C-RECIPE) is introduced on probe presets whose settings are known, so the learner can trust what the analyser reports. A/B and the match score (C-MATCH) are practised until the learner can say what the number measures and what it misses. The unit ends with the learner rebuilding a probe preset and filling in a recipe card.",
+   "lessons": [
+    {
+     "id": "DECON.1.01",
+     "title": "What a sound recipe is",
+     "teaches": "A recipe is the list of decisions that turns a plain oscillator into a finished sound, in the order they matter. Rebuilding one teaches why each decision is there.",
+     "does": "read",
+     "requires": [
+      "SYNTH.1.18",
+      "DESIGN.1.10",
+      "SERUM.1"
+     ],
+     "sources": [
+      "Snoman 2009, 'Subtractive synthesizer', pp. 8-9",
+      "Snoman 2009, ch. 4 Programming Theory, pp. 80-81"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-FLOW: a finished sound is shown as blocks lighting up one decision at a time; checked by a put-in-order question (C-QUIZ)."
+    },
+    {
+     "id": "DECON.1.02",
+     "title": "Listen first, then look",
+     "teaches": "Describe a sound in words before opening its preset, so the analyser confirms or corrects what you heard instead of replacing listening.",
+     "does": "lab",
+     "requires": [
+      "DESIGN.1.01",
+      "DESIGN.1.04"
+     ],
+     "sources": [
+      "Farnell 2010, '6.7 Sound, Language, and Knowledge: Talking about Sound', pp. 110-112",
+      "Farnell 2010, '6.5 Analytic Listening, Component Analysis, Signal Listening', pp. 106-107"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX, C-QUIZ: the learner hears a probe preset, tags it (bright or dark, short or long, moving or still, wide or narrow); the app compares the tags with the analyser's readings and shows which were right."
+    },
+    {
+     "id": "DECON.1.03",
+     "title": "Reading the patch analyser",
+     "teaches": "Read what the analyser pulls from a preset file: oscillators, filter, envelopes, LFOs, routings, unison and effects, laid out in signal-flow order.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.13.01",
+      "DECON.1.01"
+     ],
+     "sources": [
+      "Snoman 2009, 'Programming new timbres', pp. 122-123"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-FLOW: a probe preset is loaded in the browser; the learner clicks each block to see its reading; checked by label-the-diagram (C-QUIZ) against the probe's known settings."
+    },
+    {
+     "id": "DECON.1.04",
+     "title": "What the analyser cannot tell you",
+     "teaches": "Some parts of a preset do not carry over: wavetables are not copied, some modules have no exact match in our synth, and effects are approximated. Know where the rebuild can only come close.",
+     "does": "read",
+     "requires": [
+      "DECON.1.03"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: a probe preset with an unmatched module is shown with the analyser's 'nearest match' flag; checked by picking which readings are exact and which are approximate."
+    },
+    {
+     "id": "DECON.1.05",
+     "title": "The order of decisions",
+     "teaches": "Rebuild in a set order: source, shape and filter, envelopes, modulation, unison and stereo, then effects. Each stage is easier to judge once the one before it is right.",
+     "does": "synth",
+     "requires": [
+      "DECON.1.03",
+      "SYNTH.12.09"
+     ],
+     "sources": [
+      "Snoman 2009, 'Programming theory', p. 81"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-QUIZ: the learner puts shuffled steps of a probe preset in order, then plays the steps; the app checks the order and shows the score rising stage by stage."
+    },
+    {
+     "id": "DECON.1.06",
+     "title": "Start from a plain oscillator",
+     "teaches": "Begin every rebuild from one plain saw or sine with everything else off, so every change you hear comes from a decision you made.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.2.01",
+      "DECON.1.05"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Oscillator (VCO): sine and sawtooth', pp. 53-57"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-RACK: the synth is reset to one oscillator with only the source modules unlocked; checked by matching the probe's source alone (C-MATCH) before anything else opens."
+    },
+    {
+     "id": "DECON.1.07",
+     "title": "A/B and the match score",
+     "teaches": "The match score compares spectrum, loudness over time and pitch against the original. Learn what each part of the score measures and why a high score is not the same as a match by ear.",
+     "does": "lab",
+     "requires": [
+      "SYNTH.1.09",
+      "SYNTH.1.10",
+      "DECON.1.06"
+     ],
+     "sources": [
+      "Puckette 2006, 'Periodic signals', pp. 12-15",
+      "Puckette 2006, 'Fourier analysis of non-periodic signals', pp. 269-274"
+     ],
+     "status": "partly",
+     "interaction": "C-MATCH, C-ABX, C-SPECTRO: the learner A/Bs rebuilds that score high and low and sees the score split into spectrum, envelope and pitch parts; checked by predicting which part a change will move."
+    },
+    {
+     "id": "DECON.1.08",
+     "title": "When the score and your ear disagree",
+     "teaches": "A rebuild can score well and still sound wrong, or score badly and sound right, for example when phase or stereo differs. Learn which to trust for which kind of difference.",
+     "does": "lab",
+     "requires": [
+      "DECON.1.07",
+      "DESIGN.1.13"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Theory (introduction), pp. 77-79"
+     ],
+     "status": "partly",
+     "interaction": "C-MATCH, C-ABX: pairs are built so the score and the ear disagree; the learner judges by ear first, then sees the score and the reason; code reports, the learner decides, and the lesson says so."
+    },
+    {
+     "id": "DECON.1.09",
+     "title": "Why this works, not why they did it",
+     "teaches": "Explain each decision by what it does to the sound, never by what the preset's maker intended. A preset shows settings, not reasons.",
+     "does": "read",
+     "requires": [
+      "DECON.1.01"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: the learner sorts sentences into 'says what the setting does' and 'guesses what someone meant'; checked by the sort."
+    },
+    {
+     "id": "DECON.1.10",
+     "title": "Writing your own recipe card",
+     "teaches": "Write each step in your own words with the setting, what it changes and why that change produces the sound, so the card works without the preset.",
+     "does": "synth",
+     "requires": [
+      "DECON.1.05",
+      "DECON.1.09"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-READ: the app fills in the settings for each step; the learner writes the 'why' lines; code checks every step has a setting and a reason, and the learner judges the wording."
+    },
+    {
+     "id": "DECON.1.11",
+     "title": "Keeping presets private",
+     "teaches": "Preset files are read in the browser and never uploaded, shared or committed. What you can share is your recipe card and your own rebuilt patch, with no copied wavetables.",
+     "does": "read",
+     "requires": [
+      "DECON.1.03"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: checked by a short sort of things that may and may not leave the learner's machine."
+    },
+    {
+     "id": "DECON.1.12",
+     "title": "Checkpoint: rebuild a probe preset",
+     "teaches": "Rebuild a probe preset step by step in the set order, check each step against the score and your ear, and hand in a recipe card.",
+     "does": "project",
+     "requires": [
+      "DECON.1.08",
+      "DECON.1.10",
+      "DECON.1.11"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-RECIPE, C-MATCH: code checks the order of steps, the final match score and that the card is complete; the learner judges whether it sounds the same."
+    }
+   ]
+  },
+  {
+   "id": "DECON.2",
+   "title": "Basses",
+   "summary": "Basses rebuilt from the owner's presets: what all basses share, then one recipe per sound.",
+   "interactive": "Each recipe loads the owner's bass preset into the rebuild stepper and plays it under a kick and a short bass line, so every step is judged in context. The low end is checked on the meter and spectrum (mono below a set frequency, sub level, harmonics that reach small speakers) as well as by the match score.",
+   "lessons": [
+    {
+     "id": "DECON.2.01",
+     "title": "What every bass shares",
+     "teaches": "Basses share a low fundamental kept mono and steady, and harmonics higher up that let the note be heard on small speakers. Most of their character lives above the sub.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.01",
+      "SYNTH.2.18",
+      "DECON.1.05",
+      "DECON.1.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Bass, pp. 101-102",
+      "Puckette 2006, 'Periodic signals', pp. 12-15"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SPECTRUM, C-METER: three bass presets are split into sub and everything above; the learner mutes each part and answers which carries the pitch and which the character (C-QUIZ)."
+    },
+    {
+     "id": "DECON.2.02",
+     "title": "Recipe: sub bass",
+     "teaches": "A sine or near-sine sits under everything; a touch of drive or an octave layer is what lets it be heard where there is no sub. Mono and a clean start keep it from fighting the kick.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "DESIGN.2.02",
+      "DESIGN.2.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sub-Bass, pp. 103-104"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then tunes the octave, adds the edge (drive or a second harmonic), sets attack and release against clicks, and checks mono on the correlation meter (C-METER); each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.03",
+     "title": "Recipe: 808-style bass",
+     "teaches": "A long sine with a fast pitch drop at the front reads as both a drum hit and a held note; glide between notes and saturation make it move and reach small speakers.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "DESIGN.2.22",
+      "SYNTH.4.05",
+      "SYNTH.9.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354",
+      "Pejrolo and Metcalfe 2017, 'Other LFO and EG applications', pp. 73-74",
+      "Pejrolo and Metcalfe 2017, 'Portamento/glissando', pp. 86-87"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch envelope, sets the length, turns on glide, then saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.04",
+     "title": "Recipe: reese",
+     "teaches": "Two or more saws detuned against each other beat and phase, which is the reese's slow moving roughness; a low-pass and drive shape it, and the sub is split off so the beating stays above it.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "SYNTH.2.07",
+      "SYNTH.9.01",
+      "DESIGN.2.12"
+     ],
+     "sources": [
+      "Snoman 2009, 'Practical applications (detuning two saws)', pp. 25-26",
+      "Pejrolo and Metcalfe 2017, 'Unison/voice stacking', p. 86",
+      "Snoman 2009, ch. 18 The Bass, pp. 353-355"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the detuned second voice, unison count and spread, the filter, drive, then the sub split (C-SPECTRO shows the beating); each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.05",
+     "title": "Recipe: acid bass",
+     "teaches": "A resonant low-pass whose cutoff is pushed by an envelope, with accents and glide on some notes, makes the squelch: the resonance rings where the envelope throws it.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "SYNTH.3.02",
+      "SYNTH.4.04",
+      "DESIGN.2.07"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Low-pass filter (resonance)', pp. 61-63",
+      "Snoman 2009, 'Modifiers (filter envelope)', p. 23",
+      "Snoman 2009, ch. 4 TB303, pp. 104-105"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the low-pass, resonance, filter envelope amount and decay, velocity-to-cutoff accents, then glide on overlapped notes; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.06",
+     "title": "Recipe: wobble bass",
+     "teaches": "An LFO locked to the tempo moves the cutoff, so the rhythm comes from modulation rather than notes; the LFO's shape decides whether it pumps, bounces or snaps.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "SYNTH.5.02",
+      "SYNTH.5.04",
+      "DESIGN.2.15"
+     ],
+     "sources": [
+      "Snoman 2009, 'Low-frequency oscillator', p. 24",
+      "Snoman 2009, 'Customizing sounds (sync to tempo)', pp. 83-84",
+      "Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the filter, the synced LFO, its shape, its depth, then a macro that changes the rate; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.07",
+     "title": "Recipe: growl bass",
+     "teaches": "A fast, uneven movement of a vocal-like peak or FM amount over a distorted source reads as a growl; distortion after the movement spreads it into the upper harmonics.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "SYNTH.7.36",
+      "SYNTH.8.04",
+      "SYNTH.10.01"
+     ],
+     "sources": [
+      "Yamaha VL1 Getting Started manual (the maker's view), pp. 12, 40",
+      "Pejrolo and Metcalfe 2017, 'How FM works', pp. 141-143",
+      "Pejrolo and Metcalfe 2017, 'Distortion', p. 76"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the FM or warp source, the fast modulation, the filter or vowel peak it moves, then distortion and a high-pass to clear the low end; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.08",
+     "title": "Recipe: FM bass",
+     "teaches": "One oscillator modulating another at a whole-number ratio stays in tune while adding harmonics; an envelope on the FM amount makes the note bite then settle.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "SYNTH.8.04",
+      "DESIGN.2.17",
+      "METHODS.2.11"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'How FM works', pp. 141-143",
+      "Pejrolo and Metcalfe 2017, 'Sonic Categories and FM Patches: Bass; Mixing the FM Bass', pp. 154-159",
+      "Chowning 1973, 'Dynamic spectra', pp. 526, 529, 531"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the modulator at the analysed ratio, the FM amount, an envelope on that amount, then a filter; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.09",
+     "title": "Recipe: funk-style analogue bass",
+     "teaches": "A short filter envelope on a saw or square gives each note a rounded thump; mono with retriggering keeps fast lines tight.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "DESIGN.2.05",
+      "SYNTH.4.04",
+      "SYNTH.9.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Moog Bass, pp. 104",
+      "Snoman 2009, 'Modifiers (filter envelope)', p. 23",
+      "Pejrolo and Metcalfe 2017, 'The road to polyphony', pp. 15-19"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then picks the wave, sets the low-pass, the filter envelope's decay and amount, mono retrigger, then velocity to cutoff; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.10",
+     "title": "Recipe: morphing wavetable bass",
+     "teaches": "Moving the wave itself (table position, warp or pulse width) changes the timbre while pitch and level stay put, which keeps a long note alive.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "SYNTH.2.09",
+      "DESIGN.2.19"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Wavetable synthesis', pp. 59-60",
+      "Pejrolo and Metcalfe 2017, 'Electronic Bass Using Wavetable Synthesis', pp. 310-312"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a plain table (our own, not the preset's), then sets the starting position, adds an envelope or LFO on position, then warp; the analyser shows the preset's table only as a picture to match by ear, never copied; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.11",
+     "title": "Recipe: layered bass: clean sub, moving mid",
+     "teaches": "Splitting a bass into a clean mono sub and a filtered, moving mid layer lets each job be done without spoiling the other; the crossover and phase decide whether they join.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "DESIGN.2.23",
+      "FX.7.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Generic Bass Guidelines, pp. 108-109",
+      "Senior 2011, 18.2, p. 264"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine for the sub and a saw for the mid, then sets the sub, high-passes the mid above it, aligns phase, and checks mono below the split; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.12",
+     "title": "Recipe: dub bass",
+     "teaches": "A round, dark tone with little above the low mids and a soft attack sits under a dub mix; the filter is low and nearly still.",
+     "does": "synth",
+     "requires": [
+      "DECON.2.01",
+      "DESIGN.2.28",
+      "SYNTH.4.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 16 Trip-Hop (bass), pp. 325-326",
+      "Pejrolo and Metcalfe 2017, 'Envelope generators', pp. 71-73"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine or triangle, then sets the wave, a low cutoff, a soft attack and short release, then gentle saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.2.13",
+     "title": "Checkpoint: which bass recipe is it?",
+     "teaches": "Hear a bass you have not rebuilt and name its source, its main movement and the order you would rebuild it in.",
+     "does": "quiz",
+     "requires": [
+      "DECON.2.02",
+      "DECON.2.04",
+      "DECON.2.05",
+      "DECON.2.06"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-QUIZ, C-ABX: by-ear questions on unseen bass presets; code checks against the analyser's readings."
+    }
+   ]
+  },
+  {
+   "id": "DECON.3",
+   "title": "Leads",
+   "summary": "Leads rebuilt from the owner's presets: what makes a lead cut through, then one recipe per sound.",
+   "interactive": "Each recipe plays the owner's lead preset over a short loop and rebuilds it in the stepper; leads with glide or vibrato are judged on a played phrase, not a held note. The spectrum shows where the lead sits against the loop, and the match score is taken on the phrase.",
+   "lessons": [
+    {
+     "id": "DECON.3.01",
+     "title": "What makes a lead cut through",
+     "teaches": "Leads cut through with energy in the upper mids, a clear attack and some movement on held notes; they are usually mono or narrow at the centre.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.3.01",
+      "DECON.1.05",
+      "DECON.1.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Leads, pp. 109-111"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SPECTRUM: three lead presets are played over the same loop; the learner marks where each sits in the spectrum and which part makes it audible (C-QUIZ)."
+    },
+    {
+     "id": "DECON.3.02",
+     "title": "Recipe: funk-style mono synth lead",
+     "teaches": "One voice at a time with glide on overlapped notes makes slides between notes, and a fast filter envelope gives each note a bite; together they make a line sound played rather than sequenced.",
+     "does": "synth",
+     "requires": [
+      "DECON.3.01",
+      "SYNTH.9.02",
+      "SYNTH.9.03",
+      "SYNTH.4.04",
+      "DESIGN.3.11"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'The road to polyphony', pp. 15-19",
+      "Pejrolo and Metcalfe 2017, 'Portamento/glissando', pp. 86-87",
+      "Snoman 2009, 'Modifiers (filter envelope)', p. 23"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then picks and mixes the waves, sets the low-pass, the filter envelope, mono and legato, glide time, then pitch-bend range and vibrato on the wheel; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.3.03",
+     "title": "Recipe: supersaw lead",
+     "teaches": "Many detuned saws spread in stereo sound wide and thick because their slight pitch differences keep shifting against each other; a centre voice keeps the pitch clear.",
+     "does": "synth",
+     "requires": [
+      "DECON.3.01",
+      "SYNTH.9.10",
+      "SYNTH.9.11",
+      "DESIGN.3.03"
+     ],
+     "sources": [
+      "Szabo 2010, 'The super saw', pp. 7-8",
+      "Szabo 2010, 'Detune', pp. 8-12",
+      "Snoman 2009, ch. 4 Euphoric Trance Lead, pp. 111-112"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds unison voices, detune, stereo spread, a high-pass, then chorus and reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.3.04",
+     "title": "Recipe: hollow square lead",
+     "teaches": "A square or narrow pulse has only odd harmonics, which sounds hollow; moving the pulse width keeps it alive without changing the note.",
+     "does": "synth",
+     "requires": [
+      "DECON.3.01",
+      "SYNTH.8.03",
+      "SYNTH.2.14"
+     ],
+     "sources": [
+      "Puckette 2006, 'Timbre stretching', pp. 37-43",
+      "Puckette 2006, 'Fourier series of the elementary waveforms', pp. 302-305"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a square, then sets the pulse width, a gentle low-pass, an LFO on width, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.3.05",
+     "title": "Recipe: sync screech lead",
+     "teaches": "Hard sync makes a moving peak that tears as the synced oscillator's pitch sweeps; distortion after it makes the tear scream.",
+     "does": "synth",
+     "requires": [
+      "DECON.3.01",
+      "SYNTH.8.02",
+      "SYNTH.8.07",
+      "DESIGN.3.12"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Oscillator sync', pp. 88-89",
+      "Puckette 2006, 'Movable ring modulation', pp. 156-157",
+      "Pejrolo and Metcalfe 2017, 'Oscillator Sync', pp. 88-89"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then turns on sync, sets the sync amount, sweeps it with an envelope or LFO, then distortion; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.3.06",
+     "title": "Recipe: soft sine lead",
+     "teaches": "A near-sine with a gentle attack and a delayed vibrato reads as a soft, sung line; there is little to hide behind, so tuning and vibrato rate matter most.",
+     "does": "synth",
+     "requires": [
+      "DECON.3.01",
+      "DESIGN.3.13",
+      "SYNTH.7.35"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 17 Melodic Leads, pp. 336-337",
+      "Yamaha VL1 Owners Manual Part 2 (the maker's view), pp. 69, 135-136"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds a touch of triangle or drive, the attack, delayed vibrato, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.3.07",
+     "title": "Recipe: breathy lead",
+     "teaches": "Noise tied to the note's envelope sounds like breath, and a mod-wheel route that brings in noise and vibrato together makes it expressive.",
+     "does": "synth",
+     "requires": [
+      "DECON.3.01",
+      "DESIGN.3.14",
+      "SYNTH.7.37"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Pitch Bend/Modulation Wheel', pp. 89-90",
+      "Yamaha VL1 Getting Started manual (the maker's view), p. 40"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine or triangle, then adds filtered noise on the amp envelope, the wheel route, delayed vibrato, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.3.08",
+     "title": "Recipe: vocal formant lead",
+     "teaches": "Vowel-like peaks over a bright source make a lead sound like it is singing; moving the peaks changes the vowel.",
+     "does": "synth",
+     "requires": [
+      "DECON.3.01",
+      "DESIGN.3.18",
+      "METHODS.7.08"
+     ],
+     "sources": [
+      "Farnell 2010, '52 Mammals: The Vocal Tract; Human Vowels', pp. 581-585",
+      "Puckette 2006, 'Designer spectra', pp. 147-148"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the vowel filter, picks the vowel, moves it with an envelope or LFO, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.3.09",
+     "title": "Recipe: distorted lead",
+     "teaches": "Distortion adds harmonics in proportion to level, so the lead gets brighter and denser as it gets louder; a filter before or after decides how harsh it is.",
+     "does": "synth",
+     "requires": [
+      "DECON.3.01",
+      "DESIGN.3.06",
+      "SYNTH.10.01",
+      "SYNTH.8.15"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Distorted Leads, pp. 114-115",
+      "Pejrolo and Metcalfe 2017, 'Distortion', p. 76",
+      "Snoman 2009, 'Customizing sounds', pp. 82-83"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the source, the filter, the distortion type and drive, then the filter after it; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.3.10",
+     "title": "Recipe: acid lead",
+     "teaches": "The acid recipe played higher: resonance and an envelope on cutoff, with accents and slides, cut through as a lead because the resonant peak sits in the upper mids.",
+     "does": "synth",
+     "requires": [
+      "DECON.3.01",
+      "DESIGN.3.05",
+      "DECON.2.05"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 TB303 Leads, pp. 114"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw or square, then sets resonance, the filter envelope, accents, glide, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.3.11",
+     "title": "Checkpoint: one melody, four leads",
+     "teaches": "Play one melody through four lead recipes and say which decision makes each one cut through.",
+     "does": "quiz",
+     "requires": [
+      "DECON.3.02",
+      "DECON.3.03",
+      "DECON.3.05",
+      "DECON.3.07"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-QUIZ, C-ABX, C-SPECTRUM: by-ear and by-spectrum questions; code checks against the recipes' readings."
+    }
+   ]
+  },
+  {
+   "id": "DECON.4",
+   "title": "Plucks and keys",
+   "summary": "Plucks, keys, organs and bells rebuilt from the owner's presets.",
+   "interactive": "Plucks and keys are judged on short repeated notes and chords, where the attack and decay decide the match. The stepper shows the envelope over time beside the spectrum (C-SPECTRO), so the falling brightness of each recipe can be seen as well as heard.",
+   "lessons": [
+    {
+     "id": "DECON.4.01",
+     "title": "Brightness that falls",
+     "teaches": "Plucks, keys and bells share a quick start and a fall: in most of them the bright partials die first, so the sound darkens as it fades.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.01",
+      "SYNTH.4.02",
+      "DECON.1.05",
+      "DECON.1.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Plucked Leads, pp. 112-114",
+      "Pejrolo and Metcalfe 2017, 'Envelope generators', pp. 71-73"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SPECTRO: three presets are shown as spectrograms; the learner marks where the brightness falls and picks which module makes it (C-QUIZ)."
+    },
+    {
+     "id": "DECON.4.02",
+     "title": "Recipe: pluck",
+     "teaches": "A short filter envelope makes the brightness fall faster than the level, which reads as a plucked note; resonance and velocity to the envelope decide how sharp it is.",
+     "does": "synth",
+     "requires": [
+      "DECON.4.01",
+      "SYNTH.4.04",
+      "DESIGN.5.02"
+     ],
+     "sources": [
+      "Snoman 2009, 'Modifiers (filter envelope)', p. 23"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the low-pass, filter envelope decay and amount, amp decay, resonance, then velocity to envelope; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.4.03",
+     "title": "Recipe: pluck with echoes",
+     "teaches": "A tempo-synced delay fills the gaps between short notes, so a dry pluck becomes a moving line; filtering the echoes keeps them behind the dry note.",
+     "does": "synth",
+     "requires": [
+      "DECON.4.02",
+      "DESIGN.5.03",
+      "SYNTH.10.05"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Echo', pp. 77-78"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the pluck recipe, then adds the delay time from the tempo, feedback, a filter on the echoes, then stereo; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.4.04",
+     "title": "Recipe: electric-piano keys",
+     "teaches": "An FM pair whose amount falls after the strike gives a bright 'tine' at the start and a rounder tone after; hitting harder raises the amount.",
+     "does": "synth",
+     "requires": [
+      "DECON.4.01",
+      "METHODS.2.14",
+      "DESIGN.5.05"
+     ],
+     "sources": [
+      "Chowning 1973, 'Brass-like tones', p. 532",
+      "Pejrolo and Metcalfe 2017, 'Electric Pianos; Mixing the FM Electric Piano', pp. 159-163"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the modulator ratio, an envelope on the FM amount, velocity to amount, then tremolo or chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.4.05",
+     "title": "Recipe: organ",
+     "teaches": "Sines at fixed harmonic steps, mixed by level like drawbars, with an envelope that switches on and off, make an organ; a fast vibrato or rotary effect adds movement.",
+     "does": "synth",
+     "requires": [
+      "DECON.4.01",
+      "DESIGN.5.07",
+      "SYNTH.4.02"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Organs', pp. 168-173",
+      "Pejrolo and Metcalfe 2017, 'Envelope generators', pp. 71-73"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the harmonic layers and their levels, an on-off envelope, key click, then vibrato or rotary; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.4.06",
+     "title": "Recipe: bell",
+     "teaches": "Partials that do not line up as harmonics sound metallic; giving the higher ones shorter decays makes the strike and the long hum of a bell.",
+     "does": "synth",
+     "requires": [
+      "DECON.4.01",
+      "DESIGN.5.08",
+      "METHODS.2.18"
+     ],
+     "sources": [
+      "Farnell 2010, '29 Telephone Bell: Model; Spectral Analysis', pp. 368-375",
+      "Chowning 1973, 'Bell-like tones', p. 533"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds FM at a non-whole ratio, a long decay, a faster decay on the FM amount, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.4.07",
+     "title": "Recipe: mallet",
+     "teaches": "A short strike with a few strong partials and a quick decay reads as wood or a bar being hit; the ratio decides wood or metal.",
+     "does": "synth",
+     "requires": [
+      "DECON.4.01",
+      "DESIGN.5.06"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Mallets; Mixing the FM Mallets', pp. 163-166"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the FM ratio, a short amount envelope, a short amp decay, then a little room; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.4.08",
+     "title": "Recipe: physical-model pluck",
+     "teaches": "A burst of noise into a tuned delay loop rings at the loop's pitch and darkens as it decays, which is how a plucked string behaves.",
+     "does": "synth",
+     "requires": [
+      "DECON.4.01",
+      "DESIGN.5.04"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Percussive Pluck Patches; Compositional Considerations', pp. 269-275"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a noise burst, then adds the tuned loop, its feedback, the damping filter, then the body; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.4.09",
+     "title": "Recipe: arpeggiated pluck",
+     "teaches": "Fast repeated short notes from an arpeggiator turn a chord into rhythm; gate length and swing decide whether it bounces or drives.",
+     "does": "synth",
+     "requires": [
+      "DECON.4.02",
+      "SYNTH.7.27"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Arpeggiator', p. 88"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the pluck recipe, then sets the arpeggiator rate, pattern, gate length, swing, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.4.10",
+     "title": "Recipe: ring-modulated metal",
+     "teaches": "Multiplying two tones gives sum and difference partials that are not harmonic, which reads as metal; the second tone's pitch decides how harsh.",
+     "does": "synth",
+     "requires": [
+      "DECON.4.01",
+      "DESIGN.5.09",
+      "SYNTH.8.05"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Ring Modulation', pp. 84-85",
+      "Pejrolo and Metcalfe 2017, 'Ring modulation', pp. 84-85"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the ring modulator, the second tone's pitch, a short decay, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.4.11",
+     "title": "Checkpoint: pluck, key or bell?",
+     "teaches": "From a spectrogram and a listen, name each unseen sound's family and the module that makes its brightness fall.",
+     "does": "quiz",
+     "requires": [
+      "DECON.4.02",
+      "DECON.4.04",
+      "DECON.4.06"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-QUIZ, C-SPECTRO: by-ear and by-picture questions on unseen presets; code checks against the analyser's readings."
+    }
+   ]
+  },
+  {
+   "id": "DECON.5",
+   "title": "Pads and textures",
+   "summary": "Pads, drones and textures rebuilt from the owner's presets, where slow modulation is most of the recipe.",
+   "interactive": "Pads are judged on held chords lasting several seconds, so the stepper scores movement over time, not just one frame. The modulation step shows every slow source and its targets moving together (C-FLOW), and the match score is taken across the whole hold.",
+   "lessons": [
+    {
+     "id": "DECON.5.01",
+     "title": "What a pad is for",
+     "teaches": "Pads fill space behind other parts: slow attacks, long releases, width and slow movement keep them present without drawing the ear.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.01",
+      "SYNTH.4.01",
+      "DECON.1.05",
+      "DECON.1.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Pads, pp. 88-91",
+      "Pejrolo and Metcalfe 2017, 'Envelope generators', pp. 71-73"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-FLOW: three pad presets are played under a loop; the learner mutes width, movement and release in turn and says which one the pad needs most (C-QUIZ)."
+    },
+    {
+     "id": "DECON.5.02",
+     "title": "Recipe: warm analogue pad",
+     "teaches": "Detuned saws through a gentle low-pass with slow attack and release sound warm because the top is soft and the beating is slow.",
+     "does": "synth",
+     "requires": [
+      "DECON.5.01",
+      "DESIGN.4.07",
+      "SYNTH.9.01"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Pads; Sequencing and Production Techniques for Analog Pads; Mixing Subtractive Pads', pp. 131-136",
+      "Pejrolo and Metcalfe 2017, 'Unison/voice stacking', p. 86"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds unison and detune, the low-pass, slow amp envelope, then chorus and reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.5.03",
+     "title": "Recipe: string pad",
+     "teaches": "Saws with a slow attack, a little vibrato and chorus suggest a bowed section because many slightly different players blur into one.",
+     "does": "synth",
+     "requires": [
+      "DECON.5.01",
+      "DESIGN.4.06"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Sound Design 4.2 - 1980s Classic Synth Strings', pp. 120"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the second detuned saw, the attack, delayed vibrato, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.5.04",
+     "title": "Recipe: evolving pad",
+     "teaches": "Several slow LFOs and envelopes on table position, filter and pan at rates that do not line up keep the sound from repeating.",
+     "does": "synth",
+     "requires": [
+      "DECON.5.01",
+      "DESIGN.4.20",
+      "SYNTH.6.04"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a plain table (our own), then adds slow movement on position, filter and pan one at a time, sets rates that do not line up, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.5.05",
+     "title": "Recipe: swirling pad",
+     "teaches": "A phaser or flanger sweeping slowly moves notches through the spectrum, which sounds like the pad is turning.",
+     "does": "synth",
+     "requires": [
+      "DECON.5.01",
+      "DESIGN.4.04",
+      "SYNTH.10.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Swirling Pads, pp. 91-92",
+      "Pejrolo and Metcalfe 2017, 'Phaser; chorus and flanger', pp. 83-84"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the pad, adds the phaser or flanger, its rate, feedback, then stereo; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.5.06",
+     "title": "Recipe: choir pad",
+     "teaches": "Vowel peaks over a detuned source with slow movement between vowels read as many voices.",
+     "does": "synth",
+     "requires": [
+      "DECON.5.01",
+      "DESIGN.4.22",
+      "METHODS.7.08"
+     ],
+     "sources": [
+      "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585",
+      "Puckette 2006, 'Designer spectra', pp. 147-148"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds unison, the vowel filter, a slow vowel movement, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.5.07",
+     "title": "Recipe: aggressive wavetable pad",
+     "teaches": "Scanning a bright table with distortion and a resonant filter makes a pad that pushes forward instead of sitting back.",
+     "does": "synth",
+     "requires": [
+      "DECON.5.01",
+      "DESIGN.4.17",
+      "METHODS.4.09"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Creating an Aggressive Pad Patch With a Wavetable Synthesizer', pp. 301-309",
+      "Pejrolo and Metcalfe 2017, ''Advanced' wavetable synthesis', p. 297"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a plain table (our own), then adds the position scan, the filter, distortion, then width; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.5.08",
+     "title": "Recipe: gated pad",
+     "teaches": "A tempo-synced volume pattern chops a held pad into rhythm while the harmony stays still.",
+     "does": "synth",
+     "requires": [
+      "DECON.5.01",
+      "SYNTH.5.04",
+      "FX.9.05"
+     ],
+     "sources": [
+      "Snoman 2009, 'Customizing sounds (sync to tempo)', pp. 83-84",
+      "Senior 2011, 10.3 'Tempo-driven balancing', pp. 169-170"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the warm pad recipe, then adds a synced LFO or step shape on volume, its pattern, smoothing, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.5.09",
+     "title": "Recipe: noise atmosphere",
+     "teaches": "Filtered noise with slow sweeps of a resonant band reads as air or wind; the resonance gives it a faint pitch.",
+     "does": "synth",
+     "requires": [
+      "DECON.5.01",
+      "DESIGN.4.23",
+      "SYNTH.2.04"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Colored noises', pp. 102-104",
+      "Pejrolo and Metcalfe 2017, 'Noise', pp. 57-59"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then picks the noise colour, a band-pass, resonance, a slow sweep, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.5.10",
+     "title": "Recipe: granular texture",
+     "teaches": "Many tiny overlapping grains from a recording blur it into a cloud; grain size, spray and pitch decide grainy or smooth.",
+     "does": "synth",
+     "requires": [
+      "DECON.5.01",
+      "DESIGN.4.19",
+      "GRAIN.3.21"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Building Granular Synthesizer Pads', pp. 318-324",
+      "Roads 2001, Microsound, ch. 3, 'Parameters of Granular Synthesis', pp. 99-107"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a recording the learner made, then sets grain size, density, position spray, pitch spread, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.5.11",
+     "title": "Recipe: drone that never repeats",
+     "teaches": "Slow modulators stacked on each other, at rates that never line up, keep a single held note changing for minutes.",
+     "does": "synth",
+     "requires": [
+      "DECON.5.01",
+      "DESIGN.11.02",
+      "SYNTH.5.10"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Multiple LFOs?', p. 71"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine and a saw, then adds a slow LFO on filter, a slower one on its rate, movement on pan and table, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.5.12",
+     "title": "Checkpoint: name the movement",
+     "teaches": "Hear an unseen pad and name its slow movements and what each one moves.",
+     "does": "quiz",
+     "requires": [
+      "DECON.5.02",
+      "DECON.5.04",
+      "DECON.5.05"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-QUIZ, C-SPECTRO: by-ear questions with the spectrogram as a hint; code checks against the analyser's routings."
+    }
+   ]
+  },
+  {
+   "id": "DECON.6",
+   "title": "Stabs and brass",
+   "summary": "Short chordal hits and brass-like swells rebuilt from the owner's presets.",
+   "interactive": "Stabs are judged on short chords in a loop, where the attack and the first hundred milliseconds carry most of the match. Brass recipes are judged on swelling notes, so the stepper shows level and brightness rising together.",
+   "lessons": [
+    {
+     "id": "DECON.6.01",
+     "title": "Short, loud and chordal",
+     "teaches": "Stabs are chords with a fast attack and short body; brass-like sounds get brighter as they get louder. Both are mostly decided by the first moments of the note.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5.11",
+      "SYNTH.4.10",
+      "DECON.1.05",
+      "DECON.1.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13 Chords, pp. 279-280",
+      "Puckette 2006, 'Subtractive synthesis', p. 250"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SPECTRO: two stab and two brass presets are shown in their first half second; the learner marks what changes first (C-QUIZ)."
+    },
+    {
+     "id": "DECON.6.02",
+     "title": "Recipe: chord stab",
+     "teaches": "A short amp envelope on a bright chord, with a quick filter fall, gives a hit that leaves room straight after.",
+     "does": "synth",
+     "requires": [
+      "DECON.6.01",
+      "DESIGN.5.11",
+      "SYNTH.4.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13 Chords, pp. 279-280",
+      "Pejrolo and Metcalfe 2017, 'Envelope generators', pp. 71-73"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the chord voicing, amp decay, filter envelope, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.6.03",
+     "title": "Recipe: dub chord",
+     "teaches": "A short chord into a delay with a filter inside the feedback loop makes echoes that darken and blur as they repeat.",
+     "does": "synth",
+     "requires": [
+      "DECON.6.01",
+      "DESIGN.5.12",
+      "FX.4.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 2 'Digital delay', p. 55"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the chord stab recipe, then adds the delay, feedback, the filter in the loop, then a throw on a macro; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.6.04",
+     "title": "Recipe: brass stab",
+     "teaches": "Brightness tied to loudness, through an envelope on FM amount or on cutoff, is what makes a synth sound brassy.",
+     "does": "synth",
+     "requires": [
+      "DECON.6.01",
+      "METHODS.2.13",
+      "DESIGN.3.17"
+     ],
+     "sources": [
+      "Chowning 1973, 'Brass-like tones', pp. 531-532",
+      "Pejrolo and Metcalfe 2017, 'Strings and Brass', pp. 136-137"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the filter, an envelope on cutoff that tracks the amp, a slight pitch scoop, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.6.05",
+     "title": "Recipe: brass swell",
+     "teaches": "A slow attack on both level and brightness, with velocity or pressure driving both, makes a brass swell that grows into the note.",
+     "does": "synth",
+     "requires": [
+      "DECON.6.04",
+      "SYNTH.4.10",
+      "SYNTH.7.30"
+     ],
+     "sources": [
+      "Puckette 2006, 'Subtractive synthesis', p. 250",
+      "Yamaha VL1 Getting Started manual (the maker's view), pp. 12, 40"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the brass stab recipe, then slows the attacks, routes pressure or the wheel to cutoff and level, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.6.06",
+     "title": "Recipe: hoover",
+     "teaches": "Detuned, pulse-width-moved saws with a pitch dip at the start and glide between notes make the hoover's lurching, smeared sound.",
+     "does": "synth",
+     "requires": [
+      "DECON.6.01",
+      "DESIGN.3.08",
+      "SYNTH.9.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Hoovers, pp. 115-116",
+      "Pejrolo and Metcalfe 2017, 'Portamento/glissando', pp. 86-87"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds detuned voices, pulse or warp movement, a pitch envelope dip, glide, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.6.07",
+     "title": "Recipe: rave stab",
+     "teaches": "A stack of detuned saws holding a chord shape, often with fifths, played as one note, moves the whole chord with every key.",
+     "does": "synth",
+     "requires": [
+      "DECON.6.01",
+      "METHODS.1.29",
+      "SYNTH.9.01"
+     ],
+     "sources": [
+      "Szabo 2010, 'Conclusions; discussion', pp. 23-27",
+      "Pejrolo and Metcalfe 2017, 'Unison/voice stacking', p. 86"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the chord-shape oscillators, unison and detune, a short envelope, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.6.08",
+     "title": "Recipe: layered stab",
+     "teaches": "A stab built from layers, each with one job (attack, body, air), gets more weight than any one layer can.",
+     "does": "synth",
+     "requires": [
+      "DECON.6.02",
+      "DESIGN.1.19",
+      "DESIGN.7.17"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Timbre Effects, pp. 79-80"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the chord stab recipe, then adds an attack layer, a body layer, an air layer, then balances and glues them; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.6.09",
+     "title": "Checkpoint: stab or brass?",
+     "teaches": "Hear unseen short sounds and say whether brightness follows loudness and how the attack is shaped.",
+     "does": "quiz",
+     "requires": [
+      "DECON.6.02",
+      "DECON.6.04",
+      "DECON.6.06"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-QUIZ, C-ABX: by-ear questions; code checks against the analyser's envelope readings."
+    }
+   ]
+  },
+  {
+   "id": "DECON.7",
+   "title": "Effects and transitions",
+   "summary": "Risers, falls, impacts, sweeps and other movement sounds rebuilt from the owner's presets.",
+   "interactive": "These recipes are judged over their whole length against a bar grid, because what matters is how they move in time. The stepper scores the shape of pitch, brightness and level over time, and the final step places the sound in a short build to check it lands on the beat.",
+   "lessons": [
+    {
+     "id": "DECON.7.01",
+     "title": "Sounds that move a track along",
+     "teaches": "Transition sounds are mostly a single movement in pitch, brightness or level over a set number of bars, ending on or just before a downbeat.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.01",
+      "DESIGN.7.12",
+      "DECON.1.05",
+      "DECON.1.07"
+     ],
+     "sources": [
+      "Farnell 2010, '6.1 Attack; Transient and Rise Time', pp. 89-90",
+      "Snoman 2009, ch. 4 Rising Speed/Filter FX, pp. 120"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SPECTRO: three transition presets are drawn as curves of pitch, brightness and level; the learner matches each curve to its sound (C-QUIZ)."
+    },
+    {
+     "id": "DECON.7.02",
+     "title": "Recipe: noise riser",
+     "teaches": "White noise through a band-pass or high-pass swept upward, with the level rising, reads as building energy.",
+     "does": "synth",
+     "requires": [
+      "DECON.7.01",
+      "DESIGN.7.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Rising Speed/Filter FX, pp. 120"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the filter, the sweep's length in bars, its curve, the level rise, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.7.03",
+     "title": "Recipe: pitch riser",
+     "teaches": "A pitch envelope or LFO rising over bars, often on detuned saws, makes a rise you can tune to the key.",
+     "does": "synth",
+     "requires": [
+      "DECON.7.01",
+      "SYNTH.4.05",
+      "SYNTH.4.09"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Other LFO and EG applications', pp. 73-74",
+      "Puckette 2006, 'Examples', pp. 106-107"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the pitch rise, its length and curve, unison, then the filter; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.7.04",
+     "title": "Recipe: downlifter",
+     "teaches": "The riser turned around: falling pitch, closing filter and fading level release the energy after a drop.",
+     "does": "synth",
+     "requires": [
+      "DECON.7.01",
+      "DESIGN.7.13"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Falling Speed/Filter FX, pp. 120-121"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the falling filter, the falling pitch, the fade, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.7.05",
+     "title": "Recipe: impact",
+     "teaches": "A hit is a fast attack, a body and a tail, often from separate layers; the low layer gives weight and the noise layer gives the crack.",
+     "does": "synth",
+     "requires": [
+      "DECON.7.01",
+      "DESIGN.7.01",
+      "DESIGN.7.17"
+     ],
+     "sources": [
+      "Farnell 2010, '6.1 Attack; Transient and Rise Time', pp. 89-90"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch-dropping low layer, a noise burst, the tail, then compression; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.7.06",
+     "title": "Recipe: sub drop",
+     "teaches": "A sine falling in pitch over a beat or two carries weight into a section without needing a drum.",
+     "does": "synth",
+     "requires": [
+      "DECON.7.01",
+      "DESIGN.7.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then sets the start and end pitch, the fall's curve and length, then saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.7.07",
+     "title": "Recipe: filter sweep",
+     "teaches": "A filter opening or closing over bars on a rich sound is the simplest transition; its slope and resonance decide how dramatic it is.",
+     "does": "synth",
+     "requires": [
+      "DECON.7.01",
+      "DESIGN.7.14",
+      "FX.1.19"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sweeps, pp. 121",
+      "Puckette 2006, 8.3.9 'Time-varying coefficients', pp. 245-246"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw chord, then adds the filter, its sweep length, resonance, then a synced curve; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.7.08",
+     "title": "Recipe: whoosh",
+     "teaches": "Noise whose filter and level rise and fall together, with a stereo pan across, reads as something passing by.",
+     "does": "synth",
+     "requires": [
+      "DECON.7.01",
+      "DESIGN.7.15"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Swoosh FX, pp. 122"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the band-pass movement, the level curve, the pan, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.7.09",
+     "title": "Recipe: zap",
+     "teaches": "A very fast, deep pitch fall turns a tone into a zap; how fast and how far it falls decides laser or blip.",
+     "does": "synth",
+     "requires": [
+      "DECON.7.01",
+      "DESIGN.7.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Zap FX, pp. 119"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch envelope, its depth and decay, then a short delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.7.10",
+     "title": "Recipe: dub siren",
+     "teaches": "An LFO on pitch, played by hand into a feedback delay, makes a siren whose echoes stack up.",
+     "does": "synth",
+     "requires": [
+      "DECON.7.01",
+      "DESIGN.9.16",
+      "SYNTH.5.03"
+     ],
+     "sources": [
+      "Snoman 2009, 'Low-frequency oscillator', pp. 24-25"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine or square, then adds the pitch LFO, its rate on a macro, the delay, then feedback; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.7.11",
+     "title": "Recipe: reverse swell",
+     "teaches": "A sound played backwards, or a reverb tail reversed, grows into the next hit and pulls the ear toward it.",
+     "does": "synth",
+     "requires": [
+      "DECON.7.01",
+      "DESIGN.7.16",
+      "SAMPLE.5.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 6 'Sample reversing', p. 146"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the impact recipe, then bounces the hit, adds reverb, reverses it, then lines up its end with the downbeat; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.7.12",
+     "title": "Checkpoint: riser, hit and fall that belong together",
+     "teaches": "Build a riser, an impact and a fall from the recipes so they share key and timing, and place them around a drop.",
+     "does": "project",
+     "requires": [
+      "DECON.7.02",
+      "DECON.7.04",
+      "DECON.7.05"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-STUDIO: code checks the lengths in bars, the pitch against the key and that the hit lands on the downbeat; the learner judges whether they belong together."
+    }
+   ]
+  },
+  {
+   "id": "DECON.8",
+   "title": "Drums from a synth",
+   "summary": "Kicks, snares, claps, hats and percussion rebuilt from the owner's drum presets.",
+   "interactive": "Drum recipes are judged on single hits and then in a groove (C-GRID), because a hit that matches alone can still feel wrong in a pattern. The stepper zooms into the first fifty milliseconds, where most of a drum's match is decided.",
+   "lessons": [
+    {
+     "id": "DECON.8.01",
+     "title": "A drum is a hit",
+     "teaches": "Synth drums are short events: a fast pitch fall, a burst of noise, or both, with the body and tail decided by decay times.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.6.01",
+      "SYNTH.14.01",
+      "DECON.1.05",
+      "DECON.1.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Drums, pp. 92-93"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-SCOPE: three drum presets are frozen on the scope; the learner marks the click, the body and the tail (C-QUIZ)."
+    },
+    {
+     "id": "DECON.8.02",
+     "title": "Recipe: synth kick",
+     "teaches": "A sine with a fast pitch fall reads as a kick; how far and how fast it falls decides punch, and the tail's length decides how it sits with the bass.",
+     "does": "synth",
+     "requires": [
+      "DECON.8.01",
+      "DESIGN.6.02",
+      "DESIGN.6.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Kick Drums, pp. 93-95"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch envelope's depth and time, the amp decay, then saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.8.03",
+     "title": "Recipe: kick click",
+     "teaches": "A very short burst of noise or a high blip at the front gives a kick definition on small speakers.",
+     "does": "synth",
+     "requires": [
+      "DECON.8.02",
+      "DESIGN.6.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Kick Drums, pp. 93-95"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the synth kick recipe, then adds the click layer, its length and filter, then the balance with the body; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.8.04",
+     "title": "Recipe: snare",
+     "teaches": "A tuned tone for the body and a burst of filtered noise for the wires, with different decays, make a snare.",
+     "does": "synth",
+     "requires": [
+      "DECON.8.01",
+      "DESIGN.6.06"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Snare Drums, pp. 95-96"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch drop, the noise layer, its filter, both decays, then a short room; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.8.05",
+     "title": "Recipe: clap",
+     "teaches": "Several quick noise bursts a few milliseconds apart, then a short tail, read as many hands.",
+     "does": "synth",
+     "requires": [
+      "DECON.8.01",
+      "DESIGN.6.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Claps, pp. 98"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the band-pass, the repeated bursts, the tail, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.8.06",
+     "title": "Recipe: closed and open hats",
+     "teaches": "High-passed noise with a very short decay is a closed hat; a longer decay opens it.",
+     "does": "synth",
+     "requires": [
+      "DECON.8.01",
+      "DESIGN.6.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Hi-Hats, pp. 96-97"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the high-pass, the decay for closed, the decay for open, then choke; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.8.07",
+     "title": "Recipe: metallic hat",
+     "teaches": "Several square waves at mismatched pitches make a dense metallic noise that reads as a cymbal.",
+     "does": "synth",
+     "requires": [
+      "DECON.8.06",
+      "DESIGN.6.09"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a square, then adds the mismatched tones, the band-pass, the decay, then a high shelf; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.8.08",
+     "title": "Recipe: tom",
+     "teaches": "A pitched sine with a smaller pitch fall and a longer body than a kick reads as a tom; tuning sets which tom.",
+     "does": "synth",
+     "requires": [
+      "DECON.8.02",
+      "DESIGN.6.15"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Toms, pp. 100"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then sets the pitch, the fall, the decay, then a little noise; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.8.09",
+     "title": "Recipe: FM percussion",
+     "teaches": "A short FM burst at an inharmonic ratio gives a woody or metallic knock, depending on the ratio.",
+     "does": "synth",
+     "requires": [
+      "DECON.8.01",
+      "METHODS.2.20"
+     ],
+     "sources": [
+      "Chowning 1973, 'Wood-drum-like tones', p. 533"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the modulator ratio, a very short amount envelope, the amp decay, then a short room; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.8.10",
+     "title": "Recipe: glitch click percussion",
+     "teaches": "Very short clicks, zaps and blips, often bit-reduced, act as percussion in glitch styles because they are all attack.",
+     "does": "synth",
+     "requires": [
+      "DECON.8.01",
+      "DESIGN.6.26"
+     ],
+     "sources": [
+      "Farnell 2010, '7.3 Suddenly Moving Signals', pp. 137-139"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds a very fast pitch fall, a tiny decay, bit reduction, then panning per hit; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.8.11",
+     "title": "Checkpoint: a kit from recipes",
+     "teaches": "Build a kick, snare, hat and one percussion sound from the recipes and play them in a groove.",
+     "does": "project",
+     "requires": [
+      "DECON.8.02",
+      "DECON.8.04",
+      "DECON.8.06"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-GRID: code checks each hit's length, the kick's tuning against a set key and that nothing clips; the learner judges the groove."
+    }
+   ]
+  },
+  {
+   "id": "DECON.9",
+   "title": "Glitch and bass-music sounds",
+   "summary": "Resampled basses, talking and formant sounds, stutters and glitch textures rebuilt from the owner's presets.",
+   "interactive": "Many of these sounds are made in more than one pass, so the stepper adds a 'bounce' step that records the sound so far and plays it back as a new source. The match score is taken after each pass, and the learner sees where resampling changed the sound in ways a single patch could not.",
+   "lessons": [
+    {
+     "id": "DECON.9.01",
+     "title": "Sounds made by breaking other sounds",
+     "teaches": "Glitch and bass-music sounds are often made by processing, bouncing and processing again, or by cutting sound into tiny pieces; the recipe is a chain of passes.",
+     "does": "synth",
+     "requires": [
+      "FX.9.01",
+      "DESIGN.12.03",
+      "DECON.1.05",
+      "DECON.1.07"
+     ],
+     "sources": [
+      "Roads 2001, 5 'Synthesis and transformation', pp. 182-183"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-FLOW: a resampled preset is shown as passes; the learner plays each pass and says what it added (C-QUIZ)."
+    },
+    {
+     "id": "DECON.9.02",
+     "title": "Recipe: resampled growl",
+     "teaches": "A growl bounced, re-pitched and processed again picks up movement and grit that one patch would struggle to make.",
+     "does": "synth",
+     "requires": [
+      "DECON.9.01",
+      "SAMPLE.5.07",
+      "DESIGN.12.04",
+      "DECON.2.07"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the growl bass recipe, then bounces it, re-pitches the bounce, adds distortion and a filter, then bounces again; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.9.03",
+     "title": "Recipe: talking bass",
+     "teaches": "A vowel filter moved between vowels on a bright bass makes it sound like it is speaking; the speed and order of the vowels decide what it says.",
+     "does": "synth",
+     "requires": [
+      "DECON.9.01",
+      "DESIGN.2.20",
+      "SYNTH.7.19"
+     ],
+     "sources": [
+      "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585",
+      "Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the vowel filter, a vowel path on an envelope or LFO, its speed, then distortion; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.9.04",
+     "title": "Recipe: formant 'yoi' sound",
+     "teaches": "A fast vowel sweep from a closed to an open shape on each note gives the 'yoi' movement.",
+     "does": "synth",
+     "requires": [
+      "DECON.9.01",
+      "DESIGN.10.02",
+      "METHODS.7.08"
+     ],
+     "sources": [
+      "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585",
+      "Puckette 2006, 'Designer spectra', pp. 147-148"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the vowel filter, a fast envelope from one vowel to another, then drive; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.9.05",
+     "title": "Recipe: layered, comb-filtered bass",
+     "teaches": "Layers through a comb filter and stacked distortion give a dense, metallic bass; the comb's pitch sets its ringing.",
+     "does": "synth",
+     "requires": [
+      "DECON.9.01",
+      "DESIGN.2.21",
+      "SYNTH.3.14"
+     ],
+     "sources": [
+      "Snoman 2009, 'Comb', p. 18"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds a second layer, the comb filter, its pitch tracking, two stages of distortion, then a high-pass; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.9.06",
+     "title": "Recipe: stutter",
+     "teaches": "Repeating a very short slice in time with the beat, often getting shorter, makes a stutter that builds tension.",
+     "does": "synth",
+     "requires": [
+      "DECON.9.01",
+      "FX.9.02",
+      "FX.9.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 6 'Working with loops' (stuttering a groove for a break or build), p. 142"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a held note, then adds the slice length, the repeat rate, the shortening, then a gate; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.9.07",
+     "title": "Recipe: bit-crushed texture",
+     "teaches": "Fewer bits and a lower sample rate add hiss and aliasing that read as broken or digital.",
+     "does": "synth",
+     "requires": [
+      "DECON.9.01",
+      "FX.3.10",
+      "FX.3.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 5 'Bit rates' and 'Bit depth', pp. 129-133",
+      "Snoman 2009, ch. 5 'Digital audio' (sampling rate and aliasing), pp. 127-129"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds bit reduction, sample-rate reduction, a filter after, then a dry/wet balance; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.9.08",
+     "title": "Recipe: tape stop",
+     "teaches": "Slowing playback lowers pitch and stretches time together, like a tape machine losing power.",
+     "does": "synth",
+     "requires": [
+      "DECON.9.01",
+      "DESIGN.7.19",
+      "FX.8.12"
+     ],
+     "sources": [
+      "Puckette 2006, 7.7 'Variable and fractional shifts', pp. 198-201"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a short loop, then adds the slow-down length, its curve, then a filter that closes with it; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.9.09",
+     "title": "Recipe: liquid texture",
+     "teaches": "Random resonant blips and filter movement through echoes read as water or liquid.",
+     "does": "synth",
+     "requires": [
+      "DECON.9.01",
+      "DESIGN.8.14",
+      "DESIGN.8.10"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Liquid', pp. 197",
+      "Farnell 2010, '36 Running Water', pp. 429-435"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds random pitch steps, resonance, a short decay, then delay and reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.9.10",
+     "title": "Recipe: granular glitch texture",
+     "teaches": "Grains taken from a recording and scattered in time and pitch break it into a glitching cloud.",
+     "does": "synth",
+     "requires": [
+      "DECON.9.01",
+      "FX.9.07",
+      "GRAIN.3.21"
+     ],
+     "sources": [
+      "Roads 2001, 5 'Granulation from sound files with asynchronous playback', pp. 188-191",
+      "Roads 2001, Microsound, ch. 3, 'Parameters of Granular Synthesis', pp. 99-107"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a recording the learner made, then sets grain size, position jumps, pitch spread, density changes, then panning; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.9.11",
+     "title": "Recipe: alien inharmonic tone",
+     "teaches": "Ring modulation or FM at ratios that do not line up, moved slowly, makes tones no instrument makes.",
+     "does": "synth",
+     "requires": [
+      "DECON.9.01",
+      "DESIGN.11.11"
+     ],
+     "sources": [
+      "Farnell 2010, '20 Technique 4 - Modulation', pp. 291-303"
+     ],
+     "status": "needs-source",
+     "preset": "owner to supply",
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the inharmonic ratio, slow movement of the ratio, then a moving filter; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+    },
+    {
+     "id": "DECON.9.12",
+     "title": "Checkpoint: how many passes?",
+     "teaches": "Hear an unseen glitch or bass-music sound and say how many passes it needs and what each one adds.",
+     "does": "quiz",
+     "requires": [
+      "DECON.9.02",
+      "DECON.9.03",
+      "DECON.9.06"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-QUIZ, C-ABX: by-ear questions; code checks against the analyser's readings and the owner's notes on the passes."
+    }
+   ]
+  },
+  {
+   "id": "DECON.10",
+   "title": "From your ear alone",
+   "summary": "The capstone: rebuild a sound from a recording with no preset to read, using the method and the recipes.",
+   "interactive": "The stepper runs without a preset: the learner chooses each step, and the match score compares against the recording only. Where the learner rebuilt the same sound earlier with its preset, the earlier recipe is revealed only at the end as an answer key.",
+   "lessons": [
+    {
+     "id": "DECON.10.01",
+     "title": "No preset: what changes",
+     "teaches": "Without a preset the order of decisions stays the same, but every reading comes from listening and the analysers instead of the file.",
+     "does": "read",
+     "requires": [
+      "DESIGN.12.09",
+      "SYNTH.13.05",
+      "DECON.1.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming New Timbres, pp. 122-125",
+      "Snoman 2009, 'Programming new timbres', pp. 123-125"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: checked by a put-in-order question on what to listen for at each stage."
+    },
+    {
+     "id": "DECON.10.02",
+     "title": "Hearing the source",
+     "teaches": "Guess the starting wave and pitch of a recording from its spectrum and by ear: harmonics in a row, only odd ones, or not lined up at all.",
+     "does": "lab",
+     "requires": [
+      "DECON.10.01",
+      "EAR.6.01",
+      "SYNTH.1.19"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '2A Time-invariant Patterns', pp. 284-285",
+      "Puckette 2006, 'Periodic signals', pp. 12-15"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM, C-MATCH: the learner picks a source and its octave; code scores the spectrum match of that source alone."
+    },
+    {
+     "id": "DECON.10.03",
+     "title": "Hearing the envelopes",
+     "teaches": "Read the level and brightness over time to guess the amp and filter envelopes.",
+     "does": "lab",
+     "requires": [
+      "DECON.10.02",
+      "EAR.6.04",
+      "EAR.6.05"
+     ],
+     "sources": [
+      "Moore 2012, ch. 8, '2B Time-varying Patterns', pp. 285-287"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRO, C-CURVE, C-MATCH: the learner drags envelope curves to fit the level and brightness traces; code scores the fit over time."
+    },
+    {
+     "id": "DECON.10.04",
+     "title": "Hearing the movement",
+     "teaches": "Guess what moves, how fast and with what shape: a wobble, a flutter or a roughness each point to a different LFO rate and target.",
+     "does": "lab",
+     "requires": [
+      "DECON.10.03",
+      "EAR.6.06",
+      "EAR.6.07"
+     ],
+     "sources": [
+      "Fastl and Zwicker 2007, sect. 10 'Fluctuation Strength', pp. 247-256",
+      "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 38 (70 Hz AM at falling depths), p. 459"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRO, C-MATCH: the learner picks a target, rate and shape; code scores the movement against the recording's."
+    },
+    {
+     "id": "DECON.10.05",
+     "title": "Hearing width and effects",
+     "teaches": "Tell unison from chorus, delay from reverb, and how wide a sound is, using the stereo meter and your ears.",
+     "does": "lab",
+     "requires": [
+      "DECON.10.04",
+      "EAR.6.08",
+      "EAR.5.09",
+      "EAR.4.08"
+     ],
+     "sources": [
+      "Moore 2012, ch. 1, '2D Beats', pp. 12-13",
+      "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Time Domain', p. 11"
+     ],
+     "status": "partly",
+     "interaction": "C-METER, C-ABX, C-MATCH: the learner adds width and effects; code scores correlation and tail length against the recording."
+    },
+    {
+     "id": "DECON.10.06",
+     "title": "A blind rebuild with an answer key",
+     "teaches": "Rebuild by ear a sound you already rebuilt from its preset in an earlier unit, then compare your recipe card with the preset's.",
+     "does": "synth",
+     "requires": [
+      "DECON.10.05",
+      "DECON.2.13"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-MATCH: the stepper runs without the preset; at the end the earlier recipe is revealed step by step beside the learner's; code marks matching and differing steps."
+    },
+    {
+     "id": "DECON.10.07",
+     "title": "A recipe card with no answer key",
+     "teaches": "Write a recipe card for a sound you rebuilt by ear, marking which steps you are sure of and which are a best guess.",
+     "does": "synth",
+     "requires": [
+      "DECON.10.06",
+      "DECON.1.10"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-READ: code checks every step has a setting, a reason and a confidence mark; the learner judges the wording."
+    },
+    {
+     "id": "DECON.10.08",
+     "title": "Making it yours",
+     "teaches": "Change one decision in a finished rebuild on purpose and say what it does, so the recipe becomes a starting point rather than a copy.",
+     "does": "synth",
+     "requires": [
+      "DECON.10.06",
+      "DESIGN.12.11"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Programming Basics, pp. 86-87"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE, C-ABX: the learner changes one step and A/Bs; code checks only one step changed and the learner names the difference."
+    },
+    {
+     "id": "DECON.10.09",
+     "title": "Final project: rebuild a sound from a recording",
+     "teaches": "Pick a sound from a recording you own, rebuild it on our synth by ear in the set order, and hand in the patch and its recipe card.",
+     "does": "project",
+     "requires": [
+      "DECON.10.07",
+      "DECON.10.08"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-RECIPE, C-MATCH: code checks the order of steps, the final match score and the card; the learner judges whether it sounds right in a mix."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Every 'Recipe:' lesson needs one of the owner's presets (Serum 2, from Splice) of that sound, analysed in the browser. Until then each is needs-source with preset: owner to supply. The preset files stay on the owner's machine and are never committed or shown.",
+  "Probe presets (docs/PROBES.md) are needed before any recipe is written, so the analyser's readings are known to be right; DECON.1 is built on them.",
+  "The Rebuild page (C-RECIPE) and its match score need to be built; the score's parts and pass targets must be set from measurements, not guesses.",
+  "Some recipes need synth upgrades: a comb filter (DECON.9.05), vowel movement between vowels (DECON.3.08, DECON.5.06, DECON.9.03, DECON.9.04), a bounce step for resampling (DECON.9.02), reverse and tape stop (DECON.7.11, DECON.9.08) and a granular oscillator (DECON.5.10, DECON.9.10).",
+  "Modules in a preset with no match in our synth need an agreed 'nearest match' and a note in the lesson, since wavetables and Xfer content are never copied.",
+  "No library text covers rebuilding presets as a method; sources listed are those of the prerequisite lessons for the underlying modules. A sound-design book on modern bass music would help DECON.2 and DECON.9."
+ ]
+}

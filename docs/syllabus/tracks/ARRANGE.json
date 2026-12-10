@@ -1,0 +1,3474 @@
+{
+ "track": "ARRANGE",
+ "title": "Composition and arrangement",
+ "summary": "Turning sounds and loops into finished music: from loop to track, sections and energy, tension and the drop, transitions, then the composer's view of rhythm, pitch, space, form, narrative, generative methods, transformation and mixing, ending with finishing habits. Built on Snoman 2009 for dance-music structure and Roads 2015 for composition; folds in the old plan's track K, the milestones W6 to W8, the Finishing lessons F1 to F10 and track X4.",
+ "units": [
+  {
+   "id": "ARRANGE.1",
+   "title": "From loop to track",
+   "summary": "Getting out of the eight-bar loop: building parts that belong together, then laying them out on the timeline.",
+   "lessons": [
+    {
+     "id": "ARRANGE.1.01",
+     "title": "The arrangement view",
+     "teaches": "Reads the DAW's arrangement view: tracks down the side, time across, clips cut, copied and repeated to make a track.",
+     "does": "daw",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 9, 'Sequencers', pp. 179-180"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-ARRANGE: cut, copy and repeat clips to fill 32 bars; code checks the timeline length and that every clip starts on a bar line."
+    },
+    {
+     "id": "ARRANGE.1.02",
+     "title": "Piano roll, quantize and controller lanes",
+     "teaches": "Uses the piano roll, quantize and controller lanes as the detailed editors behind each clip in the arrangement.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.01"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 9, 'Sequencers', pp. 181-184",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 9, 'CC messages', pp. 188-189"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: edit a clip's notes, quantize them and draw a controller lane; code checks notes land on the grid and the lane holds the movement."
+    },
+    {
+     "id": "ARRANGE.1.03",
+     "title": "The eight-bar trap",
+     "teaches": "Names loop sickness: a loop that sounds finished on repeat but has nowhere to go, and why that happens.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.01"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 224-225",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Repetition and intelligibility', pp. 316",
+      "Patchwalk docs/CURRICULUM.md plan item K1 (outline only, not a text)",
+      "Patchwalk docs/CURRICULUM.md plan item F1 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-QUIZ: hear a loop repeat for two minutes and say why it stalls; code marks your answer from a short list of causes."
+    },
+    {
+     "id": "ARRANGE.1.04",
+     "title": "Which part to write first",
+     "teaches": "Chooses whether the lead, the bass or the chords come first, depending on which part carries the track in the genre.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.01",
+      "THEORY.6"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Music theory', pp. 212"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ, C-STUDIO: pick which part to write first for three genres, then start that part; code checks your choices against each genre's leading part."
+    },
+    {
+     "id": "ARRANGE.1.05",
+     "title": "Copy out, then subtract",
+     "teaches": "Copies the full loop across the whole length of the track and then mutes parts away to make sections.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.03"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 224-228",
+      "Patchwalk docs/CURRICULUM.md plan item K4 (outline only, not a text)",
+      "Patchwalk docs/CURRICULUM.md plan item F1 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: copy the loop across the whole track and mute parts to make sections; code lists which parts play in each section."
+    },
+    {
+     "id": "ARRANGE.1.06",
+     "title": "Loop versions",
+     "teaches": "Makes a set of loop versions (drums alone; drums and bass; everything; leads alone) as building blocks for sections.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.05"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 11, 'House', pp. 247",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 13, 'Arrangements', pp. 281"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: make four loop versions from your loop; code checks each version holds the parts named on its label."
+    },
+    {
+     "id": "ARRANGE.1.07",
+     "title": "Sketching from pads",
+     "teaches": "Bounces each loop version, puts them on sampler pads and plays an arrangement live to find an order.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.06",
+      "SAMPLE.2"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 11, 'House', pp. 247",
+      "Patchwalk docs/CURRICULUM.md plan item K13 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-TAP: bounce loop versions to pads and play an arrangement live; code records the order and lengths and checks changes fall on bar lines."
+    },
+    {
+     "id": "ARRANGE.1.08",
+     "title": "Bass and melody: parallel, oblique, contrary",
+     "teaches": "Writes a bass line in parallel, oblique and contrary motion against one melody and hears which pairs sound like two voices.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.04",
+      "THEORY.7"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Musical relationship', pp. 213-214"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: write bass lines in parallel, oblique and contrary motion under one melody; code checks the direction between notes matches each motion type."
+    },
+    {
+     "id": "ARRANGE.1.09",
+     "title": "Harmony you only miss when it is gone",
+     "teaches": "Adds simple chords under a bass and melody, keeps them quiet and slow-changing, and tests them by muting.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.08",
+      "THEORY.6"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Musical relationship', pp. 214"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-CHORD: add slow, quiet chords under bass and melody and mute them; code checks the chord changes and levels, and you judge what is missed."
+    },
+    {
+     "id": "ARRANGE.1.10",
+     "title": "A motif as question and answer",
+     "teaches": "Writes a short motif as a rising question and a falling answer, with simple rhythm and one change.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.04",
+      "THEORY.7"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating melodies/motifs', pp. 222-223"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: write a rising question and falling answer motif; code checks the overall direction of each half and that only one thing changes."
+    },
+    {
+     "id": "ARRANGE.1.11",
+     "title": "Two, three and four phrase motifs",
+     "teaches": "Extends a motif from AB to ABAC and to ABA-CDC patterns so it repeats without wearing out.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.10"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating melodies/motifs', pp. 223"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-QUIZ: extend a motif to AB, ABAC and ABA-CDC; code compares your phrases and checks the repeat pattern matches each form."
+    },
+    {
+     "id": "ARRANGE.1.12",
+     "title": "Call and response between parts",
+     "teaches": "Gives one phrase to the lead and the answer to the bass or a second synth, so parts talk instead of stacking.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.10"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating melodies/motifs', pp. 222-224",
+      "Patchwalk docs/CURRICULUM.md plan item K8 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL, C-ARRANGE: give a phrase to the lead and its answer to the bass; code checks the two parts alternate rather than overlap."
+    },
+    {
+     "id": "ARRANGE.1.13",
+     "title": "Three ways to find a motif",
+     "teaches": "Finds motifs by recording an arpeggiator, by the two-finger octave method and by jamming over the looped drums and bass.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.10",
+      "PIANO.1"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating melodies/motifs', pp. 223-224"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-PIANO: find a motif by arpeggiator, two-finger octaves and jamming; code captures each take so you can compare and keep one."
+    },
+    {
+     "id": "ARRANGE.1.14",
+     "title": "Simple motifs in their own band",
+     "teaches": "Keeps motifs simple and gives each its own register and filter setting so several can play without clogging.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.13",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating melodies/motifs', pp. 224",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Motifs and chord progressions', pp. 266"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-SPECTRUM: give each motif its own register and filter setting; code checks the motifs' frequency ranges overlap little."
+    },
+    {
+     "id": "ARRANGE.1.15",
+     "title": "Get the groove right before adding more",
+     "teaches": "Checks the drums and bass by moving to them and by a quick rough mix before writing anything else.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.01",
+      "RHYTHM.4"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating groove', pp. 219-222"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-METER: rough-mix drums and bass to a target balance; code checks the levels, then you judge whether the groove moves you."
+    },
+    {
+     "id": "ARRANGE.1.16",
+     "title": "Drive: drums and bass a little early",
+     "teaches": "Nudges drums and bass a few ticks ahead of the grid and hears the track feel like it is pushing forward.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.15",
+      "RHYTHM.5"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating groove', pp. 220",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-ABX: nudge drums and bass a few ticks early; code measures the offset and you compare the push against the on-grid version."
+    },
+    {
+     "id": "ARRANGE.1.17",
+     "title": "Checkpoint: from loop to track",
+     "teaches": "Explains why a loop is not a track, and chooses a first part, a motif shape and a bass motion for a given idea.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.1.05",
+      "ARRANGE.1.06",
+      "ARRANGE.1.09",
+      "ARRANGE.1.11",
+      "ARRANGE.1.12",
+      "ARRANGE.1.16"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 224-225"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: explain why a loop is not a track, then pick a first part, motif shape and bass motion for an idea; code marks each choice."
+    },
+    {
+     "id": "ARRANGE.1.18",
+     "title": "Milestone: an eight-bar loop",
+     "teaches": "Makes drums, bass and chords in the DAW, in key and in time, saved as the seed for later milestones (old plan W6).",
+     "does": "project",
+     "requires": [
+      "ARRANGE.1.17",
+      "RHYTHM.3",
+      "THEORY.6"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Music theory', pp. 212-224",
+      "Patchwalk docs/CURRICULUM.md plan item W6 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-STUDIO: make drums, bass and chords in eight bars; code checks key, tempo, length and that all three parts are present."
+    }
+   ],
+   "interactive": "The main screen is the Studio (C-STUDIO) with the learner's own eight-bar loop and a checklist beside it, plus the piano roll (C-ROLL) for writing parts. The learner copies, mutes and rewrites parts, and each step has one small goal such as a bass in contrary motion. Code checks what it can measure (key, timing, note motion between parts, which parts play where); whether two parts sound good together is left to the learner's ear."
+  },
+  {
+   "id": "ARRANGE.2",
+   "title": "Sections and energy",
+   "summary": "Laying out a track as sections on a phrase grid, drawing its energy before writing, and how dance genres differ in shape.",
+   "lessons": [
+    {
+     "id": "ARRANGE.2.01",
+     "title": "The sections of a dance track",
+     "teaches": "Names the usual sections of a club track (intro, first body, drop, second body, reprise, main body, outro) and what each is for.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.1.01"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 225-228",
+      "Patchwalk docs/CURRICULUM.md plan item K2 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ARRANGE, C-QUIZ: read about club track sections, then label sections on a drawn timeline; code marks each label."
+    },
+    {
+     "id": "ARRANGE.2.02",
+     "title": "The phrase grid: 4, 8, 16, 32",
+     "teaches": "Enters new parts on 4, 8, 16 or 32 bar boundaries and hears how an entry on bar 7 sounds wrong.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.01",
+      "THEORY.2"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 225",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-ABX: move a part's entry between bar 7 and bar 9 and hear the difference; code checks your entries snap to the phrase grid."
+    },
+    {
+     "id": "ARRANGE.2.03",
+     "title": "Drawing a song map",
+     "teaches": "Draws a map of a track's sections and energy against bar numbers before building it.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.01"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 225",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: draw a song map of sections and energy against bars; code checks every section has a length on the phrase grid."
+    },
+    {
+     "id": "ARRANGE.2.04",
+     "title": "Energy as a line you draw first",
+     "teaches": "Draws the energy curve of a planned track, then marks which parts enter or leave to make each rise and fall.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.03"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 225-226",
+      "Patchwalk docs/CURRICULUM.md plan item K3 (outline only, not a text)",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-CURVE: draw an energy line, then mark which parts enter or leave at each rise and fall; code checks part changes line up with the curve."
+    },
+    {
+     "id": "ARRANGE.2.05",
+     "title": "An intro a DJ can mix",
+     "teaches": "Builds a 16 to 32 bar intro of drums only, then adds one percussion part, so a DJ has a clean beat to mix.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.02",
+      "RHYTHM.3"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: build a 16 to 32 bar drums-only intro plus one percussion part; code checks the length and that no bass or melody plays."
+    },
+    {
+     "id": "ARRANGE.2.06",
+     "title": "The first body: let the groove settle",
+     "teaches": "Brings bass and drums together and leaves them unchanged long enough for the groove to settle.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.05"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: bring in bass and drums and hold them unchanged for a phrase; code checks nothing else changes for the set number of bars."
+    },
+    {
+     "id": "ARRANGE.2.07",
+     "title": "Bringing a motif in under a filter",
+     "teaches": "Introduces the motif with its low-pass filter nearly closed and opens it slowly over 16 bars.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.06",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-CURVE: bring a motif in under a nearly closed filter and open it over 16 bars; code reads the automation and checks the sweep length."
+    },
+    {
+     "id": "ARRANGE.2.08",
+     "title": "The second body and main body",
+     "teaches": "Adds one new idea at each new section and saves the fullest combination for the main body.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.07"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 227-228",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: add one new idea per section and save the fullest set for the main body; code counts new parts per section and checks the main body has the most."
+    },
+    {
+     "id": "ARRANGE.2.09",
+     "title": "The outro: take parts away",
+     "teaches": "Removes parts roughly in the reverse order they came, ending with drums alone for the DJ.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.08"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 228",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: remove parts in the outro in reverse order of entry; code compares your exit order with the entry order and checks drums end alone."
+    },
+    {
+     "id": "ARRANGE.2.10",
+     "title": "Density: how many things are playing",
+     "teaches": "Counts the parts playing in each section of a map and checks that the count follows the energy line.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.04"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating melodies/motifs', pp. 224",
+      "Roads 2001, Microsound, ch. 8, 'Density, Opacity, Transparency', pp. 332-333",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: count parts per section on a map; code checks your counts and whether they follow the energy line."
+    },
+    {
+     "id": "ARRANGE.2.11",
+     "title": "Shape study: trance",
+     "teaches": "Maps the usual trance blueprint: drum intro, groove, taster of the lead, long breakdown, roll, full reprise.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.2.03",
+      "GENRE.6"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 268-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: mark the sections of a trance reference while it plays; code compares your marks to the bar lines, within one bar."
+    },
+    {
+     "id": "ARRANGE.2.12",
+     "title": "Shape study: techno, one level that warps",
+     "teaches": "Arranges by filtering and dropping parts in and out on one steady level, with no big climax.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.03",
+      "GENRE.5"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288-289",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 292"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-CURVE: arrange a techno section with filter moves on one level; code checks the energy line stays flat while parts drop in and out."
+    },
+    {
+     "id": "ARRANGE.2.13",
+     "title": "Shape study: hip-hop",
+     "teaches": "Holds the same bars for the whole track and makes movement with drops of the beat and changes in the vocal.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.03",
+      "GENRE.8"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 15, 'Arrangements', pp. 311-312"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: keep one set of bars throughout and add beat drops and vocal changes; code checks the loop never changes and counts your drops."
+    },
+    {
+     "id": "ARRANGE.2.14",
+     "title": "Shape study: verse and chorus forms",
+     "teaches": "Lays out a verse, chorus, bridge and middle-eight form as used in trip-hop, chill-out and vocal drum and bass.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.2.03",
+      "THEORY.9"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 16, 'Trip-Hop', pp. 326",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 17, 'Arrangement', pp. 344-345",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 18, 'Arrangement', pp. 357-358"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ARRANGE, C-QUIZ: read about verse and chorus forms, then put a shuffled form back in order; code marks the order."
+    },
+    {
+     "id": "ARRANGE.2.15",
+     "title": "Shape study: drum and bass, two paths",
+     "teaches": "Compares the song-form path with the 'one rhythmic level that warps' path in drum and bass.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.2.14",
+      "ARRANGE.2.12",
+      "GENRE.10"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 18, 'Arrangement', pp. 357-358"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read the two drum and bass paths, then sort six features into song-form or one-level; code marks each sort."
+    },
+    {
+     "id": "ARRANGE.2.16",
+     "title": "Shape study: house and garage loop arranging",
+     "teaches": "Arranges a house or garage track from loop versions triggered and stuttered on pads.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.07",
+      "GENRE.4"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 11, 'House', pp. 247",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 13, 'Arrangements', pp. 281-282"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-TAP: trigger and stutter loop versions on pads to build a house track; code records your pad hits and checks changes land on phrase lines."
+    },
+    {
+     "id": "ARRANGE.2.17",
+     "title": "Mapping a reference track",
+     "teaches": "Counts bars in a finished track and marks where each part enters and leaves, as a template for structure only.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.2.03"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 268",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 15, 'Arrangements', pp. 311-312",
+      "Patchwalk docs/CURRICULUM.md plan item K11 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: count bars in a reference and mark each part's entry and exit; code compares your marks with the known map, within one bar."
+    },
+    {
+     "id": "ARRANGE.2.18",
+     "title": "Track length and what DJs need",
+     "teaches": "Sets a target length and a clean, beat-only intro and outro for a club track.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.2.05"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 225-226"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: read about track length and DJ needs, then set a target length and intro; code checks the intro is beat-only and long enough."
+    },
+    {
+     "id": "ARRANGE.2.19",
+     "title": "Checkpoint: sections and energy",
+     "teaches": "Reads a song map, says where the energy peaks, and spots entries placed off the phrase grid.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.2.02",
+      "ARRANGE.2.04",
+      "ARRANGE.2.09",
+      "ARRANGE.2.10",
+      "ARRANGE.2.11",
+      "ARRANGE.2.12",
+      "ARRANGE.2.14"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 225-228"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-QUIZ: read a song map, mark the energy peak and flag off-grid entries; code checks your marks against the map."
+    },
+    {
+     "id": "ARRANGE.2.20",
+     "title": "Project: map three tracks in your style",
+     "teaches": "Maps three glitch-hop, breakbeat or psydub tracks the learner loves and writes what their shapes share and where they differ.",
+     "does": "project",
+     "requires": [
+      "ARRANGE.2.19",
+      "ARRANGE.2.17",
+      "GENRE.13"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 225",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 268"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-ARRANGE: map three tracks you love and write what their shapes share; code checks each map is on the phrase grid."
+    }
+   ],
+   "interactive": "The main screen is the arrangement view (C-ARRANGE): sections on a bar timeline with an energy curve the learner draws. The learner places sections and part entries and lays a reference track's sections beside their own. Code checks entries against the 4, 8, 16 and 32 bar phrase grid, counts parts per section against the energy line and compares section marks with a reference within one bar."
+  },
+  {
+   "id": "ARRANGE.3",
+   "title": "Tension, release and the drop",
+   "summary": "Building expectation and paying it off: filter builds, rolls, breakdowns, the drop and the quiet that makes it land.",
+   "lessons": [
+    {
+     "id": "ARRANGE.3.01",
+     "title": "Builds make you expect a drop",
+     "teaches": "Explains how a rising build sets up an expectation that the main groove will return, and how delay increases the payoff.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.2.01"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 224-225",
+      "Patchwalk docs/CURRICULUM.md plan item K5 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: read how builds set up a drop, then mark where expectation peaks on a drawn energy curve; code marks your answer."
+    },
+    {
+     "id": "ARRANGE.3.02",
+     "title": "The filter build",
+     "teaches": "Opens a low-pass filter over a build and closes it into a breakdown, the most common tension move in dance music.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.01",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating melodies/motifs', pp. 223",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226-227"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-CURVE: draw a low-pass opening over a build and closing into a breakdown; code reads the automation and checks it rises across the build."
+    },
+    {
+     "id": "ARRANGE.3.03",
+     "title": "The snare roll",
+     "teaches": "Programs a snare roll in steps, 16ths then 32nds, with velocity rising to the end.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.01",
+      "RHYTHM.4"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266-267"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program a snare roll moving from 16ths to 32nds with rising velocity; code checks the step spacing and that velocity rises."
+    },
+    {
+     "id": "ARRANGE.3.04",
+     "title": "Making a roll grow",
+     "teaches": "Adds a filter that opens across the roll and denser spacing towards the end so it climbs.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.03",
+      "ARRANGE.3.02"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 267",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 227"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-CURVE: add an opening filter and denser spacing to a roll; code checks the filter rises and hits get closer toward the end."
+    },
+    {
+     "id": "ARRANGE.3.05",
+     "title": "Short rolls and kick-snare skips",
+     "teaches": "Marks a new part with two snares a 16th apart at the end of a bar, the second pitched up, with a kick under it.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.03"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 267-268"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: place two snares a 16th apart at a bar's end, the second pitched up, with a kick; code checks timing and pitch."
+    },
+    {
+     "id": "ARRANGE.3.06",
+     "title": "The breakdown",
+     "teaches": "Strips the track down to the kick and motif (or just pads) and closes the filter, then brings the drums back in stages.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.02",
+      "ARRANGE.2.06"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226-227",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: strip a section to kick and motif, close the filter, then bring drums back in stages; code checks the part count drops then rises."
+    },
+    {
+     "id": "ARRANGE.3.07",
+     "title": "The reprise and the main body",
+     "teaches": "Brings back every part at once after a long roll, so the main body hits at full energy.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.06",
+      "ARRANGE.3.04"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 227-228",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: bring every part back at once after a roll; code checks all parts enter together on the reprise's first bar."
+    },
+    {
+     "id": "ARRANGE.3.08",
+     "title": "A crash that echoes across the gap",
+     "teaches": "Sends the crash at the start of a breakdown to reverb and delay so it rings across the empty space.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.06",
+      "FX.5"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-METER: send a breakdown's crash to reverb and delay; code checks the tail rings across the gap for at least a bar."
+    },
+    {
+     "id": "ARRANGE.3.09",
+     "title": "Dropping the beat before the bar line",
+     "teaches": "Cuts the beat for the last beat or two of a bar so its return lands harder.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.13"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 15, 'Arrangements', pp. 311"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-ABX: cut the beat for the last one or two beats of a bar; code checks the gap length, and you compare the return with and without it."
+    },
+    {
+     "id": "ARRANGE.3.10",
+     "title": "Never build and then back down",
+     "teaches": "Hears why a big build that returns to the same groove disappoints, and fixes it with a real change at the drop.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.3.07"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 228"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ABX: read why a build that backs down disappoints, then pick the drop with a real change; code checks your pick."
+    },
+    {
+     "id": "ARRANGE.3.11",
+     "title": "A riser from the synth",
+     "teaches": "Makes a rising effect from a saw with a slow filter LFO that speeds up as the filter opens.",
+     "does": "synth",
+     "requires": [
+      "ARRANGE.3.01",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 13, 'UK Garage', pp. 281"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK, C-CURVE: make a riser from a saw with an LFO that speeds up as the filter opens; code checks rate and cutoff both rise."
+    },
+    {
+     "id": "ARRANGE.3.12",
+     "title": "What the drop changes",
+     "teaches": "Lists what can change at a drop (bass, drums, density, width, register) and makes three different drops from one build.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.07"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226-228",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: make three drops from one build that change different things; code lists what changed in each and checks no two drops match."
+    },
+    {
+     "id": "ARRANGE.3.13",
+     "title": "Half-time and double-time feel",
+     "teaches": "Keeps the tempo and halves or doubles the drum pattern's feel to change energy between sections.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.3.12",
+      "RHYTHM.3"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Anatomy of beat pulsation', pp. 160-162",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: halve and double a drum pattern's feel at the same tempo; code checks the tempo is unchanged and the kick and snare spacing doubled or halved."
+    },
+    {
+     "id": "ARRANGE.3.14",
+     "title": "Rest as a tool",
+     "teaches": "Uses slow, sparse passages on purpose so the dense ones that follow feel stronger.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.3.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Narrative repose', pp. 335-336"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ARRANGE, C-QUIZ: read about rest as a tool, then mark the sparse passage that sets up a dense one; code marks your choice."
+    },
+    {
+     "id": "ARRANGE.3.15",
+     "title": "Checkpoint: tension and release",
+     "teaches": "Spots the tension devices in a build and predicts how the drop should answer them.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.3.04",
+      "ARRANGE.3.05",
+      "ARRANGE.3.08",
+      "ARRANGE.3.10",
+      "ARRANGE.3.12",
+      "ARRANGE.3.14"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-QUIZ: spot the tension devices in a build and predict the drop's answer; code marks each device you found."
+    },
+    {
+     "id": "ARRANGE.3.16",
+     "title": "Project: a 32-bar build and drop",
+     "teaches": "Turns the eight-bar loop into a 16-bar breakdown and build and a 16-bar drop, with a roll, a riser and a filter move.",
+     "does": "project",
+     "requires": [
+      "ARRANGE.3.15",
+      "ARRANGE.1.18"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226-228",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT, C-ARRANGE: turn your loop into a 32-bar build and drop; code checks section lengths, the roll, the riser and the filter move."
+    }
+   ],
+   "interactive": "The main screen is the arrangement view (C-ARRANGE) zoomed to a build and drop, with automation lanes and a drum grid (C-GRID) for rolls. The learner draws filter opens, programs rolls and decides what changes at the drop, then plays the passage back. Code checks roll timing and velocity rise, filter movement and how many things change at the drop; whether the drop lands is judged by the learner against a reference."
+  },
+  {
+   "id": "ARRANGE.4",
+   "title": "Transitions and variation",
+   "summary": "Moving between sections and keeping repeated parts alive: fills, cuts, automation, swing and the three kinds of junction.",
+   "lessons": [
+    {
+     "id": "ARRANGE.4.01",
+     "title": "Four kinds of transition",
+     "teaches": "Compares fills, risers, hard cuts and reversed sounds as ways to cross from one section to the next.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.01"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 227",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 267",
+      "Patchwalk docs/CURRICULUM.md plan item K6 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-ABX: try a fill, riser, hard cut and reverse at one junction; code checks each is placed at the boundary and you pick a favourite."
+    },
+    {
+     "id": "ARRANGE.4.02",
+     "title": "Fills at phrase ends",
+     "teaches": "Writes a drum fill in the last bar of every 8 or 16 bar phrase and varies it each time.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.4.01",
+      "RHYTHM.3"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 267",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-ARRANGE: write a fill in the last bar of each phrase and vary it; code checks every phrase end has a fill and no two are identical."
+    },
+    {
+     "id": "ARRANGE.4.03",
+     "title": "A small change every four bars",
+     "teaches": "Adds a crash, skip or small change at the end of every fourth bar and a bigger one every eighth.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.4.02"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269-270",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: add a small change every four bars and a bigger one every eight; code checks each marker point has a change."
+    },
+    {
+     "id": "ARRANGE.4.04",
+     "title": "Taking a drum out and bringing it back",
+     "teaches": "Removes one drum part for a phrase and brings it back, the cheapest variation there is.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.06"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 226",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 292",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: remove one drum for a phrase and bring it back; code checks it is absent for exactly one phrase."
+    },
+    {
+     "id": "ARRANGE.4.05",
+     "title": "Keeping a repeated part alive",
+     "teaches": "Varies a repeated part with filter movement, note changes and small timing shifts rather than new parts.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.03",
+      "SYNTH.3"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 224",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266",
+      "Patchwalk docs/CURRICULUM.md plan item K7 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-ROLL: vary a repeated part with filter, note and timing changes but no new parts; code checks the variations and that the part count stays the same."
+    },
+    {
+     "id": "ARRANGE.4.06",
+     "title": "Interweaving filters",
+     "teaches": "Opens one motif's filter while closing another's so they trade places in the mix and the section keeps moving.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.4.05",
+      "ARRANGE.1.14"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 227-228",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-CURVE: open one motif's filter while closing another's; code checks the two automation lines cross."
+    },
+    {
+     "id": "ARRANGE.4.07",
+     "title": "Automation: movement written into the arrangement",
+     "teaches": "Draws automation for filter, send and level across sections, so the arrangement moves on its own.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.02"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 9, 'CC messages', pp. 188-189",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288",
+      "Patchwalk docs/CURRICULUM.md plan item K9 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-CURVE: draw filter, send and level automation across sections; code checks each lane moves at least once per section."
+    },
+    {
+     "id": "ARRANGE.4.08",
+     "title": "Recording knob moves",
+     "teaches": "Records real-time knob moves from a controller as automation, then edits the take.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.4.07"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288-289"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: record knob moves from a controller as automation, then edit the take; code checks the lane was recorded and edited."
+    },
+    {
+     "id": "ARRANGE.4.09",
+     "title": "A reversed reverb swell",
+     "teaches": "Reverses a hit, adds a long reverb, reverses it back, and places the swell just before a new section.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.4.01",
+      "FX.5"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-SCOPE: make a reversed reverb swell and place it before a new section; code checks the swell ends on the section's first beat."
+    },
+    {
+     "id": "ARRANGE.4.10",
+     "title": "Changing swing between sections",
+     "teaches": "Uses more or less swing in different sections to change their feel without changing the notes.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.5"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating groove', pp. 219-220",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-ARRANGE: set different swing in two sections; code measures the swing amount in each and checks the notes are unchanged."
+    },
+    {
+     "id": "ARRANGE.4.11",
+     "title": "Accents and ghost notes across a track",
+     "teaches": "Plans velocity accents and ghost notes so verses, builds and drops each have their own dynamic pattern.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating groove', pp. 219-221",
+      "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: plan accents and ghost notes for verse, build and drop; code reads velocities and checks each section has a distinct pattern."
+    },
+    {
+     "id": "ARRANGE.4.12",
+     "title": "Continue, transition or juxtapose",
+     "teaches": "Classifies each section change as continuation, gradual transition or sudden juxtaposition and uses all three on purpose.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.4.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Temporal junctions', pp. 315-316"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-QUIZ: label each section change as continuation, transition or juxtaposition; code marks the labels and checks your track uses all three."
+    },
+    {
+     "id": "ARRANGE.4.13",
+     "title": "Hard cut or crossfade",
+     "teaches": "Joins the same two sections with a hard cut and with a long crossfade, and hears how each changes the story.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.4.12"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Temporal junctions', pp. 315-316"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-ABX: join two sections with a hard cut and a long crossfade; code checks both versions' joins, and you describe how each feels."
+    },
+    {
+     "id": "ARRANGE.4.14",
+     "title": "Repetition makes things clear",
+     "teaches": "Explains how repeating an idea makes it easier to grasp, and where repetition turns into wallpaper.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.1.03"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Repetition and intelligibility', pp. 316"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read how repetition makes ideas clear, then mark where an example turns to wallpaper; code marks your answer."
+    },
+    {
+     "id": "ARRANGE.4.15",
+     "title": "Make the second verse different",
+     "teaches": "Adds a new motif or part to a second verse so two similar sections in a row do not tire.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.14"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 16, 'Trip-Hop', pp. 326",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 17, 'Arrangement', pp. 345"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: add a new motif or part to a second verse; code checks the second verse holds at least one part the first does not."
+    },
+    {
+     "id": "ARRANGE.4.16",
+     "title": "Checkpoint: transitions and variation",
+     "teaches": "Names the transition and variation devices in an example and suggests one for a given dull passage.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.4.03",
+      "ARRANGE.4.04",
+      "ARRANGE.4.06",
+      "ARRANGE.4.07",
+      "ARRANGE.4.09",
+      "ARRANGE.4.12",
+      "ARRANGE.4.14"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Temporal junctions', pp. 315-316",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-QUIZ: name the transition and variation devices in an example and suggest one for a dull passage; code marks the names."
+    },
+    {
+     "id": "ARRANGE.4.17",
+     "title": "Milestone: a loop that breathes",
+     "teaches": "Gives the eight-bar loop a filter sweep, a send effect and sidechain movement, all written as automation (old plan W7).",
+     "does": "project",
+     "requires": [
+      "ARRANGE.4.16",
+      "ARRANGE.1.18",
+      "FX.2"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 9, 'CC messages', pp. 188-189",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288",
+      "Patchwalk docs/CURRICULUM.md plan item W7 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-STUDIO: give your loop a filter sweep, a send effect and sidechain movement as automation; code checks all three lanes exist and move."
+    }
+   ],
+   "interactive": "The main screen is the arrangement view (C-ARRANGE) with automation lanes and a marker at every phrase end. The learner adds fills, cuts, swells and automation at the junctions between sections. Code finds every phrase end, checks something changes there and lists the transition types used; whether a transition feels smooth is left to the learner's ear."
+  },
+  {
+   "id": "ARRANGE.5",
+   "title": "Rhythm as a way of composing",
+   "summary": "Rhythm as the organizer of everything in electronic music: perception, history, pulse, algorithms, polyrhythm and the rhythms of space and echo.",
+   "lessons": [
+    {
+     "id": "ARRANGE.5.01",
+     "title": "Rhythm is made of everything",
+     "teaches": "Hears rhythm made by changes in loudness, pitch, timbre and space, not only by drum hits.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.1"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Agenda', pp. 136",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The concept of rhythm', pp. 136-137",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Rhythm is the sum product of all parameters', pp. 137-138"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read how rhythm comes from loudness, pitch, timbre and space, then name the source in four examples; code marks each."
+    },
+    {
+     "id": "ARRANGE.5.02",
+     "title": "Every parameter can make a rhythm",
+     "teaches": "Makes a rhythm in a held chord using only filter, pan and level changes.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The scope of rhythm', pp. 138"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-CURVE: make a rhythm in a held chord with only filter, pan and level automation; code checks the moves repeat in a pattern."
+    },
+    {
+     "id": "ARRANGE.5.03",
+     "title": "Clock time and felt time",
+     "teaches": "Separates clock time from felt time and hears the same length feel short or long in different contexts.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.5.01",
+      "HEAR.5"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Perception of rhythm: physical and psychological time', pp. 138-140",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Chronos versus tempus', pp. 140-141"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ABX: read about clock time and felt time, then judge which of two equal-length passages feels longer; code confirms the lengths are equal."
+    },
+    {
+     "id": "ARRANGE.5.04",
+     "title": "How we group events",
+     "teaches": "Hears how loudness, pitch and gaps make listeners group events into patterns.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.5.03",
+      "HEAR.9"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Grouping and gestalt perception', pp. 141-142"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP, C-ABX: hear events changed in loudness, pitch and gaps and tap the groups you hear; code compares your groupings with the cues."
+    },
+    {
+     "id": "ARRANGE.5.05",
+     "title": "Adapting, and what rhythm science cannot yet say",
+     "teaches": "Reads how listeners adapt to a steady beat, and where research on rhythm stops.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.5.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Adaptation', pp. 142",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Limits of scientific understanding of rhythm perception', pp. 142-143"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about adapting to a steady beat, then sort claims into studied and unknown; code marks each sort."
+    },
+    {
+     "id": "ARRANGE.5.06",
+     "title": "Rhythm theory and notation: a short history",
+     "teaches": "Traces how rhythm was written and theorized, and why notation shaped what rhythms were used.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.5.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Rhythm and notation', pp. 144-146"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-TIMELINE, C-QUIZ: read a short history of rhythm notation, then put its stages in order on a timeline; code marks the order."
+    },
+    {
+     "id": "ARRANGE.5.07",
+     "title": "Varèse and the rhythmic continuum",
+     "teaches": "Reads how a new idea of musical time led to rhythm as a continuum from pulse to texture.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.5.06"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The process of rhythm in Varèse's music', pp. 147-149",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The rhythmic continuum', pp. 149-151"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about Varèse and the rhythmic continuum, then place four sounds from pulse to texture; code marks the order."
+    },
+    {
+     "id": "ARRANGE.5.08",
+     "title": "Time free from meter",
+     "teaches": "Writes a short passage with no grid at all and compares it with the same material on a grid.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Grisey's critique of abstract rhythm', pp. 151-152",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-ABX: write a short passage off the grid and the same on it; code checks one is unquantized and one quantized, and you compare."
+    },
+    {
+     "id": "ARRANGE.5.09",
+     "title": "Anatomy of a beat",
+     "teaches": "Breaks a steady pulse into its parts (onset, period, accent) and hears what each does.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.1"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Anatomy of beat pulsation', pp. 160-162"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-QUIZ: change onset, period and accent on a pulse one at a time; code checks you match each change to the part it affected."
+    },
+    {
+     "id": "ARRANGE.5.10",
+     "title": "Broken beats",
+     "teaches": "Interrupts a regular pulse with irregular gaps and inserts, the root of broken-beat and glitch rhythms.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.09",
+      "RHYTHM.7"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Broken beats', pp. 162"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: interrupt a steady pulse with gaps and inserts; code checks the pattern breaks regularity at least twice per bar."
+    },
+    {
+     "id": "ARRANGE.5.11",
+     "title": "How strongly a meter is felt",
+     "teaches": "Compares simple and jagged patterns and hears how strongly each signals the beat.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Metric field strength', pp. 162-163"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-TAP: tap the beat along simple and jagged patterns; code measures how steadily you tapped as a sign of how strongly each signals the beat."
+    },
+    {
+     "id": "ARRANGE.5.12",
+     "title": "Rhythm generated by rules",
+     "teaches": "Generates a drum pattern by a rule and edits the result by ear.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Automatic rhythm generation', pp. 163-166",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Algorithmic rhythm generation', pp. 166-168",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Recent history of formalized rhythm', pp. 168-169"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: generate a drum pattern by a rule, then edit it by ear; code checks the first pattern follows the rule and records your edits."
+    },
+    {
+     "id": "ARRANGE.5.13",
+     "title": "Rhythm by chance",
+     "teaches": "Uses probability on each step to make a pattern that varies every bar but keeps its character.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.12"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Stochastic rhythmic processes', pp. 169-170"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: set probability on each step and play 16 bars; code checks the bars differ while each step fires at its set rate."
+    },
+    {
+     "id": "ARRANGE.5.14",
+     "title": "Rhythmic sieves",
+     "teaches": "Builds a rhythm by combining simple repeating cycles (every 3rd step, every 5th) into a sieve.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.12"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Outside-time structures: rhythmic scales and sieves', pp. 170-172"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: combine every-3rd and every-5th cycles into a sieve; code checks your pattern matches the combined cycles."
+    },
+    {
+     "id": "ARRANGE.5.15",
+     "title": "Rhythm across time scales",
+     "teaches": "Stretches a rhythm down into a pitch and up into a form, linking rhythm to the time-scale ladder.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.01",
+      "GRAIN.1.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Rhythm and the electronic medium', pp. 172",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Extending the timescales of rhythm', pp. 172-173"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-SPECTRUM: speed a rhythm up until it becomes a pitch, then stretch it into a form; code shows the pitch it reaches."
+    },
+    {
+     "id": "ARRANGE.5.16",
+     "title": "Polyrhythmic grids and fields",
+     "teaches": "Layers patterns of 3, 4 and 5 over a shared pulse and hears where they pull together and apart.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.09",
+      "RHYTHM.9"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Polyrhythmic grids and gravitational fields', pp. 173-176"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: layer 3, 4 and 5 step patterns over one pulse; code marks where they line up and checks your predicted meeting points."
+    },
+    {
+     "id": "ARRANGE.5.17",
+     "title": "Sequencers and clocks beyond the grid",
+     "teaches": "Uses step sequencers with different lengths, clock divisions and per-step timing to get rhythms a fixed grid cannot.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.16"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Electronic rhythm sequencing', pp. 176-177",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'New generation sequencers', pp. 177-180",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'New generation clocks', pp. 180",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'New generation digital software sequencers', pp. 180-182"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: set sequencers of different lengths, clock divisions and per-step timing; code checks when the full pattern repeats."
+    },
+    {
+     "id": "ARRANGE.5.18",
+     "title": "Undulation: rhythm from slow change",
+     "teaches": "Makes rhythm with slow swells and envelopes instead of sharp hits.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.02",
+      "SYNTH.5"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Undulation, envelopes, and spectromorphology', pp. 182-183"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE, C-STUDIO: make a rhythm from slow swells and envelopes only; code checks no part has a sharp attack."
+    },
+    {
+     "id": "ARRANGE.5.19",
+     "title": "Rhythmic opposites",
+     "teaches": "Uses a table of opposites (regular or irregular, dense or sparse, accelerating or slowing) to plan contrast between parts.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.11",
+      "ARRANGE.5.18"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Rhythmic oppositions', pp. 183-184"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-QUIZ: pick opposites from a table for two parts and set them; code checks the parts differ on the chosen dimension."
+    },
+    {
+     "id": "ARRANGE.5.20",
+     "title": "Phrases, figures and pauses",
+     "teaches": "Builds rhythmic phrases from figures and pauses, with layers that speed up and slow down against each other.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.19"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Rhythmic processes in my music', pp. 184",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Phrases and figures', pp. 184-186",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Polyrhythmic processes and pauses', pp. 186-187"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-GRID: build phrases from figures and pauses, with layers speeding and slowing; code measures each layer's changing density."
+    },
+    {
+     "id": "ARRANGE.5.21",
+     "title": "Fields of attraction and repulsion",
+     "teaches": "Places events so they cluster towards some points in time and avoid others.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.19",
+      "GRAIN.7.16"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Fields of attraction and repulsion', pp. 189"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: place events so they cluster near some time points and avoid others; code maps event density and checks the clusters you aimed for."
+    },
+    {
+     "id": "ARRANGE.5.22",
+     "title": "A reverb tail as a cadence",
+     "teaches": "Ends a phrase by cutting the sound and leaving a long reverb, as a full stop.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.20",
+      "FX.5"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Reverberant space as a cadence', pp. 189-190"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-METER: end a phrase by cutting the sound and leaving a long reverb; code checks the dry cut and measures the tail length."
+    },
+    {
+     "id": "ARRANGE.5.23",
+     "title": "Ostinato against interruption",
+     "teaches": "Plays a loop against sudden interruptions and hears the tension between repeating and breaking.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.20"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Ostinato and intermittency', pp. 190"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: set a loop against sudden interruptions; code counts the interruptions and checks the loop resumes after each."
+    },
+    {
+     "id": "ARRANGE.5.24",
+     "title": "Echoes as rhythm",
+     "teaches": "Uses delay repeats and tape-style feedback to carry a rhythm across a change of texture.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.5.20",
+      "FX.4"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Echoes as rhythmic elements', pp. 190-192",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Tape echo feedback', pp. 192"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-SCOPE: carry a rhythm across a texture change with delay feedback; code checks the echoes continue past the change."
+    },
+    {
+     "id": "ARRANGE.5.25",
+     "title": "Checkpoint: rhythm as composing",
+     "teaches": "Describes how a passage makes rhythm without drums, and builds a pattern from a sieve and a probability rule.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.5.02",
+      "ARRANGE.5.04",
+      "ARRANGE.5.10",
+      "ARRANGE.5.13",
+      "ARRANGE.5.14",
+      "ARRANGE.5.16",
+      "ARRANGE.5.22",
+      "ARRANGE.5.24"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Conclusion', pp. 192-194"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ, C-GRID: describe how a passage makes rhythm without drums, then build a sieve and probability pattern; code marks the answer and checks the pattern."
+    }
+   ],
+   "interactive": "The main screen is the drum grid (C-GRID) with per-step timing, probability and rule settings, beside a tap pad (C-TAP). The learner makes rhythms from rules, chance, sieves and non-drum parameters, and sees each pattern drawn as it plays. Code checks pattern rules, step counts and timing; how strongly a rhythm grooves is the learner's call, compared with a reference."
+  },
+  {
+   "id": "ARRANGE.6",
+   "title": "Pitch in electronic music",
+   "summary": "Pitch as one choice among many: its perception, its continuum with noise and rhythm, tunings beyond twelve notes, and melody and bass design.",
+   "lessons": [
+    {
+     "id": "ARRANGE.6.01",
+     "title": "What pitch is, and why it is an illusion",
+     "teaches": "Explains pitch as something the ear builds from a sound, not a property the sound simply has.",
+     "does": "lab",
+     "requires": [
+      "HEAR.6"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'What is pitch?', pp. 197-199",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The illusion of pitch', pp. 199-200"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX, C-SPECTRUM: hear a missing-fundamental tone and say what pitch you hear; code shows no energy at that pitch and confirms your answer."
+    },
+    {
+     "id": "ARRANGE.6.02",
+     "title": "How finely we hear pitch",
+     "teaches": "Measures the smallest pitch change the learner hears, and why perfect pitch is rare.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.6.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Perfect pitch', pp. 200-201",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Just noticeable differences and critical bands', pp. 201-202"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: take a staircase test for the smallest pitch change you hear; code finds your threshold in cents and shows it."
+    },
+    {
+     "id": "ARRANGE.6.03",
+     "title": "Pitch, timbre and roughness",
+     "teaches": "Hears how timbre changes how consonant or rough two pitches sound together.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.6.01",
+      "HEAR.7"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Timbre and sensory dissonance', pp. 203-204"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX, C-SPECTRUM: rate how rough one interval sounds with three timbres; code shows where partials clash for each."
+    },
+    {
+     "id": "ARRANGE.6.04",
+     "title": "Pitch in early electronic music",
+     "teaches": "Reads how early electronic composers treated pitch, from note-based to sound-based.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.6.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and the early history of electronic music', pp. 204-206"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-TIMELINE, C-QUIZ: read how early electronic composers treated pitch, then place works from note-based to sound-based; code marks the order."
+    },
+    {
+     "id": "ARRANGE.6.05",
+     "title": "Pitch as a centre of gravity",
+     "teaches": "Holds a drone or pedal note under changing sounds so the ear has a home.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.6.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The multiple roles of pitch', pp. 206",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a center of gravity', pp. 206-207"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-SPECTRUM: hold a drone under changing sounds; code checks the drone's pitch holds steady throughout."
+    },
+    {
+     "id": "ARRANGE.6.06",
+     "title": "Pitch as a flowing quality",
+     "teaches": "Uses glides, bends and slow drifts so pitch moves continuously instead of in steps.",
+     "does": "synth",
+     "requires": [
+      "ARRANGE.6.05",
+      "SYNTH.9"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a continuous quality', pp. 207-208",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The additional roles of pitch', pp. 208"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK, C-CURVE: draw glides, bends and drifts; code traces the pitch and checks it moves smoothly rather than in steps."
+    },
+    {
+     "id": "ARRANGE.6.07",
+     "title": "From pitch to noise",
+     "teaches": "Turns a pitched tone into noise three ways: by modulation, by adding partials and by granular density.",
+     "does": "synth",
+     "requires": [
+      "ARRANGE.6.06",
+      "GRAIN.3.16"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The pitch-noise continuum', pp. 208-209",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The pitch-noise continuum as a function of modulation', pp. 209",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The pitch-noise continuum as a function of additive spectrum', pp. 209-210",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The pitch-noise continuum as a function of granular density', pp. 210-211"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK, C-SPECTRUM: turn a tone into noise by modulation, partials and grain density; code measures how noisy the spectrum is after each."
+    },
+    {
+     "id": "ARRANGE.6.08",
+     "title": "From harmony to noise",
+     "teaches": "Thickens a chord until it becomes a cluster and then a band of noise.",
+     "does": "synth",
+     "requires": [
+      "ARRANGE.6.07",
+      "THEORY.5"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The harmony-noise continuum', pp. 211-212"
+     ],
+     "status": "sourced",
+     "interaction": "C-CHORD, C-SPECTRUM: thicken a chord into a cluster and then noise; code measures how the spectrum fills in at each step."
+    },
+    {
+     "id": "ARRANGE.6.09",
+     "title": "From pitch to rhythm",
+     "teaches": "Slows a pitched tone into a rhythm and hears hidden pitches appear when sounds are pitch-shifted.",
+     "does": "synth",
+     "requires": [
+      "ARRANGE.6.01",
+      "GRAIN.1.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The pitch-rhythm continuum', pp. 212",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Latent pitch induced by pitch shifting', pp. 212-214"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK, C-SCOPE: slow a pitched tone down until it becomes a rhythm; code shows the rate where pitch turns into pulses."
+    },
+    {
+     "id": "ARRANGE.6.10",
+     "title": "The range of pitch effects",
+     "teaches": "Surveys the whole range of pitch effects a composer can use, from clear notes to vague, shifting pitch.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.6.07",
+      "ARRANGE.6.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The range of pitch phenomena', pp. 214-215"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM, C-QUIZ: hear sounds from clear notes to vague pitch and place each on a line; code compares with each sound's measured pitch strength."
+    },
+    {
+     "id": "ARRANGE.6.11",
+     "title": "Twelve-note equal temperament and its limits",
+     "teaches": "Reads the case for and against building all pitch on the twelve equal steps of the keyboard.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.6.10",
+      "THEORY.13"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The situation of 12-note equal temperament', pp. 215-216",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Critique of abstract pitch organization', pp. 216-219"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read the case for and against twelve equal steps, then sort arguments into for and against; code marks each sort."
+    },
+    {
+     "id": "ARRANGE.6.12",
+     "title": "Microtonal scales",
+     "teaches": "Builds scales with other numbers of steps, equal or unequal, repeating at the octave or not, and plays them on the synth.",
+     "does": "synth",
+     "requires": [
+      "ARRANGE.6.11"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Microtonality', pp. 219-220",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Number of steps per gamut', pp. 220",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Equal division versus unequal division', pp. 220-221",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Octaviating versus nonoctaviating', pp. 221",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Cyclic versus non-cyclic tunings', pp. 221-222"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK, C-PIANO: build a scale with another number of steps and play it; code checks each step's size in cents."
+    },
+    {
+     "id": "ARRANGE.6.13",
+     "title": "Just intonation, adaptive tuning and harmonicity",
+     "teaches": "Compares just and equal tuning on held chords, and reads about tunings that adjust as the music moves.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.6.12"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Just-intoned or not', pp. 222-223",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Adaptive tunings', pp. 223",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Barlow's harmonicity measure', pp. 223-224"
+     ],
+     "status": "sourced",
+     "interaction": "C-CHORD, C-ABX: compare just and equal tuning on held chords and pick which beats less; code measures the beating and checks your pick."
+    },
+    {
+     "id": "ARRANGE.6.14",
+     "title": "Tonal, atonal and unpitched",
+     "teaches": "Writes the same passage with a key, with no key and with no pitch at all, and compares how each holds together.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.6.10",
+      "THEORY.14"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Tonal, atonal, and unpitched systems', pp. 224-226"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-ABX: write one passage in a key, with no key, and with no pitch; code checks key strength in each version, and you compare."
+    },
+    {
+     "id": "ARRANGE.6.15",
+     "title": "Pitch regions and free intonation",
+     "teaches": "Writes with pitch regions (low, middle, high bands) instead of exact notes, as noise and grain music often does.",
+     "does": "synth",
+     "requires": [
+      "ARRANGE.6.14"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Scales versus regions, fixed or free intonation', pp. 226-228",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Free versus Bark scale', pp. 228-229"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK, C-SPECTRUM: write with low, middle and high pitch regions; code checks each event's energy falls in its chosen band."
+    },
+    {
+     "id": "ARRANGE.6.16",
+     "title": "Two scales at once",
+     "teaches": "Layers parts in two keys or two scales and hears when it sounds rich and when it sounds wrong.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.6.14",
+      "THEORY.10"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Polytonal and polyscalar music', pp. 229-230"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-CIRCLE: layer parts in two keys and hear when it works; code shows the keys' distance on the circle."
+    },
+    {
+     "id": "ARRANGE.6.17",
+     "title": "Melodic types in electronic music",
+     "teaches": "Writes melodies of several types, including melodies of timbre or space rather than pitch.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.6.10",
+      "THEORY.7"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Design of melody in electronic music', pp. 230-232",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Melodic types', pp. 232-233"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-STUDIO: write melodies of pitch, timbre and space; code checks each version varies the parameter it is built on."
+    },
+    {
+     "id": "ARRANGE.6.18",
+     "title": "Bass melodies",
+     "teaches": "Writes a bass line as a melody in its own right, and hears what changes when pitch sits that low.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.6.17",
+      "DESIGN.2"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'The special case of bass melodies', pp. 233-234"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-SPECTRUM: write a bass melody and hear it low; code checks the range and shows how harmonics carry its pitch."
+    },
+    {
+     "id": "ARRANGE.6.19",
+     "title": "Expectation in melody beyond pitch",
+     "teaches": "Uses the idea that a melody implies where it will go, and applies it to loudness, timbre and rhythm.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.6.17"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Melody generalized beyond pitch: implication-realization theory', pp. 234-235"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-CURVE: write a phrase that implies where it goes in loudness, timbre or rhythm; code checks the trend you drew."
+    },
+    {
+     "id": "ARRANGE.6.20",
+     "title": "How much should pitch decide?",
+     "teaches": "Decides for a track whether pitch is the main organizer or one parameter among many.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.6.14",
+      "ARRANGE.6.17"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a compositional determinant', pp. 235-237",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Conclusion', pp. 237-238"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about pitch's role, then choose a pitch strategy for a described track and say why; code marks the choice, and your reason is yours."
+    },
+    {
+     "id": "ARRANGE.6.21",
+     "title": "Checkpoint: pitch in electronic music",
+     "teaches": "Places example sounds on the pitch-noise and pitch-rhythm continua and picks a pitch strategy for a sketch.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.6.02",
+      "ARRANGE.6.07",
+      "ARRANGE.6.09",
+      "ARRANGE.6.12",
+      "ARRANGE.6.15",
+      "ARRANGE.6.18",
+      "ARRANGE.6.20"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Conclusion', pp. 237-238"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ, C-SPECTRUM: place sounds on the pitch-noise and pitch-rhythm lines and pick a strategy; code compares placements with measured pitch strength."
+    }
+   ],
+   "interactive": "The main screen pairs the synth rack (C-RACK) and piano roll (C-ROLL) with a live spectrum and pitch readout (C-SPECTRUM). The learner glides, detunes, thickens and retunes sounds across the line from clear pitch to noise. Code measures pitch in cents, scale steps and harmonic content and runs threshold tests (C-ABX); whether a tuning sounds right is left to the learner."
+  },
+  {
+   "id": "ARRANGE.7",
+   "title": "Space as part of the music",
+   "summary": "Treating space as a composed dimension: its history, virtual spaces, foreground and background, and the move from room to headphones.",
+   "lessons": [
+    {
+     "id": "ARRANGE.7.01",
+     "title": "Space in older music",
+     "teaches": "Reads how composers placed singers and players around a space long before loudspeakers.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ROOM, C-QUIZ: read how older composers placed players in a space, then place them on a room map; code checks your placements."
+    },
+    {
+     "id": "ARRANGE.7.02",
+     "title": "Space in electronic music: landmarks",
+     "teaches": "Surveys landmark spatial works and venues in electronic music history.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.7.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in electronic music', pp. 242-250"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-TIMELINE, C-QUIZ: read about spatial landmarks, then put works and venues on the timeline; code marks the order."
+    },
+    {
+     "id": "ARRANGE.7.03",
+     "title": "Computer-controlled space",
+     "teaches": "Reads how computers took over sound movement, including methods driven by sound analysis.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.7.02"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Computer-controlled spatialization (1971-present)', pp. 250-252",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'New methods of spatialization based on sound analysis', pp. 252-253"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read how computers took over sound movement, then match methods to descriptions; code marks each match."
+    },
+    {
+     "id": "ARRANGE.7.04",
+     "title": "Virtual spaces and tape echo",
+     "teaches": "Builds a virtual space with delay feedback, the oldest studio space after the echo chamber.",
+     "does": "daw",
+     "requires": [
+      "FX.4"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Virtual spaces', pp. 253",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Tape echo feedback', pp. 253-255"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW, C-SCOPE: build a virtual space with delay feedback; code measures echo spacing and decay and checks your target space."
+    },
+    {
+     "id": "ARRANGE.7.05",
+     "title": "Pitch-shifted reverb and reverb chords",
+     "teaches": "Pitch-shifts inside a reverb and tunes reverb tails into chords.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.7.04",
+      "FX.5"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Newer reverberators', pp. 255-256",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Pitch-shifted reverberation and reverberation chords', pp. 256-257"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-SPECTRUM: pitch-shift inside a reverb and tune a tail to a chord; code checks the tail's peaks match the chord notes."
+    },
+    {
+     "id": "ARRANGE.7.06",
+     "title": "Made-up impulse responses",
+     "teaches": "Synthesizes an impulse response (from noise, grains or a tone) and uses it as an impossible room.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.7.05",
+      "GRAIN.5.16"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Transformation of virtual space: synthesis of artificial impulse responses', pp. 257",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Synthesis of artificial impulse responses', pp. 257-258"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-SPECTRO: make an impulse response from noise, grains or a tone and use it as a room; code shows the response's decay and spectrum."
+    },
+    {
+     "id": "ARRANGE.7.07",
+     "title": "Foreground and background",
+     "teaches": "Uses level, reverb and brightness to set sounds near or far in a virtual scene.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.7.04",
+      "FX.5"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Foreground and background in virtual soundscapes', pp. 258-259"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM, C-MIXER: place sounds near and far with level, reverb and brightness; code checks each sound's cues match its target distance."
+    },
+    {
+     "id": "ARRANGE.7.08",
+     "title": "Space like a film camera",
+     "teaches": "Moves the listener's point of view like a camera: close-ups, wide shots and cuts between spaces.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.7.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Cinematic use of space', pp. 259-260"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM, C-ARRANGE: plan close-ups, wide shots and cuts across a passage; code checks each camera change happens on your marked bars."
+    },
+    {
+     "id": "ARRANGE.7.09",
+     "title": "From the room to the headphones",
+     "teaches": "Compares what space does on speakers and on headphones, including height, and what headphone listening changes.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.7.07",
+      "ROOM.2"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Virtual space meets physical space', pp. 260-262",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Vertical projection in virtual and physical spaces', pp. 262-263",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'From room space to headspace', pp. 263-264"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM, C-ABX: compare one mix on speakers and on headphones; code shows what changes, and you note what you hear differently."
+    },
+    {
+     "id": "ARRANGE.7.10",
+     "title": "Many loudspeakers: spatial chords and upmixing",
+     "teaches": "Reads how sound is projected over many speakers, including spatial chords and generated upmixes.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.7.03"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Pluriphonic sound projection', pp. 264-266",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Generative upmixing', pp. 266-268",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Projection of spatial chords', pp. 268-270"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ROOM, C-QUIZ: read about multi-speaker projection, then label a spatial chord diagram; code marks each label."
+    },
+    {
+     "id": "ARRANGE.7.11",
+     "title": "Rotating speakers, sound beams and immersive systems",
+     "teaches": "Reads about rotating speakers, narrow sound beams and immersive systems, and what they offer composers.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.7.10"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Rotating loudspeakers', pp. 270-272",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Superdirectional sound beams', pp. 272-274",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Immersive sound', pp. 274-277",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Musical potential of immersive sound systems', pp. 277-279"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about rotating speakers, sound beams and immersive systems, then match each to what it offers; code marks each."
+    },
+    {
+     "id": "ARRANGE.7.12",
+     "title": "Composing space",
+     "teaches": "Plans a short passage where placement and movement change on purpose, as part of the composition.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.7.08",
+      "ARRANGE.7.06"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Articulating space', pp. 279-281"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM, C-ARRANGE: plan a passage where placement and movement change on purpose; code checks the moves exist and match your plan."
+    },
+    {
+     "id": "ARRANGE.7.13",
+     "title": "Checkpoint: space",
+     "teaches": "Describes the virtual space in an example and plans foreground, background and movement for a section.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.7.02",
+      "ARRANGE.7.05",
+      "ARRANGE.7.07",
+      "ARRANGE.7.09",
+      "ARRANGE.7.12"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'Articulating space', pp. 279-281"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROOM, C-QUIZ: describe an example's virtual space, then plan foreground, background and movement for a section; code checks the plan is complete."
+    }
+   ],
+   "interactive": "The main screen is a top-down room (C-ROOM) with sound sources the learner drags near, far and around a listener, linked to the mixer (C-MIXER). Moving a source changes its level, reverb and brightness at once. Code reports each source's distance cues and position over time and checks plans against a target scene; how convincing the space is stays the learner's judgement."
+  },
+  {
+   "id": "ARRANGE.8",
+   "title": "Form at many scales, and narrative",
+   "summary": "Organizing a whole piece: hierarchy and heterarchy, top-down, bottom-up and multiscale planning, mesostructures, and how music tells a story.",
+   "lessons": [
+    {
+     "id": "ARRANGE.8.01",
+     "title": "Hearing on many scales",
+     "teaches": "Explains how listeners follow structure on several time scales at once, and what they remember.",
+     "does": "read",
+     "requires": [
+      "GRAIN.1.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Multiscale perception', pp. 284-286"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ARRANGE, C-QUIZ: read about hearing on many scales, then mark one event, phrase and section on a timeline; code checks your marks."
+    },
+    {
+     "id": "ARRANGE.8.02",
+     "title": "Hierarchy and heterarchy",
+     "teaches": "Compares a strict tree of sections with a network where levels influence each other.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.8.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Layers and dimensions of structure: hierarchy and heterarchy', pp. 286-287"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about hierarchy and heterarchy, then sort two diagrams into tree and network; code marks each sort."
+    },
+    {
+     "id": "ARRANGE.8.03",
+     "title": "Fuzzy timing and mutation",
+     "teaches": "Hears sections whose borders are blurred by crossfades, masking or changing density.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.02"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Fuzzy timing, mutation, and heterarchical organization', pp. 287-289"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: blur a section border with crossfade, masking or density change; code measures how long the change takes."
+    },
+    {
+     "id": "ARRANGE.8.04",
+     "title": "Many dimensions and partial systems",
+     "teaches": "Picks a few parameters to organize by a rule for a while, then drops the rule, like temporary scaffolding.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.8.02"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Music design space is n-dimensional', pp. 289",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Partial systems', pp. 289-290"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about partial systems, then pick which parameters a short example organizes by rule; code marks each pick."
+    },
+    {
+     "id": "ARRANGE.8.05",
+     "title": "Organizing macroform",
+     "teaches": "Looks at a whole piece as one form and lists the ways composers have shaped it.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.8.01",
+      "GRAIN.1.05"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Organizing macroform', pp. 290-292"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ARRANGE, C-QUIZ: read about shaping macroform, then match whole-piece diagrams to their methods; code marks each match."
+    },
+    {
+     "id": "ARRANGE.8.06",
+     "title": "Top-down planning",
+     "teaches": "Plans the sections and their lengths first and fills in the sounds after.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.05",
+      "ARRANGE.2.03"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Top-down planning', pp. 292-294"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: plan sections and lengths first, then fill sounds in; code checks the final arrangement matches the plan's lengths."
+    },
+    {
+     "id": "ARRANGE.8.07",
+     "title": "Bottom-up planning",
+     "teaches": "Lets form grow from a small idea by developing it until sections emerge.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.05"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Bottom-up planning', pp. 294-298"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-ROLL: grow form from one small idea until sections appear; code records each step and shows the sections that emerged."
+    },
+    {
+     "id": "ARRANGE.8.08",
+     "title": "Multiscale planning",
+     "teaches": "Moves back and forth between the plan and the sounds, changing either when the other suggests it.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.06",
+      "ARRANGE.8.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Multiscale planning', pp. 298-305"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: switch between plan and sounds, changing either; code keeps both versions and shows what changed in each pass."
+    },
+    {
+     "id": "ARRANGE.8.09",
+     "title": "Common mesostructures",
+     "teaches": "Builds the usual mid-level shapes (repetition, melody, chord progression, variation) out of sounds, not just notes.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.05"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Organizing mesostructure', pp. 305-306",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Common mesostructures', pp. 306-308"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-STUDIO: build repetition, melody, progression and variation shapes from sounds; code checks each shape's pattern in the clips."
+    },
+    {
+     "id": "ARRANGE.8.10",
+     "title": "Masses, clusters, streams and clouds as structure",
+     "teaches": "Uses masses, streams and clouds as the building blocks of a section instead of phrases.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.09",
+      "GRAIN.7.22"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'New mesostructures: masses, clusters, streams, and clouds', pp. 308-314"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN, C-ARRANGE: build a section from masses, streams and clouds; code measures event density for each block."
+    },
+    {
+     "id": "ARRANGE.8.11",
+     "title": "Moment form",
+     "teaches": "Arranges a piece as a chain of self-contained moments with no climax, and hears how that differs from a build-and-drop.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Moment form', pp. 314-315"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-CURVE: arrange a chain of self-contained moments; code checks the energy curve has no single climax."
+    },
+    {
+     "id": "ARRANGE.8.12",
+     "title": "Sounds point to things",
+     "teaches": "Hears how even abstract sounds suggest objects, places and moods within seconds.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.8.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Music is representational', pp. 319-323"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX, C-QUIZ: hear abstract sounds for a few seconds and note what they suggest; code collects answers and shows what other learners heard."
+    },
+    {
+     "id": "ARRANGE.8.13",
+     "title": "Narrative without words",
+     "teaches": "Explains how a piece can tell a story with no text by setting up and breaking expectations.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.8.12"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Abstract sonic narrative', pp. 323-325"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ARRANGE, C-QUIZ: read about narrative without words, then mark where an example sets up and breaks expectation; code checks your marks."
+    },
+    {
+     "id": "ARRANGE.8.14",
+     "title": "What each sound is for",
+     "teaches": "Gives every sound in a section a job (opening, connecting, closing) and checks its shape fits the job.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.13",
+      "GRAIN.1.11"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Morphology, function, narrative', pp. 325-327"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-SCOPE: give each sound a job and check its shape fits; code reads each envelope and flags mismatches."
+    },
+    {
+     "id": "ARRANGE.8.15",
+     "title": "Cause and effect in sound",
+     "teaches": "Chains events so each seems to cause the next, which makes a passage feel inevitable.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.14"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Sonic causality', pp. 327-329"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: chain events so each seems to cause the next; code checks each event starts as or after the one before ends."
+    },
+    {
+     "id": "ARRANGE.8.16",
+     "title": "Nonlinear and variable narrative",
+     "teaches": "Reads about pieces whose order changes or whose story is not linear.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.8.13"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Nonlinear or variable narrative', pp. 329-331"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about nonlinear narrative, then match three works to their kind of order; code marks each match."
+    },
+    {
+     "id": "ARRANGE.8.17",
+     "title": "Refusing narrative",
+     "teaches": "Reads why some composers reject story and how moment form and static textures do without it.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.8.13",
+      "ARRANGE.8.11"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Anti-narrative strategies', pp. 331-332"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read why some composers refuse story, then sort pieces into narrative and non-narrative; code marks each sort."
+    },
+    {
+     "id": "ARRANGE.8.18",
+     "title": "Context decides whether a sound fits",
+     "teaches": "Tests one sound in three contexts and hears it fit in one and jar in the others.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.8.14"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Synthesizing narrative context', pp. 332-333"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-ABX: place one sound in three contexts and say where it fits; code checks the sound is identical in all three."
+    },
+    {
+     "id": "ARRANGE.8.19",
+     "title": "Humour, irony and provocation",
+     "teaches": "Reads how surprise, quotation and deliberate wrongness can act as narrative.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.8.13"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Humor, irony, provocation as narrative', pp. 333-335"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about humour, irony and provocation, then match examples to each device; code marks each match."
+    },
+    {
+     "id": "ARRANGE.8.20",
+     "title": "Hearing the story of a piece",
+     "teaches": "Listens to a whole track and writes its story as a sequence of events and turns.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.8.15",
+      "ARRANGE.3.14"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 10, 'Conclusion: hearing narrative structure', pp. 336-337"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: mark a track's events and turns while it plays and write its story; code shows your marks against the section boundaries."
+    },
+    {
+     "id": "ARRANGE.8.21",
+     "title": "Checkpoint: form and narrative",
+     "teaches": "Names the planning method and mesostructures in an example and outlines its narrative.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.8.03",
+      "ARRANGE.8.04",
+      "ARRANGE.8.08",
+      "ARRANGE.8.10",
+      "ARRANGE.8.15",
+      "ARRANGE.8.18",
+      "ARRANGE.8.20"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Conclusion', pp. 316-317"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ, C-ARRANGE: name an example's planning method and mesostructures and outline its narrative; code marks the names."
+    },
+    {
+     "id": "ARRANGE.8.22",
+     "title": "Project: plan from the top, revise from the bottom",
+     "teaches": "Plans a three-minute track as a section map, builds it, then revises the plan where the sounds suggest something better, keeping both versions.",
+     "does": "project",
+     "requires": [
+      "ARRANGE.8.21",
+      "ARRANGE.3.16"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Top-down planning', pp. 292-294",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Multiscale planning', pp. 298-305"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT, C-ARRANGE: plan a three-minute map, build it and revise it; code checks length and keeps both versions to compare."
+    }
+   ],
+   "interactive": "The main screen is the arrangement view (C-ARRANGE) with a section map on top and the sounds below, so the learner can move between plan and detail. The learner plans form top-down, grows it bottom-up and marks events, jobs and turns in the story. Code checks section lengths, boundaries and labels against the plan; whether a narrative works is judged by the learner."
+  },
+  {
+   "id": "ARRANGE.9",
+   "title": "Generative methods",
+   "summary": "Letting rules, chance and algorithms propose material, and keeping the composer's ear as the final judge.",
+   "lessons": [
+    {
+     "id": "ARRANGE.9.01",
+     "title": "Why use generative methods",
+     "teaches": "Lists what rules and processes can give a composer that writing by hand does not.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Attractions of generative strategies', pp. 339-341",
+      "Patchwalk docs/CURRICULUM.md plan item K12 (outline only, not a text)"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read what generative methods offer, then sort tasks into by-hand and by-rule; code marks each sort."
+    },
+    {
+     "id": "ARRANGE.9.02",
+     "title": "Pioneers of algorithmic music",
+     "teaches": "Surveys the first composers to write music with rules and computers.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.9.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Pioneers of algorithmic music', pp. 341-344"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-TIMELINE, C-QUIZ: read about algorithmic pioneers, then put them in order on a timeline; code marks the order."
+    },
+    {
+     "id": "ARRANGE.9.03",
+     "title": "Toolkits and choosing a model",
+     "teaches": "Compares kinds of generative tools and how to choose a model that suits the music.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.9.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Toolkits for algorithmic composition', pp. 344-345",
+      "Roads 2015, Composing Electronic Music, ch. 11, 'The choice of a model', pp. 345"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about generative toolkits, then pick a model for three described tasks; code marks each choice."
+    },
+    {
+     "id": "ARRANGE.9.04",
+     "title": "Fixed rules or chance",
+     "teaches": "Makes one pattern from a fixed rule and one from a random rule, and compares them over 16 bars.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.9.03"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Aesthetic issues in generative composition', pp. 345-346",
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Deterministic versus stochastic algorithms', pp. 346-348"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: make one pattern by fixed rule and one by chance over 16 bars; code checks the fixed one repeats and the chance one varies."
+    },
+    {
+     "id": "ARRANGE.9.05",
+     "title": "All or nothing: batch generation",
+     "teaches": "Reads the problem of accepting or rejecting a whole generated piece, and why editing parts is better.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.9.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'All-or-nothing: batch mode composition', pp. 348-350"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about all-or-nothing generation, then choose fixes for a flawed generated piece; code marks each choice."
+    },
+    {
+     "id": "ARRANGE.9.06",
+     "title": "Rules of thumb as algorithms",
+     "teaches": "Turns a few loose rules of thumb into a process and hears where it needs a human.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.9.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Formal/informal strategies in heuristic algorithms', pp. 350-352"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH, C-GRID: turn three rules of thumb into a process and run it; code checks the output follows each rule."
+    },
+    {
+     "id": "ARRANGE.9.07",
+     "title": "Playing with an algorithm",
+     "teaches": "Steers a running generator by hand, changing its settings while it plays.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.9.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Interaction with algorithms', pp. 352-353"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-ROLL: change a running generator's settings as it plays; code records your moves and shows the output change."
+    },
+    {
+     "id": "ARRANGE.9.08",
+     "title": "Choosing the best few",
+     "teaches": "Generates many variations and keeps only the few strongest, the principle of economy of selection.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.9.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Economy of selection and human intervention', pp. 353-356",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'The principle of economy of selection', pp. 14-15"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-ABX: generate twenty variations and keep three; code checks you kept exactly three and saves them side by side."
+    },
+    {
+     "id": "ARRANGE.9.09",
+     "title": "Generated rhythm",
+     "teaches": "Generates rhythms that are hard to write by hand and checks whether they still groove.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.9.04",
+      "ARRANGE.5.13"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Generative rhythm and problems of notation', pp. 356-359"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID, C-TAP: generate a hard rhythm and tap along to test the groove; code measures how steadily you tapped."
+    },
+    {
+     "id": "ARRANGE.9.10",
+     "title": "Process as the art",
+     "teaches": "Reads about generative sound art where the process itself is the work.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.9.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Conceptualism in generative sound art', pp. 359-360"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about process as art, then describe what is fixed and what is left to chance in an example; code marks the answer."
+    },
+    {
+     "id": "ARRANGE.9.11",
+     "title": "Mapping numbers to sound",
+     "teaches": "Maps one generated number stream to pitch, then to filter, then to density, and hears how much the mapping matters.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.9.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'From algorithm to sound: the mapping problem', pp. 360-361"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL, C-CURVE: map one number stream to pitch, filter and density in turn; code checks each mapping uses the same stream."
+    },
+    {
+     "id": "ARRANGE.9.12",
+     "title": "Generative methods and form",
+     "teaches": "Reads why generated material rarely makes good form on its own, and how to give it a shape.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.9.05",
+      "ARRANGE.8.05"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Generative methods and narrative structure', pp. 361",
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Generative methods and form', pp. 361",
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Generative methods and Platonism', pp. 361-362"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ARRANGE, C-QUIZ: read why generated material needs shaping, then mark where an example needs a section; code checks your marks."
+    },
+    {
+     "id": "ARRANGE.9.13",
+     "title": "Generative sound design",
+     "teaches": "Lets random modulation and rules drive synthesis settings to make families of related sounds.",
+     "does": "synth",
+     "requires": [
+      "ARRANGE.9.11",
+      "SYNTH.6"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Generative algorithms in sound synthesis and processing', pp. 362-363"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK, C-MATCH: let random rules set synth values to make a sound family; code measures how close the family members stay to each other."
+    },
+    {
+     "id": "ARRANGE.9.14",
+     "title": "Remixing as a generative process",
+     "teaches": "Treats remixing and upmixing as rule-driven recombination of existing parts.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.9.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Sound mixing, remixing, and upmixing as generative processes', pp. 363-364"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: remix existing parts by a rule you write down; code checks the new order follows your rule."
+    },
+    {
+     "id": "ARRANGE.9.15",
+     "title": "Probability on clips and notes",
+     "teaches": "Uses note probability, random velocity and follow actions in the DAW to make parts that never repeat exactly.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.9.04",
+      "RHYTHM.4"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Deterministic versus stochastic algorithms', pp. 346-348",
+      "Patchwalk docs/CURRICULUM.md plan item K12 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL, C-STUDIO: set note probability, random velocity and follow actions; code plays 16 bars and checks no two are identical."
+    },
+    {
+     "id": "ARRANGE.9.16",
+     "title": "Checkpoint: generative methods",
+     "teaches": "Chooses between fixed and random rules for a task and explains where to step in by hand.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.9.05",
+      "ARRANGE.9.08",
+      "ARRANGE.9.11",
+      "ARRANGE.9.12",
+      "ARRANGE.9.15"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Conclusion', pp. 364-365"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: choose fixed or random rules for tasks and say where to step in by hand; code marks the choices."
+    },
+    {
+     "id": "ARRANGE.9.17",
+     "title": "Project: generate, then edit",
+     "teaches": "Generates two minutes of material with rules and chance, keeps the best parts, and edits them into a shaped piece.",
+     "does": "project",
+     "requires": [
+      "ARRANGE.9.16"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 11, 'Economy of selection and human intervention', pp. 353-356"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT, C-ARRANGE: generate two minutes of material, keep the best and shape it; code checks length and sections."
+    }
+   ],
+   "interactive": "The main screen is a generator panel driving the drum grid and piano roll (C-GRID, C-ROLL), with dials for rules and chance. The learner runs a generator, steers it while it plays and keeps only the best results. Code checks that rules were followed and counts variations kept; which results are strongest is the learner's choice, made by ear."
+  },
+  {
+   "id": "ARRANGE.10",
+   "title": "Finishing",
+   "summary": "The habits that get a track from loop to done, and the milestones where the learner finishes something whole.",
+   "lessons": [
+    {
+     "id": "ARRANGE.10.01",
+     "title": "Scenes before a timeline",
+     "teaches": "Sketches sections as clip scenes, launches them in different orders, then records the best order to the timeline.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.07"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 11, 'House', pp. 247",
+      "Patchwalk docs/CURRICULUM.md plan item K13 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO, C-ARRANGE: launch scenes in different orders, then record the best order to the timeline; code checks the timeline matches the recorded order."
+    },
+    {
+     "id": "ARRANGE.10.02",
+     "title": "Decide length and sections first",
+     "teaches": "Sets the track length and section map before working on any detail.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.2.03"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 225",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 269",
+      "Patchwalk docs/CURRICULUM.md plan item F2 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE, C-PROJECT: set a track length and section map before any detail; code checks the map adds up to the length."
+    },
+    {
+     "id": "ARRANGE.10.03",
+     "title": "Work in passes",
+     "teaches": "Roughs in every section first, then improves whichever part is weakest, round after round.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.10.02"
+     ],
+     "sources": [
+      "Patchwalk docs/CURRICULUM.md plan item F3 (outline only, not a text)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-PROJECT, C-ARRANGE: rough in every section, then improve the weakest each pass; code checks every section has content before pass two."
+    },
+    {
+     "id": "ARRANGE.10.04",
+     "title": "Limits on purpose",
+     "teaches": "Sets a limit (three sounds, one hour, one idea) and finishes inside it.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 2, 'The principle of economy of selection', pp. 14-15",
+      "Patchwalk docs/CURRICULUM.md plan item F4 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: set a limit such as three sounds or one hour and finish inside it; code checks the track count and timer."
+    },
+    {
+     "id": "ARRANGE.10.05",
+     "title": "Commit: bounce it and stop",
+     "teaches": "Bounces a part to audio so it can no longer be tweaked, and moves on.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.10.03",
+      "SAMPLE.5"
+     ],
+     "sources": [
+      "Patchwalk docs/CURRICULUM.md plan item F5 (outline only, not a text)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO: bounce a part to audio and move on; code checks the part is now audio and the MIDI is archived."
+    },
+    {
+     "id": "ARRANGE.10.06",
+     "title": "Making and judging at different times",
+     "teaches": "Splits a session into making and, later, judging, so criticism does not stop the work.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.10.03"
+     ],
+     "sources": [
+      "Patchwalk docs/CURRICULUM.md plan item F6 (outline only, not a text)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ, C-QUIZ: read about separating making and judging, then plan a two-phase session; code checks both phases are in the plan."
+    },
+    {
+     "id": "ARRANGE.10.07",
+     "title": "What 'done' means",
+     "teaches": "Writes a personal checklist for when a track is finished, and uses a quick rough mix to test the vibe before calling it done.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.10.06"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating groove', pp. 222",
+      "Patchwalk docs/CURRICULUM.md plan item F7 (outline only, not a text)",
+      "Patchwalk docs/CURRICULUM.md plan item K14 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-PROJECT: read about done, then write your own checklist; code runs the checks it can, and you judge the vibe."
+    },
+    {
+     "id": "ARRANGE.10.08",
+     "title": "Getting unstuck",
+     "teaches": "Changes one constraint (tempo, key, sound or order) when stuck, or starts from a familiar chord progression.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.10.03"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Familiarity', pp. 212-213",
+      "Patchwalk docs/CURRICULUM.md plan item F8 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO, C-QUIZ: pick one constraint to change on a stuck sketch; code checks the tempo, key, sound or order really changed."
+    },
+    {
+     "id": "ARRANGE.10.09",
+     "title": "Templates that save the first twenty minutes",
+     "teaches": "Builds a starting project with routing, sends and a basic kit so new ideas start fast.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1.01"
+     ],
+     "sources": [
+      "Patchwalk docs/CURRICULUM.md plan item F9 (outline only, not a text)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-STUDIO: build a template with routing, sends and a basic kit; code checks the sends, returns and tracks are in place."
+    },
+    {
+     "id": "ARRANGE.10.10",
+     "title": "Finish five short ones",
+     "teaches": "Finishes five one-minute tracks in a week, since finished weak tracks teach more than unfinished good ones.",
+     "does": "project",
+     "requires": [
+      "ARRANGE.10.07",
+      "ARRANGE.10.04"
+     ],
+     "sources": [
+      "Patchwalk docs/CURRICULUM.md plan item F10 (outline only, not a text)"
+     ],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: finish five one-minute tracks in a week; code checks each is about a minute, has sections and does not clip."
+    },
+    {
+     "id": "ARRANGE.10.11",
+     "title": "Learn structure, not sounds, from others",
+     "teaches": "Counts bars in tracks the learner admires to learn structure, while making every sound their own; reads the author's view on copying arrangements as opinion, not legal advice.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.2.17",
+      "SAMPLE.7"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'The arrangement', pp. 268",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 15, 'Arrangements', pp. 311-312",
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 17, 'Arrangement', pp. 344"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-ARRANGE: read about learning structure, then count bars in an admired track; code checks your counts within one bar."
+    },
+    {
+     "id": "ARRANGE.10.12",
+     "title": "Checkpoint: finishing",
+     "teaches": "Plans a finishing session: limits, passes, the point of commitment and the done checklist.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.10.02",
+      "ARRANGE.10.05",
+      "ARRANGE.10.07",
+      "ARRANGE.10.08"
+     ],
+     "sources": [
+      "Patchwalk docs/CURRICULUM.md plan item F1-F10 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ, C-PROJECT: plan a finishing session's limits, passes, commit point and checklist; code checks every part is filled in."
+    },
+    {
+     "id": "ARRANGE.10.13",
+     "title": "Milestone: sixteen bars into a minute",
+     "teaches": "Turns the loop into a one-minute arrangement with intro, build, drop and break (old plan W8).",
+     "does": "project",
+     "requires": [
+      "ARRANGE.10.12",
+      "ARRANGE.4.17",
+      "ARRANGE.3.16"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 224-228",
+      "Patchwalk docs/CURRICULUM.md plan item W8 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-ARRANGE: turn your loop into a one-minute track with intro, build, drop and break; code checks length and all four sections."
+    },
+    {
+     "id": "ARRANGE.10.14",
+     "title": "Project: a finished track in your style",
+     "teaches": "Writes and arranges a full glitch-hop, breakbeat or psydub track from a song map to a rough mix, using at least one granular texture and one rhythm-as-composing idea.",
+     "does": "project",
+     "requires": [
+      "ARRANGE.10.13",
+      "ARRANGE.2.20",
+      "ARRANGE.5.25",
+      "GRAIN.7.25"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Creating progression', pp. 224-228",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Multiscale planning', pp. 298-305"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT, C-STUDIO: write a full track from a song map to a rough mix; code checks sections, loudness, a granular texture and a rhythm idea."
+    }
+   ],
+   "interactive": "The main screen is the Studio (C-STUDIO) with a project brief (C-PROJECT): a goal, a time limit and a checklist. The learner works in passes, commits by bouncing and ticks off the checklist. Code checks length, sections, tempo, key, loudness and clipping; whether the track is good enough to call done is left to the learner's own checklist."
+  },
+  {
+   "id": "ARRANGE.11",
+   "title": "The electronic composer: medium and aesthetics",
+   "summary": "What makes composing electronic music its own craft, and the aesthetic questions a producer will keep meeting.",
+   "lessons": [
+    {
+     "id": "ARRANGE.11.01",
+     "title": "Acoustic versus electronic",
+     "teaches": "Compares writing for players with composing directly in sound, and why the move away from note patterns matters.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 1, 'Acoustic versus electronic?', pp. 1-3"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about acoustic and electronic composing, then sort traits into each; code marks each sort."
+    },
+    {
+     "id": "ARRANGE.11.02",
+     "title": "The situation of electronic music",
+     "teaches": "Describes the electronic composer's position: no players, endless sounds, and the whole job in one person's hands.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.11.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 1, 'The situation of electronic music', pp. 3-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about the electronic composer's situation, then pick the true statements from a list; code marks each pick."
+    },
+    {
+     "id": "ARRANGE.11.03",
+     "title": "What it shares with older music",
+     "teaches": "Lists what electronic music still shares with traditional composing: form, rhythm, contrast, craft.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.11.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 1, 'Commonalities between electronic music and traditional music', pp. 7-9"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read what electronic music shares with older music, then tick the shared crafts in a list; code marks your ticks."
+    },
+    {
+     "id": "ARRANGE.11.04",
+     "title": "What only electronic music can do",
+     "teaches": "Lists the things only the electronic medium allows, from any sound to any time scale.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.11.03"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 1, 'The specificity of electronic music', pp. 9-12",
+      "Roads 2015, Composing Electronic Music, ch. 1, 'Conclusion', pp. 12-13"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read what only electronic music can do, then pick the only-electronic items from a mixed list; code marks each."
+    },
+    {
+     "id": "ARRANGE.11.05",
+     "title": "The tenets of a new aesthetic",
+     "teaches": "Reads the list of aesthetic principles that run through the book, and marks which fit bass music.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.11.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, Preface, 'A new aesthetic?', pp. xiv-xv"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read the aesthetic tenets and mark which fit bass music; code records your marks, which are opinion and not scored."
+    },
+    {
+     "id": "ARRANGE.11.06",
+     "title": "Economy of selection",
+     "teaches": "Practises choosing one strong option out of many generated ones, the habit behind good taste in sound.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.11.05"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 2, 'The principle of economy of selection', pp. 14-15"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK, C-ABX: generate many versions of a sound and keep one; code checks you chose one and saves it beside the rejects."
+    },
+    {
+     "id": "ARRANGE.11.07",
+     "title": "Planning and stepping in on many scales",
+     "teaches": "Reads how a composer plans at several scales and steps in by hand at any of them.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.11.06",
+      "GRAIN.1.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Multiscale planning and intervention', pp. 19-20"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ARRANGE, C-QUIZ: read about planning on many scales, then mark scales on a timeline; code checks each mark."
+    },
+    {
+     "id": "ARRANGE.11.08",
+     "title": "The problem of structural complexity",
+     "teaches": "Weighs how much complexity a listener can follow, and when complexity turns into noise.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.11.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 2, 'The problem of structural complexity', pp. 27-28"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ABX: read about structural complexity, then rank three examples by how easy they are to follow; code shows their event counts."
+    },
+    {
+     "id": "ARRANGE.11.09",
+     "title": "Intuition and the unexplained",
+     "teaches": "Reads the author's view on intuition and on hearing below conscious attention, separating opinion from measurement.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.11.08"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Intuition, subliminal perception, and magic', pp. 29-31"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: read the author's view on intuition, then sort statements into opinion and measurement; code marks each sort."
+    },
+    {
+     "id": "ARRANGE.11.10",
+     "title": "Music, body and brain: what can be claimed",
+     "teaches": "Reads the closing argument about music and the body, and checks which statements rest on studies.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.11.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Conclusion: music, body, brain', pp. 31-32"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: read about music and the body, then mark which claims rest on studies; code marks each against the sources."
+    },
+    {
+     "id": "ARRANGE.11.11",
+     "title": "Learning to compose",
+     "teaches": "Reads the author's view on training, talent and why composing strategy differs from music analysis.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.11.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, Preface, 'Pedagogy in music composition', pp. xx-xxiv"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about learning to compose, then say whether statements are the author's view or fact; code marks each."
+    },
+    {
+     "id": "ARRANGE.11.12",
+     "title": "Checkpoint: medium and aesthetics",
+     "teaches": "Explains in one's own words what the electronic medium allows and states three aesthetic choices for one's own music.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.11.04",
+      "ARRANGE.11.06",
+      "ARRANGE.11.08",
+      "ARRANGE.11.10",
+      "GRAIN.7.12"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 1, 'Conclusion', pp. 12-13",
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Aesthetic oppositions in composing electronic music', pp. 20-28"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: explain what the medium allows and state three aesthetic choices; code checks three choices are given, which are yours and not scored."
+    }
+   ],
+   "interactive": "This unit is mostly reading cards (C-READ), each with a code-drawn figure, followed by quick checks (C-QUIZ). After each card the learner sorts, matches or labels ideas, and code marks the answers at once. Questions of taste and opinion are flagged as the author's view, and the learner writes their own position rather than being scored on it."
+  },
+  {
+   "id": "ARRANGE.12",
+   "title": "Transformation as a way of composing",
+   "summary": "Using sound transformation as development: variation, families of related sounds, thresholds where a change becomes a new sound, and control over time.",
+   "lessons": [
+    {
+     "id": "ARRANGE.12.01",
+     "title": "Transformation in older music",
+     "teaches": "Reads how singers and players transformed sound before electronics, as a baseline.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Sound transformation in vocal and instrumental music', pp. 112-113"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about transformation before electronics, then match techniques to voices and instruments; code marks each match."
+    },
+    {
+     "id": "ARRANGE.12.02",
+     "title": "Transformation as development",
+     "teaches": "Uses processing as a composer once used variation: one idea heard changed over a section.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.12.01",
+      "FX.10"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Sound signal transformation', pp. 113-114",
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Transformation as variation and development', pp. 114-115"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-SPECTRO: transform one idea across a section; code shows how far the spectrum moves from the original over time."
+    },
+    {
+     "id": "ARRANGE.12.03",
+     "title": "Changing the source or changing the shape",
+     "teaches": "Compares transformations that keep a sound's source recognizable with ones that only keep its shape in time.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.12.02",
+      "GRAIN.1.11"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Source-cause versus spectromorphological transformation', pp. 115-116"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO, C-ABX: compare source-keeping and shape-keeping transformations; code measures spectrum and envelope change and checks your sort."
+    },
+    {
+     "id": "ARRANGE.12.04",
+     "title": "The identity continuum",
+     "teaches": "Transforms a sound step by step until it becomes something else, and marks where its identity is lost.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.12.03"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'The identity continuum: mutation and transmutation', pp. 116-118"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW, C-SPECTRUM: transform a sound step by step and mark where it stops being itself; code shows the distance from the source at your mark."
+    },
+    {
+     "id": "ARRANGE.12.05",
+     "title": "Families of sounds",
+     "teaches": "Derives a family of related sounds from one source so a track sounds unified.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.12.04",
+      "SAMPLE.5"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Deriving sound families through transformation', pp. 118-119"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO, C-SPECTRUM: derive a family of sounds from one source; code checks every member came from that source."
+    },
+    {
+     "id": "ARRANGE.12.06",
+     "title": "Analysis as the first step",
+     "teaches": "Looks at a sound's spectrum and envelope before choosing how to transform it.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.12.02",
+      "GRAIN.6.13"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'The role of sound analysis in transformation', pp. 119-121"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM, C-SCOPE: read a sound's spectrum and envelope and choose a transformation; code checks your labels on the analysis."
+    },
+    {
+     "id": "ARRANGE.12.07",
+     "title": "Zones of morphosis",
+     "teaches": "Sweeps one parameter until a small change makes a big difference in what is heard (pulse becomes tone, wobble becomes roughness).",
+     "does": "synth",
+     "requires": [
+      "ARRANGE.12.04",
+      "GRAIN.1.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Transformation and zones of morphosis', pp. 121-122"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK, C-ABX: sweep one parameter and mark where pulse becomes tone; code shows the value at your mark and the typical range."
+    },
+    {
+     "id": "ARRANGE.12.08",
+     "title": "One change or many at once",
+     "teaches": "Compares transforming one property with transforming several together, and hears when multiple changes blur identity.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.12.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Categories of sound transformation', pp. 122",
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Univalent and multivalent transformation', pp. 122-125"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW, C-ABX: change one property, then several together; code measures change in each version, and you mark where identity blurs."
+    },
+    {
+     "id": "ARRANGE.12.09",
+     "title": "How a transformation is controlled",
+     "teaches": "Controls one effect by fixed setting, by drawn automation, by an envelope follower and by hand, and compares the results.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.12.08",
+      "ARRANGE.4.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Control regimes for transformation', pp. 125-128"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE, C-STUDIO: control one effect by fixed value, automation, envelope follower and hand; code records all four and plots them side by side."
+    },
+    {
+     "id": "ARRANGE.12.10",
+     "title": "A map of effects",
+     "teaches": "Sorts common effects by what they change (time, pitch, spectrum, space, dynamics).",
+     "does": "read",
+     "requires": [
+      "ARRANGE.12.02",
+      "FX.1"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'A basic taxonomy of effects', pp. 128-129",
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Conclusion', pp. 129"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read the map of effects, then sort ten effects by what they change; code marks each sort."
+    },
+    {
+     "id": "ARRANGE.12.11",
+     "title": "Checkpoint: transformation",
+     "teaches": "Says how a transformed sound relates to its source and plans a family of sounds from one recording.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.12.03",
+      "ARRANGE.12.05",
+      "ARRANGE.12.07",
+      "ARRANGE.12.09",
+      "ARRANGE.12.10"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Conclusion', pp. 129"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ, C-SPECTRUM: say how a transformed sound relates to its source and plan a sound family; code marks the answer."
+    },
+    {
+     "id": "ARRANGE.12.12",
+     "title": "Project: a sound family in a section",
+     "teaches": "Makes eight sounds from one source and builds a 32-bar section using only them.",
+     "does": "project",
+     "requires": [
+      "ARRANGE.12.11"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Deriving sound families through transformation', pp. 118-119"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT, C-ARRANGE: make eight sounds from one source and build a 32-bar section; code checks the length and that only those sounds are used."
+    }
+   ],
+   "interactive": "The main screen shows one source sound on a spectrum and spectrogram (C-SPECTRUM, C-SPECTRO) with an effects chain (C-FLOW) beside it. The learner transforms the sound step by step and marks where it stops being itself. Code measures how far the spectrum and envelope have moved from the source; where identity is lost is the learner's judgement."
+  },
+  {
+   "id": "ARRANGE.13",
+   "title": "Mixing as composing",
+   "summary": "Mixing seen as the last stage of composition: shaping time, dynamics, spectrum and motion. The how-to of mixing is in track MIX.",
+   "lessons": [
+    {
+     "id": "ARRANGE.13.01",
+     "title": "Mixing from the composer's chair",
+     "teaches": "Explains mixing as blending tracks into a finished composition, and why composers treat it as part of writing.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.1.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'What is mixing?', pp. 369-370"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-QUIZ: read about mixing as composing, then mark which choices in a list are compositional; code marks each."
+    },
+    {
+     "id": "ARRANGE.13.02",
+     "title": "Listen and learn",
+     "teaches": "Listens closely to well-mixed electronic music and notes what is loud, quiet, near, far, wide and narrow.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.13.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Listen and learn', pp. 370-372"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER, C-QUIZ: listen to a reference and note what is loud, near and wide; code compares your notes with measured level and width."
+    },
+    {
+     "id": "ARRANGE.13.03",
+     "title": "Mixing then and now",
+     "teaches": "Reads how mixing technology changed and what the change allowed composers.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.13.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373",
+      "Roads 2015, Composing Electronic Music, ch. 12, 'The technology of sound mixing', pp. 373-375"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-TIMELINE, C-QUIZ: read how mixing technology changed, then put its stages in order; code marks the order."
+    },
+    {
+     "id": "ARRANGE.13.04",
+     "title": "Mixing on many time scales",
+     "teaches": "Mixes at grain, phrase and section level, not just once at the end.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.13.01",
+      "GRAIN.7.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Multiscale mixing', pp. 375-376"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER, C-ARRANGE: write mix moves at grain, phrase and section scale; code checks moves exist at each scale."
+    },
+    {
+     "id": "ARRANGE.13.05",
+     "title": "Submixes and stems",
+     "teaches": "Groups parts into submixes and stems so whole layers can be shaped and moved as units.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.13.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Submixing and stems', pp. 376-378"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER: group parts into submixes and stems; code checks every track routes to a group."
+    },
+    {
+     "id": "ARRANGE.13.06",
+     "title": "Shaping time with silence",
+     "teaches": "Cuts parts to silence at chosen moments so the gaps become part of the rhythm and form.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.13.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'The art of mixing', pp. 378",
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Articulating time with silence', pp. 378"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-METER: cut parts to silence at chosen moments; code checks the gaps are true silence and lists where they fall."
+    },
+    {
+     "id": "ARRANGE.13.07",
+     "title": "Shaping dynamics in the mix",
+     "teaches": "Plans level changes between sections as composed dynamics, not just as balance.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.13.04",
+      "GRAIN.8.05"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Articulating amplitude (dynamics)', pp. 378-379"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER, C-METER: plan level changes between sections; code measures each section's loudness and checks it follows your plan."
+    },
+    {
+     "id": "ARRANGE.13.08",
+     "title": "Shaping the spectrum",
+     "teaches": "Uses EQ moves across a track to compose with brightness and weight, with the book's chart of key frequency areas.",
+     "does": "lab",
+     "requires": [
+      "ARRANGE.13.04",
+      "FX.1"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Articulating spectra', pp. 379-385"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ, C-SPECTRUM: use EQ moves across a track for brightness and weight; code measures each section's brightness against your plan."
+    },
+    {
+     "id": "ARRANGE.13.09",
+     "title": "Choreographing motion",
+     "teaches": "Plans pans and movement through a mix as choreography that follows the music.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.13.04",
+      "ARRANGE.7.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Articulating motion: choreographing the mix', pp. 385"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER, C-CURVE: draw pan movement following the music; code traces each part's position and checks it moves where planned."
+    },
+    {
+     "id": "ARRANGE.13.10",
+     "title": "Upmixing and live diffusion",
+     "teaches": "Reads how a finished stereo piece can be spread live over many speakers.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.13.09",
+      "ARRANGE.7.10"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Upmixing: observations on live diffusion', pp. 385-387"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ROOM, C-QUIZ: read about upmixing and live diffusion, then label a speaker layout; code marks each label."
+    },
+    {
+     "id": "ARRANGE.13.11",
+     "title": "Mastering choices are musical choices",
+     "teaches": "Reads how mastering decisions (vinyl or digital, loudness, production values) affect the music itself.",
+     "does": "read",
+     "requires": [
+      "ARRANGE.13.01",
+      "MASTER.1"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Observations on mastering', pp. 387",
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Analog mastering for vinyl', pp. 387-388",
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Mastering choices', pp. 388-391",
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Production values in mastering', pp. 391"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-MASTER, C-QUIZ: read about mastering choices, then predict how a loud master is turned down by streaming; code checks your guess."
+    },
+    {
+     "id": "ARRANGE.13.12",
+     "title": "Checkpoint: mixing as composing",
+     "teaches": "Points to where an example mix shapes form through silence, dynamics, spectrum or motion.",
+     "does": "quiz",
+     "requires": [
+      "ARRANGE.13.05",
+      "ARRANGE.13.06",
+      "ARRANGE.13.07",
+      "ARRANGE.13.08",
+      "ARRANGE.13.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Conclusion', pp. 391-392"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE, C-QUIZ: point to where an example shapes form through silence, dynamics, spectrum or motion; code checks your marks."
+    }
+   ],
+   "interactive": "The main screen is the mixer (C-MIXER) linked to the arrangement view (C-ARRANGE), with meters (C-METER) under each section. The learner writes level, silence, EQ and pan moves as part of the form. Code measures loudness, brightness and position per section and checks they follow the plan; whether the mix serves the music is judged by ear against a reference."
+  }
+ ],
+ "gaps": [
+  "Finishing habits (ARRANGE.10: work in passes, commit, making versus judging, templates, finish five short ones) have no source in the folder; the old plan names DeSantis, 'Making Music' (Ableton, 2015) as the first book to get.",
+  "Arrangement of the learner's own genres (glitch-hop, breakbeat, psydub): Snoman covers house, trance, garage, techno, hip-hop, trip-hop, chill-out and drum and bass only. A book or study on breakbeat, IDM or bass-music structure is needed; GENRE.11 to GENRE.14 may supply history but not arrangement method.",
+  "Energy curves, density counts, half-time feel and 'what the drop changes' (ARRANGE.2.04, 2.10, 3.12, 3.13) are only partly sourced; a text on popular-music form or groove across a track (e.g. Moylan, 'Recording Analysis'; Butler, 'Unlocking the Groove') would fill them.",
+  "Mapping a reference track (ARRANGE.2.17) uses Snoman's advice to count bars; Moylan's 'Recording Analysis' is the planned text for deeper study of reference tracks.",
+  "Snoman's statement that arrangements cannot be copyrighted (ARRANGE.10.11) is the author's view, not legal advice; a music-law source for the learner's country is needed before the lesson states anything about the law.",
+  "Probability, follow actions and clip scenes (ARRANGE.9.15, ARRANGE.10.01) depend on the built-in DAW and Ableton Live 11 manual, which will be cited when the DAW track is written.",
+  "Milestones W9 (a finished track, after mixing) and W10 (a release-ready file, after mastering) belong with tracks MIX, MASTER and PROJECT and are not in this file; W6 to W8 are here as ARRANGE.1.18, ARRANGE.4.17 and ARRANGE.10.13.",
+  "Snoman chapter 10 ('Creating progression', pp. 224-228) is cited heavily here although the brief pointed at chapters 9 and 11 to 18, because it holds the book's main account of song maps and dance structure."
+ ]
+}

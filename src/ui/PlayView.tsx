@@ -420,7 +420,7 @@ export function PlayView({ cards, wanted }: { cards: Card[]; wanted?: { id: stri
           <div className="stage-box">
             <SynthPanel synth={synth} show={finishedSteps || !lesson.steps.length ? [] : step.show} lesson={lesson} all={all || finishedSteps} lastNote={snap.lastNote} extra={views} onExtra={toggleView} plain={plain} onSkin={toggleSkin} />
             <button className="link" onClick={() => setAll(!all)}>{all ? "Show only this step’s controls" : "Show the whole synth"}</button>
-            {(all || finishedSteps) && <PatchBar synth={synth} />}
+            <PatchBar synth={synth} />
           </div>
         )}
 

@@ -1,3 +1,4 @@
+import { INITIAL } from "../../synth/params";
 // A synth track's sound: the practice synth, playing on this track. The track owns the synth and its
 // settings; this panel edits them, and the keys play it live.
 import { useState } from "react";
@@ -23,12 +24,13 @@ export function TrackSynth({ engine, patch, bpm, onPatch, onNote, keysOff, show 
       <div className="track-synth-bar">
         <span>Start from a sound:</span>
         {SOUNDS.map((s) => <button key={s.name} onClick={() => synth.reset({ ...soundPatch(s.name), bpm })}>{s.name}</button>)}
+        <button title="Every knob back to where a new synth starts: one plain saw, nothing connected." onClick={() => { if (window.confirm("Start from scratch? Every setting on this track's synth goes back to its starting place.")) synth.reset({ ...INITIAL, bpm }); }}>Init</button>
         {!synth.running && <button onClick={() => void synth.start()}>Switch the keys on</button>}
       </div>
       {open && <>
         <SynthPanel synth={synth} show={[]} lesson={FREE} all extra={views} onExtra={(p) => setViews((v) => (v.includes(p) ? v.filter((x) => x !== p) : [...v, p]))} plain={plain} onSkin={() => setPlain(!plain)} />
-        <PatchBar synth={synth} />
       </>}
+      <PatchBar synth={synth} />
       <p className="muted daw-sound-small">Tempo is set by the song, not by the synth's own tempo knob.</p>
     </div>
   );

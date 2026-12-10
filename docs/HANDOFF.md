@@ -762,3 +762,6 @@ Under Clips, "Set the song's tempo to the pattern's" (off by default) makes a pa
 
 ## 10 Dec 2026: sample sorting, folder upload, resizable browser, note menu, Init
 The owner asked for their imported samples to be organised and their JC and RL packs added from their computer; the assistant cannot reach either, so the Studio gained "Sort loose sounds by name" and "Upload a folder…" (filters by words, skips sounds already there, files by name and path, browser only). Also: the browser panel resizes by its edges, the piano roll has a right-click menu (cut, copy, paste here, duplicate, delete, select all), and the synth has "Init (start from scratch)". Details in CLAUDE.md under the same date. **Waiting on the owner: press "Sort loose sounds by name", then "Upload a folder…" on their Music folder with the words JC, RL.**
+
+## 10 Dec 2026: "My patches" always shown
+The patch bar (save, load, Init) is now under the synth on every lesson step and every Studio track synth; the Studio synth bar has an Init button. Tested by `e2e/init.e2e.ts`. Not used by hand.

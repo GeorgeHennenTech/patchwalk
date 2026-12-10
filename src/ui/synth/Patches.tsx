@@ -19,7 +19,7 @@ export function PatchBar({ synth }: { synth: Synth }) {
   };
   return (
     <details className="patch-bar">
-      <summary>My patches ({list.length})</summary>
+      <summary>My patches ({list.length}): save, load, or Init (start from scratch)</summary>
       <form onSubmit={(e) => { e.preventDefault(); save(); }}>
         <input value={name} onChange={(e) => setName(e.target.value)} maxLength={40} placeholder="Name this sound" aria-label="Name for this patch" />
         <button className="primary">Save</button>

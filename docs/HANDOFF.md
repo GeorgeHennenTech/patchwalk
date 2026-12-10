@@ -5,8 +5,8 @@ has dropped this file into a new chat to save context and will often say nothing
 re-explain anything here. Read this file, do the "Start here" steps, then carry on with "What to do next".
 Write to the owner the way section 2 describes.
 
-Last updated: 20 November 2026, after commit "Library: a Sources shelf, and lesson ideas from the new literature".
-**The newest state is the block "Latest (18 Nov 2026)" at the top of section 8 and the dated notes at the end of this file. Where an older paragraph disagrees with them or with `CLAUDE.md`, the newer one is right.**
+Last updated: 10 December 2026, after commit "Studio: a sample fills the selected pad in Device view, Revert to the last save; guide: sort saved walkthroughs, ask about a step, book captions under pictures" (`8e6da7e`).
+**The newest state is the block "Latest (10 Dec 2026)" at the top of section 8 and the dated notes at the end of this file. Where an older paragraph disagrees with them or with `CLAUDE.md`, the newer one is right.**
 
 ---
 
@@ -22,7 +22,7 @@ Last updated: 20 November 2026, after commit "Library: a Sources shelf, and less
    ```bash
    npm test
    ```
-   Expect 787 passing tests in 38 files (20 Nov 2026).
+   Expect 977 passing tests in 58 files (10 Dec 2026). `npm run check` adds types and lint; browser tests are `npm run e2e` against `npm run dev` (in the build session: `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers`).
 3. **Run it.** `npm run dev` serves the app at http://localhost:5173 including the two server functions.
    The Claude calls report "no API key" locally unless `.env.local` has `ANTHROPIC_API_KEY`; that is expected.
 4. **Then continue with section 8** without waiting for instructions, unless the owner's message says otherwise.
@@ -208,6 +208,41 @@ than one instrument instead of being rewritten.
 
 ## 8. What to do next
 
+**Latest (10 Dec 2026). Nothing is half-done: the tree is clean, all 977 unit tests pass, the site builds, and
+`main` and `claude/new-session-dfvcsr` are both at `8e6da7e`, which is what the live site should show.**
+- **Standing permission (owner, 9 Dec 2026):** finished, tested work goes to `main` without asking; tell the
+  owner the version stamp. Still ask first for anything touching who pays, the password, or what is public.
+  The session's safety check sometimes refuses a push: commit with explicit file names, push each branch in
+  its own command, and never mark the To-Do page "live" until the push to `main` has gone through.
+- **Done on 9 and 10 Dec** (each has an entry in `CLAUDE.md` and a dated note at the end of this file): Osc C
+  and pan on sub and noise; vowel filters (Vowel, Vowel pad, Throat, Growl, measured voices from two papers
+  now in the library); seven clean-output fixes; a bug hunt on the synth (about 40 faults fixed); LFO speed
+  in note lengths; "through the filter" per source; octave, semitone and voices as destinations; 44 presets
+  in eight folders (Acid, Sub, Reese, Wobble, Talking and growl, Yoi, 808-style, Dub and atmosphere);
+  in the Studio: sample folders with subfolders, sort by name, folder upload, moving and duplicating tracks,
+  copy and paste of several clips, right-click menus, saved clips ("Your clips") dragged onto tracks,
+  templates, saved effect chains, favorites, Hot-Swap, a sample filling the selected pad in Device view,
+  "Clear…" and "Revert…" (both need the word confirm), a pattern-sets-tempo tick box, a resizable browser;
+  in the guide: saved walkthroughs sort and search, "Ask about this step", the book's caption under pictures.
+  **All measured or checked by script. None heard or used by hand by anyone.**
+- **Next step, in this order unless the owner says otherwise:**
+  1. Whatever the owner asks first: they have been sending a steady stream of Studio and synth requests, and
+     those come before the list. Look each Studio feature up in the Ableton manual first (`docs/RULES.md`).
+  2. The owner's "Do first" list on the To-Do page (`ownerRank` on its rows). Item 1 (Osc C) is done; item 2
+     is **more filter types**: the vowel family is six of ten designs in; still open are a comb filter (the
+     neuro and reese lessons need it), flanger and phaser filter types, more slopes, then vowel "level 2"
+     (peaks moved inside the audio so a fast LFO on Vowel is smooth, each peak a destination of its own, a
+     tempo-synced vowel path).
+  3. Finish "Rebuild in our synth": `src/rebuild/rebuild.ts` turns a decoded preset into our synth's
+     settings with a three-part report and passes its tests; **the page with the button is not built.**
+  4. Track U (universal sounds): the reese ladder first, as playable lessons (`docs/CURRICULUM.md`, end).
+- **Two answers the owner has not given (asked 10 Dec):** add a downsample type to the synth's distortion
+  (the Studio's Crusher already does it; a yoi does not need it)? Have the guide explain every picture
+  automatically (one paid call a picture; today the book's caption is free and "Show me where" is the paid
+  explanation)?
+
+**Older (18 Nov 2026), kept for the Studio's standing instruction:**
+
 **Latest (18 Nov 2026). The work in hand is the Studio tab (the DAW).** The owner's standing instruction
 (17 Nov): "continue to go through this daw and continue to get it functioning closer and closer to how
 ableton works", and "keep going, don't ask again". Nothing is half-done: the tree is clean, built and pushed.
@@ -343,6 +378,20 @@ only lived in that session's container.
 
 Ask about these only when relevant; do not block on them.
 
+00. **Added 9 to 10 Dec 2026:**
+   - **Listening passes.** Nobody has heard the 44 presets, the vowel filters, Osc C, the cleaner output, the
+     bug-hunt fixes or the kits. The owner called the Splice kit sounds "absolutely horrid" (29 Nov) and was
+     given nine sound families to find replacements for; none has arrived.
+   - **Their own samples.** The assistant cannot reach the owner's browser or their Music folder. "Sort loose
+     sounds by name" and "Upload a folder…" (words "JC, RL") were built so the owner can do it in two presses.
+   - **Papers still wanted:** Fletcher and Rossing (the Physical models tab is on hold for it), Story 1996
+     (tube shapes, for a modelled throat), and the "to buy" lists in `docs/LITERATURE.md`.
+   - **Decisions open:** downsample in the synth's distortion; automatic picture explanations; may history
+     lessons name artists, clubs and labels; start the "sound and feeling" literature search; rolling bass
+     and future bass chord back in track U or not; the free single-cycle waveform pack.
+   - **Never done by the owner:** probe presets in Serum (`docs/PROBES.md`; every display number is still
+     unverified), "Check the database" in the System check tab, a look at the GitHub checks.
+
 0. **Studio (asked 17-18 Nov, no answers yet):** how the drums, devices, sampler and an exported .wav sound;
    whether a .mid or .wav opens properly in Ableton; how dragging feels in the effect chain and arrangement
    (only checked by script); whether a new track should start empty until an instrument is dragged on;
@@ -425,6 +474,13 @@ they own. Not yet supplied.
 ## 11. Short history, for context
 
 (Newest first here; the numbered list below is the early history.)
+- 9-10 Dec 2026: a long session of owner requests, all shipped live: a third oscillator, sourced vowel
+  filters, a cleaner output, a bug hunt, modulation of number boxes, filter routing per source, 44 presets,
+  and many Studio conveniences (folders, saved clips, templates, chains, clear and revert, clip and track
+  menus), plus three fixes to guide walkthroughs. `docs/RULES.md` was written at the owner's request.
+- 21 Nov-4 Dec 2026: wavetables and a wavetable editor, 512 harmonics, open-source tools and browser tests,
+  two demo songs that tested the Studio, Ableton alignment and look, audio tracks, 78 genre patterns, the
+  triplet grid, the Rhythm tab, Splice kits, and plans for track U and the owner's priorities.
 - 17-18 Nov 2026: the Studio grew from a drum grid into a small DAW laid out like Ableton's Arrangement View:
   tracks and clips on beats, drum rack, sampler, thirty-one effects and eight note effects of our own, a
   Live-style device chain, mixer, returns, master effects, automation (lanes, shapes, curves, recording,
@@ -794,3 +850,10 @@ Live: 44 built-in presets in eight folders (Acid, Sub, Reese, Wobble, Talking an
 **Asked for by the owner and not built, in this order:** (1) in the Studio's Device view with a pad selected, a double-click on a sample fills that pad (today only in Hot-Swap; otherwise it adds a pad); (2) a "Revert to last save" button in the control bar with a typed "confirm", modelled on Clear; (3) sorting and searching the saved walkthroughs on the Ask tab; (4) a question typed while a walkthrough step is open must stay on that step as a thread (the bottom form of `WalkView` always starts a new walkthrough: that is the fault the owner hit); (5) pictures in guide answers must be explained (show the printed caption from the new endpoint in `SourceImage`; a full explanation is still the paid "Show me where").
 
 **Later on 10 Dec 2026: all five of the requests listed just above are built and live** (pad fill in Device view, Revert with a typed confirm, walkthrough sorting and search, "Ask about this step", book captions under pictures). See the CLAUDE.md entry "Five owner requests in one push". Open: the owner has not answered whether to add a downsample type to the synth's distortion (the Studio's Crusher already does it); nothing new has been heard or tried by hand.
+
+## 10 Dec 2026: handoff
+
+Written at the owner's `/handoff`. State: clean tree, 977 tests in 58 files passing, both branches at
+`8e6da7e`. Section 8's "Latest (10 Dec 2026)" block is the place to start. Outside the repo: the To-Do page
+(last row order used: 9325), the owner's samples and folders (their browser only), the two uploaded vowel
+PDFs (only their text and pictures are in `library/`), and a dev server that a new session must start itself.

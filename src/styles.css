@@ -836,3 +836,19 @@ tr.dim td { opacity: 0.6; }
 .daw2 .daw-clear-row button { font: inherit; padding: 5px 14px; border: 1px solid #555; background: #bdbdbd; color: #111; cursor: pointer; }
 .daw2 .daw-clear-row button.danger { background: #c8321e; color: #fff; border-color: #7a1c0f; }
 .daw2 .daw-clear-row button:disabled { opacity: 0.45; cursor: default; }
+
+/* Studio: the browser panel is resized by dragging its right and bottom edges */
+.daw2 .daw-body { grid-template-columns: var(--br-w, 250px) minmax(0, 1fr); }
+.daw2.no-browser .daw-body { grid-template-columns: minmax(0, 1fr); }
+.daw2 .br { position: relative; max-height: var(--br-h, 460px); padding: 0 5px 5px 0; box-sizing: border-box; }
+.daw2 .br-grip { position: absolute; z-index: 3; background: transparent; touch-action: none; }
+.daw2 .br-grip-w { top: 0; right: 0; bottom: 0; width: 6px; cursor: col-resize; }
+.daw2 .br-grip-h { left: 0; right: 0; bottom: 0; height: 6px; cursor: row-resize; }
+.daw2 .br-grip:hover, .daw2 .br-grip:focus-visible, .daw2 .br-grip:active { background: #ff8a00; outline: 0; }
+
+/* Studio: the piano roll's right-click menu */
+.daw2 .roll-menu { position: fixed; z-index: 70; list-style: none; margin: 0; padding: 3px 0; min-width: 170px; background: #dcdcdc; border: 1px solid #444; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35); font-size: 12px; }
+.daw2 .roll-menu button { display: flex; justify-content: space-between; gap: 18px; width: 100%; padding: 4px 12px; background: none; border: 0; border-radius: 0; color: #111; text-align: left; cursor: pointer; }
+.daw2 .roll-menu button:hover:not(:disabled) { background: #b3d7e6; }
+.daw2 .roll-menu button:disabled { color: #888; cursor: default; }
+.daw2 .roll-menu kbd { font: inherit; color: #555; }

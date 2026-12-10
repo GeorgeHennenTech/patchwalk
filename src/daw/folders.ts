@@ -66,6 +66,49 @@ export function tidyFolders(raw: unknown, have?: ReadonlySet<string>): Folders {
   return { names: out.names, of, shut: (Array.isArray(r.shut) ? r.shut : []).filter((n): n is string => typeof n === "string" && out.names.includes(n)) };
 }
 
+// ---- Sorting by name ----
+// A sound's name read as words: lower case, separators as spaces, letters and digits apart ("Kick_01" is "kick 01").
+const words = (name: string): string => ` ${name.toLowerCase().replace(/([a-z])(\d)/g, "$1 $2").replace(/(\d)([a-z])/g, "$1 $2").replace(/[^a-z0-9]+/g, " ").trim()} `;
+/** What kind of sound a name says it is, first match wins. Our own word lists; a name that says nothing gives "". */
+const KIND_WORDS: [string, RegExp][] = [
+  ["Loops", / (loops?|breaks?|breakbeat|bpm|groove|fill) /],
+  ["Kicks", / (kick\w*|kik|kck|bd|bass ?drum) /],
+  ["Snares", / (snare\w*|snr|sd|rim|rims|rimshot\w*) /],
+  ["Claps", / (clap\w*|clp|snap|snaps) /],
+  ["Hats", / (hat|hats|hh|chh|ohh|hi ?hat\w*|closed|open) /],
+  ["Cymbals", / (cymbal\w*|crash\w*|ride|rides|splash|china) /],
+  ["Toms", / (tom|toms) /],
+  ["Percussion", / (perc\w*|conga\w*|bongo\w*|shaker\w*|tamb\w*|cowbell\w*|clave\w*|wood\w*|tabla|djembe|triangle|block|click|clicks|tick|ticks) /],
+  ["Bass", / (bass\w*|sub|subs|reese|growl\w*|wobble\w*|808|neuro) /],
+  ["Vocals", / (vox|vocal\w*|voice\w*|chant\w*|speech|spoken|talk) /],
+  ["FX", / (fx|sfx|riser\w*|rise|impact\w*|sweep\w*|whoosh\w*|downlifter|uplifter|noise|glitch\w*|foley|texture\w*|atmos\w*|ambien\w*|drone\w*|zap|zaps|laser\w*|hit|hits|stutter\w*) /],
+  ["Synths", / (synth\w*|lead|leads|pad|pads|pluck\w*|chord\w*|stab|stabs|arp|arps|keys|piano|bell|bells) /],
+];
+export const kindOf = (name: string): string => { const w = words(name); return KIND_WORDS.find(([, re]) => re.test(w))?.[0] ?? ""; };
+/** Sample packs the owner files by their initials: the tag as it appears in a file's name or path. */
+const PACK_WORDS: [string, RegExp][] = [["JC", / (jc|jade ?cicada) /], ["RL", / (rl|resonant ?language) /]];
+export const packOf = (name: string): string => { const w = words(name); return PACK_WORDS.find(([, re]) => re.test(w))?.[0] ?? ""; };
+/** The folder a sound's name (and, when given, the path it came from) suggests: "JC Kicks", "Snares", "RL"; "" when it says nothing. */
+export function guessFolder(name: string, path = ""): string {
+  const pack = packOf(`${path} ${name}`), kind = kindOf(name) || kindOf(path.split("/").slice(0, -1).join(" "));
+  return folderName(pack && kind ? `${pack} ${kind}` : pack || kind);
+}
+/** Every loose sound filed where its name suggests. Sounds already in a folder, and names that say nothing, are left alone. */
+export function autoFile(f: Folders, sounds: readonly { id: string; name: string }[]): { folders: Folders; moved: number; left: number } {
+  let out = f, moved = 0, left = 0;
+  for (const s of sounds) {
+    if (out.of[s.id]) continue;
+    const to = guessFolder(s.name), next = to ? fileSounds(out, [s.id], to) : out;
+    if (next === out) left++; else { out = next; moved++; }
+  }
+  return { folders: out, moved, left };
+}
+/** Does a file's path carry any of these words (whole words, any capitals)? No words means yes. */
+export function pathHas(path: string, wanted: readonly string[]): boolean {
+  const w = words(path), list = wanted.map((x) => words(x).trim()).filter(Boolean);
+  return list.length === 0 || list.some((x) => w.includes(` ${x} `));
+}
+
 const KEY = "patchwalk.samplefolders.v1";
 export function loadFolders(): Folders { try { return tidyFolders(JSON.parse(localStorage.getItem(KEY) ?? "null")); } catch { return NO_FOLDERS; } }
 export function saveFolders(f: Folders): void { try { localStorage.setItem(KEY, JSON.stringify(f)); } catch { /* not remembered: the sounds themselves are unaffected */ } }

@@ -23,7 +23,7 @@ test("hot-swap, a clip saved with its sounds, favorites, saved chains, templates
   const cat = (name: string) => daw.getByRole("tab", { name, exact: true }).click();
   await daw.locator(".arr-row.k-drums .arr-clip").first().click();
   await cat("Samples");
-  await daw.locator(".br input[type=file]").setInputFiles([{ name: "my kick.wav", mimeType: "audio/wav", buffer: tone(110) }, { name: "other kick.wav", mimeType: "audio/wav", buffer: tone(140) }]);
+  await daw.locator(".br input[type=file]:not([webkitdirectory])").setInputFiles([{ name: "my kick.wav", mimeType: "audio/wav", buffer: tone(110) }, { name: "other kick.wav", mimeType: "audio/wav", buffer: tone(140) }]);
   await expect(daw.locator(".br-items li")).toHaveCount(2);
   const count = (await pads()).length;
 

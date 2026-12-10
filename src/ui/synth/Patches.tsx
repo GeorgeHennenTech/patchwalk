@@ -1,3 +1,4 @@
+import { INITIAL } from "../../synth/params";
 // Save the sound on the practice synth under a name, bring one back, or move one between browsers as a file.
 import { useRef, useState } from "react";
 import { deletePatch, fromFile, loadPatches, savePatch, toFile, type Patch } from "../../synth/patches";
@@ -23,6 +24,7 @@ export function PatchBar({ synth }: { synth: Synth }) {
         <input value={name} onChange={(e) => setName(e.target.value)} maxLength={40} placeholder="Name this sound" aria-label="Name for this patch" />
         <button className="primary">Save</button>
         <button type="button" onClick={() => file.current?.click()}>Open a file…</button>
+        <button type="button" title="Put every knob, switch, connection and macro back to where a new synth starts: one plain saw, nothing connected. Save your sound first if you want to keep it." onClick={() => { if (!window.confirm("Start from scratch? Every setting goes back to a plain starting sound. Saved patches are not touched.")) return; synth.reset({ ...INITIAL, bpm: synth.state.bpm }); setName(""); setNote("Back to the starting sound. Nothing is connected."); }}>Init (start from scratch)</button>
         <input ref={file} type="file" accept=".json,application/json" hidden onChange={(e) => { void open(e.target.files?.[0]); e.target.value = ""; }} />
       </form>
       {note && <p className="muted" role="status">{note}</p>}

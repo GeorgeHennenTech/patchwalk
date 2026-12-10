@@ -52,3 +52,44 @@ describe("sample folders", () => {
     expect(t).toEqual({ names: ["A", "B"], of: { h1: "A" }, shut: ["B"] });
   });
 });
+
+import { autoFile, guessFolder, kindOf, packOf, pathHas, NO_FOLDERS as EMPTY } from "../src/daw/folders";
+
+describe("sorting sounds by name", () => {
+  it("reads the kind of sound from its name", () => {
+    expect(kindOf("Kick_01")).toBe("Kicks");
+    expect(kindOf("JC-Snare tight 3")).toBe("Snares");
+    expect(kindOf("closed hat 12")).toBe("Hats");
+    expect(kindOf("808 long")).toBe("Bass");
+    expect(kindOf("Bass Drum 2")).toBe("Kicks");
+    expect(kindOf("drum loop 140bpm kick")).toBe("Loops");
+    expect(kindOf("riser04")).toBe("FX");
+    expect(kindOf("thing 7")).toBe("");
+    expect(kindOf("tomorrow")).toBe("");
+  });
+  it("reads the pack's initials from the name or the path", () => {
+    expect(packOf("JC_Kick_01")).toBe("JC");
+    expect(packOf("Resonant Language - perc")).toBe("RL");
+    expect(packOf("project clap")).toBe("");
+    expect(guessFolder("Kick 01", "Music/Jade Cicada/Drums/Kick 01.wav")).toBe("JC Kicks");
+    expect(guessFolder("weird 01", "Music/RL pack/Snares/weird 01.wav")).toBe("RL Snares");
+    expect(guessFolder("weird 01", "Music/RL pack/stuff/weird 01.wav")).toBe("RL");
+    expect(guessFolder("weird 01")).toBe("");
+  });
+  it("files only the loose sounds whose names say something", () => {
+    const sounds = [{ id: "a", name: "kick 1" }, { id: "b", name: "RL snare" }, { id: "c", name: "mystery" }, { id: "d", name: "hat" }];
+    const start = { ...EMPTY, names: ["Mine"], of: { d: "Mine" } };
+    const r = autoFile(start, sounds);
+    expect(r.moved).toBe(2);
+    expect(r.left).toBe(1);
+    expect(r.folders.of).toEqual({ d: "Mine", a: "Kicks", b: "RL Snares" });
+    expect(r.folders.names).toEqual(["Mine", "Kicks", "RL Snares"]);
+    expect(autoFile(r.folders, sounds).moved).toBe(0);
+  });
+  it("matches whole words of a path", () => {
+    expect(pathHas("Music/JC Vol 2/kick.wav", ["jc", "rl"])).toBe(true);
+    expect(pathHas("Music/Project/kick.wav", ["jc", "rl"])).toBe(false);
+    expect(pathHas("Music/girl/kick.wav", ["rl"])).toBe(false);
+    expect(pathHas("anything", [])).toBe(true);
+  });
+});

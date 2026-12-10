@@ -17,12 +17,12 @@ import type { Device } from "../daw/devices";
 import { SCALES } from "../daw/notefx";
 import { NOTE_FX } from "../daw/notefx";
 import { renderSong } from "../daw/render";
-import { listSamples } from "../daw/samples";
+import { isSoundName, listSamples, SAMPLES_MOST } from "../daw/samples";
 import { DEVICES, addDevice, appendChain, MAX_DEVICES } from "../daw/devices";
 import { PianoRoll } from "./studio/PianoRoll";
 import { TrackSynth } from "./studio/TrackSynth";
 import { firstSong, useStudio, type SampleInfo } from "./studio/useStudio";
-import { addFolder, fileSounds, folderName, folderOf, FOLDERS_MOST, grouped, loadFolders, removeFolder, renameFolder, saveFolders, toggleFolder, type Folders } from "../daw/folders";
+import { addFolder, autoFile, guessFolder, pathHas, fileSounds, folderName, folderOf, FOLDERS_MOST, grouped, loadFolders, removeFolder, renameFolder, saveFolders, toggleFolder, type Folders } from "../daw/folders";
 import { libPut } from "../guide/library";
 import { newPad, freeId, TRIPLET_STARTERS, SLICE_COUNTS, BPM_MAX, BPM_MIN, GENRE_STARTERS, STARTERS, STEPS_PER_BAR, setLane, SWING_MAX, VOICES, VOICE_NAMES, addPad, clearAll, setHit, setSample, tidySteps, type Pattern, type Voice } from "../daw/drums";
 import { PPQ, hitsToMidi, midiBars, midiToHits, midiToNotes, notesToMidi, readMidi, songToMidi, writeMidi } from "../daw/midi";
@@ -63,6 +63,9 @@ const remember = (key: string, value: string) => { try { localStorage.setItem(ke
 
 /** A clip's length in words: "2 bars", "3 beats", "1 bar and 2 beats". */
 const lengthName = (bars: number) => { const whole = Math.floor(bars + 1e-9), beats = Math.round((bars - whole) * 4), a = whole ? `${whole} bar${whole === 1 ? "" : "s"}` : "", b = beats ? `${beats} beat${beats === 1 ? "" : "s"}` : ""; return a && b ? `${a} and ${b}` : a || b; };
+const BR_W = { min: 190, max: 760, start: 250 }, BR_H = { min: 240, max: 1100, start: 460 };
+const clampBr = (v: number, r: { min: number; max: number; start: number }) => (Number.isFinite(v) ? Math.max(r.min, Math.min(r.max, Math.round(v))) : r.start);
+
 export default function DawView() {
   const studio = useStudio();
   const { song, playing, toggle, playFrom, step, transport, undo, redo, samples } = studio;
@@ -120,6 +123,25 @@ export default function DawView() {
   const [folders, setFoldersState] = useState<Folders>(loadFolders);
   const setFolders = (next: Folders | ((f: Folders) => Folders)) => setFoldersState((f) => { const to = typeof next === "function" ? next(f) : next; if (to !== f) saveFolders(to); return to; });
   const into = useRef(""); // the folder the next upload goes into ("" for none)
+  const folderIn = useRef<HTMLInputElement>(null);
+  /** The browser panel's size, dragged by its right and bottom edges. */
+  const [brSize, setBrSize] = useState(() => { try { const r = JSON.parse(localStorage.getItem("patchwalk.browser.size.v1") ?? "null") as { w?: number; h?: number } | null; return { w: clampBr(r?.w ?? BR_W.start, BR_W), h: clampBr(r?.h ?? BR_H.start, BR_H) }; } catch { return { w: BR_W.start, h: BR_H.start }; } });
+  const sizeBr = (next: { w: number; h: number }) => { const to = { w: clampBr(next.w, BR_W), h: clampBr(next.h, BR_H) }; setBrSize(to); try { localStorage.setItem("patchwalk.browser.size.v1", JSON.stringify(to)); } catch { /* not remembered */ } };
+  const brGrip = (axis: "w" | "h") => ({
+    role: "separator" as const, tabIndex: 0, "aria-orientation": (axis === "w" ? "vertical" : "horizontal") as "vertical" | "horizontal",
+    "aria-label": axis === "w" ? "Browser width: drag, or use the left and right arrow keys" : "Browser height: drag, or use the up and down arrow keys",
+    "aria-valuenow": brSize[axis], "aria-valuemin": (axis === "w" ? BR_W : BR_H).min, "aria-valuemax": (axis === "w" ? BR_W : BR_H).max,
+    title: "Drag to resize the browser. Double-click to put it back.",
+    onPointerDown: (e: React.PointerEvent<HTMLDivElement>) => {
+      e.preventDefault(); const el = e.currentTarget, from = axis === "w" ? e.clientX : e.clientY, was = brSize[axis];
+      el.setPointerCapture(e.pointerId);
+      const move = (m: PointerEvent) => sizeBr({ ...brSize, [axis]: was + (axis === "w" ? m.clientX : m.clientY) - from });
+      const up = () => { el.removeEventListener("pointermove", move); el.removeEventListener("pointerup", up); el.removeEventListener("pointercancel", up); };
+      el.addEventListener("pointermove", move); el.addEventListener("pointerup", up); el.addEventListener("pointercancel", up);
+    },
+    onDoubleClick: () => sizeBr({ ...brSize, [axis]: (axis === "w" ? BR_W : BR_H).start }),
+    onKeyDown: (e: React.KeyboardEvent) => { const d = (axis === "w" ? { ArrowLeft: -16, ArrowRight: 16 } : { ArrowUp: -16, ArrowDown: 16 } as Record<string, number>)[e.key as never] as number | undefined; if (!d) return; e.preventDefault(); e.stopPropagation(); sizeBr({ ...brSize, [axis]: brSize[axis] + d * (e.shiftKey ? 4 : 1) }); },
+  });
   const [dropOn, setDropOn] = useState<string>();
   const heldKeys = useRef(new Map<number, { start: number; velocity: number }>());
   const board = useRef<Board | null>(null);
@@ -277,6 +299,36 @@ export default function DawView() {
     if (ok) setNote(ok === 1 ? `Added “${files.length === 1 ? files[0]!.name : "1 sound"}”. ${last}` : `Added ${ok} of ${files.length} sounds. They are kept in this browser, and those of 2 MB or under are in the library too.`);
     if (folder && ids.length) setFolders((f) => fileSounds(f, ids, folder));
   };
+  /** A whole folder from the computer: each sound goes where its name and path suggest, else into a folder named after the one it sat in. */
+  const uploadFolder = async (all: File[]) => {
+    const sounds = all.filter((f) => isSoundName(f.name));
+    if (!sounds.length) { setNote("No sound files were found in that folder."); return; }
+    const asked = window.prompt(`${sounds.length} sound file${sounds.length === 1 ? "" : "s"} found. To take only some, type words their file or folder names must carry, with commas between (for example: JC, RL). Leave it empty to take them all.`, "");
+    if (asked === null) return;
+    const want = asked.split(",").map((x) => x.trim()).filter(Boolean), path = (f: File) => (f as File & { webkitRelativePath?: string }).webkitRelativePath || f.name;
+    const take = sounds.filter((f) => pathHas(path(f), want));
+    if (!take.length) { setNote(`None of the ${sounds.length} sound files carries ${want.map((x) => `“${x}”`).join(" or ")} in its name or folders.`); return; }
+    const had = new Set(samples.map((x) => x.id)), filing: Record<string, string[]> = {};
+    let have = samples.length, fresh = 0, again = 0, bad = 0, full = 0;
+    for (const [i, f] of take.entries()) {
+      if (i % 5 === 0) setNote(`Taking in sound ${i + 1} of ${take.length}…`);
+      if (have >= SAMPLES_MOST) { full = take.length - i; break; }
+      try {
+        const made = await studio.addSample(f, have, false);
+        if (had.has(made.id)) again++; else { had.add(made.id); have++; fresh++; }
+        const dirs = path(f).split("/").slice(0, -1), to = guessFolder(made.name, path(f)) || folderName(dirs[dirs.length - 1] ?? "");
+        if (to) (filing[to] ??= []).push(made.id);
+      } catch { bad++; }
+    }
+    setFolders((fo) => Object.entries(filing).reduce((acc, [name, ids]) => { const loose = ids.filter((id) => !acc.of[id]); return loose.length ? fileSounds(acc, loose, name) : acc; }, fo));
+    setNote(`Took in ${fresh} new sound${fresh === 1 ? "" : "s"}${again ? `; ${again} you already had` : ""}${bad ? `; ${bad} could not be read or are over 12 MB` : ""}${full ? `; ${full} left out because ${SAMPLES_MOST} sounds is the most kept here` : ""}. They are sorted into folders and kept in this browser only (not sent to the shared library).`);
+  };
+  const sortByName = () => {
+    const r = autoFile(folders, samples);
+    if (!r.moved) { setNote(r.left ? `Nothing moved: the ${r.left} loose sound${r.left === 1 ? "'s name does" : "s' names do"} not say what kind of sound it is.` : "Nothing is loose: every sound is already in a folder."); return; }
+    setFolders(r.folders);
+    setNote(`Sorted ${r.moved} sound${r.moved === 1 ? "" : "s"} into folders by name${r.left ? `; ${r.left} stayed loose because the name does not say what it is` : ""}. Sounds already in a folder were left where they were.`);
+  };
   // the browser: one click puts a thing where it belongs
   const useSound = (name: string, patch: SynthState) => {
     if (track?.kind === "synth") { change((s) => setPatch(s, track.id, { ...patch, bpm: s.bpm })); setNonce((n) => n + 1); setNote(`“${name}” is now the sound of ${track.name}.`); return; }
@@ -297,6 +349,9 @@ export default function DawView() {
   const [tempoToo, setTempoToo] = useState(() => { try { return localStorage.getItem("patchwalk.patterntempo.v1") === "on"; } catch { return false; } });
   /** The "Clear…" box: what to clear and what has been typed into it. */
   const [clearing, setClearing] = useState<{ what: "song" | "track"; typed: string } | undefined>();
+  /** The piano roll's right-click menu: where it is, and the step that was clicked. */
+  const [rollMenu, setRollMenu] = useState<{ x: number; y: number; col: number } | undefined>();
+  useEffect(() => { if (!rollMenu) return; const shut = () => setRollMenu(undefined), key = (e: KeyboardEvent) => { if (e.key === "Escape") shut(); }; window.addEventListener("mousedown", shut); window.addEventListener("keydown", key); window.addEventListener("blur", shut); return () => { window.removeEventListener("mousedown", shut); window.removeEventListener("keydown", key); window.removeEventListener("blur", shut); }; }, [rollMenu]);
   const [styleKit, setStyleKit] = useState(() => { try { return localStorage.getItem("patchwalk.stylekit.v1") !== "off"; } catch { return true; } });
   const onKit = useRef(new Map<string, string>()); // which kit each drum track was last given here, so a second pattern of one style does not fetch it again
   const useKit = async (kit: DrumKit, withPattern = "") => {
@@ -342,6 +397,11 @@ export default function DawView() {
     paste: () => { const b = board.current; if (!b || !track) return;
       if (b.kind === "notes") { if (!notesNow) { setNote("Open a synth clip to paste notes into."); return; } const fit = b.notes.filter((n) => n.start < steps), keys = new Set(fit.map(noteKey)); putNotes([...notesNow.filter((n) => !keys.has(noteKey(n))), ...fit], keys); return; }
       const made = pasteClip(song, track.id, b.clip, mark !== undefined ? mark : clip ? clip.start + clip.bars : 0); if (made) { change(made.song); pick(track.id, made.clip); } else setNote(clipKind(b.clip) !== track.kind ? "A clip can only go on its own kind of track: drums, notes or audio." : "There is no free place on this track to paste the clip."); },
+    /** The copied notes put down so that the earliest starts at this step; one that would pass the clip's end is cut short there, one that would start past it is left out. */
+    pasteAt: (col: number) => { const b = board.current; if (!b || b.kind !== "notes" || !b.notes.length) { setNote("Copy some notes first."); return; } if (!notesNow) return;
+      const by = col - Math.min(...b.notes.map((n) => n.start)), moved = b.notes.map((n) => ({ ...n, start: n.start + by })).filter((n) => n.start >= 0 && n.start < steps).map((n) => ({ ...n, length: Math.min(n.length, steps - n.start) })), keys = new Set(moved.map(noteKey));
+      if (!moved.length) { setNote("The copied notes would all start past the end of the clip from there."); return; }
+      studio.mark(); putNotes([...notesNow.filter((n) => !keys.has(noteKey(n))), ...moved], keys); setNote(`Pasted ${moved.length} note${moved.length === 1 ? "" : "s"}${moved.length < b.notes.length ? `; ${b.notes.length - moved.length} did not fit` : ""}.`); },
     all: () => { if (notesNow) setSel(new Set(notesNow.map(noteKey))); },
     quantize: () => { if (notesNow) tool(quantizeNotes(notesNow, sel, grid, steps)); },
     arrow: (dx: number, dy: number, shift: boolean) => {
@@ -467,7 +527,7 @@ export default function DawView() {
     </>);
   };
   return (
-    <section className={`daw2${browser ? "" : " no-browser"}`} aria-label="Studio">
+    <section className={`daw2${browser ? "" : " no-browser"}`} aria-label="Studio" style={{ "--br-w": `${brSize.w}px`, "--br-h": `${brSize.h}px` } as React.CSSProperties}>
       <header className="tb">
         <div className="tb-group">
           <button className="tb-tog" onClick={tap} title="Tap tempo: click in time with the beat you want, three or more times">Tap</button>
@@ -508,13 +568,14 @@ export default function DawView() {
 
       <div className="daw-body">
         {browser && <aside className="br" aria-label="Browser">
+          <div className="br-grip br-grip-w" {...brGrip("w")} /><div className="br-grip br-grip-h" {...brGrip("h")} />
           <ul className="br-cats" role="tablist" aria-label="Kinds of thing">{CATS.map((c) => <li key={c}><button role="tab" aria-selected={cat === c} className={cat === c ? "on" : ""} onClick={() => { setCat(c); remember("patchwalk.studio.cat", c); }}>{c}</button></li>)}</ul>
           <div className="br-items">
             <input type="search" className="br-find" value={find} placeholder="Search this list" aria-label="Search this list" onChange={(e) => setFind(e.target.value)} onKeyDown={(e) => { if (e.key === "Escape") setFind(""); e.stopPropagation(); }} />
             <button className={`br-fav${favOnly ? " on" : ""}`} aria-pressed={favOnly} title="Show only the rows you have starred in this list" onClick={() => setFavOnly((v) => !v)}>★ Favorites only</button>
             {cat === "Sounds" && <><p className="br-hint">Double-click a sound to put it on the selected synth track, or to add a synth track.</p><ul>{SOUNDS.map((s) => item(s.name, () => useSound(s.name, soundPatch(s.name))))}</ul>{patches.length > 0 && <><h4>Your sounds</h4><ul>{patches.map((p) => item(p.name, () => useSound(p.name, p.state)))}</ul></>}</>}
             {cat === "Drums" && <>{KITS.length > 0 && <><h4>Kits</h4><p className="br-hint">Sets of recorded drum sounds, one for each style. Double-click a kit to put it on the selected drum track.</p><ul>{KITS.map((k) => item(`${k.name} kit`, () => { void useKit(k); }, `${kitSlots(k).length} sounds: ${kitSlots(k).map(([v]) => VOICE_NAMES[v] ?? v).join(", ")}`))}</ul><h4>Single drums</h4></>}<p className="br-hint">Click a drum to hear it. Double-click to add it as a pad on the selected drum track.</p><ul>{VOICES.map((v) => item(VOICE_NAMES[v], () => usePad(v), undefined, undefined, undefined, () => transport.hitPad("", newPad("hear", v))))}</ul></>}
-            {cat === "Samples" && <><input ref={sampleIn} type="file" multiple accept="audio/*,.wav,.mp3,.flac,.ogg,.aif,.aiff,.m4a" hidden onChange={(e) => { const files = [...(e.target.files ?? [])]; e.target.value = ""; const to = into.current; into.current = ""; if (files.length) void upload(files, to); }} /><button className="br-up primary" onClick={() => { into.current = ""; sampleIn.current?.click(); }}>Upload sound files…</button><p className="br-hint">Your sound files. Click one to hear it. Sort them into folders with “New folder…”, the → menu on a sound, or by dragging a sound onto a folder. Double-click to add it as a pad on the selected drum track; with a synth track selected, to play it across the keys (a sampler); with an audio track selected, to put it on the timeline as a clip at the time marker. You can choose several files at once.</p><button className="br-up" onClick={newFolder}>New folder…</button>{samples.length === 0 && folders.names.length === 0 ? <p className="br-none">None yet.</p> : sampleList()}</>}
+            {cat === "Samples" && <><input ref={sampleIn} type="file" multiple accept="audio/*,.wav,.mp3,.flac,.ogg,.aif,.aiff,.m4a" hidden onChange={(e) => { const files = [...(e.target.files ?? [])]; e.target.value = ""; const to = into.current; into.current = ""; if (files.length) void upload(files, to); }} /><button className="br-up primary" onClick={() => { into.current = ""; sampleIn.current?.click(); }}>Upload sound files…</button><p className="br-hint">Your sound files. Click one to hear it. Sort them into folders with “New folder…”, the → menu on a sound, or by dragging a sound onto a folder. Double-click to add it as a pad on the selected drum track; with a synth track selected, to play it across the keys (a sampler); with an audio track selected, to put it on the timeline as a clip at the time marker. You can choose several files at once.</p><input ref={folderIn} type="file" multiple hidden {...({ webkitdirectory: "", directory: "" } as Record<string, string>)} onChange={(e) => { const files = [...(e.target.files ?? [])]; e.target.value = ""; if (files.length) void uploadFolder(files); }} /><button className="br-up" onClick={() => folderIn.current?.click()} title="Choose a folder on your computer: every sound file in it, and in the folders inside it, is taken in and sorted into folders here. Sounds you already have are not added twice.">Upload a folder…</button><button className="br-up" onClick={newFolder}>New folder…</button><button className="br-up" onClick={sortByName} title="Put every sound that is not in a folder into one named for what its name says it is (Kicks, Snares, Hats, Bass, FX and so on). Sounds already in a folder are left alone.">Sort loose sounds by name</button>{samples.length === 0 && folders.names.length === 0 ? <p className="br-none">None yet.</p> : sampleList()}</>}
             {cat === "Audio Effects" && <><p className="br-hint">Double-click an effect to add it to the end of the selected track's chain, or drag it into the chain where you want it.</p><button className="br-up" onClick={keepChain} title="Keep the selected track's effects, with their settings, to drop on any track">Save this track's chain…</button>{chains.length > 0 && <><h4>Your chains</h4><ul>{chains.map((c) => item(c.name, () => useChain(c), c.devices.map((d) => DEVICES.find((x) => x.kind === d.kind)?.name ?? d.kind).join(", "), () => { const next = chains.filter((x) => x.name !== c.name); setChains(next); storeChains(next); }))}</ul><h4>Effects</h4></>}<ul>{DEVICES.map((d) => item(d.name, () => { if (back) { const next = addDevice(back.devices, d.kind); if (next === back.devices) { setNote("A track holds eight effects at most."); return; } studio.mark(); setBackDevices(next); setNote(`Added ${d.name} to ${back.name}.`); return; } if (!track) { setNote("Select a track first."); return; } const next = addDevice(track.devices, d.kind); if (next === track.devices) { setNote("A track holds eight effects at most."); return; } studio.mark(); change((s) => setDevices(s, track.id, next)); setView("device"); setNote(`Added ${d.name} to ${track.name}.`); }, d.about, undefined, d.kind))}</ul></>}
             {cat === "MIDI Effects" && <><p className="br-hint">MIDI effects go in front of a synth and change its clips' notes. Double-click one to add it to the selected synth track.</p><ul>{NOTE_FX.map((d) => item(d.name, () => { if (!track || track.kind !== "synth") { setNote("Select a synth track first: MIDI effects change notes."); return; } const next = addDevice(track.noteFx, d.kind); if (next === track.noteFx) { setNote("A track holds eight MIDI effects at most."); return; } studio.mark(); change((s) => setNoteFx(s, track.id, next)); setView("device"); setNote(`Added ${d.name} in front of ${track.name}.`); }, d.about, undefined, d.kind))}</ul></>}
             {cat === "Clips" && <><p className="br-hint">Drum clips (breaks). Double-click one to replace the selected drum clip. Shift-click clips to select several and replace them all. Nothing else changes. The song's tempo is left alone unless nothing else is written in the song yet, or the tick box below is on.</p>{breaks.length > 0 && <><h4>Your breaks</h4><ul>{breaks.map((b) => item(b.name, () => useBreak(b), `${b.bars} bar${b.bars === 1 ? "" : "s"}, written at ${b.bpm} bpm`, () => { const next = breaks.filter((x) => x.name !== b.name); setBreaks(next); storeBreaks(next); }))}</ul></>}<h4>Starting points</h4><label className="br-hint br-check"><input type="checkbox" checked={tempoToo} onChange={(e) => { setTempoToo(e.target.checked); try { localStorage.setItem("patchwalk.patterntempo.v1", e.target.checked ? "on" : "off"); } catch { /* not remembered */ } }} /> Set the song's tempo to the pattern's (everything else in the song changes speed with it)</label>{KITS.length > 0 && <label className="br-hint br-check"><input type="checkbox" checked={styleKit} onChange={(e) => { setStyleKit(e.target.checked); try { localStorage.setItem("patchwalk.stylekit.v1", e.target.checked ? "on" : "off"); } catch { /* not remembered */ } }} /> Use each style's own kit (a jungle pattern brings the jungle sounds)</label>}<ul>{[...STARTERS, ...GENRE_STARTERS, ...oldPatterns].map((s, i) => hidden(s.name) ? null : <li key={`${s.name}${i}`} className={chosen === `start:${i}` ? "chosen" : undefined}><button onClick={() => setChosen(`start:${i}`)} onDoubleClick={() => fillStyled(s)} onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); e.stopPropagation(); fillStyled(s); } }} title={`${s.bpm} bpm${s.swing ? `, swing ${s.swing}%` : ""}${s.length === 32 ? ", 2 bars" : ""}`}>{s.name}</button>{star(s.name)}</li>)}</ul><h4>In threes</h4><ul>{TRIPLET_STARTERS.map((s, i) => hidden(s.name) ? null : <li key={s.name} className={chosen === `three:${i}` ? "chosen" : undefined}><button onClick={() => setChosen(`three:${i}`)} onDoubleClick={() => fill(s)} onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); e.stopPropagation(); fill(s); } }} title={`${s.bpm} bpm, ${s.grid === 24 ? "six" : "three"} steps to a beat${s.length > (s.grid ?? 16) ? ", 2 bars" : ""} (double-click to load)`}>{s.name}</button>{star(s.name)}</li>)}</ul><p className="br-hint">Common shapes for each style, written for this page: not anyone's recorded beat.</p></>}
@@ -590,7 +651,11 @@ export default function DawView() {
         {track.kind === "synth" && engine && <TrackSynth key={`${track.id}:${nonce}`} engine={engine} patch={track.patch} bpm={song.bpm} show={view === "device" && synthOpen && !back && !track.sampler} keysOff={() => keysOff.current} onNote={(k, on, v) => { transport.samplerKey(track.id, k, on, v); onNote(k, on, v); }} onPatch={(p) => change((s) => setPatch(s, track.id, { ...p, bpm: s.bpm }))} />}
         {view === "clip" && !clip && <p className="daw-hint">No clip is selected. Double-click an empty bar of this track to add one ({MOD}+Shift+M){track.clips.length ? ", or click one of its clips" : ""}.{track.kind === "audio" ? " On an audio track, double-click a sound under Samples in the browser instead." : ""}</p>}
         {view === "clip" && clip && "notes" in clip && <>
-          <PianoRoll clip={clip} grid={grid} scale={song.scale ? { root: song.scale.root, steps: (SCALES.find((x) => x.name === song.scale!.name) ?? SCALES[0]!).steps } : undefined} step={local} sel={sel} onSel={setSel} draw={draw} onNotes={(notes) => change((s) => setNotes(s, track.id, clip.id, notes))} onHear={(n) => transport.note(track.id, n)} />
+          <PianoRoll clip={clip} grid={grid} scale={song.scale ? { root: song.scale.root, steps: (SCALES.find((x) => x.name === song.scale!.name) ?? SCALES[0]!).steps } : undefined} step={local} sel={sel} onSel={setSel} draw={draw} onNotes={(notes) => change((s) => setNotes(s, track.id, clip.id, notes))} onHear={(n) => transport.note(track.id, n)} onMenu={setRollMenu} />
+          {rollMenu && <ul className="roll-menu" role="menu" aria-label="Notes" style={{ left: Math.min(rollMenu.x, window.innerWidth - 190), top: Math.min(rollMenu.y, window.innerHeight - 190) }} onMouseDown={(e) => e.stopPropagation()}>
+            {([["Cut", "Ctrl+X", hasSel, () => { if (act.copy()) { studio.mark(); act.del(); } }], ["Copy", "Ctrl+C", hasSel, () => { act.copy(); }], ["Paste here", "Ctrl+V", board.current?.kind === "notes", () => act.pasteAt(rollMenu.col)], ["Duplicate", "Ctrl+D", hasSel, () => { studio.mark(); act.duplicate(); }], ["Delete", "Del", hasSel, () => { studio.mark(); act.del(); }], ["Select all", "Ctrl+A", !!notesNow?.length, () => act.all()]] as [string, string, boolean, () => void][])
+              .map(([name, key, on, run]) => <li key={name} role="none"><button role="menuitem" disabled={!on} onClick={() => { setRollMenu(undefined); run(); }}><span>{name}</span><kbd>{key}</kbd></button></li>)}
+          </ul>}
           <p className="daw-roll-help">{draw ? "Draw mode: click or drag to write notes, click a note to remove it." : "Drag to select notes, drag a note to move it, drag its right end for length. Double-click an empty place to add a note, double-click a note to remove it. 0 switches the selected notes off and on."} {sel.size > 0 && <b>{sel.size} selected.</b>}</p>
         </>}
         {view === "clip" && clip && "sample" in clip && <AudioClipPanel clip={clip} bpm={song.bpm} peaks={peaksOf(clip.sample)} onChange={(c) => change((s) => setAudioClip(s, track.id, clip.id, c))} onFit={async (beats) => { const made = await studio.fitSample(clip.sample, clip.label, song.bpm, samples.length, beats); studio.mark(); change((s) => setAudioClip(s, track.id, clip.id, { sample: made.id, label: made.name, seconds: (made.beats * 60) / song.bpm, offset: 0, tune: 0, beats: undefined })); }} />}

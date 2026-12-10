@@ -759,3 +759,6 @@ Built, tested and live. The Samples list in the Studio's browser has folders (ma
 
 ## 9 Dec 2026: tempo tick box and "Clear…"
 Under Clips, "Set the song's tempo to the pattern's" (off by default) makes a pattern set tempo and swing even with other music written. "Clear…" in the Studio's control bar empties the whole song or the selected track after the word confirm is typed; undo brings it back. Details in CLAUDE.md under the same date. Live on main.
+
+## 10 Dec 2026: sample sorting, folder upload, resizable browser, note menu, Init
+The owner asked for their imported samples to be organised and their JC and RL packs added from their computer; the assistant cannot reach either, so the Studio gained "Sort loose sounds by name" and "Upload a folder…" (filters by words, skips sounds already there, files by name and path, browser only). Also: the browser panel resizes by its edges, the piano roll has a right-click menu (cut, copy, paste here, duplicate, delete, select all), and the synth has "Init (start from scratch)". Details in CLAUDE.md under the same date. **Waiting on the owner: press "Sort loose sounds by name", then "Upload a folder…" on their Music folder with the words JC, RL.**

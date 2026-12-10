@@ -18,7 +18,7 @@ test("sound files can be sorted into folders in the Studio's browser", async ({ 
   await page.getByRole("tab", { name: "Studio" }).click();
   const daw = page.locator(".daw2");
   await daw.getByRole("tab", { name: "Samples", exact: true }).click();
-  const files = daw.locator(".br input[type=file]");
+  const files = daw.locator(".br input[type=file]:not([webkitdirectory])");
   await files.setInputFiles([{ name: "kick one.wav", mimeType: "audio/wav", buffer: tone(110) }, { name: "snare one.wav", mimeType: "audio/wav", buffer: tone(220) }]);
   const row = (name: string) => daw.locator(".br-items li").filter({ hasText: name });
   await expect(row("kick one")).toBeVisible();

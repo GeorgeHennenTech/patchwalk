@@ -14,7 +14,7 @@ test("an audio track plays a sound file from the timeline, and Transpose changes
   wav.writeUInt32LE(rate, 24); wav.writeUInt32LE(rate * 2, 28); wav.writeUInt16LE(2, 32); wav.writeUInt16LE(16, 34); wav.write("data", 36); wav.writeUInt32LE(n * 2, 40);
   for (let i = 0; i < n; i++) wav.writeInt16LE(Math.round(12000 * Math.sin((2 * Math.PI * 440 * i) / rate)), 44 + i * 2);
   await daw.getByRole("tab", { name: "Samples", exact: true }).click();
-  await daw.locator('.br input[type=file]').setInputFiles({ name: "tone.wav", mimeType: "audio/wav", buffer: wav });
+  await daw.locator('.br input[type=file]:not([webkitdirectory])').setInputFiles({ name: "tone.wav", mimeType: "audio/wav", buffer: wav });
   const row = daw.locator(".br-items li button").filter({ hasText: /^tone/ }).first();
   await expect(row).toBeVisible();
   await daw.getByRole("button", { name: "+ Audio track" }).click();

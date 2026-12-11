@@ -576,6 +576,7 @@ FX rack order, module index-to-name labels, every display conversion. FX paramet
   no public pages). On 14 Nov 2026 the owner said they
   were giving the link and password to one friend: a private share behind the same single password, which
   changes nothing in the design (progress is per browser; the friend's guide questions bill the owner's key). Rule 4 still applies to the name and look.
+- **Blocks patcher plan (11 Dec 2026, owner's request):** `docs/BLOCKS_PLAN.md`. Our own Grid-style patcher (not named Grid), built on the `dsp.ts`/worklet pattern in `src/blocks/`; start with P0, the engine spike and speed test. No GPL code (VCV Rack is GPL).
 - **Syllabus (10 Dec 2026, owner's request):** `docs/syllabus/` is now the course map: 5,920 lessons in 28 tracks, each with prerequisites (lessons can lock), sources and pages, coverage status, and an `interaction` line naming the reusable pieces in `docs/syllabus/COMPONENTS.md`. Includes a piano course for a MIDI keyboard, DAW (Ableton Live 11 manual) and SERUM (Serum 2 guide) tracks whose `app` field says what the app lacks, DECON (rebuilding the owner's Serum presets step by step) and STUDIO (genre studios). Edit `tracks/*.json`, then `python3 -I build.py`. See its README.
 - **Course (older):** `docs/CURRICULUM.md` maps 16 tracks and about 400 lessons (one line each); `docs/lessons/` holds
   fully scripted lessons in a fixed shape (43 so far, all drafts); `docs/COURSE_PLAN.md` describes the practice

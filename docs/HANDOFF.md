@@ -186,6 +186,7 @@ could make to settle them. None have been made. Effect parameters are shown exac
 
 | File | What it holds |
 |---|---|
+| `BLOCKS_PLAN.md` | Plan for Blocks, our own patcher for building sound from small blocks (11 Dec 2026): engine in `src/blocks/` on the `dsp.ts` pattern, about 45 modules, Studio instrument and effect, lesson checks, steps P0-P6. Not built. |
 | `syllabus/` | **The course map now (10 Dec 2026):** 5,920 lessons in 28 tracks, one JSON file per track, with prerequisites, sources, coverage, interactive plans and (for DAW and SERUM) what the app lacks. `build.py` checks it and builds the page; `README.md` explains it. Supersedes `CURRICULUM.md` as the map. |
 | `COURSE_PLAN.md` | The practice synth and lesson engine: lesson anatomy, how controls appear, 77 synthesis lessons in 11 chapters, an eight-stage build order (A to H). |
 | `CURRICULUM.md` | The whole course map: 17 tracks, about 475 lessons, one line each (acoustics, psychoacoustics, synthesis, methods, sound design, effects, ear training, rhythm, theory, sampling, arrangement, genres, mixing, mastering, procedural audio, projects, Serum specifics). |

@@ -1,10 +1,10 @@
 # Patchwalk syllabus
 
-5811 lessons in 28 tracks. 174 lessons need nothing first (places to start). Sourced: 4230, partly: 1163, needs a source: 418.
+5920 lessons in 28 tracks. 174 lessons need nothing first (places to start). Sourced: 4246, partly: 1204, needs a source: 470.
 
 Each lesson lists what must be understood first. The course is a map, not a line.
 
-Estimated time, one focused pass through every lesson: about 1,842 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
+Estimated time, one focused pass through every lesson: about 1,900 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
 
 | Track | Units | Lessons | Time |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Estimated time, one focused pass through every lesson: about 1,842 hours. Lesson
 | EAR · Ear training | 8 | 96 | 30 h |
 | PIANO · Piano, played along on a MIDI keyboard | 18 | 244 | 77 h |
 | THEORY · Music theory | 16 | 334 | 91 h |
-| RHYTHM · Rhythm and drums | 12 | 227 | 59 h |
+| RHYTHM · Rhythm and drums | 13 | 240 | 63 h |
 | SYNTH · Synthesis from the ground up (the built-in synth) | 14 | 240 | 81 h |
 | SERUM · The built-in synth and Serum 2 | 20 | 263 | 93 h |
 | METHODS · Synthesis methods | 8 | 180 | 57 h |
@@ -33,7 +33,7 @@ Estimated time, one focused pass through every lesson: about 1,842 hours. Lesson
 | ROOM · Rooms, monitoring and sound systems | 8 | 120 | 24 h |
 | GENRE · Genres and their history | 16 | 232 | 62 h |
 | DECON · Sound recipes: taking presets apart | 10 | 112 | 53 h |
-| STUDIO · Genre studios: write in a style | 18 | 213 | 132 h |
+| STUDIO · Genre studios: write in a style | 26 | 309 | 187 h |
 | HISTORY · Music history beyond electronic music | 20 | 193 | 49 h |
 | BUSINESS · Releasing and working with others | 5 | 55 | 10 h |
 | PROJECT · Putting it together | – | later | – |
@@ -4942,7 +4942,7 @@ Using theory directly in the DAW's MIDI grid: keys, chords, bass lines and riffs
 
 ## RHYTHM · Rhythm and drums
 
-*About 59 hours.* From counting a pulse to chopping breakbeats, swing, tal cycles and real drummers' timing: how to build, hear and vary drum parts, with what the groove studies did and did not find kept in view.
+*About 63 hours.* From counting a pulse to chopping breakbeats, swing, tal cycles and real drummers' timing: how to build, hear and vary drum parts, with what the groove studies did and did not find kept in view.
 
 ### RHYTHM.1 Pulse, tempo and the grid (3 h 20 min)
 
@@ -5935,6 +5935,65 @@ Ten drummers' recorded MIDI, used to see and borrow timing and loudness.
   *First:* RHYTHM.8.27, RHYTHM.12.08. *Does:* project. *Status:* partly  
   *Interaction:* C-GRID + C-PROJECT: render a credited take on your kit and chop it; code checks credit, slices and resequencing; groove is yours to judge.  
   *Sources:* Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta); Hockman and Davies 2015, pp. 1, 5
+
+### RHYTHM.13 Break editing at speed (4 h 10 min)
+
+Drills for the fast, detailed edits of jungle, drumfunk and breakcore.
+
+*Interactive:* The edit lab: a slice grid with per-slice pitch, reverse and gain, a timer and an onset comparer. Code checks every edit's timing and that downbeats land.
+
+- **RHYTHM.13.01 The edit vocabulary** (10 min) — Name the standard break edits: cut, roll, stutter, reverse, pitch, switch, half-time.  
+  *First:* RHYTHM.8. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: match ten edits to their sound; code checks.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.02 Snare rolls at 1/16 and 1/32** (15 min) — Roll the snare into the next bar at two speeds.  
+  *First:* RHYTHM.13.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: write two rolls; code checks note values and velocity rise.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.03 Pitched snare runs** (20 min) — Step a roll up or down in pitch for a fill.  
+  *First:* RHYTHM.13.02, RHYTHM.8.10. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID + C-CURVE: a rising roll; code checks the pitch steps.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.04 Reversed hits as pickups** (15 min) — Reverse a snare or ride into the downbeat.  
+  *First:* RHYTHM.8.13. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: two reversed pickups; code checks they end on the beat.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.05 Kick displacement** (15 min) — Move kicks off their usual place while keeping the snare anchor.  
+  *First:* RHYTHM.8.07. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: three displaced versions; code checks snare positions unchanged.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.06 Ghost-note fills** (20 min) — Quiet snare hits between the main hits.  
+  *First:* RHYTHM.4.04, RHYTHM.13.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID + C-METER: add ghosts; code checks their level range.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.07 Switching breaks every bar** (15 min) — Swap the source break each bar without losing the groove.  
+  *First:* RHYTHM.8.15. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: four bars, four breaks; code checks timing and level match.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.08 Half-time drop-ins** (15 min) — Drop to half-time for one bar and back.  
+  *First:* RHYTHM.8.18. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: one half-time bar per eight; code checks.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.09 Stutters and retriggers** (15 min) — Repeat a slice at shrinking lengths.  
+  *First:* RHYTHM.8.24. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: a stutter fill; code checks lengths halve.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.10 Edits that land: the downbeat rule** (15 min) — Edit freely but land the next downbeat clean.  
+  *First:* RHYTHM.8.21. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: ten edited bars; code checks every downbeat lands.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.11 Speed drill: edit 16 bars in ten minutes** (15 min) — Work fast with a limited set of edits.  
+  *First:* RHYTHM.13.07, RHYTHM.13.10. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: timed 16 bars; code checks no two bars match and every downbeat lands.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.12 Copying edits by ear** (20 min) — Hear an edited bar and rebuild it.  
+  *First:* RHYTHM.13.11, EAR.8. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX + C-GRID: rebuild five edited bars; code compares onsets.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **RHYTHM.13.13 Checkpoint: an edited break at 170** (60 min) — Thirty-two bars of edited break at drum and bass tempo.  
+  *First:* RHYTHM.13.12. *Does:* project. *Status:* sourced  
+  *Interaction:* C-REVIEW: code checks density, downbeats and variety.  
+  *Sources:* Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
 
 **Gaps in RHYTHM:**
 
@@ -25223,7 +25282,7 @@ The capstone: rebuild a sound from a recording with no preset to read, using the
 
 ## STUDIO · Genre studios: write in a style
 
-*About 132 hours.* One studio per genre, each running from history and a listening map through drums, bass, signature sounds, harmony, arrangement and mix to a finished track and a variation of the learner's own; it ends with blending genres into a personal sound.
+*About 187 hours.* One studio per genre, each running from history and a listening map through drums, bass, signature sounds, harmony, arrangement and mix to a finished track and a variation of the learner's own; it ends with blending genres into a personal sound.
 
 ### STUDIO.1 Funk and breaks foundations (6 h 15 min)
 
@@ -26190,6 +26249,394 @@ Half-time drums, hi-hat rolls and the 808 as kick and bass.
   *First:* STUDIO.18.11, STUDIO.17.01. *Does:* project. *Status:* partly  
   *Interaction:* C-PROJECT + C-REVIEW: a blend track; code checks the trap traits are still there.  
 
+### STUDIO.19 Rave hardcore, 1991-1992 (7 h 10 min)
+
+Writing rave hardcore: sped-up breaks under four-to-the-floor, stabs, hoovers and pitched-up vocals.
+
+*Interactive:* The break lab with a four-on-the-floor kick lane, a sample-speed knob and a stab sequencer. Code checks tempo (about 130-150), the kick under the break and the pitch of sped-up samples.
+
+- **STUDIO.19.01 Where it came from** (10 min) — Hardcore grew out of bleep, hip house and breakbeat records around 1990-92 and split into happy and dark strands in 1992.  
+  *First:* GENRE.10.06, GENRE.10.11. *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE, C-QUIZ: order the events; code checks.  
+  *Sources:* Hockman 2013, '2.4.2 Hardcore', p. 44; Hockman 2013, '2.4.2 Hardcore', pp. 45-46; Hockman 2013, '2.2 Overview', p. 25; Hockman 2013, '2.4.3.1 Darkside', p. 55
+- **STUDIO.19.02 Listening map: breaks at 130 to 150** (20 min, then about 10 minutes a day until it passes) — Map tempo, feel, sections and where the break sits in three rave hardcore references.  
+  *First:* GENRE.15.01, STUDIO.19.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.  
+  *Sources:* Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349
+- **STUDIO.19.03 Drums: a break over a four-on-the-floor kick** (15 min) — Lay a sped-up break over a steady kick so both feet and breaks dance.  
+  *First:* RHYTHM.7.17, RHYTHM.7.15. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: break plus four-on-the-floor kick; code checks kick on every beat and the break's tempo.  
+  *Sources:* Hockman 2013, '2.4.2 Hardcore', pp. 45-46
+- **STUDIO.19.04 Drums: records at the wrong speed** (20 min) — Speed samples up so pitch rises with tempo, the hardcore sound.  
+  *First:* STUDIO.19.03, SAMPLE.4.01. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID + C-CURVE: re-pitch a break and a vocal; code checks the speed ratio.  
+  *Sources:* Hockman 2013, '2.4.2 Hardcore', pp. 45-46
+- **STUDIO.19.05 Bass: the bleep bass** (20 min) — A pure, deep sine-like bass from bleep records under the breaks.  
+  *First:* DESIGN.2.02. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE: build the bass; code checks pitch and purity.  
+  *Sources:* Snoman 2009, ch. 4 Sub-Bass, pp. 103-104; Patchwalk plan (not a book): CURRICULUM.md track U, U1
+- **STUDIO.19.06 Signature sounds: piano and synth stabs** (25 min, then about 10 minutes a day until it passes) — Short chord stabs that carry the riff.  
+  *First:* DESIGN.5, THEORY.5. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RECIPE + C-PIANO: a stab riff; code checks length and chord.  
+- **STUDIO.19.07 Signature sounds: the hoover** (20 min) — The thick, detuned, pitch-bending lead of the era, built from scratch.  
+  *First:* SYNTH.9, DESIGN.3. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RECIPE: build a hoover-style lead; code checks detune, pitch envelope and width.  
+- **STUDIO.19.08 Harmony and melody: happy or dark** (20 min, then about 10 minutes a day until it passes) — Major-key piano riffs against minor, eerie loops: the 1992 split.  
+  *First:* THEORY.5. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-PIANO + C-ABX: write one riff each way; code checks key.  
+- **STUDIO.19.09 Arrangement: intro, breakdown, rush** (20 min) — DJ intros, a piano breakdown and a return with everything.  
+  *First:* ARRANGE.1, STUDIO.19.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: lay out the track; code checks sections and DJ-friendly intro length.  
+- **STUDIO.19.10 Mix traits: break and kick** (20 min) — Keep the kick and break from fighting while both stay loud.  
+  *First:* MIX.11.16, STUDIO.19.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-SPECTRUM + C-METER: fix the overlap; code measures low-band clash.  
+  *Sources:* Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72
+- **STUDIO.19.11 Write one: a full rave hardcore track** (120 min) — From empty project to a finished, mixed rave hardcore track.  
+  *First:* STUDIO.19.09, STUDIO.19.10. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: finish a track; code checks tempo, break edits, low end and level.  
+  *Sources:* Hockman 2013, '2.4.2 Hardcore', p. 44
+- **STUDIO.19.12 Make it your own: darkside or toward jungle** (120 min) — Push it dark and toward the 1993 jungle sound, or keep it euphoric.  
+  *First:* STUDIO.19.11, STUDIO.17.01. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.  
+
+### STUDIO.20 Drumfunk: the edited break (6 h 45 min)
+
+Writing drumfunk: the break is the lead: dense live-sounding edits, ghost notes and switches every bar.
+
+*Interactive:* The edit lab: a slice grid with per-slice pitch, reverse and gain, plus a 'switch count' meter. Code checks edit density, ghost-note levels and that the groove still reads at 170.
+
+- **STUDIO.20.01 Where it came from** (10 min) — Drumfunk brought detailed break editing back to drum and bass after two-step programming took over.  
+  *First:* GENRE.10.23. *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE, C-QUIZ: order the events; code checks.  
+  *Sources:* Christodoulou 2020, Dancecult 12(1), pp. 13-15
+- **STUDIO.20.02 Listening map: breaks at 170 as the lead** (20 min, then about 10 minutes a day until it passes) — Map tempo, feel, sections and where the break sits in three drumfunk references.  
+  *First:* GENRE.15.01, STUDIO.20.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.  
+  *Sources:* Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349
+- **STUDIO.20.03 Drums: a full break, edited every bar** (15 min) — No loop repeats as-is: every bar carries a new edit.  
+  *First:* RHYTHM.8, RHYTHM.13. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: eight bars, each edited; code checks no two bars are identical.  
+  *Sources:* Christodoulou 2020, Dancecult 12(1), pp. 13-15; Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **STUDIO.20.04 Drums: ghost notes and swing from the source** (20 min) — Keep the drummer's ghost notes and timing instead of quantising them away.  
+  *First:* STUDIO.20.03, RHYTHM.4.04, RHYTHM.12.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID + C-METER: keep ghosts within a level range; code checks timing offsets survive.  
+  *Sources:* Christodoulou 2020, Dancecult 12(1), pp. 13-15; Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **STUDIO.20.05 Bass: a deep, simple bass** (20 min) — A sub that leaves the break all the space.  
+  *First:* DESIGN.2.02. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE: sub plus long notes; code checks the sub stays under 100 Hz.  
+  *Sources:* Snoman 2009, ch. 4 Sub-Bass, pp. 103-104; Patchwalk plan (not a book): CURRICULUM.md track U, U1
+- **STUDIO.20.06 Signature sounds: breaks layered and switched** (15 min) — Swap between two or three breaks mid-phrase.  
+  *First:* RHYTHM.8.15. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-GRID: switch breaks four times in eight bars; code checks the switches.  
+- **STUDIO.20.07 Signature sounds: room and tape colour on drums** (15 min) — Room sound and saturation that make edits sound played.  
+  *First:* FX.3.15, FX.5. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RACK: add colour; code checks transient loss stays small.  
+- **STUDIO.20.08 Harmony and melody: sparse pads, jazz chords** (15 min, then about 10 minutes a day until it passes) — Harmony that leaves the drums in front.  
+  *First:* THEORY.5. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-PIANO: four chords; code checks voicing range.  
+- **STUDIO.20.09 Arrangement: long phrases, drum solos** (20 min) — Sections defined by drum development more than drops.  
+  *First:* ARRANGE.1, STUDIO.20.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: mark where the drums change; code reports change density.  
+- **STUDIO.20.10 Mix traits: drums first** (15 min) — Mix the break as the loudest, most detailed part.  
+  *First:* MIX.11.16, STUDIO.20.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-METER: balance; code checks drums lead the mix.  
+  *Sources:* Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72
+- **STUDIO.20.11 Write one: a full drumfunk track** (120 min) — From empty project to a finished, mixed drumfunk track.  
+  *First:* STUDIO.20.09, STUDIO.20.10. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: finish a track; code checks tempo, break edits, low end and level.  
+  *Sources:* Christodoulou 2020, Dancecult 12(1), pp. 13-15
+- **STUDIO.20.12 Make it your own: your own drum language** (120 min) — A signature set of edits you return to.  
+  *First:* STUDIO.20.11, STUDIO.17.01. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.  
+
+### STUDIO.21 Breakcore and drill 'n' bass (6 h 45 min)
+
+Writing breakcore: extreme tempo, extreme edits, distortion and collage.
+
+*Interactive:* The edit lab at high tempo with a distortion rack. Code checks tempo (often 160-250+), edit density and that the master doesn't clip.
+
+- **STUDIO.21.01 Where it came from** (10 min) — Drill 'n' bass and breakcore pushed break editing to extremes in the mid and late 1990s.  
+  *First:* GENRE.12.10. *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE, C-QUIZ: order the events; code checks.  
+  *Sources:* Hockman 2013, '3.2 Breakbeat usage', p. 110
+- **STUDIO.21.02 Listening map: very fast and very dense** (20 min, then about 10 minutes a day until it passes) — Map tempo, feel, sections and where the break sits in three breakcore references.  
+  *First:* GENRE.15.01, STUDIO.21.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.  
+  *Sources:* Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349
+- **STUDIO.21.03 Drums: micro-edits at 1/64** (15 min) — Rolls and stutters faster than a drummer could play.  
+  *First:* RHYTHM.13, FX.9. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: write rolls at 1/32 and 1/64; code checks note values.  
+  *Sources:* Hockman 2013, '3.2 Breakbeat usage', p. 110; Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **STUDIO.21.04 Drums: distorted, crushed breaks** (15 min) — Distortion and bit reduction as part of the drum sound.  
+  *First:* STUDIO.21.03, FX.3, FX.9. *Does:* daw. *Status:* partly  
+  *Interaction:* C-RACK: a distortion chain on a break; code checks the peak stays below 0 dBFS.  
+  *Sources:* Hockman 2013, '3.2 Breakbeat usage', p. 110; Hockman 2013, '3.2.4 Table 3.1', pp. 124-125; Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127
+- **STUDIO.21.05 Bass: a bass that drops in and out** (20 min) — Sub hits and noise bass between bursts of drums.  
+  *First:* DESIGN.2.24. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE: a sub hit and a noise bass; code checks both.  
+  *Sources:* Patchwalk built lesson CT.5 and CT.6 (src/course/lessons/impacts.ts); Patchwalk plan (not a book): IMPACTS.md T3.1-T3.4
+- **STUDIO.21.06 Signature sounds: collage and quotation** (20 min) — Short fragments of other material cut against the break; credit and clear them (SAMPLE.7).  
+  *First:* SAMPLE.7, SAMPLE.5. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: place five fragments; code checks each is under two seconds and listed.  
+- **STUDIO.21.07 Signature sounds: glitch tools on everything** (15 min) — Stutter, reverse and gate the whole mix.  
+  *First:* FX.9.16. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RACK: a glitch bus; code checks it is automated.  
+- **STUDIO.21.08 Harmony and melody: calm against chaos** (15 min, then about 10 minutes a day until it passes) — A gentle melody or pad over violent drums.  
+  *First:* THEORY.4. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-PIANO: a simple melody; code checks key.  
+- **STUDIO.21.09 Arrangement: sudden cuts** (20 min) — Hard changes with no build-up.  
+  *First:* ARRANGE.1, STUDIO.21.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: mark ten cuts; code checks each is on a bar line or deliberately off it.  
+- **STUDIO.21.10 Mix traits: loud without mush** (15 min) — Keep distorted drums and bass from turning to noise.  
+  *First:* MIX.11.16, STUDIO.21.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-SPECTRUM: carve; code measures masking.  
+  *Sources:* Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72
+- **STUDIO.21.11 Write one: a full breakcore track** (120 min) — From empty project to a finished, mixed breakcore track.  
+  *First:* STUDIO.21.09, STUDIO.21.10. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: finish a track; code checks tempo, break edits, low end and level.  
+  *Sources:* Hockman 2013, '3.2 Breakbeat usage', p. 110
+- **STUDIO.21.12 Make it your own: your own extreme** (120 min) — Decide your limits on purpose: tempo, density, noise.  
+  *First:* STUDIO.21.11, STUDIO.17.01. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.  
+
+### STUDIO.22 Big beat (6 h 50 min)
+
+Writing big beat: slow-to-mid tempo breaks played loud and dirty, with rock and acid touches.
+
+*Interactive:* The break lab with drive and filter sweeps. Code checks tempo (about 100-140), drive and the filter's sweep.
+
+- **STUDIO.22.01 Where it came from** (10 min) — Big beat took breaks into loud, rock-influenced dance music in the mid and late 1990s.  
+  *First:* GENRE.11.02. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE, C-QUIZ: order the events; code checks.  
+- **STUDIO.22.02 Listening map: loud breaks at mid tempo** (20 min, then about 10 minutes a day until it passes) — Map tempo, feel, sections and where the break sits in three big beat references.  
+  *First:* GENRE.15.01, STUDIO.22.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.  
+  *Sources:* Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349
+- **STUDIO.22.03 Drums: a heavy, compressed break** (15 min) — Squash and drive a break until it pumps.  
+  *First:* RHYTHM.7.11, MIX.6.13. *Does:* daw. *Status:* partly  
+  *Interaction:* C-COMP: compress a break hard; code checks gain reduction and pumping.  
+  *Sources:* Hockman and Davies 2015, pp. 2-4; Hockman 2013, '5 Classification', pp. 173-174
+- **STUDIO.22.04 Drums: big fills and rolls** (15 min) — Snare rolls and fills that build to the drop.  
+  *First:* STUDIO.22.03, RHYTHM.3.20. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-GRID: a 2-bar fill; code checks the roll accelerates.  
+- **STUDIO.22.05 Bass: a distorted bass riff** (20 min) — A riff-like bass line with drive.  
+  *First:* DESIGN.2.05, FX.3. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE: build the bass; code checks drive and notes.  
+  *Sources:* Snoman 2009, ch. 4 Moog Bass, pp. 104
+- **STUDIO.22.06 Signature sounds: acid squelch** (20 min) — A resonant, gliding acid line.  
+  *First:* DESIGN.2.07. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RECIPE: an acid line; code checks resonance and glide.  
+- **STUDIO.22.07 Signature sounds: vocal shouts and riffs** (20 min) — Short shouted vocal samples and guitar-like stabs; clear what you sample.  
+  *First:* SAMPLE.6, SAMPLE.7. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: place three hooks; code checks each is cut to the grid.  
+- **STUDIO.22.08 Harmony and melody: one riff, many filters** (15 min) — A single riff carried through the track by filtering.  
+  *First:* FX.1. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-CURVE: automate the filter; code checks the sweep range.  
+- **STUDIO.22.09 Arrangement: build, drop, build** (20 min) — Long filtered builds and big drops.  
+  *First:* ARRANGE.1, STUDIO.22.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: lay out builds and drops; code checks lengths.  
+- **STUDIO.22.10 Mix traits: loud and dirty on purpose** (15 min) — Saturation and compression as the sound, with a clean low end.  
+  *First:* MIX.11.16, STUDIO.22.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-METER: loudness and low-end check.  
+  *Sources:* Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72
+- **STUDIO.22.11 Write one: a full big beat track** (120 min) — From empty project to a finished, mixed big beat track.  
+  *First:* STUDIO.22.09, STUDIO.22.10. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT: finish a track; code checks tempo, break edits, low end and level.  
+- **STUDIO.22.12 Make it your own: big beat with your bass sounds** (120 min) — Your psychedelic bass sounds on a big beat frame.  
+  *First:* STUDIO.22.11, STUDIO.17.01. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.  
+
+### STUDIO.23 Florida breaks (6 h 45 min)
+
+Writing Florida breaks: electro-rooted breaks with deep 808 bass and party energy.
+
+*Interactive:* The break lab with an 808 bass lane. Code checks tempo (about 125-135), 808 tuning and the break's swing.
+
+- **STUDIO.23.01 Where it came from** (10 min) — Florida breaks mixed electro, booty bass and breakbeats in the 1990s.  
+  *First:* GENRE.11.01. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE, C-QUIZ: order the events; code checks.  
+- **STUDIO.23.02 Listening map: electro-rooted breaks** (20 min, then about 10 minutes a day until it passes) — Map tempo, feel, sections and where the break sits in three Florida breaks references.  
+  *First:* GENRE.15.01, STUDIO.23.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.  
+  *Sources:* Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349
+- **STUDIO.23.03 Drums: a funky break with an 808 kick** (15 min) — Lay a long, tuned 808 kick under a break.  
+  *First:* STUDIO.18.05, RHYTHM.7.15. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: break plus 808; code checks the 808 is tuned to the key.  
+  *Sources:* Patchwalk plan (not a book): CURRICULUM.md track U, U11; Patchwalk plan (not a book): CURRICULUM.md track E, E6.5; Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354
+- **STUDIO.23.04 Drums: cowbells, claps and percussion** (15 min) — Drum-machine percussion over the break.  
+  *First:* STUDIO.23.03, DESIGN.6.12, DESIGN.6.07. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-GRID: add three percussion lanes; code checks placement.  
+- **STUDIO.23.05 Bass: the 808 bass line** (20 min) — Long 808 notes playing the bass line.  
+  *First:* DESIGN.2.22. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE: an 808 bass line; code checks tuning and length.  
+  *Sources:* Patchwalk plan (not a book): CURRICULUM.md track U, U11; Patchwalk plan (not a book): CURRICULUM.md track E, E6.5; Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354
+- **STUDIO.23.06 Signature sounds: electro stabs and vocoder** (20 min) — Robotic stabs and vocoder phrases.  
+  *First:* DAW.26.12. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RECIPE: a stab and a vocoder line; code checks both.  
+- **STUDIO.23.07 Signature sounds: scratches and DJ cuts** (15 min) — Scratch-like pitch moves on a short sample.  
+  *First:* SAMPLE.4.11. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-CURVE: draw a scratch; code checks the pitch curve.  
+- **STUDIO.23.08 Harmony and melody: minor-key riffs** (15 min, then about 10 minutes a day until it passes) — Short minor riffs that loop.  
+  *First:* THEORY.5. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-PIANO: a 2-bar riff; code checks key.  
+- **STUDIO.23.09 Arrangement: for the DJ and the car** (20 min) — DJ intros and sections that suit big car systems.  
+  *First:* ARRANGE.1, STUDIO.23.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: lay out the track; code checks intro and outro lengths.  
+- **STUDIO.23.10 Mix traits: deep 808, bright break** (15 min) — Lots of low end without swallowing the break.  
+  *First:* MIX.11.16, STUDIO.23.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-SPECTRUM: measure low end; code checks sub and break balance.  
+  *Sources:* Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72
+- **STUDIO.23.11 Write one: a full Florida breaks track** (120 min) — From empty project to a finished, mixed Florida breaks track.  
+  *First:* STUDIO.23.09, STUDIO.23.10. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT: finish a track; code checks tempo, break edits, low end and level.  
+- **STUDIO.23.12 Make it your own: Florida breaks meets your sound** (120 min) — Blend with your own bass design.  
+  *First:* STUDIO.23.11, STUDIO.17.01. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.  
+
+### STUDIO.24 Electro (6 h 50 min)
+
+Writing electro: drum machine funk: syncopated machine drums, robotic voices and synth bass.
+
+*Interactive:* The drum-machine lab with an electro pattern library and a vocoder. Code checks tempo (about 110-130), kick syncopation and the vocoder's band count.
+
+- **STUDIO.24.01 Where it came from** (10 min) — Electro grew from funk and drum machines in the early 1980s and runs through to electro breaks today.  
+  *First:* GENRE.3.12. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE, C-QUIZ: order the events; code checks.  
+- **STUDIO.24.02 Listening map: machine funk at 110 to 130** (20 min, then about 10 minutes a day until it passes) — Map tempo, feel, sections and where the break sits in three electro references.  
+  *First:* GENRE.15.01, STUDIO.24.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.  
+  *Sources:* Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349
+- **STUDIO.24.03 Drums: the syncopated machine kick** (15 min) — An electro kick pattern that avoids four-on-the-floor.  
+  *First:* RHYTHM.3.18. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: write two electro patterns; code checks kick syncopation.  
+  *Sources:* Wikipedia, 'Electro (music)' (read for CURRICULUM.md plan as S7; not in the folder)
+- **STUDIO.24.04 Drums: snares, claps and fast hats** (15 min) — Snare on 2 and 4 with busy hats and handclaps.  
+  *First:* STUDIO.24.03, RHYTHM.3.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-GRID: add tops; code checks placement.  
+- **STUDIO.24.05 Bass: a funky synth bass** (20 min) — A syncopated mono synth bass that locks with the kick.  
+  *First:* DESIGN.2.06. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE: a bass line; code checks it avoids the kick.  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Bass; Sequencing and Production Techniques for Analog Bass; Mixing the Analog Bass', pp. 128-131
+- **STUDIO.24.06 Signature sounds: robot voices** (20 min) — Vocoder and speech-like synth voices.  
+  *First:* DAW.26.12. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RECIPE: a vocoder phrase; code checks bands.  
+- **STUDIO.24.07 Signature sounds: laser zaps and bleeps** (20 min) — Short pitched zaps and bleeps.  
+  *First:* DESIGN.7.09. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RECIPE: three zaps; code checks pitch envelopes.  
+- **STUDIO.24.08 Harmony and melody: cold minor chords** (15 min, then about 10 minutes a day until it passes) — Minor chords and arpeggios.  
+  *First:* THEORY.5, SYNTH.7.27. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-PIANO: an arpeggio; code checks key.  
+- **STUDIO.24.09 Arrangement: long and DJ-friendly** (20 min) — Sections built by muting and adding machine parts.  
+  *First:* ARRANGE.1, STUDIO.24.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: lay out the track; code checks sections.  
+- **STUDIO.24.10 Mix traits: tight, dry, punchy** (15 min) — A dry mix with each machine part distinct.  
+  *First:* MIX.11.16, STUDIO.24.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-SPECTRUM: check separation.  
+  *Sources:* Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72
+- **STUDIO.24.11 Write one: a full electro track** (120 min) — From empty project to a finished, mixed electro track.  
+  *First:* STUDIO.24.09, STUDIO.24.10. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT: finish a track; code checks tempo, break edits, low end and level.  
+- **STUDIO.24.12 Make it your own: electro breaks** (120 min) — Swap the machine drums for a break and see what stays electro.  
+  *First:* STUDIO.24.11, STUDIO.17.01. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.  
+
+### STUDIO.25 Tech-funk, acid breaks and nu-funk (6 h 55 min)
+
+Writing tech-funk, acid breaks or nu-funk: three later breaks strands: dark and technical, acid-driven, and funk-sample party breaks.
+
+*Interactive:* The break lab with an acid sequencer and a funk-sample slicer. Code checks tempo (about 125-135), the acid line's accents and glides, and the slicing of funk samples.
+
+- **STUDIO.25.01 Where it came from** (10 min) — Later breaks split into darker, technical sounds, acid-driven tracks and funk-sample party records.  
+  *First:* GENRE.11.20, GENRE.11.21. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE, C-QUIZ: order the events; code checks.  
+- **STUDIO.25.02 Listening map: three strands side by side** (20 min, then about 10 minutes a day until it passes) — Map tempo, feel, sections and where the break sits in three tech-funk, acid breaks or nu-funk references.  
+  *First:* GENRE.15.01, STUDIO.25.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.  
+  *Sources:* Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349
+- **STUDIO.25.03 Drums: tight programmed breaks** (15 min) — Breaks rebuilt from single hits for a tight, technical feel (tech-funk).  
+  *First:* RHYTHM.8.07, STUDIO.13.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: rebuild a break from hits; code checks quantise and velocity spread.  
+  *Sources:* Hockman 2013, '3.2.4 Arrangement and modification', pp. 123-125; Hockman and Davies 2015, pp. 5
+- **STUDIO.25.04 Drums: funk breaks with horns and guitar** (15 min) — Chopped funk loops with stabs on top (nu-funk); clear what you sample.  
+  *First:* STUDIO.25.03, SAMPLE.3, SAMPLE.7. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-GRID: chop a funk loop; code checks slices and tempo.  
+- **STUDIO.25.05 Bass: the acid line** (25 min) — A 303-style line with accent and slide as the hook.  
+  *First:* DESIGN.2.07. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE + C-ROLL: an acid line; code checks accents and slides.  
+  *Sources:* Snoman 2009, ch. 4 TB303, pp. 104-105; Patchwalk plan (not a book): CURRICULUM.md track U, U5; Patchwalk plan (not a book): CURRICULUM.md track E, E2.3
+- **STUDIO.25.06 Signature sounds: technical bass** (20 min) — Mid-range, moving, distorted bass (tech-funk).  
+  *First:* DESIGN.2.19, FX.3. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RECIPE: a moving bass; code checks modulation.  
+- **STUDIO.25.07 Signature sounds: horn stabs and wah** (20 min) — Funk stabs and wah-like filter moves.  
+  *First:* FX.1, SYNTH.3. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RECIPE: a stab with filter envelope; code checks both.  
+- **STUDIO.25.08 Harmony and melody: modal funk or minor tech** (15 min, then about 10 minutes a day until it passes) — Dorian funk vamps or minimal minor loops.  
+  *First:* THEORY.5. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-PIANO: one vamp each way; code checks mode.  
+- **STUDIO.25.09 Arrangement: DJ form with a drop** (20 min) — Long intros, a breakdown and a drop.  
+  *First:* ARRANGE.1, STUDIO.25.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: lay out the track; code checks sections.  
+- **STUDIO.25.10 Mix traits: acid on top, break in front** (15 min) — Keep the acid line bright without hiding the break.  
+  *First:* MIX.11.16, STUDIO.25.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-SPECTRUM: check masking.  
+  *Sources:* Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72
+- **STUDIO.25.11 Write one: a full tech-funk, acid breaks or nu-funk track** (120 min) — From empty project to a finished, mixed tech-funk, acid breaks or nu-funk track.  
+  *First:* STUDIO.25.09, STUDIO.25.10. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT: finish a track; code checks tempo, break edits, low end and level.  
+- **STUDIO.25.12 Make it your own: pick a strand and push it** (120 min) — Take one strand further toward your own sound.  
+  *First:* STUDIO.25.11, STUDIO.17.01. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.  
+
+### STUDIO.26 Breakstep (6 h 45 min)
+
+Writing breakstep: breaks at dubstep tempo: half-time weight with broken drums.
+
+*Interactive:* The break lab at 140 with a half-time overlay. Code checks tempo, the half-time snare and the sub's mono low end.
+
+- **STUDIO.26.01 Where it came from** (10 min) — Breakstep put broken drums over the weight of early dubstep around 2005.  
+  *First:* GENRE.7.06. *Does:* read. *Status:* partly  
+  *Interaction:* C-TIMELINE, C-QUIZ: order the events; code checks.  
+  *Sources:* Snoman 2009, ch. 13, pp. 273; Wikipedia, 'UK garage; Dubstep' (read for CURRICULUM.md plan as S8; not in the folder)
+- **STUDIO.26.02 Listening map: breaks at 140** (20 min, then about 10 minutes a day until it passes) — Map tempo, feel, sections and where the break sits in three breakstep references.  
+  *First:* GENRE.15.01, STUDIO.26.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.  
+  *Sources:* Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349
+- **STUDIO.26.03 Drums: a break at 140 with a half-time snare** (15 min) — Keep the break's energy with dubstep's heavy beat 3.  
+  *First:* STUDIO.11.04, RHYTHM.7.18. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: break plus half-time snare; code checks both.  
+  *Sources:* Mouraviev 2024, Dancecult 16(1), pp. 56; Snoman 2009, ch. 18, pp. 349
+- **STUDIO.26.04 Drums: switching double and half time** (15 min) — Move between full-speed and half-time drums.  
+  *First:* STUDIO.26.03, STUDIO.17.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: switch four times; code checks the switches.  
+  *Sources:* Mouraviev 2024, Dancecult 16(1), pp. 56; Snoman 2009, ch. 18, pp. 349
+- **STUDIO.26.05 Bass: wobble and sub** (20 min) — A wobble mid over a mono sub.  
+  *First:* DESIGN.2.15, DESIGN.2.23. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE: build the layers; code checks LFO rate and mono sub.  
+  *Sources:* Patchwalk plan (not a book): CURRICULUM.md track U, U6; Patchwalk plan (not a book): CURRICULUM.md track E, E2.4; Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70
+- **STUDIO.26.06 Signature sounds: breaks-era stabs** (20 min) — Stabs and acid touches from nu-skool breaks.  
+  *First:* STUDIO.13.09. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RECIPE: a stab; code checks length.  
+- **STUDIO.26.07 Signature sounds: dub space** (15 min) — Delay throws and spring-like reverb.  
+  *First:* STUDIO.2. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RACK: throws on a send; code checks timing.  
+- **STUDIO.26.08 Harmony and melody: one dark chord** (15 min, then about 10 minutes a day until it passes) — Minor, sparse harmony.  
+  *First:* STUDIO.11.09. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-PIANO: a one-chord loop; code checks key.  
+- **STUDIO.26.09 Arrangement: DJ intro, drop, switch** (20 min) — A breakstep track built for mixing.  
+  *First:* ARRANGE.1, STUDIO.26.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: lay out; code checks sections.  
+- **STUDIO.26.10 Mix traits: sub and break** (15 min) — Keep the sub clean under a busy break.  
+  *First:* MIX.11.16, STUDIO.26.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-SPECTRUM: low end check.  
+  *Sources:* Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72
+- **STUDIO.26.11 Write one: a full breakstep track** (120 min) — From empty project to a finished, mixed breakstep track.  
+  *First:* STUDIO.26.09, STUDIO.26.10. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: finish a track; code checks tempo, break edits, low end and level.  
+  *Sources:* Snoman 2009, ch. 13, pp. 273
+- **STUDIO.26.12 Make it your own: breakstep into psybreaks** (120 min) — Blend with your psychedelic sounds.  
+  *First:* STUDIO.26.11, STUDIO.17.01. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.  
+
 **Gaps in STUDIO:**
 
 - STUDIO.1 Funk: Câmara and Hockman cover the drums; funk bass lines, harmony and signature sounds need a funk musicology text or method book.
@@ -26210,6 +26657,7 @@ Half-time drums, hi-hat rolls and the 808 as kick and bass.
 - Harmony and melody per genre: nothing in the folder describes them; every harmony lesson teaches general tools and asks the learner to check references.
 - Signature sounds per genre depend on the DECON track (not yet written); until it exists those requirements do not resolve.
 - Trap (STUDIO.18): no source in the folder for the style's traits; lessons lean on general drum, 808 and mixing lessons until a text is added.
+- STUDIO.19-26 (breakbeat styles added 11 Dec 2026): rave hardcore, drumfunk and breakcore lean on Hockman 2013 and the Dancecult articles; big beat, Florida breaks, electro, tech-funk, acid breaks, nu-funk and breakstep have no text in the folder. Reynolds, 'Energy Flash', and a history of electro would fill most of them.
 
 ## HISTORY · Music history beyond electronic music
 

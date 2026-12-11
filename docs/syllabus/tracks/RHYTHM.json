@@ -3699,6 +3699,226 @@
     }
    ],
    "interactive": "Real drummers' MIDI takes load into the grid with an offset picture and a velocity plot for every hit. The learner measures swing, ghost levels and hat accents, runs blind tests, and borrows a feel onto their own pattern with an amount control. Code does all the measuring and scoring, and shows the learner's numbers next to the dataset's."
+  },
+  {
+   "id": "RHYTHM.13",
+   "title": "Break editing at speed",
+   "summary": "Drills for the fast, detailed edits of jungle, drumfunk and breakcore.",
+   "interactive": "The edit lab: a slice grid with per-slice pitch, reverse and gain, a timer and an onset comparer. Code checks every edit's timing and that downbeats land.",
+   "lessons": [
+    {
+     "id": "RHYTHM.13.01",
+     "title": "The edit vocabulary",
+     "teaches": "Name the standard break edits: cut, roll, stutter, reverse, pitch, switch, half-time.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.8"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match ten edits to their sound; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "RHYTHM.13.02",
+     "title": "Snare rolls at 1/16 and 1/32",
+     "teaches": "Roll the snare into the next bar at two speeds.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.13.01"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: write two rolls; code checks note values and velocity rise.",
+     "minutes": 15
+    },
+    {
+     "id": "RHYTHM.13.03",
+     "title": "Pitched snare runs",
+     "teaches": "Step a roll up or down in pitch for a fill.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.13.02",
+      "RHYTHM.8.10"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-CURVE: a rising roll; code checks the pitch steps.",
+     "minutes": 20
+    },
+    {
+     "id": "RHYTHM.13.04",
+     "title": "Reversed hits as pickups",
+     "teaches": "Reverse a snare or ride into the downbeat.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.13"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: two reversed pickups; code checks they end on the beat.",
+     "minutes": 15
+    },
+    {
+     "id": "RHYTHM.13.05",
+     "title": "Kick displacement",
+     "teaches": "Move kicks off their usual place while keeping the snare anchor.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: three displaced versions; code checks snare positions unchanged.",
+     "minutes": 15
+    },
+    {
+     "id": "RHYTHM.13.06",
+     "title": "Ghost-note fills",
+     "teaches": "Quiet snare hits between the main hits.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4.04",
+      "RHYTHM.13.01"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-METER: add ghosts; code checks their level range.",
+     "minutes": 20
+    },
+    {
+     "id": "RHYTHM.13.07",
+     "title": "Switching breaks every bar",
+     "teaches": "Swap the source break each bar without losing the groove.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.15"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: four bars, four breaks; code checks timing and level match.",
+     "minutes": 15
+    },
+    {
+     "id": "RHYTHM.13.08",
+     "title": "Half-time drop-ins",
+     "teaches": "Drop to half-time for one bar and back.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.18"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: one half-time bar per eight; code checks.",
+     "minutes": 15
+    },
+    {
+     "id": "RHYTHM.13.09",
+     "title": "Stutters and retriggers",
+     "teaches": "Repeat a slice at shrinking lengths.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.24"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: a stutter fill; code checks lengths halve.",
+     "minutes": 15
+    },
+    {
+     "id": "RHYTHM.13.10",
+     "title": "Edits that land: the downbeat rule",
+     "teaches": "Edit freely but land the next downbeat clean.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.21"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: ten edited bars; code checks every downbeat lands.",
+     "minutes": 15
+    },
+    {
+     "id": "RHYTHM.13.11",
+     "title": "Speed drill: edit 16 bars in ten minutes",
+     "teaches": "Work fast with a limited set of edits.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.13.07",
+      "RHYTHM.13.10"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: timed 16 bars; code checks no two bars match and every downbeat lands.",
+     "minutes": 15
+    },
+    {
+     "id": "RHYTHM.13.12",
+     "title": "Copying edits by ear",
+     "teaches": "Hear an edited bar and rebuild it.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.13.11",
+      "EAR.8"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-GRID: rebuild five edited bars; code compares onsets.",
+     "minutes": 20
+    },
+    {
+     "id": "RHYTHM.13.13",
+     "title": "Checkpoint: an edited break at 170",
+     "teaches": "Thirty-two bars of edited break at drum and bass tempo.",
+     "does": "project",
+     "requires": [
+      "RHYTHM.13.12"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-REVIEW: code checks density, downbeats and variety.",
+     "minutes": 60
+    }
+   ]
   }
  ],
  "gaps": [

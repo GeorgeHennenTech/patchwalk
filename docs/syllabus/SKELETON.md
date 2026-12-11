@@ -200,3 +200,6 @@ HISTORY.1 How to listen historically · HISTORY.2 Medieval chant and early polyp
 
 ### VOCAL units added 11 Dec 2026
 VOCAL.7 The voice as a sound source · VOCAL.8 Recording in depth · VOCAL.9 Editing like a pro · VOCAL.10 Tuning in depth · VOCAL.11 Dynamics in depth · VOCAL.12 Tone in depth · VOCAL.13 Space in depth · VOCAL.14 Stacks and backing vocals · VOCAL.15 Sound-design vocals · VOCAL.16 Genre vocal sounds · VOCAL.17 Ear training for vocals · VOCAL.18 Referencing, translation and the master · VOCAL.19 Mastery
+
+## Units added 11 Dec 2026 (breakbeat pass)
+STUDIO.19 Rave hardcore, 1991-1992 · STUDIO.20 Drumfunk: the edited break · STUDIO.21 Breakcore and drill 'n' bass · STUDIO.22 Big beat · STUDIO.23 Florida breaks · STUDIO.24 Electro · STUDIO.25 Tech-funk, acid breaks and nu-funk · STUDIO.26 Breakstep · RHYTHM.13 Break editing at speed

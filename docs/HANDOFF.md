@@ -186,7 +186,7 @@ could make to settle them. None have been made. Effect parameters are shown exac
 
 | File | What it holds |
 |---|---|
-| `syllabus/` | **The course map now (10 Dec 2026):** 5,811 lessons in 28 tracks, one JSON file per track, with prerequisites, sources, coverage, interactive plans and (for DAW and SERUM) what the app lacks. `build.py` checks it and builds the page; `README.md` explains it. Supersedes `CURRICULUM.md` as the map. |
+| `syllabus/` | **The course map now (10 Dec 2026):** 5,920 lessons in 28 tracks, one JSON file per track, with prerequisites, sources, coverage, interactive plans and (for DAW and SERUM) what the app lacks. `build.py` checks it and builds the page; `README.md` explains it. Supersedes `CURRICULUM.md` as the map. |
 | `COURSE_PLAN.md` | The practice synth and lesson engine: lesson anatomy, how controls appear, 77 synthesis lessons in 11 chapters, an eight-stage build order (A to H). |
 | `CURRICULUM.md` | The whole course map: 17 tracks, about 475 lessons, one line each (acoustics, psychoacoustics, synthesis, methods, sound design, effects, ear training, rhythm, theory, sampling, arrangement, genres, mixing, mastering, procedural audio, projects, Serum specifics). |
 | `SERUM_EXTRAS.md` | Track S: 50 lessons on Serum 2 itself, with manual page references. |

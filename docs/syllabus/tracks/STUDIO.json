@@ -3916,6 +3916,1520 @@
      "minutes": 120
     }
    ]
+  },
+  {
+   "id": "STUDIO.19",
+   "title": "Rave hardcore, 1991-1992",
+   "summary": "Writing rave hardcore: sped-up breaks under four-to-the-floor, stabs, hoovers and pitched-up vocals.",
+   "interactive": "The break lab with a four-on-the-floor kick lane, a sample-speed knob and a stab sequencer. Code checks tempo (about 130-150), the kick under the break and the pitch of sped-up samples.",
+   "lessons": [
+    {
+     "id": "STUDIO.19.01",
+     "title": "Where it came from",
+     "teaches": "Hardcore grew out of bleep, hip house and breakbeat records around 1990-92 and split into happy and dark strands in 1992.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.06",
+      "GENRE.10.11"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', p. 44",
+      "Hockman 2013, '2.4.2 Hardcore', pp. 45-46",
+      "Hockman 2013, '2.2 Overview', p. 25",
+      "Hockman 2013, '2.4.3.1 Darkside', p. 55"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "STUDIO.19.02",
+     "title": "Listening map: breaks at 130 to 150",
+     "teaches": "Map tempo, feel, sections and where the break sits in three rave hardcore references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.19.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.19.03",
+     "title": "Drums: a break over a four-on-the-floor kick",
+     "teaches": "Lay a sped-up break over a steady kick so both feet and breaks dance.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.17",
+      "RHYTHM.7.15"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', pp. 45-46"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: break plus four-on-the-floor kick; code checks kick on every beat and the break's tempo.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.19.04",
+     "title": "Drums: records at the wrong speed",
+     "teaches": "Speed samples up so pitch rises with tempo, the hardcore sound.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.19.03",
+      "SAMPLE.4.01"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', pp. 45-46"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-CURVE: re-pitch a break and a vocal; code checks the speed ratio.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.19.05",
+     "title": "Bass: the bleep bass",
+     "teaches": "A pure, deep sine-like bass from bleep records under the breaks.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sub-Bass, pp. 103-104",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U1"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: build the bass; code checks pitch and purity.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.19.06",
+     "title": "Signature sounds: piano and synth stabs",
+     "teaches": "Short chord stabs that carry the riff.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.5",
+      "THEORY.5"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE + C-PIANO: a stab riff; code checks length and chord.",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.19.07",
+     "title": "Signature sounds: the hoover",
+     "teaches": "The thick, detuned, pitch-bending lead of the era, built from scratch.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.9",
+      "DESIGN.3"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE: build a hoover-style lead; code checks detune, pitch envelope and width.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.19.08",
+     "title": "Harmony and melody: happy or dark",
+     "teaches": "Major-key piano riffs against minor, eerie loops: the 1992 split.",
+     "does": "daw",
+     "requires": [
+      "THEORY.5"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PIANO + C-ABX: write one riff each way; code checks key.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.19.09",
+     "title": "Arrangement: intro, breakdown, rush",
+     "teaches": "DJ intros, a piano breakdown and a return with everything.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1",
+      "STUDIO.19.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: lay out the track; code checks sections and DJ-friendly intro length.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.19.10",
+     "title": "Mix traits: break and kick",
+     "teaches": "Keep the kick and break from fighting while both stay loud.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.16",
+      "STUDIO.19.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM + C-METER: fix the overlap; code measures low-band clash.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.19.11",
+     "title": "Write one: a full rave hardcore track",
+     "teaches": "From empty project to a finished, mixed rave hardcore track.",
+     "does": "project",
+     "requires": [
+      "STUDIO.19.09",
+      "STUDIO.19.10"
+     ],
+     "sources": [
+      "Hockman 2013, '2.4.2 Hardcore', p. 44"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: finish a track; code checks tempo, break edits, low end and level.",
+     "minutes": 120
+    },
+    {
+     "id": "STUDIO.19.12",
+     "title": "Make it your own: darkside or toward jungle",
+     "teaches": "Push it dark and toward the 1993 jungle sound, or keep it euphoric.",
+     "does": "project",
+     "requires": [
+      "STUDIO.19.11",
+      "STUDIO.17.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.",
+     "minutes": 120
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.20",
+   "title": "Drumfunk: the edited break",
+   "summary": "Writing drumfunk: the break is the lead: dense live-sounding edits, ghost notes and switches every bar.",
+   "interactive": "The edit lab: a slice grid with per-slice pitch, reverse and gain, plus a 'switch count' meter. Code checks edit density, ghost-note levels and that the groove still reads at 170.",
+   "lessons": [
+    {
+     "id": "STUDIO.20.01",
+     "title": "Where it came from",
+     "teaches": "Drumfunk brought detailed break editing back to drum and bass after two-step programming took over.",
+     "does": "read",
+     "requires": [
+      "GENRE.10.23"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 13-15"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "STUDIO.20.02",
+     "title": "Listening map: breaks at 170 as the lead",
+     "teaches": "Map tempo, feel, sections and where the break sits in three drumfunk references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.20.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.20.03",
+     "title": "Drums: a full break, edited every bar",
+     "teaches": "No loop repeats as-is: every bar carries a new edit.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8",
+      "RHYTHM.13"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 13-15",
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: eight bars, each edited; code checks no two bars are identical.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.20.04",
+     "title": "Drums: ghost notes and swing from the source",
+     "teaches": "Keep the drummer's ghost notes and timing instead of quantising them away.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.20.03",
+      "RHYTHM.4.04",
+      "RHYTHM.12.05"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 13-15",
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-METER: keep ghosts within a level range; code checks timing offsets survive.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.20.05",
+     "title": "Bass: a deep, simple bass",
+     "teaches": "A sub that leaves the break all the space.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sub-Bass, pp. 103-104",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U1"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: sub plus long notes; code checks the sub stays under 100 Hz.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.20.06",
+     "title": "Signature sounds: breaks layered and switched",
+     "teaches": "Swap between two or three breaks mid-phrase.",
+     "does": "synth",
+     "requires": [
+      "RHYTHM.8.15"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-GRID: switch breaks four times in eight bars; code checks the switches.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.20.07",
+     "title": "Signature sounds: room and tape colour on drums",
+     "teaches": "Room sound and saturation that make edits sound played.",
+     "does": "synth",
+     "requires": [
+      "FX.3.15",
+      "FX.5"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RACK: add colour; code checks transient loss stays small.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.20.08",
+     "title": "Harmony and melody: sparse pads, jazz chords",
+     "teaches": "Harmony that leaves the drums in front.",
+     "does": "daw",
+     "requires": [
+      "THEORY.5"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PIANO: four chords; code checks voicing range.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.20.09",
+     "title": "Arrangement: long phrases, drum solos",
+     "teaches": "Sections defined by drum development more than drops.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1",
+      "STUDIO.20.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: mark where the drums change; code reports change density.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.20.10",
+     "title": "Mix traits: drums first",
+     "teaches": "Mix the break as the loudest, most detailed part.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.16",
+      "STUDIO.20.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-METER: balance; code checks drums lead the mix.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.20.11",
+     "title": "Write one: a full drumfunk track",
+     "teaches": "From empty project to a finished, mixed drumfunk track.",
+     "does": "project",
+     "requires": [
+      "STUDIO.20.09",
+      "STUDIO.20.10"
+     ],
+     "sources": [
+      "Christodoulou 2020, Dancecult 12(1), pp. 13-15"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: finish a track; code checks tempo, break edits, low end and level.",
+     "minutes": 120
+    },
+    {
+     "id": "STUDIO.20.12",
+     "title": "Make it your own: your own drum language",
+     "teaches": "A signature set of edits you return to.",
+     "does": "project",
+     "requires": [
+      "STUDIO.20.11",
+      "STUDIO.17.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.",
+     "minutes": 120
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.21",
+   "title": "Breakcore and drill 'n' bass",
+   "summary": "Writing breakcore: extreme tempo, extreme edits, distortion and collage.",
+   "interactive": "The edit lab at high tempo with a distortion rack. Code checks tempo (often 160-250+), edit density and that the master doesn't clip.",
+   "lessons": [
+    {
+     "id": "STUDIO.21.01",
+     "title": "Where it came from",
+     "teaches": "Drill 'n' bass and breakcore pushed break editing to extremes in the mid and late 1990s.",
+     "does": "read",
+     "requires": [
+      "GENRE.12.10"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2 Breakbeat usage', p. 110"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE, C-QUIZ: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "STUDIO.21.02",
+     "title": "Listening map: very fast and very dense",
+     "teaches": "Map tempo, feel, sections and where the break sits in three breakcore references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.21.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.21.03",
+     "title": "Drums: micro-edits at 1/64",
+     "teaches": "Rolls and stutters faster than a drummer could play.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.13",
+      "FX.9"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2 Breakbeat usage', p. 110",
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: write rolls at 1/32 and 1/64; code checks note values.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.21.04",
+     "title": "Drums: distorted, crushed breaks",
+     "teaches": "Distortion and bit reduction as part of the drum sound.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.21.03",
+      "FX.3",
+      "FX.9"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2 Breakbeat usage', p. 110",
+      "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125",
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK: a distortion chain on a break; code checks the peak stays below 0 dBFS.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.21.05",
+     "title": "Bass: a bass that drops in and out",
+     "teaches": "Sub hits and noise bass between bursts of drums.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.24"
+     ],
+     "sources": [
+      "Patchwalk built lesson CT.5 and CT.6 (src/course/lessons/impacts.ts)",
+      "Patchwalk plan (not a book): IMPACTS.md T3.1-T3.4"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: a sub hit and a noise bass; code checks both.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.21.06",
+     "title": "Signature sounds: collage and quotation",
+     "teaches": "Short fragments of other material cut against the break; credit and clear them (SAMPLE.7).",
+     "does": "synth",
+     "requires": [
+      "SAMPLE.7",
+      "SAMPLE.5"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: place five fragments; code checks each is under two seconds and listed.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.21.07",
+     "title": "Signature sounds: glitch tools on everything",
+     "teaches": "Stutter, reverse and gate the whole mix.",
+     "does": "synth",
+     "requires": [
+      "FX.9.16"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RACK: a glitch bus; code checks it is automated.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.21.08",
+     "title": "Harmony and melody: calm against chaos",
+     "teaches": "A gentle melody or pad over violent drums.",
+     "does": "daw",
+     "requires": [
+      "THEORY.4"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PIANO: a simple melody; code checks key.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.21.09",
+     "title": "Arrangement: sudden cuts",
+     "teaches": "Hard changes with no build-up.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1",
+      "STUDIO.21.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: mark ten cuts; code checks each is on a bar line or deliberately off it.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.21.10",
+     "title": "Mix traits: loud without mush",
+     "teaches": "Keep distorted drums and bass from turning to noise.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.16",
+      "STUDIO.21.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM: carve; code measures masking.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.21.11",
+     "title": "Write one: a full breakcore track",
+     "teaches": "From empty project to a finished, mixed breakcore track.",
+     "does": "project",
+     "requires": [
+      "STUDIO.21.09",
+      "STUDIO.21.10"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2 Breakbeat usage', p. 110"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: finish a track; code checks tempo, break edits, low end and level.",
+     "minutes": 120
+    },
+    {
+     "id": "STUDIO.21.12",
+     "title": "Make it your own: your own extreme",
+     "teaches": "Decide your limits on purpose: tempo, density, noise.",
+     "does": "project",
+     "requires": [
+      "STUDIO.21.11",
+      "STUDIO.17.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.",
+     "minutes": 120
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.22",
+   "title": "Big beat",
+   "summary": "Writing big beat: slow-to-mid tempo breaks played loud and dirty, with rock and acid touches.",
+   "interactive": "The break lab with drive and filter sweeps. Code checks tempo (about 100-140), drive and the filter's sweep.",
+   "lessons": [
+    {
+     "id": "STUDIO.22.01",
+     "title": "Where it came from",
+     "teaches": "Big beat took breaks into loud, rock-influenced dance music in the mid and late 1990s.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.02"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE, C-QUIZ: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "STUDIO.22.02",
+     "title": "Listening map: loud breaks at mid tempo",
+     "teaches": "Map tempo, feel, sections and where the break sits in three big beat references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.22.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.22.03",
+     "title": "Drums: a heavy, compressed break",
+     "teaches": "Squash and drive a break until it pumps.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.7.11",
+      "MIX.6.13"
+     ],
+     "sources": [
+      "Hockman and Davies 2015, pp. 2-4",
+      "Hockman 2013, '5 Classification', pp. 173-174"
+     ],
+     "status": "partly",
+     "interaction": "C-COMP: compress a break hard; code checks gain reduction and pumping.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.22.04",
+     "title": "Drums: big fills and rolls",
+     "teaches": "Snare rolls and fills that build to the drop.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.22.03",
+      "RHYTHM.3.20"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-GRID: a 2-bar fill; code checks the roll accelerates.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.22.05",
+     "title": "Bass: a distorted bass riff",
+     "teaches": "A riff-like bass line with drive.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.05",
+      "FX.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Moog Bass, pp. 104"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: build the bass; code checks drive and notes.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.22.06",
+     "title": "Signature sounds: acid squelch",
+     "teaches": "A resonant, gliding acid line.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.07"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE: an acid line; code checks resonance and glide.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.22.07",
+     "title": "Signature sounds: vocal shouts and riffs",
+     "teaches": "Short shouted vocal samples and guitar-like stabs; clear what you sample.",
+     "does": "synth",
+     "requires": [
+      "SAMPLE.6",
+      "SAMPLE.7"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: place three hooks; code checks each is cut to the grid.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.22.08",
+     "title": "Harmony and melody: one riff, many filters",
+     "teaches": "A single riff carried through the track by filtering.",
+     "does": "daw",
+     "requires": [
+      "FX.1"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-CURVE: automate the filter; code checks the sweep range.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.22.09",
+     "title": "Arrangement: build, drop, build",
+     "teaches": "Long filtered builds and big drops.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1",
+      "STUDIO.22.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: lay out builds and drops; code checks lengths.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.22.10",
+     "title": "Mix traits: loud and dirty on purpose",
+     "teaches": "Saturation and compression as the sound, with a clean low end.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.16",
+      "STUDIO.22.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-METER: loudness and low-end check.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.22.11",
+     "title": "Write one: a full big beat track",
+     "teaches": "From empty project to a finished, mixed big beat track.",
+     "does": "project",
+     "requires": [
+      "STUDIO.22.09",
+      "STUDIO.22.10"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: finish a track; code checks tempo, break edits, low end and level.",
+     "minutes": 120
+    },
+    {
+     "id": "STUDIO.22.12",
+     "title": "Make it your own: big beat with your bass sounds",
+     "teaches": "Your psychedelic bass sounds on a big beat frame.",
+     "does": "project",
+     "requires": [
+      "STUDIO.22.11",
+      "STUDIO.17.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.",
+     "minutes": 120
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.23",
+   "title": "Florida breaks",
+   "summary": "Writing Florida breaks: electro-rooted breaks with deep 808 bass and party energy.",
+   "interactive": "The break lab with an 808 bass lane. Code checks tempo (about 125-135), 808 tuning and the break's swing.",
+   "lessons": [
+    {
+     "id": "STUDIO.23.01",
+     "title": "Where it came from",
+     "teaches": "Florida breaks mixed electro, booty bass and breakbeats in the 1990s.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE, C-QUIZ: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "STUDIO.23.02",
+     "title": "Listening map: electro-rooted breaks",
+     "teaches": "Map tempo, feel, sections and where the break sits in three Florida breaks references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.23.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.23.03",
+     "title": "Drums: a funky break with an 808 kick",
+     "teaches": "Lay a long, tuned 808 kick under a break.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.18.05",
+      "RHYTHM.7.15"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U11",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E6.5",
+      "Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: break plus 808; code checks the 808 is tuned to the key.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.23.04",
+     "title": "Drums: cowbells, claps and percussion",
+     "teaches": "Drum-machine percussion over the break.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.23.03",
+      "DESIGN.6.12",
+      "DESIGN.6.07"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-GRID: add three percussion lanes; code checks placement.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.23.05",
+     "title": "Bass: the 808 bass line",
+     "teaches": "Long 808 notes playing the bass line.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.22"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U11",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E6.5",
+      "Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: an 808 bass line; code checks tuning and length.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.23.06",
+     "title": "Signature sounds: electro stabs and vocoder",
+     "teaches": "Robotic stabs and vocoder phrases.",
+     "does": "synth",
+     "requires": [
+      "DAW.26.12"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE: a stab and a vocoder line; code checks both.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.23.07",
+     "title": "Signature sounds: scratches and DJ cuts",
+     "teaches": "Scratch-like pitch moves on a short sample.",
+     "does": "synth",
+     "requires": [
+      "SAMPLE.4.11"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-CURVE: draw a scratch; code checks the pitch curve.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.23.08",
+     "title": "Harmony and melody: minor-key riffs",
+     "teaches": "Short minor riffs that loop.",
+     "does": "daw",
+     "requires": [
+      "THEORY.5"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PIANO: a 2-bar riff; code checks key.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.23.09",
+     "title": "Arrangement: for the DJ and the car",
+     "teaches": "DJ intros and sections that suit big car systems.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1",
+      "STUDIO.23.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: lay out the track; code checks intro and outro lengths.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.23.10",
+     "title": "Mix traits: deep 808, bright break",
+     "teaches": "Lots of low end without swallowing the break.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.16",
+      "STUDIO.23.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM: measure low end; code checks sub and break balance.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.23.11",
+     "title": "Write one: a full Florida breaks track",
+     "teaches": "From empty project to a finished, mixed Florida breaks track.",
+     "does": "project",
+     "requires": [
+      "STUDIO.23.09",
+      "STUDIO.23.10"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: finish a track; code checks tempo, break edits, low end and level.",
+     "minutes": 120
+    },
+    {
+     "id": "STUDIO.23.12",
+     "title": "Make it your own: Florida breaks meets your sound",
+     "teaches": "Blend with your own bass design.",
+     "does": "project",
+     "requires": [
+      "STUDIO.23.11",
+      "STUDIO.17.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.",
+     "minutes": 120
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.24",
+   "title": "Electro",
+   "summary": "Writing electro: drum machine funk: syncopated machine drums, robotic voices and synth bass.",
+   "interactive": "The drum-machine lab with an electro pattern library and a vocoder. Code checks tempo (about 110-130), kick syncopation and the vocoder's band count.",
+   "lessons": [
+    {
+     "id": "STUDIO.24.01",
+     "title": "Where it came from",
+     "teaches": "Electro grew from funk and drum machines in the early 1980s and runs through to electro breaks today.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.12"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE, C-QUIZ: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "STUDIO.24.02",
+     "title": "Listening map: machine funk at 110 to 130",
+     "teaches": "Map tempo, feel, sections and where the break sits in three electro references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.24.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.24.03",
+     "title": "Drums: the syncopated machine kick",
+     "teaches": "An electro kick pattern that avoids four-on-the-floor.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.18"
+     ],
+     "sources": [
+      "Wikipedia, 'Electro (music)' (read for CURRICULUM.md plan as S7; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: write two electro patterns; code checks kick syncopation.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.24.04",
+     "title": "Drums: snares, claps and fast hats",
+     "teaches": "Snare on 2 and 4 with busy hats and handclaps.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.24.03",
+      "RHYTHM.3.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-GRID: add tops; code checks placement.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.24.05",
+     "title": "Bass: a funky synth bass",
+     "teaches": "A syncopated mono synth bass that locks with the kick.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.06"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Bass; Sequencing and Production Techniques for Analog Bass; Mixing the Analog Bass', pp. 128-131"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: a bass line; code checks it avoids the kick.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.24.06",
+     "title": "Signature sounds: robot voices",
+     "teaches": "Vocoder and speech-like synth voices.",
+     "does": "synth",
+     "requires": [
+      "DAW.26.12"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE: a vocoder phrase; code checks bands.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.24.07",
+     "title": "Signature sounds: laser zaps and bleeps",
+     "teaches": "Short pitched zaps and bleeps.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.7.09"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE: three zaps; code checks pitch envelopes.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.24.08",
+     "title": "Harmony and melody: cold minor chords",
+     "teaches": "Minor chords and arpeggios.",
+     "does": "daw",
+     "requires": [
+      "THEORY.5",
+      "SYNTH.7.27"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PIANO: an arpeggio; code checks key.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.24.09",
+     "title": "Arrangement: long and DJ-friendly",
+     "teaches": "Sections built by muting and adding machine parts.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1",
+      "STUDIO.24.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: lay out the track; code checks sections.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.24.10",
+     "title": "Mix traits: tight, dry, punchy",
+     "teaches": "A dry mix with each machine part distinct.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.16",
+      "STUDIO.24.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM: check separation.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.24.11",
+     "title": "Write one: a full electro track",
+     "teaches": "From empty project to a finished, mixed electro track.",
+     "does": "project",
+     "requires": [
+      "STUDIO.24.09",
+      "STUDIO.24.10"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: finish a track; code checks tempo, break edits, low end and level.",
+     "minutes": 120
+    },
+    {
+     "id": "STUDIO.24.12",
+     "title": "Make it your own: electro breaks",
+     "teaches": "Swap the machine drums for a break and see what stays electro.",
+     "does": "project",
+     "requires": [
+      "STUDIO.24.11",
+      "STUDIO.17.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.",
+     "minutes": 120
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.25",
+   "title": "Tech-funk, acid breaks and nu-funk",
+   "summary": "Writing tech-funk, acid breaks or nu-funk: three later breaks strands: dark and technical, acid-driven, and funk-sample party breaks.",
+   "interactive": "The break lab with an acid sequencer and a funk-sample slicer. Code checks tempo (about 125-135), the acid line's accents and glides, and the slicing of funk samples.",
+   "lessons": [
+    {
+     "id": "STUDIO.25.01",
+     "title": "Where it came from",
+     "teaches": "Later breaks split into darker, technical sounds, acid-driven tracks and funk-sample party records.",
+     "does": "read",
+     "requires": [
+      "GENRE.11.20",
+      "GENRE.11.21"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE, C-QUIZ: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "STUDIO.25.02",
+     "title": "Listening map: three strands side by side",
+     "teaches": "Map tempo, feel, sections and where the break sits in three tech-funk, acid breaks or nu-funk references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.25.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.25.03",
+     "title": "Drums: tight programmed breaks",
+     "teaches": "Breaks rebuilt from single hits for a tight, technical feel (tech-funk).",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.8.07",
+      "STUDIO.13.05"
+     ],
+     "sources": [
+      "Hockman 2013, '3.2.4 Arrangement and modification', pp. 123-125",
+      "Hockman and Davies 2015, pp. 5"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: rebuild a break from hits; code checks quantise and velocity spread.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.25.04",
+     "title": "Drums: funk breaks with horns and guitar",
+     "teaches": "Chopped funk loops with stabs on top (nu-funk); clear what you sample.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.25.03",
+      "SAMPLE.3",
+      "SAMPLE.7"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-GRID: chop a funk loop; code checks slices and tempo.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.25.05",
+     "title": "Bass: the acid line",
+     "teaches": "A 303-style line with accent and slide as the hook.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.07"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 TB303, pp. 104-105",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U5",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E2.3"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE + C-ROLL: an acid line; code checks accents and slides.",
+     "minutes": 25
+    },
+    {
+     "id": "STUDIO.25.06",
+     "title": "Signature sounds: technical bass",
+     "teaches": "Mid-range, moving, distorted bass (tech-funk).",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.19",
+      "FX.3"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE: a moving bass; code checks modulation.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.25.07",
+     "title": "Signature sounds: horn stabs and wah",
+     "teaches": "Funk stabs and wah-like filter moves.",
+     "does": "synth",
+     "requires": [
+      "FX.1",
+      "SYNTH.3"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE: a stab with filter envelope; code checks both.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.25.08",
+     "title": "Harmony and melody: modal funk or minor tech",
+     "teaches": "Dorian funk vamps or minimal minor loops.",
+     "does": "daw",
+     "requires": [
+      "THEORY.5"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PIANO: one vamp each way; code checks mode.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.25.09",
+     "title": "Arrangement: DJ form with a drop",
+     "teaches": "Long intros, a breakdown and a drop.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1",
+      "STUDIO.25.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: lay out the track; code checks sections.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.25.10",
+     "title": "Mix traits: acid on top, break in front",
+     "teaches": "Keep the acid line bright without hiding the break.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.16",
+      "STUDIO.25.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM: check masking.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.25.11",
+     "title": "Write one: a full tech-funk, acid breaks or nu-funk track",
+     "teaches": "From empty project to a finished, mixed tech-funk, acid breaks or nu-funk track.",
+     "does": "project",
+     "requires": [
+      "STUDIO.25.09",
+      "STUDIO.25.10"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: finish a track; code checks tempo, break edits, low end and level.",
+     "minutes": 120
+    },
+    {
+     "id": "STUDIO.25.12",
+     "title": "Make it your own: pick a strand and push it",
+     "teaches": "Take one strand further toward your own sound.",
+     "does": "project",
+     "requires": [
+      "STUDIO.25.11",
+      "STUDIO.17.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.",
+     "minutes": 120
+    }
+   ]
+  },
+  {
+   "id": "STUDIO.26",
+   "title": "Breakstep",
+   "summary": "Writing breakstep: breaks at dubstep tempo: half-time weight with broken drums.",
+   "interactive": "The break lab at 140 with a half-time overlay. Code checks tempo, the half-time snare and the sub's mono low end.",
+   "lessons": [
+    {
+     "id": "STUDIO.26.01",
+     "title": "Where it came from",
+     "teaches": "Breakstep put broken drums over the weight of early dubstep around 2005.",
+     "does": "read",
+     "requires": [
+      "GENRE.7.06"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 273",
+      "Wikipedia, 'UK garage; Dubstep' (read for CURRICULUM.md plan as S8; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE, C-QUIZ: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "STUDIO.26.02",
+     "title": "Listening map: breaks at 140",
+     "teaches": "Map tempo, feel, sections and where the break sits in three breakstep references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "STUDIO.26.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks tempo and section marks.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.26.03",
+     "title": "Drums: a break at 140 with a half-time snare",
+     "teaches": "Keep the break's energy with dubstep's heavy beat 3.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.11.04",
+      "RHYTHM.7.18"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 56",
+      "Snoman 2009, ch. 18, pp. 349"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: break plus half-time snare; code checks both.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.26.04",
+     "title": "Drums: switching double and half time",
+     "teaches": "Move between full-speed and half-time drums.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.26.03",
+      "STUDIO.17.05"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 56",
+      "Snoman 2009, ch. 18, pp. 349"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: switch four times; code checks the switches.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.26.05",
+     "title": "Bass: wobble and sub",
+     "teaches": "A wobble mid over a mono sub.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.15",
+      "DESIGN.2.23"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U6",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E2.4",
+      "Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: build the layers; code checks LFO rate and mono sub.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.26.06",
+     "title": "Signature sounds: breaks-era stabs",
+     "teaches": "Stabs and acid touches from nu-skool breaks.",
+     "does": "synth",
+     "requires": [
+      "STUDIO.13.09"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RECIPE: a stab; code checks length.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.26.07",
+     "title": "Signature sounds: dub space",
+     "teaches": "Delay throws and spring-like reverb.",
+     "does": "synth",
+     "requires": [
+      "STUDIO.2"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RACK: throws on a send; code checks timing.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.26.08",
+     "title": "Harmony and melody: one dark chord",
+     "teaches": "Minor, sparse harmony.",
+     "does": "daw",
+     "requires": [
+      "STUDIO.11.09"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PIANO: a one-chord loop; code checks key.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.26.09",
+     "title": "Arrangement: DJ intro, drop, switch",
+     "teaches": "A breakstep track built for mixing.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1",
+      "STUDIO.26.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: lay out; code checks sections.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.26.10",
+     "title": "Mix traits: sub and break",
+     "teaches": "Keep the sub clean under a busy break.",
+     "does": "daw",
+     "requires": [
+      "MIX.11.16",
+      "STUDIO.26.05"
+     ],
+     "sources": [
+      "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM: low end check.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.26.11",
+     "title": "Write one: a full breakstep track",
+     "teaches": "From empty project to a finished, mixed breakstep track.",
+     "does": "project",
+     "requires": [
+      "STUDIO.26.09",
+      "STUDIO.26.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 13, pp. 273"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: finish a track; code checks tempo, break edits, low end and level.",
+     "minutes": 120
+    },
+    {
+     "id": "STUDIO.26.12",
+     "title": "Make it your own: breakstep into psybreaks",
+     "teaches": "Blend with your psychedelic sounds.",
+     "does": "project",
+     "requires": [
+      "STUDIO.26.11",
+      "STUDIO.17.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT + C-REVIEW: a personal version; code checks the style's traits are still there.",
+     "minutes": 120
+    }
+   ]
   }
  ],
  "gaps": [
@@ -3936,6 +5450,7 @@
   "STUDIO.17 Blending: needs a text on genre hybridity and personal style.",
   "Harmony and melody per genre: nothing in the folder describes them; every harmony lesson teaches general tools and asks the learner to check references.",
   "Signature sounds per genre depend on the DECON track (not yet written); until it exists those requirements do not resolve.",
-  "Trap (STUDIO.18): no source in the folder for the style's traits; lessons lean on general drum, 808 and mixing lessons until a text is added."
+  "Trap (STUDIO.18): no source in the folder for the style's traits; lessons lean on general drum, 808 and mixing lessons until a text is added.",
+  "STUDIO.19-26 (breakbeat styles added 11 Dec 2026): rave hardcore, drumfunk and breakcore lean on Hockman 2013 and the Dancecult articles; big beat, Florida breaks, electro, tech-funk, acid breaks, nu-funk and breakstep have no text in the folder. Reynolds, 'Energy Flash', and a history of electro would fill most of them."
  ]
 }

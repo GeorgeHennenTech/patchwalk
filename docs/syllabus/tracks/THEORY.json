@@ -21,7 +21,9 @@
       "Allen 2018, ch. 2.5 'Semi-Tones', pp. 22-24 (in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play any key, the key one semitone up, then the octave above; code checks each note and shows the semitone count, passes at ten in a row."
+     "interaction": "C-PIANO: play any key, the key one semitone up, then the octave above; code checks each note and shows the semitone count, passes at ten in a row.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.1.02",
@@ -37,7 +39,9 @@
       "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 42"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-PIANO: read the card, then press every C on the keyboard and then middle C; code checks each note, passes when all are found without a miss."
+     "interaction": "C-READ + C-PIANO: read the card, then press every C on the keyboard and then middle C; code checks each note, passes when all are found without a miss.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.1.03",
@@ -52,7 +56,9 @@
       "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 42"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PIANO: name highlighted white keys A to G across several octaves; code checks each answer, passes at 90% with under three seconds per key."
+     "interaction": "C-QUIZ + C-PIANO: name highlighted white keys A to G across several octaves; code checks each answer, passes at 90% with under three seconds per key.",
+     "minutes": 5,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.1.04",
@@ -67,7 +73,9 @@
       "Allen 2018, ch. 2.9 'Whole-Tones', pp. 28 (in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play a half step or whole step up from a given key, including E-F and B-C; code checks the distance in semitones, passes at 9 of 10."
+     "interaction": "C-PIANO: play a half step or whole step up from a given key, including E-F and B-C; code checks the distance in semitones, passes at 9 of 10.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.1.05",
@@ -82,7 +90,8 @@
       "Allen 2018, ch. 2.7 'Flats, Sharps, and Naturals', pp. 25-26 (in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then label black keys with their sharp and flat names and apply naturals; code checks each label, passes at 90%."
+     "interaction": "C-READ + C-QUIZ: read the card, then label black keys with their sharp and flat names and apply naturals; code checks each label, passes at 90%.",
+     "minutes": 10
     },
     {
      "id": "THEORY.1.06",
@@ -97,7 +106,9 @@
       "Allen 2018, ch. 2.8 'Enharmonic Notes', pp. 26-27 (in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PIANO: press the key for a given spelling, then choose the right spelling for a key and chord; code checks note and letter, passes at 90%."
+     "interaction": "C-QUIZ + C-PIANO: press the key for a given spelling, then choose the right spelling for a key and chord; code checks note and letter, passes at 90%.",
+     "minutes": 5,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.1.07",
@@ -113,7 +124,8 @@
       "Allen 2018, ch. 3.5 'Let's Get a Little Technical', pp. 36-37 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ROLL: read the card, then click the piano-roll row for pitches like C4 or G2 and type their MIDI numbers; code checks each answer exactly."
+     "interaction": "C-READ + C-ROLL: read the card, then click the piano-roll row for pitches like C4 or G2 and type their MIDI numbers; code checks each answer exactly.",
+     "minutes": 10
     },
     {
      "id": "THEORY.1.08",
@@ -127,7 +139,8 @@
       "Gotham et al 2022, Open Music Theory, 'Notation of Notes, Clefs, and Ledger Lines', pp. 23-26"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then label lines and spaces and pick the right stem direction for notes; code checks each answer, passes at 90%."
+     "interaction": "C-READ + C-STAFF: read the card, then label lines and spaces and pick the right stem direction for notes; code checks each answer, passes at 90%.",
+     "minutes": 10
     },
     {
      "id": "THEORY.1.09",
@@ -142,7 +155,8 @@
       "Gotham et al 2022, Open Music Theory, 'Reading Clefs', pp. 33-35"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read about clefs, then name notes on treble and bass clef and sort parts into the right clef; code checks every answer instantly."
+     "interaction": "C-READ + C-STAFF: read about clefs, then name notes on treble and bass clef and sort parts into the right clef; code checks every answer instantly.",
+     "minutes": 10
     },
     {
      "id": "THEORY.1.10",
@@ -157,7 +171,9 @@
       "Gotham et al 2022, Open Music Theory, 'Reading Clefs', pp. 33-35"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: a note appears on the treble or bass staff and you play it; wait mode holds until the right key, scored on accuracy and speed."
+     "interaction": "C-STAFF + C-PIANO: a note appears on the treble or bass staff and you play it; wait mode holds until the right key, scored on accuracy and speed.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.1.11",
@@ -172,7 +188,8 @@
       "Gotham et al 2022, Open Music Theory, 'Reading Clefs', pp. 36-37"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then name notes on ledger lines above and below each staff; code checks each, passes at 90% within five seconds each."
+     "interaction": "C-READ + C-STAFF: read the card, then name notes on ledger lines above and below each staff; code checks each, passes at 90% within five seconds each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.1.12",
@@ -186,7 +203,8 @@
       "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 42-45"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then place middle C and named notes on the grand staff by clicking; code checks the staff and position of each."
+     "interaction": "C-READ + C-STAFF: read the card, then place middle C and named notes on the grand staff by clicking; code checks the staff and position of each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.1.13",
@@ -200,7 +218,8 @@
       "Gotham et al 2022, Open Music Theory, 'Reading Clefs', pp. 35-36"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read about C clefs, then name notes on alto and tenor clef and find middle C on each; code checks answers, passes at 80%."
+     "interaction": "C-READ + C-STAFF: read about C clefs, then name notes on alto and tenor clef and find middle C on each; code checks answers, passes at 80%.",
+     "minutes": 10
     },
     {
      "id": "THEORY.1.14",
@@ -214,7 +233,8 @@
       "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 45-47"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: count the size of intervals shown on the staff, from seconds to octaves, both ends included; code checks each, passes at 9 of 10."
+     "interaction": "C-QUIZ + C-STAFF: count the size of intervals shown on the staff, from seconds to octaves, both ends included; code checks each, passes at 9 of 10.",
+     "minutes": 5
     },
     {
      "id": "THEORY.1.15",
@@ -228,7 +248,9 @@
       "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 59-61"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-PIANO: read the dynamics card, then play a note at pp, mf and ff as asked; code measures how hard you pressed and checks the range."
+     "interaction": "C-READ + C-PIANO: read the dynamics card, then play a note at pp, mf and ff as asked; code measures how hard you pressed and checks the range.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.1.16",
@@ -242,7 +264,9 @@
       "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 61-63"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-PIANO: read the card, then play notes marked staccato, tenuto or accent; code checks each note's length and loudness against its mark."
+     "interaction": "C-READ + C-PIANO: read the card, then play notes marked staccato, tenuto or accent; code checks each note's length and loudness against its mark.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.1.17",
@@ -257,7 +281,9 @@
       "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Tempo and Time Signatures', pp. 215-216"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TAP: read the card, then tap along at named tempos such as Andante or 120 bpm; code measures your tempo, passes within 5 bpm."
+     "interaction": "C-READ + C-TAP: read the card, then tap along at named tempos such as Andante or 120 bpm; code measures your tempo, passes within 5 bpm.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.1.18",
@@ -271,7 +297,8 @@
       "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 64-66"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the road-sign card, then put a short score's bars in playing order with repeats, endings and D.S. al coda; code checks the order."
+     "interaction": "C-READ + C-QUIZ: read the road-sign card, then put a short score's bars in playing order with repeats, endings and D.S. al coda; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "THEORY.1.19",
@@ -283,7 +310,8 @@
       "Gotham et al 2022, Open Music Theory, 'Other Aspects of Notation', pp. 66-67"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE: read the card, then drag each style period onto the timeline and hear an example; code checks the order and rough dates."
+     "interaction": "C-READ + C-TIMELINE: read the card, then drag each style period onto the timeline and hear an example; code checks the order and rough dates.",
+     "minutes": 10
     },
     {
      "id": "THEORY.1.20",
@@ -297,7 +325,8 @@
       "Allen 2018, ch. 2.10 'The 'Semi' and 'Detune' Knob on our Synth', pp. 28-30 (in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: turn the semi knob to reach a target note, then detune to match a slightly sharp tone; code measures pitch, passes within 5 cents."
+     "interaction": "C-RACK + C-SPECTRUM: turn the semi knob to reach a target note, then detune to match a slightly sharp tone; code measures pitch, passes within 5 cents.",
+     "minutes": 20
     },
     {
      "id": "THEORY.1.21",
@@ -313,7 +342,9 @@
       "Gotham et al 2022, Open Music Theory, 'Reading Clefs', pp. 33-35"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: play a short tune from the staff, first in wait mode, then with a click; scored on correct notes and timing, passes at 90% at 60 bpm."
+     "interaction": "C-STAFF + C-PIANO: play a short tune from the staff, first in wait mode, then with a click; scored on correct notes and timing, passes at 90% at 60 bpm.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.1.22",
@@ -332,7 +363,8 @@
       "Gotham et al 2022, Open Music Theory, 'Fundamentals', pp. 21-67"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: a timed mixed quiz on both clefs, ledger lines, enharmonic spellings and score marks; code scores every item, passes at 85%."
+     "interaction": "C-QUIZ + C-STAFF: a timed mixed quiz on both clefs, ledger lines, enharmonic spellings and score marks; code scores every item, passes at 85%.",
+     "minutes": 15
     }
    ]
   },
@@ -353,7 +385,8 @@
       "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Tempo and Time Signatures', pp. 217-218"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then put note values in order and say how many of each fit in a whole note; code checks every answer."
+     "interaction": "C-READ + C-QUIZ: read the card, then put note values in order and say how many of each fit in a whole note; code checks every answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.2.02",
@@ -367,7 +400,8 @@
       "Gotham et al 2022, Open Music Theory, 'Rhythmic and Rest Values', pp. 71-73"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then fill each bar with the right rests so the count adds up; code checks each bar's total."
+     "interaction": "C-READ + C-STAFF: read the card, then fill each bar with the right rests so the count adds up; code checks each bar's total.",
+     "minutes": 10
     },
     {
      "id": "THEORY.2.03",
@@ -381,7 +415,8 @@
       "Gotham et al 2022, Open Music Theory, 'Rhythmic and Rest Values', pp. 73-75"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then work out the length of dotted and tied notes and pick bars that add up; code checks each total."
+     "interaction": "C-READ + C-STAFF: read the card, then work out the length of dotted and tied notes and pick bars that add up; code checks each total.",
+     "minutes": 10
     },
     {
      "id": "THEORY.2.04",
@@ -394,7 +429,9 @@
       "Gotham et al 2022, Open Music Theory, 'Simple Meter and Time Signatures', pp. 76-77"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: tap along with tracks in several genres while code measures your BPM, then guess each track's tempo; answers pass within 5 bpm."
+     "interaction": "C-TAP: tap along with tracks in several genres while code measures your BPM, then guess each track's tempo; answers pass within 5 bpm.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.05",
@@ -408,7 +445,9 @@
       "Gotham et al 2022, Open Music Theory, 'Simple Meter and Time Signatures', pp. 76-79"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-QUIZ: hear a pattern and call it duple, triple or quadruple, then tap only the strong beats; code checks the label and your accents."
+     "interaction": "C-TAP + C-QUIZ: hear a pattern and call it duple, triple or quadruple, then tap only the strong beats; code checks the label and your accents.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.06",
@@ -424,7 +463,8 @@
       "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Tempo and Time Signatures', pp. 217-219"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then match time signatures to bars of music and fix bars with the wrong count; code checks each answer."
+     "interaction": "C-READ + C-QUIZ: read the card, then match time signatures to bars of music and fix bars with the wrong count; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.2.07",
@@ -439,7 +479,9 @@
       "Gotham et al 2022, Open Music Theory, 'Simple Meter and Time Signatures', pp. 80-82"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-STAFF: tap eighth and sixteenth rhythms against a click while counting aloud; code scores each hit, passes at 90% within 50 ms."
+     "interaction": "C-TAP + C-STAFF: tap eighth and sixteenth rhythms against a click while counting aloud; code scores each hit, passes at 90% within 50 ms.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.08",
@@ -453,7 +495,8 @@
       "Gotham et al 2022, Open Music Theory, 'Simple Meter and Time Signatures', pp. 82"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: rewrite rhythms between 2/4 and 2/2 or 3/4 and 3/8, and pick matching pairs; code checks that the beats line up."
+     "interaction": "C-QUIZ + C-STAFF: rewrite rhythms between 2/4 and 2/2 or 3/4 and 3/8, and pick matching pairs; code checks that the beats line up.",
+     "minutes": 5
     },
     {
      "id": "THEORY.2.09",
@@ -467,7 +510,8 @@
       "Gotham et al 2022, Open Music Theory, 'Simple Meter and Time Signatures', pp. 82-85"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then regroup loose notes into beams that show each beat; code checks every beam group against the meter."
+     "interaction": "C-READ + C-STAFF: read the card, then regroup loose notes into beams that show each beat; code checks every beam group against the meter.",
+     "minutes": 10
     },
     {
      "id": "THEORY.2.10",
@@ -481,7 +525,9 @@
       "Gotham et al 2022, Open Music Theory, 'Compound Meter and Time Signatures', pp. 88-89"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-QUIZ: hear simple and compound grooves and label each, then tap the beat of a 6/8 loop; code checks the label and your timing."
+     "interaction": "C-TAP + C-QUIZ: hear simple and compound grooves and label each, then tap the beat of a 6/8 loop; code checks the label and your timing.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.11",
@@ -497,7 +543,8 @@
       "Gotham et al 2022, Open Music Theory, 'Compound Meter and Time Signatures', pp. 89-91"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then say how many beats and which beat note 6/8, 9/8 and 12/8 have; code checks each answer."
+     "interaction": "C-READ + C-QUIZ: read the card, then say how many beats and which beat note 6/8, 9/8 and 12/8 have; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.2.12",
@@ -511,7 +558,9 @@
       "Gotham et al 2022, Open Music Theory, 'Compound Meter and Time Signatures', pp. 91-95"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-STAFF: tap compound rhythms with divisions and subdivisions against a click; code scores each hit, passes at 90% within 50 ms."
+     "interaction": "C-TAP + C-STAFF: tap compound rhythms with divisions and subdivisions against a click; code scores each hit, passes at 90% within 50 ms.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.13",
@@ -526,7 +575,9 @@
       "Gotham et al 2022, Open Music Theory, 'Other Rhythmic Essentials', pp. 96-97"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: tap triplets against a two-beat click, then duplets in 6/8; code measures how evenly you split the beat and shows each hit early or late."
+     "interaction": "C-TAP: tap triplets against a two-beat click, then duplets in 6/8; code measures how evenly you split the beat and shows each hit early or late.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.14",
@@ -540,7 +591,9 @@
       "Gotham et al 2022, Open Music Theory, 'Other Rhythmic Essentials', pp. 98-99"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-GRID: tap syncopated rhythms over a steady kick, then build one in the drum grid; code scores your off-beat hits within 40 ms."
+     "interaction": "C-TAP + C-GRID: tap syncopated rhythms over a steady kick, then build one in the drum grid; code scores your off-beat hits within 40 ms.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.15",
@@ -555,7 +608,9 @@
       "Gotham et al 2022, Open Music Theory, 'Hypermeter', pp. 1176-1180"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-ARRANGE: tap on the strong bar of each four-bar group in a track and mark phrase starts; code checks against the known grouping."
+     "interaction": "C-TAP + C-ARRANGE: tap on the strong bar of each four-bar group in a track and mark phrase starts; code checks against the known grouping.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.16",
@@ -570,7 +625,8 @@
       "Gotham et al 2022, Open Music Theory, 'Metrical Dissonance', pp. 1181-1186"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: play patterns grouped in threes against a four-beat bar, then shift one by an eighth; name each kind, checked by code."
+     "interaction": "C-GRID + C-QUIZ: play patterns grouped in threes against a four-beat bar, then shift one by an eighth; name each kind, checked by code.",
+     "minutes": 10
     },
     {
      "id": "THEORY.2.17",
@@ -585,7 +641,9 @@
       "Gotham et al 2022, Open Music Theory, 'Meter Anthology', pp. 838-858"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-STAFF: tap rhythms in 5/8 and 7/8 with accents on the right beat groups, such as 2+2+3; code checks accents and timing."
+     "interaction": "C-TAP + C-STAFF: tap rhythms in 5/8 and 7/8 with accents on the right beat groups, such as 2+2+3; code checks accents and timing.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.18",
@@ -600,7 +658,8 @@
       "Gotham et al 2022, Open Music Theory, 'Twentieth-Century Rhythmic Techniques', pp. 1132-1137"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: hear polymeter, metric modulation and unmetered music and label each, then work out a new tempo; code checks labels and numbers."
+     "interaction": "C-GRID + C-QUIZ: hear polymeter, metric modulation and unmetered music and label each, then work out a new tempo; code checks labels and numbers.",
+     "minutes": 10
     },
     {
      "id": "THEORY.2.19",
@@ -614,7 +673,8 @@
       "Gotham et al 2022, Open Music Theory, 'Twentieth-Century Rhythmic Techniques', pp. 1137-1141"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then find the ostinato in a score and read a timeline and a feathered beam; code checks each answer."
+     "interaction": "C-READ + C-QUIZ: read the card, then find the ostinato in a score and read a timeline and a feathered beam; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.2.20",
@@ -628,7 +688,8 @@
       "Gotham et al 2022, Open Music Theory, 'Drumbeats', pp. 1187-1192"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the drum-staff card, then label kick, snare, hi-hat and cymbals on the staff; code checks each label."
+     "interaction": "C-READ + C-STAFF: read the drum-staff card, then label kick, snare, hi-hat and cymbals on the staff; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "THEORY.2.21",
@@ -642,7 +703,8 @@
       "Gotham et al 2022, Open Music Theory, 'Drumbeats', pp. 1192-1197"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-STAFF: build a backbeat pattern in the drum grid from notation; code checks snare on 2 and 4, kick and steady hats against the target."
+     "interaction": "C-GRID + C-STAFF: build a backbeat pattern in the drum grid from notation; code checks snare on 2 and 4, kick and steady hats against the target.",
+     "minutes": 20
     },
     {
      "id": "THEORY.2.22",
@@ -657,7 +719,8 @@
       "Gotham et al 2022, Open Music Theory, 'Drumbeats', pp. 1197-1200"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: build a 12/8 and a 3/4 drumbeat from written patterns; code checks every step against the target, then plays both beside 4/4."
+     "interaction": "C-GRID: build a 12/8 and a 3/4 drumbeat from written patterns; code checks every step against the target, then plays both beside 4/4.",
+     "minutes": 15
     },
     {
      "id": "THEORY.2.23",
@@ -671,7 +734,8 @@
       "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Creating Groove', pp. 219-221"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-ROLL: nudge timing and velocity so a loop feels pushed or laid back, then quantize at different strengths; code shows offsets, you judge feel."
+     "interaction": "C-GRID + C-ROLL: nudge timing and velocity so a loop feels pushed or laid back, then quantize at different strengths; code shows offsets, you judge feel.",
+     "minutes": 20
     },
     {
      "id": "THEORY.2.24",
@@ -687,7 +751,9 @@
       "Gotham et al 2022, Open Music Theory, 'Examples for Sight-counting and Sight-singing: Level 1', pp. 1148-1160"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-TAP: tap an unseen rhythm at first sight against a click, keeping going without stopping; code scores timing, passes at 85% with no stops."
+     "interaction": "C-STAFF + C-TAP: tap an unseen rhythm at first sight against a click, keeping going without stopping; code scores timing, passes at 85% with no stops.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.25",
@@ -701,7 +767,9 @@
       "Gotham et al 2022, Open Music Theory, 'The Basics of Sight-Singing and Dictation', pp. 131-133"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-STAFF: hear a rhythm, tap it back, then write it on a dot grid and on the staff; code compares each answer with what was played."
+     "interaction": "C-TAP + C-STAFF: hear a rhythm, tap it back, then write it on a dot grid and on the staff; code compares each answer with what was played.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.2.26",
@@ -719,7 +787,9 @@
       "Gotham et al 2022, Open Music Theory, 'Fundamentals', pp. 68-99"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-STAFF: play rhythms in simple, compound and odd meters with ties, rests and triplets against the click; code scores each hit, passes at 85%."
+     "interaction": "C-TAP + C-STAFF: play rhythms in simple, compound and odd meters with ties, rests and triplets against the click; code scores each hit, passes at 85%.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ]
   },
@@ -743,7 +813,9 @@
       "Gotham et al 2022, Open Music Theory, 'Minor Scales, Scale Degrees, and Key Signatures', pp. 111-112"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play C major and C minor scales up and down in wait mode; code checks each note and evenness, passes at 90% at 60 bpm."
+     "interaction": "C-PIANO: play C major and C minor scales up and down in wait mode; code checks each note and evenness, passes at 90% at 60 bpm.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.02",
@@ -758,7 +830,9 @@
       "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Basic Music Theory', pp. 201-203"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-PIANO: read the card, then a loop plays in a key and you press the notes that sound out of place; code checks against the key's notes."
+     "interaction": "C-READ + C-PIANO: read the card, then a loop plays in a key and you press the notes that sound out of place; code checks against the key's notes.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.03",
@@ -775,7 +849,9 @@
       "Allen 2018, ch. 7 'Major Scales and Major Keys', pp. 68-82 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: build a major scale on any starting note with W-W-H-W-W-W-H; code checks each note and labels each step as you play."
+     "interaction": "C-PIANO + C-QUIZ: build a major scale on any starting note with W-W-H-W-W-W-H; code checks each note and labels each step as you play.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.04",
@@ -790,7 +866,8 @@
       "Allen 2018, ch. 7.1-7.8 'The Root ... The Leading Tone', pp. 70-77 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then match each scale degree to its number, solfège syllable and name, such as dominant; code checks each match."
+     "interaction": "C-READ + C-QUIZ: read the card, then match each scale degree to its number, solfège syllable and name, such as dominant; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "THEORY.3.05",
@@ -805,7 +882,8 @@
       "Gotham et al 2022, Open Music Theory, 'Major Scales, Scale Degrees, and Key Signatures', pp. 103-107"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-CIRCLE: name the key from a sharp key signature and write signatures for named keys; code checks each, passes at 90%."
+     "interaction": "C-QUIZ + C-CIRCLE: name the key from a sharp key signature and write signatures for named keys; code checks each, passes at 90%.",
+     "minutes": 5
     },
     {
      "id": "THEORY.3.06",
@@ -819,7 +897,8 @@
       "Gotham et al 2022, Open Music Theory, 'Major Scales, Scale Degrees, and Key Signatures', pp. 103-107"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-CIRCLE: name the key from a flat key signature and write the flats in order; code checks each, passes at 90%."
+     "interaction": "C-QUIZ + C-CIRCLE: name the key from a flat key signature and write the flats in order; code checks each, passes at 90%.",
+     "minutes": 5
     },
     {
      "id": "THEORY.3.07",
@@ -834,7 +913,8 @@
       "Allen 2018, ch. 19 'The Circle of Fifths', pp. 173-178 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-CIRCLE: read the card, then drag keys onto an empty circle and pick the closest keys to a given one; code checks each position."
+     "interaction": "C-READ + C-CIRCLE: read the card, then drag keys onto an empty circle and pick the closest keys to a given one; code checks each position.",
+     "minutes": 10
     },
     {
      "id": "THEORY.3.08",
@@ -850,7 +930,9 @@
       "Allen 2018, ch. 15 'Minor Keys', pp. 145-152 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play natural minor scales from several notes and find each relative major; code checks the notes and step pattern, passes at 90%."
+     "interaction": "C-PIANO: play natural minor scales from several notes and find each relative major; code checks the notes and step pattern, passes at 90%.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.09",
@@ -865,7 +947,9 @@
       "Allen 2018, ch. 17.3 'The Harmonic Minor Scale', pp. 162-165 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play harmonic minor scales with the raised seventh; code checks each note and highlights the three-half-step gap as you cross it."
+     "interaction": "C-PIANO: play harmonic minor scales with the raised seventh; code checks each note and highlights the three-half-step gap as you cross it.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.10",
@@ -881,7 +965,9 @@
       "Allen 2018, ch. 17.6 'The Melodic Minor Scale', pp. 166-167 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play melodic minor up with raised sixth and seventh, then down as natural minor; code checks the notes in each direction."
+     "interaction": "C-PIANO: play melodic minor up with raised sixth and seventh, then down as natural minor; code checks the notes in each direction.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.11",
@@ -896,7 +982,8 @@
       "Gotham et al 2022, Open Music Theory, 'Minor Scales, Scale Degrees, and Key Signatures', pp. 114-116"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then label the changing minor degrees in short tunes with le, te and ti; code checks each label."
+     "interaction": "C-READ + C-QUIZ: read the card, then label the changing minor degrees in short tunes with le, te and ti; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "THEORY.3.12",
@@ -911,7 +998,9 @@
       "Allen 2018, ch. 15.4 'Relative Keys', pp. 148-150 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play a major scale, then its relative and parallel minor, and label given key pairs; code checks notes and answers."
+     "interaction": "C-PIANO + C-QUIZ: play a major scale, then its relative and parallel minor, and label given key pairs; code checks notes and answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.13",
@@ -926,7 +1015,8 @@
       "Gotham et al 2022, Open Music Theory, 'Minor Scales, Scale Degrees, and Key Signatures', pp. 117-119"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-CIRCLE: name both the major and minor key for each signature and fill the circle's inner ring; code checks each answer."
+     "interaction": "C-QUIZ + C-CIRCLE: name both the major and minor key for each signature and fill the circle's inner ring; code checks each answer.",
+     "minutes": 5
     },
     {
      "id": "THEORY.3.14",
@@ -940,7 +1030,8 @@
       "Gotham et al 2022, Open Music Theory, 'Minor Scales, Scale Degrees, and Key Signatures', pp. 119-122"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: look at short tunes and hear loops, then say major or minor; code checks each answer and shows the clue that decides it."
+     "interaction": "C-QUIZ + C-STAFF: look at short tunes and hear loops, then say major or minor; code checks each answer and shows the clue that decides it.",
+     "minutes": 10
     },
     {
      "id": "THEORY.3.15",
@@ -955,7 +1046,9 @@
       "Gotham et al 2022, Open Music Theory, 'Major Scales, Scale Degrees, and Key Signatures', pp. 103-108"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: move a short tune and its chords to a new key in wait mode; code checks every note keeps the original shape in the new key."
+     "interaction": "C-PIANO: move a short tune and its chords to a new key in wait mode; code checks every note keeps the original shape in the new key.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.16",
@@ -971,7 +1064,9 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I10"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play each mode, then name which notes differ from major or minor; code checks the notes and your answers."
+     "interaction": "C-PIANO + C-QUIZ: play each mode, then name which notes differ from major or minor; code checks the notes and your answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.17",
@@ -986,7 +1081,9 @@
       "Allen 2018, ch. 27.4 'Mode Qualities', pp. 232 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PIANO: order the modes from brightest to darkest while hearing each, then pick a mode for a mood; code checks the order."
+     "interaction": "C-QUIZ + C-PIANO: order the modes from brightest to darkest while hearing each, then pick a mode for a mood; code checks the order.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.18",
@@ -1001,7 +1098,9 @@
       "Allen 2018, ch. 29 'Chromaticism', pp. 240-241 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: play the chromatic scale up and down, then spell it on the staff, sharps up and flats down; code checks notes and spellings."
+     "interaction": "C-PIANO + C-STAFF: play the chromatic scale up and down, then spell it on the staff, sharps up and flats down; code checks notes and spellings.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.19",
@@ -1016,7 +1115,9 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I11"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play major and minor pentatonic scales, then improvise on them over a loop; code checks the scale and counts any notes outside it."
+     "interaction": "C-PIANO: play major and minor pentatonic scales, then improvise on them over a loop; code checks the scale and counts any notes outside it.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.20",
@@ -1031,7 +1132,9 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I11"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play the blues scale from several roots, then a short riff over a loop; code checks scale notes and marks any outside notes."
+     "interaction": "C-PIANO: play the blues scale from several roots, then a short riff over a loop; code checks scale notes and marks any outside notes.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.3.21",
@@ -1045,7 +1148,8 @@
       "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 678-679"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read about how other traditions organise pitch, then match each term to its tradition and idea; code checks each answer."
+     "interaction": "C-READ + C-QUIZ: read about how other traditions organise pitch, then match each term to its tradition and idea; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.3.22",
@@ -1060,7 +1164,8 @@
       "Gotham et al 2022, Open Music Theory, 'Examples for Sight-counting and Sight-singing: Level 2', pp. 1161-1175"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-STAFF: sing an unseen tune with numbers or solfège into the mic; pitch tracking checks each note within 50 cents, you judge your tone."
+     "interaction": "C-SPECTRUM + C-STAFF: sing an unseen tune with numbers or solfège into the mic; pitch tracking checks each note within 50 cents, you judge your tone.",
+     "minutes": 15
     },
     {
      "id": "THEORY.3.23",
@@ -1075,7 +1180,8 @@
       "Gotham et al 2022, Open Music Theory, 'The Basics of Sight-Singing and Dictation', pp. 131-136"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-QUIZ: hear a tune, draw its contour, then write it on the staff; code compares each note with the tune that was played."
+     "interaction": "C-STAFF + C-QUIZ: hear a tune, draw its contour, then write it on the staff; code compares each note with the tune that was played.",
+     "minutes": 10
     },
     {
      "id": "THEORY.3.24",
@@ -1092,7 +1198,9 @@
       "Gotham et al 2022, Open Music Theory, 'Fundamentals', pp. 100-128"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PIANO: spell and play named scales, name key signatures, and say which mode a loop is in; code scores each part, passes at 85%."
+     "interaction": "C-QUIZ + C-PIANO: spell and play named scales, name key signatures, and say which mode a loop is in; code scores each part, passes at 85%.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ]
   },
@@ -1115,7 +1223,9 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals', pp. 138-141"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play a fifth, a major third and a minor third from given notes; code checks the semitone count and replays each so you hear its colour."
+     "interaction": "C-PIANO: play a fifth, a major third and a minor third from given notes; code checks the semitone count and replays each so you hear its colour.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.4.02",
@@ -1129,7 +1239,8 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals', pp. 139-140"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: count letter names to give the number of intervals on the staff, ignoring accidentals; code checks each, passes at 90%."
+     "interaction": "C-QUIZ + C-STAFF: count letter names to give the number of intervals on the staff, ignoring accidentals; code checks each, passes at 90%.",
+     "minutes": 5
     },
     {
      "id": "THEORY.4.03",
@@ -1144,7 +1255,9 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals', pp. 140-141"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play perfect, major and minor intervals from a given note and label each; code checks semitones and quality."
+     "interaction": "C-PIANO + C-QUIZ: play perfect, major and minor intervals from a given note and label each; code checks semitones and quality.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.4.04",
@@ -1159,7 +1272,8 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals', pp. 141-142"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: name interval quality by treating the lower note as a tonic; code checks the answer and shows that note's major scale."
+     "interaction": "C-QUIZ + C-STAFF: name interval quality by treating the lower note as a tonic; code checks the answer and shows that note's major scale.",
+     "minutes": 5
     },
     {
      "id": "THEORY.4.05",
@@ -1173,7 +1287,8 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals', pp. 142-144"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: name and spell augmented and diminished intervals; code checks letter and accidental, passes at 90%."
+     "interaction": "C-QUIZ + C-STAFF: name and spell augmented and diminished intervals; code checks letter and accidental, passes at 90%.",
+     "minutes": 5
     },
     {
      "id": "THEORY.4.06",
@@ -1187,7 +1302,8 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals', pp. 144-145"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then name tenths, ninths and other wide intervals and reduce each to its simple size; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then name tenths, ninths and other wide intervals and reduce each to its simple size; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.4.07",
@@ -1202,7 +1318,9 @@
       "Allen 2018, ch. 11.1 'Interval Inversions', pp. 114-116 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play an interval, then its inversion, and name both; code checks the notes and that the numbers add to nine."
+     "interaction": "C-PIANO + C-QUIZ: play an interval, then its inversion, and name both; code checks the notes and that the numbers add to nine.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.4.08",
@@ -1218,7 +1336,8 @@
       "Allen 2018, ch. 23 'Using Dissonance', pp. 201-207 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: rate intervals as stable or restless by ear, then compare with how views changed over time; code shows the match, you judge."
+     "interaction": "C-ABX + C-QUIZ: rate intervals as stable or restless by ear, then compare with how views changed over time; code shows the match, you judge.",
+     "minutes": 15
     },
     {
      "id": "THEORY.4.09",
@@ -1232,7 +1351,8 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals', pp. 147-148"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: learn all white-key intervals, then name intervals with sharps and flats by adjusting; code checks each, timed."
+     "interaction": "C-QUIZ + C-STAFF: learn all white-key intervals, then name intervals with sharps and flats by adjusting; code checks each, timed.",
+     "minutes": 5
     },
     {
      "id": "THEORY.4.10",
@@ -1247,7 +1367,8 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals', pp. 148-149"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: spot pairs that sound alike but are spelled differently, such as an augmented second and a minor third; code checks spelling."
+     "interaction": "C-QUIZ + C-STAFF: spot pairs that sound alike but are spelled differently, such as an augmented second and a minor third; code checks spelling.",
+     "minutes": 5
     },
     {
      "id": "THEORY.4.11",
@@ -1262,7 +1383,8 @@
       "Gotham et al 2022, Open Music Theory, 'The Keyboard and the Grand Staff', pp. 42"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: play a note and its octave and see the harmonics line up, then double a line an octave up; code checks the 2:1 ratio."
+     "interaction": "C-RACK + C-SPECTRUM: play a note and its octave and see the harmonics line up, then double a line an octave up; code checks the 2:1 ratio.",
+     "minutes": 20
     },
     {
      "id": "THEORY.4.12",
@@ -1276,7 +1398,9 @@
       "Allen 2018, ch. 5 'The Perfect 5th', pp. 46-53 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-PIANO: play power chords from given roots, then a short riff made of them; code checks root and fifth in each chord and your timing."
+     "interaction": "C-PIANO: play power chords from given roots, then a short riff made of them; code checks root and fifth in each chord and your timing.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.4.13",
@@ -1291,7 +1415,9 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals', pp. 140-141"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play fourths, sixths and seconds and pair each with its inversion; code checks the notes and the pairs."
+     "interaction": "C-PIANO + C-QUIZ: play fourths, sixths and seconds and pair each with its inversion; code checks the notes and the pairs.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.4.14",
@@ -1306,7 +1432,9 @@
       "Allen 2018, ch. 23.2 'Diabolus in Musica', pp. 203-204 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: find the tritone in several keys, then resolve it inward inside a dominant seventh; code checks the notes and the resolution."
+     "interaction": "C-PIANO: find the tritone in several keys, then resolve it inward inside a dominant seventh; code checks the notes and the resolution.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.4.15",
@@ -1323,7 +1451,9 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals', pp. 138-151"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PIANO: name, spell, play and identify by ear every interval to the octave and its inversion; code scores each part, passes at 85%."
+     "interaction": "C-QUIZ + C-PIANO: name, spell, play and identify by ear every interval to the octave and its inversion; code scores each part, passes at 85%.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ]
   },
@@ -1346,7 +1476,9 @@
       "Gotham et al 2022, Open Music Theory, 'Triads', pp. 152-154"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play major and minor chords from given roots; code names what you played and checks the 4 and 7 semitone shape."
+     "interaction": "C-PIANO + C-CHORD: play major and minor chords from given roots; code names what you played and checks the 4 and 7 semitone shape.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.5.02",
@@ -1363,7 +1495,8 @@
       "Allen 2018, ch. 8 'The Basic Triad', pp. 83-92 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-CHORD: read the card, then label root, third and fifth in chords arranged different ways; code checks each label."
+     "interaction": "C-READ + C-CHORD: read the card, then label root, third and fifth in chords arranged different ways; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "THEORY.5.03",
@@ -1378,7 +1511,8 @@
       "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Chords', pp. 207-209"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-CHORD: hear triads and name the quality, then build each one on the keys; code checks your answers and your notes."
+     "interaction": "C-ABX + C-CHORD: hear triads and name the quality, then build each one on the keys; code checks your answers and your notes.",
+     "minutes": 20
     },
     {
      "id": "THEORY.5.04",
@@ -1393,7 +1527,8 @@
       "Allen 2018, ch. 9.3 'A Note About Chord Abbreviations', pp. 97 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then match symbols like C, Cm, Cdim and C+ to notes, and write symbols for chords; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then match symbols like C, Cm, Cdim and C+ to notes, and write symbols for chords; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.5.05",
@@ -1408,7 +1543,8 @@
       "Gotham et al 2022, Open Music Theory, 'Triads', pp. 156-158"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: spell triads from given roots and qualities on the staff; code checks every letter and accidental."
+     "interaction": "C-QUIZ + C-STAFF: spell triads from given roots and qualities on the staff; code checks every letter and accidental.",
+     "minutes": 5
     },
     {
      "id": "THEORY.5.06",
@@ -1422,7 +1558,9 @@
       "Gotham et al 2022, Open Music Theory, 'Triads', pp. 158-160"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: voice one chord in four notes with different doublings and spacings; code checks notes and draws the spacing, you judge sound."
+     "interaction": "C-PIANO + C-CHORD: voice one chord in four notes with different doublings and spacings; code checks notes and draws the spacing, you judge sound.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.5.07",
@@ -1438,7 +1576,9 @@
       "Allen 2018, ch. 10 'Inversions', pp. 103-112 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play a chord in root position and both inversions; code checks the bottom note and names each inversion."
+     "interaction": "C-PIANO + C-CHORD: play a chord in root position and both inversions; code checks the bottom note and names each inversion.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.5.08",
@@ -1453,7 +1593,8 @@
       "Gotham et al 2022, Open Music Theory, 'Inversion and Figured Bass', pp. 170-176"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then label triads in a score as root position, 6 or 6/4; code checks each figure."
+     "interaction": "C-READ + C-STAFF: read the card, then label triads in a score as root position, 6 or 6/4; code checks each figure.",
+     "minutes": 10
     },
     {
      "id": "THEORY.5.09",
@@ -1468,7 +1609,9 @@
       "Gotham et al 2022, Open Music Theory, 'Seventh Chords', pp. 161"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: add a seventh on top of given triads; code checks all four notes and names the chord."
+     "interaction": "C-PIANO + C-CHORD: add a seventh on top of given triads; code checks all four notes and names the chord.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.5.10",
@@ -1484,7 +1627,8 @@
       "Allen 2018, ch. 12 '7th Chords', pp. 120-129 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-CHORD: hear and see the five seventh-chord qualities, name each, then build one; code checks answers and notes."
+     "interaction": "C-ABX + C-CHORD: hear and see the five seventh-chord qualities, name each, then build one; code checks answers and notes.",
+     "minutes": 20
     },
     {
      "id": "THEORY.5.11",
@@ -1499,7 +1643,8 @@
       "Gotham et al 2022, Open Music Theory, 'Seventh Chords', pp. 165-169"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: spell seventh chords from given roots and identify spread-out ones in a score; code checks each."
+     "interaction": "C-QUIZ + C-STAFF: spell seventh chords from given roots and identify spread-out ones in a score; code checks each.",
+     "minutes": 5
     },
     {
      "id": "THEORY.5.12",
@@ -1514,7 +1659,8 @@
       "Gotham et al 2022, Open Music Theory, 'Inversion and Figured Bass', pp. 176-180"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then label seventh chords in a score with 7, 6/5, 4/3 or 4/2; code checks each figure."
+     "interaction": "C-READ + C-STAFF: read the card, then label seventh chords in a score with 7, 6/5, 4/3 or 4/2; code checks each figure.",
+     "minutes": 10
     },
     {
      "id": "THEORY.5.13",
@@ -1528,7 +1674,8 @@
       "Gotham et al 2022, Open Music Theory, 'Inversion and Figured Bass', pp. 180-182"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then fill in chords over a short figured bass with accidentals and slashes; code checks each chord against its figures."
+     "interaction": "C-READ + C-STAFF: read the card, then fill in chords over a short figured bass with accidentals and slashes; code checks each chord against its figures.",
+     "minutes": 10
     },
     {
      "id": "THEORY.5.14",
@@ -1544,7 +1691,8 @@
       "Allen 2018, ch. 13 'Roman Numerals', pp. 130-136 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then give Roman numerals for chords in several keys; code checks numeral, case and symbol."
+     "interaction": "C-READ + C-QUIZ: read the card, then give Roman numerals for chords in several keys; code checks numeral, case and symbol.",
+     "minutes": 10
     },
     {
      "id": "THEORY.5.15",
@@ -1559,7 +1707,8 @@
       "Gotham et al 2022, Open Music Theory, 'Roman Numerals and SATB Chord Construction', pp. 187-189"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: label every chord in a short passage with numeral, quality and inversion; code checks each label, passes at 85%."
+     "interaction": "C-QUIZ + C-STAFF: label every chord in a short passage with numeral, quality and inversion; code checks each label, passes at 85%.",
+     "minutes": 5
     },
     {
      "id": "THEORY.5.16",
@@ -1575,7 +1724,9 @@
       "Gotham et al 2022, Open Music Theory, 'Roman Numerals and SATB Chord Construction', pp. 189-193"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: write four-part chords for soprano, alto, tenor and bass; code flags notes out of range, gaps too wide and poor doublings."
+     "interaction": "C-STAFF + C-PIANO: write four-part chords for soprano, alto, tenor and bass; code flags notes out of range, gaps too wide and poor doublings.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.5.17",
@@ -1591,7 +1742,9 @@
       "Gotham et al 2022, Open Music Theory, 'Chord Symbols', pp. 534-536"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play sus2, sus4 and add9 chords beside the plain triad; code checks the notes and names each chord."
+     "interaction": "C-PIANO + C-CHORD: play sus2, sus4 and add9 chords beside the plain triad; code checks the notes and names each chord.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.5.18",
@@ -1607,7 +1760,9 @@
       "Gotham et al 2022, Open Music Theory, 'Fundamentals', pp. 152-193"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PIANO: spell, play and label triads and seventh chords in every position; code scores each part, passes at 85%."
+     "interaction": "C-QUIZ + C-PIANO: spell, play and label triads and seventh chords in every position; code scores each part, passes at 85%.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ]
   },
@@ -1631,7 +1786,9 @@
       "Gotham et al 2022, Open Music Theory, 'Triads', pp. 155-156"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: walk one triad shape up the white keys; code names each chord and marks it major, minor or diminished."
+     "interaction": "C-PIANO + C-CHORD: walk one triad shape up the white keys; code names each chord and marks it major, minor or diminished.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.02",
@@ -1649,7 +1806,8 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I6"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-CHORD: name the quality of every triad in a major and a minor key, including V and vii° in minor; code checks each, passes at 90%."
+     "interaction": "C-QUIZ + C-CHORD: name the quality of every triad in a major and a minor key, including V and vii° in minor; code checks each, passes at 90%.",
+     "minutes": 5
     },
     {
      "id": "THEORY.6.03",
@@ -1665,7 +1823,8 @@
       "Allen 2018, ch. 12.4 'The Diatonic Chord Progression with 7th Chords', pp. 125 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-CHORD: name the seventh chord on each degree, then hear V7 resolve; code checks each answer."
+     "interaction": "C-QUIZ + C-CHORD: name the seventh chord on each degree, then hear V7 resolve; code checks each answer.",
+     "minutes": 5
     },
     {
      "id": "THEORY.6.04",
@@ -1682,7 +1841,9 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I7"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: loop C, G, A minor and F with the fewest finger moves; code checks the chords and counts how far your fingers travelled."
+     "interaction": "C-PIANO + C-CHORD: loop C, G, A minor and F with the fewest finger moves; code checks the chords and counts how far your fingers travelled.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.05",
@@ -1697,7 +1858,8 @@
       "Allen 2018, ch. 12.6 'Chord Function, Tendency, and Resolution', pp. 127-128 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then sort chords into tonic, predominant and dominant; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then sort chords into tonic, predominant and dominant; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.6.06",
@@ -1711,7 +1873,9 @@
       "Gotham et al 2022, Open Music Theory, 'Introduction to Harmony, Cadences, and Phrase Endings', pp. 377-379"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: play V-I cadences in several keys, ending with the tonic on top for a perfect cadence; code checks the chords and top note."
+     "interaction": "C-PIANO + C-STAFF: play V-I cadences in several keys, ending with the tonic on top for a perfect cadence; code checks the chords and top note.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.07",
@@ -1725,7 +1889,9 @@
       "Gotham et al 2022, Open Music Theory, 'Introduction to Harmony, Cadences, and Phrase Endings', pp. 379"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play short phrases that stop on V; code checks the final chord is V and replays it so you hear the open ending."
+     "interaction": "C-PIANO: play short phrases that stop on V; code checks the final chord is V and replays it so you hear the open ending.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.08",
@@ -1739,7 +1905,8 @@
       "Gotham et al 2022, Open Music Theory, 'Introduction to Harmony, Cadences, and Phrase Endings', pp. 379-381"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear phrase endings and name perfect authentic, imperfect authentic or half cadence; code scores each, passes at 80%."
+     "interaction": "C-ABX + C-QUIZ: hear phrase endings and name perfect authentic, imperfect authentic or half cadence; code scores each, passes at 80%.",
+     "minutes": 15
     },
     {
      "id": "THEORY.6.09",
@@ -1754,7 +1921,9 @@
       "Gotham et al 2022, Open Music Theory, 'Introduction to Harmony, Cadences, and Phrase Endings', pp. 381-383"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: write and play V-I in four parts; code checks that the leading tone rises and flags any parallel fifths or octaves."
+     "interaction": "C-STAFF + C-PIANO: write and play V-I in four parts; code checks that the leading tone rises and flags any parallel fifths or octaves.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.10",
@@ -1769,7 +1938,9 @@
       "Gotham et al 2022, Open Music Theory, 'Introduction to Harmony, Cadences, and Phrase Endings', pp. 383-384"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: write a phrase moving smoothly from I to a half cadence on V; code checks the voice leading and final chord."
+     "interaction": "C-STAFF + C-PIANO: write a phrase moving smoothly from I to a half cadence on V; code checks the voice leading and final chord.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.11",
@@ -1786,7 +1957,9 @@
       "Allen 2018, ch. 12.5 'The Dominant 7th Chord', pp. 126 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: resolve V7 to I in several keys; code checks that the seventh falls and the leading tone rises."
+     "interaction": "C-PIANO + C-STAFF: resolve V7 to I in several keys; code checks that the seventh falls and the leading tone rises.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.12",
@@ -1800,7 +1973,9 @@
       "Gotham et al 2022, Open Music Theory, 'Strengthening Endings with Strong Predominants', pp. 390-394"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: lead into V with ii6 or IV; code checks the chords and that the bass moves by step."
+     "interaction": "C-PIANO + C-STAFF: lead into V with ii6 or IV; code checks the chords and that the bass moves by step.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.13",
@@ -1814,7 +1989,9 @@
       "Gotham et al 2022, Open Music Theory, 'Embellishing Tones', pp. 395-396"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: add passing and neighbour tones to a progression; code checks each moves by step and labels it."
+     "interaction": "C-STAFF + C-PIANO: add passing and neighbour tones to a progression; code checks each moves by step and labels it.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.14",
@@ -1828,7 +2005,9 @@
       "Gotham et al 2022, Open Music Theory, 'Embellishing Tones', pp. 396-397"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-QUIZ: label appoggiaturas, escape tones and incomplete neighbours, then add one to a melody; code checks the leap and step."
+     "interaction": "C-STAFF + C-QUIZ: label appoggiaturas, escape tones and incomplete neighbours, then add one to a melody; code checks the leap and step.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.15",
@@ -1843,7 +2022,9 @@
       "Huron 2016, Voice Leading, ch. 9 'Embellishing Tones', pp. 121-128"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: add a suspension, an anticipation and a pedal tone to a progression; code checks how each is prepared and resolved."
+     "interaction": "C-STAFF + C-PIANO: add a suspension, an anticipation and a pedal tone to a progression; code checks how each is prepared and resolved.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.16",
@@ -1858,7 +2039,9 @@
       "Gotham et al 2022, Open Music Theory, 'Strengthening Endings with Cadential 6/4', pp. 401-405"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: play a cadential 6/4 before V in several keys; code checks the bass holds the dominant and the upper voices fall."
+     "interaction": "C-PIANO + C-STAFF: play a cadential 6/4 before V in several keys; code checks the bass holds the dominant and the upper voices fall.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.17",
@@ -1873,7 +2056,9 @@
       "Gotham et al 2022, Open Music Theory, 'Prolonging Tonic at Phrase Beginnings with V6 and Inverted V7s', pp. 406-410"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: stretch the opening tonic with V6 and inverted V7 chords; code checks the chords and the stepwise bass."
+     "interaction": "C-PIANO + C-STAFF: stretch the opening tonic with V6 and inverted V7 chords; code checks the chords and the stepwise bass.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.18",
@@ -1888,7 +2073,8 @@
       "Gotham et al 2022, Open Music Theory, 'Performing Harmonic Analysis Using the Phrase Model', pp. 411-413"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STAFF: label each chord in a phrase as tonic, predominant or dominant; code checks the labels against the phrase model."
+     "interaction": "C-QUIZ + C-STAFF: label each chord in a phrase as tonic, predominant or dominant; code checks the labels against the phrase model.",
+     "minutes": 5
     },
     {
      "id": "THEORY.6.19",
@@ -1902,7 +2088,9 @@
       "Gotham et al 2022, Open Music Theory, 'Prolongation at Phrase Beginnings using the Leading-Tone Chord', pp. 414-417"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: swap V for vii° or vii°7 in the middle of a phrase; code checks the chords and their resolutions."
+     "interaction": "C-PIANO + C-STAFF: swap V for vii° or vii°7 in the middle of a phrase; code checks the chords and their resolutions.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.20",
@@ -1916,7 +2104,8 @@
       "Gotham et al 2022, Open Music Theory, '6/4 Chords as Forms of Prolongation', pp. 418-422"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then name passing, neighbour and arpeggiated 6/4 chords in examples; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then name passing, neighbour and arpeggiated 6/4 chords in examples; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.6.21",
@@ -1930,7 +2119,9 @@
       "Gotham et al 2022, Open Music Theory, 'Plagal Motion as a Form of Prolongation', pp. 423-425"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play IV-I after a cadence and at a phrase start; code checks the chords, then you compare it with V-I."
+     "interaction": "C-PIANO: play IV-I after a cadence and at a phrase start; code checks the chords, then you compare it with V-I.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.22",
@@ -1944,7 +2135,9 @@
       "Gotham et al 2022, Open Music Theory, 'La (Scale Degree 6) in the Bass at Beginnings, Middles, and Endings', pp. 426-432"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play V-vi deceptive moves and IV6 in different places in a phrase; code checks the chords and your labels."
+     "interaction": "C-PIANO + C-QUIZ: play V-vi deceptive moves and IV6 in different places in a phrase; code checks the chords and your labels.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.23",
@@ -1958,7 +2151,8 @@
       "Gotham et al 2022, Open Music Theory, 'The Mediant Harmonizing Mi (Scale Degree 3) in the Bass', pp. 433-435"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then find iii in progressions and say which melody note it supports; code checks each answer."
+     "interaction": "C-READ + C-QUIZ: read the card, then find iii in progressions and say which melody note it supports; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.6.24",
@@ -1973,7 +2167,9 @@
       "Gotham et al 2022, Open Music Theory, 'Predominant Seventh Chords', pp. 436-439"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: lead into V with ii7 and IV7; code checks the chords and that each seventh falls by step."
+     "interaction": "C-PIANO + C-STAFF: lead into V with ii7 and IV7; code checks the chords and that each seventh falls by step.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.25",
@@ -1988,7 +2184,8 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I17"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-ROLL: make the chords in a loop change every bar, then every beat; code shows the harmonic rhythm, you judge which suits the groove."
+     "interaction": "C-STUDIO + C-ROLL: make the chords in a loop change every bar, then every beat; code shows the harmonic rhythm, you judge which suits the groove.",
+     "minutes": 20
     },
     {
      "id": "THEORY.6.26",
@@ -2004,7 +2201,9 @@
       "Gotham et al 2022, Open Music Theory, 'Galant schemas - The Rule of the Octave and Harmonizing the Scale with Sequences', pp. 293-295"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: play the Rule of the Octave up and down a scale; code checks the chord over each bass note."
+     "interaction": "C-PIANO + C-STAFF: play the Rule of the Octave up and down a scale; code checks the chord over each bass note.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.27",
@@ -2018,7 +2217,9 @@
       "Gotham et al 2022, Open Music Theory, 'Galant schemas - The Rule of the Octave and Harmonizing the Scale with Sequences', pp. 295-300"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play descending-fifth and 5-6 sequences in several keys; code checks each chord and the repeating pattern."
+     "interaction": "C-PIANO + C-CHORD: play descending-fifth and 5-6 sequences in several keys; code checks each chord and the repeating pattern.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.6.28",
@@ -2036,7 +2237,9 @@
       "Gotham et al 2022, Open Music Theory, 'Diatonic Harmony', pp. 376-439"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-PIANO: harmonise a given tune with a clear phrase model and cadences, then play it; code checks chords fit and cadences, you judge sound."
+     "interaction": "C-PROJECT + C-PIANO: harmonise a given tune with a clear phrase model and cadences, then play it; code checks chords fit and cadences, you judge sound.",
+     "minutes": 60,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ]
   },
@@ -2060,7 +2263,9 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-ROLL: play melodies and mark each move as step or leap; code checks your labels and flags leaps not followed by a step back."
+     "interaction": "C-PIANO + C-ROLL: play melodies and mark each move as step or leap; code checks your labels and flags leaps not followed by a step back.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.7.02",
@@ -2076,7 +2281,9 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-QUIZ: draw a melody to a given shape such as an arch; code checks its contour against the target and names it."
+     "interaction": "C-ROLL + C-QUIZ: draw a melody to a given shape such as an arch; code checks its contour against the target and names it.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.7.03",
@@ -2091,7 +2298,8 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-ROLL: shift the same notes on and off the beat in a loop; code shows the offsets, you judge which version hooks harder."
+     "interaction": "C-STUDIO + C-ROLL: shift the same notes on and off the beat in a loop; code shows the offsets, you judge which version hooks harder.",
+     "minutes": 20
     },
     {
      "id": "THEORY.7.04",
@@ -2107,7 +2315,9 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "partly",
-     "interaction": "C-PIANO + C-ROLL: repeat a short idea four times, changing one thing each time; code checks exactly one of pitch, rhythm or ending changed."
+     "interaction": "C-PIANO + C-ROLL: repeat a short idea four times, changing one thing each time; code checks exactly one of pitch, rhythm or ending changed.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.7.05",
@@ -2124,7 +2334,9 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I14"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-ROLL: answer a given call with a phrase that ends on the tonic; code checks the ending note and phrase length."
+     "interaction": "C-PIANO + C-ROLL: answer a given call with a phrase that ends on the tonic; code checks the ending note and phrase length.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.7.06",
@@ -2140,7 +2352,8 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-ROLL: write a five-note motif with a peak note and a clear rhythm; code checks count, peak and repeats, you judge catchiness."
+     "interaction": "C-PROJECT + C-ROLL: write a five-note motif with a peak note and a clear rhythm; code checks count, peak and repeats, you judge catchiness.",
+     "minutes": 60
     },
     {
      "id": "THEORY.7.07",
@@ -2156,7 +2369,9 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-ROLL: write a melody over chords with chord notes on strong beats; code marks every strong beat that misses a chord note."
+     "interaction": "C-PIANO + C-ROLL: write a melody over chords with chord notes on strong beats; code marks every strong beat that misses a chord note.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.7.08",
@@ -2172,7 +2387,9 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "partly",
-     "interaction": "C-PIANO + C-ROLL: at each chord change, move the melody to the nearest note of the new chord; code checks the target and the size of the move."
+     "interaction": "C-PIANO + C-ROLL: at each chord change, move the melody to the nearest note of the new chord; code checks the target and the size of the move.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.7.09",
@@ -2186,7 +2403,8 @@
       "Gotham et al 2022, Open Music Theory, 'Melody and Phrasing', pp. 583-586"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear pop melodies and label their parts, such as AABA; code checks your labels."
+     "interaction": "C-ABX + C-QUIZ: hear pop melodies and label their parts, such as AABA; code checks your labels.",
+     "minutes": 15
     },
     {
      "id": "THEORY.7.10",
@@ -2201,7 +2419,8 @@
       "Huron 2016, Voice Leading, ch. 2 'The Canon', pp. 9-12"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then match each traditional rule to the clarity problem it prevents; code checks each pair."
+     "interaction": "C-READ + C-QUIZ: read the card, then match each traditional rule to the clarity problem it prevents; code checks each pair.",
+     "minutes": 10
     },
     {
      "id": "THEORY.7.11",
@@ -2215,7 +2434,8 @@
       "Huron 2016, Voice Leading, ch. 3 'Sources and Images', pp. 13-26"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear tone sequences that split into streams or join as speed changes, and say how many lines; code checks against the setting."
+     "interaction": "C-ABX + C-QUIZ: hear tone sequences that split into streams or join as speed changes, and say how many lines; code checks against the setting.",
+     "minutes": 15
     },
     {
      "id": "THEORY.7.12",
@@ -2230,7 +2450,8 @@
       "Huron 2016, Voice Leading, ch. 4 'Principles of Image Formation', pp. 27-40"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: hear intervals and say one sound or two, seeing the harmonics line up; code checks against the interval played."
+     "interaction": "C-ABX + C-SPECTRUM: hear intervals and say one sound or two, seeing the harmonics line up; code checks against the interval played.",
+     "minutes": 20
     },
     {
      "id": "THEORY.7.13",
@@ -2245,7 +2466,8 @@
       "Huron 2016, Voice Leading, ch. 5 'Auditory Masking', pp. 41-62"
      ],
      "status": "sourced",
-     "interaction": "C-CHORD + C-ABX: compare low chords spaced close and wide; code draws the masking overlap, you pick the clearer one."
+     "interaction": "C-CHORD + C-ABX: compare low chords spaced close and wide; code draws the masking overlap, you pick the clearer one.",
+     "minutes": 20
     },
     {
      "id": "THEORY.7.14",
@@ -2260,7 +2482,8 @@
       "Huron 2016, Voice Leading, ch. 6 'Connecting the Dots', pp. 63-86"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-ABX: hear lines with small and large steps and say which stays clear; code checks your pick against the step sizes."
+     "interaction": "C-ROLL + C-ABX: hear lines with small and large steps and say which stays clear; code checks your pick against the step sizes.",
+     "minutes": 20
     },
     {
      "id": "THEORY.7.15",
@@ -2275,7 +2498,8 @@
       "Huron 2016, Voice Leading, ch. 7 'Preference Rules', pp. 87-96"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then mark parallel fifths and octaves, crossed parts and wide leaps in a passage; code checks each mark."
+     "interaction": "C-READ + C-STAFF: read the card, then mark parallel fifths and octaves, crossed parts and wide leaps in a passage; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "THEORY.7.16",
@@ -2289,7 +2513,8 @@
       "Huron 2016, Voice Leading, ch. 8 'Types of Part-Writing', pp. 97-120"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear two lines and say what separates them: onset, timbre, number or place; code checks against how each was built."
+     "interaction": "C-ABX + C-QUIZ: hear two lines and say what separates them: onset, timbre, number or place; code checks against how each was built.",
+     "minutes": 15
     },
     {
      "id": "THEORY.7.17",
@@ -2304,7 +2529,8 @@
       "Huron 2016, Voice Leading, ch. 9 'Embellishing Tones', pp. 121-128"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then pick the embellishing tones that keep lines apart in an example; code checks each answer."
+     "interaction": "C-READ + C-QUIZ: read the card, then pick the embellishing tones that keep lines apart in an example; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.7.18",
@@ -2319,7 +2545,9 @@
       "Huron 2016, Voice Leading, ch. 10 'The Feeling of Leading', pp. 129-148"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-PIANO: hear phrases stop on tendency tones and play the note you expect next; code shows the usual resolution and your match."
+     "interaction": "C-ABX + C-PIANO: hear phrases stop on tendency tones and play the note you expect next; code shows the usual resolution and your match.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.7.19",
@@ -2334,7 +2562,8 @@
       "Gotham et al 2022, Open Music Theory, 'Triads', pp. 158-160"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-CHORD: read the card, then choose which note to double in several chords; code checks against the principles and plays each."
+     "interaction": "C-READ + C-CHORD: read the card, then choose which note to double in several chords; code checks against the principles and plays each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.7.20",
@@ -2348,7 +2577,8 @@
       "Huron 2016, Voice Leading, ch. 12 'Direct Intervals Revisited', pp. 157-162"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then find direct octaves and fifths in outer voices; code checks each mark."
+     "interaction": "C-READ + C-STAFF: read the card, then find direct octaves and fifths in outer voices; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "THEORY.7.21",
@@ -2362,7 +2592,8 @@
       "Huron 2016, Voice Leading, ch. 13 'Hierarchical Streams', pp. 163-172"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear a texture and name its layers: melody, bass, accompaniment; code checks against the parts used."
+     "interaction": "C-ABX + C-QUIZ: hear a texture and name its layers: melody, bass, accompaniment; code checks against the parts used.",
+     "minutes": 15
     },
     {
      "id": "THEORY.7.22",
@@ -2376,7 +2607,8 @@
       "Huron 2016, Voice Leading, ch. 15 'The Cultural Connection', pp. 185-194"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read a summary of the research, then answer questions on which hearing habits are learned; code checks each."
+     "interaction": "C-READ + C-QUIZ: read a summary of the research, then answer questions on which hearing habits are learned; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.7.23",
@@ -2390,7 +2622,8 @@
       "Huron 2016, Voice Leading, ch. 16 'Ear Teasers', pp. 195-206"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear passages that blur lines on purpose and say which principle each breaks; code checks the answer."
+     "interaction": "C-ABX + C-QUIZ: hear passages that blur lines on purpose and say which principle each breaks; code checks the answer.",
+     "minutes": 15
     },
     {
      "id": "THEORY.7.24",
@@ -2406,7 +2639,8 @@
       "Huron 2016, Voice Leading, ch. 17 'Conclusion', pp. 207-218"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the checklist, then spot which item a faulty passage breaks; code checks each answer."
+     "interaction": "C-READ + C-QUIZ: read the checklist, then spot which item a faulty passage breaks; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.7.25",
@@ -2424,7 +2658,9 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I8"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play a progression keeping common notes and moving others to the nearest chord note; code measures total movement, passes under target."
+     "interaction": "C-PIANO + C-CHORD: play a progression keeping common notes and moving others to the nearest chord note; code measures total movement, passes under target.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.7.26",
@@ -2442,7 +2678,8 @@
       "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Creating Melodies/Motifs', pp. 221-223"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-ROLL: write an 8-bar melody with a hook and a bass line; code checks key, length, parallels and contrary motion, you judge the hook."
+     "interaction": "C-PROJECT + C-ROLL: write an 8-bar melody with a hook and a bass line; code checks key, length, parallels and contrary motion, you judge the hook.",
+     "minutes": 60
     }
    ]
   },
@@ -2465,7 +2702,8 @@
       "Gotham et al 2022, Open Music Theory, 'Introduction to Species Counterpoint', pp. 202-204"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then label intervals as consonant or dissonant and motion as parallel, similar, contrary or oblique; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then label intervals as consonant or dissonant and motion as parallel, similar, contrary or oblique; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.8.02",
@@ -2479,7 +2717,9 @@
       "Gotham et al 2022, Open Music Theory, 'Introduction to Species Counterpoint', pp. 204-206"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: write a whole-note cantus firmus; code checks for one high point, a stepwise ending, range and leap rules."
+     "interaction": "C-STAFF + C-PIANO: write a whole-note cantus firmus; code checks for one high point, a stepwise ending, range and leap rules.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.03",
@@ -2494,7 +2734,8 @@
       "Gotham et al 2022, Open Music Theory, 'Introduction to Species Counterpoint', pp. 206-209"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the rules and the research, then match each rule to its listening reason; code checks each pair."
+     "interaction": "C-READ + C-QUIZ: read the rules and the research, then match each rule to its listening reason; code checks each pair.",
+     "minutes": 10
     },
     {
      "id": "THEORY.8.04",
@@ -2508,7 +2749,9 @@
       "Gotham et al 2022, Open Music Theory, 'First-Species Counterpoint', pp. 210-214"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: write first species note against note over a cantus; code checks every interval is consonant and flags parallel fifths and octaves."
+     "interaction": "C-STAFF + C-PIANO: write first species note against note over a cantus; code checks every interval is consonant and flags parallel fifths and octaves.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.05",
@@ -2522,7 +2765,9 @@
       "Gotham et al 2022, Open Music Theory, 'Second-Species Counterpoint', pp. 215-222"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: write second species, two notes per cantus note; code checks strong beats are consonant and weak-beat dissonances pass by step."
+     "interaction": "C-STAFF + C-PIANO: write second species, two notes per cantus note; code checks strong beats are consonant and weak-beat dissonances pass by step.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.06",
@@ -2536,7 +2781,9 @@
       "Gotham et al 2022, Open Music Theory, 'Third-Species Counterpoint', pp. 223-227"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: write third species, four notes per cantus note; code checks passing and neighbour tones and the set figures."
+     "interaction": "C-STAFF + C-PIANO: write third species, four notes per cantus note; code checks passing and neighbour tones and the set figures.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.07",
@@ -2550,7 +2797,9 @@
       "Gotham et al 2022, Open Music Theory, 'Fourth-Species Counterpoint', pp. 228-232"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: write fourth species with tied notes; code checks each suspension is prepared and resolves down by step."
+     "interaction": "C-STAFF + C-PIANO: write fourth species with tied notes; code checks each suspension is prepared and resolves down by step.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.08",
@@ -2565,7 +2814,9 @@
       "Gotham et al 2022, Open Music Theory, 'Fifth-Species Counterpoint', pp. 233-235"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-PIANO: write fifth species mixing note values; code checks all earlier rules plus embellished suspensions."
+     "interaction": "C-STAFF + C-PIANO: write fifth species mixing note values; code checks all earlier rules plus embellished suspensions.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.09",
@@ -2579,7 +2830,8 @@
       "Gotham et al 2022, Open Music Theory, 'Gradus ad Parnassum Exercises', pp. 236-247"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-STAFF: work the classic Gradus cantus exercises; code checks each against the rules and compares with the book's solution."
+     "interaction": "C-PROJECT + C-STAFF: work the classic Gradus cantus exercises; code checks each against the rules and compares with the book's solution.",
+     "minutes": 60
     },
     {
      "id": "THEORY.8.10",
@@ -2593,7 +2845,8 @@
       "Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', pp. 248-251"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then mark each voice's imitative entry in a Renaissance passage; code checks each entry."
+     "interaction": "C-READ + C-STAFF: read the card, then mark each voice's imitative entry in a Renaissance passage; code checks each entry.",
+     "minutes": 10
     },
     {
      "id": "THEORY.8.11",
@@ -2607,7 +2860,8 @@
       "Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', pp. 251-254"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then answer questions on rhythm, words, texture and chords in a passage; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then answer questions on rhythm, words, texture and chords in a passage; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.8.12",
@@ -2622,7 +2876,9 @@
       "Gotham et al 2022, Open Music Theory, 'High Baroque Fugal Exposition', pp. 255-258"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: play a fugue subject, then write its answer in the dominant, real or tonal; code checks every note."
+     "interaction": "C-PIANO + C-STAFF: play a fugue subject, then write its answer in the dominant, real or tonal; code checks every note.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.13",
@@ -2636,7 +2892,8 @@
       "Gotham et al 2022, Open Music Theory, 'High Baroque Fugal Exposition', pp. 258-261"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-STAFF: read the card, then label subject, answer, countersubject and links in a fugue; code checks each label."
+     "interaction": "C-READ + C-STAFF: read the card, then label subject, answer, countersubject and links in a fugue; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "THEORY.8.14",
@@ -2650,7 +2907,9 @@
       "Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 262-267"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-ROLL: play Purcell's ground bass and harmonise it two ways; code checks each chord fits its bass note."
+     "interaction": "C-PIANO + C-ROLL: play Purcell's ground bass and harmonise it two ways; code checks each chord fits its bass note.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.15",
@@ -2666,7 +2925,9 @@
       "Gotham et al 2022, Open Music Theory, 'Galant Schemas - Summary', pp. 274-283"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play each opening schema's bass and melody, then name schemas by ear; code checks notes and answers."
+     "interaction": "C-PIANO + C-QUIZ: play each opening schema's bass and melody, then name schemas by ear; code checks notes and answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.16",
@@ -2681,7 +2942,9 @@
       "Gotham et al 2022, Open Music Theory, 'Galant Schemas - Summary', pp. 283-284"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: play a Prinner answering an opening gambit; code checks the falling melody over the bass from 4 down to 1."
+     "interaction": "C-PIANO + C-STAFF: play a Prinner answering an opening gambit; code checks the falling melody over the bass from 4 down to 1.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.17",
@@ -2696,7 +2959,9 @@
       "Gotham et al 2022, Open Music Theory, 'Galant Schemas - Summary', pp. 285-287"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play Fonte, Monte and Ponte in several keys and name each by ear; code checks notes and answers."
+     "interaction": "C-PIANO + C-QUIZ: play Fonte, Monte and Ponte in several keys and name each by ear; code checks notes and answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.18",
@@ -2712,7 +2977,9 @@
       "Gotham et al 2022, Open Music Theory, 'Galant Schemas - Summary', pp. 287-292"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play the cadential schemas and match each to its name; code checks notes and answers."
+     "interaction": "C-PIANO + C-QUIZ: play the cadential schemas and match each to its name; code checks notes and answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.8.19",
@@ -2727,7 +2994,8 @@
       "Gotham et al 2022, Open Music Theory, 'Counterpoint and Galant Schemas', pp. 202-235"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-STAFF: write first- to fourth-species lines against a cantus and play them; code reports every broken rule, passes at zero."
+     "interaction": "C-PROJECT + C-STAFF: write first- to fourth-species lines against a cantus and play them; code reports every broken rule, passes at zero.",
+     "minutes": 60
     }
    ]
   },
@@ -2749,7 +3017,8 @@
       "Gotham et al 2022, Open Music Theory, 'Foundational Concepts for Phrase-Level Forms', pp. 301-304"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then mark each return of the motive in a passage; code checks each mark."
+     "interaction": "C-READ + C-QUIZ: read the card, then mark each return of the motive in a passage; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "THEORY.9.02",
@@ -2764,7 +3033,8 @@
       "Gotham et al 2022, Open Music Theory, 'Foundational Concepts for Phrase-Level Forms', pp. 304-306"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ARRANGE: place boundaries between ideas and phrases in a passage; code checks each within one beat."
+     "interaction": "C-QUIZ + C-ARRANGE: place boundaries between ideas and phrases in a passage; code checks each within one beat.",
+     "minutes": 10
     },
     {
      "id": "THEORY.9.03",
@@ -2778,7 +3048,8 @@
       "Gotham et al 2022, Open Music Theory, 'The Phrase, Archetypes, and Unique Forms', pp. 307-311"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then mark where each phrase ends on a cadence; code checks each mark and names the cadence."
+     "interaction": "C-READ + C-QUIZ: read the card, then mark where each phrase ends on a cadence; code checks each mark and names the cadence.",
+     "minutes": 10
     },
     {
      "id": "THEORY.9.04",
@@ -2792,7 +3063,9 @@
       "Gotham et al 2022, Open Music Theory, 'The Phrase, Archetypes, and Unique Forms', pp. 311-315"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-ARRANGE: play a sentence and label its basic idea, repeat and continuation; code checks your notes and labels."
+     "interaction": "C-PIANO + C-ARRANGE: play a sentence and label its basic idea, repeat and continuation; code checks your notes and labels.",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.9.05",
@@ -2807,7 +3080,9 @@
       "Gotham et al 2022, Open Music Theory, 'The Phrase, Archetypes, and Unique Forms', pp. 315-316"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play a period and name each cadence; code checks the notes and the weak-then-strong cadence pair."
+     "interaction": "C-PIANO + C-QUIZ: play a period and name each cadence; code checks the notes and the weak-then-strong cadence pair.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.9.06",
@@ -2822,7 +3097,8 @@
       "Gotham et al 2022, Open Music Theory, 'The Phrase, Archetypes, and Unique Forms', pp. 316-318"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then classify phrases as repeated, compound or unique; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then classify phrases as repeated, compound or unique; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.9.07",
@@ -2836,7 +3112,8 @@
       "Gotham et al 2022, Open Music Theory, 'Hybrid Phrase-Level Forms', pp. 319-327"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-QUIZ: hear hybrid phrases and label how each begins and ends; code checks the labels."
+     "interaction": "C-ARRANGE + C-QUIZ: hear hybrid phrases and label how each begins and ends; code checks the labels.",
+     "minutes": 15
     },
     {
      "id": "THEORY.9.08",
@@ -2850,7 +3127,8 @@
       "Gotham et al 2022, Open Music Theory, 'Expansion and Contraction at the Phrase Level', pp. 328-336"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-QUIZ: hear phrases and mark where each is stretched or squeezed, and how; code checks each mark and type."
+     "interaction": "C-ARRANGE + C-QUIZ: hear phrases and mark where each is stretched or squeezed, and how; code checks each mark and type.",
+     "minutes": 15
     },
     {
      "id": "THEORY.9.09",
@@ -2864,7 +3142,8 @@
       "Gotham et al 2022, Open Music Theory, 'Formal Sections in General', pp. 337-344"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ARRANGE: read the card, then label main sections, intros, transitions and codas on a timeline; code checks each."
+     "interaction": "C-READ + C-ARRANGE: read the card, then label main sections, intros, transitions and codas on a timeline; code checks each.",
+     "minutes": 15
     },
     {
      "id": "THEORY.9.10",
@@ -2879,7 +3158,8 @@
       "Gotham et al 2022, Open Music Theory, 'Binary Form', pp. 345-354"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-QUIZ: hear binary pieces, mark the two halves and name the type and key plan; code checks each answer."
+     "interaction": "C-ARRANGE + C-QUIZ: hear binary pieces, mark the two halves and name the type and key plan; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "THEORY.9.11",
@@ -2893,7 +3173,8 @@
       "Gotham et al 2022, Open Music Theory, 'Ternary Form', pp. 355-358"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: hear a ternary piece and mark A, B and the return; code checks each marker within a bar."
+     "interaction": "C-ARRANGE: hear a ternary piece and mark A, B and the return; code checks each marker within a bar.",
+     "minutes": 15
     },
     {
      "id": "THEORY.9.12",
@@ -2908,7 +3189,8 @@
       "Gotham et al 2022, Open Music Theory, 'Sonata Form', pp. 359-367"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-QUIZ: mark exposition, development, recap, MC, EEC and ESC in a sonata movement; code checks each within two bars."
+     "interaction": "C-ARRANGE + C-QUIZ: mark exposition, development, recap, MC, EEC and ESC in a sonata movement; code checks each within two bars.",
+     "minutes": 15
     },
     {
      "id": "THEORY.9.13",
@@ -2922,7 +3204,8 @@
       "Gotham et al 2022, Open Music Theory, 'Rondo', pp. 368-373"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: mark refrains and episodes in a rondo and name its type; code checks each marker and the label."
+     "interaction": "C-ARRANGE: mark refrains and episodes in a rondo and name its type; code checks each marker and the label.",
+     "minutes": 15
     },
     {
      "id": "THEORY.9.14",
@@ -2936,7 +3219,8 @@
       "Gotham et al 2022, Open Music Theory, 'Introduction to Form in Popular Music', pp. 587-590"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ARRANGE: read the card, then label intro, verse, pre-chorus, chorus, bridge and outro in a song; code checks each."
+     "interaction": "C-READ + C-ARRANGE: read the card, then label intro, verse, pre-chorus, chorus, bridge and outro in a song; code checks each.",
+     "minutes": 15
     },
     {
      "id": "THEORY.9.15",
@@ -2950,7 +3234,8 @@
       "Gotham et al 2022, Open Music Theory, 'AABA Form and Strophic Form', pp. 591-597"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-QUIZ: hear songs, say strophic or AABA and mark the sections; code checks the label and markers."
+     "interaction": "C-ARRANGE + C-QUIZ: hear songs, say strophic or AABA and mark the sections; code checks the label and markers.",
+     "minutes": 15
     },
     {
      "id": "THEORY.9.16",
@@ -2964,7 +3249,8 @@
       "Gotham et al 2022, Open Music Theory, 'Verse-Chorus Form', pp. 598-603"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: mark verse, pre-chorus, chorus and bridge in a pop song; code checks each within a bar."
+     "interaction": "C-ARRANGE: mark verse, pre-chorus, chorus and bridge in a pop song; code checks each within a bar.",
+     "minutes": 15
     },
     {
      "id": "THEORY.9.17",
@@ -2979,7 +3265,8 @@
       "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Creating Progression', pp. 223-227"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-ARRANGE: mark intro, build, drop and break on a dance track's energy curve; code checks each within two bars."
+     "interaction": "C-STUDIO + C-ARRANGE: mark intro, build, drop and break on a dance track's energy curve; code checks each within two bars.",
+     "minutes": 25
     },
     {
      "id": "THEORY.9.18",
@@ -2997,7 +3284,8 @@
       "Gotham et al 2022, Open Music Theory, 'Popular Music', pp. 587-603"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ARRANGE: label phrases, cadences and large form in short pieces; code scores each answer, passes at 80%."
+     "interaction": "C-QUIZ + C-ARRANGE: label phrases, cadences and large form in short pieces; code scores each answer, passes at 80%.",
+     "minutes": 15
     }
    ]
   },
@@ -3020,7 +3308,9 @@
       "Gotham et al 2022, Open Music Theory, 'Tonicization', pp. 440-445"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play V/V resolving to V in several keys; code checks the chord's notes and where it goes."
+     "interaction": "C-PIANO + C-CHORD: play V/V resolving to V in several keys; code checks the chord's notes and where it goes.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.02",
@@ -3034,7 +3324,9 @@
       "Gotham et al 2022, Open Music Theory, 'Tonicization', pp. 445-446"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play V/ii, V/IV and V/vi and resolve each; code checks the notes and the target chord."
+     "interaction": "C-PIANO + C-CHORD: play V/ii, V/IV and V/vi and resolve each; code checks the notes and the target chord.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.03",
@@ -3048,7 +3340,9 @@
       "Gotham et al 2022, Open Music Theory, 'Tonicization', pp. 446-448"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: add applied chords to a plain progression; code checks each one leads to its target."
+     "interaction": "C-PIANO + C-STAFF: add applied chords to a plain progression; code checks each one leads to its target.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.04",
@@ -3063,7 +3357,8 @@
       "Gotham et al 2022, Open Music Theory, 'Extended Tonicization and Modulation to Closely Related Keys', pp. 449-452"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-CIRCLE: read the card, then trace a modulation on the key map and name the new key; code checks the answer."
+     "interaction": "C-READ + C-CIRCLE: read the card, then trace a modulation on the key map and name the new key; code checks the answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.10.05",
@@ -3077,7 +3372,9 @@
       "Gotham et al 2022, Open Music Theory, 'Extended Tonicization and Modulation to Closely Related Keys', pp. 452-453"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CIRCLE: find and play a pivot chord between two keys; code checks it belongs to both and labels it in each."
+     "interaction": "C-PIANO + C-CIRCLE: find and play a pivot chord between two keys; code checks it belongs to both and labels it in each.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.06",
@@ -3091,7 +3388,8 @@
       "Gotham et al 2022, Open Music Theory, 'Extended Tonicization and Modulation to Closely Related Keys', pp. 453-455"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-CIRCLE: hear passages and say tonicisation or modulation; code checks against whether a cadence confirms the new key."
+     "interaction": "C-QUIZ + C-CIRCLE: hear passages and say tonicisation or modulation; code checks against whether a cadence confirms the new key.",
+     "minutes": 10
     },
     {
      "id": "THEORY.10.07",
@@ -3107,7 +3405,8 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I18"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-ROLL: move a whole track to a new key, then add one note outside it; code checks every note moved, you judge the result."
+     "interaction": "C-STUDIO + C-ROLL: move a whole track to a new key, then add one note outside it; code checks every note moved, you judge the result.",
+     "minutes": 20
     },
     {
      "id": "THEORY.10.08",
@@ -3124,7 +3423,9 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I18"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play iv, bVI and bVII inside a major key; code checks each borrowed chord's notes."
+     "interaction": "C-PIANO + C-CHORD: play iv, bVI and bVII inside a major key; code checks each borrowed chord's notes.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.09",
@@ -3138,7 +3439,9 @@
       "Gotham et al 2022, Open Music Theory, 'Modal Mixture', pp. 461-463"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-PIANO: hear minor pieces end on major, then play a Picardy third; code checks the raised third."
+     "interaction": "C-ABX + C-PIANO: hear minor pieces end on major, then play a Picardy third; code checks the raised third.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.10",
@@ -3153,7 +3456,9 @@
       "Gotham et al 2022, Open Music Theory, 'Neapolitan 6th', pp. 464-467"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-STAFF: play bII6 to V in several keys; code checks the spelling and the resolution."
+     "interaction": "C-PIANO + C-STAFF: play bII6 to V in several keys; code checks the spelling and the resolution.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.11",
@@ -3167,7 +3472,9 @@
       "Gotham et al 2022, Open Music Theory, 'Augmented Sixth Chords', pp. 468-472"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play Italian, French and German sixths resolving to V; code checks the notes and the outward resolution."
+     "interaction": "C-PIANO + C-CHORD: play Italian, French and German sixths resolving to V; code checks the notes and the outward resolution.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.12",
@@ -3181,7 +3488,9 @@
       "Gotham et al 2022, Open Music Theory, 'Common-Tone Chords (CTº7 & CT+6)', pp. 473-478"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play common-tone diminished sevenths and augmented sixths around a chord; code checks the shared note."
+     "interaction": "C-PIANO + C-CHORD: play common-tone diminished sevenths and augmented sixths around a chord; code checks the shared note.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.13",
@@ -3195,7 +3504,8 @@
       "Gotham et al 2022, Open Music Theory, 'Harmonic Elision', pp. 479-484"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear progressions where an expected chord is skipped and say what replaced it; code checks the answer."
+     "interaction": "C-ABX + C-QUIZ: hear progressions where an expected chord is skipped and say what replaced it; code checks the answer.",
+     "minutes": 15
     },
     {
      "id": "THEORY.10.14",
@@ -3210,7 +3520,9 @@
       "Gotham et al 2022, Open Music Theory, 'Chromatic Modulation', pp. 485-489"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CIRCLE: modulate to a distant key by common tone, chromatic step or respelling; code checks the route and new key."
+     "interaction": "C-PIANO + C-CIRCLE: modulate to a distant key by common tone, chromatic step or respelling; code checks the route and new key.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.15",
@@ -3224,7 +3536,9 @@
       "Gotham et al 2022, Open Music Theory, 'Reinterpreting Diminished Seventh Chords', pp. 490"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: resolve one diminished seventh into four different keys; code checks each spelling and resolution."
+     "interaction": "C-PIANO + C-CHORD: resolve one diminished seventh into four different keys; code checks each spelling and resolution.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.16",
@@ -3240,7 +3554,9 @@
       "Allen 2018, ch. 17.4 'The Augmented Chord', pp. 165 (contents list only; chapter not in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play III+ in harmonic minor and V+ as a passing chord; code checks the notes and voice leading."
+     "interaction": "C-PIANO + C-CHORD: play III+ in harmonic minor and V+ as a passing chord; code checks the notes and voice leading.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.17",
@@ -3255,7 +3571,8 @@
       "Gotham et al 2022, Open Music Theory, 'Equal Divisions of the Octave', pp. 498-500"
      ],
      "status": "sourced",
-     "interaction": "C-CIRCLE + C-QUIZ: play roots moving by major or minor thirds and watch the path split the octave; name the division, checked by code."
+     "interaction": "C-CIRCLE + C-QUIZ: play roots moving by major or minor thirds and watch the path split the octave; name the division, checked by code.",
+     "minutes": 10
     },
     {
      "id": "THEORY.10.18",
@@ -3270,7 +3587,9 @@
       "Gotham et al 2022, Open Music Theory, 'Chromatic Sequences', pp. 501-506"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play descending-fifth and 5-6 sequences filled with applied chords; code checks each chord in the pattern."
+     "interaction": "C-PIANO + C-CHORD: play descending-fifth and 5-6 sequences filled with applied chords; code checks each chord in the pattern.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.19",
@@ -3284,7 +3603,8 @@
       "Gotham et al 2022, Open Music Theory, 'Parallel Chromatic Sequences', pp. 507"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-CHORD: hear parallel 6/3, dominant and augmented sequences and name each; code checks the answer."
+     "interaction": "C-ABX + C-CHORD: hear parallel 6/3, dominant and augmented sequences and name each; code checks the answer.",
+     "minutes": 20
     },
     {
      "id": "THEORY.10.20",
@@ -3298,7 +3618,9 @@
       "Gotham et al 2022, Open Music Theory, 'The Omnibus Progression', pp. 508-509"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play the omnibus wedge around a dominant seventh; code checks both chromatic lines move in contrary motion."
+     "interaction": "C-PIANO + C-CHORD: play the omnibus wedge around a dominant seventh; code checks both chromatic lines move in contrary motion.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.21",
@@ -3313,7 +3635,9 @@
       "Gotham et al 2022, Open Music Theory, 'Altered and Extended Dominant Chords', pp. 510-511"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play dominants with raised or lowered fifths and added 9, 11 and 13; code checks and names each chord."
+     "interaction": "C-PIANO + C-CHORD: play dominants with raised or lowered fifths and added 9, 11 and 13; code checks and names each chord.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.22",
@@ -3327,7 +3651,9 @@
       "Gotham et al 2022, Open Music Theory, 'Neo-Riemannian Triadic Progressions', pp. 512-515"
      ],
      "status": "sourced",
-     "interaction": "C-CHORD + C-CIRCLE: apply P, L and R to triads and play the result; code checks each new chord."
+     "interaction": "C-CHORD + C-CIRCLE: apply P, L and R to triads and play the result; code checks each new chord.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.23",
@@ -3341,7 +3667,9 @@
       "Gotham et al 2022, Open Music Theory, 'Neo-Riemannian Triadic Progressions', pp. 515-520"
      ],
      "status": "sourced",
-     "interaction": "C-CIRCLE + C-PIANO: walk a chain of moves on the Tonnetz grid and play it; code checks every step shares two notes."
+     "interaction": "C-CIRCLE + C-PIANO: walk a chain of moves on the Tonnetz grid and play it; code checks every step shares two notes.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.24",
@@ -3355,7 +3683,9 @@
       "Gotham et al 2022, Open Music Theory, 'Mediants', pp. 1142-1147"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play chromatic mediants from given chords and count shared notes; code checks the chords and your counts."
+     "interaction": "C-PIANO + C-CHORD: play chromatic mediants from given chords and count shared notes; code checks the chords and your counts.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.10.25",
@@ -3370,7 +3700,8 @@
       "Allen 2018, ch. 29 'Chromaticism', pp. 240-241 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-ROLL: add a note outside the key to a loop or line on purpose; code marks it, you judge colour or clash."
+     "interaction": "C-STUDIO + C-ROLL: add a note outside the key to a loop or line on purpose; code marks it, you judge colour or clash.",
+     "minutes": 20
     },
     {
      "id": "THEORY.10.26",
@@ -3388,7 +3719,9 @@
       "Gotham et al 2022, Open Music Theory, 'Chromaticism', pp. 458-520"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PIANO: identify and play applied, borrowed, Neapolitan and augmented-sixth chords, and analyse a modulation; code scores each, passes at 85%."
+     "interaction": "C-QUIZ + C-PIANO: identify and play applied, borrowed, Neapolitan and augmented-sixth chords, and analyse a modulation; code scores each, passes at 85%.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ]
   },
@@ -3412,7 +3745,9 @@
       "Gotham et al 2022, Open Music Theory, 'Swing Rhythms', pp. 526-529"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-PIANO: play swung eighths against a swing click; code measures your long-short ratio and the timing of each note."
+     "interaction": "C-TAP + C-PIANO: play swung eighths against a swing click; code measures your long-short ratio and the timing of each note.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.02",
@@ -3427,7 +3762,8 @@
       "Gotham et al 2022, Open Music Theory, 'Chord Symbols', pp. 530-533"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then match jazz chord symbols and their common variants to notes; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then match jazz chord symbols and their common variants to notes; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.11.03",
@@ -3442,7 +3778,9 @@
       "Gotham et al 2022, Open Music Theory, 'Chord Symbols', pp. 533-534"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: add 9, 11 and 13 to given chords; code checks each extension is allowed on that chord and names it."
+     "interaction": "C-PIANO + C-CHORD: add 9, 11 and 13 to given chords; code checks each extension is allowed on that chord and names it.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.04",
@@ -3457,7 +3795,8 @@
       "Gotham et al 2022, Open Music Theory, 'Chord Symbols', pp. 534-536"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then spell add and sus chords from their symbols; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then spell add and sus chords from their symbols; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.11.05",
@@ -3472,7 +3811,8 @@
       "Gotham et al 2022, Open Music Theory, 'Chord Symbols', pp. 536-537"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: translate between chord symbols and Roman numerals in several keys; code checks each, passes at 90%."
+     "interaction": "C-QUIZ: translate between chord symbols and Roman numerals in several keys; code checks each, passes at 90%.",
+     "minutes": 5
     },
     {
      "id": "THEORY.11.06",
@@ -3487,7 +3827,9 @@
       "Gotham et al 2022, Open Music Theory, 'Jazz Voicings', pp. 538-540"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play voicings that keep 3 and 7 and drop root and fifth; code checks the kept notes and the spread."
+     "interaction": "C-PIANO + C-CHORD: play voicings that keep 3 and 7 and drop root and fifth; code checks the kept notes and the spread.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.07",
@@ -3502,7 +3844,9 @@
       "Gotham et al 2022, Open Music Theory, 'Jazz Voicings', pp. 540-544"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: link voicings so each seventh falls to the next third; code draws the lines and checks every move."
+     "interaction": "C-PIANO + C-CHORD: link voicings so each seventh falls to the next third; code draws the lines and checks every move.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.08",
@@ -3516,7 +3860,9 @@
       "Gotham et al 2022, Open Music Theory, 'ii-V-I', pp. 545-547"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play ii-V-I in major and minor in several keys; code checks every voicing and the voice leading."
+     "interaction": "C-PIANO + C-CHORD: play ii-V-I in major and minor in several keys; code checks every voicing and the voice leading.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.09",
@@ -3531,7 +3877,9 @@
       "Gotham et al 2022, Open Music Theory, 'ii-V-I', pp. 547-549"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play applied ii-V pairs to chords other than I and name each target; code checks notes and answers."
+     "interaction": "C-PIANO + C-QUIZ: play applied ii-V pairs to chords other than I and name each target; code checks notes and answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.10",
@@ -3545,7 +3893,9 @@
       "Gotham et al 2022, Open Music Theory, 'ii-V-I', pp. 549-550"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play common turnarounds back to the top of a form with a backing loop; code checks each chord and your timing."
+     "interaction": "C-PIANO: play common turnarounds back to the top of a form with a backing loop; code checks each chord and your timing.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.11",
@@ -3559,7 +3909,9 @@
       "Gotham et al 2022, Open Music Theory, 'Embellishing Chords', pp. 551-555"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: add applied and common-tone diminished chords to a lead sheet; code checks each and its target."
+     "interaction": "C-PIANO + C-CHORD: add applied and common-tone diminished chords to a lead sheet; code checks each and its target.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.12",
@@ -3574,7 +3926,9 @@
       "Gotham et al 2022, Open Music Theory, 'Substitutions', pp. 556-561"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: swap V7 for its tritone sub and other substitutes; code checks the notes and the shared tritone."
+     "interaction": "C-PIANO + C-CHORD: swap V7 for its tritone sub and other substitutes; code checks the notes and the shared tritone.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.13",
@@ -3589,7 +3943,9 @@
       "Gotham et al 2022, Open Music Theory, 'Chord-Scale Theory', pp. 562-567"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play the matching scale over each chord in a progression; code checks every scale note against the chord."
+     "interaction": "C-PIANO + C-CHORD: play the matching scale over each chord in a progression; code checks every scale note against the chord.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.14",
@@ -3604,7 +3960,9 @@
       "Gotham et al 2022, Open Music Theory, 'Blues Harmony', pp. 568-570"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play a 12-bar blues in several keys over a backing loop; code checks each chord lands in the right bar."
+     "interaction": "C-PIANO: play a 12-bar blues in several keys over a backing loop; code checks each chord lands in the right bar.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.15",
@@ -3619,7 +3977,9 @@
       "Gotham et al 2022, Open Music Theory, 'Blues Harmony', pp. 570-572"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play a jazz blues with ii-Vs and substitutions from a chart; code checks each chord against the chart."
+     "interaction": "C-PIANO: play a jazz blues with ii-Vs and substitutions from a chart; code checks each chord against the chart.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.16",
@@ -3634,7 +3994,9 @@
       "Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', pp. 573-576"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-ROLL: write and play an AAB blues melody from the blues scale; code checks the phrase form and scale notes."
+     "interaction": "C-PIANO + C-ROLL: write and play an AAB blues melody from the blues scale; code checks the phrase form and scale notes.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.11.17",
@@ -3649,7 +4011,8 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I9"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-CHORD: add 9ths, 11ths and 13ths to a pad progression; code checks the notes, you judge the density."
+     "interaction": "C-RACK + C-CHORD: add 9ths, 11ths and 13ths to a pad progression; code checks the notes, you judge the density.",
+     "minutes": 20
     },
     {
      "id": "THEORY.11.18",
@@ -3666,7 +4029,9 @@
       "Gotham et al 2022, Open Music Theory, 'Jazz', pp. 526-576"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PIANO: from symbols, voice and play ii-V-Is in several keys, a jazz blues and one substitution; code scores notes, passes at 85%."
+     "interaction": "C-QUIZ + C-PIANO: from symbols, voice and play ii-V-Is in several keys, a jazz blues and one substitution; code scores notes, passes at 85%.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ]
   },
@@ -3688,7 +4053,9 @@
       "Gotham et al 2022, Open Music Theory, 'Rhythm and Meter in Pop Music', pp. 579-581"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-GRID: tap and program syncopations in straight eighths and sixteenths; code scores each hit's timing."
+     "interaction": "C-TAP + C-GRID: tap and program syncopations in straight eighths and sixteenths; code scores each hit's timing.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.02",
@@ -3702,7 +4069,9 @@
       "Gotham et al 2022, Open Music Theory, 'Rhythm and Meter in Pop Music', pp. 581-582"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-ROLL: tap the 3+3+2 tresillo, then write a bass line on it; code checks every note start."
+     "interaction": "C-TAP + C-ROLL: tap the 3+3+2 tresillo, then write a bass line on it; code checks every note start.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.03",
@@ -3716,7 +4085,8 @@
       "Gotham et al 2022, Open Music Theory, 'Introduction to Harmonic Schemas in Pop Music', pp. 604-606"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then match short progressions to their schema names; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then match short progressions to their schema names; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.12.04",
@@ -3731,7 +4101,9 @@
       "Gotham et al 2022, Open Music Theory, 'Blues-Based Schemas', pp. 607-611"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play plagal, minor iv, double plagal and extended plagal progressions, then name them by ear; code checks notes and answers."
+     "interaction": "C-PIANO + C-QUIZ: play plagal, minor iv, double plagal and extended plagal progressions, then name them by ear; code checks notes and answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.05",
@@ -3746,7 +4118,9 @@
       "Gotham et al 2022, Open Music Theory, 'Four-Chord Schemas', pp. 612-613"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play I-vi-IV-V and its variants in several keys; code checks each chord and the loop timing."
+     "interaction": "C-PIANO: play I-vi-IV-V and its variants in several keys; code checks each chord and the loop timing.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.06",
@@ -3760,7 +4134,9 @@
       "Gotham et al 2022, Open Music Theory, 'Four-Chord Schemas', pp. 614-616"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play vi-IV-I-V and I-V-vi-IV and say which chord sounds like home; code checks notes, you judge the tonic."
+     "interaction": "C-PIANO + C-QUIZ: play vi-IV-I-V and I-V-vi-IV and say which chord sounds like home; code checks notes, you judge the tonic.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.07",
@@ -3774,7 +4150,9 @@
       "Gotham et al 2022, Open Music Theory, 'Four-Chord Schemas', pp. 616-618"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play IV-V-vi-I and its minor reading VI-VII-i-III; code checks each chord and your label."
+     "interaction": "C-PIANO + C-QUIZ: play IV-V-vi-I and its minor reading VI-VII-i-III; code checks each chord and your label.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.08",
@@ -3789,7 +4167,9 @@
       "Gotham et al 2022, Open Music Theory, 'Classical Schemas (in a Pop Context)', pp. 619-621"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-ROLL: play a lament bass falling from tonic to dominant and a chain of fifths; code checks each bass note and chord."
+     "interaction": "C-PIANO + C-ROLL: play a lament bass falling from tonic to dominant and a chain of fifths; code checks each bass note and chord.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.09",
@@ -3804,7 +4184,9 @@
       "Gotham et al 2022, Open Music Theory, 'Puff Schemas', pp. 622-625"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: play I-III#-IV and use III# as a deceptive move; code checks the chords and resolutions."
+     "interaction": "C-PIANO + C-CHORD: play I-III#-IV and use III# as a deceptive move; code checks the chords and resolutions.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.10",
@@ -3819,7 +4201,9 @@
       "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 626-629"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play bVII in major keys and spot it in loops; code checks the chord and your answers."
+     "interaction": "C-PIANO + C-QUIZ: play bVII in major keys and spot it in loops; code checks the chord and your answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.11",
@@ -3833,7 +4217,9 @@
       "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 630-631"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play minor progressions with bVI and bVII and no raised leading tone; code checks every chord."
+     "interaction": "C-PIANO + C-QUIZ: play minor progressions with bVI and bVII and no raised leading tone; code checks every chord.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.12",
@@ -3847,7 +4233,9 @@
       "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 631-633"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play a minor tonic with a major IV and spot it by ear; code checks the major IV and your answers."
+     "interaction": "C-PIANO + C-QUIZ: play a minor tonic with a major IV and spot it by ear; code checks the major IV and your answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.13",
@@ -3861,7 +4249,8 @@
       "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 633-636"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear loops and name the mode, including Lydian's major II; code checks each answer, passes at 80%."
+     "interaction": "C-ABX + C-QUIZ: hear loops and name the mode, including Lydian's major II; code checks each answer, passes at 80%.",
+     "minutes": 15
     },
     {
      "id": "THEORY.12.14",
@@ -3876,7 +4265,9 @@
       "Gotham et al 2022, Open Music Theory, 'Pentatonic Harmony', pp. 637-638"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-CHORD: build chords only from a pentatonic scale and play a progression; code checks every note is in the scale."
+     "interaction": "C-PIANO + C-CHORD: build chords only from a pentatonic scale and play a progression; code checks every note is in the scale.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.12.15",
@@ -3891,7 +4282,8 @@
       "Gotham et al 2022, Open Music Theory, 'Fragile, Absent, and Emergent Tonics', pp. 639-643"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear songs and say whether the home chord is weak, missing or arrives late; code checks against the analysis."
+     "interaction": "C-ABX + C-QUIZ: hear songs and say whether the home chord is weak, missing or arrives late; code checks against the analysis.",
+     "minutes": 15
     },
     {
      "id": "THEORY.12.16",
@@ -3908,7 +4300,8 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I15"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-ROLL: write a pedal-note bass under one-chord tension in a minor mode; code checks the notes, you judge the weight."
+     "interaction": "C-STUDIO + C-ROLL: write a pedal-note bass under one-chord tension in a minor mode; code checks the notes, you judge the weight.",
+     "minutes": 20
     },
     {
      "id": "THEORY.12.17",
@@ -3923,7 +4316,8 @@
       "Allen 2018, ch. 14 'Song Analysis: Zedd, 'Daisy'', pp. 137-144 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-QUIZ: read a pop-EDM bass line in the piano roll and name the key and chords; code checks against the worked answer."
+     "interaction": "C-ROLL + C-QUIZ: read a pop-EDM bass line in the piano roll and name the key and chords; code checks against the worked answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.12.18",
@@ -3938,7 +4332,8 @@
       "Allen 2018, ch. 16 'Song Analysis: Skrillex, 'Scary Monsters and Nice Sprites'', pp. 153-158 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-QUIZ: hear a dubstep track and choose minor or relative major with your reason; code checks against the analysis."
+     "interaction": "C-ABX + C-QUIZ: hear a dubstep track and choose minor or relative major with your reason; code checks against the analysis.",
+     "minutes": 15
     },
     {
      "id": "THEORY.12.19",
@@ -3953,7 +4348,8 @@
       "Allen 2018, ch. 18 'Song Analysis: Noctuary (Bonobo)', pp. 168-172 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-QUIZ: mark chord tones, arpeggios and passing notes in a downtempo bass line; code checks each mark."
+     "interaction": "C-ROLL + C-QUIZ: mark chord tones, arpeggios and passing notes in a downtempo bass line; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "THEORY.12.20",
@@ -3968,7 +4364,8 @@
       "Allen 2018, ch. 20 'Song Analysis: Ghosts N Stuff (Deadmau5)', pp. 179-186 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-QUIZ: find the chord outside the key and name the inversion that explains it; code checks both answers."
+     "interaction": "C-ROLL + C-QUIZ: find the chord outside the key and name the inversion that explains it; code checks both answers.",
+     "minutes": 10
     },
     {
      "id": "THEORY.12.21",
@@ -3983,7 +4380,8 @@
       "Allen 2018, ch. 22 'Song Analysis: Windowlicker (Aphex Twin)', pp. 195-200 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-QUIZ: work out the chords and pattern of the Warp single from its piano roll; code checks each chord."
+     "interaction": "C-ROLL + C-QUIZ: work out the chords and pattern of the Warp single from its piano roll; code checks each chord.",
+     "minutes": 10
     },
     {
      "id": "THEORY.12.22",
@@ -3998,7 +4396,8 @@
       "Allen 2018, ch. 26 'Song Analysis: Everything You Do Is A Balloon (Boards of Canada)', pp. 220-227 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-QUIZ: count lines and chord density through an ambient track and name its last chord; code checks each answer."
+     "interaction": "C-ABX + C-QUIZ: count lines and chord density through an ambient track and name its last chord; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "THEORY.12.23",
@@ -4013,7 +4412,8 @@
       "Allen 2018, ch. 28 'Song Analysis: Get Lucky (Daft Punk)', pp. 234-239 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-QUIZ: hear the disco-house loop and name its mode and candidate tonics; code checks against the analysis."
+     "interaction": "C-ABX + C-QUIZ: hear the disco-house loop and name its mode and candidate tonics; code checks against the analysis.",
+     "minutes": 15
     },
     {
      "id": "THEORY.12.24",
@@ -4029,7 +4429,8 @@
       "Allen 2018, ch. 10.3 'Moby, Porcelain, Take Two', pp. 107 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-QUIZ: name each triad and its inversion in the downtempo piano loop; code checks every label."
+     "interaction": "C-ROLL + C-QUIZ: name each triad and its inversion in the downtempo piano loop; code checks every label.",
+     "minutes": 10
     },
     {
      "id": "THEORY.12.25",
@@ -4043,7 +4444,8 @@
       "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Musical Relationship', pp. 213-215"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-ROLL: write a bass and melody using contrary, oblique and parallel motion; code labels the motion, you judge the blend."
+     "interaction": "C-STUDIO + C-ROLL: write a bass and melody using contrary, oblique and parallel motion; code labels the motion, you judge the blend.",
+     "minutes": 20
     },
     {
      "id": "THEORY.12.26",
@@ -4058,7 +4460,8 @@
       "Allen 2018, ch. Appendix 'Common Chord Progressions', pp. 245 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-QUIZ: hear tracks and match each to the shared progression it uses; code checks each answer."
+     "interaction": "C-ABX + C-QUIZ: hear tracks and match each to the shared progression it uses; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "THEORY.12.27",
@@ -4073,7 +4476,8 @@
       "Allen 2018, ch. 23 'Using Dissonance', pp. 201-207 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-ROLL: add a clashing note to a loop and delay its resolution; code checks the clash and resolution, you judge the tension."
+     "interaction": "C-STUDIO + C-ROLL: add a clashing note to a loop and delay its resolution; code checks the clash and resolution, you judge the tension.",
+     "minutes": 20
     },
     {
      "id": "THEORY.12.28",
@@ -4090,7 +4494,8 @@
       "Gotham et al 2022, Open Music Theory, 'Fragile, Absent, and Emergent Tonics', pp. 639-643"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-STUDIO: analyse a track from your genre; code estimates key and tempo, you supply mode, bass notes, chords and form."
+     "interaction": "C-PROJECT + C-STUDIO: analyse a track from your genre; code estimates key and tempo, you supply mode, bass notes, chords and form.",
+     "minutes": 60
     },
     {
      "id": "THEORY.12.29",
@@ -4109,7 +4514,9 @@
       "Gotham et al 2022, Open Music Theory, 'Popular Music', pp. 579-643"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PIANO: name the schema, mode and tonic of loops by ear and play them back; code scores answers and notes, passes at 80%."
+     "interaction": "C-QUIZ + C-PIANO: name the schema, mode and tonic of loops by ear and play them back; code scores answers and notes, passes at 80%.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ]
   },
@@ -4131,7 +4538,8 @@
       "Gotham et al 2022, Open Music Theory, 'Pitch and Pitch Class', pp. 646"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM: read the card, then play notes and read their frequency on the analyser; code checks your answers for A4 and others."
+     "interaction": "C-READ + C-SPECTRUM: read the card, then play notes and read their frequency on the analyser; code checks your answers for A4 and others.",
+     "minutes": 10
     },
     {
      "id": "THEORY.13.02",
@@ -4146,7 +4554,8 @@
       "Patchwalk docs/CURRICULUM.md, Tuning lesson 1 (LESSON_IDEAS A5)"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: step up one semitone at a time and note each frequency; code checks that you find the 1.059 ratio."
+     "interaction": "C-RACK + C-SPECTRUM: step up one semitone at a time and note each frequency; code checks that you find the 1.059 ratio.",
+     "minutes": 20
     },
     {
      "id": "THEORY.13.03",
@@ -4161,7 +4570,8 @@
       "Patchwalk docs/CURRICULUM.md, Tuning lesson 2 (LESSON_IDEAS A6)"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: hear pairs of tones closing from 50 cents to 1 and say if they differ; a staircase test finds your smallest noticeable change."
+     "interaction": "C-ABX: hear pairs of tones closing from 50 cents to 1 and say if they differ; a staircase test finds your smallest noticeable change.",
+     "minutes": 15
     },
     {
      "id": "THEORY.13.04",
@@ -4178,7 +4588,8 @@
       "Patchwalk docs/CURRICULUM.md, Tuning lesson 3 (LESSON_IDEAS A8)"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: see one note's harmonics and name each as a scale note; code checks and shows each one's cents error."
+     "interaction": "C-RACK + C-SPECTRUM: see one note's harmonics and name each as a scale note; code checks and shows each one's cents error.",
+     "minutes": 20
     },
     {
      "id": "THEORY.13.05",
@@ -4194,7 +4605,8 @@
       "Patchwalk docs/CURRICULUM.md, Tuning lesson 4 (LESSON_IDEAS A10)"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: tune three tones to 4:5:6 until the beats stop, then compare a keyboard chord; code measures the third in cents."
+     "interaction": "C-RACK + C-SCOPE: tune three tones to 4:5:6 until the beats stop, then compare a keyboard chord; code measures the third in cents.",
+     "minutes": 20
     },
     {
      "id": "THEORY.13.06",
@@ -4210,7 +4622,8 @@
       "Patchwalk docs/CURRICULUM.md, Tuning lesson 5 (LESSON_IDEAS I31)"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-ABX: play a pure-tuned chord in several keys and hear it go sour; code shows beat rates, you compare with equal temperament."
+     "interaction": "C-RACK + C-ABX: play a pure-tuned chord in several keys and hear it go sour; code shows beat rates, you compare with equal temperament.",
+     "minutes": 20
     },
     {
      "id": "THEORY.13.07",
@@ -4225,7 +4638,8 @@
       "Patchwalk docs/CURRICULUM.md, Tuning lesson 6 (LESSON_IDEAS A11)"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: detune each note of a chord by a fraction of a hertz and count each beat rate; code checks your counts."
+     "interaction": "C-RACK + C-SCOPE: detune each note of a chord by a fraction of a hertz and count each beat rate; code checks your counts.",
+     "minutes": 20
     },
     {
      "id": "THEORY.13.08",
@@ -4239,7 +4653,8 @@
       "Patchwalk docs/CURRICULUM.md, Tuning lesson 7 (new; a fact about the app's own tools)"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-SPECTRUM: set a sample's root key and fine-tune it to the track; code measures its pitch, passes within 5 cents."
+     "interaction": "C-STUDIO + C-SPECTRUM: set a sample's root key and fine-tune it to the track; code measures its pitch, passes within 5 cents.",
+     "minutes": 20
     },
     {
      "id": "THEORY.13.09",
@@ -4254,7 +4669,8 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I16"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-SPECTRUM: tune a kick, a tom and a resonant effect to notes in the key; code checks each pitch within 10 cents."
+     "interaction": "C-STUDIO + C-SPECTRUM: tune a kick, a tom and a resonant effect to notes in the key; code checks each pitch within 10 cents.",
+     "minutes": 20
     },
     {
      "id": "THEORY.13.10",
@@ -4266,7 +4682,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-RACK + C-ABX: play one progression in Pythagorean, just, meantone and well temperament and name each; code checks your answers."
+     "interaction": "C-RACK + C-ABX: play one progression in Pythagorean, just, meantone and well temperament and name each; code checks your answers.",
+     "minutes": 20
     },
     {
      "id": "THEORY.13.11",
@@ -4278,7 +4695,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-RACK + C-QUIZ: play scales that split the octave into other numbers of steps and work out each step size; code checks it in cents."
+     "interaction": "C-RACK + C-QUIZ: play scales that split the octave into other numbers of steps and work out each step size; code checks it in cents.",
+     "minutes": 15
     },
     {
      "id": "THEORY.13.12",
@@ -4294,7 +4712,8 @@
       "Puckette 2006, The Theory and Technique of Electronic Music, ch. 1, pp. 6-25"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ + C-STUDIO: answer questions on cents and equal temperament, then tune a sample and a synth to a track; code checks within 5 cents."
+     "interaction": "C-QUIZ + C-STUDIO: answer questions on cents and equal temperament, then tune a sample and a synth to a track; code checks within 5 cents.",
+     "minutes": 15
     }
    ]
   },
@@ -4316,7 +4735,8 @@
       "Gotham et al 2022, Open Music Theory, 'Pitch and Pitch Class', pp. 646-650"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then turn note names into numbers 0 to 11 and back; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then turn note names into numbers 0 to 11 and back; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.14.02",
@@ -4331,7 +4751,8 @@
       "Gotham et al 2022, Open Music Theory, 'Intervals in Integer Notation', pp. 651-655"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: give ordered and unordered intervals and the interval class for note pairs; code checks each, passes at 90%."
+     "interaction": "C-QUIZ: give ordered and unordered intervals and the interval class for note pairs; code checks each, passes at 90%.",
+     "minutes": 5
     },
     {
      "id": "THEORY.14.03",
@@ -4345,7 +4766,8 @@
       "Gotham et al 2022, Open Music Theory, 'Pitch-Class Sets, Normal Order, and Transformations', pp. 656-658"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: put pitch-class sets in normal order on the clock face; code checks each answer."
+     "interaction": "C-QUIZ: put pitch-class sets in normal order on the clock face; code checks each answer.",
+     "minutes": 5
     },
     {
      "id": "THEORY.14.04",
@@ -4359,7 +4781,9 @@
       "Gotham et al 2022, Open Music Theory, 'Pitch-Class Sets, Normal Order, and Transformations', pp. 658-663"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: transpose and mirror sets on the clock face, then play them; code checks every note."
+     "interaction": "C-PIANO + C-QUIZ: transpose and mirror sets on the clock face, then play them; code checks every note.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.14.05",
@@ -4373,7 +4797,8 @@
       "Gotham et al 2022, Open Music Theory, 'Set Class and Prime Form', pp. 664-668"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: find the prime form and set-class name for given sets; code checks each."
+     "interaction": "C-QUIZ: find the prime form and set-class name for given sets; code checks each.",
+     "minutes": 5
     },
     {
      "id": "THEORY.14.06",
@@ -4387,7 +4812,8 @@
       "Gotham et al 2022, Open Music Theory, 'Analyzing with Set Theory (or not!)', pp. 669-672"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: split a passage into sets and name how they relate; code checks your sets, then you judge what the method misses."
+     "interaction": "C-ABX + C-QUIZ: split a passage into sets and name how they relate; code checks your sets, then you judge what the method misses.",
+     "minutes": 15
     },
     {
      "id": "THEORY.14.07",
@@ -4401,7 +4827,8 @@
       "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-677"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear 20th- and 21st-century passages and name the mode; code checks each answer."
+     "interaction": "C-ABX + C-QUIZ: hear 20th- and 21st-century passages and name the mode; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "THEORY.14.08",
@@ -4415,7 +4842,9 @@
       "Gotham et al 2022, Open Music Theory, 'Collections', pp. 680-681"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: improvise on all seven notes freely, without functional chords; code checks every note is in the collection."
+     "interaction": "C-PIANO: improvise on all seven notes freely, without functional chords; code checks every note is in the collection.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.14.09",
@@ -4430,7 +4859,9 @@
       "Gotham et al 2022, Open Music Theory, 'Collections', pp. 681-683"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play pentatonic and whole-tone collections and name them by ear; code checks notes and answers."
+     "interaction": "C-PIANO + C-QUIZ: play pentatonic and whole-tone collections and name them by ear; code checks notes and answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.14.10",
@@ -4444,7 +4875,9 @@
       "Gotham et al 2022, Open Music Theory, 'Collections', pp. 683-684"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play the three octatonic collections and say which one a passage uses; code checks both."
+     "interaction": "C-PIANO + C-QUIZ: play the three octatonic collections and say which one a passage uses; code checks both.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.14.11",
@@ -4458,7 +4891,9 @@
       "Gotham et al 2022, Open Music Theory, 'Collections', pp. 684-685"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play hexatonic and acoustic scales and name them by ear; code checks notes and answers."
+     "interaction": "C-PIANO + C-QUIZ: play hexatonic and acoustic scales and name them by ear; code checks notes and answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.14.12",
@@ -4472,7 +4907,8 @@
       "Gotham et al 2022, Open Music Theory, 'Collections', pp. 685-688"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then name the collection used in short examples; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then name the collection used in short examples; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.14.13",
@@ -4487,7 +4923,8 @@
       "Gotham et al 2022, Open Music Theory, 'Analyzing with Modes, Scales, and Collections', pp. 689-693"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: label the modes and collections in a real piece's passages; code checks labels, you judge what they mean."
+     "interaction": "C-ABX + C-QUIZ: label the modes and collections in a real piece's passages; code checks labels, you judge what they mean.",
+     "minutes": 15
     },
     {
      "id": "THEORY.14.14",
@@ -4501,7 +4938,9 @@
       "Gotham et al 2022, Open Music Theory, 'Basics of Twelve-Tone Theory', pp. 696-700"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: play a row, then its transposition, inversion, retrograde and retrograde inversion; code checks every note."
+     "interaction": "C-PIANO + C-QUIZ: play a row, then its transposition, inversion, retrograde and retrograde inversion; code checks every note.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.14.15",
@@ -4515,7 +4954,8 @@
       "Gotham et al 2022, Open Music Theory, 'Basics of Twelve-Tone Theory', pp. 700-703"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: fill in a twelve-tone matrix from a row; code marks each wrong cell."
+     "interaction": "C-QUIZ: fill in a twelve-tone matrix from a row; code marks each wrong cell.",
+     "minutes": 5
     },
     {
      "id": "THEORY.14.16",
@@ -4529,7 +4969,8 @@
       "Gotham et al 2022, Open Music Theory, 'Naming Conventions for Rows', pp. 704-710"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then label row forms as P, I, R and RI in two naming systems; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then label row forms as P, I, R and RI in two naming systems; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.14.17",
@@ -4543,7 +4984,8 @@
       "Gotham et al 2022, Open Music Theory, 'Row Properties', pp. 711-714"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then test rows for all-interval and invariance properties; code checks each answer."
+     "interaction": "C-READ + C-QUIZ: read the card, then test rows for all-interval and invariance properties; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "THEORY.14.18",
@@ -4557,7 +4999,8 @@
       "Gotham et al 2022, Open Music Theory, 'Row Properties', pp. 714-718"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then find hexachord pairs that fill the chromatic; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then find hexachord pairs that fill the chromatic; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.14.19",
@@ -4571,7 +5014,8 @@
       "Gotham et al 2022, Open Music Theory, 'Analysis Examples - Webern Op. 21 and 24', pp. 719-724"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-QUIZ: follow the row through the Op. 21 canon and label each form; code checks each label."
+     "interaction": "C-STAFF + C-QUIZ: follow the row through the Op. 21 canon and label each form; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "THEORY.14.20",
@@ -4585,7 +5029,8 @@
       "Gotham et al 2022, Open Music Theory, 'Analysis Examples - Webern Op. 21 and 24', pp. 725-729"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-QUIZ: find the three-note cells in the Op. 24 row and label them in the music; code checks each."
+     "interaction": "C-STAFF + C-QUIZ: find the three-note cells in the Op. 24 row and label them in the music; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.14.21",
@@ -4599,7 +5044,8 @@
       "Gotham et al 2022, Open Music Theory, 'Composing with Twelve Tones', pp. 730-741"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-ROLL: choose a row and write a short piece from it; code checks every row statement, you judge the music."
+     "interaction": "C-PROJECT + C-ROLL: choose a row and write a short piece from it; code checks every row statement, you judge the music.",
+     "minutes": 60
     },
     {
      "id": "THEORY.14.22",
@@ -4613,7 +5059,8 @@
       "Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', pp. 742-746"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE: read the card, then place key composers and works on a timeline; code checks the order."
+     "interaction": "C-READ + C-TIMELINE: read the card, then place key composers and works on a timeline; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "THEORY.14.23",
@@ -4628,7 +5075,8 @@
       "Gotham et al 2022, Open Music Theory, 'Twelve-Tone Music', pp. 696-741"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-RACK: build a row, pick four forms from its matrix and make a synth riff over a beat; code checks the rows, you judge the groove."
+     "interaction": "C-PROJECT + C-RACK: build a row, pick four forms from its matrix and make a synth riff over a beat; code checks the rows, you judge the groove.",
+     "minutes": 60
     }
    ]
   },
@@ -4648,7 +5096,8 @@
       "Gotham et al 2022, Open Music Theory, 'Texture', pp. 194-196"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear examples and label each monophony or heterophony; code checks each answer."
+     "interaction": "C-ABX + C-QUIZ: hear examples and label each monophony or heterophony; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "THEORY.15.02",
@@ -4662,7 +5111,8 @@
       "Gotham et al 2022, Open Music Theory, 'Texture', pp. 196-200"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear examples and label each homophony or polyphony; code checks each answer."
+     "interaction": "C-ABX + C-QUIZ: hear examples and label each homophony or polyphony; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "THEORY.15.03",
@@ -4676,7 +5126,9 @@
       "Allen 2018, ch. 25 'Texture & Density', pp. 215-219 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-CHORD + C-SPECTRUM: change a chord's note count and spread and watch the spectrum fill; code measures density, you judge the weight."
+     "interaction": "C-CHORD + C-SPECTRUM: change a chord's note count and spread and watch the spectrum fill; code measures density, you judge the weight.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "THEORY.15.04",
@@ -4690,7 +5142,8 @@
       "Gotham et al 2022, Open Music Theory, 'Core Principles of Orchestration', pp. 747-749"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then name doubling, blending or layering in examples; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then name doubling, blending or layering in examples; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.15.05",
@@ -4704,7 +5157,8 @@
       "Gotham et al 2022, Open Music Theory, 'Core Principles of Orchestration', pp. 749-753"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then mark where a melody passes from one sound to another; code checks each mark."
+     "interaction": "C-READ + C-QUIZ: read the card, then mark where a melody passes from one sound to another; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "THEORY.15.06",
@@ -4719,7 +5173,8 @@
       "Gotham et al 2022, Open Music Theory, 'Subtle Color Changes', pp. 754-755"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-ARRANGE: mark colour changes that end sections; code checks each marker within a bar."
+     "interaction": "C-ABX + C-ARRANGE: mark colour changes that end sections; code checks each marker within a bar.",
+     "minutes": 25
     },
     {
      "id": "THEORY.15.07",
@@ -4733,7 +5188,8 @@
       "Gotham et al 2022, Open Music Theory, 'Subtle Color Changes', pp. 755-760"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE: pair a sharp attack with a sustaining pad and draw a seamless swell; code checks the envelope shapes, you judge the blend."
+     "interaction": "C-RACK + C-CURVE: pair a sharp attack with a sustaining pad and draw a seamless swell; code checks the envelope shapes, you judge the blend.",
+     "minutes": 20
     },
     {
      "id": "THEORY.15.08",
@@ -4747,7 +5203,8 @@
       "Gotham et al 2022, Open Music Theory, 'Transcription from Piano', pp. 761-763"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then pick which layer of a piano texture goes to which instrument; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then pick which layer of a piano texture goes to which instrument; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.15.09",
@@ -4761,7 +5218,8 @@
       "Gotham et al 2022, Open Music Theory, 'Transcription from Piano', pp. 763-773"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-STUDIO: study worked arrangements, then arrange a short passage; code checks parts and ranges, you judge the colour."
+     "interaction": "C-PROJECT + C-STUDIO: study worked arrangements, then arrange a short passage; code checks parts and ranges, you judge the colour.",
+     "minutes": 60
     },
     {
      "id": "THEORY.15.10",
@@ -4775,7 +5233,8 @@
       "Huron 2016, Voice Leading, ch. 14 'Scene Setting', pp. 173-184"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the card, then predict which sounds will fuse into one scene or stand apart; code checks each."
+     "interaction": "C-READ + C-QUIZ: read the card, then predict which sounds will fuse into one scene or stand apart; code checks each.",
+     "minutes": 10
     },
     {
      "id": "THEORY.15.11",
@@ -4791,7 +5250,8 @@
       "Huron 2016, Voice Leading, ch. 8 'Types of Part-Writing', pp. 97-120"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-MIXER: give each part its own register, rhythm and role; code measures overlap between parts, you judge clarity."
+     "interaction": "C-STUDIO + C-MIXER: give each part its own register, rhythm and role; code measures overlap between parts, you judge clarity.",
+     "minutes": 25
     },
     {
      "id": "THEORY.15.12",
@@ -4807,7 +5267,8 @@
       "Gotham et al 2022, Open Music Theory, 'Orchestration', pp. 747-773"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-STUDIO: arrange a piano piece into three or four synth parts; code checks notes, ranges and one colour change, you judge roles."
+     "interaction": "C-PROJECT + C-STUDIO: arrange a piano piece into three or four synth parts; code checks notes, ranges and one colour change, you judge roles.",
+     "minutes": 90
     }
    ]
   },
@@ -4829,7 +5290,8 @@
       "Allen 2018, ch. 2.1-2.4 'Why Do We Care About Pianos? ... Navigating The Keyboard', pp. 19-22 (in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL: find C and middle C in the piano roll and draw notes on named keys; code checks each row."
+     "interaction": "C-ROLL: find C and middle C in the piano roll and draw notes on named keys; code checks each row.",
+     "minutes": 15
     },
     {
      "id": "THEORY.16.02",
@@ -4844,7 +5306,8 @@
       "Allen 2018, ch. 2.5-2.6 'Semi-Tones; Black and White Keys', pp. 22-25 (in the preview)"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-QUIZ: count rows to draw given intervals above a note; code checks the semitones."
+     "interaction": "C-ROLL + C-QUIZ: count rows to draw given intervals above a note; code checks the semitones.",
+     "minutes": 15
     },
     {
      "id": "THEORY.16.03",
@@ -4859,7 +5322,8 @@
       "Allen 2018, ch. 6.3-6.5 'The Key as a Template; The Pattern of a Key', pp. 58-67 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL: mark the seven rows of a key, then write a melody only on them; code flags any note off the key."
+     "interaction": "C-ROLL: mark the seven rows of a key, then write a melody only on them; code flags any note off the key.",
+     "minutes": 15
     },
     {
      "id": "THEORY.16.04",
@@ -4874,7 +5338,8 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3 (writing to a scale with the fold)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL: turn on the scale tool or fold and write a riff; code checks every note is in the key."
+     "interaction": "C-ROLL: turn on the scale tool or fold and write a riff; code checks every note is in the key.",
+     "minutes": 15
     },
     {
      "id": "THEORY.16.05",
@@ -4889,7 +5354,8 @@
       "Allen 2018, ch. 9.5 'Producing with the Diatonic Chord Progression', pp. 99-102 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-CHORD: draw major, minor and diminished triads and sevenths in a key; code names each chord."
+     "interaction": "C-ROLL + C-CHORD: draw major, minor and diminished triads and sevenths in a key; code names each chord.",
+     "minutes": 20
     },
     {
      "id": "THEORY.16.06",
@@ -4904,7 +5370,8 @@
       "Allen 2018, ch. 10.4 'Producing with Inversions', pp. 108-112 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-CHORD: move chord notes by an octave so a progression moves less; code measures total movement, passes under a target."
+     "interaction": "C-ROLL + C-CHORD: move chord notes by an octave so a progression moves less; code measures total movement, passes under a target.",
+     "minutes": 20
     },
     {
      "id": "THEORY.16.07",
@@ -4919,7 +5386,8 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3; track I lesson I12"
      ],
      "status": "partly",
-     "interaction": "C-ROLL: write a bass line from each chord's root, then shape its rhythm; code checks each note against the chords."
+     "interaction": "C-ROLL: write a bass line from each chord's root, then shape its rhythm; code checks each note against the chords.",
+     "minutes": 15
     },
     {
      "id": "THEORY.16.08",
@@ -4936,7 +5404,8 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "partly",
-     "interaction": "C-ROLL: add fifths and octave jumps to a root bass line; code checks every note is a root, fifth or octave."
+     "interaction": "C-ROLL: add fifths and octave jumps to a root bass line; code checks every note is a root, fifth or octave.",
+     "minutes": 15
     },
     {
      "id": "THEORY.16.09",
@@ -4952,7 +5421,8 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-GRID: place bass notes between kicks or with them on purpose; code shows the overlaps, you judge the low end."
+     "interaction": "C-ROLL + C-GRID: place bass notes between kicks or with them on purpose; code shows the overlaps, you judge the low end.",
+     "minutes": 20
     },
     {
      "id": "THEORY.16.10",
@@ -4968,7 +5438,8 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-GRID: push bass notes off the beat with tresillo and anticipations; code checks each note start."
+     "interaction": "C-ROLL + C-GRID: push bass notes off the beat with tresillo and anticipations; code checks each note start.",
+     "minutes": 20
     },
     {
      "id": "THEORY.16.11",
@@ -4983,7 +5454,8 @@
       "Patchwalk docs/CURRICULUM.md, Ideas track X3"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-ROLL: write a riff and sweep the filter shut; code checks the notes, you judge whether rhythm and shape still read."
+     "interaction": "C-RACK + C-ROLL: write a riff and sweep the filter shut; code checks the notes, you judge whether rhythm and shape still read.",
+     "minutes": 20
     },
     {
      "id": "THEORY.16.12",
@@ -4997,7 +5469,8 @@
       "Allen 2018, ch. 21.1-21.3 'Arpeggios; Automatic Arpeggiators; Arpeggiated Inversions', pp. 188-192 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-RACK: draw an arpeggio by hand, then set the arpeggiator to match, including inversions; code compares them note by note."
+     "interaction": "C-ROLL + C-RACK: draw an arpeggio by hand, then set the arpeggiator to match, including inversions; code compares them note by note.",
+     "minutes": 20
     },
     {
      "id": "THEORY.16.13",
@@ -5011,7 +5484,8 @@
       "Allen 2018, ch. 21.4-21.6 'Steady Rhythm; Alternating Bass Note Rhythms; Other Standard Patterns', pp. 193-194 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL: turn block chords into steady pulses and alternating-bass patterns; code checks each pattern's notes and rhythm."
+     "interaction": "C-ROLL: turn block chords into steady pulses and alternating-bass patterns; code checks each pattern's notes and rhythm.",
+     "minutes": 15
     },
     {
      "id": "THEORY.16.14",
@@ -5027,7 +5501,8 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I15"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL: hold one bass note while the chords change above it; code checks the pedal stays put and the chords move."
+     "interaction": "C-ROLL: hold one bass note while the chords change above it; code checks the pedal stays put and the chords move.",
+     "minutes": 15
     },
     {
      "id": "THEORY.16.15",
@@ -5041,7 +5516,8 @@
       "Snoman 2009, Dance Music Manual, ch. 10 'Music Theory', 'Creating Groove', pp. 219-221"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-ABX: vary velocities and nudge notes so a part feels played; code shows the spread, you compare with the robotic version."
+     "interaction": "C-ROLL + C-ABX: vary velocities and nudge notes so a part feels played; code shows the spread, you compare with the robotic version.",
+     "minutes": 20
     },
     {
      "id": "THEORY.16.16",
@@ -5056,7 +5532,8 @@
       "Gotham et al 2022, Open Music Theory, 'Four-Chord Schemas', pp. 612-618"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-QUIZ: move stock progressions into new keys in major and minor and name each; code checks notes and names."
+     "interaction": "C-ROLL + C-QUIZ: move stock progressions into new keys in major and minor and name each; code checks notes and names.",
+     "minutes": 15
     },
     {
      "id": "THEORY.16.17",
@@ -5074,7 +5551,8 @@
       "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 626-633"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-ROLL: write chords, a syncopated pedal bass and a five-note hook in a minor mode; code checks key and pedal, you judge the vibe."
+     "interaction": "C-PROJECT + C-ROLL: write chords, a syncopated pedal bass and a five-note hook in a minor mode; code checks key and pedal, you judge the vibe.",
+     "minutes": 60
     },
     {
      "id": "THEORY.16.18",
@@ -5091,7 +5569,8 @@
       "Allen 2018, ch. 2 to 21 'Music Theory for Electronic Music Producers', pp. 18-194 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-QUIZ: from a blank clip, set a key and write a progression, bass line and arpeggio; code checks every note against key and chords."
+     "interaction": "C-ROLL + C-QUIZ: from a blank clip, set a key and write a progression, bass line and arpeggio; code checks every note against key and chords.",
+     "minutes": 15
     }
    ]
   }

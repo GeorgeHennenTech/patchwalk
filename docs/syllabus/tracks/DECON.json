@@ -24,7 +24,8 @@
       "Snoman 2009, ch. 4 Programming Theory, pp. 80-81"
      ],
      "status": "partly",
-     "interaction": "C-READ, C-FLOW: a finished sound is shown as blocks lighting up one decision at a time; checked by a put-in-order question (C-QUIZ)."
+     "interaction": "C-READ, C-FLOW: a finished sound is shown as blocks lighting up one decision at a time; checked by a put-in-order question (C-QUIZ).",
+     "minutes": 10
     },
     {
      "id": "DECON.1.02",
@@ -40,7 +41,8 @@
       "Farnell 2010, '6.5 Analytic Listening, Component Analysis, Signal Listening', pp. 106-107"
      ],
      "status": "partly",
-     "interaction": "C-ABX, C-QUIZ: the learner hears a probe preset, tags it (bright or dark, short or long, moving or still, wide or narrow); the app compares the tags with the analyser's readings and shows which were right."
+     "interaction": "C-ABX, C-QUIZ: the learner hears a probe preset, tags it (bright or dark, short or long, moving or still, wide or narrow); the app compares the tags with the analyser's readings and shows which were right.",
+     "minutes": 15
     },
     {
      "id": "DECON.1.03",
@@ -55,7 +57,8 @@
       "Snoman 2009, 'Programming new timbres', pp. 122-123"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-FLOW: a probe preset is loaded in the browser; the learner clicks each block to see its reading; checked by label-the-diagram (C-QUIZ) against the probe's known settings."
+     "interaction": "C-RECIPE, C-FLOW: a probe preset is loaded in the browser; the learner clicks each block to see its reading; checked by label-the-diagram (C-QUIZ) against the probe's known settings.",
+     "minutes": 25
     },
     {
      "id": "DECON.1.04",
@@ -67,7 +70,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-READ, C-QUIZ: a probe preset with an unmatched module is shown with the analyser's 'nearest match' flag; checked by picking which readings are exact and which are approximate."
+     "interaction": "C-READ, C-QUIZ: a probe preset with an unmatched module is shown with the analyser's 'nearest match' flag; checked by picking which readings are exact and which are approximate.",
+     "minutes": 10
     },
     {
      "id": "DECON.1.05",
@@ -82,7 +86,8 @@
       "Snoman 2009, 'Programming theory', p. 81"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-QUIZ: the learner puts shuffled steps of a probe preset in order, then plays the steps; the app checks the order and shows the score rising stage by stage."
+     "interaction": "C-RECIPE, C-QUIZ: the learner puts shuffled steps of a probe preset in order, then plays the steps; the app checks the order and shows the score rising stage by stage.",
+     "minutes": 20
     },
     {
      "id": "DECON.1.06",
@@ -97,7 +102,8 @@
       "Pejrolo and Metcalfe 2017, 'Oscillator (VCO): sine and sawtooth', pp. 53-57"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-RACK: the synth is reset to one oscillator with only the source modules unlocked; checked by matching the probe's source alone (C-MATCH) before anything else opens."
+     "interaction": "C-RECIPE, C-RACK: the synth is reset to one oscillator with only the source modules unlocked; checked by matching the probe's source alone (C-MATCH) before anything else opens.",
+     "minutes": 30
     },
     {
      "id": "DECON.1.07",
@@ -114,7 +120,8 @@
       "Puckette 2006, 'Fourier analysis of non-periodic signals', pp. 269-274"
      ],
      "status": "partly",
-     "interaction": "C-MATCH, C-ABX, C-SPECTRO: the learner A/Bs rebuilds that score high and low and sees the score split into spectrum, envelope and pitch parts; checked by predicting which part a change will move."
+     "interaction": "C-MATCH, C-ABX, C-SPECTRO: the learner A/Bs rebuilds that score high and low and sees the score split into spectrum, envelope and pitch parts; checked by predicting which part a change will move.",
+     "minutes": 20
     },
     {
      "id": "DECON.1.08",
@@ -129,7 +136,8 @@
       "Snoman 2009, ch. 4 Programming Theory (introduction), pp. 77-79"
      ],
      "status": "partly",
-     "interaction": "C-MATCH, C-ABX: pairs are built so the score and the ear disagree; the learner judges by ear first, then sees the score and the reason; code reports, the learner decides, and the lesson says so."
+     "interaction": "C-MATCH, C-ABX: pairs are built so the score and the ear disagree; the learner judges by ear first, then sees the score and the reason; code reports, the learner decides, and the lesson says so.",
+     "minutes": 20
     },
     {
      "id": "DECON.1.09",
@@ -141,7 +149,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-READ, C-QUIZ: the learner sorts sentences into 'says what the setting does' and 'guesses what someone meant'; checked by the sort."
+     "interaction": "C-READ, C-QUIZ: the learner sorts sentences into 'says what the setting does' and 'guesses what someone meant'; checked by the sort.",
+     "minutes": 10
     },
     {
      "id": "DECON.1.10",
@@ -154,7 +163,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-RECIPE, C-READ: the app fills in the settings for each step; the learner writes the 'why' lines; code checks every step has a setting and a reason, and the learner judges the wording."
+     "interaction": "C-RECIPE, C-READ: the app fills in the settings for each step; the learner writes the 'why' lines; code checks every step has a setting and a reason, and the learner judges the wording.",
+     "minutes": 20
     },
     {
      "id": "DECON.1.11",
@@ -166,7 +176,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-READ, C-QUIZ: checked by a short sort of things that may and may not leave the learner's machine."
+     "interaction": "C-READ, C-QUIZ: checked by a short sort of things that may and may not leave the learner's machine.",
+     "minutes": 10
     },
     {
      "id": "DECON.1.12",
@@ -180,7 +191,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-PROJECT, C-RECIPE, C-MATCH: code checks the order of steps, the final match score and that the card is complete; the learner judges whether it sounds the same."
+     "interaction": "C-PROJECT, C-RECIPE, C-MATCH: code checks the order of steps, the final match score and that the card is complete; the learner judges whether it sounds the same.",
+     "minutes": 90
     }
    ]
   },
@@ -206,7 +218,8 @@
       "Puckette 2006, 'Periodic signals', pp. 12-15"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SPECTRUM, C-METER: three bass presets are split into sub and everything above; the learner mutes each part and answers which carries the pitch and which the character (C-QUIZ)."
+     "interaction": "C-RECIPE, C-SPECTRUM, C-METER: three bass presets are split into sub and everything above; the learner mutes each part and answers which carries the pitch and which the character (C-QUIZ).",
+     "minutes": 25
     },
     {
      "id": "DECON.2.02",
@@ -223,7 +236,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then tunes the octave, adds the edge (drive or a second harmonic), sets attack and release against clicks, and checks mono on the correlation meter (C-METER); each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then tunes the octave, adds the edge (drive or a second harmonic), sets attack and release against clicks, and checks mono on the correlation meter (C-METER); each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.03",
@@ -243,7 +257,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch envelope, sets the length, turns on glide, then saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch envelope, sets the length, turns on glide, then saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.04",
@@ -263,7 +278,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the detuned second voice, unison count and spread, the filter, drive, then the sub split (C-SPECTRO shows the beating); each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the detuned second voice, unison count and spread, the filter, drive, then the sub split (C-SPECTRO shows the beating); each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.05",
@@ -283,7 +299,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the low-pass, resonance, filter envelope amount and decay, velocity-to-cutoff accents, then glide on overlapped notes; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the low-pass, resonance, filter envelope amount and decay, velocity-to-cutoff accents, then glide on overlapped notes; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.06",
@@ -303,7 +320,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the filter, the synced LFO, its shape, its depth, then a macro that changes the rate; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the filter, the synced LFO, its shape, its depth, then a macro that changes the rate; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.07",
@@ -323,7 +341,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the FM or warp source, the fast modulation, the filter or vowel peak it moves, then distortion and a high-pass to clear the low end; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the FM or warp source, the fast modulation, the filter or vowel peak it moves, then distortion and a high-pass to clear the low end; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.08",
@@ -343,7 +362,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the modulator at the analysed ratio, the FM amount, an envelope on that amount, then a filter; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the modulator at the analysed ratio, the FM amount, an envelope on that amount, then a filter; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.09",
@@ -363,7 +383,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then picks the wave, sets the low-pass, the filter envelope's decay and amount, mono retrigger, then velocity to cutoff; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then picks the wave, sets the low-pass, the filter envelope's decay and amount, mono retrigger, then velocity to cutoff; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.10",
@@ -381,7 +402,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a plain table (our own, not the preset's), then sets the starting position, adds an envelope or LFO on position, then warp; the analyser shows the preset's table only as a picture to match by ear, never copied; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a plain table (our own, not the preset's), then sets the starting position, adds an envelope or LFO on position, then warp; the analyser shows the preset's table only as a picture to match by ear, never copied; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.11",
@@ -399,7 +421,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine for the sub and a saw for the mid, then sets the sub, high-passes the mid above it, aligns phase, and checks mono below the split; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine for the sub and a saw for the mid, then sets the sub, high-passes the mid above it, aligns phase, and checks mono below the split; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.12",
@@ -417,7 +440,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine or triangle, then sets the wave, a low cutoff, a soft attack and short release, then gentle saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine or triangle, then sets the wave, a low cutoff, a soft attack and short release, then gentle saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.2.13",
@@ -432,7 +456,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-QUIZ, C-ABX: by-ear questions on unseen bass presets; code checks against the analyser's readings."
+     "interaction": "C-QUIZ, C-ABX: by-ear questions on unseen bass presets; code checks against the analyser's readings.",
+     "minutes": 15
     }
    ]
   },
@@ -456,7 +481,8 @@
       "Snoman 2009, ch. 4 Programming Leads, pp. 109-111"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SPECTRUM: three lead presets are played over the same loop; the learner marks where each sits in the spectrum and which part makes it audible (C-QUIZ)."
+     "interaction": "C-RECIPE, C-SPECTRUM: three lead presets are played over the same loop; the learner marks where each sits in the spectrum and which part makes it audible (C-QUIZ).",
+     "minutes": 25
     },
     {
      "id": "DECON.3.02",
@@ -477,7 +503,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then picks and mixes the waves, sets the low-pass, the filter envelope, mono and legato, glide time, then pitch-bend range and vibrato on the wheel; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then picks and mixes the waves, sets the low-pass, the filter envelope, mono and legato, glide time, then pitch-bend range and vibrato on the wheel; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.3.03",
@@ -497,7 +524,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds unison voices, detune, stereo spread, a high-pass, then chorus and reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds unison voices, detune, stereo spread, a high-pass, then chorus and reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.3.04",
@@ -515,7 +543,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a square, then sets the pulse width, a gentle low-pass, an LFO on width, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a square, then sets the pulse width, a gentle low-pass, an LFO on width, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.3.05",
@@ -535,7 +564,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then turns on sync, sets the sync amount, sweeps it with an envelope or LFO, then distortion; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then turns on sync, sets the sync amount, sweeps it with an envelope or LFO, then distortion; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.3.06",
@@ -553,7 +583,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds a touch of triangle or drive, the attack, delayed vibrato, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds a touch of triangle or drive, the attack, delayed vibrato, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.3.07",
@@ -571,7 +602,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine or triangle, then adds filtered noise on the amp envelope, the wheel route, delayed vibrato, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine or triangle, then adds filtered noise on the amp envelope, the wheel route, delayed vibrato, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.3.08",
@@ -589,7 +621,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the vowel filter, picks the vowel, moves it with an envelope or LFO, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the vowel filter, picks the vowel, moves it with an envelope or LFO, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.3.09",
@@ -609,7 +642,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the source, the filter, the distortion type and drive, then the filter after it; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the source, the filter, the distortion type and drive, then the filter after it; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.3.10",
@@ -626,7 +660,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw or square, then sets resonance, the filter envelope, accents, glide, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw or square, then sets resonance, the filter envelope, accents, glide, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.3.11",
@@ -641,7 +676,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-QUIZ, C-ABX, C-SPECTRUM: by-ear and by-spectrum questions; code checks against the recipes' readings."
+     "interaction": "C-QUIZ, C-ABX, C-SPECTRUM: by-ear and by-spectrum questions; code checks against the recipes' readings.",
+     "minutes": 15
     }
    ]
   },
@@ -667,7 +703,8 @@
       "Pejrolo and Metcalfe 2017, 'Envelope generators', pp. 71-73"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SPECTRO: three presets are shown as spectrograms; the learner marks where the brightness falls and picks which module makes it (C-QUIZ)."
+     "interaction": "C-RECIPE, C-SPECTRO: three presets are shown as spectrograms; the learner marks where the brightness falls and picks which module makes it (C-QUIZ).",
+     "minutes": 25
     },
     {
      "id": "DECON.4.02",
@@ -684,7 +721,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the low-pass, filter envelope decay and amount, amp decay, resonance, then velocity to envelope; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the low-pass, filter envelope decay and amount, amp decay, resonance, then velocity to envelope; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.4.03",
@@ -701,7 +739,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the pluck recipe, then adds the delay time from the tempo, feedback, a filter on the echoes, then stereo; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the pluck recipe, then adds the delay time from the tempo, feedback, a filter on the echoes, then stereo; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.4.04",
@@ -719,7 +758,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the modulator ratio, an envelope on the FM amount, velocity to amount, then tremolo or chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the modulator ratio, an envelope on the FM amount, velocity to amount, then tremolo or chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.4.05",
@@ -737,7 +777,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the harmonic layers and their levels, an on-off envelope, key click, then vibrato or rotary; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the harmonic layers and their levels, an on-off envelope, key click, then vibrato or rotary; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.4.06",
@@ -755,7 +796,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds FM at a non-whole ratio, a long decay, a faster decay on the FM amount, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds FM at a non-whole ratio, a long decay, a faster decay on the FM amount, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.4.07",
@@ -771,7 +813,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the FM ratio, a short amount envelope, a short amp decay, then a little room; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the FM ratio, a short amount envelope, a short amp decay, then a little room; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.4.08",
@@ -787,7 +830,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a noise burst, then adds the tuned loop, its feedback, the damping filter, then the body; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a noise burst, then adds the tuned loop, its feedback, the damping filter, then the body; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.4.09",
@@ -803,7 +847,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the pluck recipe, then sets the arpeggiator rate, pattern, gate length, swing, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the pluck recipe, then sets the arpeggiator rate, pattern, gate length, swing, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.4.10",
@@ -821,7 +866,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the ring modulator, the second tone's pitch, a short decay, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the ring modulator, the second tone's pitch, a short decay, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.4.11",
@@ -835,7 +881,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-QUIZ, C-SPECTRO: by-ear and by-picture questions on unseen presets; code checks against the analyser's readings."
+     "interaction": "C-QUIZ, C-SPECTRO: by-ear and by-picture questions on unseen presets; code checks against the analyser's readings.",
+     "minutes": 15
     }
    ]
   },
@@ -861,7 +908,8 @@
       "Pejrolo and Metcalfe 2017, 'Envelope generators', pp. 71-73"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-FLOW: three pad presets are played under a loop; the learner mutes width, movement and release in turn and says which one the pad needs most (C-QUIZ)."
+     "interaction": "C-RECIPE, C-FLOW: three pad presets are played under a loop; the learner mutes width, movement and release in turn and says which one the pad needs most (C-QUIZ).",
+     "minutes": 25
     },
     {
      "id": "DECON.5.02",
@@ -879,7 +927,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds unison and detune, the low-pass, slow amp envelope, then chorus and reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds unison and detune, the low-pass, slow amp envelope, then chorus and reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.5.03",
@@ -895,7 +944,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the second detuned saw, the attack, delayed vibrato, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the second detuned saw, the attack, delayed vibrato, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.5.04",
@@ -912,7 +962,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a plain table (our own), then adds slow movement on position, filter and pan one at a time, sets rates that do not line up, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a plain table (our own), then adds slow movement on position, filter and pan one at a time, sets rates that do not line up, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.5.05",
@@ -930,7 +981,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the pad, adds the phaser or flanger, its rate, feedback, then stereo; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the pad, adds the phaser or flanger, its rate, feedback, then stereo; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.5.06",
@@ -948,7 +1000,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds unison, the vowel filter, a slow vowel movement, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds unison, the vowel filter, a slow vowel movement, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.5.07",
@@ -966,7 +1019,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a plain table (our own), then adds the position scan, the filter, distortion, then width; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a plain table (our own), then adds the position scan, the filter, distortion, then width; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.5.08",
@@ -984,7 +1038,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the warm pad recipe, then adds a synced LFO or step shape on volume, its pattern, smoothing, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the warm pad recipe, then adds a synced LFO or step shape on volume, its pattern, smoothing, then delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.5.09",
@@ -1002,7 +1057,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then picks the noise colour, a band-pass, resonance, a slow sweep, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then picks the noise colour, a band-pass, resonance, a slow sweep, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.5.10",
@@ -1020,7 +1076,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a recording the learner made, then sets grain size, density, position spray, pitch spread, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a recording the learner made, then sets grain size, density, position spray, pitch spread, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.5.11",
@@ -1037,7 +1094,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine and a saw, then adds a slow LFO on filter, a slower one on its rate, movement on pan and table, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine and a saw, then adds a slow LFO on filter, a slower one on its rate, movement on pan and table, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.5.12",
@@ -1051,7 +1109,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-QUIZ, C-SPECTRO: by-ear questions with the spectrogram as a hint; code checks against the analyser's routings."
+     "interaction": "C-QUIZ, C-SPECTRO: by-ear questions with the spectrogram as a hint; code checks against the analyser's routings.",
+     "minutes": 15
     }
    ]
   },
@@ -1077,7 +1136,8 @@
       "Puckette 2006, 'Subtractive synthesis', p. 250"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SPECTRO: two stab and two brass presets are shown in their first half second; the learner marks what changes first (C-QUIZ)."
+     "interaction": "C-RECIPE, C-SPECTRO: two stab and two brass presets are shown in their first half second; the learner marks what changes first (C-QUIZ).",
+     "minutes": 25
     },
     {
      "id": "DECON.6.02",
@@ -1095,7 +1155,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the chord voicing, amp decay, filter envelope, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then sets the chord voicing, amp decay, filter envelope, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.6.03",
@@ -1112,7 +1173,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the chord stab recipe, then adds the delay, feedback, the filter in the loop, then a throw on a macro; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the chord stab recipe, then adds the delay, feedback, the filter in the loop, then a throw on a macro; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.6.04",
@@ -1130,7 +1192,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the filter, an envelope on cutoff that tracks the amp, a slight pitch scoop, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the filter, an envelope on cutoff that tracks the amp, a slight pitch scoop, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.6.05",
@@ -1148,7 +1211,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the brass stab recipe, then slows the attacks, routes pressure or the wheel to cutoff and level, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the brass stab recipe, then slows the attacks, routes pressure or the wheel to cutoff and level, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.6.06",
@@ -1166,7 +1230,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds detuned voices, pulse or warp movement, a pitch envelope dip, glide, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds detuned voices, pulse or warp movement, a pitch envelope dip, glide, then chorus; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.6.07",
@@ -1184,7 +1249,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the chord-shape oscillators, unison and detune, a short envelope, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the chord-shape oscillators, unison and detune, a short envelope, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.6.08",
@@ -1201,7 +1267,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the chord stab recipe, then adds an attack layer, a body layer, an air layer, then balances and glues them; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the chord stab recipe, then adds an attack layer, a body layer, an air layer, then balances and glues them; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.6.09",
@@ -1215,7 +1282,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-QUIZ, C-ABX: by-ear questions; code checks against the analyser's envelope readings."
+     "interaction": "C-QUIZ, C-ABX: by-ear questions; code checks against the analyser's envelope readings.",
+     "minutes": 15
     }
    ]
   },
@@ -1241,7 +1309,8 @@
       "Snoman 2009, ch. 4 Rising Speed/Filter FX, pp. 120"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SPECTRO: three transition presets are drawn as curves of pitch, brightness and level; the learner matches each curve to its sound (C-QUIZ)."
+     "interaction": "C-RECIPE, C-SPECTRO: three transition presets are drawn as curves of pitch, brightness and level; the learner matches each curve to its sound (C-QUIZ).",
+     "minutes": 25
     },
     {
      "id": "DECON.7.02",
@@ -1257,7 +1326,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the filter, the sweep's length in bars, its curve, the level rise, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the filter, the sweep's length in bars, its curve, the level rise, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.7.03",
@@ -1275,7 +1345,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the pitch rise, its length and curve, unison, then the filter; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the pitch rise, its length and curve, unison, then the filter; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.7.04",
@@ -1291,7 +1362,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the falling filter, the falling pitch, the fade, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the falling filter, the falling pitch, the fade, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.7.05",
@@ -1308,7 +1380,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch-dropping low layer, a noise burst, the tail, then compression; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch-dropping low layer, a noise burst, the tail, then compression; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.7.06",
@@ -1322,7 +1395,8 @@
      "sources": [],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then sets the start and end pitch, the fall's curve and length, then saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then sets the start and end pitch, the fall's curve and length, then saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.7.07",
@@ -1340,7 +1414,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw chord, then adds the filter, its sweep length, resonance, then a synced curve; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw chord, then adds the filter, its sweep length, resonance, then a synced curve; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.7.08",
@@ -1356,7 +1431,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the band-pass movement, the level curve, the pan, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the band-pass movement, the level curve, the pan, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.7.09",
@@ -1372,7 +1448,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch envelope, its depth and decay, then a short delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch envelope, its depth and decay, then a short delay; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.7.10",
@@ -1389,7 +1466,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine or square, then adds the pitch LFO, its rate on a macro, the delay, then feedback; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine or square, then adds the pitch LFO, its rate on a macro, the delay, then feedback; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.7.11",
@@ -1406,7 +1484,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the impact recipe, then bounces the hit, adds reverb, reverses it, then lines up its end with the downbeat; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the impact recipe, then bounces the hit, adds reverb, reverses it, then lines up its end with the downbeat; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.7.12",
@@ -1420,7 +1499,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-PROJECT, C-STUDIO: code checks the lengths in bars, the pitch against the key and that the hit lands on the downbeat; the learner judges whether they belong together."
+     "interaction": "C-PROJECT, C-STUDIO: code checks the lengths in bars, the pitch against the key and that the hit lands on the downbeat; the learner judges whether they belong together.",
+     "minutes": 60
     }
    ]
   },
@@ -1445,7 +1525,8 @@
       "Snoman 2009, ch. 4 Programming Drums, pp. 92-93"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SCOPE: three drum presets are frozen on the scope; the learner marks the click, the body and the tail (C-QUIZ)."
+     "interaction": "C-RECIPE, C-SCOPE: three drum presets are frozen on the scope; the learner marks the click, the body and the tail (C-QUIZ).",
+     "minutes": 25
     },
     {
      "id": "DECON.8.02",
@@ -1462,7 +1543,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch envelope's depth and time, the amp decay, then saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch envelope's depth and time, the amp decay, then saturation; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.8.03",
@@ -1478,7 +1560,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the synth kick recipe, then adds the click layer, its length and filter, then the balance with the body; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the synth kick recipe, then adds the click layer, its length and filter, then the balance with the body; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.8.04",
@@ -1494,7 +1577,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch drop, the noise layer, its filter, both decays, then a short room; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the pitch drop, the noise layer, its filter, both decays, then a short room; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.8.05",
@@ -1510,7 +1594,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the band-pass, the repeated bursts, the tail, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the band-pass, the repeated bursts, the tail, then reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.8.06",
@@ -1526,7 +1611,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the high-pass, the decay for closed, the decay for open, then choke; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from white noise, then adds the high-pass, the decay for closed, the decay for open, then choke; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.8.07",
@@ -1540,7 +1626,8 @@
      "sources": [],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a square, then adds the mismatched tones, the band-pass, the decay, then a high shelf; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a square, then adds the mismatched tones, the band-pass, the decay, then a high shelf; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.8.08",
@@ -1556,7 +1643,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then sets the pitch, the fall, the decay, then a little noise; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then sets the pitch, the fall, the decay, then a little noise; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.8.09",
@@ -1572,7 +1660,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the modulator ratio, a very short amount envelope, the amp decay, then a short room; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the modulator ratio, a very short amount envelope, the amp decay, then a short room; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.8.10",
@@ -1588,7 +1677,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds a very fast pitch fall, a tiny decay, bit reduction, then panning per hit; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds a very fast pitch fall, a tiny decay, bit reduction, then panning per hit; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.8.11",
@@ -1602,7 +1692,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-PROJECT, C-GRID: code checks each hit's length, the kick's tuning against a set key and that nothing clips; the learner judges the groove."
+     "interaction": "C-PROJECT, C-GRID: code checks each hit's length, the kick's tuning against a set key and that nothing clips; the learner judges the groove.",
+     "minutes": 60
     }
    ]
   },
@@ -1627,7 +1718,8 @@
       "Roads 2001, 5 'Synthesis and transformation', pp. 182-183"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-FLOW: a resampled preset is shown as passes; the learner plays each pass and says what it added (C-QUIZ)."
+     "interaction": "C-RECIPE, C-FLOW: a resampled preset is shown as passes; the learner plays each pass and says what it added (C-QUIZ).",
+     "minutes": 25
     },
     {
      "id": "DECON.9.02",
@@ -1643,7 +1735,8 @@
      "sources": [],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the growl bass recipe, then bounces it, re-pitches the bounce, adds distortion and a filter, then bounces again; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from the growl bass recipe, then bounces it, re-pitches the bounce, adds distortion and a filter, then bounces again; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.9.03",
@@ -1661,7 +1754,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the vowel filter, a vowel path on an envelope or LFO, its speed, then distortion; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the vowel filter, a vowel path on an envelope or LFO, its speed, then distortion; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.9.04",
@@ -1679,7 +1773,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the vowel filter, a fast envelope from one vowel to another, then drive; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds the vowel filter, a fast envelope from one vowel to another, then drive; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.9.05",
@@ -1696,7 +1791,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds a second layer, the comb filter, its pitch tracking, two stages of distortion, then a high-pass; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds a second layer, the comb filter, its pitch tracking, two stages of distortion, then a high-pass; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.9.06",
@@ -1713,7 +1809,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a held note, then adds the slice length, the repeat rate, the shortening, then a gate; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a held note, then adds the slice length, the repeat rate, the shortening, then a gate; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.9.07",
@@ -1731,7 +1828,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds bit reduction, sample-rate reduction, a filter after, then a dry/wet balance; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a saw, then adds bit reduction, sample-rate reduction, a filter after, then a dry/wet balance; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.9.08",
@@ -1748,7 +1846,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a short loop, then adds the slow-down length, its curve, then a filter that closes with it; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a short loop, then adds the slow-down length, its curve, then a filter that closes with it; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.9.09",
@@ -1766,7 +1865,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds random pitch steps, resonance, a short decay, then delay and reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds random pitch steps, resonance, a short decay, then delay and reverb; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.9.10",
@@ -1784,7 +1884,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a recording the learner made, then sets grain size, position jumps, pitch spread, density changes, then panning; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a recording the learner made, then sets grain size, position jumps, pitch spread, density changes, then panning; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.9.11",
@@ -1800,7 +1901,8 @@
      ],
      "status": "needs-source",
      "preset": "owner to supply",
-     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the inharmonic ratio, slow movement of the ratio, then a moving filter; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed."
+     "interaction": "C-RECIPE, C-MATCH, C-SPECTRUM: starts from a sine, then adds the inharmonic ratio, slow movement of the ratio, then a moving filter; each step shows what changed, before and after, and the match score against the owner's preset; passes when the final score reaches the target set when the preset is analysed.",
+     "minutes": 30
     },
     {
      "id": "DECON.9.12",
@@ -1814,7 +1916,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-QUIZ, C-ABX: by-ear questions; code checks against the analyser's readings and the owner's notes on the passes."
+     "interaction": "C-QUIZ, C-ABX: by-ear questions; code checks against the analyser's readings and the owner's notes on the passes.",
+     "minutes": 15
     }
    ]
   },
@@ -1839,7 +1942,8 @@
       "Snoman 2009, 'Programming new timbres', pp. 123-125"
      ],
      "status": "partly",
-     "interaction": "C-READ, C-QUIZ: checked by a put-in-order question on what to listen for at each stage."
+     "interaction": "C-READ, C-QUIZ: checked by a put-in-order question on what to listen for at each stage.",
+     "minutes": 10
     },
     {
      "id": "DECON.10.02",
@@ -1856,7 +1960,8 @@
       "Puckette 2006, 'Periodic signals', pp. 12-15"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM, C-MATCH: the learner picks a source and its octave; code scores the spectrum match of that source alone."
+     "interaction": "C-SPECTRUM, C-MATCH: the learner picks a source and its octave; code scores the spectrum match of that source alone.",
+     "minutes": 20
     },
     {
      "id": "DECON.10.03",
@@ -1872,7 +1977,8 @@
       "Moore 2012, ch. 8, '2B Time-varying Patterns', pp. 285-287"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRO, C-CURVE, C-MATCH: the learner drags envelope curves to fit the level and brightness traces; code scores the fit over time."
+     "interaction": "C-SPECTRO, C-CURVE, C-MATCH: the learner drags envelope curves to fit the level and brightness traces; code scores the fit over time.",
+     "minutes": 20
     },
     {
      "id": "DECON.10.04",
@@ -1889,7 +1995,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 38 (70 Hz AM at falling depths), p. 459"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRO, C-MATCH: the learner picks a target, rate and shape; code scores the movement against the recording's."
+     "interaction": "C-SPECTRO, C-MATCH: the learner picks a target, rate and shape; code scores the movement against the recording's.",
+     "minutes": 20
     },
     {
      "id": "DECON.10.05",
@@ -1907,7 +2014,8 @@
       "Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Time Domain', p. 11"
      ],
      "status": "partly",
-     "interaction": "C-METER, C-ABX, C-MATCH: the learner adds width and effects; code scores correlation and tail length against the recording."
+     "interaction": "C-METER, C-ABX, C-MATCH: the learner adds width and effects; code scores correlation and tail length against the recording.",
+     "minutes": 20
     },
     {
      "id": "DECON.10.06",
@@ -1920,7 +2028,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-RECIPE, C-MATCH: the stepper runs without the preset; at the end the earlier recipe is revealed step by step beside the learner's; code marks matching and differing steps."
+     "interaction": "C-RECIPE, C-MATCH: the stepper runs without the preset; at the end the earlier recipe is revealed step by step beside the learner's; code marks matching and differing steps.",
+     "minutes": 25
     },
     {
      "id": "DECON.10.07",
@@ -1933,7 +2042,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-RECIPE, C-READ: code checks every step has a setting, a reason and a confidence mark; the learner judges the wording."
+     "interaction": "C-RECIPE, C-READ: code checks every step has a setting, a reason and a confidence mark; the learner judges the wording.",
+     "minutes": 20
     },
     {
      "id": "DECON.10.08",
@@ -1948,7 +2058,8 @@
       "Snoman 2009, ch. 4 Programming Basics, pp. 86-87"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-ABX: the learner changes one step and A/Bs; code checks only one step changed and the learner names the difference."
+     "interaction": "C-RECIPE, C-ABX: the learner changes one step and A/Bs; code checks only one step changed and the learner names the difference.",
+     "minutes": 25
     },
     {
      "id": "DECON.10.09",
@@ -1961,7 +2072,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-PROJECT, C-RECIPE, C-MATCH: code checks the order of steps, the final match score and the card; the learner judges whether it sounds right in a mix."
+     "interaction": "C-PROJECT, C-RECIPE, C-MATCH: code checks the order of steps, the final match score and the card; the learner judges whether it sounds right in a mix.",
+     "minutes": 90
     }
    ]
   }

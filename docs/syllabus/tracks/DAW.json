@@ -20,7 +20,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read a card per new feature, then match each feature to the unit that teaches it; code checks the matches.",
-     "app": "differs: the Studio has clip scale mode, note chance and velocity randomize; comping, linked tracks, MPE and Session View are not built"
+     "app": "differs: the Studio has clip scale mode, note chance and velocity randomize; comping, linked tracks, MPE and Session View are not built",
+     "minutes": 10
     },
     {
      "id": "DAW.1.02",
@@ -33,7 +34,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-READ: point at five Studio controls and say what each does; code checks you hovered each one and compares your answers.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 10
     },
     {
      "id": "DAW.1.03",
@@ -48,7 +50,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: open and close the browser, switch between the Clip and Device tabs and resize the browser; code ticks each view as it opens.",
-     "app": "differs: one page with a resizable browser (Ctrl/Cmd+Alt+B hides it) and Clip and Device tabs; no second window"
+     "app": "differs: one page with a resizable browser (Ctrl/Cmd+Alt+B hides it) and Clip and Device tabs; no second window",
+     "minutes": 15
     },
     {
      "id": "DAW.1.04",
@@ -63,7 +66,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: sort ten settings into the Preferences tab where Live keeps them; code checks the sort.",
-     "app": "differs: the Studio has no Preferences window; its few display choices sit on the page"
+     "app": "differs: the Studio has no Preferences window; its few display choices sit on the page",
+     "minutes": 10
     },
     {
      "id": "DAW.1.05",
@@ -79,7 +83,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: match each task (set latency, add a plug-in folder, choose recording defaults) to its Preferences tab; code checks.",
-     "app": "differs: a browser page uses the computer's own sound output and Web MIDI; no audio or MIDI port setup"
+     "app": "differs: a browser page uses the computer's own sound output and Web MIDI; no audio or MIDI port setup",
+     "minutes": 10
     },
     {
      "id": "DAW.1.06",
@@ -96,7 +101,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: label a drawn main screen and answer where-would-you-set-this questions; code marks each answer.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     }
    ]
   },
@@ -119,7 +125,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: find the clips in a lesson song and say which view you are in; code checks the clips you selected.",
-     "app": "differs: the Studio has the Arrangement View only; Session View is not built"
+     "app": "differs: the Studio has the Arrangement View only; Session View is not built",
+     "minutes": 15
     },
     {
      "id": "DAW.2.02",
@@ -134,7 +141,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: predict what a track plays after a Session clip is launched and after Back to Arrangement; code checks each prediction.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.2.03",
@@ -150,7 +158,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: add a MIDI track and an audio track and put the right clip on each; code checks the track kinds and clip kinds match.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     },
     {
      "id": "DAW.2.04",
@@ -166,7 +175,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: put a loop on an audio track, change the tempo and watch it follow; code measures the clip's playing length at both tempos.",
-     "app": "differs: an audio clip follows tempo by speed, so pitch moves too; keep-pitch stretch is made once; no auto-warp"
+     "app": "differs: an audio clip follows tempo by speed, so pitch moves too; keep-pitch stretch is made once; no auto-warp",
+     "minutes": 15
     },
     {
      "id": "DAW.2.05",
@@ -181,7 +191,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: bring a MIDI file into a clip and edit one note; code checks the notes arrived and the edit was made.",
-     "app": "differs: a MIDI file comes in through 'Bring in .mid' on the open clip, not by dragging from the browser"
+     "app": "differs: a MIDI file comes in through 'Bring in .mid' on the open clip, not by dragging from the browser",
+     "minutes": 20
     },
     {
      "id": "DAW.2.06",
@@ -197,7 +208,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: build a chain of a MIDI effect, an instrument and two audio effects in that order; code checks the order on the track.",
-     "app": "differs: MIDI effects sit in a strip above the instrument; up to eight effects a track; no plug-ins"
+     "app": "differs: MIDI effects sit in a strip above the instrument; up to eight effects a track; no plug-ins",
+     "minutes": 15
     },
     {
      "id": "DAW.2.07",
@@ -213,7 +225,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-MIXER + C-METER: add a return with a reverb and send two tracks to it; code reads the return's meter to confirm both feed it.",
-     "app": "differs: mixer controls sit on each track row; up to two returns; no crossfader"
+     "app": "differs: mixer controls sit on each track row; up to two returns; no crossfader",
+     "minutes": 25
     },
     {
      "id": "DAW.2.08",
@@ -228,7 +241,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-FLOW: trace a signal from a track's input through its devices to its output on a drawn routing; code checks the path you traced.",
-     "app": "differs: saved racks, chains and synth patches exist; no device presets, In/Out routing or group tracks"
+     "app": "differs: saved racks, chains and synth patches exist; no device presets, In/Out routing or group tracks",
+     "minutes": 10
     },
     {
      "id": "DAW.2.09",
@@ -243,7 +257,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: arm a synth track, record four bars from the keys and find the new notes; code checks a clip with your notes exists.",
-     "app": "differs: Record writes notes into the open clip; no arming per track or Session Record"
+     "app": "differs: Record writes notes into the open clip; no arming per track or Session Record",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.2.10",
@@ -259,7 +275,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: draw a pan movement, then move the pan by hand and bring the automation back; code checks the lane and the Re-enable automation state.",
-     "app": "differs: Record always writes automation (no Automation Arm); Re-enable automation is built"
+     "app": "differs: Record always writes automation (no Automation Arm); Re-enable automation is built",
+     "minutes": 15
     },
     {
      "id": "DAW.2.11",
@@ -274,7 +291,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: decide whether each example needs track automation, a clip envelope or a mapping; code checks each choice.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.2.12",
@@ -290,7 +308,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: save the song under a new name, download it as .wav and one clip as .mid; code checks the saved song and both files.",
-     "app": "differs: songs are saved in the browser and the shared library; whole-song .wav and .mid downloads; no Collect and Save"
+     "app": "differs: songs are saved in the browser and the shared library; whole-song .wav and .mid downloads; no Collect and Save",
+     "minutes": 15
     },
     {
      "id": "DAW.2.13",
@@ -309,7 +328,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: label a drawn Live Set and answer what-happens-if questions; code marks each answer.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     }
    ]
   },
@@ -332,7 +352,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: open four categories and load one item from each onto a track; code checks each item arrived on the selected track.",
-     "app": "differs: categories are Sounds, Drums, Audio Effects, MIDI Effects, Clips, Samples, Racks, Songs, Templates; no Max for Live, Plug-Ins or Grooves"
+     "app": "differs: categories are Sounds, Drums, Audio Effects, MIDI Effects, Clips, Samples, Racks, Songs, Templates; no Max for Live, Plug-Ins or Grooves",
+     "minutes": 15
     },
     {
      "id": "DAW.3.02",
@@ -347,7 +368,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: tag three sounds with one colour and open that collection; code checks the three are listed there.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.3.03",
@@ -362,7 +384,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: say where a saved preset, a new recording and an added sample folder would appear; code checks each answer.",
-     "app": "differs: no Packs or folders on disk; your sounds live in the browser and the shared library, and can be filed in folders"
+     "app": "differs: no Packs or folders on disk; your sounds live in the browser and the shared library, and can be filed in folders",
+     "minutes": 10
     },
     {
      "id": "DAW.3.04",
@@ -377,7 +400,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: find 'acoustic bass'-style matches with two words and load one using keys only; code checks no mouse click was used.",
-     "app": "differs: a search box and Ctrl/Cmd+F exist; matching rules and key-only steps not checked"
+     "app": "differs: a search box and Ctrl/Cmd+F exist; matching rules and key-only steps not checked",
+     "minutes": 15
     },
     {
      "id": "DAW.3.05",
@@ -392,7 +416,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: preview three samples and choose the one in time with the song; code checks you previewed each before loading.",
-     "app": "differs: one click plays a row; no Raw switch, preview scrubbing or preview volume; breaks and racks cannot be heard first"
+     "app": "differs: one click plays a row; no Raw switch, preview scrubbing or preview volume; breaks and racks cannot be heard first",
+     "minutes": 15
     },
     {
      "id": "DAW.3.06",
@@ -407,7 +432,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: put a sample on an existing audio track and another on a new track; code checks both clips and the new track.",
-     "app": "differs: double-click or Enter loads onto the selected track; no dragging from the browser or from the computer onto a lane"
+     "app": "differs: double-click or Enter loads onto the selected track; no dragging from the browser or from the computer onto a lane",
+     "minutes": 15
     },
     {
      "id": "DAW.3.07",
@@ -422,7 +448,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: hot-swap a drum pad through five sounds while the beat plays and keep one; code checks the pad changed and the final choice.",
-     "app": "differs: double-clicking a sample fills the selected pad; no Hot-Swap Mode or Q key"
+     "app": "differs: double-clicking a sample fills the selected pad; no Hot-Swap Mode or Q key",
+     "minutes": 15
     },
     {
      "id": "DAW.3.08",
@@ -438,7 +465,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: match each file (.wav, .mp3, .asd) to what it holds; code checks the matches.",
-     "app": "differs: the browser decodes files itself; no .asd files"
+     "app": "differs: the browser decodes files itself; no .asd files",
+     "minutes": 10
     },
     {
      "id": "DAW.3.09",
@@ -453,7 +481,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: render eight bars of the master; code checks the file's length and that its peak matches the master meter.",
-     "app": "differs: Download .wav renders the whole song from the master only; no stems or chosen stretch"
+     "app": "differs: Download .wav renders the whole song from the master only; no stems or chosen stretch",
+     "minutes": 20
     },
     {
      "id": "DAW.3.10",
@@ -470,7 +499,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: choose settings for a stem for a mix engineer and for a final master; code checks bit depth and dither choices.",
-     "app": "differs: 16-bit, 44.1 kHz stereo WAV only, with a 2.5 s tail; no normalize, dither or MP3 choices"
+     "app": "differs: 16-bit, 44.1 kHz stereo WAV only, with a 2.5 s tail; no normalize, dither or MP3 choices",
+     "minutes": 15
     },
     {
      "id": "DAW.3.11",
@@ -485,7 +515,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: export a clip as .mid, bring it into an empty clip and compare; code checks the notes match.",
-     "app": "differs: Download and Bring in .mid on the open clip, and a whole-song .mid download"
+     "app": "differs: Download and Bring in .mid on the open clip, and a whole-song .mid download",
+     "minutes": 20
     },
     {
      "id": "DAW.3.12",
@@ -500,7 +531,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: save a drum clip with its sounds, clear the track, and bring it back; code checks pattern and sounds return.",
-     "app": "differs: 'Save this clip with its sounds' keeps the drum rack, not the track's effects; synth clips not covered"
+     "app": "differs: 'Save this clip with its sounds' keeps the drum rack, not the track's effects; synth clips not covered",
+     "minutes": 15
     },
     {
      "id": "DAW.3.13",
@@ -515,7 +547,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: save a song, save a second version under a new name, and open the first; code checks both versions exist and differ.",
-     "app": "differs: songs are saved by name in the browser and library; no Save a Copy or recent list"
+     "app": "differs: songs are saved by name in the browser and library; no Save a Copy or recent list",
+     "minutes": 15
     },
     {
      "id": "DAW.3.14",
@@ -530,7 +563,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: bring the drum track from a saved song into the open one; code checks the track, its clips and its devices arrived.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.3.15",
@@ -545,7 +579,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: save a song with two tracks as a template and start a new song from it; code checks the new song's tracks.",
-     "app": "differs: the commands sit in the browser's Templates category, since there is no File menu"
+     "app": "differs: the commands sit in the browser's Templates category, since there is no File menu",
+     "minutes": 15
     },
     {
      "id": "DAW.3.16",
@@ -560,7 +595,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: on a drawn folder tree, say where Live puts a new Set, a recording and a second version; code checks.",
-     "app": "differs: no Project folders; sounds are kept in the browser and the shared library"
+     "app": "differs: no Project folders; sounds are kept in the browser and the shared library",
+     "minutes": 10
     },
     {
      "id": "DAW.3.17",
@@ -575,7 +611,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: fix a drawn Set with two missing samples by choosing the right repair steps; code checks the order.",
-     "app": "differs: no File Manager; a pad whose sound is missing is fetched from the shared library"
+     "app": "differs: no File Manager; a pad whose sound is missing is fetched from the shared library",
+     "minutes": 10
     },
     {
      "id": "DAW.3.18",
@@ -590,7 +627,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: pick which files are safe to delete from a drawn Project; code checks your picks.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.3.19",
@@ -612,7 +650,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: answer which-command and which-setting questions with screenshots drawn by code; code marks each answer.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     }
    ]
   },
@@ -635,7 +674,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: zoom in on bar 9, then fit the whole song; code checks the visible bars after each step.",
-     "app": "differs: + and - zoom in five steps and W fits the song; no Overview strip, ruler drag or Z and X zoom"
+     "app": "differs: + and - zoom in five steps and W fits the song; no Overview strip, ruler drag or Z and X zoom",
+     "minutes": 15
     },
     {
      "id": "DAW.4.02",
@@ -650,7 +690,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: play a long song zoomed in with Follow on, then edit; code checks the view moved with playback.",
-     "app": "differs: a zoomed view follows the play line; no Follow switch"
+     "app": "differs: a zoomed view follows the play line; no Follow switch",
+     "minutes": 15
     },
     {
      "id": "DAW.4.03",
@@ -666,7 +707,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: play from bar 5, stop, carry on with Shift+Space, then go back to the start; code checks each play position.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     },
     {
      "id": "DAW.4.04",
@@ -681,7 +723,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: type a song position and jump there by clicking a bar number; code checks the play position.",
-     "app": "differs: click a bar number to play from there; the position reads bar.beat.sixteenth; no scrubbing"
+     "app": "differs: click a bar number to play from there; the position reads bar.beat.sixteenth; no scrubbing",
+     "minutes": 15
     },
     {
      "id": "DAW.4.05",
@@ -696,7 +739,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: name locators Intro, Drop and Break and jump between them; code checks the names and bar positions.",
-     "app": "differs: name a bar with a right-click and jump to the one before or after; no dragging, loop-to-next or song start"
+     "app": "differs: name a bar with a right-click and jump to the one before or after; no dragging, loop-to-next or song start",
+     "minutes": 15
     },
     {
      "id": "DAW.4.06",
@@ -713,7 +757,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: add a bar of 7/8 into a 4/4 song and make every later bar line up; code checks the markers and bar lines.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.4.07",
@@ -728,7 +773,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: loop bars 9 to 16, then double the loop; code checks the loop start and length.",
-     "app": "differs: Ctrl/Cmd+L loops the selected clip and Loop switches it; no draggable brace, length fields or key moves"
+     "app": "differs: Ctrl/Cmd+L loops the selected clip and Loop switches it; no draggable brace, length fields or key moves",
+     "minutes": 15
     },
     {
      "id": "DAW.4.08",
@@ -743,7 +789,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: move a clip to bar 17 on another track and lengthen it to four bars; code checks the clip's track, start and length.",
-     "app": "differs: clips start and end on any beat; they resize from the right edge only; no sliding of contents"
+     "app": "differs: clips start and end on any beat; they resize from the right edge only; no sliding of contents",
+     "minutes": 15
     },
     {
      "id": "DAW.4.09",
@@ -760,7 +807,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: fade out an audio clip over one bar and crossfade two clips; code measures the level falling across the fade.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.4.10",
@@ -775,7 +823,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: select two clips on one track and switch them off with 0; code checks both are off.",
-     "app": "differs: Shift or Ctrl/Cmd-click selects clips on one track and 0 switches them off; no time selection across tracks or reverse"
+     "app": "differs: Shift or Ctrl/Cmd-click selects clips on one track and 0 switches them off; no time selection across tracks or reverse",
+     "minutes": 15
     },
     {
      "id": "DAW.4.11",
@@ -792,7 +841,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: switch to an eighth-note triplet grid and place three notes on it; code checks note positions against the grid.",
-     "app": "differs: grid sizes with triplets are built; Ctrl/Cmd+1 to 5 and snap off are not"
+     "app": "differs: grid sizes with triplets are built; Ctrl/Cmd+1 to 5 and snap off are not",
+     "minutes": 20
     },
     {
      "id": "DAW.4.12",
@@ -807,7 +857,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: insert four bars of silence before the drop and duplicate the chorus; code checks every track moved by the same amount.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.4.13",
@@ -822,7 +873,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: split a clip at bar 3; code checks two clips now cover the same notes as before.",
-     "app": "differs: Ctrl/Cmd+E cuts at the time marker; cutting out a selected stretch is not listed as built"
+     "app": "differs: Ctrl/Cmd+E cuts at the time marker; cutting out a selected stretch is not listed as built",
+     "minutes": 15
     },
     {
      "id": "DAW.4.14",
@@ -837,7 +889,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: consolidate four one-bar clips into one four-bar clip; code checks one clip with the same notes remains.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.4.15",
@@ -852,7 +905,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: link two drum tracks and split both at bar 5 in one move; code checks both tracks split at the same place.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.4.16",
@@ -871,7 +925,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: match each job to its command and shortcut; code marks each answer.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     },
     {
      "id": "DAW.4.17",
@@ -889,7 +944,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: build a 64-bar outline with named locators; code checks length, locator names and that every section has clips.",
-     "app": "differs: the time commands and consolidate are not built, so some steps are done clip by clip"
+     "app": "differs: the time commands and consolidate are not built, so some steps are done clip by clip",
+     "minutes": 60
     }
    ]
   },
@@ -912,7 +968,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: decide for four situations whether a timeline or a clip grid suits better; code checks each choice.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.5.02",
@@ -927,7 +984,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: launch three clips one after another and stop one; code checks which clips play and that they start on the beat.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.5.03",
@@ -942,7 +1000,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: name and colour four clips and move two into another scene; code checks names, colours and slots.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.5.04",
@@ -957,7 +1016,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: build three scenes and launch them top to bottom; code checks each scene's clips start together.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.5.05",
@@ -973,7 +1033,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: give scene 3 a tempo of 140 and launch it; code checks the song tempo changed at launch.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.5.06",
@@ -988,7 +1049,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: match drawn status icons to what each track is doing; code checks the matches.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.5.07",
@@ -1003,7 +1065,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: remove one stop button so scene 2 leaves the bass playing; code checks the bass keeps playing when scene 2 launches.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.5.08",
@@ -1018,7 +1081,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: while three clips play, capture them into a new scene; code checks the new scene holds copies of those clips.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.5.09",
@@ -1034,7 +1098,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: record a 16-bar scene performance and open the Arrangement; code checks the clips landed at the bars you launched them.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.5.10",
@@ -1049,7 +1114,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: turn bars 1 to 8 of the Arrangement into a new scene; code checks the scene's clips match those bars.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.5.11",
@@ -1066,7 +1132,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: record a performance of at least 32 bars using all four scenes; code checks the Arrangement's clips and length.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     }
    ]
   },
@@ -1089,7 +1156,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: open a clip's Clip view, then switch to Device and back; code checks the tab shown after each step.",
-     "app": "differs: a Clip tab in the detail view along the bottom, with Shift+Tab to Device; no side panels or Alt+number keys"
+     "app": "differs: a Clip tab in the detail view along the bottom, with Shift+Tab to Device; no side panels or Alt+number keys",
+     "minutes": 15
     },
     {
      "id": "DAW.6.02",
@@ -1104,7 +1172,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: select three clips and transpose them all by +2; code checks each clip moved by two semitones.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.6.03",
@@ -1119,7 +1188,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: sort Clip View controls into audio only, MIDI only or both; code checks the sort.",
-     "app": "differs: audio clips have their own panel; MIDI clips open the piano roll, drum clips a step grid; no Note Expression"
+     "app": "differs: audio clips have their own panel; MIDI clips open the piano roll, drum clips a step grid; no Note Expression",
+     "minutes": 10
     },
     {
      "id": "DAW.6.04",
@@ -1135,7 +1205,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: switch a clip off and play the song; code checks the clip is silent and still there.",
-     "app": "differs: 0 switches a clip off; whether sample details are shown is unknown"
+     "app": "differs: 0 switches a clip off; whether sample details are shown is unknown",
+     "minutes": 15
     },
     {
      "id": "DAW.6.05",
@@ -1150,7 +1221,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: rename two clips and give them the track colour; code checks the names and colours.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.6.06",
@@ -1166,7 +1238,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: zoom in on beat 3 of a clip and back out; code checks the visible stretch after each step.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 20
     },
     {
      "id": "DAW.6.07",
@@ -1181,7 +1254,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: start an audio clip half a beat late; code checks where in the file playback begins.",
-     "app": "differs: an audio clip has a Start setting; MIDI clips have no start marker; no clip scrubbing"
+     "app": "differs: an audio clip has a Start setting; MIDI clips have no start marker; no clip scrubbing",
+     "minutes": 15
     },
     {
      "id": "DAW.6.08",
@@ -1196,7 +1270,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: loop beats 2 to 3 of a one-bar clip with a start before the loop; code checks the played order of notes.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.6.09",
@@ -1211,7 +1286,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: duplicate a one-bar loop, then change one note in bar 2; code checks the length and both bars.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.6.10",
@@ -1227,7 +1303,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: say which pairs of clips, by signature and loop length, line up again after how many bars; code checks.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.6.11",
@@ -1243,7 +1320,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: apply a swing groove, commit it, and look at the notes; code checks notes moved off the grid.",
-     "app": "differs: the song has one swing setting; no Groove Pool, per-clip groove or Commit"
+     "app": "differs: the song has one swing setting; no Groove Pool, per-clip groove or Commit",
+     "minutes": 20
     },
     {
      "id": "DAW.6.12",
@@ -1259,7 +1337,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: set D minor and write a melody only on highlighted rows; code checks every note is in the scale.",
-     "app": "differs: scale and Fold to the key are built, but the scale belongs to the song, not the clip"
+     "app": "differs: scale and Fold to the key are built, but the scale belongs to the song, not the clip",
+     "minutes": 20
     },
     {
      "id": "DAW.6.13",
@@ -1275,7 +1354,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: choose between saving defaults with the sample and saving a Live Clip for three cases; code checks.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.6.14",
@@ -1291,7 +1371,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: warp a drum loop and leave a crash unwarped, then change tempo; code checks the loop's length followed and the crash's did not.",
-     "app": "differs: Warp is off or set by length, played by speed so pitch moves; fixed 4 ms fades; no Clip Fade switch"
+     "app": "differs: Warp is off or set by length, played by speed so pitch moves; fixed 4 ms fades; no Clip Fade switch",
+     "minutes": 15
     },
     {
      "id": "DAW.6.15",
@@ -1307,7 +1388,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-ABX: hear a sample transposed far up with and without high-quality interpolation and say which is cleaner; code scores the answer.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 10
     },
     {
      "id": "DAW.6.16",
@@ -1323,7 +1405,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: lower a clip 6 dB and raise it a fifth; code measures the level and pitch change.",
-     "app": "differs: Gain in dB and Transpose by speed, so the clip's length changes; no cents"
+     "app": "differs: Gain in dB and Transpose by speed, so the clip's length changes; no cents",
+     "minutes": 20
     },
     {
      "id": "DAW.6.17",
@@ -1339,7 +1422,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: reverse a cymbal hit so it swells in; code checks the level now rises towards the end.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.6.18",
@@ -1354,7 +1438,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: invert a four-note phrase, then make it legato; code checks pitches and note ends.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.6.19",
@@ -1370,7 +1455,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: randomize hi-hat velocities within a range; code checks every velocity stays inside it.",
-     "app": "differs: Randomize ('Random loud') and note chance are built; no Randomize Range or Velocity Range"
+     "app": "differs: Randomize ('Random loud') and note chance are built; no Randomize Range or Velocity Range",
+     "minutes": 20
     },
     {
      "id": "DAW.6.20",
@@ -1385,7 +1471,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: predict when a transposition takes effect at a one-bar update rate; code checks the answer.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.6.21",
@@ -1408,7 +1495,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: answer which-control questions on code-drawn Clip Views; code marks each answer.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     }
    ]
   },
@@ -1432,7 +1520,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: set the playing song to a given tempo in the Tempo field; code reads the song tempo and passes within 0.01 BPM.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     },
     {
      "id": "DAW.7.02",
@@ -1448,7 +1537,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-TAP: tap along with a loop of unknown tempo; code compares the tempo you set with the loop's true tempo, passing within 2 BPM.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.7.03",
@@ -1463,7 +1554,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: a drifting reference loop plays; hold Nudge up or down until the beats line up; code measures the beat offset and passes under 20 ms.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.7.04",
@@ -1479,7 +1571,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: sort six audio clips into warp on or off, then change tempo; code checks your choices and that warped loops stayed on the beat.",
-     "app": "differs: an audio clip follows the tempo by speed or by a keep-pitch stretch made once; no per-clip warp modes"
+     "app": "differs: an audio clip follows the tempo by speed or by a keep-pitch stretch made once; no per-clip warp modes",
+     "minutes": 15
     },
     {
      "id": "DAW.7.05",
@@ -1494,7 +1587,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read how a leader clip writes tempo automation onto the Master track, then answer which clip leads when several are set; code marks answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.7.06",
@@ -1510,7 +1604,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: double-click to add a Warp Marker on a hit and drag it to a beat; code reads the marker's sample and beat positions and checks both.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.7.07",
@@ -1525,7 +1620,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: three badly synced loops are loaded; fix each with Seg. BPM, x2 or /2, or an end marker; code checks each loop's length in bars.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.7.08",
@@ -1541,7 +1637,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: one snare in a drum loop lands late; pin it and its neighbours and drag it to the beat; code measures its offset and passes under 5 ms.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.7.09",
@@ -1557,7 +1654,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: a long track is auto-warped one beat late; set bar 1 on the true downbeat and warp from there; code checks downbeats against the bar lines.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.7.10",
@@ -1572,7 +1670,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: select three recorded parts and fix one late beat once; code checks that the same marker moved in all three clips.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.7.11",
@@ -1588,7 +1687,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: quantize a loose drum recording to sixteenths at 50 percent Amount; code measures each hit's distance from the grid before and after.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.7.12",
@@ -1604,7 +1704,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ABX: slow a drum loop to half tempo, then pick which Preserve and loop setting gave the cleaner tail; code checks your settings and choice.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.7.13",
@@ -1620,7 +1721,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: match a bassline, a vocal and a noisy pad to Tones or Texture and set Grain Size; code checks the mode chosen for each.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.7.14",
@@ -1636,7 +1738,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: speed up a loop in Re-Pitch and in a keep-pitch mode; code measures the pitch in each and checks you named which moved.",
-     "app": "differs: the speed warp works like Re-Pitch and the keep-pitch stretch stands in for the others; no Complex modes or Formants control"
+     "app": "differs: the speed warp works like Re-Pitch and the keep-pitch stretch stands in for the others; no Complex modes or Formants control",
+     "minutes": 20
     },
     {
      "id": "DAW.7.15",
@@ -1651,7 +1754,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read what a REX file holds, then say which clip controls it skips; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.7.16",
@@ -1667,7 +1771,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: for eight described sounds choose Warp off or a mode with one setting; code marks each answer against the manual's guidance.",
-     "app": "not built yet: the Studio has no warp modes to try"
+     "app": "not built yet: the Studio has no warp modes to try",
+     "minutes": 15
     }
    ]
   },
@@ -1691,7 +1796,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: make an empty two-bar MIDI clip at bar 5 of a MIDI track; code checks the clip's track, start and length.",
-     "app": "differs: clips are made in the arrangement only; there is no Session View"
+     "app": "differs: clips are made in the arrangement only; there is no Session View",
+     "minutes": 15
     },
     {
      "id": "DAW.8.02",
@@ -1706,7 +1812,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: open a clip, show the Chance lane, then label the editor's parts; code checks the lane is shown and the labels.",
-     "app": "differs: Velocity and Chance lanes are built; the Alt+1 to 3 tab keys are not recorded"
+     "app": "differs: Velocity and Chance lanes are built; the Alt+1 to 3 tab keys are not recorded",
+     "minutes": 15
     },
     {
      "id": "DAW.8.03",
@@ -1721,7 +1828,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: draw a four-note bass figure in Draw Mode, then delete one note by double-click; code compares the clip's notes with the target.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 15
     },
     {
      "id": "DAW.8.04",
@@ -1736,7 +1844,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: with Preview on, move a note until it sounds a fifth above the root; code checks the note's pitch.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     },
     {
      "id": "DAW.8.05",
@@ -1751,7 +1860,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: zoom so only bars 3 to 4 and one octave fill the editor; code reads the editor's visible range and checks it.",
-     "app": "differs: zoom exists; Follow, fit to width and height, and scrubbing are not built"
+     "app": "differs: zoom exists; Follow, fit to width and height, and scrubbing are not built",
+     "minutes": 15
     },
     {
      "id": "DAW.8.06",
@@ -1767,7 +1877,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: set D dorian, fold to the scale and draw a melody; code checks the clip's scale settings and that every note is in the scale.",
-     "app": "differs: root, scale, highlighted rows and fold to the key are built; note spelling choice not recorded"
+     "app": "differs: root, scale, highlighted rows and fold to the key are built; note spelling choice not recorded",
+     "minutes": 15
     },
     {
      "id": "DAW.8.07",
@@ -1782,7 +1893,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: fold a drum clip, loop bar 2, then double the loop; code checks the fold state, loop range and that the notes were copied.",
-     "app": "differs: doubling the loop and fold to the key are built; plain Fold is not"
+     "app": "differs: doubling the loop and fold to the key are built; plain Fold is not",
+     "minutes": 15
     },
     {
      "id": "DAW.8.08",
@@ -1798,7 +1910,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: select every note in beats 2 and 3 using a time selection and Enter; code checks which notes ended up selected.",
-     "app": "differs: grid sizes with triplets are built; snap off is not"
+     "app": "differs: grid sizes with triplets are built; snap off is not",
+     "minutes": 15
     },
     {
      "id": "DAW.8.09",
@@ -1813,7 +1926,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: copy a one-bar phrase to bar 3 and move the copy up an octave; code compares the clip's notes with the target.",
-     "app": "differs: cut, copy, paste and duplicate are on a right-click menu; the key commands are not recorded"
+     "app": "differs: cut, copy, paste and duplicate are on a right-click menu; the key commands are not recorded",
+     "minutes": 15
     },
     {
      "id": "DAW.8.10",
@@ -1828,7 +1942,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: make all eight chord notes exactly one beat long; code checks every note's length.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 15
     },
     {
      "id": "DAW.8.11",
@@ -1843,7 +1958,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: insert one empty beat before beat 3 and then delete it again; code checks note positions after each step.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.8.12",
@@ -1859,7 +1975,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: quantize a played part to sixteenths at 50 percent; code measures each note's distance from the grid before and after.",
-     "app": "differs: Quantize is built; no Amount or start-and-end settings on the page"
+     "app": "differs: Quantize is built; no Amount or start-and-end settings on the page",
+     "minutes": 15
     },
     {
      "id": "DAW.8.13",
@@ -1875,7 +1992,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: draw a crescendo across eight hi-hats from soft to loud; code checks the velocities rise each step.",
-     "app": "differs: velocities can be dragged; drawn ramps are not built"
+     "app": "differs: velocities can be dragged; drawn ramps are not built",
+     "minutes": 15
     },
     {
      "id": "DAW.8.14",
@@ -1890,7 +2008,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: randomize a hat line by up to 15 and give the snare a range of +20; code checks the spread and the range values.",
-     "app": "differs: 'Random loud' randomizes velocity; no Randomize Range, Velocity Range or note-off velocity"
+     "app": "differs: 'Random loud' randomizes velocity; no Randomize Range, Velocity Range or note-off velocity",
+     "minutes": 15
     },
     {
      "id": "DAW.8.15",
@@ -1906,7 +2025,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: set the last two hats of each bar to 50 percent chance; code reads every note's chance and checks them.",
-     "app": "differs: the chance lane is built; a Randomize button for chance is not recorded"
+     "app": "differs: the chance lane is built; a Randomize button for chance is not recorded",
+     "minutes": 15
     },
     {
      "id": "DAW.8.16",
@@ -1921,7 +2041,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: stretch a one-bar phrase to two bars and mute its third note; code checks note positions, lengths and the muted flag.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.8.17",
@@ -1937,7 +2058,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: select the bass and chord clips together and move a bass note to match a chord change; code checks the edited note.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.8.18",
@@ -1952,7 +2074,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: with three clips selected and Focus on, transpose only the lead clip; code checks that only that clip changed.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.8.19",
@@ -1969,7 +2092,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-ROLL: tidy a recorded four-bar part to a checklist; code checks timing spread, lengths and velocity range, and you judge the feel.",
-     "app": "differs: quantize amount, velocity range and note stretch are not built, so the brief uses what is"
+     "app": "differs: quantize amount, velocity range and note stretch are not built, so the brief uses what is",
+     "minutes": 60
     }
    ]
   },
@@ -1993,7 +2117,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read how per-note expression differs from channel-wide bend, then name the five note dimensions Live edits; code marks the answers.",
-     "app": "not built yet: the synth has no per-note inputs"
+     "app": "not built yet: the synth has no per-note inputs",
+     "minutes": 10
     },
     {
      "id": "DAW.9.02",
@@ -2008,7 +2133,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: open the Note Expression tab and show the Pressure lane, then point to the note with the most bend; code checks both.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.9.03",
@@ -2023,7 +2149,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: make one note bend up two semitones over its last half; code reads the note's pitch breakpoints and checks value and timing.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.9.04",
@@ -2038,7 +2165,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: halve the pressure curve of three notes and then clear one note's curves; code checks the values that remain.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.9.05",
@@ -2054,7 +2182,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: draw a rising pressure swell under a held note; code checks the curve rises from start to end.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.9.06",
@@ -2069,7 +2198,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read about MPE-ready devices and zones, then answer which channel each zone uses for its shared controls; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     }
    ]
   },
@@ -2093,7 +2223,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: slice a one-bar break by sixteenths to a new track; code checks the number of pads and that the new clip plays them in order.",
-     "app": "differs: 4, 8 or 16 equal slices onto pads with a clip; no slicing at transients or Warp Markers, no slicing presets"
+     "app": "differs: 4, 8 or 16 equal slices onto pads with a clip; no slicing at transients or Warp Markers, no slicing presets",
+     "minutes": 15
     },
     {
      "id": "DAW.10.02",
@@ -2110,7 +2241,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: rearrange the slices so the snare lands on beat 4 twice; code checks which slice plays on each step.",
-     "app": "differs: slice notes can be moved; effects on single pads are not built"
+     "app": "differs: slice notes can be moved; effects on single pads are not built",
+     "minutes": 20
     },
     {
      "id": "DAW.10.03",
@@ -2126,7 +2258,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: convert a sung line to MIDI, then fix any wrong notes; code compares your final notes with the true melody.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.10.04",
@@ -2142,7 +2275,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: convert a beatbox loop and correct the hits it mislabelled; code compares your clip with the true kick, snare and hat pattern.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.10.05",
@@ -2158,7 +2292,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read the advice, then pick which of four recordings will convert best and why; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.10.06",
@@ -2174,7 +2309,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: apply a swing groove to a straight hi-hat clip; code measures the offbeat delay and checks it moved later.",
-     "app": "not built yet: the Studio has a song swing setting only"
+     "app": "not built yet: the Studio has a song swing setting only",
+     "minutes": 15
     },
     {
      "id": "DAW.10.07",
@@ -2189,7 +2325,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: set a groove to 1/16 base, 60 percent timing and some random; code checks the clip's note offsets against what those settings predict.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.10.08",
@@ -2204,7 +2341,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: extract the groove of a played drum loop and apply it to a straight bass part; code checks the bass notes moved toward the drum timing.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.10.09",
@@ -2220,7 +2358,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: put the snare a little behind the beat while hats stay straight; code measures snare and hat offsets separately.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.10.10",
@@ -2237,7 +2376,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: match eight tasks to Slice, Convert Harmony, Melody, Drums or a Groove Pool control; code marks each answer.",
-     "app": "differs: only equal slicing exists in the Studio today"
+     "app": "differs: only equal slicing exists in the Studio today",
+     "minutes": 15
     }
    ]
   },
@@ -2261,7 +2401,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: label the launch controls on a picture of the clip tab; code marks each label.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 10
     },
     {
      "id": "DAW.11.02",
@@ -2276,7 +2417,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: set a riser to Gate and a stab to Repeat, then play them; code logs start and stop times and checks each mode's behaviour.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 15
     },
     {
      "id": "DAW.11.03",
@@ -2291,7 +2433,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: switch between two drum loops mid-bar with Legato on; code checks the new clip picked up at the old clip's position.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 15
     },
     {
      "id": "DAW.11.04",
@@ -2307,7 +2450,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: set clips to 1 bar and launch one late in a bar; code checks it started on the next downbeat.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 15
     },
     {
      "id": "DAW.11.05",
@@ -2322,7 +2466,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: nudge a playing loop one beat forward; code measures the clip's offset from the song clock.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 15
     },
     {
      "id": "DAW.11.06",
@@ -2337,7 +2482,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: set a clip to go Next 75 percent and Play Again 25 percent; code runs 100 launches and checks the split is near those chances.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 15
     },
     {
      "id": "DAW.11.07",
@@ -2352,7 +2498,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-STUDIO: predict which clip plays next for six settings, then play them; code compares your predictions with what played.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 15
     },
     {
      "id": "DAW.11.08",
@@ -2367,7 +2514,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: make a four-clip cycle that loops forever; code plays it for 16 bars and checks the order.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 15
     },
     {
      "id": "DAW.11.09",
@@ -2384,7 +2532,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: set three melody clips with Legato and Other; code plays 32 bars and checks no clip played twice in a row and the bar stayed in sync.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 15
     },
     {
      "id": "DAW.11.10",
@@ -2399,7 +2548,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: build a self-running set; code logs five minutes of launches and checks sync and variety; you judge if it holds interest.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 60
     }
    ]
   },
@@ -2422,7 +2572,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: label the input type, input channel, Monitor and output choosers on a track; code marks each label.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.12.02",
@@ -2437,7 +2588,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: for five set-ups, such as a guitar heard through effects, choose Auto, In or Off; code marks each choice.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.12.03",
@@ -2453,7 +2605,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read the mono and stereo rules, then say how loud a centred sound is after folding to a mono output; code marks the answer.",
-     "app": "differs: audio port setup cannot be done in a browser"
+     "app": "differs: audio port setup cannot be done in a browser",
+     "minutes": 10
     },
     {
      "id": "DAW.12.04",
@@ -2469,7 +2622,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: play a C major scale from the computer keys, then shift up an octave and raise velocity; code checks the notes and velocities received.",
-     "app": "differs: notes play from the computer keys and from a MIDI keyboard through the browser; no port list or indicator lights"
+     "app": "differs: notes play from the computer keys and from a MIDI keyboard through the browser; no port list or indicator lights",
+     "minutes": 15
     },
     {
      "id": "DAW.12.05",
@@ -2485,7 +2639,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: resample four bars of the master onto a new track; code checks the new clip's length and that its peak stays under 0 dBFS.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.12.06",
@@ -2501,7 +2656,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: route two synth tracks into one bus track; code checks both outputs and that soloing the bus still plays them.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.12.07",
@@ -2516,7 +2672,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: tap a track Pre FX then Post Mixer and pull its fader down; code checks which tapped signal dropped.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.12.08",
@@ -2532,7 +2689,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: record a synth track's Post FX sound onto an audio track; code checks the routing and that the new clip holds the effected sound.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.12.09",
@@ -2548,7 +2706,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: send three drum tracks to one submix track and turn it down 6 dB; code checks the routing and measures the drop.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.12.10",
@@ -2563,7 +2722,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: route a new MIDI track into the pad track's instrument; code checks the routing and that both tracks' notes reach the one synth.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.12.11",
@@ -2578,7 +2738,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read how separate outputs are tapped, then choose the routing for an effect on the snare only; code marks the answer.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.12.12",
@@ -2594,7 +2755,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: make a pad's compressor listen to the kick; code measures gain reduction on each kick hit.",
-     "app": "differs: the compressor, gate, glue compressor, auto filter and multiband can listen to another track; layering by routing is not built"
+     "app": "differs: the compressor, gate, glue compressor, auto filter and multiband can listen to another track; layering by routing is not built",
+     "minutes": 20
     },
     {
      "id": "DAW.12.13",
@@ -2610,7 +2772,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: for six routing pictures say what you hear when one track is soloed or muted; code marks each answer.",
-     "app": "not built yet: the Studio has no track-to-track routing to try"
+     "app": "not built yet: the Studio has no track-to-track routing to try",
+     "minutes": 15
     }
    ]
   },
@@ -2634,7 +2797,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: show the sends and hide the track delays, then name each mixer section; code checks the view and the answers.",
-     "app": "differs: the Studio has an arrangement-style mixer; no Session View mixer"
+     "app": "differs: the Studio has an arrangement-style mixer; no Session View mixer",
+     "minutes": 15
     },
     {
      "id": "DAW.13.02",
@@ -2651,7 +2815,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MIXER + C-METER: set the bass to -6 dB, pan the hats 30 percent right and solo the drums; code reads each control and the master meter.",
-     "app": "differs: volume, pan, track on/off (F1-F8) and solo are built; Split Stereo Pan is not recorded"
+     "app": "differs: volume, pan, track on/off (F1-F8) and solo are built; Split Stereo Pan is not recorded",
+     "minutes": 25
     },
     {
      "id": "DAW.13.03",
@@ -2667,7 +2832,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MIXER + C-METER: push a track over 0 dB, then bring the master back under it; code reads the master peak and passes at or below 0 dBFS.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 25
     },
     {
      "id": "DAW.13.04",
@@ -2682,7 +2848,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: add an audio and a MIDI track, name them with automatic numbers and move them to the top; code checks names and order.",
-     "app": "differs: tracks can be added and moved one at a time; no more than eight tracks, no # numbering recorded"
+     "app": "differs: tracks can be added and moved one at a time; no more than eight tracks, no # numbering recorded",
+     "minutes": 15
     },
     {
      "id": "DAW.13.05",
@@ -2698,7 +2865,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: group four drum tracks and turn the group down 3 dB; code checks the grouping and measures the drop at the master.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.13.06",
@@ -2715,7 +2883,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MIXER: send the snare and vocal to a reverb return, then set that return to Pre; code checks send levels and the pre/post state.",
-     "app": "differs: two returns with sends after the fader and effects on the master are built; pre-fader sends, more returns and returns feeding returns are not"
+     "app": "differs: two returns with sends after the fader and effects on the master are built; pre-fader sends, more returns and returns feeding returns are not",
+     "minutes": 20
     },
     {
      "id": "DAW.13.07",
@@ -2730,7 +2899,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MIXER + C-METER: assign two loops to A and B and move the crossfader to centre; code measures each track's level against the chosen curve.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 25
     },
     {
      "id": "DAW.13.08",
@@ -2745,7 +2915,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MIXER + C-QUIZ: solo the snare with Solo in Place on and off, saying each time whether reverb is heard; code checks levels and answers.",
-     "app": "differs: track solo is built; Solo in Place, solo on returns and cueing are not"
+     "app": "differs: track solo is built; Solo in Place, solo on returns and cueing are not",
+     "minutes": 20
     },
     {
      "id": "DAW.13.09",
@@ -2761,7 +2932,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: a clap lands 12 ms late; set Track Delay to bring it in line with the kick; code measures the remaining gap.",
-     "app": "not built yet: the Studio's limiter and pitch shift make a track late and nothing corrects it"
+     "app": "not built yet: the Studio's limiter and pitch shift make a track late and nothing corrects it",
+     "minutes": 20
     },
     {
      "id": "DAW.13.10",
@@ -2777,7 +2949,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-MIXER: balance a loop to a checklist; code checks routing, master peak and that no track clips; you judge the balance against a reference.",
-     "app": "differs: group tracks are not built, so the brief uses a return instead"
+     "app": "differs: group tracks are not built, so the brief uses a return instead",
+     "minutes": 60
     }
    ]
   },
@@ -2800,7 +2973,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read the input defaults, then choose the right input for a vocal, a keyboard and the computer keys; code marks each choice.",
-     "app": "differs: notes from the computer keys or a MIDI keyboard can be recorded; recording sound from an input is not built"
+     "app": "differs: notes from the computer keys or a MIDI keyboard can be recorded; recording sound from an input is not built",
+     "minutes": 10
     },
     {
      "id": "DAW.14.02",
@@ -2816,7 +2990,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: arm the bass and lead tracks together; code checks which tracks are armed.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 15
     },
     {
      "id": "DAW.14.03",
@@ -2832,7 +3007,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: record four bars between punch points at bars 5 and 9; code checks the new clip starts and ends at the punch points.",
-     "app": "differs: Record and an Overdub switch are built; Punch-In, Punch-Out and kept loop passes are not"
+     "app": "differs: Record and an Overdub switch are built; Punch-In, Punch-Out and kept loop passes are not",
+     "minutes": 15
     },
     {
      "id": "DAW.14.04",
@@ -2848,7 +3024,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: record a two-bar loop into an empty slot and let it play back; code checks the clip length is exactly two bars.",
-     "app": "not built yet: the Studio has no Session View"
+     "app": "not built yet: the Studio has no Session View",
+     "minutes": 15
     },
     {
      "id": "DAW.14.05",
@@ -2864,7 +3041,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: build a one-bar drum loop in three passes, kick then snare then hats; code checks all three parts are in the clip.",
-     "app": "not built yet: loop overdub is not built"
+     "app": "not built yet: loop overdub is not built",
+     "minutes": 15
     },
     {
      "id": "DAW.14.06",
@@ -2880,7 +3058,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: step-record a one-bar sixteenth-note bass line; code compares the clip's notes with the target.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.14.07",
@@ -2896,7 +3075,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-TAP: tap along with the metronome set to eighths; code scores your timing against each click.",
-     "app": "differs: the metronome is built; its sound and rhythm settings are not"
+     "app": "differs: the metronome is built; its sound and rhythm settings are not",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.14.08",
@@ -2912,7 +3093,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: record a phrase after a two-bar count-in; code checks no notes were recorded before bar 1.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.14.09",
@@ -2928,7 +3111,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: record with eighth-note record quantize, then undo only the quantize; code checks note timings after each step.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.14.10",
@@ -2945,7 +3130,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read the recording settings, then say where an unsaved recording is stored; code marks the answers.",
-     "app": "not built yet: the Studio does not record audio"
+     "app": "not built yet: the Studio does not record audio",
+     "minutes": 10
     },
     {
      "id": "DAW.14.11",
@@ -2961,7 +3147,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: play a phrase with Record off, then press Capture; code checks a clip appeared holding your notes.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.14.12",
@@ -2977,7 +3165,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: add two take lanes to a track and name them; code checks the lane count and names.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.14.13",
@@ -2993,7 +3182,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: loop-record three passes over four bars; code checks three take lanes exist and the main lane holds the last pass.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.14.14",
@@ -3009,7 +3199,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: build a comp from bars 1-2 of take 1 and bars 3-4 of take 3; code checks which take each part of the main lane came from.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.14.15",
@@ -3024,7 +3215,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: move the split between two comp parts from bar 3 to bar 3.3; code checks the new split point.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.14.16",
@@ -3040,7 +3232,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: record three takes and comp them; code checks lanes, sources and joins for clicks; you judge which take sounds best.",
-     "app": "not built yet: take lanes and comping are not built"
+     "app": "not built yet: take lanes and comping are not built",
+     "minutes": 60
     }
    ]
   },
@@ -3063,7 +3256,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: sort twelve named devices into MIDI effect, instrument or audio effect; code marks each answer.",
-     "app": "differs: note effects sit in their own row in front of the synth"
+     "app": "differs: note effects sit in their own row in front of the synth",
+     "minutes": 10
     },
     {
      "id": "DAW.15.02",
@@ -3079,7 +3273,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: add an EQ by double-click and a reverb by drag to the named track; code reads the track's chain.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     },
     {
      "id": "DAW.15.03",
@@ -3095,7 +3290,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-FLOW: put saturation before and then after a filter, hear both; code checks both orders were played.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.15.04",
@@ -3110,7 +3306,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: switch a device off and on, move it two places, delete another; code compares the chain to the target.",
-     "app": "differs: switch off, reorder and remove work; at most eight effects a track"
+     "app": "differs: switch off, reorder and remove work; at most eight effects a track",
+     "minutes": 15
     },
     {
      "id": "DAW.15.05",
@@ -3126,7 +3323,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: find which of four devices drops the level by 20 dB; code checks the device you name.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 15
     },
     {
      "id": "DAW.15.06",
@@ -3141,7 +3339,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: press Q on a drum pad and try three sounds before keeping one; code checks the pad changed.",
-     "app": "differs: Hot-Swap (Q) works on drum pads only; no device presets yet"
+     "app": "differs: Hot-Swap (Q) works on drum pads only; no device presets yet",
+     "minutes": 15
     },
     {
      "id": "DAW.15.07",
@@ -3156,7 +3355,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: put the steps for saving and naming a preset in order; code checks the order.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.15.08",
@@ -3171,7 +3371,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: match each Defaults folder to the action it changes; code marks the matches.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.15.09",
@@ -3188,7 +3389,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: say which tracks and positions accept a plug-in instrument and a plug-in effect; code marks it.",
-     "app": "differs: the Studio cannot load VST or Audio Units plug-ins"
+     "app": "differs: the Studio cannot load VST or Audio Units plug-ins",
+     "minutes": 10
     },
     {
      "id": "DAW.15.10",
@@ -3203,7 +3405,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: three ways a plug-in control lands in Live's panel; pick them from six; code marks it.",
-     "app": "differs: the Studio cannot load VST or Audio Units plug-ins"
+     "app": "differs: the Studio cannot load VST or Audio Units plug-ins",
+     "minutes": 10
     },
     {
      "id": "DAW.15.11",
@@ -3220,7 +3423,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-COMP: make the bass compressor listen to the kick; code measures gain reduction on each kick hit.",
-     "app": "differs: a 'Listens to' menu on five devices; no sidechain Gain, Mix or Mute"
+     "app": "differs: a 'Listens to' menu on five devices; no sidechain Gain, Mix or Mute",
+     "minutes": 20
     },
     {
      "id": "DAW.15.12",
@@ -3235,7 +3439,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: which preset kinds are shared between Sets and which stay with one plug-in copy; code marks it.",
-     "app": "differs: the Studio cannot load VST or Audio Units plug-ins"
+     "app": "differs: the Studio cannot load VST or Audio Units plug-ins",
+     "minutes": 10
     },
     {
      "id": "DAW.15.13",
@@ -3252,7 +3457,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: add a limiter, compare a click on two tracks; code measures the offset in milliseconds.",
-     "app": "not built yet: the limiter and pitch shift make a track late and nothing corrects it"
+     "app": "not built yet: the limiter and pitch shift make a track late and nothing corrects it",
+     "minutes": 10
     },
     {
      "id": "DAW.15.14",
@@ -3270,7 +3476,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-FLOW: label a drawn chain, fix its order, answer six questions; code scores each.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     }
    ]
   },
@@ -3294,7 +3501,8 @@
      ],
      "status": "sourced",
      "interaction": "C-FLOW + C-QUIZ: trace a signal through a three-chain Rack and say what reaches the output; code marks it.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.16.02",
@@ -3310,7 +3518,8 @@
      ],
      "status": "sourced",
      "interaction": "C-FLOW + C-QUIZ: one macro drawn to three controls; predict each control's value at half turn; code checks.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.16.03",
@@ -3325,7 +3534,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: drop eight devices into the right Rack kind or reject them; code marks each.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 5
     },
     {
      "id": "DAW.16.04",
@@ -3340,7 +3550,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: group two effects into a Rack, then ungroup; code checks the chain after each step.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.16.05",
@@ -3355,7 +3566,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-FLOW: find a named device three Racks deep; code checks the device you select.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.16.06",
@@ -3370,7 +3582,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: balance three chains to equal level; code reads each chain's level within 1 dB.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.16.07",
@@ -3385,7 +3598,8 @@
      ],
      "status": "sourced",
      "interaction": "C-FLOW + C-QUIZ: notes light the zones they pass; predict which chains sound for four notes; code marks it.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.16.08",
@@ -3401,7 +3615,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: split at middle C, bass below, pad above; code plays test notes and checks which chain sounds.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.16.09",
@@ -3417,7 +3633,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: soft notes play chain A, hard notes chain B; code sends velocities and checks the output.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.16.10",
@@ -3432,7 +3650,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-FLOW: four effect setups on chain select 0-3, then crossfade two; code reads level per chain.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.16.11",
@@ -3448,7 +3667,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-GRID: choke the open hat with the closed one; code checks the open hat stops on each closed hit.",
-     "app": "differs: 16 pads with choke groups; no Receive or Play note choosers"
+     "app": "differs: 16 pads with choke groups; no Receive or Play note choosers",
+     "minutes": 20
     },
     {
      "id": "DAW.16.12",
@@ -3464,7 +3684,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-MIXER: send snare, not kick, to an in-rack reverb; code measures the tail on each drum.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 25
     },
     {
      "id": "DAW.16.13",
@@ -3479,7 +3700,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: load four pads, swap two, Hot-Swap a third with Q; code checks what each pad plays.",
-     "app": "differs: 16 pads and Hot-Swap with Q; no 128-note overview, layering or pad swapping"
+     "app": "differs: 16 pads and Hot-Swap with Q; no 128-note overview, layering or pad swapping",
+     "minutes": 15
     },
     {
      "id": "DAW.16.14",
@@ -3496,7 +3718,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: map one macro to cutoff and reverb mix in opposite directions; code sweeps it and reads both.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.16.15",
@@ -3511,7 +3734,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: store three variations, exclude volume from Rand, recall each; code checks macro values match.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.16.16",
@@ -3527,7 +3751,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MIXER: unfold a drum Rack, lower all hats together; code reads the chain levels.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.16.17",
@@ -3543,7 +3768,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: move the snare to its own track with its notes; code checks both tracks' notes.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.16.18",
@@ -3560,7 +3786,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-FLOW: checklist of chains and macros; code checks routing and each macro's range; you judge the sound.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     }
    ]
   },
@@ -3584,7 +3811,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-STUDIO: play a song with a moving fader and point out its automation mark; code checks the control.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 10
     },
     {
      "id": "DAW.17.02",
@@ -3599,7 +3827,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: record a four-bar filter sweep; code reads the lane and checks it rises across the bars.",
-     "app": "differs: moving a control while recording writes automation; no Automation Arm button"
+     "app": "differs: moving a control while recording writes automation; no Automation Arm button",
+     "minutes": 15
     },
     {
      "id": "DAW.17.03",
@@ -3615,7 +3844,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: say when recording stops for a mouse move and for a hardware knob; code marks it.",
-     "app": "not built yet: no Session View"
+     "app": "not built yet: no Session View",
+     "minutes": 10
     },
     {
      "id": "DAW.17.04",
@@ -3630,7 +3860,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: override a fader by hand, then restore it; code checks the fader follows its lane again.",
-     "app": "differs: a 'Back to automation' button restores it; Live's Re-Enable Automation in the Control Bar"
+     "app": "differs: a 'Back to automation' button restores it; Live's Re-Enable Automation in the Control Bar",
+     "minutes": 15
     },
     {
      "id": "DAW.17.05",
@@ -3645,7 +3876,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: show level and filter envelopes in two lanes on one track; code checks which lanes are open.",
-     "app": "differs: an A button on each track and the A key; up to four lanes a track"
+     "app": "differs: an A button on each track and the A key; up to four lanes a track",
+     "minutes": 15
     },
     {
      "id": "DAW.17.06",
@@ -3660,7 +3892,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: draw a stepped volume pattern on sixteenths; code reads each step's value.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 15
     },
     {
      "id": "DAW.17.07",
@@ -3675,7 +3908,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: match a target envelope of five breakpoints; code compares values within 2%.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 20
     },
     {
      "id": "DAW.17.08",
@@ -3691,7 +3925,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: curve a fade-in so it rises late; code checks the midpoint sits below the straight line.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.17.09",
@@ -3706,7 +3941,8 @@
      ],
      "status": "sourced",
      "interaction": "C-CURVE + C-QUIZ: predict a selection after a vertical stretch and a skew; code checks the result.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.17.10",
@@ -3721,7 +3957,8 @@
      ],
      "status": "sourced",
      "interaction": "C-CURVE + C-QUIZ: pick which simplified curve matches a dense recording; code marks it.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.17.11",
@@ -3737,7 +3974,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: fill one bar with a sine on pan and a ramp on filter; code reads both lanes.",
-     "app": "differs: ready-made shapes are built; check which of Live's two rows they cover"
+     "app": "differs: ready-made shapes are built; check which of Live's two rows they cover",
+     "minutes": 15
     },
     {
      "id": "DAW.17.12",
@@ -3752,7 +3990,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: move a clip with Lock off, then on; code checks where the automation ended up each time.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     },
     {
      "id": "DAW.17.13",
@@ -3767,7 +4006,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: copy a filter move from bar 1 to bar 9 without the clip; code checks both lanes and the clip.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 15
     },
     {
      "id": "DAW.17.14",
@@ -3782,7 +4022,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: slow from 140 to 120 bpm over four bars; code reads the tempo at each bar.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.17.15",
@@ -3801,7 +4042,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: code checks lanes rise through the build and reset at the drop; you judge the feel.",
-     "app": "differs: works with the Studio's lanes; no tempo automation yet"
+     "app": "differs: works with the Studio's lanes; no tempo automation yet",
+     "minutes": 60
     }
    ]
   },
@@ -3825,7 +4067,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: open the tab and select the clip's transposition envelope; code checks the selection.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 15
     },
     {
      "id": "DAW.18.02",
@@ -3841,7 +4084,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: three ways to keep a clip envelope's sound as a new file; code marks them.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 10
     },
     {
      "id": "DAW.18.03",
@@ -3858,7 +4102,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: lift the third note of a loop by 5 semitones; code measures its pitch.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 20
     },
     {
      "id": "DAW.18.04",
@@ -3873,7 +4118,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: silence every fourth sixteenth of a loop; code measures level per step.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 20
     },
     {
      "id": "DAW.18.05",
@@ -3889,7 +4135,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-GRID: make beat 4 repeat beat 1; code compares the audio of those beats.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 20
     },
     {
      "id": "DAW.18.06",
@@ -3904,7 +4151,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: swap the sample under an enveloped clip; code checks the envelopes stayed and the sample changed.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 15
     },
     {
      "id": "DAW.18.07",
@@ -3919,7 +4167,8 @@
      ],
      "status": "sourced",
      "interaction": "C-CURVE + C-QUIZ: given a red and a blue curve on one fader, draw the result; code compares it.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 10
     },
     {
      "id": "DAW.18.08",
@@ -3935,7 +4184,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-MIXER: pan a clip left to right each bar with the knob centred; code reads the pan.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 25
     },
     {
      "id": "DAW.18.09",
@@ -3951,7 +4201,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: open a filter over one clip only; code reads the cutoff during that clip and the next.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 15
     },
     {
      "id": "DAW.18.10",
@@ -3967,7 +4218,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: draw a mod-wheel rise across a clip; code reads the controller values.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 20
     },
     {
      "id": "DAW.18.11",
@@ -3982,7 +4234,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: fade a one-bar loop over eight bars; code measures level each bar.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 20
     },
     {
      "id": "DAW.18.12",
@@ -3997,7 +4250,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: a four-bar filter sweep over a one-bar loop; code reads cutoff at bars 1 to 5.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 15
     },
     {
      "id": "DAW.18.13",
@@ -4012,7 +4266,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: remove every third beat from a long sample; code measures level per beat.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 20
     },
     {
      "id": "DAW.18.14",
@@ -4028,7 +4283,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: make a dotted-eighth tremolo from a clip envelope; code measures its period.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 20
     },
     {
      "id": "DAW.18.15",
@@ -4044,7 +4300,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: predict where a breakpoint lands after a warp marker moves; code marks it.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 10
     },
     {
      "id": "DAW.18.16",
@@ -4062,7 +4319,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: code checks five clips share one sample and differ in envelopes; you judge which work.",
-     "app": "not built yet: no clip envelopes"
+     "app": "not built yet: no clip envelopes",
+     "minutes": 60
     }
    ]
   },
@@ -4085,7 +4343,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: which three commands drop a clip's picture; code marks it.",
-     "app": "differs: the Studio has no video"
+     "app": "differs: the Studio has no video",
+     "minutes": 10
     },
     {
      "id": "DAW.19.02",
@@ -4101,7 +4360,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: put the steps for syncing music to a hit point in order; code checks the order.",
-     "app": "differs: the Studio has no video"
+     "app": "differs: the Studio has no video",
+     "minutes": 10
     },
     {
      "id": "DAW.19.03",
@@ -4116,7 +4376,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: order the five trim-and-restore steps; code checks the order.",
-     "app": "differs: the Studio has no video"
+     "app": "differs: the Studio has no video",
+     "minutes": 10
     },
     {
      "id": "DAW.19.04",
@@ -4131,7 +4392,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: three facts about Max device presets and where files live; code marks it.",
-     "app": "differs: no Max for Live; the Studio's devices are its own"
+     "app": "differs: no Max for Live; the Studio's devices are its own",
+     "minutes": 10
     },
     {
      "id": "DAW.19.05",
@@ -4147,7 +4409,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-PATCH: trace audio from plugin~ to plugout~ in a drawn patch; code checks the path you mark.",
-     "app": "differs: no Max for Live; Pure Data lessons cover patching"
+     "app": "differs: no Max for Live; Pure Data lessons cover patching",
+     "minutes": 15
     },
     {
      "id": "DAW.19.06",
@@ -4164,7 +4427,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: tune the kick to the song's root; code measures the kick's pitch within 20 cents.",
-     "app": "differs: built-in drums have Tune, Decay and Tone only"
+     "app": "differs: built-in drums have Tune, Decay and Tone only",
+     "minutes": 20
     },
     {
      "id": "DAW.19.07",
@@ -4181,7 +4445,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: brighten the snare's noise without changing its pitch; code measures both.",
-     "app": "differs: built-in drums have Tune, Decay and Tone only"
+     "app": "differs: built-in drums have Tune, Decay and Tone only",
+     "minutes": 20
     },
     {
      "id": "DAW.19.08",
@@ -4197,7 +4462,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: make a short closed hat and a long open one; code measures decay times.",
-     "app": "differs: built-in drums have Tune, Decay and Tone only"
+     "app": "differs: built-in drums have Tune, Decay and Tone only",
+     "minutes": 20
     },
     {
      "id": "DAW.19.09",
@@ -4215,7 +4481,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ABX: match a target metallic hit by ear; code measures spectral distance.",
-     "app": "not built yet: no FM drum or Clang; the sampler plays your own sample"
+     "app": "not built yet: no FM drum or Clang; the sampler plays your own sample",
+     "minutes": 20
     },
     {
      "id": "DAW.19.10",
@@ -4231,7 +4498,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: pick the mode for latency, a PA tower and a stereo widening; code marks it.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.19.11",
@@ -4247,7 +4515,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: map an LFO to two controls at 1/4 rate; code reads both moving at the right period.",
-     "app": "not built yet: only the auto filter and auto pan have their own LFOs"
+     "app": "not built yet: only the auto filter and auto pan have their own LFOs",
+     "minutes": 20
     },
     {
      "id": "DAW.19.12",
@@ -4263,7 +4532,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: let drum loudness open a pad's filter; code checks cutoff rises on each hit.",
-     "app": "not built yet: only the auto filter follows loudness"
+     "app": "not built yet: only the auto filter follows loudness",
+     "minutes": 20
     },
     {
      "id": "DAW.19.13",
@@ -4279,7 +4549,8 @@
      ],
      "status": "sourced",
      "interaction": "C-CURVE + C-STUDIO: draw a gated shape and map it to volume; code compares level to the drawing.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.19.14",
@@ -4295,7 +4566,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: each note opens a filter then settles; code reads cutoff over one note.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.19.15",
@@ -4312,7 +4584,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: mod wheel to reverb mix, velocity to drive; code checks both follow your playing.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.19.16",
@@ -4327,7 +4601,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-CURVE: pick the curve that makes light pressure reach high values; code marks it.",
-     "app": "differs: no MPE in the Studio"
+     "app": "differs: no MPE in the Studio",
+     "minutes": 10
     },
     {
      "id": "DAW.19.17",
@@ -4343,7 +4618,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: three echoes a fifth higher each time; code reads the notes the synth is asked to play.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.19.18",
@@ -4358,7 +4634,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: each note triggers a swell on filter scaled by velocity; code reads cutoff per note.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.19.19",
@@ -4373,7 +4650,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: name the five kinds of mappable control; code marks it.",
-     "app": "not built yet: no MIDI or key map mode"
+     "app": "not built yet: no MIDI or key map mode",
+     "minutes": 10
     },
     {
      "id": "DAW.19.20",
@@ -4388,7 +4666,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: follow-selection or locked, which suits a live filter knob; code marks it.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.19.21",
@@ -4403,7 +4682,8 @@
      ],
      "status": "sourced",
      "interaction": "C-CURVE + C-QUIZ: watch three fader moves and name each takeover mode; code marks it.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 5
     },
     {
      "id": "DAW.19.22",
@@ -4418,7 +4698,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: map a knob to a filter with a half range; code checks target and range.",
-     "app": "not built yet: no MIDI or key map mode"
+     "app": "not built yet: no MIDI or key map mode",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.19.23",
@@ -4433,7 +4715,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: for six mapping pairs, predict the result; code marks each.",
-     "app": "not built yet: no MIDI or key map mode"
+     "app": "not built yet: no MIDI or key map mode",
+     "minutes": 10
     },
     {
      "id": "DAW.19.24",
@@ -4448,7 +4731,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: map three keys to track on/off; code checks each key toggles the right track.",
-     "app": "not built yet: no MIDI or key map mode"
+     "app": "not built yet: no MIDI or key map mode",
+     "minutes": 15
     },
     {
      "id": "DAW.19.25",
@@ -4467,7 +4751,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: eight jobs, choose device and mapping for each; code scores them.",
-     "app": "differs: most of these devices are Ableton-only so far"
+     "app": "differs: most of these devices are Ableton-only so far",
+     "minutes": 15
     }
    ]
   },
@@ -4492,7 +4777,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: match three target patterns by choosing styles; code compares output notes.",
-     "app": "differs: fewer styles than Live's; note effects change the notes written in clips, not keys played live"
+     "app": "differs: fewer styles than Live's; note effects change the notes written in clips, not keys played live",
+     "minutes": 20
     },
     {
      "id": "DAW.20.02",
@@ -4508,7 +4794,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: sixteenths at 50% gate; code checks note spacing and length.",
-     "app": "differs: note effects change the notes written in clips, not keys played live, so Hold has no use yet"
+     "app": "differs: note effects change the notes written in clips, not keys played live, so Hold has no use yet",
+     "minutes": 20
     },
     {
      "id": "DAW.20.03",
@@ -4523,7 +4810,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: a pattern that plays twice then rests until the next bar; code reads the notes.",
-     "app": "not built yet: no Repeats or Retrigger"
+     "app": "not built yet: no Repeats or Retrigger",
+     "minutes": 20
     },
     {
      "id": "DAW.20.04",
@@ -4539,7 +4827,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: climb three steps in C minor while fading to half velocity; code checks pitch and velocity.",
-     "app": "not built yet: no transposition steps or velocity decay"
+     "app": "not built yet: no transposition steps or velocity decay",
+     "minutes": 20
     },
     {
      "id": "DAW.20.05",
@@ -4555,7 +4844,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CHORD: turn single notes into minor sevenths; code checks every output chord's intervals.",
-     "app": "differs: no velocity per added note"
+     "app": "differs: no velocity per added note",
+     "minutes": 20
     },
     {
      "id": "DAW.20.06",
@@ -4570,7 +4860,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: make all notes an eighth long at 50% gate; code measures each note's length.",
-     "app": "differs: no triggering on release"
+     "app": "differs: no triggering on release",
+     "minutes": 20
     },
     {
      "id": "DAW.20.07",
@@ -4585,7 +4876,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: transpose up 7 and block notes above C4; code checks the output notes.",
-     "app": "differs: some of Live's Pitch controls are missing"
+     "app": "differs: some of Live's Pitch controls are missing",
+     "minutes": 20
     },
     {
      "id": "DAW.20.08",
@@ -4601,7 +4893,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: half of the notes jump an octave; code counts jumped notes over eight bars.",
-     "app": "differs: no Alt mode; the dice give the same result each play"
+     "app": "differs: no Alt mode; the dice give the same result each play",
+     "minutes": 20
     },
     {
      "id": "DAW.20.09",
@@ -4617,7 +4910,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: force a chromatic run into D dorian; code checks every output note is in the mode.",
-     "app": "differs: scale chosen from a list; no editable map"
+     "app": "differs: scale chosen from a list; no editable map",
+     "minutes": 20
     },
     {
      "id": "DAW.20.10",
@@ -4633,7 +4927,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: squeeze velocities into 60-100 and add a little randomness; code checks the spread.",
-     "app": "differs: no Clip, Gate or Fixed modes and no curve"
+     "app": "differs: no Clip, Gate or Fixed modes and no curve",
+     "minutes": 20
     },
     {
      "id": "DAW.20.11",
@@ -4650,7 +4945,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: one held note becomes an in-key moving line; code checks pitch variety and key.",
-     "app": "differs: Random has no Alt mode, so it wanders rather than cycles"
+     "app": "differs: Random has no Alt mode, so it wanders rather than cycles",
+     "minutes": 20
     },
     {
      "id": "DAW.20.12",
@@ -4668,7 +4964,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-ROLL: code checks four effects in the chain and the output stays in key; you judge the part.",
-     "app": "differs: note effects change the notes written in clips, not keys played live"
+     "app": "differs: note effects change the notes written in clips, not keys played live",
+     "minutes": 60
     }
    ]
   },
@@ -4691,7 +4988,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: three Link facts about joining, tempo changes and starting; code marks it.",
-     "app": "differs: a web page cannot join Link"
+     "app": "differs: a web page cannot join Link",
+     "minutes": 10
     },
     {
      "id": "DAW.21.02",
@@ -4706,7 +5004,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: pick the right sync method for three gigs; code marks it.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.21.03",
@@ -4721,7 +5020,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: which protocol carries tempo and which carries only time; code marks it.",
-     "app": "differs: no MIDI sync in the Studio"
+     "app": "differs: no MIDI sync in the Studio",
+     "minutes": 10
     },
     {
      "id": "DAW.21.04",
@@ -4737,7 +5037,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: a set crackles; choose the three best fixes; code marks them.",
-     "app": "not built yet: no CPU meter"
+     "app": "not built yet: no CPU meter",
+     "minutes": 10
     },
     {
      "id": "DAW.21.05",
@@ -4752,7 +5053,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: freeze a reverb track and confirm the sound is unchanged; code compares output.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.21.06",
@@ -4768,7 +5070,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: sort ten operations into changes audio or not; code marks each.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 10
     },
     {
      "id": "DAW.21.07",
@@ -4784,7 +5087,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-METER: pan a tone hard left and measure the +3 dB change; code reads the meter.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 10
     },
     {
      "id": "DAW.21.08",
@@ -4799,7 +5103,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: six project choices, keep or change; code marks each.",
-     "app": "differs: export sample rate and bit depth are not settable yet"
+     "app": "differs: export sample rate and bit depth are not settable yet",
+     "minutes": 5
     },
     {
      "id": "DAW.21.09",
@@ -4814,7 +5119,9 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-TAP: tap with steady then random lag and say which is easier; code shows your timing spread.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.21.10",
@@ -4829,7 +5136,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: ten prompts like 'continue from stop'; code checks each action and your time.",
-     "app": "differs: Space, Shift+Space, F1-F8, F9, Shift+Tab, Ctrl+Alt+B and Ctrl+F work; others not yet"
+     "app": "differs: Space, Shift+Space, F1-F8, F9, Shift+Tab, Ctrl+Alt+B and Ctrl+F work; others not yet",
+     "minutes": 15
     },
     {
      "id": "DAW.21.11",
@@ -4844,7 +5152,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: split a clip, duplicate it, loop the selection; code checks the song after each key.",
-     "app": "differs: Ctrl+D, E, J, L, R, U and W work; insert silence and loop halving not yet"
+     "app": "differs: Ctrl+D, E, J, L, R, U and W work; insert silence and loop halving not yet",
+     "minutes": 15
     },
     {
      "id": "DAW.21.12",
@@ -4859,7 +5168,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: add a return track, show automation, play notes an octave up; code checks each.",
-     "app": "differs: Ctrl+Alt+T, A, M, Z/X and C/V work; grouping and map modes not yet"
+     "app": "differs: Ctrl+Alt+T, A, M, Z/X and C/V work; grouping and map modes not yet",
+     "minutes": 15
     },
     {
      "id": "DAW.21.13",
@@ -4874,7 +5184,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: quantize notes, save, zoom to a selection; code checks each action.",
-     "app": "differs: B, Ctrl+U and Ctrl+S work; Ctrl+1 to 5 and global quantization keys not yet"
+     "app": "differs: B, Ctrl+U and Ctrl+S work; Ctrl+1 to 5 and global quantization keys not yet",
+     "minutes": 15
     },
     {
      "id": "DAW.21.14",
@@ -4891,7 +5202,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: twenty prompts, keyboard only; code scores accuracy and time.",
-     "app": "differs: only the shortcuts the Studio has are tested"
+     "app": "differs: only the shortcuts the Studio has are tested",
+     "minutes": 15
     }
    ]
   },
@@ -4916,7 +5228,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-EQ: remove rumble from a bass and lift its mids; code checks the high-pass is on, the mid sits in range and output matches within 1 dB.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.22.02",
@@ -4932,7 +5245,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ABX: place Channel EQ before, then after, a Saturator with a low boost; code measures the added harmonics each way and you say which you heard.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.22.03",
@@ -4948,7 +5262,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: kill the bass of a loop, then set FreqLo and FreqHi to leave only the hats; code checks each band's level on the analyser.",
-     "app": "differs: one 24 dB an octave split; no 48 dB switch recorded"
+     "app": "differs: one 24 dB an octave split; no 48 dB switch recorded",
+     "minutes": 20
     },
     {
      "id": "DAW.22.04",
@@ -4966,7 +5281,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-EQ: rebuild a target curve using a low cut, a bell and a high shelf; code compares your curve with the target at eight frequencies.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.22.05",
@@ -4982,7 +5298,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-EQ: sweep in Audition to find a planted ringing tone, notch it, then set Scale to 50%; code checks the notch lands within a third-octave.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 20
     },
     {
      "id": "DAW.22.06",
@@ -4999,7 +5316,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-EQ: in M/S mode cut lows from the side only; code checks the mid is unchanged and the side is cut below your frequency.",
-     "app": "not built yet: no L/R or M/S modes, no oversampling"
+     "app": "not built yet: no L/R or M/S modes, no oversampling",
+     "minutes": 20
     },
     {
      "id": "DAW.22.07",
@@ -5017,7 +5335,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: sweep a resonant low-pass over a drum loop; code reads the resonant peak and checks it follows your cutoff.",
-     "app": "differs: four types at 12 dB only; no Morph, circuits or drive"
+     "app": "differs: four types at 12 dB only; no Morph, circuits or drive",
+     "minutes": 20
     },
     {
      "id": "DAW.22.08",
@@ -5034,7 +5353,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: make a 1/8 synced wobble with 180 degrees of phase; code reads the sweep rate and the left-right offset.",
-     "app": "differs: envelope, sidechain and a sine, triangle or square LFO built; no saw, sample and hold, Spin or Quantize Beat"
+     "app": "differs: envelope, sidechain and a sine, triangle or square LFO built; no saw, sample and hold, Spin or Quantize Beat",
+     "minutes": 20
     },
     {
      "id": "DAW.22.09",
@@ -5053,7 +5373,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-ABX: hear eight before-and-after clips and name the device and the move; code scores each answer.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     }
    ]
   },
@@ -5079,7 +5400,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-COMP: get 3 to 6 dB of reduction on a synth line, then match levels with Makeup; code reads the meter and the output level.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.23.02",
@@ -5096,7 +5418,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-COMP: with a 10 dB knee at -20 dB, predict where squeezing starts; code checks your answer against the curve.",
-     "app": "differs: knee built; no transfer-curve or activity view in the device"
+     "app": "differs: knee built; no transfer-curve or activity view in the device",
+     "minutes": 20
     },
     {
      "id": "DAW.23.03",
@@ -5115,7 +5438,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-COMP: let the drum hit through and recover before the next beat; code checks the gain-reduction trace against both goals.",
-     "app": "differs: attack and release built; Auto Release and lookahead choices not recorded"
+     "app": "differs: attack and release built; Auto Release and lookahead choices not recorded",
+     "minutes": 20
     },
     {
      "id": "DAW.23.04",
@@ -5132,7 +5456,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-COMP: compare Peak and RMS on one loop at the same settings; code measures how much each turns down a short hit.",
-     "app": "differs: peak only; no RMS, Expand or Lin/Log"
+     "app": "differs: peak only; no RMS, Expand or Lin/Log",
+     "minutes": 20
     },
     {
      "id": "DAW.23.05",
@@ -5150,7 +5475,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-COMP + C-METER: duck a bass under a kick on another track; code checks the bass drops at least 6 dB per kick and recovers between.",
-     "app": "differs: sidechain from tracks 1 to 8 built; no sidechain EQ or listen"
+     "app": "differs: sidechain from tracks 1 to 8 built; no sidechain EQ or listen",
+     "minutes": 20
     },
     {
      "id": "DAW.23.06",
@@ -5167,7 +5493,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-COMP: glue a drum group for 2 to 4 dB on the needle, then match levels with Makeup; code checks reduction and level within 1 dB.",
-     "app": "differs: our own fixed ratio, attack and release choices; Range not recorded"
+     "app": "differs: our own fixed ratio, attack and release choices; Range not recorded",
+     "minutes": 20
     },
     {
      "id": "DAW.23.07",
@@ -5183,7 +5510,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: push a loud loop into Soft clip and see the flattened peaks; code checks the output never passes -0.5 dB.",
-     "app": "differs: soft clip and sidechain built; no sidechain EQ or oversampling"
+     "app": "differs: soft clip and sidechain built; no sidechain EQ or oversampling",
+     "minutes": 20
     },
     {
      "id": "DAW.23.08",
@@ -5200,7 +5528,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: raise a mix 6 dB into a -1 dB ceiling; code checks every output peak stays at or under the ceiling.",
-     "app": "differs: fixed 1.5 ms lookahead; no Stereo or L/R switch"
+     "app": "differs: fixed 1.5 ms lookahead; no Stereo or L/R switch",
+     "minutes": 20
     },
     {
      "id": "DAW.23.09",
@@ -5218,7 +5547,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: gate a ringing snare tail to a set length; code measures the tail and checks the gate does not chatter.",
-     "app": "differs: Flip and lookahead not recorded"
+     "app": "differs: Flip and lookahead not recorded",
+     "minutes": 20
     },
     {
      "id": "DAW.23.10",
@@ -5235,7 +5565,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: gate a held pad from the hi-hat track; code checks the pad opens on at least nine hats in ten.",
-     "app": "differs: sidechain built; no sidechain EQ or listen"
+     "app": "differs: sidechain built; no sidechain EQ or listen",
+     "minutes": 20
     },
     {
      "id": "DAW.23.11",
@@ -5250,7 +5581,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: sort eight before-and-after level pictures into the four kinds; code marks each.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 10
     },
     {
      "id": "DAW.23.12",
@@ -5267,7 +5599,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-COMP: turn down only the low band of a loop by 4 dB; code checks the low band's reduction while the highs stay within 0.5 dB.",
-     "app": "differs: no per-band solo or per-band times"
+     "app": "differs: no per-band solo or per-band times",
+     "minutes": 20
     },
     {
      "id": "DAW.23.13",
@@ -5284,7 +5617,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: tame a harsh top with the high band only; code checks the level above 5 kHz drops on loud moments only.",
-     "app": "differs: sidechain built; no band solo"
+     "app": "differs: sidechain built; no band solo",
+     "minutes": 20
     },
     {
      "id": "DAW.23.14",
@@ -5305,7 +5639,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-COMP: five goals, five devices; code checks the device chosen and measures whether the result meets each goal.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     }
    ]
   },
@@ -5330,7 +5665,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: set a dotted-eighth echo at the song tempo; code finds the echo spacing with a click.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.24.02",
@@ -5348,7 +5684,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ABX: change delay time while echoes ring, in Repitch then Fade; code logs the mode and you say which bent the pitch.",
-     "app": "differs: filter and ping-pong built; no LFO, Freeze or transition modes"
+     "app": "differs: filter and ping-pong built; no LFO, Freeze or transition modes",
+     "minutes": 20
     },
     {
      "id": "DAW.24.03",
@@ -5364,7 +5701,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: set a triplet echo on the left and a dotted echo on the right; code reads both spacings.",
-     "app": "differs: one time for both sides; no Mid/Side mode or offset"
+     "app": "differs: one time for both sides; no Mid/Side mode or offset",
+     "minutes": 20
     },
     {
      "id": "DAW.24.04",
@@ -5381,7 +5719,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: keep repeats between 300 Hz and 3 kHz and add slow filter movement; code checks the echoes stay inside the band.",
-     "app": "differs: low and high cut built; modulation is wobble only"
+     "app": "differs: low and high cut built; modulation is wobble only",
+     "minutes": 20
     },
     {
      "id": "DAW.24.05",
@@ -5397,7 +5736,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: set ducking so the echoes drop 6 dB while the lead plays; code measures the drop and the recovery.",
-     "app": "differs: ducking, drive and wobble built; no gate, noise, reverb or stereo control"
+     "app": "differs: ducking, drive and wobble built; no gate, noise, reverb or stereo control",
+     "minutes": 20
     },
     {
      "id": "DAW.24.06",
@@ -5413,7 +5753,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: send highs to a left echo and lows to a right echo; code checks each side's echo band and timing.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.24.07",
@@ -5430,7 +5771,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: make an octave-up shimmer from a pad; code checks for energy an octave above the source.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.24.08",
@@ -5446,7 +5788,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-GRID: catch the snare on beat 3 and repeat it in sixteenths for one beat; code checks where and how often the slice repeats.",
-     "app": "differs: straight sixteenths only; no Repeat button"
+     "app": "differs: straight sixteenths only; no Repeat button",
+     "minutes": 20
     },
     {
      "id": "DAW.24.09",
@@ -5462,7 +5805,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: make each repeat lower and quieter than the last; code measures pitch and level per repeat.",
-     "app": "differs: decay built; no variation, pitch or filter"
+     "app": "differs: decay built; no variation, pitch or filter",
+     "minutes": 20
     },
     {
      "id": "DAW.24.10",
@@ -5480,7 +5824,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: darken the tail with the high shelf and cut lows at the input; code compares the tail spectrum at the start and after 1 s.",
-     "app": "differs: low and high cut only; no early reflections, diffusion or chorus controls"
+     "app": "differs: low and high cut only; no early reflections, diffusion or chorus controls",
+     "minutes": 20
     },
     {
      "id": "DAW.24.11",
@@ -5500,7 +5845,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: make a tail that falls 60 dB in about 2 s after 20 ms of predelay; code measures both from a click.",
-     "app": "differs: decay, predelay, cuts and dry/wet built; no size, freeze, stereo or density"
+     "app": "differs: decay, predelay, cuts and dry/wet built; no size, freeze, stereo or density",
+     "minutes": 20
     },
     {
      "id": "DAW.24.12",
@@ -5516,7 +5862,8 @@
      ],
      "status": "sourced",
      "interaction": "C-FLOW + C-QUIZ: for Serial and Parallel, predict what Blend at 100/0 and 0/100 gives; code checks each prediction.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.24.13",
@@ -5532,7 +5879,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: load a short and a long impulse, then shorten the long one with Decay; code measures each tail.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.24.14",
@@ -5548,7 +5896,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ABX: match five reverb clips to the algorithm that made them; code scores your matches.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.24.15",
@@ -5565,7 +5914,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: turn on Bass Mono and read the low-band correlation; code checks it reads fully mono below 180 Hz.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.24.16",
@@ -5588,7 +5938,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-ABX: hear ten clips and name the device and its main setting; code scores each answer.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     }
    ]
   },
@@ -5613,7 +5964,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: widen a mono pad with Width at 150%, then check mono; code reads correlation and the level lost in mono.",
-     "app": "differs: classic two-delay chorus only; no Ensemble or Vibrato"
+     "app": "differs: classic two-delay chorus only; no Ensemble or Vibrato",
+     "minutes": 20
     },
     {
      "id": "DAW.25.02",
@@ -5629,7 +5981,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: make a 6 Hz vibrato of a set depth; code measures the pitch swing in cents.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.25.03",
@@ -5646,7 +5999,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: set four phaser notches centred near 1 kHz; code finds the notches on the analyser.",
-     "app": "differs: phaser and flanger modes; no Doubler or notch count"
+     "app": "differs: phaser and flanger modes; no Doubler or notch count",
+     "minutes": 20
     },
     {
      "id": "DAW.25.04",
@@ -5663,7 +6017,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: sync the flanger sweep to one bar; code reads the sweep period from the spectrogram.",
-     "app": "differs: one LFO; no second LFO, envelope follower or Safe Bass"
+     "app": "differs: one LFO; no second LFO, envelope follower or Safe Bass",
+     "minutes": 20
     },
     {
      "id": "DAW.25.05",
@@ -5680,7 +6035,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: set a 1/8 tremolo, then a half-note auto-pan; code reads left and right gain over time.",
-     "app": "differs: sine, triangle and square; no saw, random, Shape or Invert"
+     "app": "differs: sine, triangle and square; no saw, random, Shape or Invert",
+     "minutes": 20
     },
     {
      "id": "DAW.25.06",
@@ -5700,7 +6056,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: shift a 440 Hz tone up 100 Hz, then ring-modulate it; code checks for 540 Hz, then for 340 and 540 Hz.",
-     "app": "differs: pitch and frequency modes; no Ring, Wide or Drive; pitch mode warbles"
+     "app": "differs: pitch and frequency modes; no Ring, Wide or Drive; pitch mode warbles",
+     "minutes": 20
     },
     {
      "id": "DAW.25.07",
@@ -5718,7 +6075,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: make a slow phasing with a 1 Hz shift at 50% mix; code reads the moving notches.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.25.08",
@@ -5736,7 +6094,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: drive a sine through two curves and compare their harmonics; code checks which added only odd harmonics.",
-     "app": "differs: four curves of our own (Soft, Hard, Fold, Uneven)"
+     "app": "differs: four curves of our own (Soft, Hard, Fold, Uneven)",
+     "minutes": 20
     },
     {
      "id": "DAW.25.09",
@@ -5752,7 +6111,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: add ripples with Depth and Period and watch the curve change; code checks the drawn curve against your settings.",
-     "app": "differs: colour, DC and soft clip built; no Waveshaper mode"
+     "app": "differs: colour, DC and soft clip built; no Waveshaper mode",
+     "minutes": 20
     },
     {
      "id": "DAW.25.10",
@@ -5769,7 +6129,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: drive a bass, then use Tone to remove fizz; code checks the level above 3 kHz falls.",
-     "app": "differs: band, drive, tone and dry/wet; no Dynamics control"
+     "app": "differs: band, drive, tone and dry/wet; no Dynamics control",
+     "minutes": 20
     },
     {
      "id": "DAW.25.11",
@@ -5784,7 +6145,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ABX: hear the three pedal types on one riff and name each; code scores your answers.",
-     "app": "differs: three types with a three-band tone; Sub and mid switch not recorded"
+     "app": "differs: three types with a three-band tone; Sub and mid switch not recorded",
+     "minutes": 20
     },
     {
      "id": "DAW.25.12",
@@ -5800,7 +6162,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: build a sub warmer on a sine bass; code checks new harmonics appear while the fundamental stays within 2 dB.",
-     "app": "differs: three types with a three-band tone; Sub and mid switch not recorded"
+     "app": "differs: three types with a three-band tone; Sub and mid switch not recorded",
+     "minutes": 20
     },
     {
      "id": "DAW.25.13",
@@ -5816,7 +6179,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: raise Gain on a synth chord and watch harmonics grow; code checks they rise as Gain rises.",
-     "app": "differs: clean, crunch and heavy drives of our own, not seven models"
+     "app": "differs: clean, crunch and heavy drives of our own, not seven models",
+     "minutes": 20
     },
     {
      "id": "DAW.25.14",
@@ -5832,7 +6196,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: compare Amp alone with Amp into Cabinet; code checks the cabinet's high-frequency roll-off.",
-     "app": "differs: four speaker sizes and close or far mic; no mic type"
+     "app": "differs: four speaker sizes and close or far mic; no mic type",
+     "minutes": 20
     },
     {
      "id": "DAW.25.15",
@@ -5849,7 +6214,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: set Envelope so loud hits distort more than quiet ones; code compares harmonics on loud and quiet notes.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.25.16",
@@ -5866,7 +6232,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: make a drum loop punchier with Transients; code compares the hit starts with their tails.",
-     "app": "differs: our own numbers; Comp switch and distortion types not recorded"
+     "app": "differs: our own numbers; Comp switch and distortion types not recorded",
+     "minutes": 20
     },
     {
      "id": "DAW.25.17",
@@ -5882,7 +6249,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: tune Boom to the song's root note; code checks the low peak is within 20 cents of it.",
-     "app": "differs: boom and damp built; Force To Note and audition not recorded"
+     "app": "differs: boom and damp built; Force To Note and audition not recorded",
+     "minutes": 20
     },
     {
      "id": "DAW.25.18",
@@ -5900,7 +6268,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: downsample a tone and mark the mirror images it creates; code checks the frequencies you marked.",
-     "app": "differs: bits and keep one sample in N; no jitter, filters, Shape or DC Shift"
+     "app": "differs: bits and keep one sample in N; no jitter, filters, Shape or DC Shift",
+     "minutes": 20
     },
     {
      "id": "DAW.25.19",
@@ -5916,7 +6285,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: set Sine mode at 3 kHz on a 2 kHz tone; code checks for sidebands 3 kHz either side.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.25.20",
@@ -5933,7 +6303,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: add stereo Pinch, then fold to mono; code checks the pinch cancels in mono.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.25.21",
@@ -5954,7 +6325,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: match each older device to its Live 11 replacement; code marks your matches.",
-     "app": "differs: Patchwalk has only the newer devices"
+     "app": "differs: Patchwalk has only the newer devices",
+     "minutes": 10
     },
     {
      "id": "DAW.25.22",
@@ -5977,7 +6349,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ABX + C-QUIZ: hear ten processed clips and name each device; code scores your answers.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 15
     }
    ]
   },
@@ -6001,7 +6374,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: cut a delay's input with Utility's Mute so the echoes ring on; code checks the tail continues after the mute.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.26.02",
@@ -6019,7 +6393,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: make lows under 120 Hz mono and widen the rest; code reads correlation in each band.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.26.03",
@@ -6036,7 +6411,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: find the fundamental of a bass note and name it; code checks your note and frequency.",
-     "app": "differs: fewer display options"
+     "app": "differs: fewer display options",
+     "minutes": 20
     },
     {
      "id": "DAW.26.04",
@@ -6053,7 +6429,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: tune a detuned sample to within 5 cents using the Tuner; code reads the final pitch.",
-     "app": "differs: fewer views and options"
+     "app": "differs: fewer views and options",
+     "minutes": 15
     },
     {
      "id": "DAW.26.05",
@@ -6069,7 +6446,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: tune the resonators to a minor chord in the song's key over a drum loop; code checks the peaks fall on the chord's notes.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "DAW.26.06",
@@ -6086,7 +6464,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ABX: make a click sound like wood, then metal, with Material; code checks the high partials last longer for metal.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.26.07",
@@ -6102,7 +6481,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: play Corpus's pitch from a MIDI clip; code checks the resonance follows each note within 20 cents.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.26.08",
@@ -6118,7 +6498,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: make a drum loop ring on the root with odd harmonics only (Stretch at 100%); code checks the harmonic spacing.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.26.09",
@@ -6135,7 +6516,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: play chords into Spectral Resonator over a vocal; code checks the output peaks match the chord's notes.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.26.10",
@@ -6152,7 +6534,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: freeze a pad once a bar with a crossfade; code checks a new freeze starts on each bar line.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.26.11",
@@ -6168,7 +6551,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: tilt the delay so highs echo later than lows; code reads the echo time in two bands.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.26.12",
@@ -6186,7 +6570,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: vocode a drum loop with a saw pad from another track; code checks the pad's level follows the drums.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.26.13",
@@ -6202,7 +6587,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ABX: compare few and many bands on speech and rank how clear each is; code logs the settings, you judge clarity.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.26.14",
@@ -6218,7 +6604,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PROJECT: build both setups from a checklist; code checks carrier routing, Depth and Enhance, and you judge the sound.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     },
     {
      "id": "DAW.26.15",
@@ -6235,7 +6622,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: from a given state, predict what a click, double-click or hold does; code checks each prediction against Looper's rules.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.26.16",
@@ -6250,7 +6638,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: record a two-bar loop with Set & Follow, double it and reverse an overdub; code checks length, tempo and direction.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.26.17",
@@ -6267,7 +6656,8 @@
      ],
      "status": "sourced",
      "interaction": "C-FLOW + C-STUDIO: wire the eight steps in order; code checks the routing forms the loop.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.26.18",
@@ -6288,7 +6678,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: code checks the resonances sit on the key's notes and the output peaks stay below 0 dB; you judge the sound.",
-     "app": "differs: only Resonators, Utility, Spectrum and Tuner are built"
+     "app": "differs: only Resonators, Utility, Spectrum and Tuner are built",
+     "minutes": 60
     }
    ]
   },
@@ -6312,7 +6703,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: drop a sound onto a sampler track and play it from the keys; code checks the track holds that sound and a note sounds.",
-     "app": "differs: clicking a sound under Samples with a synth track selected makes it a sampler; no Sample and Controls tabs"
+     "app": "differs: clicking a sound under Samples with a synth track selected makes it a sampler; no Sample and Controls tabs",
+     "minutes": 15
     },
     {
      "id": "DAW.27.02",
@@ -6327,7 +6719,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: hear three sounds and pick the mode each suits; code marks the choices.",
-     "app": "differs: Classic and One-Shot are built; slicing is a separate slice-onto-pads command"
+     "app": "differs: Classic and One-Shot are built; slicing is a separate slice-onto-pads command",
+     "minutes": 10
     },
     {
      "id": "DAW.27.03",
@@ -6344,7 +6737,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: set a loop so a held note sustains for four seconds; code checks the loop is on and the note keeps sounding.",
-     "app": "differs: start, length and loop are built; no Voices or Retrig control"
+     "app": "differs: start, length and loop are built; no Voices or Retrig control",
+     "minutes": 20
     },
     {
      "id": "DAW.27.04",
@@ -6361,7 +6755,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: fix a clicking loop with Snap and Fade; code measures the jump at the loop seam and passes below a set size.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.27.05",
@@ -6376,7 +6771,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-GRID: make a hit ring through short notes, then cut off with Gate; code compares note lengths with what sounded.",
-     "app": "differs: a one-shot mode with fade in and fade out is built; Trigger and Gate switches not recorded"
+     "app": "differs: a one-shot mode with fade in and fade out is built; Trigger and Gate switches not recorded",
+     "minutes": 20
     },
     {
      "id": "DAW.27.06",
@@ -6394,7 +6790,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: slice a break by transients, then fix two misplaced slices; code checks each slice lies near a drum hit.",
-     "app": "differs: 4, 8 or 16 equal slices onto pads are built; no slicing at transients, by beat or by hand"
+     "app": "differs: 4, 8 or 16 equal slices onto pads are built; no slicing at transients, by beat or by hand",
+     "minutes": 15
     },
     {
      "id": "DAW.27.07",
@@ -6410,7 +6807,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: play one pattern in Mono, Poly and Thru and say which suits it; code checks the setting and overlaps.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.27.08",
@@ -6426,7 +6824,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-GRID: send a sliced break to pads and rearrange the clip into a new pattern; code checks pads and the changed order.",
-     "app": "differs: slicing onto pads with a clip that replays them is built, like Slice to New MIDI Track"
+     "app": "differs: slicing onto pads with a clip that replays them is built, like Slice to New MIDI Track",
+     "minutes": 20
     },
     {
      "id": "DAW.27.09",
@@ -6443,7 +6842,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: play a drum loop on three keys with Warp off then on; code checks the loop length stays one bar with Warp on.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.27.10",
@@ -6460,7 +6860,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: darken a bright sample and make harder notes brighter; code measures brightness at two velocities.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.27.11",
@@ -6477,7 +6878,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: turn a long sample into a short pluck with a pitch drop; code measures decay time and pitch fall.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.27.12",
@@ -6494,7 +6896,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: add a tempo-synced tremolo; code measures the level wobble rate against the song tempo.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.27.13",
@@ -6510,7 +6913,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: widen a sample with Spread and add a glide; code checks stereo correlation drops and the pitch slides.",
-     "app": "differs: tune and level are built; no Spread, random pan or glide"
+     "app": "differs: tune and level are built; no Spread, random pan or glide",
+     "minutes": 20
     },
     {
      "id": "DAW.27.14",
@@ -6527,7 +6931,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: reverse and crop a sample, then pick which settings use most power; code checks the copy and the answers.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 15
     },
     {
      "id": "DAW.27.15",
@@ -6543,7 +6948,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-GRID: build an eight-sound kit and link the two hats; code checks the open hat stops when the closed one plays.",
-     "app": "differs: the Studio's drum rack holds the kit on pads; slot linking not recorded"
+     "app": "differs: the Studio's drum rack holds the kit on pads; slot linking not recorded",
+     "minutes": 20
     },
     {
      "id": "DAW.27.16",
@@ -6559,7 +6965,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: tune and saturate a kick, then give the snare velocity-driven pitch; code checks settings and peak level stays safe.",
-     "app": "differs: pads have Tune, Decay and Tone; no per-pad filter, saturator or stretch"
+     "app": "differs: pads have Tune, Decay and Tone; no per-pad filter, saturator or stretch",
+     "minutes": 20
     },
     {
      "id": "DAW.27.17",
@@ -6575,7 +6982,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: kit plus sliced break in a two-bar loop; code checks tempo, clipping and slice timing, and the learner judges the feel.",
-     "app": "differs: built with the drum rack and slice-onto-pads; Simpler's filter and envelopes are missing"
+     "app": "differs: built with the drum rack and slice-onto-pads; Simpler's filter and envelopes are missing",
+     "minutes": 60
     }
    ]
   },
@@ -6599,7 +7007,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-ABX: hear one piano sample stretched two octaves against a sample recorded there; code scores which the learner picks.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.28.02",
@@ -6614,7 +7023,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: load twelve samples, distribute them around their root keys and sort by key; code checks no ranges overlap.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.28.03",
@@ -6631,7 +7041,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ROLL: map four samples so a slow scale never jumps in tone; code checks every key is covered and fades overlap.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.28.04",
@@ -6647,7 +7058,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: set three velocity layers and play soft, medium and loud; code checks each velocity reaches its layer.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.28.05",
@@ -6663,7 +7076,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO: put two articulations on one key range and switch them with the selector; code checks which sample each note played.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "DAW.28.06",
@@ -6680,7 +7094,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: retune a sample with the wrong root key; code measures the played pitch within 5 cents.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.28.07",
@@ -6698,7 +7113,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: loop a held string sample with no bump or pitch drift; code measures the seam jump and the loop's pitch.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.28.08",
@@ -6715,7 +7131,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: make a looping, tempo-synced volume pulse; code checks the repeat time matches the beat.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.28.09",
@@ -6731,7 +7148,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: add slow AM, then fast FM, to a pad sample; code detects the level wobble and the new side partials.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.28.10",
@@ -6748,7 +7166,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: add a pitch drop to each note and try zone shift; code measures the pitch fall and which samples played.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.28.11",
@@ -6765,7 +7184,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: put the shaper before then after the filter and compare; code measures the added harmonics each way.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.28.12",
@@ -6782,7 +7202,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: make a stereo auto-pan with LFO 2 in Phase mode; code measures the left-right movement and its rate.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.28.13",
@@ -6798,7 +7219,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: make harder notes open the filter and the mod wheel add vibrato; code checks the routes and measures both.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.28.14",
@@ -6814,7 +7237,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: which imports keep working if the original audio files are deleted; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.28.15",
@@ -6832,7 +7256,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: zones covering the keyboard, seamless loop, a played part; code checks coverage, loop seam and clipping; the learner judges realism.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     }
    ]
   },
@@ -6856,7 +7281,8 @@
      ],
      "status": "sourced",
      "interaction": "C-FLOW + C-QUIZ: trace a note from oscillator to output and label each block; code marks the labels.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.29.02",
@@ -6874,7 +7300,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-MATCH: match a target with two detuned saws, a sub and some noise; code scores spectrum and pitch closeness.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.29.03",
@@ -6891,7 +7318,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: run filter 1 into filter 2 with Follow on and sweep both; code checks the two cutoffs move together.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.29.04",
@@ -6908,7 +7336,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: make a repeating AD-R envelope and a Free-mode pluck; code measures repeat time and that note length is ignored.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.29.05",
@@ -6925,7 +7354,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: add a delayed, fading-in vibrato; code measures when the pitch wobble starts and grows.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.29.06",
@@ -6943,7 +7373,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-FLOW: switch Quick Routings and say which is serial; code checks the routing and the learner's answer.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.29.07",
@@ -6959,7 +7390,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-SCOPE: drag the position and watch the wave change shape; a quick check asks what position does.",
-     "app": "differs: the Studio's wavetable instrument is the built-in synth, laid out like Serum rather than like Wavetable"
+     "app": "differs: the Studio's wavetable instrument is the built-in synth, laid out like Serum rather than like Wavetable",
+     "minutes": 10
     },
     {
      "id": "DAW.29.08",
@@ -6976,7 +7408,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: sweep position over a held note, then load a recording as a table; code checks the spectrum changes over time.",
-     "app": "differs: the built-in synth plays wavetables and sweeps position; loading a sound file as a table inside the Studio is not built"
+     "app": "differs: the built-in synth plays wavetables and sweeps position; loading a sound file as a table inside the Studio is not built",
+     "minutes": 20
     },
     {
      "id": "DAW.29.09",
@@ -6995,7 +7428,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: keep the same two values and switch FM, Classic and Modern; code measures how the spectrum changes each time.",
-     "app": "differs: the built-in synth has warp, sync, FM and fold in its own form, not this three-way switch"
+     "app": "differs: the built-in synth has warp, sync, FM and fold in its own form, not this three-way switch",
+     "minutes": 20
     },
     {
      "id": "DAW.29.10",
@@ -7013,7 +7447,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-FLOW: set Split so oscillator 1 is dark and oscillator 2 bright; code checks routing and measures each filter's effect.",
-     "app": "differs: the built-in synth has a sub and two filters; Split routing is not built"
+     "app": "differs: the built-in synth has a sub and two filters; Split routing is not built",
+     "minutes": 20
     },
     {
      "id": "DAW.29.11",
@@ -7030,7 +7465,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-QUIZ: route an envelope to position and an LFO to volume, then predict each result; code compares predictions with measurements.",
-     "app": "differs: the Studio's wavetable instrument is the built-in synth, laid out like Serum rather than like Wavetable"
+     "app": "differs: the Studio's wavetable instrument is the built-in synth, laid out like Serum rather than like Wavetable",
+     "minutes": 15
     },
     {
      "id": "DAW.29.12",
@@ -7047,7 +7483,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: build a looping envelope that sweeps position twice a beat; code measures the sweep rate.",
-     "app": "differs: the Studio's wavetable instrument is the built-in synth, laid out like Serum rather than like Wavetable"
+     "app": "differs: the Studio's wavetable instrument is the built-in synth, laid out like Serum rather than like Wavetable",
+     "minutes": 20
     },
     {
      "id": "DAW.29.13",
@@ -7064,7 +7501,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: make the filter track the keys exactly and each note vary a little; code measures cutoff against pitch.",
-     "app": "differs: velocity, note and wheels are built; a random-per-note source is not"
+     "app": "differs: velocity, note and wheels are built; a random-per-note source is not",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.29.14",
@@ -7081,7 +7520,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-ABX: hear Classic against Shimmer and Phase Sync unison and name each; code scores the answers.",
-     "app": "differs: the built-in synth has unison, mono and glide; the extra unison modes are not built"
+     "app": "differs: the built-in synth has unison, mono and glide; the extra unison modes are not built",
+     "minutes": 20
     },
     {
      "id": "DAW.29.15",
@@ -7097,7 +7537,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-ABX: five sound pairs, name the device and section that changed; code marks the answers.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 15
     }
    ]
   },
@@ -7121,7 +7562,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: label Operator's eight shell sections on a drawing; code marks the labels.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.30.02",
@@ -7137,7 +7579,8 @@
      ],
      "status": "sourced",
      "interaction": "C-FLOW + C-SPECTRUM: switch between a stack and four parallel carriers on the same settings; code checks which oscillators are heard.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.30.03",
@@ -7153,7 +7596,8 @@
      ],
      "status": "sourced",
      "interaction": "C-CURVE + C-SPECTRUM: draw harmonics to match a target organ tone; code compares harmonic levels.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.30.04",
@@ -7170,7 +7614,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: turn a harmonic tone into a bell by changing one ratio; code checks partials leave the harmonic series.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.30.05",
@@ -7187,7 +7632,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SCOPE: raise feedback on one sine until it becomes saw-like; code tracks the harmonics growing.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.30.06",
@@ -7204,7 +7650,8 @@
      ],
      "status": "sourced",
      "interaction": "C-SPECTRUM + C-ABX: play very high notes with Tone up then down; code detects fold-back partials and the learner hears them.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.30.07",
@@ -7220,7 +7667,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: build a hi-hat from the noise LFO on a short envelope; code measures its brightness and length.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.30.08",
@@ -7237,7 +7685,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-CURVE: make a modulator envelope loop in Sync mode for a rhythmic timbre; code checks repeats land on sixteenths.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.30.09",
@@ -7253,7 +7702,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRO: give a tom a fast pitch drop on the carrier only; code measures the drop size and time.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.30.10",
@@ -7270,7 +7720,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-SPECTRUM: build a saw-and-filter bass inside Operator; code compares it to a target from the synth track.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.30.11",
@@ -7287,7 +7738,9 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-PIANO: route the mod wheel to FM Drive and play a line; code measures brightness rising with the wheel.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DAW.30.12",
@@ -7303,7 +7756,8 @@
      ],
      "status": "sourced",
      "interaction": "C-STUDIO + C-METER: Spread only every fourth note in a sequence; code checks which notes are wide.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.30.13",
@@ -7321,7 +7775,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-MATCH: three Operator patches in a loop; code scores each against its target and checks levels; the learner judges the mix.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     }
    ]
   },
@@ -7345,7 +7800,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-QUIZ: switch parts off one at a time and say which silences the sound; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.31.02",
@@ -7361,7 +7817,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-SPECTRUM: hear a soft then hard mallet; code measures the attack's brightness and length.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.03",
@@ -7378,7 +7835,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-ABX: hear one mallet on each resonator and name the object; code scores the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.04",
@@ -7396,7 +7854,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-SPECTRO: turn wood into glass with Material only; code measures high partials decaying slower.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.05",
@@ -7412,7 +7871,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-SPECTRUM: tune a resonator to A and add a short downward ramp; code measures the settled pitch within 5 cents.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.06",
@@ -7429,7 +7889,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-FLOW: switch 1 > 2 and 1 + 2 and describe the change; code checks the setting and the learner's answer.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.07",
@@ -7446,7 +7907,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-MODEL: marimba then free design; code checks serial structure and peak level; the learner judges realism and interest.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     },
     {
      "id": "DAW.31.08",
@@ -7462,7 +7924,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-QUIZ: order the parts of the mechanism from key to output; code marks the order.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.31.09",
@@ -7478,7 +7941,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-SPECTRUM: make soft notes mellow and hard notes bright; code measures brightness at two velocities.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.10",
@@ -7494,7 +7958,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-SPECTRUM: get a clean then a driven tone from Input and Output alone; code measures added harmonics.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.11",
@@ -7510,7 +7975,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-SPECTRUM: set Stretch and measure an octave pair; code reports how many cents wide the octave is.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.12",
@@ -7527,7 +7993,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-QUIZ: label Tension's sections on the drawing of a string instrument; code marks the labels.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "DAW.31.13",
@@ -7546,7 +8013,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-ABX: play one note with each exciter and name it; code scores the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.14",
@@ -7562,7 +8030,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-METER: shorten the release with the damper while keeping the release thump below a set level; code measures both.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.15",
@@ -7579,7 +8048,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-SPECTRO: raise Inharm and watch upper partials drift sharp; code measures their offset from whole-number ratios.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.16",
@@ -7595,7 +8065,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-SPECTRUM: change body size from XS to XL; code measures the body resonance moving lower.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.17",
@@ -7612,7 +8083,8 @@
      ],
      "status": "sourced",
      "interaction": "C-MODEL + C-SPECTRUM: add a formant filter and two-voice unison; code checks both settings and measures the vowel peak.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "DAW.31.18",
@@ -7630,7 +8102,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-MODEL: one designed instrument with notes on each change; code checks it sounds and peaks stay safe; the learner judges the result.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     },
     {
      "id": "DAW.31.19",
@@ -7645,7 +8118,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: choose the right MIDI To, Audio From and latency unit for three setups; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     }
    ]
   },
@@ -7674,7 +8148,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-METER: code checks 16 bars, three tracks, no clipping and the exported file; you judge the balance.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 60
     },
     {
      "id": "DAW.32.02",
@@ -7694,7 +8169,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-ARRANGE: code checks four sections and recorded clips; you judge the takes.",
-     "app": "differs: recording audio and take-lane comping are not built yet"
+     "app": "differs: recording audio and take-lane comping are not built yet",
+     "minutes": 120
     },
     {
      "id": "DAW.32.03",
@@ -7713,7 +8189,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: code checks eight scenes, launch settings and a recorded arrangement; you judge the performance.",
-     "app": "not built yet: no Session View"
+     "app": "not built yet: no Session View",
+     "minutes": 60
     },
     {
      "id": "DAW.32.04",
@@ -7732,7 +8209,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-GRID: code checks chokes, velocity spread and groove settings; you judge the feel.",
-     "app": "differs: 16 pads with chokes; no in-rack returns or groove pool"
+     "app": "differs: 16 pads with chokes; no in-rack returns or groove pool",
+     "minutes": 60
     },
     {
      "id": "DAW.32.05",
@@ -7752,7 +8230,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-FLOW: code checks the resampled clip, the sampler and macro ranges; you judge the instrument.",
-     "app": "differs: no resampling to a track or Racks yet; the sampler and slicing exist"
+     "app": "differs: no resampling to a track or Racks yet; the sampler and slicing exist",
+     "minutes": 60
     },
     {
      "id": "DAW.32.06",
@@ -7771,7 +8250,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-COMP: code measures ducking on each kick and checks sends and routing; you judge the pump.",
-     "app": "differs: sidechain and returns exist; group tracks not built yet"
+     "app": "differs: sidechain and returns exist; group tracks not built yet",
+     "minutes": 60
     },
     {
      "id": "DAW.32.07",
@@ -7790,7 +8270,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-METER: code checks automation on four tracks and peak headroom; you judge the mix.",
-     "app": "differs: automation lanes exist; clip envelopes and tempo automation not yet"
+     "app": "differs: automation lanes exist; clip envelopes and tempo automation not yet",
+     "minutes": 60
     },
     {
      "id": "DAW.32.08",
@@ -7806,7 +8287,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: code checks hits land within 20 ms of three locators; you judge the cue.",
-     "app": "differs: no video; hit points are locators in the Studio"
+     "app": "differs: no video; hit points are locators in the Studio",
+     "minutes": 60
     },
     {
      "id": "DAW.32.09",
@@ -7824,7 +8306,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-ROLL: code checks the effect chain and that output stays in key; you judge the performance.",
-     "app": "differs: note effects exist; modulator devices and mapping not yet"
+     "app": "differs: note effects exist; modulator devices and mapping not yet",
+     "minutes": 60
     },
     {
      "id": "DAW.32.10",
@@ -7841,7 +8324,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: code checks frozen tracks and one stem per track of equal length; you judge readiness.",
-     "app": "not built yet: no freeze or stem export"
+     "app": "not built yet: no freeze or stem export",
+     "minutes": 60
     },
     {
      "id": "DAW.32.11",
@@ -7863,7 +8347,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-METER: code checks length, sections, headroom and the exported file; you judge the music.",
-     "app": "differs: done with what the Studio has, finished in Ableton"
+     "app": "differs: done with what the Studio has, finished in Ableton",
+     "minutes": 60
     }
    ]
   }

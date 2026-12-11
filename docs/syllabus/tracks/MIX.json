@@ -20,7 +20,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'What is mixing?', pp. 369-372"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear five short mix examples and tag each with the mix element it shows most; code checks your six labels."
+     "interaction": "C-READ + C-QUIZ: hear five short mix examples and tag each with the mix element it shows most; code checks your six labels.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.02",
@@ -35,7 +36,8 @@
       "Senior 2011, ch. 1 'Using Nearfield Monitors', p. 3"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: sort ten mix problems into 'listening problem' or 'tool problem'; code scores the sort and replays any example you got wrong."
+     "interaction": "C-QUIZ: sort ten mix problems into 'listening problem' or 'tool problem'; code scores the sort and replays any example you got wrong.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.03",
@@ -51,7 +53,8 @@
       "Owsinski 2013, ch. 2 'Monitoring', 'Monitors: Which Ones?', pdf pp. 34-36"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: compare drawn frequency-response curves of four speakers and pick the most even one; code checks your choice."
+     "interaction": "C-READ + C-QUIZ: compare drawn frequency-response curves of four speakers and pick the most even one; code checks your choice.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.04",
@@ -66,7 +69,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Coping With Cheap Ported Speakers', pp. 48-49"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-SPECTRUM: play low sine tones through a ported and sealed speaker model; mark which notes ring on; code checks against the modelled port frequency."
+     "interaction": "C-SCOPE + C-SPECTRUM: play low sine tones through a ported and sealed speaker model; mark which notes ring on; code checks against the modelled port frequency.",
+     "minutes": 15
     },
     {
      "id": "MIX.1.05",
@@ -81,7 +85,8 @@
       "Owsinski 2013, ch. 2 'Monitoring', 'Basic Monitor Setup', pdf pp. 37-41"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM: drag two speakers and a chair into an equal triangle with tweeters at ear height; code measures distances and angles and ticks each checklist item."
+     "interaction": "C-ROOM: drag two speakers and a chair into an equal triangle with tweeters at ear height; code measures distances and angles and ticks each checklist item.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.06",
@@ -97,7 +102,8 @@
       "Owsinski 2013, ch. 2 'Monitoring', 'Overcoming Potential Acoustic Problems', pdf p. 33"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: move the chair in a drawn room and watch bass peaks and dips change; label three symptoms; code checks the labels."
+     "interaction": "C-ROOM + C-QUIZ: move the chair in a drawn room and watch bass peaks and dips change; label three symptoms; code checks the labels.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.07",
@@ -112,7 +118,8 @@
       "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'Monitor Equalization?', p. 176"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: apply an EQ to a room mode, then move the listener and watch the fix fail; answer why; code checks your answer."
+     "interaction": "C-ROOM + C-QUIZ: apply an EQ to a room mode, then move the listener and watch the fix fail; answer why; code checks your answer.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.08",
@@ -128,7 +135,8 @@
       "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'Bass Management', pp. 174-175"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label a drawn sub setup with crossover, level and position; code checks the labels and flags a sub set too loud."
+     "interaction": "C-READ + C-QUIZ: label a drawn sub setup with crossover, level and position; code checks the labels and flags a sub set too loud.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.09",
@@ -142,7 +150,8 @@
       "Senior 2011, ch. 2 'Supplementary Monitoring', 'The Ghost of the Auratone 5C Super Sound Cube', pp. 32-40"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-ABX: set lead and bass levels on a simulated small mono speaker; code measures how far your levels moved from your full-range settings."
+     "interaction": "C-MIXER + C-ABX: set lead and bass levels on a simulated small mono speaker; code measures how far your levels moved from your full-range settings.",
+     "minutes": 25
     },
     {
      "id": "MIX.1.10",
@@ -158,7 +167,8 @@
       "Owsinski 2013, ch. 2 'Monitoring', 'Mixing on Headphones', pdf p. 43"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: listen on headphones for planted clicks, noise and over-wide parts in a mix; code checks which faults you found and where."
+     "interaction": "C-ABX: listen on headphones for planted clicks, noise and over-wide parts in a mix; code checks which faults you found and where.",
+     "minutes": 15
     },
     {
      "id": "MIX.1.11",
@@ -172,7 +182,8 @@
       "Senior 2011, ch. 2 'Supplementary Monitoring', 'Grotboxes', pp. 44-46"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear one mix through a simulated cheap speaker and pick which parts vanished; code checks your picks against measured band loss."
+     "interaction": "C-ABX + C-QUIZ: hear one mix through a simulated cheap speaker and pick which parts vanished; code checks your picks against measured band loss.",
+     "minutes": 15
     },
     {
      "id": "MIX.1.12",
@@ -189,7 +200,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'Hearing Limitations', pp. 364-365"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ABX: play one mix at three measured levels and mark what changed in bass and treble; code confirms the level steps."
+     "interaction": "C-METER + C-ABX: play one mix at three measured levels and mark what changed in bass and treble; code confirms the level steps.",
+     "minutes": 20
     },
     {
      "id": "MIX.1.13",
@@ -205,7 +217,8 @@
       "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'What is a Calibrated Monitor System?', pp. 165-170"
      ],
      "status": "sourced",
-     "interaction": "C-METER: play pink noise, turn your volume until the meter reads the target, and mark the knob position; code confirms the reading."
+     "interaction": "C-METER: play pink noise, turn your volume until the meter reads the target, and mark the knob position; code confirms the reading.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.14",
@@ -222,7 +235,8 @@
       "Snoman 2009, ch. 19 'Mixing', p. 394"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: build a two-hour session plan with breaks and quiet listening; code checks breaks are spaced and your listening level stays within limits."
+     "interaction": "C-QUIZ: build a two-hour session plan with breaks and quiet listening; code checks breaks are spaced and your listening level stays within limits.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.15",
@@ -238,7 +252,8 @@
       "Owsinski 2013, ch. 2 'Monitoring', 'Listening on Multiple Monitors', pdf pp. 45-46"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: switch one mix across four monitoring systems and match each system to what it reveals; code checks your matches."
+     "interaction": "C-ABX + C-QUIZ: switch one mix across four monitoring systems and match each system to what it reveals; code checks your matches.",
+     "minutes": 15
     },
     {
      "id": "MIX.1.16",
@@ -253,7 +268,8 @@
       "Owsinski 2013, ch. 2 'Monitoring', 'Listening in Mono', pdf p. 47"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-METER: fold your track to mono with Utility and list parts that drop; code measures each part's mono level change to check your list."
+     "interaction": "C-STUDIO + C-METER: fold your track to mono with Utility and list parts that drop; code measures each part's mono level change to check your list.",
+     "minutes": 20
     },
     {
      "id": "MIX.1.17",
@@ -268,7 +284,8 @@
       "Katz 2002, ch. 16 'Analog and Digital Processing', 'FFT Measurements', pp. 198-199"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM: mark the lowest note you can hear in a familiar track, then compare with the analyser; code shows the content your speakers miss."
+     "interaction": "C-SPECTRUM: mark the lowest note you can hear in a familiar track, then compare with the analyser; code shows the content your speakers miss.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.18",
@@ -282,7 +299,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Watch Those Cones!', pp. 51-53"
      ],
      "status": "sourced",
-     "interaction": "C-WAVESIM + C-QUIZ: watch a drawn woofer move with and without subsonic energy; pick which clip wastes headroom; code checks against measured sub-20 Hz energy."
+     "interaction": "C-WAVESIM + C-QUIZ: watch a drawn woofer move with and without subsonic energy; pick which clip wastes headroom; code checks against measured sub-20 Hz energy.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.19",
@@ -296,7 +314,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Averaging the Room', p. 49"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM: move the listener to four spots, including the doorway, and read bass level at each; code averages them and compares with the chair alone."
+     "interaction": "C-ROOM: move the listener to four spots, including the doorway, and read bass level at each; code averages them and compares with the chair alone.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.20",
@@ -311,7 +330,8 @@
       "Owsinski 2013, ch. 2 'Monitoring', 'Listening on Multiple Monitors', pdf pp. 45-46"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-QUIZ: hear a mix through car, earbud and hi-fi simulations and match each check to its purpose; code scores your matches."
+     "interaction": "C-ABX + C-QUIZ: hear a mix through car, earbud and hi-fi simulations and match each check to its purpose; code scores your matches.",
+     "minutes": 15
     },
     {
      "id": "MIX.1.21",
@@ -327,7 +347,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Cut to the Chase', pp. 54-55"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: compare drawn low-end curves from five playback systems and answer which bass decisions are safe; code checks your answers."
+     "interaction": "C-READ + C-QUIZ: compare drawn low-end curves from five playback systems and answer which bass decisions are safe; code checks your answers.",
+     "minutes": 10
     },
     {
      "id": "MIX.1.22",
@@ -345,7 +366,8 @@
       "Senior 2011, ch. 2 'Supplementary Monitoring', 'Cut to the Chase', pp. 45-46"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: answer questions and listening tests on setup, rooms, level and monitoring systems; code scores each and sends weak topics to review."
+     "interaction": "C-QUIZ + C-ABX: answer questions and listening tests on setup, rooms, level and monitoring systems; code scores each and sends weak topics to review.",
+     "minutes": 15
     }
    ],
    "interactive": "A top-down room drawing (C-ROOM) shows your speakers, your chair and the walls, with reflections and bass build-up drawn as you drag things around. You switch the same short mix between nearfields, a small mono speaker, headphones and a cheap speaker, and answer what changed. The meters and analyser report levels and low-frequency content; the app cannot tell you whether your real room sounds good, so it asks you to judge against a reference track."
@@ -368,7 +390,8 @@
       "Owsinski 2013, ch. 3 'Mix Preparation', 'Make a Session File Copy', pdf p. 48"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO: save a mix copy, delete unused tracks and reset stray plug-ins; the checklist ticks as code finds no muted, empty or leftover items."
+     "interaction": "C-STUDIO: save a mix copy, delete unused tracks and reset stray plug-ins; the checklist ticks as code finds no muted, empty or leftover items.",
+     "minutes": 15
     },
     {
      "id": "MIX.2.02",
@@ -383,7 +406,8 @@
       "Owsinski 2013, ch. 3 'Mix Preparation', 'Insert Section Markers', pdf p. 54"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO: name, colour and mark every section of a session; code checks no default names remain and that markers match the song's sections."
+     "interaction": "C-STUDIO: name, colour and mark every section of a session; code checks no default names remain and that markers match the song's sections.",
+     "minutes": 15
     },
     {
      "id": "MIX.2.03",
@@ -398,7 +422,8 @@
       "Owsinski 2013, ch. 3 'Mix Preparation', 'Create Groups and Subgroups; Create Effects Channels', pdf pp. 55-59"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-FLOW: route parts into drum, bass and music groups with two effect returns; code reads the routing and confirms each part's path."
+     "interaction": "C-STUDIO + C-FLOW: route parts into drum, bass and music groups with two effect returns; code reads the routing and confirms each part's path.",
+     "minutes": 20
     },
     {
      "id": "MIX.2.04",
@@ -413,7 +438,8 @@
       "Owsinski 2013, ch. 3 'Mix Preparation', 'Make Your Decisions', pdf p. 53"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-PROJECT: play the whole track and mark sections, parts and problems on the timeline; code checks every section is marked and noted."
+     "interaction": "C-ARRANGE + C-PROJECT: play the whole track and mark sections, parts and problems on the timeline; code checks every section is marked and noted.",
+     "minutes": 20
     },
     {
      "id": "MIX.2.05",
@@ -427,7 +453,8 @@
       "Senior 2011, ch. 5 'Essential Groundwork', 'Multing', pp. 86-87"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO: split a lead's verse and drop onto separate tracks; code checks the clips line up exactly and nothing was lost or doubled."
+     "interaction": "C-STUDIO: split a lead's verse and drop onto separate tracks; code checks the clips line up exactly and nothing was lost or doubled.",
+     "minutes": 15
     },
     {
      "id": "MIX.2.06",
@@ -444,7 +471,8 @@
       "Owsinski 2013, ch. 11 'Advanced Techniques', 'Cleanup', pdf pp. 189-197"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: find and remove planted clicks, count-ins and cut-off fades; code detects which faults remain and shows them on the waveform."
+     "interaction": "C-STUDIO + C-SCOPE: find and remove planted clicks, count-ins and cut-off fades; code detects which faults remain and shows them on the waveform.",
+     "minutes": 20
     },
     {
      "id": "MIX.2.07",
@@ -459,7 +487,9 @@
       "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'Timing: A Relative Perception', pp. 90-92"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-GRID: listen to a four-part loop and pick the loosest part; code measures each part's timing against the drums and checks your pick."
+     "interaction": "C-TAP + C-GRID: listen to a four-part loop and pick the loosest part; code measures each part's timing against the drums and checks your pick.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "MIX.2.08",
@@ -475,7 +505,9 @@
       "Owsinski 2013, ch. 11 'Advanced Techniques', 'Adjust the Timing', pdf pp. 197-199"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-TAP: move only the notes that sound off; code shows each note's distance from the drum hits and flags notes you made too rigid."
+     "interaction": "C-STUDIO + C-TAP: move only the notes that sound off; code shows each note's distance from the drum hits and flags notes you made too rigid.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "MIX.2.09",
@@ -490,7 +522,8 @@
       "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'Camouflaging Your Edit Points', pp. 94-97"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-ABX: place five edits in a clip; code checks whether each cut falls in silence, noise or before a hit, then you try to hear them."
+     "interaction": "C-STUDIO + C-ABX: place five edits in a clip; code checks whether each cut falls in silence, noise or before a hit, then you try to hear them.",
+     "minutes": 20
     },
     {
      "id": "MIX.2.10",
@@ -504,7 +537,8 @@
       "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'Choosing Crossfade Types', p. 98"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-METER: apply equal-gain and equal-power fades to the same join; code measures the level dip at each and you pick the smoother one."
+     "interaction": "C-CURVE + C-METER: apply equal-gain and equal-power fades to the same join; code measures the level dip at each and you pick the smoother one.",
+     "minutes": 20
     },
     {
      "id": "MIX.2.11",
@@ -519,7 +553,8 @@
       "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'The Role of Time-Stretching', pp. 97-98"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-ABX: stretch a note to fill a gap, then listen for artefacts; code checks the gap closed and you judge whether the stretch is heard."
+     "interaction": "C-STUDIO + C-ABX: stretch a note to fill a gap, then listen for artefacts; code checks the gap closed and you judge whether the stretch is heard.",
+     "minutes": 20
     },
     {
      "id": "MIX.2.12",
@@ -535,7 +570,8 @@
       "Owsinski 2013, ch. 11 'Advanced Techniques', 'Pitch Correction', pdf pp. 199-201"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-STAFF: tune five flagged notes to their centre; code measures each note's pitch in cents and checks slides were left alone."
+     "interaction": "C-STUDIO + C-STAFF: tune five flagged notes to their centre; code measures each note's pitch in cents and checks slides were left alone.",
+     "minutes": 20
     },
     {
      "id": "MIX.2.13",
@@ -550,7 +586,8 @@
       "Owsinski 2013, ch. 3 'Mix Preparation', 'Comp Your Tracks', pdf p. 51"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-ABX: choose the best phrase from three takes for each line of a lead; code checks the comp has no gaps or clicks; the choices are yours."
+     "interaction": "C-STUDIO + C-ABX: choose the best phrase from three takes for each line of a lead; code checks the comp has no gaps or clicks; the choices are yours.",
+     "minutes": 20
     },
     {
      "id": "MIX.2.14",
@@ -566,7 +603,8 @@
       "Owsinski 2013, ch. 5 'The Balance Element', 'Conflicting Instruments', pdf pp. 71-73"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-MIXER: mute parts in a crowded section until the clash clears; code measures the overlap between parts before and after each mute."
+     "interaction": "C-SPECTRUM + C-MIXER: mute parts in a crowded section until the clash clears; code measures the overlap between parts before and after each mute.",
+     "minutes": 25
     },
     {
      "id": "MIX.2.15",
@@ -580,7 +618,8 @@
       "Senior 2011, ch. 7 'Comping and Arrangement', 'The Drop Chorus; Adding Detail', pp. 113-115"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-PROJECT: add a fill, a drop-out and an effect to a loop-based track; code checks three changes exist; whether they lift the section is yours."
+     "interaction": "C-ARRANGE + C-PROJECT: add a fill, a drop-out and an effect to a loop-based track; code checks three changes exist; whether they lift the section is yours.",
+     "minutes": 25
     },
     {
      "id": "MIX.2.16",
@@ -596,7 +635,8 @@
       "Katz 2002, ch. 5 'Decibels for Dummies', 'Headroom and Cushion', pp. 64-66"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-METER: set every track and bus so the master peaks below -6 dBFS; code reads each meter and flags any stage that clips."
+     "interaction": "C-MIXER + C-METER: set every track and bus so the master peaks below -6 dBFS; code reads each meter and flags any stage that clips.",
+     "minutes": 25
     },
     {
      "id": "MIX.2.17",
@@ -611,7 +651,8 @@
       "Katz 2002, ch. 5 'Decibels for Dummies', pp. 61-64"
      ],
      "status": "partly",
-     "interaction": "C-MIXER + C-METER: add tracks one at a time and predict the master peak each time; code logs the real peak and scores your guesses."
+     "interaction": "C-MIXER + C-METER: add tracks one at a time and predict the master peak each time; code logs the real peak and scores your guesses.",
+     "minutes": 25
     },
     {
      "id": "MIX.2.18",
@@ -626,7 +667,8 @@
       "Owsinski 2013, ch. 11 'Advanced Techniques', 'Gain Staging', pdf pp. 209-211"
      ],
      "status": "partly",
-     "interaction": "C-COMP + C-METER: lower a clip, a fader and a bus by the same amount before a compressor; code shows the gain reduction each produced."
+     "interaction": "C-COMP + C-METER: lower a clip, a fader and a bus by the same amount before a compressor; code shows the gain reduction each produced.",
+     "minutes": 20
     },
     {
      "id": "MIX.2.19",
@@ -640,7 +682,8 @@
       "Owsinski 2013, ch. 3 'Mix Preparation', 'Personal Preparation', pdf pp. 60-62"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-QUIZ: build a pre-mix routine from a list of steps and put them in order; code checks the order and saves it as your checklist."
+     "interaction": "C-PROJECT + C-QUIZ: build a pre-mix routine from a list of steps and put them in order; code checks the order and saves it as your checklist.",
+     "minutes": 10
     },
     {
      "id": "MIX.2.20",
@@ -656,7 +699,8 @@
       "Senior 2011, ch. 12 'Beyond EQ', 'Cut to the Chase', pp. 200-201"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-STUDIO: line up a sample under a weak snare by hand; code measures the timing offset and polarity and shows any low-end cancellation."
+     "interaction": "C-SCOPE + C-STUDIO: line up a sample under a weak snare by hand; code measures the timing offset and polarity and shows any low-end cancellation.",
+     "minutes": 20
     },
     {
      "id": "MIX.2.21",
@@ -674,7 +718,8 @@
       "Owsinski 2013, ch. 3 'Mix Preparation', pdf pp. 48-62"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-STUDIO: prepare your own track for mixing; code checks names, colours, groups, returns, clicks and master headroom, and asks you for the plan."
+     "interaction": "C-PROJECT + C-STUDIO: prepare your own track for mixing; code checks names, colours, groups, returns, clicks and master headroom, and asks you for the plan.",
+     "minutes": 60
     }
    ],
    "interactive": "A messy lesson session opens in the built-in DAW (C-STUDIO) with a checklist beside it. Each item, such as naming, grouping, cleaning clicks or setting levels, ticks itself when code detects it is done: tracks named, buses routed, clicks gone, master peak below the ceiling. Timing and tuning fixes are measured against the grid and pitch, while the musical feel stays your call."
@@ -698,7 +743,8 @@
       "Senior 2011, ch. 15 'Toward Fluent Balancing', pp. 225-226"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ABX: hear the same mix with three balances and say which parts you cannot hear in each; code checks against the levels it changed."
+     "interaction": "C-READ + C-ABX: hear the same mix with three balances and say which parts you cannot hear in each; code checks against the levels it changed.",
+     "minutes": 10
     },
     {
      "id": "MIX.3.02",
@@ -712,7 +758,8 @@
       "Senior 2011, ch. 8 'Building the Raw Balance', 'Start with the Most Important Section', pp. 119-121"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: pick the section to balance first and mark it; code checks it is the loudest or densest section and asks you to explain your choice."
+     "interaction": "C-ARRANGE: pick the section to balance first and mark it; code checks it is the loudest or densest section and asks you to explain your choice.",
+     "minutes": 20
     },
     {
      "id": "MIX.3.03",
@@ -727,7 +774,8 @@
       "Owsinski 2013, ch. 5 'The Balance Element', 'Where to Build the Mix From', pdf pp. 79-80"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-MIXER: rank a track's parts by importance by dragging them into order; the mixer then brings them in that order for you to balance."
+     "interaction": "C-QUIZ + C-MIXER: rank a track's parts by importance by dragging them into order; the mixer then brings them in that order for you to balance.",
+     "minutes": 20
     },
     {
      "id": "MIX.3.04",
@@ -742,7 +790,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments', pp. 369, 381"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear a dance track and a song built from drums-up and voice-up; match each to its build order; code checks your matches."
+     "interaction": "C-READ + C-QUIZ: hear a dance track and a song built from drums-up and voice-up; match each to its build order; code checks your matches.",
+     "minutes": 10
     },
     {
      "id": "MIX.3.05",
@@ -758,7 +807,8 @@
       "Owsinski 2013, ch. 7 'The Frequency Element', 'The Magic High-Pass Filter', pdf pp. 112-113"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: raise a high-pass on each non-bass part until it thins, then back off; code logs your cut-off and the low-end it cleared."
+     "interaction": "C-EQ + C-SPECTRUM: raise a high-pass on each non-bass part until it thins, then back off; code logs your cut-off and the low-end it cleared.",
+     "minutes": 20
     },
     {
      "id": "MIX.3.06",
@@ -774,7 +824,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments', p. 381"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-METER: build a fader-only balance from a flat start; code checks headroom and compares your levels with a reference balance."
+     "interaction": "C-MIXER + C-METER: build a fader-only balance from a flat start; code checks headroom and compares your levels with a reference balance.",
+     "minutes": 25
     },
     {
      "id": "MIX.3.07",
@@ -788,7 +839,8 @@
       "Senior 2011, ch. 8 'Building the Raw Balance', 'Some Tricks For Judging Fader Levels', pp. 128-129"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-ABX: set one hard part's level four ways (quiet, small speaker, looking away, from both directions); code shows how far apart your settings landed."
+     "interaction": "C-MIXER + C-ABX: set one hard part's level four ways (quiet, small speaker, looking away, from both directions); code shows how far apart your settings landed.",
+     "minutes": 25
     },
     {
      "id": "MIX.3.08",
@@ -803,7 +855,8 @@
       "Senior 2011, ch. 15 'Toward Fluent Balancing', pp. 225-226"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: watch a part's level over time and spot where it swings; code marks the swings and checks you named compression or EQ as the fix."
+     "interaction": "C-METER + C-QUIZ: watch a part's level over time and spot where it swings; code marks the swings and checks you named compression or EQ as the fix.",
+     "minutes": 10
     },
     {
      "id": "MIX.3.09",
@@ -819,7 +872,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'Fixing Relative Polarity', p. 146"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-SPECTRUM: flip polarity and nudge one kick layer in milliseconds; code measures low-end level and shows when the layers stop cancelling."
+     "interaction": "C-SCOPE + C-SPECTRUM: flip polarity and nudge one kick layer in milliseconds; code measures low-end level and shows when the layers stop cancelling.",
+     "minutes": 20
     },
     {
      "id": "MIX.3.10",
@@ -833,7 +887,8 @@
       "Senior 2011, ch. 8 'Building the Raw Balance', 'Phase Rotators and All-Pass Filters', pp. 135-136"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-SPECTRUM: turn an all-pass phase rotator on a bass over a sub; code measures low-end sum and shows the best setting found."
+     "interaction": "C-SCOPE + C-SPECTRUM: turn an all-pass phase rotator on a bass over a sub; code measures low-end sum and shows the best setting found.",
+     "minutes": 20
     },
     {
      "id": "MIX.3.11",
@@ -847,7 +902,8 @@
       "Senior 2011, ch. 8 'Building the Raw Balance', 'Building the Ensemble's Balance and Tone; Case Study: Multitrack Drums', pp. 136-141"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER: balance kick, snare, hats and overheads as one drum group; code checks the group peak and compares part levels with a reference drum balance."
+     "interaction": "C-MIXER: balance kick, snare, hats and overheads as one drum group; code checks the group peak and compares part levels with a reference drum balance.",
+     "minutes": 20
     },
     {
      "id": "MIX.3.12",
@@ -862,7 +918,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments; Drum Kick; Snare Drum; Hi-Hats and Cymbals', pp. 381-386"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-METER: balance a breakbeat against kick and bass; code checks the kick is loudest and centred and reports each part's level against it."
+     "interaction": "C-MIXER + C-METER: balance a breakbeat against kick and bass; code checks the kick is loudest and centred and reports each part's level against it.",
+     "minutes": 25
     },
     {
      "id": "MIX.3.13",
@@ -877,7 +934,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', pp. 47-48"
      ],
      "status": "partly",
-     "interaction": "C-MIXER + C-METER: move the bass fader 1 dB and read the change in loudness; code measures LUFS before and after and compares it with a hi-hat move."
+     "interaction": "C-MIXER + C-METER: move the bass fader 1 dB and read the change in loudness; code measures LUFS before and after and compares it with a hi-hat move.",
+     "minutes": 20
     },
     {
      "id": "MIX.3.14",
@@ -893,7 +951,8 @@
       "Snoman 2009, ch. 19 'Mixing', p. 394"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-MIXER: rebalance at a quiet and a normal measured level until both agree; code confirms the two levels and logs your fader changes."
+     "interaction": "C-METER + C-MIXER: rebalance at a quiet and a normal measured level until both agree; code confirms the two levels and logs your fader changes.",
+     "minutes": 20
     },
     {
      "id": "MIX.3.15",
@@ -907,7 +966,8 @@
       "Senior 2011, ch. 8 'Building the Raw Balance', 'Realistic Expectations', pp. 140-141"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: hear a raw balance and list what still needs processing; code checks your list against known problems planted in the session."
+     "interaction": "C-QUIZ: hear a raw balance and list what still needs processing; code checks your list against known problems planted in the session.",
+     "minutes": 10
     },
     {
      "id": "MIX.3.16",
@@ -921,7 +981,8 @@
       "Senior 2011, ch. 15 'Toward Fluent Balancing', 'Toward Fluent Balancing', pp. 225-227"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: sort ten mix moves into 'balance move' or 'taste move'; code scores the sort."
+     "interaction": "C-QUIZ: sort ten mix moves into 'balance move' or 'taste move'; code scores the sort.",
+     "minutes": 10
     },
     {
      "id": "MIX.3.17",
@@ -935,7 +996,8 @@
       "Senior 2011, ch. 15 'Toward Fluent Balancing', 'Small Is Beautiful', pp. 226-227"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-MIXER: match stock devices to five balance jobs; code checks each match, then the balance is rebuilt with only stock tools."
+     "interaction": "C-QUIZ + C-MIXER: match stock devices to five balance jobs; code checks each match, then the balance is rebuilt with only stock tools.",
+     "minutes": 15
     },
     {
      "id": "MIX.3.18",
@@ -949,7 +1011,8 @@
       "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'The Signs of an Amateur Mix', pdf pp. 66-67"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: hear six example mixes and tag their faults (muddy, harsh, buried lead); code checks tags against the faults it planted."
+     "interaction": "C-QUIZ + C-ABX: hear six example mixes and tag their faults (muddy, harsh, buried lead); code checks tags against the faults it planted.",
+     "minutes": 10
     },
     {
      "id": "MIX.3.19",
@@ -966,7 +1029,8 @@
       "Owsinski 2013, ch. 5 'The Balance Element', pdf pp. 79-82"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-MIXER: mix a track with faders, pans and high-passes only; code checks no other processing is used and headroom is safe; you list what still needs work."
+     "interaction": "C-PROJECT + C-MIXER: mix a track with faders, pans and high-passes only; code checks no other processing is used and headroom is safe; you list what still needs work.",
+     "minutes": 60
     }
    ],
    "interactive": "A fader-only mixer (C-MIXER) loads a multitrack loop with every part at the same level. You push faders and high-pass filters until everything can be heard; meters show each part's level and the master peak in real time. Code can check headroom, polarity and how close you are to a reference balance, but it tells you plainly that whether the balance feels right is for you to judge."
@@ -990,7 +1054,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'The Horizontal Perspective', pp. 370-371"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-QUIZ: pan a test sound to five positions and mark on a drawn stage where you hear it; code compares your marks with the pan values."
+     "interaction": "C-MIXER + C-QUIZ: pan a test sound to five positions and mark on a drawn stage where you hear it; code compares your marks with the pan values.",
+     "minutes": 15
     },
     {
      "id": "MIX.4.02",
@@ -1005,7 +1070,8 @@
       "Snoman 2009, ch. 19 'Mixing', pp. 372-373"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-MIXER: pan a tone from left to centre and read the level change; code measures your DAW's pan law in dB and checks your answer."
+     "interaction": "C-METER + C-MIXER: pan a tone from left to centre and read the level change; code measures your DAW's pan law in dB and checks your answer.",
+     "minutes": 25
     },
     {
      "id": "MIX.4.03",
@@ -1020,7 +1086,8 @@
       "Snoman 2009, ch. 19 'Mixing', p. 382"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER: place kick, bass, snare and lead; code checks they sit within a few percent of centre and shows the low-end balance between speakers."
+     "interaction": "C-MIXER: place kick, bass, snare and lead; code checks they sit within a few percent of centre and shows the low-end balance between speakers.",
+     "minutes": 20
     },
     {
      "id": "MIX.4.04",
@@ -1034,7 +1101,8 @@
       "Senior 2011, ch. 8 'Building the Raw Balance', 'Panning Mono Recordings', pp. 126-127"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-METER: pan a set of mono percussion and synth parts; code shows the left-right balance and flags a lopsided picture."
+     "interaction": "C-MIXER + C-METER: pan a set of mono percussion and synth parts; code shows the left-right balance and flags a lopsided picture.",
+     "minutes": 25
     },
     {
      "id": "MIX.4.05",
@@ -1048,7 +1116,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'Panning', pp. 381-383"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-READ: compare your pan map with one author's dance map and a reference; code draws all three on one stage for you to judge."
+     "interaction": "C-MIXER + C-READ: compare your pan map with one author's dance map and a reference; code draws all three on one stage for you to judge.",
+     "minutes": 20
     },
     {
      "id": "MIX.4.06",
@@ -1062,7 +1131,8 @@
       "Owsinski 2013, ch. 6 'The Panorama Element', 'Big Mono', pdf pp. 86-87"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER: rebuild a mix using hard, half and centre positions; code counts parts in each zone and flags a mix that is all wide or all centred."
+     "interaction": "C-MIXER: rebuild a mix using hard, half and centre positions; code counts parts in each zone and flags a mix that is all wide or all centred.",
+     "minutes": 15
     },
     {
      "id": "MIX.4.07",
@@ -1076,7 +1146,8 @@
       "Snoman 2009, ch. 19 'Mixing', p. 383"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-SPECTRUM: widen two clashing parts, then fix the clash with EQ instead; code measures the overlap that panning left behind in mono."
+     "interaction": "C-MIXER + C-SPECTRUM: widen two clashing parts, then fix the clash with EQ instead; code measures the overlap that panning left behind in mono.",
+     "minutes": 20
     },
     {
      "id": "MIX.4.08",
@@ -1092,7 +1163,8 @@
       "Owsinski 2013, ch. 6 'The Panorama Element', 'Panning outside the Speakers', pdf pp. 87-88"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ABX: place a sound outside the speakers with a phase trick, then fold to mono; code measures the level it loses."
+     "interaction": "C-METER + C-ABX: place a sound outside the speakers with a phase trick, then fold to mono; code measures the level it loses.",
+     "minutes": 20
     },
     {
      "id": "MIX.4.09",
@@ -1108,7 +1180,8 @@
       "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'The Haas Effect', pp. 213-214"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: delay one side of a click by 0 to 1 ms and point to where it moves; code checks your direction against the delay."
+     "interaction": "C-SCOPE + C-ABX: delay one side of a click by 0 to 1 ms and point to where it moves; code checks your direction against the delay.",
+     "minutes": 20
     },
     {
      "id": "MIX.4.10",
@@ -1124,7 +1197,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Articulating motion: choreographing the mix', p. 385"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO: draw a pan sweep on an effect sound across four bars; code checks the automation spans the bars and reaches both sides."
+     "interaction": "C-STUDIO: draw a pan sweep on an effect sound across four bars; code checks the automation spans the bars and reaches both sides.",
+     "minutes": 15
     },
     {
      "id": "MIX.4.11",
@@ -1141,7 +1215,8 @@
       "Snoman 2009, ch. 19 'Mixing', pp. 370-383"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: answer questions on pan law, centre parts and wrong pan fixes; code scores each and adds misses to review."
+     "interaction": "C-QUIZ: answer questions on pan law, centre parts and wrong pan fixes; code scores each and adds misses to review.",
+     "minutes": 15
     }
    ],
    "interactive": "A stereo stage drawing shows each part as a dot between two speakers, and you drag dots to pan them. A correlation meter and a one-click mono button show what each move costs when the mix is folded to mono. Code measures pan law, level change in mono and correlation; where a part should sit is judged against a reference track."
@@ -1166,7 +1241,8 @@
       "Owsinski 2013, ch. 7 'The Frequency Element', 'The Goals of Equalization', pdf pp. 103-104"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: label eight EQ moves as 'fixing balance' or 'shaping tone'; code scores the labels and explains each."
+     "interaction": "C-QUIZ: label eight EQ moves as 'fixing balance' or 'shaping tone'; code scores the labels and explains each.",
+     "minutes": 10
     },
     {
      "id": "MIX.5.02",
@@ -1182,7 +1258,8 @@
       "Snoman 2009, ch. 19 'Mixing', p. 385"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: hear a pad disappear under a bass, then cut the clash; code shades the masked range and checks your cut lands in it."
+     "interaction": "C-SPECTRUM + C-ABX: hear a pad disappear under a bass, then cut the clash; code shades the masked range and checks your cut lands in it.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.03",
@@ -1199,7 +1276,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Articulating spectra; The magic frequencies', pp. 379-384"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: drag ten sounds into frequency bands from sub to air; code checks each against the sound's measured energy."
+     "interaction": "C-SPECTRUM + C-QUIZ: drag ten sounds into frequency bands from sub to air; code checks each against the sound's measured energy.",
+     "minutes": 10
     },
     {
      "id": "MIX.5.04",
@@ -1215,7 +1293,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', pp. 179-180"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-MIXER: redo a soloed EQ with the full mix playing; code shows how much your settings changed between solo and context."
+     "interaction": "C-EQ + C-MIXER: redo a soloed EQ with the full mix playing; code shows how much your settings changed between solo and context.",
+     "minutes": 25
     },
     {
      "id": "MIX.5.05",
@@ -1229,7 +1308,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', 'Shelving Filter Basics; Balancing with Shelves', pp. 174-176"
      ],
      "status": "sourced",
-     "interaction": "C-EQ: balance three parts using shelves only; code checks no peaking bands are used and compares the resulting tone with a target curve."
+     "interaction": "C-EQ: balance three parts using shelves only; code checks no peaking bands are used and compares the resulting tone with a target curve.",
+     "minutes": 15
     },
     {
      "id": "MIX.5.06",
@@ -1243,7 +1323,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', 'Adding in Peaking Filters', pp. 176-177"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: fix a boxy synth with one peak; code checks your frequency is within a third of an octave of the planted problem."
+     "interaction": "C-EQ + C-SPECTRUM: fix a boxy synth with one peak; code checks your frequency is within a third of an octave of the planted problem.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.07",
@@ -1258,7 +1339,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', 'Cut to the Chase', p. 188"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-METER: replace a boost with a cut elsewhere and match level; code measures that the tone is similar and loudness unchanged."
+     "interaction": "C-EQ + C-METER: replace a boost with a cut elsewhere and match level; code measures that the tone is similar and loudness unchanged.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.08",
@@ -1273,7 +1355,8 @@
       "Owsinski 2013, ch. 7 'The Frequency Element', 'Finding an Offending Frequency', pdf pp. 111-112"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-ABX: boost a narrow band, sweep to the snare's ringing note and cut it; code checks your frequency within a sixth of an octave."
+     "interaction": "C-EQ + C-ABX: boost a narrow band, sweep to the snare's ringing note and cut it; code checks your frequency within a sixth of an octave.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.09",
@@ -1287,7 +1370,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', 'Some Applications of Notching', pp. 177-178"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: notch a whistle in a pad; code checks the notch frequency and width and measures how little else changed."
+     "interaction": "C-EQ + C-SPECTRUM: notch a whistle in a pad; code checks the notch frequency and width and measures how little else changed.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.10",
@@ -1301,7 +1385,8 @@
       "Owsinski 2013, ch. 7 'The Frequency Element', 'EQ Methods', pdf pp. 105-111"
      ],
      "status": "sourced",
-     "interaction": "C-EQ: apply a definition boost, a size boost and a juggle between two parts; code checks each move is in the stated range."
+     "interaction": "C-EQ: apply a definition boost, a size boost and a juggle between two parts; code checks each move is in the stated range.",
+     "minutes": 15
     },
     {
      "id": "MIX.5.11",
@@ -1317,7 +1402,8 @@
       "Snoman 2009, ch. 19 'Mixing', pp. 385-386"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: carve a band for a lead and cut the pad there; code measures the overlap between them before and after."
+     "interaction": "C-EQ + C-SPECTRUM: carve a band for a lead and cut the pad there; code measures the overlap between them before and after.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.12",
@@ -1332,7 +1418,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', 'Shift Your Listening Perspective', pp. 179-180"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-ABX: switch a part in and out under a more important one and cut where it hides it; code measures the masked range you freed."
+     "interaction": "C-EQ + C-ABX: switch a part in and out under a more important one and cut where it hides it; code measures the masked range you freed.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.13",
@@ -1347,7 +1434,8 @@
       "Snoman 2009, ch. 19 'Mixing', pp. 378-379"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-QUIZ: try to fix one problem with a graphic EQ, then a parametric; code shows how close each band got to the problem frequency."
+     "interaction": "C-EQ + C-QUIZ: try to fix one problem with a graphic EQ, then a parametric; code shows how close each band got to the problem frequency.",
+     "minutes": 10
     },
     {
      "id": "MIX.5.14",
@@ -1361,7 +1449,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', 'Shift Your Listening Perspective; Good EQ Habits', pp. 179-181"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: during an EQ task, the app prompts bypass, level and speaker switches; code logs how often you used each and flags long stretches without one."
+     "interaction": "C-ABX: during an EQ task, the app prompts bypass, level and speaker switches; code logs how often you used each and flags long stretches without one.",
+     "minutes": 15
     },
     {
      "id": "MIX.5.15",
@@ -1377,7 +1466,8 @@
       "Owsinski 2013, ch. 9 'The Dynamics Element', 'Placement in the Signal Chain', pdf pp. 161-162"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-COMP: try EQ before and after a compressor on a bass; code shows how gain reduction changes with each order."
+     "interaction": "C-EQ + C-COMP: try EQ before and after a compressor on a bass; code shows how gain reduction changes with each order.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.16",
@@ -1392,7 +1482,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', 'EQ for Distance', pp. 186-187"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-ABX: move a part back using treble cuts only; you place it on a depth map and code checks the high-frequency drop you made."
+     "interaction": "C-EQ + C-ABX: move a part back using treble cuts only; you place it on a depth map and code checks the high-frequency drop you made.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.17",
@@ -1408,7 +1499,8 @@
       "Katz 2002, ch. 8 'Equalization Techniques', 'Linear-phase Equalizers', p. 107"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: compare linear-phase and normal EQ on a layered drum; code shows pre-echo and phase shift on the waveform; you judge the attack."
+     "interaction": "C-SCOPE + C-ABX: compare linear-phase and normal EQ on a layered drum; code shows pre-echo and phase shift on the waveform; you judge the attack.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.18",
@@ -1423,7 +1515,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', 'Equalizing Multimiked Recordings', pp. 184-188"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: EQ one layer of a bass, then the group; code shows how the sum of the layers changed in each case."
+     "interaction": "C-EQ + C-SPECTRUM: EQ one layer of a bass, then the group; code shows how the sum of the layers changed in each case.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.19",
@@ -1438,7 +1531,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', 'Cut to the Chase', p. 188"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-METER: try two EQs on a lead with matched level; code confirms the loudness match, and you choose which sounds better."
+     "interaction": "C-EQ + C-METER: try two EQs on a lead with matched level; code confirms the loudness match, and you choose which sounds better.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.20",
@@ -1453,7 +1547,8 @@
       "Senior 2011, ch. 12 'Beyond EQ', 'Cut to the Chase', p. 200"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-SPECTRUM: for five problems, decide whether EQ can fix them; code checks whether the missing frequencies exist in the spectrum."
+     "interaction": "C-QUIZ + C-SPECTRUM: for five problems, decide whether EQ can fix them; code checks whether the missing frequencies exist in the spectrum.",
+     "minutes": 10
     },
     {
      "id": "MIX.5.21",
@@ -1468,7 +1563,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'The Vertical Perspective', pp. 374-375"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: rank parts from darkest to brightest by ear; code measures each part's spectral centre and scores your order."
+     "interaction": "C-SPECTRUM + C-QUIZ: rank parts from darkest to brightest by ear; code measures each part's spectral centre and scores your order.",
+     "minutes": 10
     },
     {
      "id": "MIX.5.22",
@@ -1482,7 +1578,8 @@
       "Snoman 2009, ch. 19 'Mixing', pp. 384-385"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-RACK: reshape a synth with bold EQ to fit a mix; code measures the overlap with other parts before and after."
+     "interaction": "C-EQ + C-RACK: reshape a synth with bold EQ to fit a mix; code measures the overlap with other parts before and after.",
+     "minutes": 20
     },
     {
      "id": "MIX.5.23",
@@ -1498,7 +1595,8 @@
       "Senior 2011, ch. 11 'Equalizing for a Reason', pp. 188-189"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: answer questions and find-the-boost tests on masking, shelves, cuts and order; code scores each and schedules review."
+     "interaction": "C-QUIZ + C-ABX: answer questions and find-the-boost tests on masking, shelves, cuts and order; code scores each and schedules review.",
+     "minutes": 15
     }
    ],
    "interactive": "An EQ (C-EQ) sits over a live spectrum of the part and the full mix, with the clashing ranges of two parts shaded where they overlap. Short games ask you to find a boosted band, cut a ringing note or carve room for a lead; code checks your frequency and gain against the planted problem. For tone-shaping steps, a level-matched bypass makes sure you are not just hearing louder."
@@ -1522,7 +1620,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Cut to the Chase', p. 161"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: hear three compressed parts and answer whether each helped balance and whether you like it; code checks the first answer against level steadiness."
+     "interaction": "C-QUIZ + C-ABX: hear three compressed parts and answer whether each helped balance and whether you like it; code checks the first answer against level steadiness.",
+     "minutes": 10
     },
     {
      "id": "MIX.6.02",
@@ -1536,7 +1635,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Which Tracks Need Compression?', pp. 146-148"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: view each part's level range and sort parts into 'needs compression' or 'leave alone'; code checks against measured level swings."
+     "interaction": "C-METER + C-QUIZ: view each part's level range and sort parts into 'needs compression' or 'leave alone'; code checks against measured level swings.",
+     "minutes": 10
     },
     {
      "id": "MIX.6.03",
@@ -1550,7 +1650,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Compression With Two Controls', pp. 143-150"
      ],
      "status": "sourced",
-     "interaction": "C-COMP: compress a bass with only threshold and makeup to steady it; code measures the level swing before and after and checks loudness matched."
+     "interaction": "C-COMP: compress a bass with only threshold and makeup to steady it; code measures the level swing before and after and checks loudness matched.",
+     "minutes": 15
     },
     {
      "id": "MIX.6.04",
@@ -1564,7 +1665,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'When Compression Is Not the Answer', pp. 150-151"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: match five level problems to automation, editing, EQ or compression; code scores your matches."
+     "interaction": "C-QUIZ: match five level problems to automation, editing, EQ or compression; code scores your matches.",
+     "minutes": 10
     },
     {
      "id": "MIX.6.05",
@@ -1578,7 +1680,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Compression Ratio; Compressor or Limiter?; Soft-Knee Compression', pp. 151-154"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-ABX: set three ratios and knees to the same gain reduction; code checks the reduction matches, and you describe the differences."
+     "interaction": "C-COMP + C-ABX: set three ratios and knees to the same gain reduction; code checks the reduction matches, and you describe the differences.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.06",
@@ -1594,7 +1697,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Attack Time and Release Time: Why They Matter', pp. 155-158"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SCOPE: set attack and release on a drum loop by ear; code shows how much of each hit's front gets through and the recovery time."
+     "interaction": "C-COMP + C-SCOPE: set attack and release on a drum loop by ear; code shows how much of each hit's front gets through and the recovery time.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.07",
@@ -1609,7 +1713,8 @@
       "Owsinski 2013, ch. 9 'The Dynamics Element', 'A Drum-Compression Primer', pdf pp. 167-168"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SCOPE: make tame, punch and sustain versions of one snare; code checks each envelope matches its target shape."
+     "interaction": "C-COMP + C-SCOPE: make tame, punch and sustain versions of one snare; code checks each envelope matches its target shape.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.08",
@@ -1624,7 +1729,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Automatic Attack and Release Times', pp. 156-157"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SCOPE: set very fast attack and release on a sub, see the distorted wave, then fix it; code measures distortion before and after."
+     "interaction": "C-COMP + C-SCOPE: set very fast attack and release on a sub, see the distorted wave, then fix it; code measures distortion before and after.",
+     "minutes": 15
     },
     {
      "id": "MIX.6.09",
@@ -1638,7 +1744,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Level Detection: Peak versus Average', p. 158"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-METER: switch peak and average detection on a vocal chop; code plots gain reduction for each so you can see what each reacts to."
+     "interaction": "C-COMP + C-METER: switch peak and average detection on a vocal chop; code plots gain reduction for each so you can see what each reacts to.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.10",
@@ -1652,7 +1759,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Compressors in Series', pp. 154-155"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-FLOW: chain two gentle compressors on a lead; code checks total gain reduction matches one heavy unit and shows each stage's share."
+     "interaction": "C-COMP + C-FLOW: chain two gentle compressors on a lead; code checks total gain reduction matches one heavy unit and shows each stage's share.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.11",
@@ -1669,7 +1777,8 @@
       "Owsinski 2013, ch. 29 interview with Andrew Scheps (one engineer's view), on parallel processing, pdf pp. 324-325"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-MIXER: set up parallel drums on a return; code checks the routing and measures added density while attacks stay intact."
+     "interaction": "C-COMP + C-MIXER: set up parallel drums on a return; code checks the routing and measures added density while attacks stay intact.",
+     "minutes": 25
     },
     {
      "id": "MIX.6.12",
@@ -1684,7 +1793,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Cut to the Chase', p. 161"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-ABX: push a compressor into pumping and grit, then back to control; code measures gain reduction; you label which version is control and which character."
+     "interaction": "C-COMP + C-ABX: push a compressor into pumping and grit, then back to control; code measures gain reduction; you label which version is control and which character.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.13",
@@ -1699,7 +1809,9 @@
       "Owsinski 2013, ch. 9 'The Dynamics Element', 'Compressing Loops', pdf p. 169"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-TAP: compress a chopped break; code shows which hits drive the compressor and checks the swing timing is unchanged."
+     "interaction": "C-COMP + C-TAP: compress a chopped break; code shows which hits drive the compressor and checks the swing timing is unchanged.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "MIX.6.14",
@@ -1714,7 +1826,8 @@
       "Owsinski 2013, ch. 9 'The Dynamics Element', 'Compressing Vocals', pdf pp. 168-169"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-METER: compress a lead so every note is heard; code measures the level spread across notes and checks it fits the target."
+     "interaction": "C-COMP + C-METER: compress a lead so every note is heard; code measures the level spread across notes and checks it fits the target.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.15",
@@ -1728,7 +1841,8 @@
       "Snoman 2009, ch. 19 'Mixing', pp. 388-390"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SPECTRUM: try one author's kick and bass settings, then overdo the kick; code shows the ringing and low-end build-up it causes."
+     "interaction": "C-COMP + C-SPECTRUM: try one author's kick and bass settings, then overdo the kick; code shows the ringing and low-end build-up it causes.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.16",
@@ -1743,7 +1857,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Back to the Balance', pp. 160-161"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-ABX: find the point between too little and too much on three parts with matched-level bypass; code logs your gain reduction; you judge the sound."
+     "interaction": "C-COMP + C-ABX: find the point between too little and too much on three parts with matched-level bypass; code logs your gain reduction; you judge the sound.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.17",
@@ -1758,7 +1873,8 @@
       "Owsinski 2013, ch. 9 'The Dynamics Element', 'Using a Gate; Gating Techniques', pdf pp. 179-181"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-FLOW: place an expander and gate before a compressor with hold; code checks the order and counts gate chatter on the part."
+     "interaction": "C-COMP + C-FLOW: place an expander and gate before a compressor with hold; code checks the order and counts gate chatter on the part.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.18",
@@ -1772,7 +1888,8 @@
       "Senior 2011, ch. 10 'Beyond Compression', 'Using Gating to Reshape Drum Envelopes', p. 166"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SCOPE: gate a long clap into a tight one; code compares your clap's length with the target envelope."
+     "interaction": "C-COMP + C-SCOPE: gate a long clap into a tight one; code compares your clap's length with the target envelope.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.19",
@@ -1786,7 +1903,8 @@
       "Senior 2011, ch. 10 'Beyond Compression', 'Transient Enhancers', pp. 166-169"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-METER: bring a kick forward with a transient shaper instead of the fader; code checks the attack rose while overall level stayed put."
+     "interaction": "C-COMP + C-METER: bring a kick forward with a transient shaper instead of the fader; code checks the attack rose while overall level stayed put.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.20",
@@ -1800,7 +1918,8 @@
       "Senior 2011, ch. 10 'Beyond Compression', 'Tempo-Driven Balancing', pp. 169-170"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-GRID: draw a tempo-synced volume shape on a pad; code checks the shape locks to the beat grid."
+     "interaction": "C-CURVE + C-GRID: draw a tempo-synced volume shape on a pad; code checks the shape locks to the beat grid.",
+     "minutes": 20
     },
     {
      "id": "MIX.6.21",
@@ -1816,7 +1935,8 @@
       "Senior 2011, ch. 9 'Compressing for a Reason', 'Cut to the Chase; Assignment', pp. 161-162"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: spot over-compression, pick attack and release for a target and choose series or parallel; code scores each answer."
+     "interaction": "C-QUIZ + C-ABX: spot over-compression, pick attack and release for a target and choose series or parallel; code scores each answer.",
+     "minutes": 15
     }
    ],
    "interactive": "A compressor (C-COMP) shows its transfer curve, a gain-reduction meter and a scrolling picture of level before and after. You set threshold, ratio, attack and release on drums, bass and leads to hit a stated target, such as 3 to 5 dB of reduction or a kept attack, and code measures the result. A matched-level bypass lets you judge whether the sound got better, which code cannot decide."
@@ -1839,7 +1959,8 @@
       "Senior 2011, ch. 13 'Frequency-Selective Dynamics', pp. 203-204"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: see sibilance and boomy notes flare in one band; answer which problems a full-band compressor would miss; code checks."
+     "interaction": "C-SPECTRO + C-QUIZ: see sibilance and boomy notes flare in one band; answer which problems a full-band compressor would miss; code checks.",
+     "minutes": 10
     },
     {
      "id": "MIX.7.02",
@@ -1853,7 +1974,8 @@
       "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Frequency-domain Tweaks for Full-band Dynamics', pp. 203-206"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-FLOW: put a high-pass on a bus compressor's side chain; code shows gain reduction stops following the sub-bass."
+     "interaction": "C-COMP + C-FLOW: put a high-pass on a bus compressor's side chain; code shows gain reduction stops following the sub-bass.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.03",
@@ -1867,7 +1989,8 @@
       "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Pumping and Breathing', pp. 207-208"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-ABX: hear pumping caused by low content, then remove it and push it as a style; code shows when gain reduction follows the bass."
+     "interaction": "C-COMP + C-ABX: hear pumping caused by low content, then remove it and push it as a style; code shows when gain reduction follows the bass.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.04",
@@ -1883,7 +2006,8 @@
       "Owsinski 2013, ch. 9 'The Dynamics Element', 'Using a De-Esser', pdf pp. 177-178"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SPECTRO: de-ess a voice and a bright lead; code checks reduction happens only on the flagged sibilant moments."
+     "interaction": "C-COMP + C-SPECTRO: de-ess a voice and a bright lead; code checks reduction happens only on the flagged sibilant moments.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.05",
@@ -1898,7 +2022,8 @@
       "Owsinski 2013, ch. 9 'The Dynamics Element', 'Multi-Band Compression', pdf p. 156"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SPECTRUM: steady a growl bass's low band with a multiband compressor; code measures low-band level swing while checking the top band is untouched."
+     "interaction": "C-COMP + C-SPECTRUM: steady a growl bass's low band with a multiband compressor; code measures low-band level swing while checking the top band is untouched.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.06",
@@ -1913,7 +2038,8 @@
       "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Do-It-Yourself Multiband Processing', pp. 209-211"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-SPECTRUM: build a multiband from crossover filters on parallel channels; code checks the bands sum flat within half a decibel."
+     "interaction": "C-FLOW + C-SPECTRUM: build a multiband from crossover filters on parallel channels; code checks the bands sum flat within half a decibel.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.07",
@@ -1928,7 +2054,8 @@
       "Katz 2002, ch. 8 'Equalization Techniques', 'Dynamic Equalization', p. 108"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-METER: set a dynamic EQ band on one boomy bass note; code checks the band cuts only on that note."
+     "interaction": "C-EQ + C-METER: set a dynamic EQ band on one boomy bass note; code checks the band cuts only on that note.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.08",
@@ -1942,7 +2069,8 @@
       "Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Dynamic Noise Reduction', pp. 211-212"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-COMP: clean hiss from a quiet sample loop with band gating; code measures noise drop in quiet parts and flags artefacts."
+     "interaction": "C-SPECTRO + C-COMP: clean hiss from a quiet sample loop with band gating; code measures noise drop in quiet parts and flags artefacts.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.09",
@@ -1956,7 +2084,8 @@
       "Senior 2011, ch. 14 'The Power of Side Chains', 'The Power of Side Chains', pp. 219-220"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-COMP: key a compressor on one track from another; code reads the routing and checks gain reduction follows the key track."
+     "interaction": "C-FLOW + C-COMP: key a compressor on one track from another; code reads the routing and checks gain reduction follows the key track.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.10",
@@ -1972,7 +2101,8 @@
       "Owsinski 2013, ch. 36 interview with Robert Orton (one engineer's view), on a synth bass and keying, pdf p. 368"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-METER: duck bass from the kick gently, then hard; code measures the depth of each duck and checks it lines up with every kick."
+     "interaction": "C-COMP + C-METER: duck bass from the kick gently, then hard; code measures the depth of each duck and checks it lines up with every kick.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.11",
@@ -1988,7 +2118,8 @@
       "Senior 2011, ch. 17 'Mixing with Delays', p. 257"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-COMP: key a delay return from the dry lead; code checks the return dips while the lead plays and rises in the gaps."
+     "interaction": "C-FLOW + C-COMP: key a delay return from the dry lead; code checks the return dips while the lead plays and rises in the gaps.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.12",
@@ -2003,7 +2134,8 @@
       "Senior 2011, ch. 14 'The Power of Side Chains', pp. 220-221"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-COMP: gate a pad from the hats; code checks the pad opens on each hat hit within a few milliseconds."
+     "interaction": "C-FLOW + C-COMP: gate a pad from the hats; code checks the pad opens on each hat hit within a few milliseconds.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.13",
@@ -2018,7 +2150,8 @@
       "Senior 2011, ch. 14 'The Power of Side Chains', 'Keyed Multiband Dynamics', pp. 222-223"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SPECTRUM: duck only a pad's lows under the kick; code checks the low band ducks and the upper bands stay steady."
+     "interaction": "C-COMP + C-SPECTRUM: duck only a pad's lows under the kick; code checks the low band ducks and the upper bands stay steady.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.14",
@@ -2033,7 +2166,8 @@
       "Senior 2011, ch. 12 'Beyond EQ', 'Distortion as a Mix Tool', pp. 191-195"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: drive a bass and compare on a simulated small speaker; code shows the new harmonics that make it audible there."
+     "interaction": "C-SPECTRUM + C-ABX: drive a bass and compare on a simulated small speaker; code shows the new harmonics that make it audible there.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.15",
@@ -2049,7 +2183,8 @@
       "Senior 2011, ch. 12 'Beyond EQ', 'Cut to the Chase', p. 200"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-SCOPE: blend a distorted return with the clean bass; code checks phase alignment and flags low-end cancellation."
+     "interaction": "C-MIXER + C-SCOPE: blend a distorted return with the clean bass; code checks phase alignment and flags low-end cancellation.",
+     "minutes": 25
     },
     {
      "id": "MIX.7.16",
@@ -2064,7 +2199,8 @@
       "Senior 2011, ch. 12 'Beyond EQ', 'More Added Harmonics: High-Speed Modulation; Pitch-Shifting for Density', pp. 193-195"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-RACK: thicken a lead with a pitch-shifted copy or fast modulation; code shows the new frequencies you added."
+     "interaction": "C-SPECTRUM + C-RACK: thicken a lead with a pitch-shifted copy or fast modulation; code shows the new frequencies you added.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.17",
@@ -2079,7 +2215,8 @@
       "Senior 2011, ch. 12 'Beyond EQ', 'Comb Filtering and Resonance as Tonal Tools', p. 199"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: colour a snare with a very short delay; code draws the comb-filter pattern and checks your delay time against it."
+     "interaction": "C-SPECTRUM + C-ABX: colour a snare with a very short delay; code draws the comb-filter pattern and checks your delay time against it.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.18",
@@ -2093,7 +2230,8 @@
       "Senior 2011, ch. 12 'Beyond EQ', 'Synth Pads', pp. 199-201"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: add a quiet, EQed pad under thin keys; code checks it fills the gap in the spectrum while staying a set amount below the keys."
+     "interaction": "C-RACK + C-SPECTRUM: add a quiet, EQed pad under thin keys; code checks it fills the gap in the spectrum while staying a set amount below the keys.",
+     "minutes": 20
     },
     {
      "id": "MIX.7.19",
@@ -2111,7 +2249,8 @@
       "Senior 2011, ch. 14 'The Power of Side Chains', p. 223"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: choose the right tool for six problems; code scores each choice and plays the fix for any you missed."
+     "interaction": "C-QUIZ: choose the right tool for six problems; code scores each choice and plays the fix for any you missed.",
+     "minutes": 15
     }
    ],
    "interactive": "A signal-flow diagram (C-FLOW) shows the main signal and the side-chain wire that controls each processor, with pulses moving along the wires as it plays. You route keys, split bands and add drive, while the gain-reduction meter and spectrum show which band moved and when. Code checks that the routing is right and that the ducking or band control happens on the hits it should."
@@ -2134,7 +2273,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Five Enhancements At Once', pp. 231-233"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: hear five reverb examples and name the job each does; code checks your labels."
+     "interaction": "C-QUIZ + C-ABX: hear five reverb examples and name the job each does; code checks your labels.",
+     "minutes": 10
     },
     {
      "id": "MIX.8.02",
@@ -2150,7 +2290,8 @@
       "Owsinski 2013, ch. 3 'Mix Preparation', 'Create Effects Channels', pdf pp. 58-59"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-FLOW: set up two reverb returns and send three parts; code reads the routing and checks the dry signals are untouched."
+     "interaction": "C-MIXER + C-FLOW: set up two reverb returns and send three parts; code reads the routing and checks the dry signals are untouched.",
+     "minutes": 25
     },
     {
      "id": "MIX.8.03",
@@ -2164,7 +2305,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb Designs: A Brief Field Guide; Picking a Preset', pp. 234-237"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-METER: audition five presets for one task, then adjust length and pre-delay; code reports each preset's decay time for comparison."
+     "interaction": "C-ABX + C-METER: audition five presets for one task, then adjust length and pre-delay; code reports each preset's decay time for comparison.",
+     "minutes": 20
     },
     {
      "id": "MIX.8.04",
@@ -2178,7 +2320,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb For Blend', pp. 235-239"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER: blend dry synths with a short, quiet room; code checks the decay time and send levels fall in the blend range."
+     "interaction": "C-MIXER: blend dry synths with a short, quiet room; code checks the decay time and send levels fall in the blend range.",
+     "minutes": 20
     },
     {
      "id": "MIX.8.05",
@@ -2192,7 +2335,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Balancing Blend Reverb; What If There's Too Much Blend?', pp. 239-242"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-ABX: fix an over-blended part; code measures the wet-to-dry ratio before and after, and you judge whether it came forward."
+     "interaction": "C-MIXER + C-ABX: fix an over-blended part; code measures the wet-to-dry ratio before and after, and you judge whether it came forward.",
+     "minutes": 25
     },
     {
      "id": "MIX.8.06",
@@ -2206,7 +2350,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Blending by Other Means', p. 242"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-MIXER: glue parts with shared compression and a noise bed; code checks the routing; you compare the glue with reverb blend."
+     "interaction": "C-COMP + C-MIXER: glue parts with shared compression and a noise bed; code checks the routing; you compare the glue with reverb blend.",
+     "minutes": 25
     },
     {
      "id": "MIX.8.07",
@@ -2220,7 +2365,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb For Size; Balancing Size Reverb', pp. 242-245"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-SCOPE: enlarge a snare with a longer space; code checks the tail ends before the next hit so the groove is not smeared."
+     "interaction": "C-MIXER + C-SCOPE: enlarge a snare with a longer space; code checks the tail ends before the next hit so the groove is not smeared.",
+     "minutes": 25
     },
     {
      "id": "MIX.8.08",
@@ -2234,7 +2380,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb For Tone', pp. 246-249"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: change a lead's tone with a short bright plate; code shows the spectrum difference the reverb made."
+     "interaction": "C-EQ + C-SPECTRUM: change a lead's tone with a short bright plate; code shows the spectrum difference the reverb made.",
+     "minutes": 20
     },
     {
      "id": "MIX.8.09",
@@ -2248,7 +2395,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb For Sustain', pp. 249-250"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-MIXER: sustain a plucked synth with a long tail; code measures the note's apparent length before and after."
+     "interaction": "C-SCOPE + C-MIXER: sustain a plucked synth with a long tail; code measures the note's apparent length before and after.",
+     "minutes": 25
     },
     {
      "id": "MIX.8.10",
@@ -2262,7 +2410,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Reverb For Spread', pp. 250-251"
      ],
      "status": "sourced",
-     "interaction": "C-METER: widen a mono lead with stereo reverb only; code measures correlation and the width gained."
+     "interaction": "C-METER: widen a mono lead with stereo reverb only; code measures correlation and the width gained.",
+     "minutes": 15
     },
     {
      "id": "MIX.8.11",
@@ -2278,7 +2427,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Juggling Reverb Enhancements; Unmasking With Reverb', pp. 251-253"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-FLOW: reduce a five-reverb mix to two; code checks only two returns remain and every send names a job."
+     "interaction": "C-MIXER + C-FLOW: reduce a five-reverb mix to two; code checks only two returns remain and every send names a job.",
+     "minutes": 25
     },
     {
      "id": "MIX.8.12",
@@ -2294,7 +2444,8 @@
       "Senior 2011, ch. 16 'Mixing with Reverb', 'Gated Reverb', p. 250"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SCOPE: make a gated reverb on a snare; code checks the tail cuts off within the target time."
+     "interaction": "C-COMP + C-SCOPE: make a gated reverb on a snare; code checks the tail cuts off within the target time.",
+     "minutes": 20
     },
     {
      "id": "MIX.8.13",
@@ -2308,7 +2459,8 @@
       "Owsinski 2013, ch. 8 'The Dimension Element', 'Timing Reverbs to the Track', pdf pp. 135-136"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-GRID: time pre-delay and decay to a 140 BPM break; code checks each against note values at that tempo."
+     "interaction": "C-METER + C-GRID: time pre-delay and decay to a 140 BPM break; code checks each against note values at that tempo.",
+     "minutes": 20
     },
     {
      "id": "MIX.8.14",
@@ -2325,7 +2477,8 @@
       "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Depth Perception in Real Rooms', pp. 211-213"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-QUIZ: place three parts near, middle and far using level, brightness and reverb; code reads your settings and checks the order."
+     "interaction": "C-MIXER + C-QUIZ: place three parts near, middle and far using level, brightness and reverb; code reads your settings and checks the order.",
+     "minutes": 15
     },
     {
      "id": "MIX.8.15",
@@ -2340,7 +2493,8 @@
       "Owsinski 2013, ch. 8 'The Dimension Element', 'EQing Effects', pdf pp. 144-149"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: filter a reverb return until it stops clouding the bass; code measures return energy below 200 Hz."
+     "interaction": "C-EQ + C-SPECTRUM: filter a reverb return until it stops clouding the bass; code measures return energy below 200 Hz.",
+     "minutes": 20
     },
     {
      "id": "MIX.8.16",
@@ -2355,7 +2509,8 @@
       "Senior 2011, ch. 17 'Mixing with Delays', 'Essential Delay Controls and Setup', pp. 255-257"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER: set up one delay each for blend, size, colour and sustain; code checks each delay's time and feedback fit its job."
+     "interaction": "C-MIXER: set up one delay each for blend, size, colour and sustain; code checks each delay's time and feedback fit its job.",
+     "minutes": 20
     },
     {
      "id": "MIX.8.17",
@@ -2370,7 +2525,8 @@
       "Owsinski 2013, ch. 8 'The Dimension Element', 'Timing Delays to the Track', pdf pp. 125-127"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ABX: compare synced, free and dotted delays on a lead; code shows where each repeat lands on the beat grid."
+     "interaction": "C-GRID + C-ABX: compare synced, free and dotted delays on a lead; code shows where each repeat lands on the beat grid.",
+     "minutes": 20
     },
     {
      "id": "MIX.8.18",
@@ -2384,7 +2540,8 @@
       "Owsinski 2013, ch. 8 'The Dimension Element', 'Setting the Repeats; Typical Delay Setups; Delay Techniques', pdf pp. 127-132"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-SCOPE: build a short slap and a long echo; code checks delay times, feedback and filtering against the targets."
+     "interaction": "C-MIXER + C-SCOPE: build a short slap and a long echo; code checks delay times, feedback and filtering against the targets.",
+     "minutes": 25
     },
     {
      "id": "MIX.8.19",
@@ -2398,7 +2555,8 @@
       "Senior 2011, ch. 17 'Mixing with Delays', 'Multitap Delay', p. 259"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: program a multitap pattern on a stab by placing taps on a grid; code checks timing and pan of each tap against the target pattern."
+     "interaction": "C-GRID: program a multitap pattern on a stab by placing taps on a grid; code checks timing and pan of each tap against the target pattern.",
+     "minutes": 15
     },
     {
      "id": "MIX.8.20",
@@ -2414,7 +2572,8 @@
       "Owsinski 2013, ch. 16 interview with Lee DeCarlo (one engineer's view), on tempo delays, pdf pp. 247-248"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-STUDIO: send a delay into reverb and drop the send on each phrase's last note; code checks the routing and automation."
+     "interaction": "C-FLOW + C-STUDIO: send a delay into reverb and drop the send on each phrase's last note; code checks the routing and automation.",
+     "minutes": 20
     },
     {
      "id": "MIX.8.21",
@@ -2430,7 +2589,8 @@
       "Snoman 2009, ch. 19 'Mixing', pp. 392-393"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: review a mix against the principles by tagging each effect as needed or clutter; code checks routing facts; the judgement is yours."
+     "interaction": "C-QUIZ: review a mix against the principles by tagging each effect as needed or clutter; code checks routing facts; the judgement is yours.",
+     "minutes": 10
     },
     {
      "id": "MIX.8.22",
@@ -2445,7 +2605,8 @@
       "Owsinski 2013, ch. 8 'The Dimension Element', 'Using Modulation', pdf pp. 140-144"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ABX: put chorus, flanger and phaser on three parts; code measures width and checks the centre stays mono-safe."
+     "interaction": "C-METER + C-ABX: put chorus, flanger and phaser on three parts; code measures width and checks the centre stays mono-safe.",
+     "minutes": 20
     },
     {
      "id": "MIX.8.23",
@@ -2460,7 +2621,8 @@
       "Owsinski 2013, ch. 8 'The Dimension Element', 'Layering Effects', pdf p. 149"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-MIXER: layer a short room, a slap and a long tail on one part; code checks all three are routed and set to distinct lengths."
+     "interaction": "C-FLOW + C-MIXER: layer a short room, a slap and a long tail on one part; code checks all three are routed and set to distinct lengths.",
+     "minutes": 25
     },
     {
      "id": "MIX.8.24",
@@ -2475,7 +2637,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Articulating space', pp. 384-385"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read about space as a musical idea and mark where space changes in an example track; code checks your marks against its automation."
+     "interaction": "C-READ + C-QUIZ: read about space as a musical idea and mark where space changes in an example track; code checks your marks against its automation.",
+     "minutes": 10
     },
     {
      "id": "MIX.8.25",
@@ -2492,7 +2655,8 @@
       "Senior 2011, ch. 17 'Mixing with Delays', 'Assignment', p. 260"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-MIXER: mix with at most two reverbs and two delays, each named; code counts returns and checks a three-system check was logged."
+     "interaction": "C-PROJECT + C-MIXER: mix with at most two reverbs and two delays, each named; code counts returns and checks a three-system check was logged.",
+     "minutes": 120
     }
    ],
    "interactive": "A mixer with send knobs and effect returns (C-MIXER) plays beside a depth map that places each part near or far from the decay, pre-delay and level you choose. You give each reverb or delay a named job, set it to the tempo and EQ the return. Code checks timing against the beat, return EQ and low-end build-up, while how much space feels right is judged against a reference."
@@ -2515,7 +2679,8 @@
       "Senior 2011, ch. 18 'Stereo Enhancements', 'Cut to the Chase', pp. 270-271"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-METER: watch width and mono level of a modern mix; answer what each widening move costs; code checks against the measurements."
+     "interaction": "C-READ + C-METER: watch width and mono level of a modern mix; answer what each widening move costs; code checks against the measurements.",
+     "minutes": 10
     },
     {
      "id": "MIX.9.02",
@@ -2529,7 +2694,8 @@
       "Senior 2011, ch. 18 'Stereo Enhancements', 'Arrangement Tweaks', pp. 261-262"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-METER: make a fake double from a second take; code measures the timing offset and the width it creates."
+     "interaction": "C-STUDIO + C-METER: make a fake double from a second take; code measures the timing offset and the width it creates.",
+     "minutes": 20
     },
     {
      "id": "MIX.9.03",
@@ -2545,7 +2711,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'MS Mastering', p. 149"
      ],
      "status": "sourced",
-     "interaction": "C-METER: narrow a wide pad and widen a narrow loop with mid/side; code checks each against its target width."
+     "interaction": "C-METER: narrow a wide pad and widen a narrow loop with mid/side; code checks each against its target width.",
+     "minutes": 15
     },
     {
      "id": "MIX.9.04",
@@ -2560,7 +2727,8 @@
       "Snoman 2009, ch. 20 'Mastering', 'Stereo Width', pp. 417-418"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-METER: narrow a stereo bass below about 150 Hz; code measures side energy below that frequency."
+     "interaction": "C-SPECTRUM + C-METER: narrow a stereo bass below about 150 Hz; code measures side energy below that frequency.",
+     "minutes": 20
     },
     {
      "id": "MIX.9.05",
@@ -2574,7 +2742,8 @@
       "Senior 2011, ch. 18 'Stereo Enhancements', 'EQ-Based Widening', pp. 264-265"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-METER: give left and right different EQ, then fold to mono; code measures width gained and tonal change in mono."
+     "interaction": "C-EQ + C-METER: give left and right different EQ, then fold to mono; code measures width gained and tonal change in mono.",
+     "minutes": 20
     },
     {
      "id": "MIX.9.06",
@@ -2589,7 +2758,8 @@
       "Senior 2011, ch. 18 'Stereo Enhancements', 'Pitch Shifting', pp. 265-267"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ABX: widen a lead with small opposite pitch shifts; code checks the shift in cents and the mono level change."
+     "interaction": "C-METER + C-ABX: widen a lead with small opposite pitch shifts; code checks the shift in cents and the mono level change.",
+     "minutes": 20
     },
     {
      "id": "MIX.9.07",
@@ -2604,7 +2774,8 @@
       "Senior 2011, ch. 18 'Stereo Enhancements', 'Haas Delays', pp. 267-268"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-METER: set a Haas delay and raise it until mono comb filtering appears; code finds and shows the limit."
+     "interaction": "C-SPECTRUM + C-METER: set a Haas delay and raise it until mono comb filtering appears; code finds and shows the limit.",
+     "minutes": 20
     },
     {
      "id": "MIX.9.08",
@@ -2619,7 +2790,8 @@
       "Senior 2011, ch. 18 'Stereo Enhancements', 'Modulated Enhancements; Dynamic Tone and Pitch Changes', pp. 268-270"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ABX: compare chorus, auto-pan and phasing on a pad; code plots width over time for each."
+     "interaction": "C-METER + C-ABX: compare chorus, auto-pan and phasing on a pad; code plots width over time for each.",
+     "minutes": 20
     },
     {
      "id": "MIX.9.09",
@@ -2635,7 +2807,8 @@
       "Owsinski 2013, ch. 6 'The Panorama Element', 'Big Mono', pdf pp. 86-87"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-MIXER: rework an over-wide mix so anchors are central; code checks correlation and centre content."
+     "interaction": "C-METER + C-MIXER: rework an over-wide mix so anchors are central; code checks correlation and centre content.",
+     "minutes": 20
     },
     {
      "id": "MIX.9.10",
@@ -2651,7 +2824,8 @@
       "Owsinski 2013, ch. 2 'Monitoring', 'Listening in Mono', pdf p. 47"
      ],
      "status": "sourced",
-     "interaction": "C-METER: fold widened parts to mono; code measures each part's level drop and flags any over the set limit."
+     "interaction": "C-METER: fold widened parts to mono; code measures each part's level drop and flags any over the set limit.",
+     "minutes": 10
     },
     {
      "id": "MIX.9.11",
@@ -2665,7 +2839,8 @@
       "Senior 2011, ch. 18 'Stereo Enhancements', p. 270"
      ],
      "status": "partly",
-     "interaction": "C-METER + C-QUIZ: read a correlation meter while widening and predict mono trouble; code checks your predictions."
+     "interaction": "C-METER + C-QUIZ: read a correlation meter while widening and predict mono trouble; code checks your predictions.",
+     "minutes": 10
     },
     {
      "id": "MIX.9.12",
@@ -2681,7 +2856,8 @@
       "Senior 2011, ch. 18 'Stereo Enhancements', pp. 270-271"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: pick widening methods for four parts and predict each in mono; code scores choices and plays the mono result."
+     "interaction": "C-QUIZ: pick widening methods for four parts and predict each in mono; code scores choices and plays the mono result.",
+     "minutes": 15
     }
    ],
    "interactive": "A stereo-field picture (a goniometer with a correlation meter) shows how wide each part is, while a mono button folds the mix at a click. You try mid/side, Haas, detune and modulation widening, then code measures width, correlation and the level each part loses in mono. A part that drops more than a set amount in mono is flagged."
@@ -2704,7 +2880,8 @@
       "Owsinski 2013, ch. 9 'The Dynamics Element', 'Compression on the Mix Buss', pdf pp. 169-174"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-ABX: hear bus compression with slow and fast settings; code shows gain reduction over time; you describe how the track breathes."
+     "interaction": "C-COMP + C-ABX: hear bus compression with slow and fast settings; code shows gain reduction over time; you describe how the track breathes.",
+     "minutes": 20
     },
     {
      "id": "MIX.10.02",
@@ -2719,7 +2896,8 @@
       "Owsinski 2013, ch. 36 interview with Robert Orton (one engineer's view), on buss compression and groove, pdf p. 368"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-MIXER: add bus compression early and late; code shows how your faders changed in each case."
+     "interaction": "C-COMP + C-MIXER: add bus compression early and late; code shows how your faders changed in each case.",
+     "minutes": 25
     },
     {
      "id": "MIX.10.03",
@@ -2734,7 +2912,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Buss EQ', pp. 284-286"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-QUIZ: make one gentle bus EQ move under 2 dB and type why; code checks the move size and width."
+     "interaction": "C-EQ + C-QUIZ: make one gentle bus EQ move under 2 dB and type why; code checks the move size and width.",
+     "minutes": 15
     },
     {
      "id": "MIX.10.04",
@@ -2749,7 +2928,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Cut to the Chase', pp. 76-77"
      ],
      "status": "sourced",
-     "interaction": "C-MASTER + C-METER: set up a switchable reference limiter; code checks it bypasses cleanly and that loudness matches when compared."
+     "interaction": "C-MASTER + C-METER: set up a switchable reference limiter; code checks it bypasses cleanly and that loudness matches when compared.",
+     "minutes": 25
     },
     {
      "id": "MIX.10.05",
@@ -2764,7 +2944,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Basic Concepts of Loudness Maximization; Suggested Processing Strategies', pp. 277-280"
      ],
      "status": "sourced",
-     "interaction": "C-MASTER + C-SCOPE: push a limiter and see peaks flatten; code measures loudness gained and crest factor lost."
+     "interaction": "C-MASTER + C-SCOPE: push a limiter and see peaks flatten; code measures loudness gained and crest factor lost.",
+     "minutes": 25
     },
     {
      "id": "MIX.10.06",
@@ -2780,7 +2961,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Submixing and stems', pp. 376-377"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-MIXER: route a track to drum, bass and music buses; code reads the routing and checks every part is in a bus."
+     "interaction": "C-FLOW + C-MIXER: route a track to drum, bass and music buses; code reads the routing and checks every part is in a bus.",
+     "minutes": 25
     },
     {
      "id": "MIX.10.07",
@@ -2794,7 +2976,8 @@
       "Owsinski 2013, ch. 11 'Advanced Techniques', 'Automation; Fader Automation', pdf pp. 204-207"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO: record a fader ride and edit two points; code checks automation exists and shows the level changes it made."
+     "interaction": "C-STUDIO: record a fader ride and edit two points; code checks automation exists and shows the level changes it made.",
+     "minutes": 15
     },
     {
      "id": "MIX.10.08",
@@ -2808,7 +2991,8 @@
       "Owsinski 2013, ch. 11 'Advanced Techniques', 'Drawing the Automation', pdf p. 207"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-CURVE: draw one move and ride another; code compares the two automation curves side by side."
+     "interaction": "C-STUDIO + C-CURVE: draw one move and ride another; code compares the two automation curves side by side.",
+     "minutes": 20
     },
     {
      "id": "MIX.10.09",
@@ -2822,7 +3006,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Automation for Long-term Mix Dynamics', pp. 283-286"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: automate level and effect changes at the drop and breakdown; code checks the moves land on section boundaries."
+     "interaction": "C-ARRANGE: automate level and effect changes at the drop and breakdown; code checks the moves land on section boundaries.",
+     "minutes": 20
     },
     {
      "id": "MIX.10.10",
@@ -2836,7 +3021,8 @@
       "Owsinski 2013, ch. 11 'Advanced Techniques', 'Using Automation to Add Dynamics', pdf pp. 207-208"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-METER: automate a build into a drop; code measures the level rise across the build on the energy curve."
+     "interaction": "C-ARRANGE + C-METER: automate a build into a drop; code measures the level rise across the build on the energy curve.",
+     "minutes": 25
     },
     {
      "id": "MIX.10.11",
@@ -2850,7 +3036,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Detailed Rides', pp. 286-288"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-METER: ride a lead phrase by phrase; code measures how much more even the phrase levels became."
+     "interaction": "C-STUDIO + C-METER: ride a lead phrase by phrase; code measures how much more even the phrase levels became.",
+     "minutes": 20
     },
     {
      "id": "MIX.10.12",
@@ -2865,7 +3052,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Fixing Bad Compression With Automation', p. 288"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-STUDIO: ride loud moments before a compressor; code shows the gain reduction spikes shrink."
+     "interaction": "C-COMP + C-STUDIO: ride loud moments before a compressor; code shows the gain reduction spikes shrink.",
+     "minutes": 20
     },
     {
      "id": "MIX.10.13",
@@ -2879,7 +3067,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Perfecting the Mix Balance', pp. 288-290"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-METER: do a balance-only ride pass section by section; code logs each change and the part levels in each section."
+     "interaction": "C-STUDIO + C-METER: do a balance-only ride pass section by section; code logs each change and the part levels in each section.",
+     "minutes": 20
     },
     {
      "id": "MIX.10.14",
@@ -2893,7 +3082,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Directing the Listener's Attention', pp. 290-292"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-QUIZ: mark the focus part for each moment on a timeline; code checks each marked part is the loudest of its kind there."
+     "interaction": "C-ARRANGE + C-QUIZ: mark the focus part for each moment on a timeline; code checks each marked part is the loudest of its kind there.",
+     "minutes": 20
     },
     {
      "id": "MIX.10.15",
@@ -2908,7 +3098,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Vocal Rides', pp. 292-293"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-METER: ride a lead through a full track; code measures the lead's level against the backing and flags where it drops under."
+     "interaction": "C-STUDIO + C-METER: ride a lead through a full track; code measures the lead's level against the backing and flags where it drops under.",
+     "minutes": 20
     },
     {
      "id": "MIX.10.16",
@@ -2922,7 +3113,8 @@
       "Owsinski 2013, ch. 11 'Advanced Techniques', 'Automation Techniques', pdf pp. 208-209"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO: automate a delay throw with send and mute lanes; code checks the throw lands on the target word or note."
+     "interaction": "C-STUDIO: automate a delay throw with send and mute lanes; code checks the throw lands on the target word or note.",
+     "minutes": 15
     },
     {
      "id": "MIX.10.17",
@@ -2936,7 +3128,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Multiscale mixing', pp. 375-377"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort ten mix decisions into time scales from one sound to whole piece; code scores the sort."
+     "interaction": "C-READ + C-QUIZ: sort ten mix decisions into time scales from one sound to whole piece; code scores the sort.",
+     "minutes": 10
     },
     {
      "id": "MIX.10.18",
@@ -2950,7 +3143,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Articulating time with silence; Articulating amplitude (dynamics)', pp. 377-379"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: add two silences or drop-outs to a track; code checks they exist and measures the contrast; you judge whether they help."
+     "interaction": "C-ARRANGE: add two silences or drop-outs to a track; code checks they exist and measures the contrast; you judge whether they help.",
+     "minutes": 20
     },
     {
      "id": "MIX.10.19",
@@ -2967,7 +3161,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Assignment', p. 299"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-ARRANGE: automate a full track at three scales; code counts the long-term, detail and focus moves and compares before and after levels."
+     "interaction": "C-PROJECT + C-ARRANGE: automate a full track at three scales; code counts the long-term, detail and focus moves and compares before and after levels.",
+     "minutes": 120
     }
    ],
    "interactive": "A full track opens in the arrangement view (C-ARRANGE) with an energy curve and automation lanes under each part. You draw or ride fader, send and effect moves; code checks that moves land on the right bars and measures how the level of each section changed. A bus compressor and reference limiter can be switched in and out at matched loudness so you can hear what they do."
@@ -2991,7 +3186,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Cut to the Chase', pp. 54-55"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: see how room modes and small speakers distort the bass; answer which workarounds help; code checks your answers."
+     "interaction": "C-ROOM + C-QUIZ: see how room modes and small speakers distort the bass; answer which workarounds help; code checks your answers.",
+     "minutes": 10
     },
     {
      "id": "MIX.11.02",
@@ -3006,7 +3202,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'Drum Kick; Snare Drum', pp. 366, 385-386"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM: find kick weight, kick click, snare body and snare crack; code checks each frequency you mark against the drum's measured peaks."
+     "interaction": "C-SPECTRUM: find kick weight, kick click, snare body and snare crack; code checks each frequency you mark against the drum's measured peaks.",
+     "minutes": 10
     },
     {
      "id": "MIX.11.03",
@@ -3022,7 +3219,8 @@
       "Owsinski 2013, ch. 7 'The Frequency Element', 'The Relationship between Bass and Drums', pdf pp. 114-116"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-EQ: decide which of kick or bass owns the lowest band and fix a muddy loop; code measures the overlap before and after."
+     "interaction": "C-SPECTRUM + C-EQ: decide which of kick or bass owns the lowest band and fix a muddy loop; code measures the overlap before and after.",
+     "minutes": 20
     },
     {
      "id": "MIX.11.04",
@@ -3036,7 +3234,8 @@
       "Snoman 2009, ch. 19 'Mixing', p. 387"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-SPECTRO: shorten bass notes around kicks; code checks the gap at each kick on the spectrogram."
+     "interaction": "C-ROLL + C-SPECTRO: shorten bass notes around kicks; code checks the gap at each kick on the spectrogram.",
+     "minutes": 15
     },
     {
      "id": "MIX.11.05",
@@ -3051,7 +3250,8 @@
       "Katz 2002, ch. 8 'Equalization Techniques', 'Fundamental or Harmonic?', pp. 105-106"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-ABX: boost a sub bass's fundamental, then its harmonics, and compare on a small speaker; code shows which is audible there."
+     "interaction": "C-EQ + C-ABX: boost a sub bass's fundamental, then its harmonics, and compare on a small speaker; code shows which is audible there.",
+     "minutes": 20
     },
     {
      "id": "MIX.11.06",
@@ -3066,7 +3266,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Preemptive Strikes at the Low End; Simplify the Problem', pp. 53-54"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: cut lows from everything but kick and bass; code counts parts with energy below 100 Hz."
+     "interaction": "C-EQ + C-SPECTRUM: cut lows from everything but kick and bass; code counts parts with energy below 100 Hz.",
+     "minutes": 20
     },
     {
      "id": "MIX.11.07",
@@ -3082,7 +3283,8 @@
       "Snoman 2009, ch. 20 'Mastering', p. 403"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-EQ: find and filter energy below 30 Hz; code measures how much headroom you recovered."
+     "interaction": "C-SPECTRUM + C-EQ: find and filter energy below 30 Hz; code measures how much headroom you recovered.",
+     "minutes": 20
     },
     {
      "id": "MIX.11.08",
@@ -3097,7 +3299,8 @@
       "Senior 2011, ch. 12 'Beyond EQ', 'Low-end Enhancements; Incorporating a MIDI Subsynth', pp. 195-199"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-MIXER: build a two-layer bass and balance sub and mid-bass; code checks the crossover and the level of each layer."
+     "interaction": "C-RACK + C-MIXER: build a two-layer bass and balance sub and mid-bass; code checks the crossover and the level of each layer.",
+     "minutes": 25
     },
     {
      "id": "MIX.11.09",
@@ -3111,7 +3314,8 @@
       "Senior 2011, ch. 12 'Beyond EQ', 'Low-end Enhancements', pp. 195-197"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: compare a subharmonic plug-in with an added sub layer; code shows how steady each sub's level is note to note."
+     "interaction": "C-SPECTRUM + C-ABX: compare a subharmonic plug-in with an added sub layer; code shows how steady each sub's level is note to note.",
+     "minutes": 20
     },
     {
      "id": "MIX.11.10",
@@ -3125,7 +3329,8 @@
       "Senior 2011, ch. 12 'Beyond EQ', 'Incorporating a MIDI Subsynth', pp. 197-199"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-RACK: program a sine sub to follow a growl bass; code checks every sub note matches the bass note's pitch and timing."
+     "interaction": "C-ROLL + C-RACK: program a sine sub to follow a growl bass; code checks every sub note matches the bass note's pitch and timing.",
+     "minutes": 20
     },
     {
      "id": "MIX.11.11",
@@ -3141,7 +3346,8 @@
       "Senior 2011, ch. 2 'Supplementary Monitoring', 'Midrange Focus', pp. 33-34"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: drive a bass and check it on a simulated small speaker; code shows the harmonics that carry the line there."
+     "interaction": "C-SPECTRUM + C-ABX: drive a bass and check it on a simulated small speaker; code shows the harmonics that carry the line there.",
+     "minutes": 20
     },
     {
      "id": "MIX.11.12",
@@ -3156,7 +3362,8 @@
       "Snoman 2009, ch. 20 'Mastering', pp. 417-418"
      ],
      "status": "partly",
-     "interaction": "C-METER + C-SPECTRUM: switch bass-mono on below a set frequency; code measures side energy before and after below that point."
+     "interaction": "C-METER + C-SPECTRUM: switch bass-mono on below a set frequency; code measures side energy before and after below that point.",
+     "minutes": 20
     },
     {
      "id": "MIX.11.13",
@@ -3172,7 +3379,8 @@
       "Snoman 2009, ch. 19 'Mixing', pp. 387-390"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-ABX: set subtle and hard ducking and compare on big-system and headphone simulations; code measures duck depth for each."
+     "interaction": "C-COMP + C-ABX: set subtle and hard ducking and compare on big-system and headphone simulations; code measures duck depth for each.",
+     "minutes": 20
     },
     {
      "id": "MIX.11.14",
@@ -3187,7 +3395,8 @@
       "Senior 2011, ch. 6 'Timing and Tuning Adjustments', 'Cut to the Chase', pp. 105-106"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-SCOPE: tighten bass note ends to the drums; code shows each note's end against the next drum hit."
+     "interaction": "C-ROLL + C-SCOPE: tighten bass note ends to the drums; code shows each note's end against the next drum hit.",
+     "minutes": 20
     },
     {
      "id": "MIX.11.15",
@@ -3202,7 +3411,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Coping With Cheap Ported Speakers', pp. 48-49"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ROOM: play a sine sweep and mark the loudest and quietest bass notes; code maps them to note names for your room chart."
+     "interaction": "C-SPECTRUM + C-ROOM: play a sine sweep and mark the loudest and quietest bass notes; code maps them to note names for your room chart.",
+     "minutes": 15
     },
     {
      "id": "MIX.11.16",
@@ -3219,7 +3429,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM: compare low ends of three references from breaks, glitch-hop and psydub; code draws their sub and mid-bass levels side by side."
+     "interaction": "C-SPECTRUM: compare low ends of three references from breaks, glitch-hop and psydub; code draws their sub and mid-bass levels side by side.",
+     "minutes": 10
     },
     {
      "id": "MIX.11.17",
@@ -3232,7 +3443,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-READ + C-QUIZ: list what to check before a club play; code checks your list includes sub level, mono low end and subsonic energy."
+     "interaction": "C-READ + C-QUIZ: list what to check before a club play; code checks your list includes sub level, mono low end and subsonic energy.",
+     "minutes": 10
     },
     {
      "id": "MIX.11.18",
@@ -3249,7 +3461,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Assignment', p. 55"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-SPECTRUM: mix your own low end and check on three system simulations; code measures overlap, mono bass and sub energy; you note what changed."
+     "interaction": "C-PROJECT + C-SPECTRUM: mix your own low end and check on three system simulations; code measures overlap, mono bass and sub energy; you note what changed.",
+     "minutes": 60
     }
    ],
    "interactive": "A low-end view stacks the kick, sub and mid-bass on a zoomed spectrum below 300 Hz, with each part in its own colour and overlap shaded. You shorten notes, set ducking, split layers and filter subsonic energy; code measures the overlap, the mono content below a set frequency and wasted energy below 30 Hz. A small-speaker simulation lets you check whether the bass line can still be heard."
@@ -3271,7 +3484,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-66"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ABX: compare a mix with a reference and turn three vague impressions into specific decisions; code checks each names a part and a change."
+     "interaction": "C-READ + C-ABX: compare a mix with a reference and turn three vague impressions into specific decisions; code checks each names a part and a change.",
+     "minutes": 10
     },
     {
      "id": "MIX.12.02",
@@ -3285,7 +3499,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Choosing Your Material; What Makes a Good Reference?', pp. 64-69"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: build a reference list with one track each for low end, lead and width; code checks every job is covered and files are lossless."
+     "interaction": "C-PROJECT: build a reference list with one track each for low end, lead and width; code checks every job is covered and files are lossless.",
+     "minutes": 10
     },
     {
      "id": "MIX.12.03",
@@ -3299,7 +3514,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Data-Compressed Formats', p. 69"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-SPECTRUM: compare lossy and lossless copies; code shows the high-frequency loss and runs an ABX to test whether you hear it."
+     "interaction": "C-ABX + C-SPECTRUM: compare lossy and lossless copies; code shows the high-frequency loss and runs an ABX to test whether you hear it.",
+     "minutes": 20
     },
     {
      "id": "MIX.12.04",
@@ -3316,7 +3532,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Equal-Loudness Comparisons', p. 123"
      ],
      "status": "sourced",
-     "interaction": "C-METER: match a reference's loudness to your mix; code checks the two are within 0.5 LU."
+     "interaction": "C-METER: match a reference's loudness to your mix; code checks the two are within 0.5 LU.",
+     "minutes": 10
     },
     {
      "id": "MIX.12.05",
@@ -3331,7 +3548,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Cut to the Chase', p. 76"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-ABX: set up one-click A/B in your DAW; code checks the switch is instant and both sources are loudness-matched."
+     "interaction": "C-STUDIO + C-ABX: set up one-click A/B in your DAW; code checks the switch is instant and both sources are loudness-matched.",
+     "minutes": 20
     },
     {
      "id": "MIX.12.06",
@@ -3345,7 +3563,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Referencing Checklist', pp. 281-283"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-PROJECT: run the six-point checklist against a reference; code fills in measured values and you note your decision on each."
+     "interaction": "C-METER + C-PROJECT: run the six-point checklist against a reference; code fills in measured values and you note your decision on each.",
+     "minutes": 15
     },
     {
      "id": "MIX.12.07",
@@ -3359,7 +3578,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Beyond Mixing: Other Advantages of Reference Material', pp. 71-72"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: use a familiar reference to check a pair of headphones; code shows the response difference you heard."
+     "interaction": "C-ABX + C-SPECTRUM: use a familiar reference to check a pair of headphones; code shows the response difference you heard.",
+     "minutes": 15
     },
     {
      "id": "MIX.12.08",
@@ -3373,7 +3593,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'A Jury of Your Peers', pp. 62-64"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: choose the more useful of paired feedback questions; code scores your choices and saves a question sheet."
+     "interaction": "C-QUIZ: choose the more useful of paired feedback questions; code scores your choices and saves a question sheet.",
+     "minutes": 10
     },
     {
      "id": "MIX.12.09",
@@ -3389,7 +3610,8 @@
       "Owsinski 2013, ch. 2 'Monitoring', 'Listening Techniques', pdf pp. 45-48"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ABX: check a mix on a small speaker and in mono, then fix one thing; code measures the change in the part you fixed."
+     "interaction": "C-METER + C-ABX: check a mix on a small speaker and in mono, then fix one thing; code measures the change in the part you fixed.",
+     "minutes": 20
     },
     {
      "id": "MIX.12.10",
@@ -3403,7 +3625,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'Shock Tactics', pp. 58-59"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: try three shock tactics on one mix and write what you noticed; code logs each tactic used; the noticing is yours."
+     "interaction": "C-ABX: try three shock tactics on one mix and write what you noticed; code logs each tactic used; the noticing is yours.",
+     "minutes": 15
     },
     {
      "id": "MIX.12.11",
@@ -3419,7 +3642,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', pp. 49-51"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM: overlay your mix and a reference and mark which differences are real problems; code shows the gaps and asks for your reason."
+     "interaction": "C-SPECTRUM: overlay your mix and a reference and mark which differences are real problems; code shows the gaps and asks for your reason.",
+     "minutes": 10
     },
     {
      "id": "MIX.12.12",
@@ -3434,7 +3658,8 @@
       "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'Conceptualizing the Mix', pdf pp. 64-70"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-PROJECT: study a reference section by section and fill a study sheet; code checks every section has balance, space, width and automation notes."
+     "interaction": "C-ARRANGE + C-PROJECT: study a reference section by section and fill a study sheet; code checks every section has balance, space, width and automation notes.",
+     "minutes": 60
     }
    ],
    "interactive": "A reference player sits beside your mix with one-click switching and automatic loudness matching (C-METER). Spectrum, width and loudness readings for both are drawn side by side, and a checklist walks you through low end, lead level, brightness, width, depth and dynamics. Code shows the measured differences; it says plainly that a difference is not always a problem and asks you to decide."
@@ -3457,7 +3682,8 @@
       "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'The Intangibles of a Mix', pdf pp. 68-70"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ARRANGE: mark the point of interest in three tracks; code shows where other listeners and the energy curve pointed."
+     "interaction": "C-QUIZ + C-ARRANGE: mark the point of interest in three tracks; code shows where other listeners and the energy curve pointed.",
+     "minutes": 15
     },
     {
      "id": "MIX.13.02",
@@ -3471,7 +3697,8 @@
       "Owsinski 2013, ch. 10 'The Interest Element', 'The Direction of the Song', pdf p. 182"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: write a one-line direction for your track from a word list; code checks it names a feel; you compare it with references."
+     "interaction": "C-QUIZ: write a one-line direction for your track from a word list; code checks it names a feel; you compare it with references.",
+     "minutes": 10
     },
     {
      "id": "MIX.13.03",
@@ -3486,7 +3713,9 @@
       "Owsinski 2013, ch. 10 'The Interest Element', 'Develop the Groove', pdf pp. 182-185"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-TAP: bring out the groove parts in a break-based track; code shows the level of the groove parts against the rest."
+     "interaction": "C-MIXER + C-TAP: bring out the groove parts in a break-based track; code shows the level of the groove parts against the rest.",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "MIX.13.04",
@@ -3500,7 +3729,8 @@
       "Owsinski 2013, ch. 10 'The Interest Element', 'Find the Most Important Element and Emphasize It', pdf pp. 185-186"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-METER: mark the most important element in each section and emphasise it; code checks it is the most prominent part there."
+     "interaction": "C-ARRANGE + C-METER: mark the most important element in each section and emphasise it; code checks it is the most prominent part there.",
+     "minutes": 25
     },
     {
      "id": "MIX.13.05",
@@ -3515,7 +3745,8 @@
       "Owsinski 2013, ch. 5 'The Balance Element', 'Tension and Release', pdf pp. 71-72"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-QUIZ: mark tension points on a timeline and choose a supporting mix move; code checks marks against the arrangement's changes."
+     "interaction": "C-ARRANGE + C-QUIZ: mark tension points on a timeline and choose a supporting mix move; code checks marks against the arrangement's changes.",
+     "minutes": 15
     },
     {
      "id": "MIX.13.06",
@@ -3529,7 +3760,8 @@
       "Senior 2011, ch. 7 'Comping and Arrangement', 'The Drop Chorus', pp. 113-114"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-METER: drop a part out before the main drop; code measures the contrast in level when it returns."
+     "interaction": "C-ARRANGE + C-METER: drop a part out before the main drop; code measures the contrast in level when it returns.",
+     "minutes": 25
     },
     {
      "id": "MIX.13.07",
@@ -3543,7 +3775,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'Common Mixing Problems', pp. 392-395"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-MIXER: mute parts until a section breathes; code measures spectral fill and shows space opening."
+     "interaction": "C-SPECTRUM + C-MIXER: mute parts until a section breathes; code measures spectral fill and shows space opening.",
+     "minutes": 20
     },
     {
      "id": "MIX.13.08",
@@ -3557,7 +3790,8 @@
       "Owsinski 2013, ch. 10 'The Interest Element', 'Fifteen Steps to a Better Mix', pdf pp. 186-188"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-METER: run a fifteen-point check on your mix; code answers the measurable points and you answer the rest."
+     "interaction": "C-QUIZ + C-METER: run a fifteen-point check on your mix; code answers the measurable points and you answer the rest.",
+     "minutes": 5
     },
     {
      "id": "MIX.13.09",
@@ -3571,7 +3805,8 @@
       "Owsinski 2013, ch. 12 'The Master Mix', 'Eight Indicators That Your Mix Is Finished', pdf pp. 213-214"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: tick the finish signs against your mix; code checks the measurable ones (no clicks, steady levels) and leaves the rest to you."
+     "interaction": "C-QUIZ: tick the finish signs against your mix; code checks the measurable ones (no clicks, steady levels) and leaves the rest to you.",
+     "minutes": 10
     },
     {
      "id": "MIX.13.10",
@@ -3586,7 +3821,8 @@
       "Owsinski 2013, ch. 12 'The Master Mix', 'Alternative Mixes', pdf pp. 224-226"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO: print lead-up, lead-down and part-removed versions; code checks each file exists and differs only where intended."
+     "interaction": "C-STUDIO: print lead-up, lead-down and part-removed versions; code checks each file exists and differs only where intended.",
+     "minutes": 15
     },
     {
      "id": "MIX.13.11",
@@ -3602,7 +3838,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'Mastering from Multitrack Stems', p. 149"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-METER: export stems that sum to the mix; code nulls the summed stems against the mix and reports any difference."
+     "interaction": "C-STUDIO + C-METER: export stems that sum to the mix; code nulls the summed stems against the mix and reports any difference.",
+     "minutes": 20
     },
     {
      "id": "MIX.13.12",
@@ -3617,7 +3854,8 @@
       "Owsinski 2013, ch. 12 'The Master Mix', 'Things to Remember before Mastering', pdf pp. 219-221"
      ],
      "status": "sourced",
-     "interaction": "C-METER: print the final mix without the reference limiter; code checks no limiter is active and peaks are below -1 dBFS."
+     "interaction": "C-METER: print the final mix without the reference limiter; code checks no limiter is active and peaks are below -1 dBFS.",
+     "minutes": 15
     },
     {
      "id": "MIX.13.13",
@@ -3632,7 +3870,8 @@
       "Owsinski 2013, ch. 10 'The Interest Element', pdf p. 188"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PROJECT: name files and settings for an archive from a rule set; code checks names and that every file is included."
+     "interaction": "C-QUIZ + C-PROJECT: name files and settings for an archive from a rule set; code checks names and that every file is included.",
+     "minutes": 10
     },
     {
      "id": "MIX.13.14",
@@ -3646,7 +3885,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Effective Snagging', pp. 294-296"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-PROJECT: do a snagging pass on a mix with planted clicks, cut tails and level jumps; code scores how many you found."
+     "interaction": "C-SCOPE + C-PROJECT: do a snagging pass on a mix with planted clicks, cut tails and level jumps; code scores how many you found.",
+     "minutes": 15
     },
     {
      "id": "MIX.13.15",
@@ -3660,7 +3900,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Revision Requests', pp. 296-298"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: translate five written notes into specific mix moves; code checks each move targets the right part and parameter."
+     "interaction": "C-QUIZ: translate five written notes into specific mix moves; code checks each move targets the right part and parameter.",
+     "minutes": 10
     },
     {
      "id": "MIX.13.16",
@@ -3677,7 +3918,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', pp. 59-60"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: decide whether to keep tweaking in five scenarios; code scores the answers against the lesson's stopping rules."
+     "interaction": "C-QUIZ: decide whether to keep tweaking in five scenarios; code scores the answers against the lesson's stopping rules.",
+     "minutes": 10
     },
     {
      "id": "MIX.13.17",
@@ -3692,7 +3934,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Articulating motion: choreographing the mix', p. 385"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-QUIZ: draw the motion of three parts across a track as lines on the timeline; code checks each line changes over time."
+     "interaction": "C-ARRANGE + C-QUIZ: draw the motion of three parts across a track as lines on the timeline; code checks each line changes over time.",
+     "minutes": 15
     },
     {
      "id": "MIX.13.18",
@@ -3712,7 +3955,8 @@
       "Owsinski 2013, ch. 10 'The Interest Element', pdf pp. 186-188"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-STUDIO: mix a full track to printed mix, stems and notes; code checks headroom, clicks, stems and references; the comparison verdict is yours."
+     "interaction": "C-PROJECT + C-STUDIO: mix a full track to printed mix, stems and notes; code checks headroom, clicks, stems and references; the comparison verdict is yours.",
+     "minutes": 120
     }
    ],
    "interactive": "Your own track opens in the built-in DAW with a project brief (C-PROJECT) and a finishing checklist. Code runs the checks it can, such as clicks, clipped peaks, cut tails, stems that sum back to the mix and a limiter left on the master. Questions about interest, direction and whether the mix is finished are asked as prompts for you to answer, with a reference to compare against."
@@ -3735,7 +3979,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Sound mixing: historical background; The technology of sound mixing', pp. 372-375"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place mixing tools and milestones on a timeline in order; code checks your order."
+     "interaction": "C-TIMELINE + C-QUIZ: place mixing tools and milestones on a timeline in order; code checks your order.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.02",
@@ -3749,7 +3994,8 @@
       "Owsinski 2013, ch. 1 'Some Background', 'Different Mixing Styles', pdf pp. 26-29"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match described habits to the four cities; code scores the matches and notes these are descriptions, not rules."
+     "interaction": "C-READ + C-QUIZ: match described habits to the four cities; code scores the matches and notes these are descriptions, not rules.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.03",
@@ -3763,7 +4009,8 @@
       "Owsinski 2013, ch. 1 'Some Background', 'Twelve Ways Studio Mixing Is Different from Live Mixing', pdf pp. 29-31"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: sort twelve statements into studio or live mixing; code scores the sort."
+     "interaction": "C-QUIZ: sort twelve statements into studio or live mixing; code scores the sort.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.04",
@@ -3778,7 +4025,8 @@
       "Senior 2011, ch. 15 'Toward Fluent Balancing', p. 227"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: plan a weekly practice routine; code checks it includes mixing time, comparison and review, and schedules reminders."
+     "interaction": "C-PROJECT: plan a weekly practice routine; code checks it includes mixing time, comparison and review, and schedules reminders.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.05",
@@ -3794,7 +4042,8 @@
       "Owsinski 2013, ch. 31 interview with Ed Seay (one engineer's view), on building a mix, pdf pp. 336-337"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match engineers' starting points to their reasons; code scores your matches."
+     "interaction": "C-READ + C-QUIZ: match engineers' starting points to their reasons; code scores your matches.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.06",
@@ -3808,7 +4057,8 @@
       "Owsinski 2013, ch. 27 interview with Dave Pensado (one engineer's view), on EDM and EQ, pdf pp. 305-308"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: answer which of one mixer's dance-music habits carry over to your genre; code checks recall of the habits."
+     "interaction": "C-READ + C-QUIZ: answer which of one mixer's dance-music habits carry over to your genre; code checks recall of the habits.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.07",
@@ -3822,7 +4072,8 @@
       "Owsinski 2013, ch. 29 interview with Andrew Scheps (one engineer's view), on parallel processing, pdf pp. 322-325"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match one mixer's parallel moves to the course's parallel lessons; code checks your links."
+     "interaction": "C-READ + C-QUIZ: match one mixer's parallel moves to the course's parallel lessons; code checks your links.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.08",
@@ -3837,7 +4088,8 @@
       "Owsinski 2013, ch. 25 interview with George Massenburg (one engineer's view), on monitoring, pdf pp. 297-298"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match three listening levels to what one engineer uses each for; code checks your matches."
+     "interaction": "C-READ + C-QUIZ: match three listening levels to what one engineer uses each for; code checks your matches.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.09",
@@ -3851,7 +4103,8 @@
       "Owsinski 2013, ch. 17 interview with Jimmy Douglass (one engineer's view), on mixing rap and in the box, pdf pp. 252-256"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort differences between sample-based and band tracks as one mixer described them; code scores the sort."
+     "interaction": "C-READ + C-QUIZ: sort differences between sample-based and band tracks as one mixer described them; code scores the sort.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.10",
@@ -3867,7 +4120,8 @@
       "Owsinski 2013, ch. 29 interview with Andrew Scheps (one engineer's view), on a template, pdf p. 322"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort engineers' reasons into template or per-song effects; code scores the sort."
+     "interaction": "C-READ + C-QUIZ: sort engineers' reasons into template or per-song effects; code scores the sort.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.11",
@@ -3881,7 +4135,8 @@
       "Owsinski 2013, ch. 24 interview with Nathaniel Kunkel (one engineer's view), on mixing in a DAW, pdf pp. 289-291"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match one mixer's in-the-box tricks to the problem each solves; code checks your matches."
+     "interaction": "C-READ + C-QUIZ: match one mixer's in-the-box tricks to the problem each solves; code checks your matches.",
+     "minutes": 10
     },
     {
      "id": "MIX.14.12",
@@ -3896,7 +4151,8 @@
       "Owsinski 2013, ch. 35 interview with Bruce Swedien (one engineer's view), on early reflections, pdf p. 360"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ABX: hear a dry and a wet version of one mix and match each to an engineer's view; code checks your matches."
+     "interaction": "C-READ + C-ABX: hear a dry and a wet version of one mix and match each to an engineer's view; code checks your matches.",
+     "minutes": 10
     }
    ],
    "interactive": "Each lesson is a short reading card (C-READ) with a figure drawn by code, such as a timeline of mixing tools or a chart comparing engineers' starting points. A quick check (C-QUIZ) asks you to match a method to the engineer who described it or to sort claims into habits and rules. Code scores the answers; you are asked to note which view you will try in your own mixes."

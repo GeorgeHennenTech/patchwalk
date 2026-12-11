@@ -5,6 +5,7 @@ The working list for the owner and the assistant. Tick a box when a thing is don
 
 ## The syllabus (10 Dec 2026)
 - [x] Full syllabus in `docs/syllabus/`: 5,039 lessons in 24 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
+- [x] Time estimate on every lesson (`minutes`, from `estimate.py`): about 1,567 hours for one pass; owner to correct any that feel wrong
 - [ ] Owner and assistant go through it track by track (cut, merge, reorder) before building from it
 - [ ] Owner: download the Serum presets for the 74 DECON recipes (kept private)
 - [ ] Owner: decide whether history lessons may name artists (GENRE.14 title names one)

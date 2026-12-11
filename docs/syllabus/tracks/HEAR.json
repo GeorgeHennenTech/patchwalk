@@ -22,7 +22,8 @@
       "Fastl and Zwicker 2007, sect. 3.1 'Preprocessing of Sound in the Peripheral System', p. 23"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-QUIZ: drag outer, middle and inner ear labels onto the animated ear; code checks each placement and then plays a tone through each stage."
+     "interaction": "C-EAR + C-QUIZ: drag outer, middle and inner ear labels onto the animated ear; code checks each placement and then plays a tone through each stage.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.02",
@@ -39,7 +40,8 @@
       "Fastl and Zwicker 2007, sect. 3.1.1 'Head and Outer Ear', pp. 23-24"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-SPECTRUM: sweep a tone and watch the ear-canal boost near 3 kHz grow on the drawn response curve; a quiz asks where the peak sits."
+     "interaction": "C-EAR + C-SPECTRUM: sweep a tone and watch the ear-canal boost near 3 kHz grow on the drawn response curve; a quiz asks where the peak sits.",
+     "minutes": 15
     },
     {
      "id": "HEAR.1.03",
@@ -55,7 +57,8 @@
       "Fastl and Zwicker 2007, sect. 3.1.2 'Middle Ear', pp. 24-25"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-QUIZ: move a frequency slider and see how much sound the middle-ear model passes into the cochlea; then pick the best-passed band from four choices."
+     "interaction": "C-EAR + C-QUIZ: move a frequency slider and see how much sound the middle-ear model passes into the cochlea; then pick the best-passed band from four choices.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.04",
@@ -72,7 +75,8 @@
       "Fastl and Zwicker 2007, sect. 3.1.3 'Inner Ear', pp. 25-35"
      ],
      "status": "sourced",
-     "interaction": "C-EAR: slide a tone from low to high and watch the travelling wave's peak move along the unrolled basilar membrane; place three tones on it, code checks positions."
+     "interaction": "C-EAR: slide a tone from low to high and watch the travelling wave's peak move along the unrolled basilar membrane; place three tones on it, code checks positions.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.05",
@@ -87,7 +91,8 @@
       "Moore 2012, ch. 3, '2 The Critical Band Concept and the Power Spectrum Model', pp. 68-71"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-ABX: bring two safe-level sine tones closer and press when they stop sounding like two; code shows your answer against the drawn filter overlap."
+     "interaction": "C-EAR + C-ABX: bring two safe-level sine tones closer and press when they stop sounding like two; code shows your answer against the drawn filter overlap.",
+     "minutes": 20
     },
     {
      "id": "HEAR.1.06",
@@ -102,7 +107,8 @@
       "Fastl and Zwicker 2007, sect. 3.1.3 'Inner Ear', pp. 25-35"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-QUIZ: watch inner and outer hair cells move with the membrane, then label which cell sends signals and which pushes back; code checks the labels."
+     "interaction": "C-EAR + C-QUIZ: watch inner and outer hair cells move with the membrane, then label which cell sends signals and which pushes back; code checks the labels.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.07",
@@ -118,7 +124,8 @@
       "Howard and Angus 2009, sect. 2.5 'Noise-induced Hearing Loss', p. 102"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-CURVE: drag input level and see the cochlear amplifier's gain curve squash loud sounds; a quiz asks which level gets the most boost."
+     "interaction": "C-EAR + C-CURVE: drag input level and see the cochlear amplifier's gain curve squash loud sounds; a quiz asks which level gets the most boost.",
+     "minutes": 15
     },
     {
      "id": "HEAR.1.08",
@@ -135,7 +142,8 @@
       "Fastl and Zwicker 2007, sect. 16.2.1 'Otoacoustic Emissions', pp. 334-336"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read how otoacoustic emissions are measured beside a code-drawn trace, then answer three questions on what they show and why audiologists use them."
+     "interaction": "C-READ + C-QUIZ: read how otoacoustic emissions are measured beside a code-drawn trace, then answer three questions on what they show and why audiologists use them.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.09",
@@ -149,7 +157,8 @@
       "Moore 2012, ch. 1, '7A-7D Spontaneous Rates, Tuning Curves, Rate versus Level, Excitation Patterns', pp. 38-44"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: drag fibre tuning curves onto a frequency axis and level ranges onto a level axis; code checks that together they cover the whole range."
+     "interaction": "C-READ + C-QUIZ: drag fibre tuning curves onto a frequency axis and level ranges onto a level axis; code checks that together they cover the whole range.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.10",
@@ -164,7 +173,8 @@
       "Moore 2012, ch. 1, '7G Phase Locking to Complex Sounds', pp. 48-50"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: see spikes drawn under a sine wave firing at the same phase; raise the frequency and say where locking fades, code checks against the cited limit."
+     "interaction": "C-SCOPE + C-QUIZ: see spikes drawn under a sine wave firing at the same phase; raise the frequency and say where locking fades, code checks against the cited limit.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.11",
@@ -180,7 +190,8 @@
       "Moore 2012, ch. 3, '10 Evidence for Suppression from Nonsimultaneous Masking', pp. 116-122"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-QUIZ: add a second tone and watch the first tone's fibre response drop on a live bar; predict whether it drops before code shows it."
+     "interaction": "C-EAR + C-QUIZ: add a second tone and watch the first tone's fibre response drop on a live bar; predict whether it drops before code shows it.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.12",
@@ -194,7 +205,8 @@
       "Moore 2012, ch. 1, '7H Adaptation', pp. 50-51"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: a drawn firing-rate graph shows the onset burst under a tone; label the onset peak and the settled rate, code checks both marks."
+     "interaction": "C-SCOPE + C-QUIZ: a drawn firing-rate graph shows the onset burst under a tone; label the onset peak and the settled rate, code checks both marks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.13",
@@ -209,7 +221,8 @@
       "Fastl and Zwicker 2007, sect. 3.2 'Information Processing in the Nervous System', pp. 58-60"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: put the stations from cochlea to cortex in order and mark where the two ears first meet; code checks the order."
+     "interaction": "C-READ + C-QUIZ: put the stations from cochlea to cortex in order and mark where the two ears first meet; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.14",
@@ -223,7 +236,8 @@
       "Moore 2012, ch. 1, '3 The Concept of Linearity', pp. 13-17"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-CURVE: pass two tones through a straight and then a bent transfer curve; spot the new frequencies on the spectrum, code confirms each one you click."
+     "interaction": "C-SPECTRUM + C-CURVE: pass two tones through a straight and then a bent transfer curve; spot the new frequencies on the spectrum, code confirms each one you click.",
+     "minutes": 15
     },
     {
      "id": "HEAR.1.15",
@@ -237,7 +251,8 @@
       "Moore 2012, ch. 1, '4 Filters and Their Properties', pp. 17-22"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SCOPE: narrow a filter's bandwidth and watch its ringing lengthen on the scope; match a target bandwidth, code scores how close you get."
+     "interaction": "C-CURVE + C-SCOPE: narrow a filter's bandwidth and watch its ringing lengthen on the scope; match a target bandwidth, code scores how close you get.",
+     "minutes": 15
     },
     {
      "id": "HEAR.1.16",
@@ -253,7 +268,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 5 (headphone response with and without equaliser), p. 448"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: set a fixed, comfortable headphone level with a reference tone the app caps for safety; then answer why labs use headphones, code checks answers."
+     "interaction": "C-METER + C-QUIZ: set a fixed, comfortable headphone level with a reference tone the app caps for safety; then answer why labs use headphones, code checks answers.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.17",
@@ -270,7 +286,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 6-7 (magnitude estimation and pair comparison), p. 448"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: match four test methods (threshold, matching, magnitude estimation, forced choice) to short example tasks; code checks each pairing."
+     "interaction": "C-QUIZ: match four test methods (threshold, matching, magnitude estimation, forced choice) to short example tasks; code checks each pairing.",
+     "minutes": 10
     },
     {
      "id": "HEAR.1.18",
@@ -284,7 +301,8 @@
       "Moore 2012, ch. 3, '14 Appendix: Signal Detection Theory', pp. 127-131"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: take a short two-interval test on faint tones, then a yes-no test; code computes your hit and false-alarm rates and shows sensitivity apart from bias."
+     "interaction": "C-ABX: take a short two-interval test on faint tones, then a yes-no test; code computes your hit and false-alarm rates and shows sensitivity apart from bias.",
+     "minutes": 15
     },
     {
      "id": "HEAR.1.19",
@@ -298,7 +316,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-EAR: drag a kick drum's path through the ear stages in order and name each stage's job; code checks order and marks the first-damaged stage."
+     "interaction": "C-QUIZ + C-EAR: drag a kick drum's path through the ear stages in order and name each stage's job; code checks order and marks the first-damaged stage.",
+     "minutes": 15
     }
    ],
    "interactive": "An animated ear model (C-EAR) fills the screen: a tone travels through the outer, middle and inner ear and lights up its place on the basilar membrane. The learner moves a frequency slider and drags labels onto parts of the drawing; code checks each label and each placement at once. Labs pair the model with short two-tone listening tests at a fixed, safe headphone level set in lesson 1.16."
@@ -323,7 +342,8 @@
       "Moore 2012, ch. 2, '2 Absolute Thresholds for Long-Duration Tones', pp. 57-61"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: plot six tones on a drawn hearing-area chart as audible or not; code checks each against the threshold and pain curves."
+     "interaction": "C-QUIZ: plot six tones on a drawn hearing-area chart as audible or not; code checks each against the threshold and pain curves.",
+     "minutes": 10
     },
     {
      "id": "HEAR.2.02",
@@ -340,7 +360,8 @@
       "Rajala et al 2022, hearing thresholds 4 Hz to 8 kHz, pp. 2-4, 9"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: a staircase steps each of six tones quieter until you miss it; code plots your relative curve beside the standard threshold, labelled as uncalibrated."
+     "interaction": "C-ABX: a staircase steps each of six tones quieter until you miss it; code plots your relative curve beside the standard threshold, labelled as uncalibrated.",
+     "minutes": 15
     },
     {
      "id": "HEAR.2.03",
@@ -355,7 +376,8 @@
       "Møller and Pedersen 2004, 'Studies of hearing threshold', pp. 39-40"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: compare drawn loudspeaker and headphone threshold curves and say which is higher in the bass and why; code checks your choice."
+     "interaction": "C-READ + C-QUIZ: compare drawn loudspeaker and headphone threshold curves and say which is higher in the bass and why; code checks your choice.",
+     "minutes": 10
     },
     {
      "id": "HEAR.2.04",
@@ -372,7 +394,8 @@
       "Moulton 2022, 'A Few Warnings: Tarnished Ears?', p. 17"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: a high tone sweeps up at a fixed safe level and you press when it vanishes; code logs your top frequency and notes that playback gear also limits it."
+     "interaction": "C-ABX: a high tone sweeps up at a fixed safe level and you press when it vanishes; code logs your top frequency and notes that playback gear also limits it.",
+     "minutes": 15
     },
     {
      "id": "HEAR.2.05",
@@ -388,7 +411,8 @@
       "Howard and Angus 2009, sect. 2.5 'Noise-induced Hearing Loss', p. 103"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: read three code-drawn audiograms and mark normal, mild loss and a noise notch; code checks each mark."
+     "interaction": "C-QUIZ: read three code-drawn audiograms and mark normal, mild loss and a noise notch; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "HEAR.2.06",
@@ -403,7 +427,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 12 (masked threshold for 300 ms versus 3 ms tones), p. 450"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: staircase thresholds for tones of 10 to 500 ms; code plots how much more level the short ones needed against the energy-summing prediction."
+     "interaction": "C-ABX: staircase thresholds for tones of 10 to 500 ms; code plots how much more level the short ones needed against the energy-summing prediction.",
+     "minutes": 15
     },
     {
      "id": "HEAR.2.07",
@@ -419,7 +444,8 @@
       "Moore 2012, ch. 4, '7 The Detection of Intensity Changes and the Coding of Loudness', pp. 143-145"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: same-or-different pairs from 5 dB down to 0.2 dB apart; a staircase finds your smallest audible level step and compares it with about 1 dB."
+     "interaction": "C-ABX: same-or-different pairs from 5 dB down to 0.2 dB apart; a staircase finds your smallest audible level step and compares it with about 1 dB.",
+     "minutes": 15
     },
     {
      "id": "HEAR.2.08",
@@ -434,7 +460,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 26-27 (4 Hz level wobbles on tones and noises), p. 454"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: detect a slow level wobble on a tone and then on narrow noise; code finds both thresholds and draws why the noise hides it."
+     "interaction": "C-ABX + C-SCOPE: detect a slow level wobble on a tone and then on narrow noise; code finds both thresholds and draws why the noise hides it.",
+     "minutes": 20
     },
     {
      "id": "HEAR.2.09",
@@ -449,7 +476,8 @@
       "Moore 2012, ch. 4, '7C The Near Miss to Weber's Law', pp. 150-152"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: given a level step at three levels, predict the smallest audible change in dB; code checks against Weber's law and its near miss."
+     "interaction": "C-QUIZ: given a level step at three levels, predict the smallest audible change in dB; code checks against Weber's law and its near miss.",
+     "minutes": 10
     },
     {
      "id": "HEAR.2.10",
@@ -464,7 +492,8 @@
       "Moore 2012, ch. 4, '7A The Dynamic Range of the Auditory System', pp. 145-150"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: drag fibre level ranges to cover a 120 dB axis with no gaps; code checks coverage and asks how many types it took."
+     "interaction": "C-READ + C-QUIZ: drag fibre level ranges to cover a 120 dB axis with no gaps; code checks coverage and asks how many types it took.",
+     "minutes": 10
     },
     {
      "id": "HEAR.2.11",
@@ -478,7 +507,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: predict whether ten tones will be heard from frequency, level and length; code scores the predictions, then plays the safe ones to check."
+     "interaction": "C-QUIZ + C-ABX: predict whether ten tones will be heard from frequency, level and length; code scores the predictions, then plays the safe ones to check.",
+     "minutes": 15
     }
    ],
    "interactive": "The learner builds a personal map of the edges of hearing. Staircase listening tests (C-ABX) play tones at one capped volume and step them quieter, shorter or closer until the learner stops hearing a difference; code records each threshold and plots it on a curve beside the published one. The app says plainly that headphone steps are relative, not a calibrated hearing test."
@@ -502,7 +532,8 @@
       "Howard and Angus 2009, sect. 5.5.2 'Masking of one sound by another', pp. 260-264"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: move a target tone near and far from a masker on the drawn spectrum and predict when it disappears; code shows the masked threshold."
+     "interaction": "C-SPECTRUM + C-QUIZ: move a target tone near and far from a masker on the drawn spectrum and predict when it disappears; code shows the masked threshold.",
+     "minutes": 10
     },
     {
      "id": "HEAR.3.02",
@@ -519,7 +550,8 @@
       "Moore 2012, ch. 3, '2 The Critical Band Concept and the Power Spectrum Model', pp. 68-71"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: a staircase lowers a tone under steady noise at three pitches; code finds each masked threshold and plots it over the noise spectrum."
+     "interaction": "C-ABX + C-SPECTRUM: a staircase lowers a tone under steady noise at three pitches; code finds each masked threshold and plots it over the noise spectrum.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.03",
@@ -535,7 +567,8 @@
       "Howard and Angus 2009, sect. 2.2 'Critical Bands', pp. 83-89"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: widen a noise band around a tone and measure its threshold at each width; code plots where masking stops growing, your critical band."
+     "interaction": "C-ABX + C-SPECTRUM: widen a noise band around a tone and measure its threshold at each width; code plots where masking stops growing, your critical band.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.04",
@@ -550,7 +583,8 @@
       "Howard and Angus 2009, sect. 2.2 'Critical Bands', pp. 83-89"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-QUIZ: lay critical bands end to end on a drawn axis and convert five frequencies to Bark; code checks each conversion."
+     "interaction": "C-EAR + C-QUIZ: lay critical bands end to end on a drawn axis and convert five frequencies to Bark; code checks each conversion.",
+     "minutes": 10
     },
     {
      "id": "HEAR.3.05",
@@ -566,7 +600,8 @@
       "Moore 2012, ch. 3, '4F Some General Observations on Auditory Filters', pp. 88-89"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: drag a filter shape to fit notched-noise data points; code scores the fit and shows how the shape changes at high level."
+     "interaction": "C-CURVE + C-QUIZ: drag a filter shape to fit notched-noise data points; code scores the fit and shows how the shape changes at high level.",
+     "minutes": 10
     },
     {
      "id": "HEAR.3.06",
@@ -581,7 +616,8 @@
       "Fastl and Zwicker 2007, sect. 4.3 'Psychoacoustical Tuning Curves', pp. 74-78"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-CURVE: hold a faint tone and find the masker level that hides it at several frequencies; code draws your points as a tuning curve."
+     "interaction": "C-ABX + C-CURVE: hold a faint tone and find the masker level that hides it at several frequencies; code draws your points as a tuning curve.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.07",
@@ -597,7 +633,8 @@
       "Moore 2012, ch. 3, '5 Masking Patterns and Excitation Patterns', pp. 89-94"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: measure thresholds of tones around a narrow noise band; code joins them into your masking pattern and marks the high-side spread."
+     "interaction": "C-ABX + C-SPECTRUM: measure thresholds of tones around a narrow noise band; code joins them into your masking pattern and marks the high-side spread.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.08",
@@ -613,7 +650,8 @@
       "Howard and Angus 2009, sect. 5.5.2 'Masking of one sound by another', pp. 260-262"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: test a high tone over a loud low one and the reverse; code compares the two thresholds and redraws spread at a higher masker level."
+     "interaction": "C-ABX + C-SPECTRUM: test a high tone over a loud low one and the reverse; code compares the two thresholds and redraws spread at a higher masker level.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.09",
@@ -628,7 +666,8 @@
       "Moore 2012, ch. 3, '4B Two-Tone Masking', pp. 81-82"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: detect a tone near a tonal masker; the scope shows the beats that give it away and code compares with a noise-masker threshold."
+     "interaction": "C-ABX + C-SCOPE: detect a tone near a tonal masker; the scope shows the beats that give it away and code compares with a noise-masker threshold.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.10",
@@ -643,7 +682,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 11 (noise band approximated by one to five tones), p. 450"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: compare masking by a tone cluster and by noise of equal width; code plots both thresholds side by side."
+     "interaction": "C-ABX + C-SPECTRUM: compare masking by a tone cluster and by noise of equal width; code plots both thresholds side by side.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.11",
@@ -657,7 +697,8 @@
       "Moore 2012, ch. 3, '4A The Threshold of Complex Sounds', pp. 80-81"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-EAR: detect quiet partials packed into one critical band, then spread across bands; code shows which arrangement you heard and why."
+     "interaction": "C-ABX + C-EAR: detect quiet partials packed into one critical band, then spread across bands; code shows which arrangement you heard and why.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.12",
@@ -674,7 +715,8 @@
       "Fastl and Zwicker 2007, sect. 6.4 'Excitation Level versus Critical-Band Rate versus Time Pattern', pp. 171-174"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-QUIZ: play a sound and watch its excitation pattern spread along the membrane; pick which of three sounds made a given pattern."
+     "interaction": "C-EAR + C-QUIZ: play a sound and watch its excitation pattern spread along the membrane; pick which of three sounds made a given pattern.",
+     "minutes": 10
     },
     {
      "id": "HEAR.3.13",
@@ -690,7 +732,8 @@
       "Heller 2013, sect. 23.20 'Parsing and Persistence: Analytic versus Synthetic Hearing', pp. 476-477"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: a cue tone points to one harmonic of a note and you say if it is in the note; code scores you harmonic by harmonic."
+     "interaction": "C-ABX + C-SPECTRUM: a cue tone points to one harmonic of a note and you say if it is in the note; code scores you harmonic by harmonic.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.14",
@@ -704,7 +747,8 @@
       "Moore 2012, ch. 3, '4C Sensitivity to Phase and the Critical Modulation Frequency', pp. 82-86"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: tell AM from FM tones as sideband spacing grows; code plots where you stop telling them apart against the critical band."
+     "interaction": "C-ABX + C-SPECTRUM: tell AM from FM tones as sideband spacing grows; code plots where you stop telling them apart against the critical band.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.15",
@@ -721,7 +765,8 @@
       "Howard and Angus 2009, sect. 5.5.2 'Masking of one sound by another', pp. 262-264"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: a quiet click follows a loud burst at shorter and shorter gaps; code finds your forward-masking threshold at each gap and draws the curve."
+     "interaction": "C-ABX + C-SCOPE: a quiet click follows a loud burst at shorter and shorter gaps; code finds your forward-masking threshold at each gap and draws the curve.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.16",
@@ -736,7 +781,8 @@
       "Moore 2012, ch. 3, '9 Nonsimultaneous Masking', pp. 110-111"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: a short tone ends just before a loud burst; code finds the gap at which you hear it and compares with forward masking."
+     "interaction": "C-ABX + C-SCOPE: a short tone ends just before a loud burst; code finds the gap at which you hear it and compares with forward masking.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.17",
@@ -750,7 +796,8 @@
       "Fastl and Zwicker 2007, sect. 4.5 ''Addition' of Masking', pp. 103-106"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: predict the combined masking of two maskers from their separate effects; code compares your guess with simple power addition and the measured excess."
+     "interaction": "C-QUIZ: predict the combined masking of two maskers from their separate effects; code compares your guess with simple power addition and the measured excess.",
+     "minutes": 10
     },
     {
      "id": "HEAR.3.18",
@@ -765,7 +812,8 @@
       "Moore 2012, ch. 3, '7 Comodulation Masking Release: Spectrotemporal Pattern Analysis in Hearing', pp. 102-108"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRO: detect a tone in noise that wobbles in step across bands, then out of step; code compares your two thresholds."
+     "interaction": "C-ABX + C-SPECTRO: detect a tone in noise that wobbles in step across bands, then out of step; code compares your two thresholds.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.19",
@@ -779,7 +827,8 @@
       "Moore 2012, ch. 3, '8 Profile Analysis', pp. 108-110"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: see code-drawn spectra with random overall level and pick the one with a bumped partial; code checks your picks."
+     "interaction": "C-READ + C-QUIZ: see code-drawn spectra with random overall level and pick the one with a bumped partial; code checks your picks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.3.20",
@@ -794,7 +843,8 @@
       "Moore 2012, ch. 9, '8 Informational Masking of Speech', pp. 345-347"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort five described masking situations into energy masking or informational masking; code checks each sort."
+     "interaction": "C-READ + C-QUIZ: sort five described masking situations into energy masking or informational masking; code checks each sort.",
+     "minutes": 10
     },
     {
      "id": "HEAR.3.21",
@@ -810,7 +860,8 @@
       "Moore 2012, ch. 3, '6 The Nature of the Auditory Filter and Mechanisms of Masking', pp. 94-102"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-CURVE: drag a spreading slope and watch a simple model turn a spectrum into a masked threshold; match a target curve, code scores the fit."
+     "interaction": "C-SPECTRUM + C-CURVE: drag a spreading slope and watch a simple model turn a spectrum into a masked threshold; match a target curve, code scores the fit.",
+     "minutes": 10
     },
     {
      "id": "HEAR.3.22",
@@ -827,7 +878,8 @@
       "Howard and Angus 2009, sect. 5.5.2 'Masking of one sound by another', pp. 260-264"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-SPECTRUM: find why a part vanishes in a loaded mix and try a fix; code shows masked bands before and after, you judge if it works."
+     "interaction": "C-STUDIO + C-SPECTRUM: find why a part vanishes in a loaded mix and try a fix; code shows masked bands before and after, you judge if it works.",
+     "minutes": 20
     },
     {
      "id": "HEAR.3.23",
@@ -841,7 +893,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: predict who hides whom in five sound pairs and by how much; code scores the predictions, then you test each pair by ear."
+     "interaction": "C-QUIZ + C-ABX: predict who hides whom in five sound pairs and by how much; code scores the predictions, then you test each pair by ear.",
+     "minutes": 15
     }
    ],
    "interactive": "A spectrum view (C-SPECTRUM) sits above the ear model (C-EAR), showing a masker's spread as a shaded region and a target tone as a line. The learner drags the tone and the noise band, then answers \"can you hear it?\" in short staircase tests; code finds the masked threshold and draws it over the predicted masking curve so the two can be compared."
@@ -866,7 +919,8 @@
       "Fastl and Zwicker 2007, sect. 8 'Loudness', p. 203"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ABX: play sounds with identical meter readings and rank how loud they seem; code shows the level never changed while your ranking did."
+     "interaction": "C-METER + C-ABX: play sounds with identical meter readings and rank how loud they seem; code shows the level never changed while your ranking did.",
+     "minutes": 20
     },
     {
      "id": "HEAR.4.02",
@@ -882,7 +936,8 @@
       "Howard and Angus 2009, sect. 2.4.2 'Loudness of simple sounds', pp. 96-99"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: read drawn equal-loudness contours and find the level needed at 50 Hz and 4 kHz to match 1 kHz; code checks the values."
+     "interaction": "C-CURVE + C-QUIZ: read drawn equal-loudness contours and find the level needed at 50 Hz and 4 kHz to match 1 kHz; code checks the values.",
+     "minutes": 10
     },
     {
      "id": "HEAR.4.03",
@@ -897,7 +952,8 @@
       "Moore 2012, ch. 4, '2 Loudness Level and Equal-Loudness Contours', pp. 134-137"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH: adjust tones at several frequencies until each sounds as loud as 1 kHz; code plots your points as your own equal-loudness curve."
+     "interaction": "C-MATCH: adjust tones at several frequencies until each sounds as loud as 1 kHz; code plots your points as your own equal-loudness curve.",
+     "minutes": 15
     },
     {
      "id": "HEAR.4.04",
@@ -913,7 +969,8 @@
       "Møller and Pedersen 2004, 'Studies of equal-loudness-level contours', pp. 50-54"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: hear the same mix at a high and a low capped level and say what vanished; code shows the contour gap behind it."
+     "interaction": "C-ABX + C-SPECTRUM: hear the same mix at a high and a low capped level and say what vanished; code shows the contour gap behind it.",
+     "minutes": 20
     },
     {
      "id": "HEAR.4.05",
@@ -929,7 +986,8 @@
       "Howard and Angus 2009, sect. 2.4.1 'Measuring loudness', pp. 95-96"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: convert phons to sones and back for five sounds; code checks each answer with the 10 dB doubling rule."
+     "interaction": "C-QUIZ: convert phons to sones and back for five sounds; code checks each answer with the 10 dB doubling rule.",
+     "minutes": 10
     },
     {
      "id": "HEAR.4.06",
@@ -943,7 +1001,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 30 (narrow-band noise at 65 dB against candidates from 39 to 65 dB), p. 456"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: pick which of five tones sounds half as loud as a reference; code shows the dB drop you chose against 6 dB and 10 dB."
+     "interaction": "C-ABX: pick which of five tones sounds half as loud as a reference; code shows the dB drop you chose against 6 dB and 10 dB.",
+     "minutes": 15
     },
     {
      "id": "HEAR.4.07",
@@ -960,7 +1019,8 @@
       "Howard and Angus 2009, sect. 2.4.3 'Loudness of complex sounds', pp. 99-101"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SPECTRUM: match a widening noise band in loudness to a fixed tone at equal power; code plots how much you turned it down."
+     "interaction": "C-MATCH + C-SPECTRUM: match a widening noise band in loudness to a fixed tone at equal power; code plots how much you turned it down.",
+     "minutes": 20
     },
     {
      "id": "HEAR.4.08",
@@ -977,7 +1037,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 31-32 (a tone partly masked by pink noise and by high-pass noise), pp. 456-457"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH: match the loudness of a tone heard alone to the same tone partly masked by noise; code shows the drop in your match."
+     "interaction": "C-MATCH: match the loudness of a tone heard alone to the same tone partly masked by noise; code shows the drop in your match.",
+     "minutes": 15
     },
     {
      "id": "HEAR.4.09",
@@ -993,7 +1054,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 33 (3 kHz bursts from 1000 ms down to 3 ms), p. 457"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SCOPE: match a 20 ms tone's loudness to a 500 ms tone; code plots your level change against duration for several lengths."
+     "interaction": "C-MATCH + C-SCOPE: match a 20 ms tone's loudness to a 500 ms tone; code plots your level change against duration for several lengths.",
+     "minutes": 20
     },
     {
      "id": "HEAR.4.10",
@@ -1009,7 +1071,8 @@
       "Fastl and Zwicker 2007, sect. 8.7.2 'Loudness Summation (Spectral and Temporal)', pp. 226-233"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: see two sounds' specific loudness drawn band by band and pick which will seem louder; code checks with the summed total."
+     "interaction": "C-SPECTRUM + C-QUIZ: see two sounds' specific loudness drawn band by band and pick which will seem louder; code checks with the summed total.",
+     "minutes": 10
     },
     {
      "id": "HEAR.4.11",
@@ -1025,7 +1088,8 @@
       "Fastl and Zwicker 2007, sect. 16.1.1 'Loudness Measurement', pp. 317-320"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: watch a loudness meter process a sound in steps (weighting, bands, sum); then name one thing it leaves out, code checks the answer."
+     "interaction": "C-METER + C-QUIZ: watch a loudness meter process a sound in steps (weighting, bands, sum); then name one thing it leaves out, code checks the answer.",
+     "minutes": 10
     },
     {
      "id": "HEAR.4.12",
@@ -1040,7 +1104,8 @@
       "Møller and Pedersen 2004, 'Monaural versus binaural hearing', p. 44"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH: match the loudness of a tone in one ear to the same tone in both ears; code reports your level difference."
+     "interaction": "C-MATCH: match the loudness of a tone in one ear to the same tone in both ears; code reports your level difference.",
+     "minutes": 15
     },
     {
      "id": "HEAR.4.13",
@@ -1054,7 +1119,8 @@
       "Moore 2012, ch. 4, '8B Auditory Adaptation', pp. 157-158"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the fading evidence beside a code-drawn loudness-over-time plot and answer whether steady sounds fade in normal listening."
+     "interaction": "C-READ + C-QUIZ: read the fading evidence beside a code-drawn loudness-over-time plot and answer whether steady sounds fade in normal listening.",
+     "minutes": 10
     },
     {
      "id": "HEAR.4.14",
@@ -1070,7 +1136,8 @@
       "Moore 2012, ch. 10, '3A The Interpretation of Specifications', pp. 358-361"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-METER: rate two versions differing only by 1 dB, then with levels matched; code shows how often the louder one won."
+     "interaction": "C-ABX + C-METER: rate two versions differing only by 1 dB, then with levels matched; code shows how often the louder one won.",
+     "minutes": 20
     },
     {
      "id": "HEAR.4.15",
@@ -1084,7 +1151,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: rank eight equal-level sounds by loudness and give a reason for each; code scores the ranking against a loudness model, then you listen."
+     "interaction": "C-QUIZ + C-ABX: rank eight equal-level sounds by loudness and give a reason for each; code scores the ranking against a loudness model, then you listen.",
+     "minutes": 15
     }
    ],
    "interactive": "The learner turns knobs to make two sounds equally loud (C-MATCH, C-ABX) and the app plots each match as a point on their own equal-loudness curve, next to the published contours. Loudness meters (C-METER) show that the level number stays fixed while the heard loudness changes. All playback is capped at the safe reference level, and the app states that only the learner can judge loudness."
@@ -1106,7 +1174,8 @@
       "Moore 2012, ch. 5, '1 Introduction', pp. 169-171"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: see a rapid change smoothed by the ear's filters on a drawn trace and pick which of three changes the ear can follow."
+     "interaction": "C-SCOPE + C-QUIZ: see a rapid change smoothed by the ear's filters on a drawn trace and pick which of three changes the ear can follow.",
+     "minutes": 10
     },
     {
      "id": "HEAR.5.02",
@@ -1121,7 +1190,8 @@
       "Fastl and Zwicker 2007, sect. 16.2.4 'Temporal Resolution', pp. 341-347"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: a staircase shortens a silent gap in noise until you miss it; code reports your gap threshold beside the usual 2 to 3 ms."
+     "interaction": "C-ABX + C-SCOPE: a staircase shortens a silent gap in noise until you miss it; code reports your gap threshold beside the usual 2 to 3 ms.",
+     "minutes": 20
     },
     {
      "id": "HEAR.5.03",
@@ -1135,7 +1205,8 @@
       "Moore 2012, ch. 5, '2B The Discrimination of Time-Reversed Signals', pp. 171-172"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: hear two click pairs in opposite orders and say same or different; code shows the waveforms and scores you against chance."
+     "interaction": "C-ABX + C-SCOPE: hear two click pairs in opposite orders and say same or different; code shows the waveforms and scores you against chance.",
+     "minutes": 20
     },
     {
      "id": "HEAR.5.04",
@@ -1150,7 +1221,8 @@
       "Moore 2012, ch. 5, '4B Detection of Gaps in Sinusoids', pp. 178-181"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: find your gap threshold in a sine tone and in narrow noise; code plots both and draws the noise's own wobble."
+     "interaction": "C-ABX: find your gap threshold in a sine tone and in narrow noise; code plots both and draws the noise's own wobble.",
+     "minutes": 15
     },
     {
      "id": "HEAR.5.05",
@@ -1166,7 +1238,8 @@
       "Moore 2012, ch. 5, '4C Temporal Modulation Transfer Functions for Sinusoidal Carriers', pp. 181-183"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: detect level wobbles at rates from 4 to 500 Hz; code plots your thresholds as your own temporal modulation transfer function."
+     "interaction": "C-ABX + C-SCOPE: detect level wobbles at rates from 4 to 500 Hz; code plots your thresholds as your own temporal modulation transfer function.",
+     "minutes": 20
     },
     {
      "id": "HEAR.5.06",
@@ -1180,7 +1253,8 @@
       "Moore 2012, ch. 5, '5 Modeling Temporal Resolution', pp. 183-189"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: slide the window length in a drawn model and watch a gap smear; pick the length that matches a 2 to 3 ms gap threshold."
+     "interaction": "C-CURVE + C-QUIZ: slide the window length in a drawn model and watch a gap smear; pick the length that matches a 2 to 3 ms gap threshold.",
+     "minutes": 10
     },
     {
      "id": "HEAR.5.07",
@@ -1194,7 +1268,8 @@
       "Moore 2012, ch. 5, '6 A Modulation Filter Bank?', pp. 189-196"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: see a code-drawn modulation filter bank and predict which masker wobble rate hides a 16 Hz wobble best; code checks."
+     "interaction": "C-READ + C-QUIZ: see a code-drawn modulation filter bank and predict which masker wobble rate hides a 16 Hz wobble best; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.5.08",
@@ -1208,7 +1283,8 @@
       "Moore 2012, ch. 5, '6E Modulation Detection Interference', pp. 193-195"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: detect a wobble on one tone, then with a wobbling tone far away in frequency; code compares your two thresholds."
+     "interaction": "C-ABX: detect a wobble on one tone, then with a wobbling tone far away in frequency; code compares your two thresholds.",
+     "minutes": 15
     },
     {
      "id": "HEAR.5.09",
@@ -1222,7 +1298,8 @@
       "Moore 2012, ch. 5, '7 Duration Discrimination', pp. 196-197"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: tell two notes' lengths apart at 50, 200 and 800 ms; code finds each threshold and plots how it grows with length."
+     "interaction": "C-ABX: tell two notes' lengths apart at 50, 200 and 800 ms; code finds each threshold and plots how it grows with length.",
+     "minutes": 15
     },
     {
      "id": "HEAR.5.10",
@@ -1237,7 +1314,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 40-41 (bursts and pauses; a rhythm with exact and with stretched rests), p. 459"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-ROLL: adjust a pause until it sounds as long as a note; code shows how much longer you made it than the note."
+     "interaction": "C-MATCH + C-ROLL: adjust a pause until it sounds as long as a note; code shows how much longer you made it than the note.",
+     "minutes": 20
     },
     {
      "id": "HEAR.5.11",
@@ -1252,7 +1330,8 @@
       "Fastl and Zwicker 2007, sect. 13 'Rhythm', pp. 271-276"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: see slow-rise and fast-rise notes drawn on a timeline and mark where each beat is felt; code checks against the loudness rise."
+     "interaction": "C-SCOPE + C-QUIZ: see slow-rise and fast-rise notes drawn on a timeline and mark where each beat is felt; code checks against the loudness rise.",
+     "minutes": 10
     },
     {
      "id": "HEAR.5.12",
@@ -1267,7 +1346,8 @@
       "Moore 2012, ch. 5, '8B Detection of Onset and Offset Asynchrony in Multicomponent Complexes', pp. 198-199"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRO: detect a few milliseconds' delay between partials of a tone; code finds your threshold and shows the onsets on a spectrogram."
+     "interaction": "C-ABX + C-SPECTRO: detect a few milliseconds' delay between partials of a tone; code finds your threshold and shows the onsets on a spectrogram.",
+     "minutes": 20
     },
     {
      "id": "HEAR.5.13",
@@ -1282,7 +1362,8 @@
       "Moore 2012, ch. 8, '4B Judgment of Temporal Order', pp. 303-304"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: first say whether two orders differ, then name which sound came first; code finds both thresholds and shows the gap between them."
+     "interaction": "C-ABX: first say whether two orders differ, then name which sound came first; code finds both thresholds and shows the gap between them.",
+     "minutes": 15
     },
     {
      "id": "HEAR.5.14",
@@ -1296,7 +1377,8 @@
       "Hove et al 2014, stimuli, mismatch responses, pp. 1-2, 5"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: two piano tones play with one 50 ms early; say which was early, low or high; code scores you and states the study's brain measures are not tested here."
+     "interaction": "C-ABX: two piano tones play with one 50 ms early; say which was early, low or high; code scores you and states the study's brain measures are not tested here.",
+     "minutes": 15
     },
     {
      "id": "HEAR.5.15",
@@ -1310,7 +1392,9 @@
       "Hove et al 2014, tapping experiment, pp. 2, 5-6"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: tap along to two-note pulses with occasional early notes; code measures how your next taps shift after early low and early high tones."
+     "interaction": "C-TAP: tap along to two-note pulses with occasional early notes; code measures how your next taps shift after early low and early high tones.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "HEAR.5.16",
@@ -1325,7 +1409,8 @@
       "Hove et al 2014, auditory periphery model, pp. 3-4"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-QUIZ: see the study's cochlea model drawn for a low and high tone together and say which tone's timing is masked; code checks."
+     "interaction": "C-EAR + C-QUIZ: see the study's cochlea model drawn for a low and high tone together and say which tone's timing is masked; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.5.17",
@@ -1340,7 +1425,8 @@
       "Hove et al 2014, discussion, pp. 1, 3"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-GRID: nudge a high layer loose while keeping the bass tight, and the reverse; code measures timing offsets, you judge the feel."
+     "interaction": "C-STUDIO + C-GRID: nudge a high layer loose while keeping the bass tight, and the reverse; code measures timing offsets, you judge the feel.",
+     "minutes": 20
     },
     {
      "id": "HEAR.5.18",
@@ -1354,7 +1440,8 @@
       "Hove et al 2014, introduction and discussion, pp. 1-3"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort statements into what the study showed and what it did not show about bass timekeeping; code checks each sort."
+     "interaction": "C-READ + C-QUIZ: sort statements into what the study showed and what it did not show about bass timekeeping; code checks each sort.",
+     "minutes": 10
     },
     {
      "id": "HEAR.5.19",
@@ -1369,7 +1456,9 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-ABX + C-TAP: run five short tests (gap, order, wobble, pause, early voice); code scores each and shows your results beside the unit's numbers."
+     "interaction": "C-ABX + C-TAP: run five short tests (gap, order, wobble, pause, early voice); code scores each and shows your results beside the unit's numbers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ],
    "interactive": "Timing tests use a scope (C-SCOPE) that draws each click, gap and wobble so the learner can see what they are trying to hear. Staircase tests (C-ABX) shrink a gap or delay until the learner misses it, and tap tests (C-TAP) score each tap's timing against the beat in milliseconds. Code reports the learner's threshold next to the figures in the cited studies."
@@ -1393,7 +1482,8 @@
       "Howard and Angus 2009, sect. 3.2 'Hearing Pitch', pp. 131-133"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: hear sounds whose pitch matches or differs from their lowest frequency and sort them; code checks against the spectrum."
+     "interaction": "C-SPECTRUM + C-QUIZ: hear sounds whose pitch matches or differs from their lowest frequency and sort them; code checks against the spectrum.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.02",
@@ -1410,7 +1500,8 @@
       "Moore 2012, ch. 6, '2 Theories of Pitch Perception', pp. 203-204"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-QUIZ: see place and timing views of the same tone side by side and match each to findings it explains; code checks."
+     "interaction": "C-EAR + C-QUIZ: see place and timing views of the same tone side by side and match each to findings it explains; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.03",
@@ -1427,7 +1518,8 @@
       "Heller 2013, sect. 23.18 'Quantifying Frequency: Just Noticeable Difference', pp. 473-475"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: a staircase narrows the gap between two tones at 500 Hz and 4 kHz; code reports your smallest audible change in hertz and cents."
+     "interaction": "C-ABX: a staircase narrows the gap between two tones at 500 Hz and 4 kHz; code reports your smallest audible change in hertz and cents.",
+     "minutes": 15
     },
     {
      "id": "HEAR.6.04",
@@ -1441,7 +1533,8 @@
       "Heller 2013, sect. 23.18 'Quantifying Frequency: Cents', pp. 472-473"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: convert five tuning differences between hertz and cents; code checks each answer."
+     "interaction": "C-QUIZ: convert five tuning differences between hertz and cents; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.05",
@@ -1457,7 +1550,8 @@
       "Moore 2012, ch. 6, '3A The Frequency Discrimination of Pure Tones', pp. 205-212"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: hear tones of shrinking length and say if each has a pitch; code finds the shortest one that still did."
+     "interaction": "C-ABX + C-SCOPE: hear tones of shrinking length and say if each has a pitch; code finds the shortest one that still did.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.06",
@@ -1473,7 +1567,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 15 (200 Hz, 1 kHz and 6 kHz at 50 and 75 dB), p. 451"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH: match the pitch of a soft tone to a louder one at low and high frequency, within the safe cap; code shows the shift you set."
+     "interaction": "C-MATCH: match the pitch of a soft tone to a louder one at low and high frequency, within the safe cap; code shows the shift you set.",
+     "minutes": 15
     },
     {
      "id": "HEAR.6.07",
@@ -1489,7 +1584,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 16 (2.7 kHz tone with 2 kHz noise), p. 451"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SPECTRUM: match a tone's pitch with and without noise just below it; code shows how far up your match moved."
+     "interaction": "C-MATCH + C-SPECTRUM: match a tone's pitch with and without noise just below it; code shows how far up your match moved.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.08",
@@ -1503,7 +1599,8 @@
       "Moore 2012, ch. 6, '3D The Stretched Octave', pp. 214-215"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH: tune a pure-tone octave by ear five times; code reports the ratio you chose against exactly 2 to 1."
+     "interaction": "C-MATCH: tune a pure-tone octave by ear five times; code reports the ratio you chose against exactly 2 to 1.",
+     "minutes": 15
     },
     {
      "id": "HEAR.6.09",
@@ -1518,7 +1615,8 @@
       "Fastl and Zwicker 2007, sect. 5.1.1 'Ratio Pitch', pp. 111-113"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: on a drawn mel scale, find the frequency that halves a high pitch; code checks your answer against halving the frequency."
+     "interaction": "C-QUIZ: on a drawn mel scale, find the frequency that halves a high pitch; code checks your answer against halving the frequency.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.10",
@@ -1537,7 +1635,8 @@
       "Heller 2013, problem book, problem 31 'Missing fundamental', pdf p. 240"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SPECTRUM: play harmonics 2 to 6 with no fundamental and match the pitch with a sine; code shows your match beside the missing fundamental."
+     "interaction": "C-MATCH + C-SPECTRUM: play harmonics 2 to 6 with no fundamental and match the pitch with a sine; code shows your match beside the missing fundamental.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.11",
@@ -1552,7 +1651,8 @@
       "Moore 2012, ch. 6, '4 The Pitch Perception of Complex Tones', pp. 216-217"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: pass a bass line through a phone-sized filter and say if the notes changed; the spectrum shows the fundamental is gone."
+     "interaction": "C-SPECTRUM + C-ABX: pass a bass line through a phone-sized filter and say if the notes changed; the spectrum shows the fundamental is gone.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.12",
@@ -1568,7 +1668,8 @@
       "Fastl and Zwicker 2007, sect. 5.4 'Model of Virtual Pitch', pp. 123-125"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: given resolved harmonics on a spectrum, choose the fundamental that best fits them; code checks your choice."
+     "interaction": "C-SPECTRUM + C-QUIZ: given resolved harmonics on a spectrum, choose the fundamental that best fits them; code checks your choice.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.13",
@@ -1584,7 +1685,8 @@
       "Heller 2013, sect. 23.11 'Autocorrelation and Pitch', pp. 449-450"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: see a nerve-like firing pattern and mark the repeat period; code converts it to a pitch and checks."
+     "interaction": "C-SCOPE + C-QUIZ: see a nerve-like firing pattern and mark the repeat period; code converts it to a pitch and checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.14",
@@ -1599,7 +1701,8 @@
       "Heller 2013, problem book, problem 31 'Missing fundamental', pdf p. 240"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE: compute and view autocorrelation for four sounds; mark the first big peak and code checks the pitch it predicts against your ear."
+     "interaction": "C-SCOPE: compute and view autocorrelation for four sounds; mark the first big peak and code checks the pitch it predicts against your ear.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.15",
@@ -1613,7 +1716,8 @@
       "Moore 2012, ch. 6, '5A The 'Existence Region' of the Tonal Residue', pp. 224-226"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: move a harmonic group up and down and say when a residue pitch appears; code maps where you heard it."
+     "interaction": "C-ABX + C-SPECTRUM: move a harmonic group up and down and say when a residue pitch appears; code maps where you heard it.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.16",
@@ -1627,7 +1731,8 @@
       "Moore 2012, ch. 6, '5B The Principle of Dominance', pp. 226-227"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: mistune one harmonic at a time and say if the pitch moved; code shows which harmonics shifted your answer most."
+     "interaction": "C-ABX + C-SPECTRUM: mistune one harmonic at a time and say if the pitch moved; code shows which harmonics shifted your answer most.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.17",
@@ -1642,7 +1747,8 @@
       "Moore 2012, ch. 6, '4A Pattern Recognition Models', pp. 217-220"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SPECTRUM: shift every partial up by the same hertz and match the new pitch; code plots your match against the shift."
+     "interaction": "C-MATCH + C-SPECTRUM: shift every partial up by the same hertz and match the new pitch; code plots your match against the shift.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.18",
@@ -1656,7 +1762,8 @@
       "Moore 2012, ch. 6, '5C Evidence for the Role of Central Mechanisms in the Perception of Complex Tones', pp. 227-229"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear harmonics split between the ears and say if one pitch appears; then answer where pitch is put together."
+     "interaction": "C-ABX + C-QUIZ: hear harmonics split between the ears and say if one pitch appears; then answer where pitch is put together.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.19",
@@ -1672,7 +1779,8 @@
       "Moore 2012, ch. 6, '6 A Schematic Model for the Pitch Perception of Complex Tones', pp. 232-236"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: compare pitch strength from low resolved and high unresolved harmonics; code shows them on the ear-filter overlay."
+     "interaction": "C-ABX + C-SPECTRUM: compare pitch strength from low resolved and high unresolved harmonics; code shows them on the ear-filter overlay.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.20",
@@ -1687,7 +1795,8 @@
       "Moore 2012, ch. 6, '5E Pitches Based Purely upon Timing Information', pp. 230-232"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: on headphones, hear noise with a narrow timing twist and say if a tone appears and where; code reports which band carried the twist."
+     "interaction": "C-ABX: on headphones, hear noise with a narrow timing twist and say if a tone appears and where; code reports which band carried the twist.",
+     "minutes": 15
     },
     {
      "id": "HEAR.6.21",
@@ -1702,7 +1811,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 19 (low-pass noise at 350, 750 and 1800 Hz), p. 452"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SPECTRUM: match a sine to the pitch of low-pass noise and of a narrow noise band; code compares your matches with the cutoffs."
+     "interaction": "C-MATCH + C-SPECTRUM: match a sine to the pitch of low-pass noise and of a narrow noise band; code compares your matches with the cutoffs.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.22",
@@ -1720,7 +1830,8 @@
       "Heller 2013, problem book, problem 36 'Air on scale', pdf p. 245-246"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SCOPE: add a delayed copy to noise and match the pitch you hear; code checks your match against one over the delay."
+     "interaction": "C-MATCH + C-SCOPE: add a delayed copy to noise and match the pitch you hear; code checks your match against one over the delay.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.23",
@@ -1736,7 +1847,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 22-25 (eleven sounds at 500 Hz; noise bands; modulated noise), p. 453"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: rank five sounds at one pitch by how clearly they have a note; code compares your ranking with a computed pitch strength."
+     "interaction": "C-ABX: rank five sounds at one pitch by how clearly they have a note; code compares your ranking with a computed pitch strength.",
+     "minutes": 15
     },
     {
      "id": "HEAR.6.24",
@@ -1751,7 +1863,8 @@
       "Heller 2013, problem book, problem 30 'Tubular bell', pdf p. 238-239"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SPECTRUM: match the strike pitch of a bell; code shows where your match sits among the partials and their spacing."
+     "interaction": "C-MATCH + C-SPECTRUM: match the strike pitch of a bell; code shows where your match sits among the partials and their spacing.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.25",
@@ -1766,7 +1879,8 @@
       "Heller 2013, problem book, problem 35 'Siren', pdf p. 244"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: put the siren experiments and the place-timing debate in order on a timeline; code checks the order."
+     "interaction": "C-TIMELINE + C-QUIZ: put the siren experiments and the place-timing debate in order on a timeline; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.26",
@@ -1781,7 +1895,9 @@
       "Moore 2012, ch. 6, '7A Musical Intervals, Musical Scales, and Consonance', pp. 236-238"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-PIANO: sort tones by pitch class and by height; code checks each placement on a drawn pitch helix."
+     "interaction": "C-QUIZ + C-PIANO: sort tones by pitch class and by height; code checks each placement on a drawn pitch helix.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "HEAR.6.27",
@@ -1797,7 +1913,8 @@
       "Howard and Angus 2009, sect. 3.3.3 'Hearing musical intervals', pp. 153-158"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: name intervals played with pure tones below and above 5 kHz; code compares your scores in the two ranges."
+     "interaction": "C-ABX: name intervals played with pure tones below and above 5 kHz; code compares your scores in the two ranges.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.28",
@@ -1812,7 +1929,8 @@
       "Heller 2013, sect. 23.19 'Pitch Class, the Octave Ambiguity, and Perfect Pitch', pp. 475-476"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read about absolute pitch and answer three questions on what it is and how common it is; code checks answers."
+     "interaction": "C-READ + C-QUIZ: read about absolute pitch and answer three questions on what it is and how common it is; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.29",
@@ -1826,7 +1944,8 @@
       "Moore 2012, ch. 6, '7C The Pitch of Vibrato Tones', pp. 239-240"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SCOPE: match the pitch of a note with vibrato; code shows where your match sits in the drawn pitch wobble."
+     "interaction": "C-MATCH + C-SCOPE: match the pitch of a note with vibrato; code shows where your match sits in the drawn pitch wobble.",
+     "minutes": 20
     },
     {
      "id": "HEAR.6.30",
@@ -1840,7 +1959,8 @@
       "Moore 2012, ch. 6, '8 Pitch Discrimination Interference', pp. 240-241"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: see a code-drawn chart of pitch judgement with and without a second note and pick which case is harder."
+     "interaction": "C-READ + C-QUIZ: see a code-drawn chart of pitch judgement with and without a second note and pick which case is harder.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.31",
@@ -1854,7 +1974,8 @@
       "Heller 2013, sect. 23.22 'An Extended Definition of Pitch', pp. 478-479"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: place repetition rates from 1 Hz to 200 Hz on one drawn scale as rhythm or pitch; code checks against Heller's view."
+     "interaction": "C-READ + C-QUIZ: place repetition rates from 1 Hz to 200 Hz on one drawn scale as rhythm or pitch; code checks against Heller's view.",
+     "minutes": 10
     },
     {
      "id": "HEAR.6.32",
@@ -1869,7 +1990,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: predict pitch and pitch strength for ten sounds; code scores your predictions, then you listen and compare."
+     "interaction": "C-QUIZ + C-ABX: predict pitch and pitch strength for ten sounds; code scores your predictions, then you listen and compare.",
+     "minutes": 15
     }
    ],
    "interactive": "A spectrum view (C-SPECTRUM) shows which harmonics are present while the learner judges the pitch by singing, matching a slider (C-MATCH) or answering same-or-higher tests (C-ABX). Code compares the learner's match with the frequency and with a code-computed autocorrelation pitch, so missing fundamentals and shifted partials can be seen as well as heard."
@@ -1893,7 +2015,8 @@
       "Howard and Angus 2009, sect. 5.1 'What is Timbre?', pp. 231-233"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: hear pairs equal in pitch and loudness and name what differs; code confirms pitch and level match on a meter."
+     "interaction": "C-QUIZ + C-ABX: hear pairs equal in pitch and loudness and name what differs; code confirms pitch and level match on a meter.",
+     "minutes": 10
     },
     {
      "id": "HEAR.7.02",
@@ -1909,7 +2032,8 @@
       "Howard and Angus 2009, sect. 5.3.1 'Critical bands and timbre', pp. 242-244"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SPECTRUM: drag harmonic levels to match a target timbre; code scores how close your levels are, band by band."
+     "interaction": "C-CURVE + C-SPECTRUM: drag harmonic levels to match a target timbre; code scores how close your levels are, band by band.",
+     "minutes": 15
     },
     {
      "id": "HEAR.7.03",
@@ -1924,7 +2048,8 @@
       "Howard and Angus 2009, sect. 5.2.1-5.2.2 'Note envelope; Note onset', pp. 234-242"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: name instruments from notes with and without their attacks; code compares your two scores."
+     "interaction": "C-ABX: name instruments from notes with and without their attacks; code compares your two scores.",
+     "minutes": 15
     },
     {
      "id": "HEAR.7.04",
@@ -1938,7 +2063,8 @@
       "Moore 2012, ch. 8, '2B Time-varying Patterns', pp. 285-287"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: play a piano note forwards and backwards; the spectrum stays the same while the scope shows the reversed envelope, and you say what it resembles."
+     "interaction": "C-SCOPE + C-ABX: play a piano note forwards and backwards; the spectrum stays the same while the scope shows the reversed envelope, and you say what it resembles.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.05",
@@ -1953,7 +2079,8 @@
       "Moulton 2022, 'The Ten Octaves of the Audio Spectrum', p. 7"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-QUIZ: drag words like boomy, muddy, honky, harsh and airy onto a frequency axis; code checks against common mappings and notes their limits."
+     "interaction": "C-EQ + C-QUIZ: drag words like boomy, muddy, honky, harsh and airy onto a frequency axis; code checks against common mappings and notes their limits.",
+     "minutes": 10
     },
     {
      "id": "HEAR.7.06",
@@ -1969,7 +2096,8 @@
       "Fastl and Zwicker 2007, sect. 7.3 'Just-Noticeable Phase Differences', pp. 188-192"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: scramble harmonic phases so the waveform changes a lot; say same or different, code scores you against chance."
+     "interaction": "C-SCOPE + C-ABX: scramble harmonic phases so the waveform changes a lot; say same or different, code scores you against chance.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.07",
@@ -1983,7 +2111,8 @@
       "Heller 2013, sect. 24.5 'A Dramatic Phase Sensitivity', pp. 488-489"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: hear Heller's phase example with only phases changed; code shows the identical spectra and scores your same-different answers."
+     "interaction": "C-SCOPE + C-ABX: hear Heller's phase example with only phases changed; code shows the identical spectra and scores your same-different answers.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.08",
@@ -1998,7 +2127,8 @@
       "Heller 2013, sect. 24.2-24.4 'Amplitude and Timbre Beats; Waveform Beats and the Phase Law; The Perception of Waveform Beats', pp. 483-488"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: mistune one harmonic slightly and say whether level or colour pulses; the scope shows the waveform shape changing."
+     "interaction": "C-SCOPE + C-ABX: mistune one harmonic slightly and say whether level or colour pulses; the scope shows the waveform shape changing.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.09",
@@ -2013,7 +2143,8 @@
       "Moore 2012, ch. 8, '3C Contrast with Previous Sounds', pp. 293-295"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: hear a flat sound after a dipped one and say where you hear a peak; code shows the true flat spectrum."
+     "interaction": "C-ABX + C-SPECTRUM: hear a flat sound after a dipped one and say where you hear a peak; code shows the true flat spectrum.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.10",
@@ -2029,7 +2160,8 @@
       "Howard and Angus 2009, sect. 3.3.2 'Consonance and dissonance', pp. 151-153"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: slide two tones apart and mark where you hear beats, roughness and two notes; code plots your marks against the critical band."
+     "interaction": "C-SPECTRUM + C-QUIZ: slide two tones apart and mark where you hear beats, roughness and two notes; code plots your marks against the critical band.",
+     "minutes": 10
     },
     {
      "id": "HEAR.7.11",
@@ -2045,7 +2177,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 34 (narrow-band, broad-band and high-pass noise), p. 458"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: rank sounds by brightness; code computes sharpness in acum for each and compares the order."
+     "interaction": "C-ABX + C-SPECTRUM: rank sounds by brightness; code computes sharpness in acum for each and compares the order.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.12",
@@ -2060,7 +2193,8 @@
       "Fastl and Zwicker 2007, sect. 9.3-9.4 'Dependencies of Sensory Pleasantness; Model of Sensory Pleasantness', pp. 243-246"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: predict which of three described sounds raters found more pleasant from their sharpness, roughness and loudness; code checks."
+     "interaction": "C-READ + C-QUIZ: predict which of three described sounds raters found more pleasant from their sharpness, roughness and loudness; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.7.13",
@@ -2075,7 +2209,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 35-37 (AM and FM at 1, 4 and 16 Hz; narrow noise; table of sounds), p. 458"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: rate wobble strength at rates from 1 to 32 Hz; code plots your ratings and marks the expected peak near 4 Hz."
+     "interaction": "C-ABX + C-SCOPE: rate wobble strength at rates from 1 to 32 Hz; code plots your ratings and marks the expected peak near 4 Hz.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.14",
@@ -2090,7 +2225,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 38-39 (70 Hz AM at falling depths; 20, 70 and 200 Hz), p. 459"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: rate roughness for modulation rates up to 300 Hz on a 1 kHz tone; code plots your curve against the peak near 70 Hz."
+     "interaction": "C-ABX + C-SCOPE: rate roughness for modulation rates up to 300 Hz on a 1 kHz tone; code plots your curve against the peak near 70 Hz.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.15",
@@ -2107,7 +2243,8 @@
       "Moore 2012, ch. 3, '4C Sensitivity to Phase and the Critical Modulation Frequency', pp. 82-86"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: sweep an LFO from 1 to 400 Hz and mark where you hear rhythm, roughness and sidebands; code shows the sidebands on the spectrum."
+     "interaction": "C-RACK + C-SPECTRUM: sweep an LFO from 1 to 400 Hz and mark where you hear rhythm, roughness and sidebands; code shows the sidebands on the spectrum.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.16",
@@ -2123,7 +2260,9 @@
       "Moore 2012, ch. 6, '7A Musical Intervals, Musical Scales, and Consonance', pp. 236-238"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-SPECTRUM: play intervals and see partial pairs inside one critical band highlighted; code scores roughness and you rank the intervals by ear."
+     "interaction": "C-PIANO + C-SPECTRUM: play intervals and see partial pairs inside one critical band highlighted; code scores roughness and you rank the intervals by ear.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "HEAR.7.17",
@@ -2138,7 +2277,8 @@
       "Fastl and Zwicker 2007, sect. 16.6 'Musical Acoustics', pp. 362-366"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-SPECTRUM: hear a melody with harmonic and stretched string partials; say which feels strained, code shows the partial positions."
+     "interaction": "C-ABX + C-SPECTRUM: hear a melody with harmonic and stretched string partials; say which feels strained, code shows the partial positions.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.18",
@@ -2154,7 +2294,8 @@
       "Fastl and Zwicker 2007, sect. 16.1.4 'Evaluation of Sound Quality', pp. 327-330"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: read loudness, sharpness, roughness and fluctuation readouts for a bass patch and pick its best description; code checks."
+     "interaction": "C-METER + C-QUIZ: read loudness, sharpness, roughness and fluctuation readouts for a bass patch and pick its best description; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.7.19",
@@ -2169,7 +2310,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 45 (processed versus original sounds), p. 460"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRO: name sources from sounds with scrambled spectral detail but kept envelopes; code scores your guesses against the originals."
+     "interaction": "C-ABX + C-SPECTRO: name sources from sounds with scrambled spectral detail but kept envelopes; code scores your guesses against the originals.",
+     "minutes": 20
     },
     {
      "id": "HEAR.7.20",
@@ -2183,7 +2325,8 @@
       "Howard and Angus 2009, sect. 5.4 'The Pipe Organ as a Timbral Synthesizer', pp. 253-258"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-QUIZ: pull organ stops in an additive synth and say which harmonics each adds; code checks on the spectrum."
+     "interaction": "C-RACK + C-QUIZ: pull organ stops in an additive synth and say which harmonics each adds; code checks on the spectrum.",
+     "minutes": 10
     },
     {
      "id": "HEAR.7.21",
@@ -2197,7 +2340,8 @@
       "Moore 2012, ch. 9, '2B Speech Production and Speech Acoustics', pp. 317-323"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SPECTRUM: drag formant peaks to match a target vowel while the pitch changes; code scores how close your peaks are."
+     "interaction": "C-CURVE + C-SPECTRUM: drag formant peaks to match a target vowel while the pitch changes; code scores how close your peaks are.",
+     "minutes": 15
     },
     {
      "id": "HEAR.7.22",
@@ -2212,7 +2356,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-METER: describe five bass sounds by measured sensations; code computes each measure and scores your descriptions, then you listen."
+     "interaction": "C-QUIZ + C-METER: describe five bass sounds by measured sensations; code computes each measure and scores your descriptions, then you listen.",
+     "minutes": 15
     }
    ],
    "interactive": "The learner shapes sounds on a harmonic editor and draggable curves (C-CURVE, C-RACK) while a spectrum (C-SPECTRUM) and a sharpness, roughness and fluctuation readout update live. Listening tests (C-ABX) ask which of two sounds is brighter or rougher, and code compares the answer with the computed measure. Where words like warm or harsh have no measure, the app says so and asks the learner to judge."
@@ -2237,7 +2382,8 @@
       "Fastl and Zwicker 2007, sect. 15 'Binaural Hearing', p. 293"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: move a source around a drawn head and read time and level differences; predict both for three positions, code checks."
+     "interaction": "C-ROOM + C-QUIZ: move a source around a drawn head and read time and level differences; predict both for three positions, code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.8.02",
@@ -2253,7 +2399,8 @@
       "Fastl and Zwicker 2007, sect. 15.1 'Just-Noticeable Interaural Delay', pp. 293-295"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: on headphones, a staircase shrinks the time difference between ears until you miss the shift; code reports your threshold in microseconds."
+     "interaction": "C-ABX: on headphones, a staircase shrinks the time difference between ears until you miss the shift; code reports your threshold in microseconds.",
+     "minutes": 15
     },
     {
      "id": "HEAR.8.03",
@@ -2269,7 +2416,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 44 (1 kHz noise moved by level alone), p. 460"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: on headphones, a staircase shrinks the level difference between ears; code reports your threshold in dB."
+     "interaction": "C-ABX: on headphones, a staircase shrinks the level difference between ears; code reports your threshold in dB.",
+     "minutes": 15
     },
     {
      "id": "HEAR.8.04",
@@ -2286,7 +2434,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 44, p. 460"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: move a sound with level only, then time only, and click where you hear it on a head map; code compares positions."
+     "interaction": "C-ABX + C-QUIZ: move a sound with level only, then time only, and click where you hear it on a head map; code compares positions.",
+     "minutes": 15
     },
     {
      "id": "HEAR.8.05",
@@ -2301,7 +2450,8 @@
       "Howard and Angus 2009, sect. 2.6.1-2.6.2 'ITD; IID', pp. 107-113"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: localise low and high tones with time-only and level-only cues; code shows your hit rates by frequency and cue."
+     "interaction": "C-ABX: localise low and high tones with time-only and level-only cues; code shows your hit rates by frequency and cue.",
+     "minutes": 15
     },
     {
      "id": "HEAR.8.06",
@@ -2315,7 +2465,8 @@
       "Moore 2012, ch. 7, '3A-3B The Acuity of Lateralizing Transients; Acuity as a Function of Frequency and the Use of Envelopes', pp. 253-256"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: localise high tones with steady and with chopped envelopes using time cues only; code compares your accuracy."
+     "interaction": "C-ABX + C-SCOPE: localise high tones with steady and with chopped envelopes using time cues only; code compares your accuracy.",
+     "minutes": 20
     },
     {
      "id": "HEAR.8.07",
@@ -2330,7 +2481,8 @@
       "Moore 2012, ch. 7, '3E Binaural Adaptation', pp. 258-259"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: see a sound whose onset and body point different ways on a drawn timeline and predict where it is heard; code checks."
+     "interaction": "C-READ + C-QUIZ: see a sound whose onset and body point different ways on a drawn timeline and predict where it is heard; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.8.08",
@@ -2345,7 +2497,8 @@
       "Howard and Angus 2009, sect. 2.6.4 'ITD and IID trading', pp. 114-115"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH: cancel a time lead in one ear with level in the other until the sound is centred; code reports your trading ratio."
+     "interaction": "C-MATCH: cancel a time lead in one ear with level in the other until the sound is centred; code reports your trading ratio.",
+     "minutes": 15
     },
     {
      "id": "HEAR.8.09",
@@ -2361,7 +2514,8 @@
       "Howard and Angus 2009, sect. 2.6.3 'Pinnae and head movement effects', pp. 113-114"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: find front and back positions with equal cues on a drawn cone of confusion; code checks your picks."
+     "interaction": "C-ROOM + C-QUIZ: find front and back positions with equal cues on a drawn cone of confusion; code checks your picks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.8.10",
@@ -2378,7 +2532,8 @@
       "Fastl and Zwicker 2007, sect. 15.4 'Localization', pp. 309-311"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: hear noise with pinna-like notches and click up, down, front or back; code scores your answers against each notch."
+     "interaction": "C-ABX + C-SPECTRUM: hear noise with pinna-like notches and click up, down, front or back; code scores your answers against each notch.",
+     "minutes": 20
     },
     {
      "id": "HEAR.8.11",
@@ -2394,7 +2549,8 @@
       "Moore 2012, ch. 7, '1 Introduction', pp. 245-247"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: tick which missing cues put headphone sound inside the head; code checks against the listed cues."
+     "interaction": "C-READ + C-QUIZ: tick which missing cues put headphone sound inside the head; code checks against the listed cues.",
+     "minutes": 10
     },
     {
      "id": "HEAR.8.12",
@@ -2409,7 +2565,8 @@
       "Howard and Angus 2009, sect. 2.6.5 'The Haas effect', pp. 115-116"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-ABX: play a sound and a short delayed copy from two speakers on headphones; click where you hear it, code shows the first arrival won."
+     "interaction": "C-ROOM + C-ABX: play a sound and a short delayed copy from two speakers on headphones; click where you hear it, code shows the first arrival won.",
+     "minutes": 20
     },
     {
      "id": "HEAR.8.13",
@@ -2424,7 +2581,8 @@
       "Moore 2012, ch. 7, '6 The Precedence Effect', pp. 266-270"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-ABX: step a copy's delay from 0 to 50 ms and mark where the image moves, sticks and splits; code plots your points."
+     "interaction": "C-ROOM + C-ABX: step a copy's delay from 0 to 50 ms and mark where the image moves, sticks and splits; code plots your points.",
+     "minutes": 20
     },
     {
      "id": "HEAR.8.14",
@@ -2441,7 +2599,8 @@
       "Moulton 2022, 'Problems, Suggestions and Comments', p. 14"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-ABX: pan by level or time and click where the phantom image sits; code compares your clicks with the predicted position on the centre line."
+     "interaction": "C-ROOM + C-ABX: pan by level or time and click where the phantom image sits; code compares your clicks with the predicted position on the centre line.",
+     "minutes": 20
     },
     {
      "id": "HEAR.8.15",
@@ -2457,7 +2616,8 @@
       "Fastl and Zwicker 2007, sect. 15.2 'Binaural Masking-Level Differences', pp. 295-308"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: detect a tone in noise with phase the same, then flipped in one ear; code reports the difference between your two thresholds."
+     "interaction": "C-ABX: detect a tone in noise with phase the same, then flipped in one ear; code reports the difference between your two thresholds.",
+     "minutes": 15
     },
     {
      "id": "HEAR.8.16",
@@ -2471,7 +2631,8 @@
       "Moore 2012, ch. 7, '9 The Sluggishness of the Binaural System', pp. 275-277"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: predict which of three described source movements is smeared, from their speed; code checks against the cited rate."
+     "interaction": "C-READ + C-QUIZ: predict which of three described source movements is smeared, from their speed; code checks against the cited rate.",
+     "minutes": 10
     },
     {
      "id": "HEAR.8.17",
@@ -2486,7 +2647,8 @@
       "Moore 2012, ch. 7, '2C Binaural Beats', pp. 252-253"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: on headphones, hear slightly different tones in each ear at a safe level and report the pulse rate; code checks it. No mood or brain-state claims."
+     "interaction": "C-ABX: on headphones, hear slightly different tones in each ear at a safe level and report the pulse rate; code checks it. No mood or brain-state claims.",
+     "minutes": 15
     },
     {
      "id": "HEAR.8.18",
@@ -2500,7 +2662,8 @@
       "Moore 2012, ch. 7, '11 The Influence of Vision on Auditory Localization', pp. 278-279"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: predict where a voice is heard when a picture moves; code checks against the ventriloquist effect."
+     "interaction": "C-READ + C-QUIZ: predict where a voice is heard when a picture moves; code checks against the ventriloquist effect.",
+     "minutes": 10
     },
     {
      "id": "HEAR.8.19",
@@ -2515,7 +2678,8 @@
       "Moore 2012, ch. 7, '12 The Perception of Distance', pp. 279-280"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-ABX: change level, treble loss and direct-to-reverb ratio and judge distance; code shows which cue moved your judgement most."
+     "interaction": "C-ROOM + C-ABX: change level, treble loss and direct-to-reverb ratio and judge distance; code shows which cue moved your judgement most.",
+     "minutes": 20
     },
     {
      "id": "HEAR.8.20",
@@ -2529,7 +2693,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: place ten headphone sounds and name the cue behind each; code scores position and cue separately."
+     "interaction": "C-ABX + C-QUIZ: place ten headphone sounds and name the cue behind each; code scores position and cue separately.",
+     "minutes": 15
     }
    ],
    "interactive": "A top-down head with two ears and a movable source shows time and level differences as numbers and arrows. The learner moves a sound with level-only or time-only sliders on headphones and clicks where they hear it; code compares the clicked spot with the cue it applied. Echo and stereo labs use a two-speaker view (C-ROOM) with a delay slider."
@@ -2553,7 +2718,8 @@
       "Bregman 1990, Preface (the only part in the excerpt), p. xi"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: see a mixture's spectrogram and colour the regions belonging to each source; code checks against the known parts."
+     "interaction": "C-SPECTRO + C-QUIZ: see a mixture's spectrogram and colour the regions belonging to each source; code checks against the known parts.",
+     "minutes": 10
     },
     {
      "id": "HEAR.9.02",
@@ -2568,7 +2734,8 @@
       "Moore 2012, ch. 8, '3A Fundamental Frequency and Spectral Regularity', pp. 289-291"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: mark which partials fit one harmonic series on a drawn spectrum; code checks each mark."
+     "interaction": "C-SPECTRUM + C-QUIZ: mark which partials fit one harmonic series on a drawn spectrum; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "HEAR.9.03",
@@ -2583,7 +2750,8 @@
       "Moore 2012, ch. 3, '4D The Audibility of Partials in Complex Tones', pp. 86-87"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: detune one low harmonic in steps and say when it pops out; code finds your mistuning threshold in percent."
+     "interaction": "C-ABX + C-SPECTRUM: detune one low harmonic in steps and say when it pops out; code finds your mistuning threshold in percent.",
+     "minutes": 20
     },
     {
      "id": "HEAR.9.04",
@@ -2598,7 +2766,8 @@
       "Moore 2012, ch. 8, '3B Onset Disparities', pp. 291-293"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRO: start one partial early by 0 to 80 ms and say when it separates; code finds your onset threshold."
+     "interaction": "C-ABX + C-SPECTRO: start one partial early by 0 to 80 ms and say when it separates; code finds your onset threshold.",
+     "minutes": 20
     },
     {
      "id": "HEAR.9.05",
@@ -2613,7 +2782,8 @@
       "Moore 2012, ch. 8, '5C Common Fate', p. 306"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: give a subset of partials its own vibrato and count the sounds you hear; code checks against the groups."
+     "interaction": "C-ABX + C-SPECTRUM: give a subset of partials its own vibrato and count the sounds you hear; code checks against the groups.",
+     "minutes": 20
     },
     {
      "id": "HEAR.9.06",
@@ -2628,7 +2798,8 @@
       "Moore 2012, ch. 8, '3E Sound Location', pp. 297-300"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: predict whether direction separates two overlapping sounds in three described cases; code checks."
+     "interaction": "C-READ + C-QUIZ: predict whether direction separates two overlapping sounds in three described cases; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.9.07",
@@ -2643,7 +2814,8 @@
       "Howard and Angus 2009, sect. 5.5.3 'Note grouping illusions', pp. 264-270"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-ABX: change speed and pitch gap of a galloping ABA pattern and press one or two streams; code maps where your answer flips."
+     "interaction": "C-ROLL + C-ABX: change speed and pitch gap of a galloping ABA pattern and press one or two streams; code maps where your answer flips.",
+     "minutes": 20
     },
     {
      "id": "HEAR.9.08",
@@ -2657,7 +2829,8 @@
       "Moore 2012, ch. 8, '4A Stream Segregation', p. 301"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-ABX: hold a button while you hear one stream and release when it splits; code logs the build-up time and the reset after a change."
+     "interaction": "C-ROLL + C-ABX: hold a button while you hear one stream and release when it splits; code logs the build-up time and the reset after a change.",
+     "minutes": 20
     },
     {
      "id": "HEAR.9.09",
@@ -2671,7 +2844,8 @@
       "Moore 2012, ch. 8, '4A Stream Segregation', pp. 301-303"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: report one or two streams as sequences differ in spectrum, envelope or place at equal pitch; code tallies which cue split them."
+     "interaction": "C-ABX: report one or two streams as sequences differ in spectrum, envelope or place at equal pitch; code tallies which cue split them.",
+     "minutes": 15
     },
     {
      "id": "HEAR.9.10",
@@ -2687,7 +2861,8 @@
       "Moore 2012, ch. 8, '4A Stream Segregation', p. 301"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-ABX: alternate two timbres at several speeds and say whether you follow timbre or pitch; code logs your switch speed."
+     "interaction": "C-ROLL + C-ABX: alternate two timbres at several speeds and say whether you follow timbre or pitch; code logs your switch speed.",
+     "minutes": 20
     },
     {
      "id": "HEAR.9.11",
@@ -2701,7 +2876,8 @@
       "Moore 2012, ch. 8, '4A Stream Segregation', p. 301"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-QUIZ: find a hidden tune among random notes, then move the extra notes away; code records when you named the tune."
+     "interaction": "C-ROLL + C-QUIZ: find a hidden tune among random notes, then move the extra notes away; code records when you named the tune.",
+     "minutes": 10
     },
     {
      "id": "HEAR.9.12",
@@ -2716,7 +2892,8 @@
       "Howard and Angus 2009, sect. 5.5.3 'Note grouping illusions', pp. 266-268"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-ABX: speed up a leaping single line and say when you hear two melodies; code logs your split tempo."
+     "interaction": "C-ROLL + C-ABX: speed up a leaping single line and say when you hear two melodies; code logs your split tempo.",
+     "minutes": 20
     },
     {
      "id": "HEAR.9.13",
@@ -2731,7 +2908,8 @@
       "Moore 2012, ch. 8, '4B Judgment of Temporal Order', pp. 303-304"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: judge the order of two sounds within one stream and across two; code compares your accuracy."
+     "interaction": "C-ABX: judge the order of two sounds within one stream and across two; code compares your accuracy.",
+     "minutes": 15
     },
     {
      "id": "HEAR.9.14",
@@ -2746,7 +2924,8 @@
       "Moore 2012, ch. 8, '5B Good Continuation', pp. 305-306"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-QUIZ: predict which note patterns will group by similarity or smooth continuation; code checks each prediction."
+     "interaction": "C-ROLL + C-QUIZ: predict which note patterns will group by similarity or smooth continuation; code checks each prediction.",
+     "minutes": 10
     },
     {
      "id": "HEAR.9.15",
@@ -2761,7 +2940,8 @@
       "Moore 2012, ch. 9, '3F Duplex Perception', pp. 331-333"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort described cases into one-stream-only or exceptions like duplex perception; code checks the sorting."
+     "interaction": "C-READ + C-QUIZ: sort described cases into one-stream-only or exceptions like duplex perception; code checks the sorting.",
+     "minutes": 10
     },
     {
      "id": "HEAR.9.16",
@@ -2779,7 +2959,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 13-14 (gated tone and gated music with noise in the gaps), pp. 450-451"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRO: hear a chopped tone with gaps silent, then filled with noise; say if it continues, code shows the real gaps."
+     "interaction": "C-ABX + C-SPECTRO: hear a chopped tone with gaps silent, then filled with noise; say if it continues, code shows the real gaps.",
+     "minutes": 20
     },
     {
      "id": "HEAR.9.17",
@@ -2793,7 +2974,8 @@
       "Moore 2012, ch. 8, '5E Closure', p. 308"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRO: hear a gapped glide with noise in the gaps and say if it was unbroken; code shows the real glide segments."
+     "interaction": "C-ABX + C-SPECTRO: hear a gapped glide with noise in the gaps and say if it was unbroken; code shows the real glide segments.",
+     "minutes": 20
     },
     {
      "id": "HEAR.9.18",
@@ -2807,7 +2989,8 @@
       "Moore 2012, ch. 8, '5F The Figure-ground Phenomenon and Attention', pp. 309-311"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: follow one stream in a two-stream mix and count its notes; code checks your count against the true number."
+     "interaction": "C-ABX: follow one stream in a two-stream mix and count its notes; code checks your count against the true number.",
+     "minutes": 15
     },
     {
      "id": "HEAR.9.19",
@@ -2823,7 +3006,8 @@
       "Moore 2012, ch. 8, '6 General Conclusions', pp. 311-312"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-ARRANGE: make two parts fuse, then stand apart, using onset, range, timbre and pan; code lists cue differences, you judge the result."
+     "interaction": "C-STUDIO + C-ARRANGE: make two parts fuse, then stand apart, using onset, range, timbre and pan; code lists cue differences, you judge the result.",
+     "minutes": 25
     },
     {
      "id": "HEAR.9.20",
@@ -2837,7 +3021,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: predict the number of sources and the deciding cue for eight mixtures; code scores the predictions, then you listen."
+     "interaction": "C-QUIZ + C-ABX: predict the number of sources and the deciding cue for eight mixtures; code scores the predictions, then you listen.",
+     "minutes": 15
     }
    ],
    "interactive": "Note sequences are drawn as dots on a pitch-time grid (C-ROLL) and coloured by the stream code expects them to fall into. The learner changes speed, pitch gap, timbre or onset and reports \"one stream or two\" with a button; code logs where their answer flips and draws it on a map of the parameter space. The app says plainly that only the learner can report what they hear."
@@ -2860,7 +3045,8 @@
       "Rajala et al 2022, introduction, p. 1"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: sort ten frequencies into infrasound, low-frequency sound and ordinary range on a drawn axis; code checks each."
+     "interaction": "C-QUIZ: sort ten frequencies into infrasound, low-frequency sound and ordinary range on a drawn axis; code checks each.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.02",
@@ -2877,7 +3063,8 @@
       "Moore 2012, ch. 2, '2 Absolute Thresholds for Long-Duration Tones', pp. 60-61"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: read the drawn threshold curve and find the level needed at 20, 50 and 100 Hz; code checks. Playback stays capped."
+     "interaction": "C-CURVE + C-QUIZ: read the drawn threshold curve and find the level needed at 20, 50 and 100 Hz; code checks. Playback stays capped.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.03",
@@ -2893,7 +3080,8 @@
       "Rajala et al 2022, p. 2"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: lower a tone from 40 to 5 Hz at a capped level and mark where pitch turns to pulses; code logs your point."
+     "interaction": "C-SCOPE + C-ABX: lower a tone from 40 to 5 Hz at a capped level and mark where pitch turns to pulses; code logs your point.",
+     "minutes": 20
     },
     {
      "id": "HEAR.10.04",
@@ -2908,7 +3096,8 @@
       "Møller and Pedersen 2004, 'Conclusion', p. 54"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match described sensations to frequency regions on a drawn chart, using only the cited reports; code checks."
+     "interaction": "C-READ + C-QUIZ: match described sensations to frequency regions on a drawn chart, using only the cited reports; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.05",
@@ -2924,7 +3113,8 @@
       "Moore 2012, ch. 2, '2 Absolute Thresholds for Long-Duration Tones', pp. 60-61"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort statements into supported and not supported by the cited infrasound evidence; code checks each."
+     "interaction": "C-READ + C-QUIZ: sort statements into supported and not supported by the cited infrasound evidence; code checks each.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.06",
@@ -2940,7 +3130,8 @@
       "Møller and Pedersen 2004, 'Studies of equal-loudness-level contours', pp. 50-54"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: on the drawn contours, compare the loudness step for 5 dB at 4 Hz and at 1 kHz; code checks your answer."
+     "interaction": "C-CURVE + C-QUIZ: on the drawn contours, compare the loudness step for 5 dB at 4 Hz and at 1 kHz; code checks your answer.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.07",
@@ -2955,7 +3146,8 @@
       "Rajala et al 2022, results, pp. 9-12"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: read the gap between threshold and loud contours at four low frequencies; code checks each value."
+     "interaction": "C-CURVE + C-QUIZ: read the gap between threshold and loud contours at four low frequencies; code checks each value.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.08",
@@ -2971,7 +3163,8 @@
       "Moore 2012, ch. 6, '4 The Pitch Perception of Complex Tones', pp. 216-217"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: add harmonics to a quiet sub tone at a capped level and say when the note is heard; the spectrum shows which harmonics did it."
+     "interaction": "C-RACK + C-SPECTRUM: add harmonics to a quiet sub tone at a capped level and say when the note is heard; the spectrum shows which harmonics did it.",
+     "minutes": 20
     },
     {
      "id": "HEAR.10.09",
@@ -2986,7 +3179,8 @@
       "Møller and Pedersen 2004, 'Individual differences', p. 47"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: see threshold curves from several study listeners and predict who hears a given tone; code checks against the data."
+     "interaction": "C-CURVE + C-QUIZ: see threshold curves from several study listeners and predict who hears a given tone; code checks against the data.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.10",
@@ -3000,7 +3194,8 @@
       "Møller and Pedersen 2004, 'Especially sensitive persons; Hearing threshold microstructures', p. 48"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the ripple explanation beside a drawn threshold curve and mark it as confirmed or unconfirmed; code checks."
+     "interaction": "C-READ + C-QUIZ: read the ripple explanation beside a drawn threshold curve and mark it as confirmed or unconfirmed; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.11",
@@ -3015,7 +3210,8 @@
       "Møller and Pedersen 2004, 'Monaural versus binaural hearing; Significance of sound field', p. 44"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: predict low-frequency threshold changes for age, gender and one ear versus two; code checks against the cited numbers."
+     "interaction": "C-QUIZ: predict low-frequency threshold changes for age, gender and one ear versus two; code checks against the cited numbers.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.12",
@@ -3029,7 +3225,8 @@
       "Møller and Pedersen 2004, 'Thresholds for non-sinusoidal sound', p. 49"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: compare a drawn noise band and pure tone with equal energy and say which peak decides threshold below 20 Hz; code checks."
+     "interaction": "C-READ + C-QUIZ: compare a drawn noise band and pure tone with equal energy and say which peak decides threshold below 20 Hz; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.13",
@@ -3044,7 +3241,8 @@
       "Møller and Pedersen 2004, 'Conclusion', p. 54"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: apply the drawn G-weighting curve to three spectra and pick which exceeds 97 dB(G); code computes and checks."
+     "interaction": "C-CURVE + C-QUIZ: apply the drawn G-weighting curve to three spectra and pick which exceeds 97 dB(G); code computes and checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.14",
@@ -3058,7 +3256,8 @@
       "Møller and Pedersen 2004, 'Modulation of hearing; Speech modulation', p. 39"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SCOPE: see a code-drawn trace of a higher tone wobbling with a slow pressure swing; answer two questions on what the study reported."
+     "interaction": "C-READ + C-SCOPE: see a code-drawn trace of a higher tone wobbling with a slow pressure swing; answer two questions on what the study reported.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.15",
@@ -3074,7 +3273,8 @@
       "Rajala et al 2022, other sensations, pp. 2, 9-13"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort reported sensations into those the cited studies measured and those they did not; code checks each."
+     "interaction": "C-READ + C-QUIZ: sort reported sensations into those the cited studies measured and those they did not; code checks each.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.16",
@@ -3088,7 +3288,8 @@
       "Rajala et al 2022, equal-annoyance contours, pp. 3, 12-13"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: compare drawn loudness and annoyance ratings across frequency and mark where they part; code checks."
+     "interaction": "C-CURVE + C-QUIZ: compare drawn loudness and annoyance ratings across frequency and mark where they part; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.17",
@@ -3104,7 +3305,8 @@
       "Møller and Pedersen 2004, 'Conclusion', pp. 54-55"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: sort ten claims about bass and the body into supported by these studies or not; code checks each with its reason."
+     "interaction": "C-QUIZ: sort ten claims about bass and the body into supported by these studies or not; code checks each with its reason.",
+     "minutes": 10
     },
     {
      "id": "HEAR.10.18",
@@ -3118,7 +3320,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-SPECTRUM: for a given sub tone, system and listener, predict audibility and pick helping harmonics; code checks with the drawn curves."
+     "interaction": "C-QUIZ + C-SPECTRUM: for a given sub tone, system and listener, predict audibility and pick helping harmonics; code checks with the drawn curves.",
+     "minutes": 15
     }
    ],
    "interactive": "Low-frequency labs use the published threshold and equal-loudness curves drawn on screen, with the learner's phone or headphone frequency response overlaid where known. The learner predicts whether a sub tone will be heard, then listens at a capped level to a version with and without harmonics (C-SPECTRUM, C-ABX). No lab asks for loud low tones, and the app reports no body effects beyond what the cited studies measured."
@@ -3141,7 +3344,8 @@
       "Howard and Angus 2009, sect. 5.5 'Deceiving the Ear', p. 258"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: match five illusions to the hearing shortcut each reveals; code checks each pairing."
+     "interaction": "C-QUIZ: match five illusions to the hearing shortcut each reveals; code checks each pairing.",
+     "minutes": 10
     },
     {
      "id": "HEAR.11.02",
@@ -3156,7 +3360,8 @@
       "Heller 2013, sect. 25.2-25.3 'Sounds That Aren't There; How and Where Do Phantom Tones Arise?', pp. 495-499"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort phantom tones into made by the ear's mechanics or by the nerves and brain; code checks."
+     "interaction": "C-READ + C-QUIZ: sort phantom tones into made by the ear's mechanics or by the nerves and brain; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.11.03",
@@ -3171,7 +3376,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 42 (1620 Hz tone with a 1700-3000 Hz sweep), p. 460"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-MATCH: sweep a second tone at a safe level and match the falling phantom with a sine; code checks your match against 2f1 minus f2."
+     "interaction": "C-SPECTRUM + C-MATCH: sweep a second tone at a safe level and match the falling phantom with a sine; code checks your match against 2f1 minus f2.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.04",
@@ -3185,7 +3391,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 43 (whistled primary from a different source), p. 460"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SPECTRUM: whistle while the app sweeps a tone; the mic spectrum shows no third tone in the air while you report hearing one."
+     "interaction": "C-MATCH + C-SPECTRUM: whistle while the app sweeps a tone; the mic spectrum shows no third tone in the air while you report hearing one.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.05",
@@ -3199,7 +3406,8 @@
       "Fastl and Zwicker 2007, sect. 14.1 'Even Order Distortions', pp. 279-282"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SPECTRUM: match the faint difference tone of two tones within the safe cap; code checks your match against f2 minus f1."
+     "interaction": "C-MATCH + C-SPECTRUM: match the faint difference tone of two tones within the safe cap; code checks your match against f2 minus f1.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.06",
@@ -3214,7 +3422,8 @@
       "Fastl and Zwicker 2007, sect. 14.3 'Models of Nonlinear Distortions', pp. 286-292"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read a model's predicted ear-made harmonics on a drawn spectrum and say which grows fastest with level; code checks."
+     "interaction": "C-READ + C-QUIZ: read a model's predicted ear-made harmonics on a drawn spectrum and say which grows fastest with level; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.11.07",
@@ -3229,7 +3438,8 @@
       "Heller 2013, sect. 25.4 'Beat Tones', pp. 499-501"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SCOPE: speed up beats between two tones and match the pitch of the beat rate; code checks against the frequency difference."
+     "interaction": "C-MATCH + C-SCOPE: speed up beats between two tones and match the pitch of the beat rate; code checks against the frequency difference.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.08",
@@ -3245,7 +3455,8 @@
       "Moore 2012, ch. 8, '2 Timbre Perception and Object Identification', p. 284"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: step a Shepard tone twelve times and say up or down each step; code shows the spectrum returned to its start."
+     "interaction": "C-SPECTRUM + C-ABX: step a Shepard tone twelve times and say up or down each step; code shows the spectrum returned to its start.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.09",
@@ -3259,7 +3470,8 @@
       "Heller 2013, sect. 23.15 'Shepard Tones', pp. 459-461"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: build Risset's endless glide from octave-spaced sines under a fixed loudness hump; code checks your hump against the target."
+     "interaction": "C-RACK + C-SPECTRUM: build Risset's endless glide from octave-spaced sines under a fixed loudness hump; code checks your hump against the target.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.10",
@@ -3274,7 +3486,8 @@
       "Heller 2013, sect. 23.15 'Shepard Tones and Autocorrelation', pp. 461-463"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: compare autocorrelations of each Shepard step and of step twelve; mark which two match, code checks."
+     "interaction": "C-SCOPE + C-QUIZ: compare autocorrelations of each Shepard step and of step twelve; mark which two match, code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.11.11",
@@ -3289,7 +3502,8 @@
       "Heller 2013, sect. 23.15 'Shepard Tones (Risset rhythm)', pp. 462-463"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-GRID: build layered beats at doubling speeds with fades so tempo seems to rise for ever; code checks layer tempos, you judge the effect."
+     "interaction": "C-STUDIO + C-GRID: build layered beats at doubling speeds with fades so tempo seems to rise for ever; code checks layer tempos, you judge the effect.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.12",
@@ -3304,7 +3518,8 @@
       "Heller 2013, sect. 23.15 'Shepard Tones', pp. 459-463"
      ],
      "status": "partly",
-     "interaction": "C-ABX: say rising or falling for half-octave Shepard pairs; code logs your pattern and notes answers vary between listeners."
+     "interaction": "C-ABX: say rising or falling for half-octave Shepard pairs; code logs your pattern and notes answers vary between listeners.",
+     "minutes": 15
     },
     {
      "id": "HEAR.11.13",
@@ -3318,7 +3533,8 @@
       "Howard and Angus 2009, sect. 5.5.4 'Pitch illusions', pp. 271-274"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-QUIZ: see the passage on a piano roll and find the hidden octave jumps in the pedal; code checks the notes you click."
+     "interaction": "C-ROLL + C-QUIZ: see the passage on a piano roll and find the hidden octave jumps in the pedal; code checks the notes you click.",
+     "minutes": 10
     },
     {
      "id": "HEAR.11.14",
@@ -3334,7 +3550,8 @@
       "Howard and Angus 2009, sect. 5.5.3 'Note grouping illusions', pp. 264-265"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: on headphones, report which ear hears high and which low as octave tones alternate; code compares your report with what was played."
+     "interaction": "C-ABX: on headphones, report which ear hears high and which low as octave tones alternate; code compares your report with what was played.",
+     "minutes": 15
     },
     {
      "id": "HEAR.11.15",
@@ -3349,7 +3566,8 @@
       "Howard and Angus 2009, sect. 5.5.3 'Note grouping illusions', pp. 265-266"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-ABX: hear the scale illusion and draw the melody you hear in each ear; code compares your drawing with the real notes."
+     "interaction": "C-ROLL + C-ABX: hear the scale illusion and draw the melody you hear in each ear; code compares your drawing with the real notes.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.16",
@@ -3363,7 +3581,8 @@
       "Heller 2013, sect. 23.14 'Seebeck's Pitch Experiments: The Marquee Effect', p. 458"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-ABX: switch tones on in order around a ring of speakers and say if the sound moves and which way; code logs the switching rate where it moved."
+     "interaction": "C-ROOM + C-ABX: switch tones on in order around a ring of speakers and say if the sound moves and which way; code logs the switching rate where it moved.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.17",
@@ -3377,7 +3596,8 @@
       "Heller 2013, sect. 23.10 'A Dramatic Residue Pitch Effect', pp. 447-449"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-SPECTRUM: match the strongest pitch in Heller's demonstration; the spectrum shows no energy at your matched frequency."
+     "interaction": "C-MATCH + C-SPECTRUM: match the strongest pitch in Heller's demonstration; the spectrum shows no energy at your matched frequency.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.18",
@@ -3392,7 +3612,8 @@
       "Fastl and Zwicker 2007, 'Contents of CD: Psychoacoustic Demonstrations', track 21 (band-stop noises, with a simulation tone), pp. 452-453"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-MATCH: after notched noise stops, say if a tone lingers and match its pitch; code checks it falls inside the notch."
+     "interaction": "C-ABX + C-MATCH: after notched noise stops, say if a tone lingers and match its pitch; code checks it falls inside the notch.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.19",
@@ -3407,7 +3628,8 @@
       "Moore 2012, ch. 9, '3E Evidence for a Speech Mode from Sine Wave Speech and Other Phenomena', pp. 329-331"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: hear three-whistle sine speech, type what you hear, then again after being told; code scores word matches each time."
+     "interaction": "C-SPECTRO + C-QUIZ: hear three-whistle sine speech, type what you hear, then again after being told; code scores word matches each time.",
+     "minutes": 10
     },
     {
      "id": "HEAR.11.20",
@@ -3421,7 +3643,8 @@
       "Moore 2012, ch. 8, '5E Closure', pp. 308-309"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: type chopped speech with silent gaps, then with noise-filled gaps; code compares how many words you got right."
+     "interaction": "C-SPECTRO + C-QUIZ: type chopped speech with silent gaps, then with noise-filled gaps; code compares how many words you got right.",
+     "minutes": 10
     },
     {
      "id": "HEAR.11.21",
@@ -3435,7 +3658,8 @@
       "Moore 2012, ch. 9, '3H Audiovisual Integration', pp. 334-335"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: watch mismatched lips and voice, then pick the syllable you heard; code compares your choice with the audio and video syllables."
+     "interaction": "C-QUIZ: watch mismatched lips and voice, then pick the syllable you heard; code compares your choice with the audio and video syllables.",
+     "minutes": 10
     },
     {
      "id": "HEAR.11.22",
@@ -3452,7 +3676,8 @@
       "Moore 2012, ch. 8, '2 Timbre Perception and Object Identification', pp. 284-287"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-CURVE: bend grouping and timbre cues until a sound sits between voice, machine and instrument; code lists the cues you changed, you judge."
+     "interaction": "C-RACK + C-CURVE: bend grouping and timbre cues until a sound sits between voice, machine and instrument; code lists the cues you changed, you judge.",
+     "minutes": 20
     },
     {
      "id": "HEAR.11.23",
@@ -3467,7 +3692,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: predict what the ear does to five sounds; code scores predictions, then plays each at the safe level to check."
+     "interaction": "C-QUIZ + C-ABX: predict what the ear does to five sounds; code scores predictions, then plays each at the safe level to check.",
+     "minutes": 15
     },
     {
      "id": "HEAR.11.24",
@@ -3480,7 +3706,8 @@
      ],
      "sources": [],
      "status": "partly",
-     "interaction": "C-PROJECT + C-RACK: build a sound listeners cannot name and list the rules it bends; code checks level safety and records listeners' guesses, you judge."
+     "interaction": "C-PROJECT + C-RACK: build a sound listeners cannot name and list the rules it bends; code checks level safety and records listeners' guesses, you judge.",
+     "minutes": 60
     }
    ],
    "interactive": "Each illusion opens with a prediction question (C-QUIZ), then plays at the safe reference level with a spectrum or spectrogram (C-SPECTRUM, C-SPECTRO) showing what is really in the signal. The learner reports what they heard with buttons or a slider; code compares that report with the physical signal and with the prediction. The app explains that illusions vary between listeners and no answer is wrong."
@@ -3503,7 +3730,8 @@
       "Moore 2012, ch. 4, '8 Loudness Adaptation, Fatigue, and Damage Risk', pp. 152-153"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-QUIZ: see healthy and damaged hair cells drawn side by side and pick which ear functions are lost first; code checks."
+     "interaction": "C-EAR + C-QUIZ: see healthy and damaged hair cells drawn side by side and pick which ear functions are lost first; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.12.02",
@@ -3518,7 +3746,8 @@
       "Howard and Angus 2009, sect. 2.5 'Noise-induced Hearing Loss', p. 103"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: find the 4 kHz notch on three code-drawn audiograms and link it to the ear-canal boost; code checks your marks."
+     "interaction": "C-QUIZ: find the 4 kHz notch on three code-drawn audiograms and link it to the ear-canal boost; code checks your marks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.12.03",
@@ -3532,7 +3761,8 @@
       "Moore 2012, ch. 4, '8A Post-Stimulatory Auditory Fatigue', pp. 153-157"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: read a drawn temporary-threshold-shift recovery curve and answer how long recovery took; code checks."
+     "interaction": "C-CURVE + C-QUIZ: read a drawn temporary-threshold-shift recovery curve and answer how long recovery took; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.12.04",
@@ -3547,7 +3777,8 @@
       "Howard and Angus 2009, sect. 2.5.1 'Integrated noise dose', pp. 104-106"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: work out safe times at five levels using the 3 dB halving rule; code checks each answer and notes rules differ by country."
+     "interaction": "C-QUIZ: work out safe times at five levels using the 3 dB halving rule; code checks each answer and notes rules differ by country.",
+     "minutes": 10
     },
     {
      "id": "HEAR.12.05",
@@ -3561,7 +3792,8 @@
       "Howard and Angus 2009, sect. 2.5.1 'Integrated noise dose', pp. 104-106"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: drag a day's sessions onto a dose bar; code adds up the dose and flags when it goes over, then you rearrange to fit."
+     "interaction": "C-QUIZ: drag a day's sessions onto a dose bar; code adds up the dose and flags when it goes over, then you rearrange to fit.",
+     "minutes": 5
     },
     {
      "id": "HEAR.12.06",
@@ -3575,7 +3807,8 @@
       "Howard and Angus 2009, sect. 2.5 'Noise-induced Hearing Loss', pp. 102-103"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: answer three questions on what tinnitus is and what the cited evidence says about further risk; code checks."
+     "interaction": "C-READ + C-QUIZ: answer three questions on what tinnitus is and what the cited evidence says about further risk; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.12.07",
@@ -3590,7 +3823,8 @@
       "Moore 2012, ch. 4, '8A Post-Stimulatory Auditory Fatigue', pp. 153-157"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: for four situations pick the best defence (plugs, turning down, moving away, rest); code checks each pick."
+     "interaction": "C-QUIZ: for four situations pick the best defence (plugs, turning down, moving away, rest); code checks each pick.",
+     "minutes": 10
     },
     {
      "id": "HEAR.12.08",
@@ -3605,7 +3839,8 @@
       "Howard and Angus 2009, sect. 7.6 'Noise-reducing Headphones', pp. 415-417"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: see noise-cancelling headphones' drawn reduction curve and predict which of three sounds it handles best; code checks."
+     "interaction": "C-SPECTRUM + C-QUIZ: see noise-cancelling headphones' drawn reduction curve and predict which of three sounds it handles best; code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.12.09",
@@ -3621,7 +3856,8 @@
       "Howard and Angus 2009, sect. 2.4.2 'Loudness of simple sounds', pp. 96-99"
      ],
      "status": "sourced",
-     "interaction": "C-METER: play pink noise and set one comfortable listening level; code stores it, caps playback there and warns if you raise it mid-session."
+     "interaction": "C-METER: play pink noise and set one comfortable listening level; code stores it, caps playback there and warns if you raise it mid-session.",
+     "minutes": 10
     },
     {
      "id": "HEAR.12.10",
@@ -3636,7 +3872,8 @@
       "Moore 2012, ch. 4, '8A Post-Stimulatory Auditory Fatigue', pp. 153-157"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: sort session signs into tired ears or fine to continue; code checks each and suggests a break length."
+     "interaction": "C-QUIZ: sort session signs into tired ears or fine to continue; code checks each and suggests a break length.",
+     "minutes": 10
     },
     {
      "id": "HEAR.12.11",
@@ -3653,7 +3890,8 @@
       "Howard and Angus 2009, sect. 7.2 'Pure-Tone and Speech Audiometry', pp. 381-388"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: run level, pitch and top-end checks at your safe level and log them; code charts changes over months. Not a hearing test."
+     "interaction": "C-ABX: run level, pitch and top-end checks at your safe level and log them; code charts changes over months. Not a hearing test.",
+     "minutes": 15
     },
     {
      "id": "HEAR.12.12",
@@ -3670,7 +3908,8 @@
       "Fastl and Zwicker 2007, sect. 16.2.6 'Loudness Summation and Recruitment', pp. 348-352"
      ],
      "status": "sourced",
-     "interaction": "C-EAR + C-ABX: hear a mix through a simulated loss with wider filters and say what blurred; code shows the filter widths used."
+     "interaction": "C-EAR + C-ABX: hear a mix through a simulated loss with wider filters and say what blurred; code shows the filter widths used.",
+     "minutes": 20
     },
     {
      "id": "HEAR.12.13",
@@ -3685,7 +3924,8 @@
       "Howard and Angus 2009, sect. 7.2 'Pure-Tone and Speech Audiometry', pp. 381-388"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort abilities into restored or not restored by hearing aids and by implants; code checks each sort."
+     "interaction": "C-READ + C-QUIZ: sort abilities into restored or not restored by hearing aids and by implants; code checks each sort.",
+     "minutes": 10
     },
     {
      "id": "HEAR.12.14",
@@ -3699,7 +3939,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ: plan a week of sessions with levels and breaks; code adds up each day's dose and flags any day over the limit."
+     "interaction": "C-QUIZ: plan a week of sessions with levels and breaks; code adds up each day's dose and flags any day over the limit.",
+     "minutes": 15
     }
    ],
    "interactive": "A noise-dose planner lets the learner drag activities (studio, practice, gig) onto a day or week timeline with levels and durations; code adds up the dose against the quoted rule and turns the bar red when it is over. Practical labs set a fixed listening level with pink noise and a meter (C-METER). The app states clearly that nothing here is a hearing test or medical advice."
@@ -3723,7 +3964,8 @@
       "Moulton 2022, 'Hearing Amplitude', p. 11"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-METER: set up a level-matched blind test of two versions and run ten trials; code scores your result against chance."
+     "interaction": "C-ABX + C-METER: set up a level-matched blind test of two versions and run ten trials; code scores your result against chance.",
+     "minutes": 20
     },
     {
      "id": "HEAR.13.02",
@@ -3738,7 +3980,8 @@
       "Moore 2012, ch. 10, '3A The Interpretation of Specifications', pp. 358-361"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: sort spec-sheet numbers into audible or below hearing using the track's thresholds; code checks each."
+     "interaction": "C-QUIZ: sort spec-sheet numbers into audible or below hearing using the track's thresholds; code checks each.",
+     "minutes": 10
     },
     {
      "id": "HEAR.13.03",
@@ -3753,7 +3996,8 @@
       "Moore 2012, ch. 10, '3B Amplifiers', pp. 361-362"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-METER: compare two amplifier recordings unmatched, then level-matched; code shows how your preference changed."
+     "interaction": "C-ABX + C-METER: compare two amplifier recordings unmatched, then level-matched; code shows how your preference changed.",
+     "minutes": 15
     },
     {
      "id": "HEAR.13.04",
@@ -3768,7 +4012,8 @@
       "Moore 2012, ch. 10, '3C Loudspeakers', pp. 362-365"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: compare drawn responses of a cable, an amplifier, a speaker and a room; pick which changes sound most, code checks."
+     "interaction": "C-SPECTRUM + C-QUIZ: compare drawn responses of a cable, an amplifier, a speaker and a room; pick which changes sound most, code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.13.05",
@@ -3783,7 +4028,8 @@
       "Moore 2012, ch. 10, '3D Compact Disc Players and Other Digital Systems', pp. 365-367"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: link 44.1 kHz and 16 bits to the hearing limits they cover; code checks against the track's numbers."
+     "interaction": "C-QUIZ: link 44.1 kHz and 16 bits to the hearing limits they cover; code checks against the track's numbers.",
+     "minutes": 10
     },
     {
      "id": "HEAR.13.06",
@@ -3799,7 +4045,8 @@
       "Howard and Angus 2009, sect. 7.8 'Audio Coding Systems', pp. 418-434"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: push a coder's bit rate down and say when you hear artefacts; code shows the error spectrum against the masked threshold."
+     "interaction": "C-SPECTRUM + C-ABX: push a coder's bit rate down and say when you hear artefacts; code shows the error spectrum against the masked threshold.",
+     "minutes": 20
     },
     {
      "id": "HEAR.13.07",
@@ -3813,7 +4060,8 @@
       "Moore 2012, ch. 10, '3F Loudspeaker Cables and Optical Cables', pp. 369-370"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort cable claims into supported by evidence or not; code checks each against the cited text."
+     "interaction": "C-READ + C-QUIZ: sort cable claims into supported by evidence or not; code checks each against the cited text.",
+     "minutes": 10
     },
     {
      "id": "HEAR.13.08",
@@ -3829,7 +4077,8 @@
       "Fastl and Zwicker 2007, sect. 16.7 'Room Acoustics', pp. 366-368"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match listener-preferred hall qualities to the hearing ability behind them; code checks each pairing."
+     "interaction": "C-READ + C-QUIZ: match listener-preferred hall qualities to the hearing ability behind them; code checks each pairing.",
+     "minutes": 10
     },
     {
      "id": "HEAR.13.09",
@@ -3843,7 +4092,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ: sort ten marketing claims into likely audible, possibly audible or below hearing; code checks each with the deciding threshold."
+     "interaction": "C-QUIZ: sort ten marketing claims into likely audible, possibly audible or below hearing; code checks each with the deciding threshold.",
+     "minutes": 15
     }
    ],
    "interactive": "A blind listening-test bench (C-ABX) level-matches two versions with a meter (C-METER), hides which is which and scores the learner's guesses against chance. Reading lessons end with \"audible or not?\" sorting cards (C-QUIZ) whose answers code checks against the track's measured thresholds."
@@ -3866,7 +4116,8 @@
       "Moore 2012, ch. 9, '2B Speech Production and Speech Acoustics', pp. 317-323"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: split a code-drawn spectrogram of a word into phonemes and syllables; code checks your boundaries."
+     "interaction": "C-SPECTRO + C-QUIZ: split a code-drawn spectrogram of a word into phonemes and syllables; code checks your boundaries.",
+     "minutes": 10
     },
     {
      "id": "HEAR.14.02",
@@ -3881,7 +4132,8 @@
       "Moore 2012, ch. 9, '3A The Rate at Which Speech Sounds Occur', pp. 323-324"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: compare speech's sound rate with the rate separate sounds can be named; answer what it suggests, code checks."
+     "interaction": "C-READ + C-QUIZ: compare speech's sound rate with the rate separate sounds can be named; answer what it suggests, code checks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.14.03",
@@ -3897,7 +4149,8 @@
       "Moore 2012, ch. 9, '5 The Search for Invariant Acoustic Cues and the Multiplicity of Cues', pp. 338-340"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: find the cue for one consonant in three different words on spectrograms; code checks your marks."
+     "interaction": "C-SPECTRO + C-QUIZ: find the cue for one consonant in three different words on spectrograms; code checks your marks.",
+     "minutes": 10
     },
     {
      "id": "HEAR.14.04",
@@ -3911,7 +4164,8 @@
       "Moore 2012, ch. 9, '3C Categorical Perception', pp. 326-329"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRO: label each step of a consonant continuum; code plots your switch point and how sharp it is."
+     "interaction": "C-ABX + C-SPECTRO: label each step of a consonant continuum; code plots your switch point and how sharp it is.",
+     "minutes": 20
     },
     {
      "id": "HEAR.14.05",
@@ -3926,7 +4180,8 @@
       "Moore 2012, ch. 9, '3F Duplex Perception', pp. 331-333"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: on headphones, report the syllable and any chirp you hear when part of it goes to one ear; code checks both answers."
+     "interaction": "C-ABX: on headphones, report the syllable and any chirp you hear when part of it goes to one ear; code checks both answers.",
+     "minutes": 15
     },
     {
      "id": "HEAR.14.06",
@@ -3940,7 +4195,8 @@
       "Moore 2012, ch. 9, '4 Models of Speech Perception', pp. 335-338"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match motor theory, cue-based views and TRACE to their claims and problems; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match motor theory, cue-based views and TRACE to their claims and problems; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "HEAR.14.07",
@@ -3955,7 +4211,8 @@
       "Moore 2012, ch. 9, '6 Envelope Cues and Temporal Fine Structure Cues', pp. 340-343"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: vocode a phrase with 1 to 16 bands, typing what you hear each time; code scores words and finds your threshold."
+     "interaction": "C-SPECTRO + C-QUIZ: vocode a phrase with 1 to 16 bands, typing what you hear each time; code scores words and finds your threshold.",
+     "minutes": 10
     },
     {
      "id": "HEAR.14.08",
@@ -3970,7 +4227,8 @@
       "Howard and Angus 2009, sect. 7.3.3 'Speech intelligibility: Articulation loss', pp. 392-394"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: type speech after filtering, clipping and added noise; code scores word accuracy for each kind of damage."
+     "interaction": "C-SPECTRO + C-QUIZ: type speech after filtering, clipping and added noise; code scores word accuracy for each kind of damage.",
+     "minutes": 10
     },
     {
      "id": "HEAR.14.09",
@@ -3984,7 +4242,8 @@
      ],
      "sources": [],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-SPECTRO: predict which of five processed vocals stays understandable; code scores predictions, then you type what you hear."
+     "interaction": "C-QUIZ + C-SPECTRO: predict which of five processed vocals stays understandable; code scores predictions, then you type what you hear.",
+     "minutes": 15
     }
    ],
    "interactive": "Speech labs show a spectrogram (C-SPECTRO) of a short phrase while the learner moves sliders that filter, chop, vocode or morph it. The learner types what they heard or picks a syllable; code compares the answer with the true word list and plots the learner's switch point on a continuum."

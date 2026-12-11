@@ -21,7 +21,8 @@
       "Howard and Angus 2009, §1.1.1 'The nature of sound waves', pp. 2-3",
       "Heller 2013, §1 'How Sound Propagates', pp. 3-6"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.02",
@@ -36,7 +37,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Particle Motion; Propagation of Sound', pdf pp. 30-35",
       "Howard and Angus 2009, §1.1.1 'The nature of sound waves', pp. 3"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.03",
@@ -48,7 +50,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 1 'Simple Harmonic Motion and the Sine Wave', pdf pp. 27-29"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.1.04",
@@ -63,7 +66,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Propagation of Sound', pdf pp. 32-35",
       "Howard and Angus 2009, §1.1.1 'The nature of sound waves', pp. 3"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.05",
@@ -78,7 +82,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Particle Motion', pdf pp. 31-32",
       "Howard and Angus 2009, §1.1.4-1.1.5 'Transverse and other types of wave; The velocity of transverse waves', pp. 9-10"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.06",
@@ -93,7 +98,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Speed of Sound', pdf pp. 35-36",
       "Howard and Angus 2009, §1.1.2-1.1.3 'The velocity of sound waves; in air', pp. 3-9"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.07",
@@ -109,7 +115,8 @@
       "Howard and Angus 2009, §1.1.6 'Waves in bars and panels', pp. 10-14",
       "Everest and Pohlmann 2022, ch. 1 'Speed of Sound (Table 1-1)', pdf pp. 35-36"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.08",
@@ -124,7 +131,8 @@
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 2 'Measure the speed of sound', PB pp. 10-11",
       "Heller 2013, §2.3 'Measuring the Speed of Sound', pp. 26-27"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.09",
@@ -139,7 +147,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Propagation of Sound', pdf pp. 34",
       "Heller 2013, §2.10 'Measures of Sound Power (box 'How Big?')', pp. 44-48"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.10",
@@ -154,7 +163,8 @@
       "Heller 2013, §1.1 'Push and Pushback: Impedance', pp. 6-12",
       "Howard and Angus 2009, §1.1.9 'The relationship between pressure, velocity and impedance', pp. 18-21"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.11",
@@ -168,7 +178,8 @@
      "sources": [
       "Heller 2013, §1.2-1.3 'Impedance of Air; Propagation of Sound in Pipes', pp. 13-19"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.12",
@@ -183,7 +194,8 @@
       "Howard and Angus 2009, §1.1.9 'The relationship between pressure, velocity and impedance', pp. 18-21",
       "Everest and Pohlmann 2022, ch. 1 'Speed of Sound', pdf pp. 35-36"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.1.13",
@@ -201,7 +213,8 @@
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 7 'Quiz questions (Sound Itself)', PB pp. 20-22",
       "Everest and Pohlmann 2022, ch. 1 'Key Points', pdf pp. 53"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -224,7 +237,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Wavelength and Frequency', pdf pp. 36-37",
       "Howard and Angus 2009, §1.1.7 'The wavelength and frequency of sound waves', pp. 14-15"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.2.02",
@@ -241,7 +255,8 @@
       "Howard and Angus 2009, §1.1.7 'The wavelength and frequency of sound waves', pp. 14-17",
       "Heller 2013, §2.1 'Relation between Speed, Frequency, and Wavelength', pp. 21-23"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.2.03",
@@ -256,7 +271,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Wavelength and Frequency (Fig. 1-8)', pdf pp. 37-38",
       "Heller 2013, §2.1 'Relation between Speed, Frequency, and Wavelength', pp. 21-23"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.2.04",
@@ -270,7 +286,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 1 'Key Points', pdf pp. 53"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.2.05",
@@ -285,7 +302,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Octaves', pdf pp. 45-48",
       "Puckette 2006, §1.4 'Frequency', pp. 6-7"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.2.06",
@@ -301,7 +319,8 @@
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 13 'Short questions: Log plotting', PB pp. 33",
       "Puckette 2006, §1.4 'Frequency', pp. 6-7"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.2.07",
@@ -316,7 +335,8 @@
       "Puckette 2006, §1.1-1.5 'Measures of Amplitude to Synthesizing a sinusoid', pp. 1-10",
       "Howard and Angus 2009, §1.1.8 'The wavenumber of sound waves', pp. 17"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.2.08",
@@ -331,7 +351,8 @@
      "sources": [
       "Howard and Angus 2009, §1.1.8 'The wavenumber of sound waves', pp. 17-18"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.2.09",
@@ -346,7 +367,8 @@
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 3 'Tsunami', PB pp. 12-13",
       "Everest and Pohlmann 2022, ch. 7 'Diffraction and Wavelength', pdf pp. 191"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.2.10",
@@ -363,7 +385,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Key Points', pdf pp. 53",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 6 'Short questions', PB pp. 18-19"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -383,7 +406,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 2 'Ratios versus Differences; Expressing Numbers', pdf pp. 54-57"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.3.02",
@@ -398,7 +422,8 @@
       "Everest and Pohlmann 2022, ch. 2 'Logarithms', pdf pp. 57",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 6 'Short questions: Logs & exponentials', PB pp. 18-19"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.3.03",
@@ -414,7 +439,8 @@
       "Howard and Angus 2009, §1.2 'Sound Intensity, Power and Pressure Level', pp. 21-26",
       "Puckette 2006, §1.2 'Units of Amplitude', pp. 4-5"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.3.04",
@@ -429,7 +455,8 @@
       "Everest and Pohlmann 2022, ch. 2 'Reference Levels', pdf pp. 59-61",
       "Howard and Angus 2009, §1.2.3 'Sound pressure level', pp. 23-26"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.3.05",
@@ -445,7 +472,8 @@
       "Everest and Pohlmann 2022, ch. 2 'Acoustic Power', pdf pp. 62-65",
       "Heller 2013, §2.10 'Measures of Sound Power', pp. 44-47"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.3.06",
@@ -459,7 +487,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 2 'Using Decibels; Logarithmic and Exponential Forms Compared', pdf pp. 61-68"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.3.07",
@@ -475,7 +504,8 @@
       "Puckette 2006, §1.1 'Measures of Amplitude', pp. 3-4",
       "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §7.2 'Choosing a power amplifier', lib. pp. 95"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.3.08",
@@ -490,7 +520,8 @@
       "Puckette 2006, §1.2 'Units of Amplitude', pp. 5-6",
       "Everest and Pohlmann 2022, ch. 4 'Loudness versus Sound-Pressure Level', pdf pp. 101-103"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.3.09",
@@ -504,7 +535,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 2 'Measuring Sound-Pressure Level', pdf pp. 68-70"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.3.10",
@@ -519,7 +551,8 @@
       "Everest and Pohlmann 2022, ch. 2 'Measuring Sound-Pressure Level', pdf pp. 68-70",
       "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.1 'Hearing safety', lib. pp. 65-66"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.3.11",
@@ -534,7 +567,8 @@
       "Everest and Pohlmann 2022, ch. 2 'Sine-Wave Measurements', pdf pp. 70-71",
       "Everest and Pohlmann 2022, ch. 4 'Loudness of Impulses', pdf pp. 107-109"
      ],
-     "status": "partly"
+     "status": "partly",
+     "minutes": 15
     },
     {
      "id": "ACOU.3.12",
@@ -549,7 +583,8 @@
       "Everest and Pohlmann 2022, ch. 16 'Assessment of Environmental Noise', pdf pp. 506-510",
       "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §5.1 'Hearing safety', lib. pp. 66"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.3.13",
@@ -563,7 +598,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 2 'Electrical, Mechanical, and Acoustical Analogs', pdf pp. 71-73"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.3.14",
@@ -580,7 +616,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 2 'Key Points', pdf pp. 73"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -603,7 +640,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Phase', pdf pp. 41-45",
       "Howard and Angus 2009, §1.6.3 'The effect of phase', pp. 62"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.4.02",
@@ -619,7 +657,8 @@
       "Heller 2013, §2.4 'Interference and Superposition', pp. 27-29",
       "Everest and Pohlmann 2022, ch. 10 'Superposition of Sound', pdf pp. 233"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.4.03",
@@ -634,7 +673,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Phase', pdf pp. 41-45",
       "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §6.3 'Loudspeaker polarity', lib. pp. 90-92"
      ],
-     "status": "partly"
+     "status": "partly",
+     "minutes": 20
     },
     {
      "id": "ACOU.4.04",
@@ -650,7 +690,8 @@
       "Howard and Angus 2009, §1.3.1-1.3.2 'The level when correlated and uncorrelated sounds add', pp. 26-34",
       "Puckette 2006, §1.6 'Superposing Signals', pp. 10-11"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.4.05",
@@ -665,7 +706,8 @@
       "Howard and Angus 2009, §1.3.3 'Adding decibels together', pp. 34-36",
       "Everest and Pohlmann 2022, ch. 2 'Using Decibels', pdf pp. 65-68"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.4.06",
@@ -681,7 +723,8 @@
       "Howard and Angus 2009, §1.5.6 'Sound interference', pp. 47-49",
       "Heller 2013, §2.4 'Interference and Superposition', pp. 27-29"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.4.07",
@@ -697,7 +740,8 @@
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 4 'Loudspeaker phase', PB pp. 14-15",
       "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), §6.3 'Loudspeaker polarity', lib. pp. 90-92"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.4.08",
@@ -711,7 +755,8 @@
      "sources": [
       "Heller 2013, §24.2 'Amplitude and Timbre Beats', pp. 483-484"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.4.09",
@@ -727,7 +772,8 @@
       "Everest and Pohlmann 2022, ch. 19 'Active Noise Control', pdf pp. 636-637",
       "Howard and Angus 2009, §7.6 'Noise-reducing Headphones', pp. 415-417"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.4.10",
@@ -743,7 +789,8 @@
       "Howard and Angus 2009, §1.6.3 'The effect of phase', pp. 62-63",
       "Heller 2013, §24.1 'Timbre and Phase', pp. 480-482"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.4.11",
@@ -758,7 +805,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 10 'Tonal Signals and Comb Filters', pdf pp. 233-238"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.4.12",
@@ -775,7 +823,8 @@
      "sources": [
       "Howard and Angus 2009, §1.3 'Adding Sounds Together', pp. 26-36"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -799,7 +848,8 @@
       "Howard and Angus 2009, §1.6.1 'What is Fourier theory?', pp. 59",
       "Howard and Angus 2009, §A1.1 'Fourier's Theorem', pp. 437-439"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.5.02",
@@ -815,7 +865,8 @@
       "Howard and Angus 2009, §1.6.2 'The spectrum of periodic sound waves', pp. 60-62",
       "Puckette 2006, §1.7 'Periodic Signals', pp. 12-15"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.5.03",
@@ -830,7 +881,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Partials', pdf pp. 45",
       "Everest and Pohlmann 2022, ch. 5 'Nonharmonic Overtones', pdf pp. 146"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.5.04",
@@ -846,7 +898,8 @@
       "Puckette 2006, §9.1 'Fourier analysis of periodic signals', pp. 263-265",
       "Puckette 2006, §10.3 'Fourier series of the elementary waveforms', pp. 302-307"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 25
     },
     {
      "id": "ACOU.5.05",
@@ -860,7 +913,8 @@
      "sources": [
       "Puckette 2006, §10, 10.3 'Classical waveforms; Fourier series of the elementary waveforms', pp. 295-296, 302-307"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.5.06",
@@ -876,7 +930,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Spectrum', pdf pp. 48-53",
       "Howard and Angus 2009, §1.6.2 'The spectrum of periodic sound waves', pp. 60-62"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.5.07",
@@ -892,7 +947,8 @@
       "Howard and Angus 2009, §A1.4 'Frequency Analysis of Non-periodic Signals', pp. 441-442",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 8 'Audio-periodic exploration', PB pp. 25"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.5.08",
@@ -908,7 +964,8 @@
       "Howard and Angus 2009, §A1.6 'A Fourier Transform Example: The Single Pulse', pp. 443-445",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 9 'Fourier analysis & time/frequency uncertainty', PB pp. 26-27"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.5.09",
@@ -923,7 +980,8 @@
       "Puckette 2006, §9.3 'Fourier analysis of non-periodic signals', pp. 269-273",
       "Howard and Angus 2009, §A1.7 'The Discrete Fourier Transform', pp. 445-446"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.5.10",
@@ -938,7 +996,8 @@
       "Puckette 2006, §9.3-9.4 'Fourier analysis of non-periodic signals; analysis and reconstruction of audio signals', pp. 273-275",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 13 'Short questions: Low frequency', PB pp. 41"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.5.11",
@@ -955,7 +1014,8 @@
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 11 'First I was afraid of sonograms', PB pp. 29-31",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 13 'Short questions: Matching sounds with sonograms', PB pp. 36-39"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.5.12",
@@ -970,7 +1030,8 @@
       "Puckette 2006, §8.5 'Examples (narrow band-pass on a held note)', pp. 257-258",
       "Howard and Angus 2009, §1.7.1 'Filters and filter types', pp. 64-65"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.5.13",
@@ -986,7 +1047,8 @@
      "sources": [
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 13 'Short questions: Matching waveforms with spectra; soundtraces with sonograms', PB pp. 34-39"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -1009,7 +1071,8 @@
       "Everest and Pohlmann 2022, ch. 1 'Simple Harmonic Motion and the Sine Wave', pdf pp. 27-29",
       "Everest and Pohlmann 2022, ch. 5 'Resonance', pdf pp. 163-165"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.6.02",
@@ -1024,7 +1087,8 @@
       "Everest and Pohlmann 2022, ch. 5 'Resonance', pdf pp. 163-165",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 20 'Short questions: Damping and Q', PB pp. 57"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.6.03",
@@ -1039,7 +1103,8 @@
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 16 'Driven damped oscillator', PB pp. 47-48",
       "Everest and Pohlmann 2022, ch. 5 'Resonance', pdf pp. 163-165"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.6.04",
@@ -1055,7 +1120,8 @@
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 20 'Short questions: Damping and Q; Q & decibels', PB pp. 57",
       "Howard and Angus 2009, §1.7.2 'Filter time responses', pp. 65-69"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.6.05",
@@ -1071,7 +1137,8 @@
       "Howard and Angus 2009, §1.7.2-1.7.3 'Filter time responses; Time responses of acoustic systems', pp. 65-69",
       "Puckette 2006, §8.3-8.4 'Designing filters; Applications', pp. 246-249"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.6.06",
@@ -1088,7 +1155,8 @@
       "Howard and Angus 2009, §1.5.7 'Standing waves at hard boundaries (modes)', pp. 49-53",
       "Heller 2013, §1.3 'Propagation of Sound in Pipes', pp. 16-19"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.6.07",
@@ -1103,7 +1171,8 @@
       "Howard and Angus 2009, §1.5.8 'Standing waves at other boundaries', pp. 53-55",
       "Heller 2013, §1.3 'Reflection of Sound at a Closed End; at an Open End', pp. 17-19"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.6.08",
@@ -1119,7 +1188,8 @@
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 18 'Simulation of a Helmholtz resonator', PB pp. 50-51",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 19 'Four Helmholtz resonators', PB pp. 52-53"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.6.09",
@@ -1133,7 +1203,8 @@
      "sources": [
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 20 'Short questions: Jar room', PB pp. 57-58"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.6.10",
@@ -1147,7 +1218,8 @@
      "sources": [
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 20 'Short questions: Inside the car; Boom car acoustics', PB pp. 58"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.6.11",
@@ -1161,7 +1233,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 4 'The Outer Ear-Auditory Canal', pdf pp. 89-90"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.6.12",
@@ -1176,7 +1249,8 @@
       "Everest and Pohlmann 2022, ch. 5 'Audio Filters', pdf pp. 165-169",
       "Howard and Angus 2009, §1.7.1 'Filters and filter types', pp. 64-65"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.6.13",
@@ -1193,7 +1267,8 @@
      "sources": [
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 21 'Quiz questions: Resonance; Helmholtz resonator', PB pp. 61-63"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -1215,7 +1290,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 3 'The Free Field; Sound Divergence', pdf pp. 74-77"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.02",
@@ -1232,7 +1308,8 @@
       "Howard and Angus 2009, §1.4 'The Inverse Square Law', pp. 36-39",
       "Heller 2013, §2.2 'Falloff with Distance from the Source', pp. 23-25"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.7.03",
@@ -1246,7 +1323,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 3 'Free-Field Sound Divergence', pdf pp. 80"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.04",
@@ -1261,7 +1339,8 @@
       "Everest and Pohlmann 2022, ch. 3 'Sound Fields in Enclosed Spaces', pdf pp. 81",
       "Howard and Angus 2009, §1.4 'The Inverse Square Law', pp. 39"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.05",
@@ -1276,7 +1355,8 @@
       "Everest and Pohlmann 2022, ch. 3 'Hemispherical Field and Propagation', pdf pp. 83-84",
       "Howard and Angus 2009, §1.4.1 'The effect of boundaries', pp. 39-40"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.06",
@@ -1292,7 +1372,8 @@
       "Howard and Angus 2009, §1.5.9 'Sound diffraction', pp. 55-58",
       "Heller 2013, §2.7 'Diffraction', pp. 34-37"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.07",
@@ -1307,7 +1388,8 @@
       "Everest and Pohlmann 2022, ch. 7 'Diffraction by Obstacles', pdf pp. 191-196",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 3 'Tsunami', PB pp. 12-13"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.08",
@@ -1322,7 +1404,8 @@
       "Everest and Pohlmann 2022, ch. 7 'Diffraction by Apertures; by a Slit', pdf pp. 196-200",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 1 'Narrow escape', PB pp. 9"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.7.09",
@@ -1337,7 +1420,8 @@
       "Everest and Pohlmann 2022, ch. 7 'Diffraction around the Human Head; by Loudspeaker Cabinet Edges', pdf pp. 200-203",
       "Howard and Angus 2009, §6.7 'Reduction of Enclosure Diffraction Effects', pp. 358-362"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.10",
@@ -1353,7 +1437,8 @@
       "Howard and Angus 2009, §1.5.2 'Sound refraction', pp. 42-44",
       "Heller 2013, §2.6 'Refraction', pp. 32-34"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.11",
@@ -1368,7 +1453,8 @@
       "Everest and Pohlmann 2022, ch. 8 'Refraction in the Atmosphere', pdf pp. 209-213",
       "Everest and Pohlmann 2022, ch. 8 'Key Points', pdf pp. 216"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.7.12",
@@ -1384,7 +1470,8 @@
       "Everest and Pohlmann 2022, ch. 12 'Sound Absorption in Air', pdf pp. 339-340",
       "Howard and Angus 2009, §6.1.23 'The effect of air absorption', pp. 321"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.13",
@@ -1399,7 +1486,8 @@
       "Heller 2013, §2.9 'Ray Tracing; Corner (Retro-) Reflector', pp. 39-43",
       "Everest and Pohlmann 2022, ch. 6 'Corner Reflectors', pdf pp. 180"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.14",
@@ -1414,7 +1502,8 @@
       "Heller 2013, §2.8 'Schlieren Photography', pp. 38",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 1 'Narrow escape (Ripple simulation)', PB pp. 9"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.7.15",
@@ -1433,7 +1522,8 @@
       "Everest and Pohlmann 2022, ch. 7 'Key Points', pdf pp. 204",
       "Everest and Pohlmann 2022, ch. 8 'Key Points', pdf pp. 216"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -1457,7 +1547,8 @@
       "Heller 2013, §2.5 'Reflection', pp. 29-31",
       "Howard and Angus 2009, §1.5.4 'Sound reflection from hard boundaries', pp. 44-46"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.02",
@@ -1473,7 +1564,8 @@
       "Everest and Pohlmann 2022, ch. 6 'Doubling of Pressure at Reflection', pdf pp. 175",
       "Howard and Angus 2009, §1.5.4 'Sound reflection from hard boundaries', pp. 44-46"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.03",
@@ -1487,7 +1579,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 6 'Reflections from Convex, Concave and Parabolic Surfaces; Whispering Galleries', pdf pp. 175-180"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.04",
@@ -1502,7 +1595,8 @@
       "Everest and Pohlmann 2022, ch. 6 'Flutter Echoes', pdf pp. 174",
       "Everest and Pohlmann 2022, ch. 14 'Flutter Echo', pdf pp. 451-452"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.8.05",
@@ -1517,7 +1611,8 @@
       "Everest and Pohlmann 2022, ch. 6 'Perception of Sound Reflections', pdf pp. 183-188",
       "Everest and Pohlmann 2022, ch. 4 'Perception of Reflected Sound', pdf pp. 121-123"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.8.06",
@@ -1532,7 +1627,8 @@
       "Everest and Pohlmann 2022, ch. 12 'Dissipation of Sound Energy; Absorption Coefficients', pdf pp. 306-310",
       "Howard and Angus 2009, §1.5.3 'Sound absorption', pp. 44"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.8.07",
@@ -1546,7 +1642,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 12 'Reverberation Chamber, Impedance Tube and Tone-Burst Methods', pdf pp. 310-316"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.08",
@@ -1561,7 +1658,8 @@
       "Everest and Pohlmann 2022, ch. 12 'Mid/High-Frequency Absorption by Porosity; Glass-Fiber; Open-Cell Foams', pdf pp. 317-328",
       "Howard and Angus 2009, §6.3.1 'Porous absorbers', pp. 339-341"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.09",
@@ -1577,7 +1675,8 @@
       "Everest and Pohlmann 2022, ch. 12 'Effect of Thickness; of Airspace; of Density', pdf pp. 323-326",
       "Everest and Pohlmann 2022, ch. 12 'Mounting of Absorbents', pdf pp. 316-317"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.8.10",
@@ -1593,7 +1692,8 @@
       "Everest and Pohlmann 2022, ch. 12 'Panel (Diaphragmatic) Absorbers', pdf pp. 340-348",
       "Howard and Angus 2009, §6.3.2 'Resonant absorbers', pp. 341-343"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.11",
@@ -1609,7 +1709,8 @@
       "Everest and Pohlmann 2022, ch. 12 'Helmholtz Resonators; Perforated Panel Absorbers; Slat Absorbers', pdf pp. 355-369",
       "Howard and Angus 2009, §6.3.3-6.3.4 'Helmholtz absorbers; Wideband absorbers', pp. 343"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.12",
@@ -1623,7 +1724,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 12 'Drapes; Carpet; Sound Absorption by People; in Air', pdf pp. 328-340"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.13",
@@ -1638,7 +1740,8 @@
       "Everest and Pohlmann 2022, ch. 9 'The Perfectly Diffuse Sound Field; Geometrical Irregularities', pdf pp. 217-230",
       "Howard and Angus 2009, §6.4.1-6.4.2 'How diffusers work; Discussion', pp. 346-348"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.14",
@@ -1655,7 +1758,8 @@
       "Howard and Angus 2009, §6.4.3 'Amplitude reflection gratings', pp. 348-351",
       "Howard and Angus 2009, §A6.2 'Application to Diffuser Design', pp. 464"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.15",
@@ -1669,7 +1773,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 14 'Measuring Diffusion Efficiency', pdf pp. 459-463"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.8.16",
@@ -1687,7 +1792,8 @@
       "Everest and Pohlmann 2022, ch. 12 'Key Points', pdf pp. 376-378",
       "Everest and Pohlmann 2022, ch. 6 'Key Points', pdf pp. 188-189"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -1710,7 +1816,8 @@
       "Howard and Angus 2009, §6.1.1-6.1.4 'The direct sound; Early reflections; The reverberant sound', pp. 279-288",
       "Everest and Pohlmann 2022, ch. 11 'Growth and Decay of Sound in a Room', pdf pp. 258-263"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.9.02",
@@ -1724,7 +1831,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 11 'Growth of Sound; Decay of Sound; Idealized Growth and Decay', pdf pp. 259-263"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.9.03",
@@ -1740,7 +1848,8 @@
       "Everest and Pohlmann 2022, ch. 11 'Calculating Reverberation Time', pdf pp. 263-265",
       "Howard and Angus 2009, §6.1.10 'Reverberation time', pp. 299-300"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.9.04",
@@ -1757,7 +1866,8 @@
       "Howard and Angus 2009, §6.1.11-6.1.12 'Calculating and predicting reverberation time; room size', pp. 300-304",
       "Howard and Angus 2009, §A4 'Deriving the Reverberation Time Equation', pp. 451-454"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.9.05",
@@ -1772,7 +1882,8 @@
       "Everest and Pohlmann 2022, ch. 11 'Eyring-Norris Equation', pdf pp. 268-269",
       "Howard and Angus 2009, §6.1.13-6.1.14 'The problem of short reverberation times; A simpler equation', pp. 304-305"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.9.06",
@@ -1787,7 +1898,8 @@
       "Everest and Pohlmann 2022, ch. 6 'Mean Free Path', pdf pp. 181-183",
       "Everest and Pohlmann 2022, ch. 11 'Key Points', pdf pp. 304"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.9.07",
@@ -1802,7 +1914,8 @@
       "Everest and Pohlmann 2022, ch. 11 'Measuring Reverberation Time: Impulse Sources; Measurement Procedure', pdf pp. 270-274",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 40 'Soundspace investigations', PB pp. 109-110"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.9.08",
@@ -1818,7 +1931,8 @@
       "Howard and Angus 2009, §6.1.16-6.1.17 'Reverberation time variation with frequency; mixed surfaces', pp. 308-312",
       "Howard and Angus 2009, §A5 'Reverberation Time Equation for Different Frequencies and Surfaces', pp. 455-458"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.9.09",
@@ -1834,7 +1948,8 @@
       "Everest and Pohlmann 2022, ch. 11 'Reverberation and Normal Modes; Analysis of Decay Traces; Mode Decay Variations', pdf pp. 274-281",
       "Everest and Pohlmann 2022, ch. 9 'Decay Beats; Exponential Decay', pdf pp. 220-223"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.9.10",
@@ -1850,7 +1965,8 @@
       "Howard and Angus 2009, §6.1.6-6.1.9 'The balance of reverberant to direct sound; critical distance; source directivity', pp. 289-299",
       "Everest and Pohlmann 2022, ch. 3 'Sound Fields in Enclosed Spaces', pdf pp. 80-83"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.9.11",
@@ -1865,7 +1981,8 @@
       "Howard and Angus 2009, §6.1.20 'Early decay time', pp. 316",
       "Everest and Pohlmann 2022, ch. 11 'Initial Time-Delay Gap', pdf pp. 295-296"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.9.12",
@@ -1881,7 +1998,8 @@
       "Howard and Angus 2009, §6.1.21 'Lateral reflections', pp. 317",
       "Everest and Pohlmann 2022, ch. 6 'Perception of Spaciousness, Images, and Echoes', pdf pp. 186-188"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.9.13",
@@ -1896,7 +2014,8 @@
       "Everest and Pohlmann 2022, ch. 11 'Influence of Reverberation on Speech', pdf pp. 287-289",
       "Howard and Angus 2009, §7.5.2 'The effect of reverberation on intelligibility', pp. 403-404"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.9.14",
@@ -1911,7 +2030,8 @@
       "Everest and Pohlmann 2022, ch. 11 'Influence of Reverberation on Music; Optimum Reverberation Time; Bass Rise', pdf pp. 289-296",
       "Howard and Angus 2009, §6.1.18-6.1.19 'Reverberation time design; Ideal characteristics', pp. 312-316"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.9.15",
@@ -1925,7 +2045,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 11 'Acoustically Coupled Spaces; Electroacoustically Coupled Spaces', pdf pp. 285-286"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.9.16",
@@ -1940,7 +2061,8 @@
      "sources": [
       "Howard and Angus 2009, §6.1.15 'Reverberation faults', pp. 305-308"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.9.17",
@@ -1956,7 +2078,8 @@
       "Everest and Pohlmann 2022, ch. 11 'Artificial Reverberation', pdf pp. 298-300",
       "Everest and Pohlmann 2022, ch. App. B 'Room Auralization', pdf pp. 875-893"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.9.18",
@@ -1973,7 +2096,8 @@
       "Everest and Pohlmann 2022, ch. 11 'Key Points', pdf pp. 304-306",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 40 'Soundspace investigations', PB pp. 109-110"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -1997,7 +2121,8 @@
       "Everest and Pohlmann 2022, ch. 13 'Indoor Reflections; Two-Wall Resonance', pdf pp. 384-388",
       "Howard and Angus 2009, §6.2.1 'Axial modes', pp. 322-324"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.10.02",
@@ -2012,7 +2137,8 @@
       "Everest and Pohlmann 2022, ch. 13 'Room-Mode Equation', pdf pp. 390-392",
       "Howard and Angus 2009, §6.2.1-6.2.3 'Axial, tangential and oblique modes', pp. 322-326"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.10.03",
@@ -2027,7 +2153,8 @@
       "Everest and Pohlmann 2022, ch. 13 'Mode Calculations-An Example; Experimental Verification', pdf pp. 392-398",
       "Howard and Angus 2009, §6.2.4 'A universal modal frequency equation', pp. 326"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.10.04",
@@ -2042,7 +2169,8 @@
       "Everest and Pohlmann 2022, ch. 13 'Mode Pressure Plots', pdf pp. 406-411",
       "Everest and Pohlmann 2022, ch. 13 'Key Points', pdf pp. 431-433"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.10.05",
@@ -2058,7 +2186,8 @@
       "Everest and Pohlmann 2022, ch. 13 'Mode Decay; Mode Bandwidth', pdf pp. 398-406",
       "Howard and Angus 2009, §6.2.6-6.2.8 'The behavior of modes; decay times', pp. 329-334"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.10.06",
@@ -2072,7 +2201,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 13 'Frequency Regions; Mode Density; Mode Spacing and Timbral Defects', pdf pp. 388-390, 411-416"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.10.07",
@@ -2088,7 +2218,8 @@
       "Howard and Angus 2009, §6.2.9-6.2.11 'Critical frequency; acoustically large and small rooms', pp. 334-339",
       "Everest and Pohlmann 2022, ch. 22 'Acoustical Characteristics of Small Studios; Room Modes and Room Volume', pdf pp. 700-703"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.10.08",
@@ -2104,7 +2235,8 @@
       "Everest and Pohlmann 2022, ch. 13 'Optimal Room Proportions; Bonello Criterion', pdf pp. 416-422",
       "Howard and Angus 2009, §6.2.5 'The Bonello criteria', pp. 327-329"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.10.09",
@@ -2118,7 +2250,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 13 'Splaying Room Surfaces; Nonrectangular Rooms', pdf pp. 422-427"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.10.10",
@@ -2134,7 +2267,8 @@
       "Everest and Pohlmann 2022, ch. 13 'Controlling Problem Modes; Simplified Axial-Mode Analysis', pdf pp. 427-431",
       "Everest and Pohlmann 2022, ch. 12 'Reducing Room Modes with Absorbers', pdf pp. 371-373"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.10.11",
@@ -2149,7 +2283,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 10 'Comb Filters; Tonal Signals and Comb Filters', pdf pp. 232-238"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.10.12",
@@ -2163,7 +2298,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 10 'Tonal Signals and Comb Filters; Estimating Comb-Filter Response', pdf pp. 233-238, 254-256"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 5
     },
     {
      "id": "ACOU.10.13",
@@ -2178,7 +2314,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 10 'Comb Filtering of Music and Speech; of Direct and Reflected Sound', pdf pp. 238-244"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.10.14",
@@ -2193,7 +2330,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 10 'Comb Filters and Critical Bands', pdf pp. 244-247"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.10.15",
@@ -2207,7 +2345,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 10 'Comb Filters in Multichannel Playback; in Microphone Placement; Six Examples', pdf pp. 247-254"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.10.16",
@@ -2222,7 +2361,8 @@
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 34 'Staircase reflections', PB pp. 99",
       "Heller 2013, §23.17 'Repetition Pitch', pp. 466-471"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.10.17",
@@ -2240,7 +2380,8 @@
       "Everest and Pohlmann 2022, ch. 13 'Key Points', pdf pp. 431-433",
       "Everest and Pohlmann 2022, ch. 10 'Key Points', pdf pp. 256-257"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -2263,7 +2404,8 @@
       "Puckette 2006, §3.1 'The sampling theorem', pp. 59-61",
       "Everest and Pohlmann 2022, ch. 5 'Dynamic Range of Speech and Music', pdf pp. 146-147"
      ],
-     "status": "partly"
+     "status": "partly",
+     "minutes": 10
     },
     {
      "id": "ACOU.11.02",
@@ -2278,7 +2420,8 @@
      "sources": [
       "Puckette 2006, §3.1 'The sampling theorem', pp. 59-61"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.11.03",
@@ -2294,7 +2437,8 @@
       "Puckette 2006, §3.1 'The sampling theorem', pp. 59-61",
       "Puckette 2006, §3.10 'Examples: foldover', pp. 78"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.11.04",
@@ -2311,7 +2455,8 @@
       "Howard and Angus 2009, §7.8.9 'Quantization and adaptive quantization', pp. 429-432",
       "Dattorro 1997, 'Effect Design Part 1 (bit depth and noise)', pp. 20-24"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.11.05",
@@ -2326,7 +2471,8 @@
       "Katz 2002, ch. 4 'Wordlengths and Dither', pdf pp. 45-60",
       "Howard and Angus 2009, §7.8.9 'Quantization and adaptive quantization', pp. 429"
      ],
-     "status": "partly"
+     "status": "partly",
+     "minutes": 20
     },
     {
      "id": "ACOU.11.06",
@@ -2342,7 +2488,8 @@
       "Katz 2002, ch. 5 'Decibels for Dummies', pdf pp. 57-70",
       "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), Appendix B 'Gain structure', lib. pp. 116-123"
      ],
-     "status": "partly"
+     "status": "partly",
+     "minutes": 10
     },
     {
      "id": "ACOU.11.07",
@@ -2358,7 +2505,8 @@
       "Funktion-One Resolution 4 user guide (a maker's view; repo library 'funktion-one-documents'), Appendix A 'Clipping', lib. pp. 111-115",
       "Heller 2013, §25.5 'Nonlinear Harmonic Generation', pp. 501-504"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.11.08",
@@ -2372,7 +2520,8 @@
      "sources": [
       "Katz 2002, ch. 4 'Wordlengths and Dither (the myth of the magic clip)', pdf pp. 60-61"
      ],
-     "status": "partly"
+     "status": "partly",
+     "minutes": 10
     },
     {
      "id": "ACOU.11.09",
@@ -2386,7 +2535,8 @@
      "sources": [
       "Katz 2002, ch. 18 'High Sample Rates', pdf pp. 215-218"
      ],
-     "status": "partly"
+     "status": "partly",
+     "minutes": 10
     },
     {
      "id": "ACOU.11.10",
@@ -2400,7 +2550,8 @@
      "sources": [
       "Katz 2002, ch. 19 'Jitter', pdf pp. 219-229"
      ],
-     "status": "partly"
+     "status": "partly",
+     "minutes": 10
     },
     {
      "id": "ACOU.11.11",
@@ -2416,7 +2567,8 @@
       "Howard and Angus 2009, §A1.7 'The Discrete Fourier Transform', pp. 445-446",
       "Howard and Angus 2009, §A1.2-A1.3 'Fourier Analysis; The Complex Fourier Series', pp. 439-441"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.11.12",
@@ -2433,7 +2585,8 @@
       "Everest and Pohlmann 2022, ch. App. A 'Overview of TDS and MLS Analysis', pdf pp. 867-874",
       "Everest and Pohlmann 2022, ch. App. B 'Room Auralization', pdf pp. 875-893"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.11.13",
@@ -2449,7 +2602,8 @@
       "Howard and Angus 2009, §7.8.8-7.8.11 'Psychoacoustic quantization and noise shaping', pp. 428-434",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 10 'What's not on your iPod', PB pp. 28"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.11.14",
@@ -2463,7 +2617,8 @@
      "sources": [
       "Howard and Angus 2009, §7.8.1-7.8.7 'The archetypical audio coder to Entropy coding', pp. 418-428"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.11.15",
@@ -2481,7 +2636,8 @@
       "Puckette 2006, §3.1 'The sampling theorem', pp. 59-61",
       "Howard and Angus 2009, §7.8 'Audio Coding Systems', pp. 418-434"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   },
@@ -2503,7 +2659,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 5 'Speech', pdf pp. 136-138"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.12.02",
@@ -2518,7 +2675,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 5 'Vocal Tract Molding; Formation of Voiced and Unvoiced Sounds', pdf pp. 138-140"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.12.03",
@@ -2532,7 +2690,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 5 'Frequency Response of Speech; Directionality of Speech', pdf pp. 140-143"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.12.04",
@@ -2546,7 +2705,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 5 'Music: String Instruments; Wind Instruments; Nonharmonic Overtones', pdf pp. 143-146"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.12.05",
@@ -2560,7 +2720,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 5 'Dynamic Range of Speech and Music', pdf pp. 146-147"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.12.06",
@@ -2574,7 +2735,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 5 'Power in Speech and Music', pdf pp. 147-148"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.12.07",
@@ -2588,7 +2750,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 5 'Frequency Range of Speech and Music; Auditory Area', pdf pp. 148-151"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.12.08",
@@ -2602,7 +2765,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 5 'Noise; Noise Measurements; Random Noise', pdf pp. 151-155"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     },
     {
      "id": "ACOU.12.09",
@@ -2617,7 +2781,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 5 'White and Pink Noise', pdf pp. 155-157"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.12.10",
@@ -2632,7 +2797,8 @@
       "Everest and Pohlmann 2022, ch. 5 'Noise Measurements', pdf pp. 152-155",
       "Everest and Pohlmann 2022, ch. 2 'Measuring Sound-Pressure Level', pdf pp. 68-70"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 10
     },
     {
      "id": "ACOU.12.11",
@@ -2648,7 +2814,8 @@
       "Everest and Pohlmann 2022, ch. 5 'Signal Distortion; Harmonic Distortion', pdf pp. 157-163",
       "Heller 2013, §25.5 'Nonlinear Harmonic Generation (box 25.1)', pp. 501-503"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 20
     },
     {
      "id": "ACOU.12.12",
@@ -2664,7 +2831,8 @@
       "Howard and Angus 2009, §1.6.4 'The spectrum of non-periodic sound waves', pp. 63-64",
       "Everest and Pohlmann 2022, ch. 5 'Sound Spectrograph', pdf pp. 131-136"
      ],
-     "status": "partly"
+     "status": "partly",
+     "minutes": 20
     },
     {
      "id": "ACOU.12.13",
@@ -2681,7 +2849,8 @@
       "Everest and Pohlmann 2022, ch. 5 'Sound Spectrograph', pdf pp. 131-136",
       "Heller and Charles 2013, Problem Book (bound in the Heller 2013 file), problem 13 'Short questions: Matching sounds with sonograms', PB pp. 36-39"
      ],
-     "status": "partly"
+     "status": "partly",
+     "minutes": 60
     },
     {
      "id": "ACOU.12.14",
@@ -2698,7 +2867,8 @@
      "sources": [
       "Everest and Pohlmann 2022, ch. 5 'Key Points', pdf pp. 169-170"
      ],
-     "status": "sourced"
+     "status": "sourced",
+     "minutes": 15
     }
    ]
   }

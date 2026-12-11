@@ -80,6 +80,17 @@ for lid, ds in deps.items():
         unlocks[d].append(lid)
 starts = [lid for lid in lessons if not lessons[lid][2].get("requires")]
 
+# times
+def hm(m):
+    h, r = divmod(int(m), 60)
+    return f"{h} h {r} min" if h and r else (f"{h} h" if h else f"{r} min")
+for lid, (_, _, l) in lessons.items():
+    if not isinstance(l.get("minutes"), int):
+        problems.append(f"no time estimate: {lid} (run estimate.py)")
+umin = {u["id"]: sum(l.get("minutes", 0) for l in u["lessons"]) for t in tracks for u in t["units"]}
+tmin = {t["track"]: sum(umin[u["id"]] for u in t["units"]) for t in tracks}
+allmin = sum(tmin.values())
+
 # counts
 total = len(lessons)
 status = defaultdict(int)
@@ -90,22 +101,25 @@ for _, _, l in lessons.values():
 md = ["# Patchwalk syllabus", "",
       f"{total} lessons in {len(tracks)} tracks. {len(starts)} lessons need nothing first (places to start). "
       f"Sourced: {status['sourced']}, partly: {status['partly']}, needs a source: {status['needs-source']}.", "",
-      "Each lesson lists what must be understood first. The course is a map, not a line.", ""]
-md.append("| Track | Units | Lessons |")
-md.append("|---|---|---|")
+      "Each lesson lists what must be understood first. The course is a map, not a line.", "",
+      f"Estimated time, one focused pass through every lesson: about {round(allmin/60):,} hours. "
+      "Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.", ""]
+md.append("| Track | Units | Lessons | Time |")
+md.append("|---|---|---|---|")
 for t in tracks:
-    md.append(f"| {t['track']} · {t['title']} | {len(t['units'])} | {sum(len(u['lessons']) for u in t['units'])} |")
+    md.append(f"| {t['track']} · {t['title']} | {len(t['units'])} | {sum(len(u['lessons']) for u in t['units'])} | {round(tmin[t['track']]/60)} h |")
 for code, title, note in LATER:
-    md.append(f"| {code} · {title} | – | later |")
+    md.append(f"| {code} · {title} | – | later | – |")
 for t in tracks:
-    md += ["", f"## {t['track']} · {t['title']}", "", t.get("summary", "")]
+    md += ["", f"## {t['track']} · {t['title']}", "", f"*About {round(tmin[t['track']]/60)} hours.* " + t.get("summary", "")]
     for u in t["units"]:
-        md += ["", f"### {u['id']} {u['title']}", "", u.get("summary", ""), ""]
+        md += ["", f"### {u['id']} {u['title']} ({hm(umin[u['id']])})", "", u.get("summary", ""), ""]
         if u.get("interactive"):
             md += [f"*Interactive:* {u['interactive']}", ""]
         for l in u["lessons"]:
             req = ", ".join(l.get("requires", [])) or "nothing (a place to start)"
-            md.append(f"- **{l['id']} {l['title']}** — {l['teaches']}  ")
+            tm = f" ({l['minutes']} min" + (f", {l['practice']})" if l.get("practice") else ")") if l.get("minutes") else ""
+            md.append(f"- **{l['id']} {l['title']}**{tm} — {l['teaches']}  ")
             md.append(f"  *First:* {req}. *Does:* {l.get('does','')}. *Status:* {l.get('status','')}"
                       + (" · built" if l.get("built") else "") + "  ")
             if l.get("interaction"):
@@ -128,7 +142,7 @@ with open(os.path.join(HERE, "CHECK.txt"), "w") as f:
 # ---------- html ----------
 components = dict(re.findall(r"^\| (C-[A-Z]+) \| ([^|]+?) \|", open(os.path.join(HERE, "COMPONENTS.md")).read(), re.M))
 data = {"tracks": tracks, "unlocks": unlocks, "later": LATER, "groups": GROUPS, "components": components,
-        "counts": {"total": total, "starts": len(starts), **status}}
+        "counts": {"total": total, "starts": len(starts), "minutes": allmin, **status}}
 page = open(os.path.join(HERE, "viewer.html")).read().replace("/*DATA*/null", json.dumps(data))
 with open(os.path.join(HERE, "Patchwalk Syllabus.html"), "w") as f:
     f.write(page)

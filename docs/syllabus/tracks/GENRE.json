@@ -19,7 +19,8 @@
       "Charles 2020, Dancecult 12(1), pp. 22-25"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read how psytrance musicians use genre names, then sort six uses into seller, DJ or listener; code checks each choice and shows the source line."
+     "interaction": "C-READ + C-QUIZ: read how psytrance musicians use genre names, then sort six uses into seller, DJ or listener; code checks each choice and shows the source line.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.02",
@@ -33,7 +34,8 @@
       "Charles 2020, Dancecult 12(1), pp. 26-28, 39-41"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: tag a sample release from a list mixing genres, places and moods; code sorts the tags by kind and shows there is no hierarchy between them."
+     "interaction": "C-READ + C-QUIZ: tag a sample release from a list mixing genres, places and moods; code sorts the tags by kind and shows there is no hierarchy between them.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.03",
@@ -47,7 +49,8 @@
       "Charles 2020, Dancecult 12(1), pp. 29-30"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: drag psydub, psybient and dark psytrance onto a tempo ruler; code checks each against the source's range and plays a short example at that tempo."
+     "interaction": "C-TIMELINE + C-QUIZ: drag psydub, psybient and dark psytrance onto a tempo ruler; code checks each against the source's range and plays a short example at that tempo.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.04",
@@ -61,7 +64,8 @@
       "Hockman 2013, '2.4.4.1 Atmospheric', pp. 66-67"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read who argued over 'intelligent' drum and bass, then match each quoted view to its speaker; code checks the matches and shows the source page."
+     "interaction": "C-READ + C-QUIZ: read who argued over 'intelligent' drum and bass, then match each quoted view to its speaker; code checks the matches and shows the source page.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.05",
@@ -75,7 +79,8 @@
       "Alwakeel 2009, Dancecult 1(1), pp. 2"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the August 1993 IDM proposal on a timeline among other naming events; code checks the date and shows the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the August 1993 IDM proposal on a timeline among other naming events; code checks the date and shows the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.06",
@@ -90,7 +95,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: match 'trip-hop' and other press-born names to the magazine and year; code checks each against the manual and flags single-source claims."
+     "interaction": "C-TIMELINE + C-QUIZ: match 'trip-hop' and other press-born names to the magazine and year; code checks each against the manual and flags single-source claims.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.07",
@@ -105,7 +111,8 @@
       "Wikipedia, 'Breakbeat' (read for CURRICULUM.md plan as S2; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-QUIZ: read three origin stories for 'big beat' and mark what each claims and who says it; code checks marks against the texts, not which story is true."
+     "interaction": "C-QUIZ: read three origin stories for 'big beat' and mark what each claims and who says it; code checks marks against the texts, not which story is true.",
+     "minutes": 5
     },
     {
      "id": "GENRE.1.08",
@@ -120,7 +127,8 @@
       "Hockman 2013, '2.4.4 Summary', p. 75"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: build the drum and bass subgenre tree by dragging names onto branches; code checks each branch against the source and plays a short example per subgenre."
+     "interaction": "C-TIMELINE: build the drum and bass subgenre tree by dragging names onto branches; code checks each branch against the source and plays a short example per subgenre.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.09",
@@ -134,7 +142,8 @@
       "Gilbert 2009, Dancecult 1(1), pp. 118-121"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: drag hardcore, jungle, garage, grime and dubstep into the critic's line, then match debate points to speakers; code checks both against the sources."
+     "interaction": "C-TIMELINE + C-QUIZ: drag hardcore, jungle, garage, grime and dubstep into the critic's line, then match debate points to speakers; code checks both against the sources.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.10",
@@ -149,7 +158,8 @@
       "Hockman 2013, '2.3 UK dance origins', pp. 28-29"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: pin a club, a record shop, a pirate station and a forum onto a scene map; code checks each pin's role against the source text."
+     "interaction": "C-TIMELINE + C-QUIZ: pin a club, a record shop, a pirate station and a forum onto a scene map; code checks each pin's role against the source text.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.11",
@@ -164,7 +174,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 55-56"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort quoted arguments about 'real' drum and bass and 'real' dubstep by scene and position; code checks each against the source."
+     "interaction": "C-READ + C-QUIZ: sort quoted arguments about 'real' drum and bass and 'real' dubstep by scene and position; code checks each against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.12",
@@ -179,7 +190,8 @@
       "Hockman 2013, '2.4.2 Hardcore', pp. 45-46"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the manual's and the thesis's 1992 dates and tempos on two parallel lines; code accepts only answers that keep both and name each source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the manual's and the thesis's 1992 dates and tempos on two parallel lines; code accepts only answers that keep both and name each source.",
+     "minutes": 5
     },
     {
      "id": "GENRE.1.13",
@@ -192,7 +204,8 @@
       "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-11"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: trace three claims from an AI-written report back to a primary source or mark them unconfirmed; code checks the mark against the source list."
+     "interaction": "C-READ + C-QUIZ: trace three claims from an AI-written report back to a primary source or mark them unconfirmed; code checks the mark against the source list.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.14",
@@ -206,7 +219,8 @@
       "Ratcliffe 2014, Dancecult 6(1), pp. 98-104"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear four short sample examples and sort each into the typology's four kinds; code checks the choice and shows the typology's wording."
+     "interaction": "C-READ + C-QUIZ: hear four short sample examples and sort each into the typology's four kinds; code checks the choice and shows the typology's wording.",
+     "minutes": 10
     },
     {
      "id": "GENRE.1.15",
@@ -225,7 +239,8 @@
       "Hockman 2013, '2.4.4.1', pp. 66-67"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: match ten genre names to where each name came from and how sure the source is; code scores both parts and links back to the lesson for each miss."
+     "interaction": "C-QUIZ: match ten genre names to where each name came from and how sure the source is; code scores both parts and links back to the lesson for each miss.",
+     "minutes": 15
     }
    ]
   },
@@ -245,7 +260,8 @@
       "Hockman 2013, '3.1 Samplers', p. 82"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE: place tape-replay keyboards on the timeline, then play a key to hear a short tape-replay style example; code checks the date against the source."
+     "interaction": "C-READ + C-TIMELINE: place tape-replay keyboards on the timeline, then play a key to hear a short tape-replay style example; code checks the date against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.2.02",
@@ -259,7 +275,8 @@
       "Hockman 2013, '3.1 Samplers', pp. 82-97"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: drag samplers from 1979 to the late 1990s into order with their sample time and price; code checks order and shows each source."
+     "interaction": "C-TIMELINE + C-QUIZ: drag samplers from 1979 to the late 1990s into order with their sample time and price; code checks order and shows each source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.2.03",
@@ -273,7 +290,8 @@
       "Hockman 2013, '3.1 SP-12, SP-1200 and MPC', pp. 97-99"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-GRID: place 1985-on pad samplers on the timeline, then tap a short beat on pads; code checks the dates and shows your timing per hit."
+     "interaction": "C-TIMELINE + C-GRID: place 1985-on pad samplers on the timeline, then tap a short beat on pads; code checks the dates and shows your timing per hit.",
+     "minutes": 10
     },
     {
      "id": "GENRE.2.04",
@@ -287,7 +305,8 @@
       "Hockman 2013, '3.1.2-3.1.3 Computers and trackers', pp. 102-108"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-GRID: place home computers and trackers on the timeline, then fill a tracker-style step grid; code checks the dates and plays back the pattern."
+     "interaction": "C-TIMELINE + C-GRID: place home computers and trackers on the timeline, then fill a tracker-style step grid; code checks the dates and plays back the pattern.",
+     "minutes": 10
     },
     {
      "id": "GENRE.2.05",
@@ -301,7 +320,8 @@
       "Hockman 2013, '3.1 Software samplers', pp. 99-102"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: drag hardware and software tools into a 'before and after the 2000s' line; code checks each date against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: drag hardware and software tools into a 'before and after the 2000s' line; code checks each date against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.2.06",
@@ -313,7 +333,8 @@
       "Hockman 2013, '2.3 UK dance origins', pp. 27-29"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: pin early-1980s UK clubs on the map and sort records into US import or British synth pop; code checks each against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: pin early-1980s UK clubs on the map and sort records into US import or British synth pop; code checks each against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.2.07",
@@ -327,7 +348,8 @@
       "Hockman 2013, '2.3 UK dance origins', pp. 29-31"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: draw the route from Ibiza to UK clubs on the map and order the late-1980s events; code checks the order and shows the source."
+     "interaction": "C-TIMELINE + C-QUIZ: draw the route from Ibiza to UK clubs on the map and order the late-1980s events; code checks the order and shows the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.2.08",
@@ -341,7 +363,8 @@
       "Hockman 2013, '2.3 UK dance origins', pp. 31-32"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: order the 1989 raves and the 1990 law on the timeline and answer what the fines were; code checks the date and figure against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: order the 1989 raves and the 1990 law on the timeline and answer what the fines were; code checks the date and figure against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.2.09",
@@ -353,7 +376,8 @@
       "Alwakeel 2009, Dancecult 1(1), pp. 3-4"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-TIMELINE: place the records shown on a 1992 sleeve on a timeline to see the lineage it drew; code checks each record's year against the source."
+     "interaction": "C-READ + C-TIMELINE: place the records shown on a 1992 sleeve on a timeline to see the lineage it drew; code checks each record's year against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.2.10",
@@ -365,7 +389,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-QUIZ: order tape music, early synthesizers and studio electronics from the 1940s to the 1970s; code checks the order and plays a short example of each."
+     "interaction": "C-TIMELINE + C-QUIZ: order tape music, early synthesizers and studio electronics from the 1940s to the 1970s; code checks the order and plays a short example of each.",
+     "minutes": 10
     },
     {
      "id": "GENRE.2.11",
@@ -381,7 +406,8 @@
       "Hockman 2013, '2.3; 3.1', pp. 27-108"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: put twelve events from 1979 to 2000 in order and pick each one's source; code scores order and source separately."
+     "interaction": "C-TIMELINE + C-QUIZ: put twelve events from 1979 to 2000 in order and pick each one's source; code scores order and source separately.",
+     "minutes": 15
     }
    ]
   },
@@ -401,7 +427,8 @@
       "Câmara 2016, '1.4 History', pp. 3-9"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: drag soul-jazz, hard bop and funk onto a family tree and place the 1967 record; code checks the links and date against the study."
+     "interaction": "C-TIMELINE: drag soul-jazz, hard bop and funk onto a family tree and place the 1967 record; code checks the links and date against the study.",
+     "minutes": 10
     },
     {
      "id": "GENRE.3.02",
@@ -416,7 +443,8 @@
       "Câmara 2016, '1.4 History', pp. 3-9"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 1967 and 1970 James Brown records on the timeline and say what each is named as starting; code checks against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1967 and 1970 James Brown records on the timeline and say what each is named as starting; code checks against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.3.03",
@@ -430,7 +458,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', p. 34"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: match Clyde Stubblefield, Nate Fillyau and Earl Palmer to what the thesis names them for; code checks the matches and shows the page."
+     "interaction": "C-READ + C-QUIZ: match Clyde Stubblefield, Nate Fillyau and Earl Palmer to what the thesis names them for; code checks the matches and shows the page.",
+     "minutes": 10
     },
     {
      "id": "GENRE.3.04",
@@ -444,7 +473,8 @@
       "Câmara 2016, '1.5 Traits', pp. 9-11"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ABX: switch sixteenths, syncopation and swing on and off in a funk pattern, then name which trait changed by ear; code checks each answer."
+     "interaction": "C-GRID + C-ABX: switch sixteenths, syncopation and swing on and off in a funk pattern, then name which trait changed by ear; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "GENRE.3.05",
@@ -458,7 +488,8 @@
       "Câmara 2016, '1.4 History', pp. 6-9"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: add jazz-funk to the family tree from 1967 and sort records into funk or jazz-funk; code checks each against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: add jazz-funk to the family tree from 1967 and sort records into funk or jazz-funk; code checks each against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.3.06",
@@ -471,7 +502,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 8, 19"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-GRID: place the 1969 B-side on the timeline, then program the Amen pattern's hits on the grid; code checks the date and the step positions."
+     "interaction": "C-TIMELINE + C-GRID: place the 1969 B-side on the timeline, then program the Amen pattern's hits on the grid; code checks the date and the step positions.",
+     "minutes": 10
     },
     {
      "id": "GENRE.3.07",
@@ -486,7 +518,8 @@
       "Wikipedia, 'Amen break' (read for CURRICULUM.md plan as S5; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-READ + C-TIMELINE: order the decades of sampling, the fundraiser and the later recognition; code checks the order against the source."
+     "interaction": "C-READ + C-TIMELINE: order the decades of sampling, the fundraiser and the later recognition; code checks the order against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.3.08",
@@ -498,7 +531,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', p. 33"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-GRID: place the 1973 record on the timeline and add bongos to a break pattern on the grid; code checks the date and the bongo steps."
+     "interaction": "C-TIMELINE + C-GRID: place the 1973 record on the timeline and add bongos to a break pattern on the grid; code checks the date and the bongo steps.",
+     "minutes": 10
     },
     {
      "id": "GENRE.3.09",
@@ -513,7 +547,9 @@
       "Snoman 2009, ch. 15, pp. 295-296"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-TAP: pin the mid-1970s New York DJs on the map, then tap to loop a break back to back; code checks the date and your loop timing."
+     "interaction": "C-TIMELINE + C-TAP: pin the mid-1970s New York DJs on the map, then tap to loop a break back to back; code checks the date and your loop timing.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "GENRE.3.10",
@@ -526,7 +562,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 5"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place 1970s reggae's 'drum and bass' mixes and the later genre name on one line; code checks both dates and shows the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place 1970s reggae's 'drum and bass' mixes and the later genre name on one line; code checks both dates and shows the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.3.11",
@@ -538,7 +575,8 @@
       "Charles 2020, Dancecult 12(1), pp. 44"
      ],
      "status": "partly",
-     "interaction": "C-MIXER + C-QUIZ: mute and unmute parts of a dub mix on the desk, then sort 'remixed' versus 'designer dub'; code checks the sort against the source."
+     "interaction": "C-MIXER + C-QUIZ: mute and unmute parts of a dub mix on the desk, then sort 'remixed' versus 'designer dub'; code checks the sort against the source.",
+     "minutes": 15
     },
     {
      "id": "GENRE.3.12",
@@ -552,7 +590,8 @@
       "Wikipedia, 'Electro (music)' (read for CURRICULUM.md plan as S7; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-TIMELINE: build a break-like drum-machine pattern on the grid and place electro at 1982 on the timeline; code checks steps and date."
+     "interaction": "C-GRID + C-TIMELINE: build a break-like drum-machine pattern on the grid and place electro at 1982 on the timeline; code checks steps and date.",
+     "minutes": 10
     },
     {
      "id": "GENRE.3.13",
@@ -570,7 +609,8 @@
       "Câmara 2016, '1.4', pp. 3-9"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: order the records and events from 1967 to 1986 and pick each one's source; code scores order and source separately."
+     "interaction": "C-TIMELINE + C-QUIZ: order the records and events from 1967 to 1986 and pick each one's source; code scores order and source separately.",
+     "minutes": 15
     }
    ]
   },
@@ -590,7 +630,8 @@
       "Snoman 2009, ch. 11, pp. 231"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place disco's fall around 1979 on the timeline and answer where its club audience went; code checks the date and answer against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place disco's fall around 1979 on the timeline and answer where its club audience went; code checks the date and answer against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.4.02",
@@ -604,7 +645,8 @@
       "Snoman 2009, ch. 11, pp. 232-233"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: pin the Warehouse and the Music Box on a Chicago map and set their dates from 1977; code checks each pin and date against the source."
+     "interaction": "C-TIMELINE: pin the Warehouse and the Music Box on a Chicago map and set their dates from 1977; code checks each pin and date against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.4.03",
@@ -618,7 +660,8 @@
       "Snoman 2009, ch. 11, pp. 232-233"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the early-1980s Chicago radio mix show on the map and timeline; code checks the date and role against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the early-1980s Chicago radio mix show on the map and timeline; code checks the date and role against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.4.04",
@@ -632,7 +675,8 @@
       "Snoman 2009, ch. 11, pp. 233-234"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 1984 release and the Trax and DJ International labels in order; code checks each date and shows the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1984 release and the Trax and DJ International labels in order; code checks each date and shows the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.4.05",
@@ -646,7 +690,8 @@
       "Hockman 2013, '2.3 UK dance origins', pp. 30-31"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-CURVE: place the 1985 acid record on the timeline, then sweep a bass synth's filter to hear the squelch; code checks the date."
+     "interaction": "C-TIMELINE + C-CURVE: place the 1985 acid record on the timeline, then sweep a bass synth's filter to hear the squelch; code checks the date.",
+     "minutes": 10
     },
     {
      "id": "GENRE.4.06",
@@ -660,7 +705,8 @@
       "Hockman 2013, '2.3 UK dance origins', p. 31"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place house's 1986 top-10 and 1987 number one on the UK timeline; code checks both dates against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place house's 1986 top-10 and 1987 number one on the UK timeline; code checks both dates against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.4.07",
@@ -672,7 +718,8 @@
       "Snoman 2009, ch. 11, pp. 235"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: mark the manual's heart-rate claim as sourced or unsourced and say why; code checks the mark against the folder's source list."
+     "interaction": "C-READ + C-QUIZ: mark the manual's heart-rate claim as sourced or unsourced and say why; code checks the mark against the folder's source list.",
+     "minutes": 10
     },
     {
      "id": "GENRE.4.08",
@@ -687,7 +734,8 @@
       "Snoman 2009, ch. 11, pp. 235-237"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: build four-on-the-floor kicks, an off-beat open hat and claps on 2 and 4; code checks every step position and plays your beat back."
+     "interaction": "C-GRID: build four-on-the-floor kicks, an off-beat open hat and claps on 2 and 4; code checks every step position and plays your beat back.",
+     "minutes": 15
     },
     {
      "id": "GENRE.4.09",
@@ -699,7 +747,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-ABX: add acoustic percussion to a slower house pattern, then tell organic house from standard house by ear; code checks tempo and answers."
+     "interaction": "C-GRID + C-ABX: add acoustic percussion to a slower house pattern, then tell organic house from standard house by ear; code checks tempo and answers.",
+     "minutes": 15
     }
    ]
   },
@@ -719,7 +768,8 @@
       "Snoman 2009, ch. 14, pp. 283"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: pin the three mid-1980s Detroit founders on the map and timeline; code checks names and dates against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: pin the three mid-1980s Detroit founders on the map and timeline; code checks names and dates against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.5.02",
@@ -733,7 +783,8 @@
       "Snoman 2009, ch. 14, pp. 283"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the Detroit radio DJ on the timeline and pick what the source says he influenced; code checks against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the Detroit radio DJ on the timeline and pick what the source says he influenced; code checks against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.5.03",
@@ -747,7 +798,8 @@
       "Snoman 2009, ch. 14, pp. 284"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: draw the 1988 compilation's route from Detroit to Britain on the map; code checks the date and shows the source."
+     "interaction": "C-TIMELINE: draw the 1988 compilation's route from Detroit to Britain on the map; code checks the date and shows the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.5.04",
@@ -761,7 +813,8 @@
       "Hockman 2013, '2.4.2 Hardcore', p. 44"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-TIMELINE: layer a synth tone over a break on the grid and place bleep at 1990 on the timeline; code checks steps and date."
+     "interaction": "C-GRID + C-TIMELINE: layer a synth tone over a break on the grid and place bleep at 1990 on the timeline; code checks steps and date.",
+     "minutes": 10
     },
     {
      "id": "GENRE.5.05",
@@ -775,7 +828,8 @@
       "Alwakeel 2009, Dancecult 1(1), pp. 7"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: pin the 1989 Sheffield label on the map and sort its later choices into albums, artists or scenes; code checks against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: pin the 1989 Sheffield label on the map and sort its later choices into albums, artists or scenes; code checks against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.5.06",
@@ -789,7 +843,8 @@
       "Snoman 2009, ch. 14, pp. 285-287"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: set a plain kick, then add percussion loops of 3, 5 and 7 steps against it; code checks loop lengths and shows where they realign."
+     "interaction": "C-GRID: set a plain kick, then add percussion loops of 3, 5 and 7 steps against it; code checks loop lengths and shows where they realign.",
+     "minutes": 15
     },
     {
      "id": "GENRE.5.07",
@@ -804,7 +859,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-ABX: send a chord stab through long delay and reverb, then pick dub techno from plain techno by ear; code checks your answers."
+     "interaction": "C-RACK + C-ABX: send a chord stab through long delay and reverb, then pick dub techno from plain techno by ear; code checks your answers.",
+     "minutes": 15
     }
    ]
   },
@@ -824,7 +880,8 @@
       "Snoman 2009, ch. 12, pp. 251-254"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-GRID: mark trance's 125-150 BPM range on the tempo ruler and set a grid beat to 137-145; code checks the range and your tempo."
+     "interaction": "C-TIMELINE + C-GRID: mark trance's 125-150 BPM range on the tempo ruler and set a grid beat to 137-145; code checks the range and your tempo.",
+     "minutes": 10
     },
     {
      "id": "GENRE.6.02",
@@ -838,7 +895,8 @@
       "Snoman 2009, ch. 12, pp. 251-252"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: highlight each claim in the chapter and mark it sourced or unsourced; code checks the marks against the chapter's citations."
+     "interaction": "C-QUIZ: highlight each claim in the chapter and mark it sourced or unsourced; code checks the marks against the chapter's citations.",
+     "minutes": 5
     },
     {
      "id": "GENRE.6.03",
@@ -854,7 +912,8 @@
       "Solberg 2014, Dancecult 6(1), pp. 61, 67-70"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: lay out a breakdown, a snare-roll build and a drop in blocks of 4 to 32 bars; code checks section lengths and plays the result."
+     "interaction": "C-ARRANGE: lay out a breakdown, a snare-roll build and a drop in blocks of 4 to 32 bars; code checks section lengths and plays the result.",
+     "minutes": 20
     },
     {
      "id": "GENRE.6.04",
@@ -866,7 +925,8 @@
       "Charles 2020, Dancecult 12(1), pp. 22-23, 29, 34"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE: pin Goa and festival sites on a world map and connect them to psytrance on the family tree; code checks each pin against the source."
+     "interaction": "C-TIMELINE: pin Goa and festival sites on a world map and connect them to psytrance on the family tree; code checks each pin against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.6.05",
@@ -880,7 +940,8 @@
       "Charles 2020, Dancecult 12(1), pp. 29"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-ABX: drag full-on and progressive onto the tempo ruler at 135-145, then tell them apart by ear; code checks range and answers."
+     "interaction": "C-TIMELINE + C-ABX: drag full-on and progressive onto the tempo ruler at 135-145, then tell them apart by ear; code checks range and answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.6.06",
@@ -894,7 +955,8 @@
       "Charles 2020, Dancecult 12(1), pp. 30, 43"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-ABX: place dark psytrance on the tempo ruler and timeline, then pick it from full-on by ear; code checks placement and answers."
+     "interaction": "C-TIMELINE + C-ABX: place dark psytrance on the tempo ruler and timeline, then pick it from full-on by ear; code checks placement and answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.6.07",
@@ -908,7 +970,8 @@
       "Charles 2020, Dancecult 12(1), pp. 30-31"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-TIMELINE: set a grid to 148-150 BPM and place forest psytrance on the ruler; code checks the tempo falls inside the stated range."
+     "interaction": "C-GRID + C-TIMELINE: set a grid to 148-150 BPM and place forest psytrance on the ruler; code checks the tempo falls inside the stated range.",
+     "minutes": 10
     },
     {
      "id": "GENRE.6.08",
@@ -923,7 +986,8 @@
       "Charles 2020, Dancecult 12(1), pp. 33-35"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort tags like 'morning forest' and 'tundra' into genre, time or place modifiers; code checks each against the source's examples."
+     "interaction": "C-READ + C-QUIZ: sort tags like 'morning forest' and 'tundra' into genre, time or place modifiers; code checks each against the source's examples.",
+     "minutes": 10
     },
     {
      "id": "GENRE.6.09",
@@ -937,7 +1001,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-QUIZ: place Suomisaundi and Zenonesque on the psytrance family tree and hear a short example of each; code checks placements against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place Suomisaundi and Zenonesque on the psytrance family tree and hear a short example of each; code checks placements against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.6.10",
@@ -951,7 +1016,8 @@
       "Solberg 2014, Dancecult 6(1), pp. 61, 67-70"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-QUIZ: add uplifters, drum rolls, filter sweeps and a bass cut to a build and name each; code checks names, and notes this is analysis, not listener data."
+     "interaction": "C-ARRANGE + C-QUIZ: add uplifters, drum rolls, filter sweeps and a bass cut to a build and name each; code checks names, and notes this is analysis, not listener data.",
+     "minutes": 15
     },
     {
      "id": "GENRE.6.11",
@@ -966,7 +1032,8 @@
       "Charles 2020, Dancecult 12(1), pp. 30-31"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-ROLL: write 16 bars at 148-150 with a rolling bass; code checks tempo, bar count and bass note density; texture quality is yours to judge."
+     "interaction": "C-PROJECT + C-ROLL: write 16 bars at 148-150 with a rolling bass; code checks tempo, bar count and bass note density; texture quality is yours to judge.",
+     "minutes": 60
     }
    ]
   },
@@ -987,7 +1054,8 @@
       "Hockman 2013, '2.4.2 Hardcore', pp. 45-46"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place garage's Sunday-night roots on a London timeline with both 1992 dates; code accepts only answers that keep both sources."
+     "interaction": "C-TIMELINE + C-QUIZ: place garage's Sunday-night roots on a London timeline with both 1992 dates; code accepts only answers that keep both sources.",
+     "minutes": 10
     },
     {
      "id": "GENRE.7.02",
@@ -1001,7 +1069,8 @@
       "Snoman 2009, ch. 13, pp. 272"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 1996 remix on the timeline and name it as speed garage's start; code checks the date and shows the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1996 remix on the timeline and name it as speed garage's start; code checks the date and shows the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.7.03",
@@ -1016,7 +1085,8 @@
       "Snoman 2009, ch. 13, pp. 272-273"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: start from a four-kick garage bar and drop two kicks to make 2-step; code checks which kicks are gone and plays before and after."
+     "interaction": "C-GRID: start from a four-kick garage bar and drop two kicks to make 2-step; code checks which kicks are gone and plays before and after.",
+     "minutes": 15
     },
     {
      "id": "GENRE.7.04",
@@ -1031,7 +1101,8 @@
       "Snoman 2009, ch. 13, pp. 272"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-GRID: cut a short permitted vocal into fragments and place them on off-beats; code checks fragment lengths and positions against the grid."
+     "interaction": "C-ROLL + C-GRID: cut a short permitted vocal into fragments and place them on off-beats; code checks fragment lengths and positions against the grid.",
+     "minutes": 20
     },
     {
      "id": "GENRE.7.05",
@@ -1045,7 +1116,8 @@
       "Snoman 2009, ch. 13, pp. 273"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place garage's chart entries around 2000 on the timeline; code checks the dates against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place garage's chart entries around 2000 on the timeline; code checks the dates against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.7.06",
@@ -1060,7 +1132,8 @@
       "Wikipedia, 'UK garage; Dubstep' (read for CURRICULUM.md plan as S8; not in the folder)"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-GRID: place breakstep and dubstep on the family tree, then turn a garage beat half-time; code checks the tree and the snare position."
+     "interaction": "C-TIMELINE + C-GRID: place breakstep and dubstep on the family tree, then turn a garage beat half-time; code checks the tree and the snare position.",
+     "minutes": 10
     },
     {
      "id": "GENRE.7.07",
@@ -1074,7 +1147,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 51-54, 60-61"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: pin the south London club night, record shop and pirate station on the map with 2001-2006 dates; code checks each pin against the source."
+     "interaction": "C-TIMELINE: pin the south London club night, record shop and pirate station on the map with 2001-2006 dates; code checks each pin against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.7.08",
@@ -1088,7 +1162,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 55, 58"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: compare a spacious sub-heavy example with a busy one on the analyser and pick the spacious one by ear; code checks your answers."
+     "interaction": "C-SPECTRUM + C-ABX: compare a spacious sub-heavy example with a busy one on the analyser and pick the spacious one by ear; code checks your answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.7.09",
@@ -1103,7 +1178,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 56"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: set 140 BPM and place the snare on beat 3; code checks tempo and snare position and plays the half-time feel."
+     "interaction": "C-GRID: set 140 BPM and place the snare on beat 3; code checks tempo and snare position and plays the half-time feel.",
+     "minutes": 15
     },
     {
      "id": "GENRE.7.10",
@@ -1118,7 +1194,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 55-56"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-SPECTRUM: place the 2009-2011 split on the timeline, then compare midrange energy in two short examples; code checks the dates and shows the measured difference."
+     "interaction": "C-TIMELINE + C-SPECTRUM: place the 2009-2011 split on the timeline, then compare midrange energy in two short examples; code checks the dates and shows the measured difference.",
+     "minutes": 10
     },
     {
      "id": "GENRE.7.11",
@@ -1132,7 +1209,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 51-52, 61-64"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 2019 Discord community on the timeline and match its weekly format to the older radio culture; code checks against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 2019 Discord community on the timeline and match its weekly format to the older radio culture; code checks against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.7.12",
@@ -1146,7 +1224,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-ABX: place deep dubstep and psystep on the family tree and pick each from a short example by ear; code checks placement and answers."
+     "interaction": "C-TIMELINE + C-ABX: place deep dubstep and psystep on the family tree and pick each from a short example by ear; code checks placement and answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.7.13",
@@ -1161,7 +1240,8 @@
       "Snoman 2009, ch. 13, pp. 282"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: rebuild the manual's garage arrangement by dragging sections into order with their bar lengths; code checks order and lengths against the manual."
+     "interaction": "C-ARRANGE: rebuild the manual's garage arrangement by dragging sections into order with their bar lengths; code checks order and lengths against the manual.",
+     "minutes": 20
     },
     {
      "id": "GENRE.7.14",
@@ -1179,7 +1259,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 51-61"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: order events from 1992 to 2011 and flag the ones where sources disagree; code scores order and flags separately."
+     "interaction": "C-TIMELINE + C-QUIZ: order events from 1992 to 2011 and flag the ones where sources disagree; code scores order and flags separately.",
+     "minutes": 15
     }
    ]
   },
@@ -1202,7 +1283,8 @@
       "Snoman 2009, ch. 15, pp. 295-296"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: pin the three Bronx DJs on the map and match each to cutting breaks, building a following or beat matching; code checks against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: pin the three Bronx DJs on the map and match each to cutting breaks, building a following or beat matching; code checks against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.02",
@@ -1216,7 +1298,8 @@
       "Snoman 2009, ch. 15, pp. 296-297"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-TIMELINE: label the four elements and place the first 1979 records on the timeline; code checks the labels and date."
+     "interaction": "C-QUIZ + C-TIMELINE: label the four elements and place the first 1979 records on the timeline; code checks the labels and date.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.03",
@@ -1230,7 +1313,9 @@
       "Hockman 2013, '2.4.1 Hip hop', p. 39"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: pause and restart a looping tape to build a beat by hand; code measures how close each restart lands to the beat."
+     "interaction": "C-TAP: pause and restart a looping tape to build a beat by hand; code measures how close each restart lands to the beat.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "GENRE.8.04",
@@ -1244,7 +1329,8 @@
       "Hockman 2013, '3.1 SP-12, SP-1200 and MPC', pp. 97-99"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-GRID: place 1985-1988 pad samplers on the timeline and finger a short beat on pads; code checks dates and shows per-hit timing."
+     "interaction": "C-TIMELINE + C-GRID: place 1985-1988 pad samplers on the timeline and finger a short beat on pads; code checks dates and shows per-hit timing.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.05",
@@ -1258,7 +1344,8 @@
       "Snoman 2009, ch. 15, pp. 298"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-TIMELINE: order the court cases the manual recounts and link each to the sampling-law unit; code checks the order against the manual."
+     "interaction": "C-READ + C-TIMELINE: order the court cases the manual recounts and link each to the sampling-law unit; code checks the order against the manual.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.06",
@@ -1272,7 +1359,8 @@
       "Hockman 2013, '2.4.1 Hip hop', pp. 40-41"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: draw hip-hop's path into Britain via rare-groove nights and onward into hardcore on the family tree; code checks each link against the source."
+     "interaction": "C-TIMELINE: draw hip-hop's path into Britain via rare-groove nights and onward into hardcore on the family tree; code checks each link against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.07",
@@ -1287,7 +1375,9 @@
       "Snoman 2009, ch. 15, pp. 299-303"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-GRID: play a two-bar pattern on pads without quantize; code shows each hit's offset from the grid and keeps the feel rather than correcting it."
+     "interaction": "C-TAP + C-GRID: play a two-bar pattern on pads without quantize; code shows each hit's offset from the grid and keeps the feel rather than correcting it.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "GENRE.8.08",
@@ -1301,7 +1391,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-ABX: build a boom bap pattern, then pick boom bap and turntablism examples by ear; code checks the pattern steps and your answers."
+     "interaction": "C-GRID + C-ABX: build a boom bap pattern, then pick boom bap and turntablism examples by ear; code checks the pattern steps and your answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.8.09",
@@ -1314,7 +1405,8 @@
       "Charles 2020, Dancecult 12(1), pp. 40"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: pin Bristol on the map and place the 1991 album at the root of the trip-hop branch; code checks the date against the source."
+     "interaction": "C-TIMELINE: pin Bristol on the map and place the 1991 album at the root of the trip-hop branch; code checks the date against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.10",
@@ -1329,7 +1421,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 1994 magazine coinage of 'trip-hop' on the timeline; code checks the date and shows the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1994 magazine coinage of 'trip-hop' on the timeline; code checks the date and shows the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.11",
@@ -1344,7 +1437,8 @@
       "Snoman 2009, ch. 16, pp. 315-319"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-SPECTRUM: lower a break's bit depth and sample rate, then slow it from 100-120 BPM; code checks the settings and shows the lost highs."
+     "interaction": "C-GRID + C-SPECTRUM: lower a break's bit depth and sample rate, then slow it from 100-120 BPM; code checks the settings and shows the lost highs.",
+     "minutes": 20
     },
     {
      "id": "GENRE.8.12",
@@ -1358,7 +1452,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 1996 sample-built album on the hip-hop family tree; code checks the date and shows the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1996 sample-built album on the hip-hop family tree; code checks the date and shows the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.13",
@@ -1372,7 +1467,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE: connect hip-hop, glitch and IDM branches into abstract hip-hop at 2001-2003; code checks the links and dates against the source."
+     "interaction": "C-TIMELINE: connect hip-hop, glitch and IDM branches into abstract hip-hop at 2001-2003; code checks the links and dates against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.14",
@@ -1386,7 +1482,9 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2"
      ],
      "status": "partly",
-     "interaction": "C-TAP + C-QUIZ: play a loose, off-grid pattern and see its timing measured, then mark the report's influence claim as unchecked; code checks the mark."
+     "interaction": "C-TAP + C-QUIZ: play a loose, off-grid pattern and see its timing measured, then mark the report's influence claim as unchecked; code checks the mark.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "GENRE.8.15",
@@ -1400,7 +1498,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 5"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: pin the LA club night and label, and tag each as 'AI report only'; code checks dates and tags against the source list."
+     "interaction": "C-TIMELINE + C-QUIZ: pin the LA club night and label, and tag each as 'AI report only'; code checks dates and tags against the source list.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.16",
@@ -1416,7 +1515,8 @@
       "Gilbert 2009, Dancecult 1(1), pp. 119"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place 'wonky' at 2008 and the 2009 symposium, marking which source gives each; code checks dates and source tags."
+     "interaction": "C-TIMELINE + C-QUIZ: place 'wonky' at 2008 and the 2009 symposium, marking which source gives each; code checks dates and source tags.",
+     "minutes": 10
     },
     {
      "id": "GENRE.8.17",
@@ -1434,7 +1534,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-5"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: order events from 1973 to 2008 and mark which rest on the AI-written report; code scores order and marks separately."
+     "interaction": "C-TIMELINE + C-QUIZ: order events from 1973 to 2008 and mark which rest on the AI-written report; code scores order and marks separately.",
+     "minutes": 15
     }
    ]
   },
@@ -1454,7 +1555,8 @@
       "Snoman 2009, ch. 17, pp. 329"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the naming of ambient music in the late 1970s at the root of the ambient tree; code checks the date against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the naming of ambient music in the late 1970s at the root of the ambient tree; code checks the date against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.9.02",
@@ -1468,7 +1570,8 @@
       "Snoman 2009, ch. 17, pp. 329-330"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: lay out an early-1990s rave floor plan and place the chill-out room; code checks the answer and shows the source."
+     "interaction": "C-TIMELINE + C-QUIZ: lay out an early-1990s rave floor plan and place the chill-out room; code checks the answer and shows the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.9.03",
@@ -1482,7 +1585,8 @@
       "Snoman 2009, ch. 17, pp. 330"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: branch ambient's subgenres from 1992 and place the beach-bar series by 2000; code checks each branch and date against the source."
+     "interaction": "C-TIMELINE: branch ambient's subgenres from 1992 and place the beach-bar series by 2000; code checks each branch and date against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.9.04",
@@ -1496,7 +1600,8 @@
       "Alwakeel 2009, Dancecult 1(1), pp. 2-5"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 1992 listening series on the timeline and sort it as listening or dancing music; code checks against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1992 listening series on the timeline and sort it as listening or dancing music; code checks against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.9.05",
@@ -1510,7 +1615,8 @@
       "Snoman 2009, ch. 17, pp. 331-333"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: build a slow, sparse ambient pattern with plenty of empty steps; code checks tempo and hit density against the manual's description."
+     "interaction": "C-GRID: build a slow, sparse ambient pattern with plenty of empty steps; code checks tempo and hit density against the manual's description.",
+     "minutes": 15
     },
     {
      "id": "GENRE.9.06",
@@ -1525,7 +1631,8 @@
       "Snoman 2009, ch. 17, pp. 344-345"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: mark the sections of a short chill-out example on its listening map; code checks your marks against the manual's outline."
+     "interaction": "C-ARRANGE: mark the sections of a short chill-out example on its listening map; code checks your marks against the manual's outline.",
+     "minutes": 20
     },
     {
      "id": "GENRE.9.07",
@@ -1539,7 +1646,8 @@
       "Charles 2020, Dancecult 12(1), pp. 35-36"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-ABX: place psybient, psydub, psybreaks and psybass on the tree and pick each from a short example; code checks placement and answers."
+     "interaction": "C-TIMELINE + C-ABX: place psybient, psydub, psybreaks and psybass on the tree and pick each from a short example; code checks placement and answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.9.08",
@@ -1554,7 +1662,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: tag each psybient act and label from the Tipper report as 'unchecked inference' or 'sourced'; code checks the tags against the report."
+     "interaction": "C-QUIZ: tag each psybient act and label from the Tipper report as 'unchecked inference' or 'sourced'; code checks the tags against the report.",
+     "minutes": 10
     },
     {
      "id": "GENRE.9.09",
@@ -1568,7 +1677,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-ABX: place space ambient, drone and Berlin school on the tree and hear a short example of each; code checks placements against the source."
+     "interaction": "C-TIMELINE + C-ABX: place space ambient, drone and Berlin school on the tree and hear a short example of each; code checks placements against the source.",
+     "minutes": 15
     },
     {
      "id": "GENRE.9.10",
@@ -1582,7 +1692,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-ABX: place organic downtempo, folktronica and fourth world on the tree and match each to a short example; code checks your answers."
+     "interaction": "C-TIMELINE + C-ABX: place organic downtempo, folktronica and fourth world on the tree and match each to a short example; code checks your answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.9.11",
@@ -1596,7 +1707,8 @@
       "Snoman 2009, ch. 17, pp. 331-345"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-GRID: write 32 bars of chill-out with slow drums and room for texture; code checks tempo, bar count and hit density; mood is yours to judge."
+     "interaction": "C-PROJECT + C-GRID: write 32 bars of chill-out with slow drums and room for texture; code checks tempo, bar count and hit density; mood is yours to judge.",
+     "minutes": 60
     }
    ]
   },
@@ -1616,7 +1728,8 @@
       "Hockman 2013, '1 Introduction', pp. 1-4"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the thesis's scope and answer how many tracks and labels it covers; code checks the figures against the thesis."
+     "interaction": "C-READ + C-QUIZ: read the thesis's scope and answer how many tracks and labels it covers; code checks the figures against the thesis.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.02",
@@ -1630,7 +1743,8 @@
       "Hockman 2013, '2.2 Overview', pp. 22-27"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: rebuild the thesis's two genre charts by dragging strands onto branches from 1988; code checks each branch against the charts."
+     "interaction": "C-TIMELINE: rebuild the thesis's two genre charts by dragging strands onto branches from 1988; code checks each branch against the charts.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.03",
@@ -1644,7 +1758,8 @@
       "Hockman 2013, '2.3 UK dance origins', pp. 27-28"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place Caribbean sound-system culture at a root of the UK breakbeat tree; code checks the link and shows the thesis page."
+     "interaction": "C-TIMELINE + C-QUIZ: place Caribbean sound-system culture at a root of the UK breakbeat tree; code checks the link and shows the thesis page.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.04",
@@ -1659,7 +1774,8 @@
       "Hockman 2013, '2.4.3.3 Ragga jungle', pp. 57-58"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: order pirate radio from 1964 to land-based FM pirates and jungle's own stations; code checks the order against the source."
+     "interaction": "C-TIMELINE: order pirate radio from 1964 to land-based FM pirates and jungle's own stations; code checks the order against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.05",
@@ -1673,7 +1789,8 @@
       "Hockman 2013, '2.4.2 Hardcore', pp. 42-44"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-GRID: pin the 1989 Hackney label, place its 1992 chart hit, and speed a break to 120-130 BPM; code checks dates and tempo."
+     "interaction": "C-TIMELINE + C-GRID: pin the 1989 Hackney label, place its 1992 chart hit, and speed a break to 120-130 BPM; code checks dates and tempo.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.06",
@@ -1687,7 +1804,8 @@
       "Hockman 2013, '2.4.2 Hardcore', p. 44"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-ABX: place hip house and bleep breakbeat on the tree and tell them apart by ear; code checks placements and answers."
+     "interaction": "C-TIMELINE + C-ABX: place hip house and bleep breakbeat on the tree and tell them apart by ear; code checks placements and answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.10.07",
@@ -1701,7 +1819,8 @@
       "Hockman 2013, '2.4.2 Hardcore', pp. 45-46"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: play a record at 33 then 45 rpm and work out how much faster the break gets; code checks your figure."
+     "interaction": "C-ABX + C-QUIZ: play a record at 33 then 45 rpm and work out how much faster the break gets; code checks your figure.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.08",
@@ -1715,7 +1834,8 @@
       "Hockman 2013, '2.4.2 Hardcore', pp. 46-47"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: pin Reinforced and Moving Shadow on the map with their founding years around 1990; code checks each against the thesis."
+     "interaction": "C-TIMELINE: pin Reinforced and Moving Shadow on the map with their founding years around 1990; code checks each against the thesis.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.09",
@@ -1729,7 +1849,8 @@
       "Hockman 2013, '2.4.2 Hardcore', pp. 47-50"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: pin Bristol and Manchester acts on the map and place their 1988-1992 records; code checks each date against the thesis."
+     "interaction": "C-TIMELINE: pin Bristol and Manchester acts on the map and place their 1988-1992 records; code checks each date against the thesis.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.10",
@@ -1743,7 +1864,8 @@
       "Hockman 2013, '2.4.2 Hardcore', pp. 48-50"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place hardcore's 1991-92 chart entries on the timeline; code checks the dates against the thesis."
+     "interaction": "C-TIMELINE + C-QUIZ: place hardcore's 1991-92 chart entries on the timeline; code checks the dates against the thesis.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.11",
@@ -1758,7 +1880,8 @@
       "Hockman 2013, '2.4.3.1 Darkside', p. 55"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-ABX: split the 1992 branch into happy and dark, then sort short examples by ear; code checks the split and your answers."
+     "interaction": "C-TIMELINE + C-ABX: split the 1992 branch into happy and dark, then sort short examples by ear; code checks the split and your answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.10.12",
@@ -1772,7 +1895,8 @@
       "Hockman 2013, '2.4.3 Jungle', pp. 50-52"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-QUIZ: pitch a vocal up to hear the 'chipmunk' effect, then order the hits and the magazine backlash; code checks the order."
+     "interaction": "C-RACK + C-QUIZ: pitch a vocal up to hear the 'chipmunk' effect, then order the hits and the magazine backlash; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.13",
@@ -1788,7 +1912,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 5"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: raise a break from 155 to 168 BPM and set bass and pads to half-time; code checks tempo and that the bass moves at half speed."
+     "interaction": "C-GRID: raise a break from 155 to 168 BPM and set bass and pads to half-time; code checks tempo and that the bass moves at half speed.",
+     "minutes": 15
     },
     {
      "id": "GENRE.10.14",
@@ -1802,7 +1927,8 @@
       "Hockman 2013, '2.4.3.1 Darkside', p. 55"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-ABX: place 1992-93 darkside records on the tree and pick a dark example from a happy one by ear; code checks placement and answers."
+     "interaction": "C-TIMELINE + C-ABX: place 1992-93 darkside records on the tree and pick a dark example from a happy one by ear; code checks placement and answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.10.15",
@@ -1816,7 +1942,8 @@
       "Hockman 2013, '2.4.3.2 Jump up and hardstep', pp. 56-57"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place jump-up and hardstep at 1993-94 and answer how many copies one record sold; code checks the date and figure."
+     "interaction": "C-TIMELINE + C-QUIZ: place jump-up and hardstep at 1993-94 and answer how many copies one record sold; code checks the date and figure.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.16",
@@ -1830,7 +1957,8 @@
       "Hockman 2013, '2.4.3.3 Ragga jungle', pp. 57-61"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place ragga jungle's 1994 chart entries and match quoted views in the dispute to their sides; code checks against the thesis."
+     "interaction": "C-TIMELINE + C-QUIZ: place ragga jungle's 1994 chart entries and match quoted views in the dispute to their sides; code checks against the thesis.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.17",
@@ -1846,7 +1974,8 @@
       "Hockman 2013, '2.4.4 Drum and bass', p. 61"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: slide the name 'drum and bass' from 1994 to dominance by 1996 on the timeline; code checks both dates against the thesis."
+     "interaction": "C-TIMELINE: slide the name 'drum and bass' from 1994 to dominance by 1996 on the timeline; code checks both dates against the thesis.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.18",
@@ -1860,7 +1989,8 @@
       "Hockman 2013, '2.4.4.1 Atmospheric', pp. 62-67"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-ABX: place atmospheric drum and bass from 1993 with its club night and label, then hear a pad-heavy example; code checks dates."
+     "interaction": "C-TIMELINE + C-ABX: place atmospheric drum and bass from 1993 with its club night and label, then hear a pad-heavy example; code checks dates.",
+     "minutes": 15
     },
     {
      "id": "GENRE.10.19",
@@ -1874,7 +2004,8 @@
       "Hockman 2013, '2.4.4.1 Atmospheric', pp. 67-70"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 1995-96 major-label deals and albums on the timeline; code checks the dates against the thesis."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1995-96 major-label deals and albums on the timeline; code checks the dates against the thesis.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.20",
@@ -1888,7 +2019,8 @@
       "Hockman 2013, '2.4.4.2 Bristol', p. 71"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: pin Bristol labels on the map and place the 1997 Mercury Prize win; code checks the date against the thesis."
+     "interaction": "C-TIMELINE: pin Bristol labels on the map and place the 1997 Mercury Prize win; code checks the date against the thesis.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.21",
@@ -1902,7 +2034,8 @@
       "Hockman 2013, '2.4.4.3 Techstep', pp. 72-75"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-ABX: place techstep at 1995-96 and pick a darker, distorted example by ear; code checks the date and your answers."
+     "interaction": "C-TIMELINE + C-ABX: place techstep at 1995-96 and pick a darker, distorted example by ear; code checks the date and your answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.10.22",
@@ -1917,7 +2050,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 13-15"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: branch neurofunk, liquid and drumfunk off the post-1996 tree; code checks each branch against the source and plays a short example."
+     "interaction": "C-TIMELINE: branch neurofunk, liquid and drumfunk off the post-1996 tree; code checks each branch against the source and plays a short example.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.23",
@@ -1931,7 +2065,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 13-15"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-TIMELINE: chop and re-edit a break across the grid, then place drumfunk in the mid-2000s; code checks your edits and the date."
+     "interaction": "C-GRID + C-TIMELINE: chop and re-edit a break across the grid, then place drumfunk in the mid-2000s; code checks your edits and the date.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.24",
@@ -1945,7 +2080,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 2-5"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ABX: turn a busy break into a simple two-step beat, then tell the two apart by ear; code checks the pattern and your answers."
+     "interaction": "C-GRID + C-ABX: turn a busy break into a simple two-step beat, then tell the two apart by ear; code checks the pattern and your answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.10.25",
@@ -1959,7 +2095,8 @@
       "Christodoulou 2011, Dancecult 3(1), pp. 44-50"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the scholar's reading of jungle's bass and London, then mark it as interpretation or measurement; code checks the mark."
+     "interaction": "C-READ + C-QUIZ: read the scholar's reading of jungle's bass and London, then mark it as interpretation or measurement; code checks the mark.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.26",
@@ -1973,7 +2110,8 @@
       "Snoman 2009, ch. 18, pp. 349-352"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: set snares on 2 and 4, move the kick around them and layer percussion; code checks the snare steps and plays your beat."
+     "interaction": "C-GRID: set snares on 2 and 4, move the kick around them and layer percussion; code checks the snare steps and plays your beat.",
+     "minutes": 15
     },
     {
      "id": "GENRE.10.27",
@@ -1988,7 +2126,8 @@
       "Snoman 2009, ch. 18, pp. 357"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: drag sections into the manual's drum and bass outline with bar lengths; code checks order and lengths against the manual."
+     "interaction": "C-ARRANGE: drag sections into the manual's drum and bass outline with bar lengths; code checks order and lengths against the manual.",
+     "minutes": 20
     },
     {
      "id": "GENRE.10.28",
@@ -2002,7 +2141,8 @@
       "Hockman 2013, '3.2 Breakbeat usage', pp. 108-111"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: fit a break into a short sample-time limit by chopping it; code checks the chops fit the limit, then quizzes why producers did this."
+     "interaction": "C-GRID + C-QUIZ: fit a break into a short sample-time limit by chopping it; code checks the chops fit the limit, then quizzes why producers did this.",
+     "minutes": 10
     },
     {
      "id": "GENRE.10.29",
@@ -2016,7 +2156,8 @@
       "Hockman 2013, '2.4.4 Summary', p. 75"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-ABX: place sambass, minimal and autonomic on the tree as names the thesis only mentions; hear a short example; code checks placement."
+     "interaction": "C-TIMELINE + C-ABX: place sambass, minimal and autonomic on the tree as names the thesis only mentions; hear a short example; code checks placement.",
+     "minutes": 15
     },
     {
      "id": "GENRE.10.30",
@@ -2033,7 +2174,8 @@
       "Hockman 2013, '2.2-2.4.4', pp. 22-75"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place twenty events from 1988 to 1997 and pick each one's page in the thesis; code scores order and page separately."
+     "interaction": "C-TIMELINE + C-QUIZ: place twenty events from 1988 to 1997 and pick each one's page in the thesis; code scores order and page separately.",
+     "minutes": 15
     }
    ]
   },
@@ -2056,7 +2198,8 @@
       "Wikipedia, 'Breakbeat' (read for CURRICULUM.md plan as S2; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-QUIZ: pin Orlando on the map and place its breaks scene with both disputed start dates; code accepts answers that keep both."
+     "interaction": "C-TIMELINE + C-QUIZ: pin Orlando on the map and place its breaks scene with both disputed start dates; code accepts answers that keep both.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.02",
@@ -2071,7 +2214,8 @@
       "Wikipedia, 'Big beat' (read for CURRICULUM.md plan as S3; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-TIMELINE: add distortion to a break at 100-140 BPM and place big beat in the mid-1990s; code checks tempo range and date."
+     "interaction": "C-GRID + C-TIMELINE: add distortion to a break at 100-140 BPM and place big beat in the mid-1990s; code checks tempo range and date.",
+     "minutes": 20
     },
     {
      "id": "GENRE.11.03",
@@ -2085,7 +2229,8 @@
       "Wikipedia, 'people and labels' (read for CURRICULUM.md plan as S9; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-QUIZ: pin the late-1990s London label and link the two acts' members on the family tree; code checks the links against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: pin the late-1990s London label and link the two acts' members on the family tree; code checks the links against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.04",
@@ -2100,7 +2245,8 @@
       "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 9"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-QUIZ: pin the London bar night and place both 1996 and 1998 dates and both naming claims; code accepts only answers keeping both."
+     "interaction": "C-TIMELINE + C-QUIZ: pin the London bar night and place both 1996 and 1998 dates and both naming claims; code accepts only answers keeping both.",
+     "minutes": 5
     },
     {
      "id": "GENRE.11.05",
@@ -2114,7 +2260,8 @@
       "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-QUIZ: place the two 1998 compilations and mark the label as disputed; code checks the date and the disputed flag."
+     "interaction": "C-TIMELINE + C-QUIZ: place the two 1998 compilations and mark the label as disputed; code checks the date and the disputed flag.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.06",
@@ -2129,7 +2276,8 @@
       "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-ABX: switch between a big beat and a nu-skool pattern with a dominant bass line and name what changed; code checks your answers."
+     "interaction": "C-GRID + C-ABX: switch between a big beat and a nu-skool pattern with a dominant bass line and name what changed; code checks your answers.",
+     "minutes": 20
     },
     {
      "id": "GENRE.11.07",
@@ -2144,7 +2292,8 @@
       "Wikipedia, 'Nu skool breaks; Breakbeat; Big beat; UK garage' (read for CURRICULUM.md plan as S1-S3, S8; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-GRID: drag big beat, nu-skool, garage and breaks overall onto the tempo ruler; code checks each range and plays a short example."
+     "interaction": "C-TIMELINE + C-GRID: drag big beat, nu-skool, garage and breaks overall onto the tempo ruler; code checks each range and plays a short example.",
+     "minutes": 20
     },
     {
      "id": "GENRE.11.08",
@@ -2158,7 +2307,8 @@
       "Wikipedia, 'Nu skool breaks; labels' (read for CURRICULUM.md plan as S1, S9; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE: place several breaks labels founded from 1993 to 1998 in order; code checks each year against the source."
+     "interaction": "C-TIMELINE: place several breaks labels founded from 1993 to 1998 in order; code checks each year against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.09",
@@ -2172,7 +2322,8 @@
       "Wikipedia, 'people and labels' (read for CURRICULUM.md plan as S9; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-QUIZ: place the radio show, magazine and mix series on 1999-2004; code checks the dates against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the radio show, magazine and mix series on 1999-2004; code checks the dates against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.10",
@@ -2188,7 +2339,8 @@
       "Snoman 2009, ch. 13, pp. 273"
      ],
      "status": "partly",
-     "interaction": "C-GRID: blend a 2-step garage pattern with a breaks pattern step by step; code checks kick and snare positions against both reference patterns."
+     "interaction": "C-GRID: blend a 2-step garage pattern with a breaks pattern step by step; code checks kick and snare positions against both reference patterns.",
+     "minutes": 15
     },
     {
      "id": "GENRE.11.11",
@@ -2202,7 +2354,8 @@
       "Wikipedia, 'Breakbeat' (read for CURRICULUM.md plan as S2; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-ABX: place progressive breaks around 1999 on the tree and pick it by ear from plain breaks; code checks placement and answers."
+     "interaction": "C-TIMELINE + C-ABX: place progressive breaks around 1999 on the tree and pick it by ear from plain breaks; code checks placement and answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.11.12",
@@ -2216,7 +2369,8 @@
       "Wikipedia, 'people and labels' (read for CURRICULUM.md plan as S9; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-QUIZ + C-TIMELINE: plot breaks acts' 2000-2004 UK chart positions on a small chart drawn by code; code checks your reading of where most entries sat."
+     "interaction": "C-QUIZ + C-TIMELINE: plot breaks acts' 2000-2004 UK chart positions on a small chart drawn by code; code checks your reading of where most entries sat.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.13",
@@ -2230,7 +2384,8 @@
       "Wikipedia, 'Nu skool breaks; people and labels' (read for CURRICULUM.md plan as S1, S9; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE: place the breakbeat awards from 2001 to at least 2015; code checks the dates and marks the end date as open."
+     "interaction": "C-TIMELINE: place the breakbeat awards from 2001 to at least 2015; code checks the dates and marks the end date as open.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.14",
@@ -2244,7 +2399,8 @@
       "Wikipedia, 'Breakbeat; people and labels' (read for CURRICULUM.md plan as S2, S9; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE: pin the Australian, Andalusian and US South breaks scenes on the world map; code checks each pin against the source."
+     "interaction": "C-TIMELINE: pin the Australian, Andalusian and US South breaks scenes on the world map; code checks each pin against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.15",
@@ -2258,7 +2414,8 @@
       "Wikipedia, 'people and labels' (read for CURRICULUM.md plan as S9; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-READ + C-QUIZ: list possible reasons breaks faded and mark each as unanswered by the read sources; code checks that none is marked proven."
+     "interaction": "C-READ + C-QUIZ: list possible reasons breaks faded and mark each as unanswered by the read sources; code checks that none is marked proven.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.16",
@@ -2274,7 +2431,8 @@
       "Wikipedia, 'Dubstep' (read for CURRICULUM.md plan as S8; not in the folder)"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE: place dubstep's growth from garage beside breaks on a London timeline; code checks the overlap against the source."
+     "interaction": "C-TIMELINE: place dubstep's growth from garage beside breaks on a London timeline; code checks the overlap against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.17",
@@ -2288,7 +2446,8 @@
       "Wikipedia, 'people and labels' (read for CURRICULUM.md plan as S9; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-QUIZ: drag named breaks artists' post-2008 moves onto the family tree; code checks each move against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: drag named breaks artists' post-2008 moves onto the family tree; code checks each move against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.18",
@@ -2302,7 +2461,8 @@
       "Wikipedia, 'Breakbeat hardcore; Breakbeat; Florida breaks' (read for CURRICULUM.md plan as S2, S4, S6; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-ABX: rebuild a break in a hardcore and a pop context, then spot the break in short examples by ear; code checks steps and answers."
+     "interaction": "C-GRID + C-ABX: rebuild a break in a hardcore and a pop context, then spot the break in short examples by ear; code checks steps and answers.",
+     "minutes": 20
     },
     {
      "id": "GENRE.11.19",
@@ -2317,7 +2477,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "partly",
-     "interaction": "C-GRID: build a breakbeat pattern at a psychill tempo under a pad; code checks the tempo and the break's kick and snare steps."
+     "interaction": "C-GRID: build a breakbeat pattern at a psychill tempo under a pad; code checks the tempo and the break's kick and snare steps.",
+     "minutes": 15
     },
     {
      "id": "GENRE.11.20",
@@ -2331,7 +2492,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-ABX: place tech-funk, acid breaks and electro breaks on the breaks tree and match each to a short example; code checks answers."
+     "interaction": "C-TIMELINE + C-ABX: place tech-funk, acid breaks and electro breaks on the breaks tree and match each to a short example; code checks answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.11.21",
@@ -2346,7 +2508,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-ABX: place nu-funk, funky breaks and ghetto funk on the tree and match each to a short example; code checks answers."
+     "interaction": "C-TIMELINE + C-ABX: place nu-funk, funky breaks and ghetto funk on the tree and match each to a short example; code checks answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.11.22",
@@ -2360,7 +2523,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-GRID: pin broken beat in London and build a broken rhythm on the grid; code checks placement and plays your pattern."
+     "interaction": "C-TIMELINE + C-GRID: pin broken beat in London and build a broken rhythm on the grid; code checks placement and plays your pattern.",
+     "minutes": 10
     },
     {
      "id": "GENRE.11.23",
@@ -2377,7 +2541,8 @@
       "Hockman and Davies 2015, pp. 1"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-QUIZ: order twelve events from 1969 to 2015 and give each a source and a 'how sure' level; code scores all three."
+     "interaction": "C-TIMELINE + C-QUIZ: order twelve events from 1969 to 2015 and give each a source and a 'how sure' level; code scores all three.",
+     "minutes": 15
     }
    ]
   },
@@ -2399,7 +2564,8 @@
       "Alwakeel 2009, Dancecult 1(1), pp. 2, 5"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 1993 online group on the timeline and match makers' quoted reactions to the name; code checks against the source."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1993 online group on the timeline and match makers' quoted reactions to the name; code checks against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.12.02",
@@ -2413,7 +2579,8 @@
       "Alwakeel 2009, Dancecult 1(1), pp. 2-5"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: place the eight Sheffield albums from 1992 to 1994 in order; code checks the order and dates against the source."
+     "interaction": "C-TIMELINE: place the eight Sheffield albums from 1992 to 1994 in order; code checks the order and dates against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.12.03",
@@ -2427,7 +2594,8 @@
       "Alwakeel 2009, Dancecult 1(1), pp. 2, 5-6"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the label's words and mark the writer's reading as 'the label said' or 'the writer interprets'; code checks the marks."
+     "interaction": "C-READ + C-QUIZ: read the label's words and mark the writer's reading as 'the label said' or 'the writer interprets'; code checks the marks.",
+     "minutes": 10
     },
     {
      "id": "GENRE.12.04",
@@ -2441,7 +2609,8 @@
       "Alwakeel 2009, Dancecult 1(1), pp. 7"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: sort label actions into 'built brand loyalty' or 'built scene loyalty'; code checks each against the source."
+     "interaction": "C-QUIZ: sort label actions into 'built brand loyalty' or 'built scene loyalty'; code checks each against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.12.05",
@@ -2453,7 +2622,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place the damaged-CD work and the German group's albums, tagging each 'AI report only'; code checks dates and tags."
+     "interaction": "C-TIMELINE + C-QUIZ: place the damaged-CD work and the German group's albums, tagging each 'AI report only'; code checks dates and tags.",
+     "minutes": 10
     },
     {
      "id": "GENRE.12.06",
@@ -2467,7 +2637,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 2000 compilation series and tag the naming claim as from the report; code checks the date and tag."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 2000 compilation series and tag the naming claim as from the report; code checks the date and tag.",
+     "minutes": 10
     },
     {
      "id": "GENRE.12.07",
@@ -2481,7 +2652,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2, 11"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-TIMELINE: place the 2000 essay on the timeline and mark whether you have read the essay itself; code checks the date."
+     "interaction": "C-READ + C-TIMELINE: place the 2000 essay on the timeline and mark whether you have read the essay itself; code checks the date.",
+     "minutes": 10
     },
     {
      "id": "GENRE.12.08",
@@ -2495,7 +2667,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM + C-QUIZ: hear sine tones and digital errors on the analyser, then tag the named artists as 'report only'; code checks the tags."
+     "interaction": "C-SPECTRUM + C-QUIZ: hear sine tones and digital errors on the analyser, then tag the named artists as 'report only'; code checks the tags.",
+     "minutes": 10
     },
     {
      "id": "GENRE.12.09",
@@ -2510,7 +2683,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-METER + C-ABX: find the quietest and shortest sounds you can hear in a microsound example; code measures level and length of what you marked."
+     "interaction": "C-METER + C-ABX: find the quietest and shortest sounds you can hear in a microsound example; code measures level and length of what you marked.",
+     "minutes": 15
     },
     {
      "id": "GENRE.12.10",
@@ -2525,7 +2699,8 @@
       "Hockman 2013, '3.2 Breakbeat usage', p. 110"
      ],
      "status": "partly",
-     "interaction": "C-GRID: edit a break into fast drill 'n' bass rolls and stutters; code checks edit density and tags the thesis mention as brief."
+     "interaction": "C-GRID: edit a break into fast drill 'n' bass rolls and stutters; code checks edit density and tags the thesis mention as brief.",
+     "minutes": 10
     },
     {
      "id": "GENRE.12.11",
@@ -2539,7 +2714,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-ABX: place braindance on the family tree and pick a short example by ear; code checks placement and answers."
+     "interaction": "C-TIMELINE + C-ABX: place braindance on the family tree and pick a short example by ear; code checks placement and answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.12.12",
@@ -2554,7 +2730,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-ABX: add a stutter, buffer repeat, bit reduction or cut to a loop and name each by ear; code checks your answers."
+     "interaction": "C-RACK + C-ABX: add a stutter, buffer repeat, bit reduction or cut to a loop and name each by ear; code checks your answers.",
+     "minutes": 20
     },
     {
      "id": "GENRE.12.13",
@@ -2568,7 +2745,8 @@
       "Ratcliffe 2014, Dancecult 6(1), pp. 98-99"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-QUIZ: transform a sample step by step until its source is unrecognisable, then sort it into the typology's fourth kind; code checks the sort."
+     "interaction": "C-RACK + C-QUIZ: transform a sample step by step until its source is unrecognisable, then sort it into the typology's fourth kind; code checks the sort.",
+     "minutes": 10
     },
     {
      "id": "GENRE.12.14",
@@ -2585,7 +2763,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-2"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: sort claims into 'checked, Dancecult article' and 'unchecked, AI report'; code scores each against the source list."
+     "interaction": "C-QUIZ: sort claims into 'checked, Dancecult article' and 'unchecked, AI report'; code scores each against the source list.",
+     "minutes": 15
     }
    ]
   },
@@ -2608,7 +2787,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-4, 10"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: sort descriptions into the early-2000s or the later 100-115 BPM meaning of glitch-hop; code checks each and marks it unchecked."
+     "interaction": "C-TIMELINE + C-QUIZ: sort descriptions into the early-2000s or the later 100-115 BPM meaning of glitch-hop; code checks each and marks it unchecked.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.02",
@@ -2622,7 +2802,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-3"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE: pin German and other European acts around 2000, each tagged 'AI report only'; code checks pins and tags against the report."
+     "interaction": "C-TIMELINE: pin German and other European acts around 2000, each tagged 'AI report only'; code checks pins and tags against the report.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.03",
@@ -2636,7 +2817,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 4"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 2005 release and mark the naming claim as 'report says, artist's site cited'; code checks the mark."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 2005 release and mark the naming claim as 'report says, artist's site cited'; code checks the mark.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.04",
@@ -2650,7 +2832,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 4"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-TIMELINE: build a loop from recorded everyday sounds and place the 2007 album on the timeline; code checks the date."
+     "interaction": "C-RACK + C-TIMELINE: build a loop from recorded everyday sounds and place the 2007 album on the timeline; code checks the date.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.05",
@@ -2664,7 +2847,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 5"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE: link the LA club and label as a parallel branch on the glitch-hop tree; code checks the link against the report."
+     "interaction": "C-TIMELINE: link the LA club and label as a parallel branch on the glitch-hop tree; code checks the link against the report.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.06",
@@ -2678,7 +2862,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 5"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 2006 group and its 2010 album on the timeline, tagged as report-sourced; code checks dates and tags."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 2006 group and its 2010 album on the timeline, tagged as report-sourced; code checks dates and tags.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.07",
@@ -2692,7 +2877,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 8-9"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE: place four labels from 2002 to 2015 in order; code checks each against the report and marks them unchecked."
+     "interaction": "C-TIMELINE: place four labels from 2002 to 2015 in order; code checks each against the report and marks them unchecked.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.08",
@@ -2706,7 +2892,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 8-9"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE: pin Canadian and US festivals from 1999 on the map; code checks each pin and year against the report."
+     "interaction": "C-TIMELINE: pin Canadian and US festivals from 1999 on the map; code checks each pin and year against the report.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.09",
@@ -2721,7 +2908,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 8-9"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: sort statements about the speaker maker into 'maker's view' or 'independent fact'; code checks each against the report."
+     "interaction": "C-QUIZ: sort statements about the speaker maker into 'maker's view' or 'independent fact'; code checks each against the report.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.10",
@@ -2735,7 +2923,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 10"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-GRID: place neurohop around 2011-12 and halftime after it, then build a halftime beat; code checks dates and snare position."
+     "interaction": "C-TIMELINE + C-GRID: place neurohop around 2011-12 and halftime after it, then build a halftime beat; code checks dates and snare position.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.11",
@@ -2749,7 +2938,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-ABX: place midtempo bass, purple sound and wave on the tree and match each to a short example; code checks answers."
+     "interaction": "C-TIMELINE + C-ABX: place midtempo bass, purple sound and wave on the tree and match each to a short example; code checks answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.13.12",
@@ -2764,7 +2954,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1, 6-7"
      ],
      "status": "partly",
-     "interaction": "C-GRID: build hip-hop drums at 90-115 BPM and add edits and stutters; code checks tempo and the position of each edit."
+     "interaction": "C-GRID: build hip-hop drums at 90-115 BPM and add edits and stutters; code checks tempo and the position of each edit.",
+     "minutes": 15
     },
     {
      "id": "GENRE.13.13",
@@ -2780,7 +2971,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-GRID: apply swing, slicing, stutters, granular texture, stepped modulation, layered bass and resampling one at a time; code checks each is applied."
+     "interaction": "C-RACK + C-GRID: apply swing, slicing, stutters, granular texture, stepped modulation, layered bass and resampling one at a time; code checks each is applied.",
+     "minutes": 20
     },
     {
      "id": "GENRE.13.14",
@@ -2794,7 +2986,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 11"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: find each of the report's three academic sources and mark it found and read, or not found; code keeps the tally."
+     "interaction": "C-READ + C-QUIZ: find each of the report's three academic sources and mark it found and read, or not found; code keeps the tally.",
+     "minutes": 10
     },
     {
      "id": "GENRE.13.15",
@@ -2810,7 +3003,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-11"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: pick three facts from this unit and enter a primary source or mark them unconfirmed; code checks each source exists in the source list."
+     "interaction": "C-QUIZ: pick three facts from this unit and enter a primary source or mark them unconfirmed; code checks each source exists in the source list.",
+     "minutes": 15
     }
    ]
   },
@@ -2832,7 +3026,8 @@
       "Charles 2020, Dancecult 12(1), pp. 35-38"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ABX: blend a psytrance texture with a dub bass and delay at a slow tempo, then pick psydub examples by ear; code checks answers."
+     "interaction": "C-RACK + C-ABX: blend a psytrance texture with a dub bass and delay at a slow tempo, then pick psydub examples by ear; code checks answers.",
+     "minutes": 15
     },
     {
      "id": "GENRE.14.02",
@@ -2847,7 +3042,8 @@
       "Charles 2020, Dancecult 12(1), pp. 44"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-QUIZ: compare a dub remix and a 'designer dub' piece and sort which was written as dub; code checks the sort against the source."
+     "interaction": "C-MIXER + C-QUIZ: compare a dub remix and a 'designer dub' piece and sort which was written as dub; code checks the sort against the source.",
+     "minutes": 15
     },
     {
      "id": "GENRE.14.03",
@@ -2861,7 +3057,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-ABX: place psybient, psybreaks and psybass on the tree and match each to its root; code checks placements and plays a short example."
+     "interaction": "C-TIMELINE + C-ABX: place psybient, psybreaks and psybass on the tree and match each to its root; code checks placements and plays a short example.",
+     "minutes": 15
     },
     {
      "id": "GENRE.14.04",
@@ -2875,7 +3072,8 @@
       "Charles 2020, Dancecult 12(1), pp. 44"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: pin the article's south-of-England psydub acts on the map; code checks each pin against the article."
+     "interaction": "C-TIMELINE: pin the article's south-of-England psydub acts on the map; code checks each pin against the article.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.05",
@@ -2890,7 +3088,8 @@
       "Charles 2020, Dancecult 12(1), pp. 40-41"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE: place two Bristol producers on a line between trip-hop and psychill; code checks positions against the source."
+     "interaction": "C-TIMELINE: place two Bristol producers on a line between trip-hop and psychill; code checks positions against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.06",
@@ -2904,7 +3103,8 @@
       "Charles 2020, Dancecult 12(1), pp. 41-42"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: sort traits into 'came from outside psytrance' or 'added to fit psy events'; code checks each against the source."
+     "interaction": "C-QUIZ: sort traits into 'came from outside psytrance' or 'added to fit psy events'; code checks each against the source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.07",
@@ -2919,7 +3119,8 @@
       "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-2"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place documented releases, the genre title, the 2024 announcement and 2025 final shows; code checks each date and source."
+     "interaction": "C-TIMELINE + C-QUIZ: place documented releases, the genre title, the 2024 announcement and 2025 final shows; code checks each date and source.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.08",
@@ -2933,7 +3134,8 @@
       "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1, 11"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: tag each influence in the report as interview-cited or inferred; code checks the tags against the report's own wording."
+     "interaction": "C-QUIZ: tag each influence in the report as interview-cited or inferred; code checks the tags against the report's own wording.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.09",
@@ -2947,7 +3149,8 @@
       "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1, 7, 9"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE: place the 2004 split release and later collaborations on the lineage map as documented links; code checks dates and sources."
+     "interaction": "C-TIMELINE: place the 2004 split release and later collaborations on the lineage map as documented links; code checks dates and sources.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.10",
@@ -2962,7 +3165,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 8-9"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-ABX: add acts from his curated line-ups from 2016 to the map and hear a short psybient or atmospheric example; code checks dates."
+     "interaction": "C-TIMELINE + C-ABX: add acts from his curated line-ups from 2016 to the map and hear a short psybient or atmospheric example; code checks dates.",
+     "minutes": 15
     },
     {
      "id": "GENRE.14.11",
@@ -2976,7 +3180,8 @@
       "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1, 10"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place the 1979 album on the lineage map as the one interview-cited influence; code checks the date and link type."
+     "interaction": "C-TIMELINE + C-QUIZ: place the 1979 album on the lineage map as the one interview-cited influence; code checks the date and link type.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.12",
@@ -2991,7 +3196,8 @@
       "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 7-8"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: add Indian classical and Asian Underground links to the map, typed 'inferred, unconfirmed'; code checks the link type."
+     "interaction": "C-TIMELINE + C-QUIZ: add Indian classical and Asian Underground links to the map, typed 'inferred, unconfirmed'; code checks the link type.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.13",
@@ -3007,7 +3213,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: link psybient acts by shared bills, choosing 'documented bill' not 'influence'; code checks the link type."
+     "interaction": "C-TIMELINE + C-QUIZ: link psybient acts by shared bills, choosing 'documented bill' not 'influence'; code checks the link type.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.14",
@@ -3023,7 +3230,8 @@
       "Hockman 2013, '2.4.4.1', pp. 62-67"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE: connect the line-up's atmospheric drum and bass DJ to the earlier scene in the thesis; code checks the link and dates."
+     "interaction": "C-TIMELINE: connect the line-up's atmospheric drum and bass DJ to the earlier scene in the thesis; code checks the link and dates.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.15",
@@ -3038,7 +3246,8 @@
       "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 9"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place him near late-1990s London breaks with an 'unconfirmed' link; code checks the link type against the report."
+     "interaction": "C-TIMELINE + C-QUIZ: place him near late-1990s London breaks with an 'unconfirmed' link; code checks the link type against the report.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.16",
@@ -3053,7 +3262,8 @@
       "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 9"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: draw the line from 1970s dub engineers to psydub and type each link 'inferred'; code checks the link types."
+     "interaction": "C-TIMELINE + C-QUIZ: draw the line from 1970s dub engineers to psydub and type each link 'inferred'; code checks the link types.",
+     "minutes": 10
     },
     {
      "id": "GENRE.14.17",
@@ -3067,7 +3277,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE + C-ABX: place temple bass, global bass and psystep on the lineage map and hear a short example of each; code checks placement."
+     "interaction": "C-TIMELINE + C-ABX: place temple bass, global bass and psystep on the lineage map and hear a short example of each; code checks placement.",
+     "minutes": 15
     },
     {
      "id": "GENRE.14.18",
@@ -3086,7 +3297,8 @@
       "Charles 2020, Dancecult 12(1), pp. 35-44"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-TIMELINE: draw the full lineage map with every link typed and sourced; code checks every link has a type and a source, or is marked unknown."
+     "interaction": "C-PROJECT + C-TIMELINE: draw the full lineage map with every link typed and sourced; code checks every link has a type and a source, or is marked unknown.",
+     "minutes": 60
     },
     {
      "id": "GENRE.14.19",
@@ -3102,7 +3314,8 @@
       "Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-11"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: sort twenty statements into documented, inferred and unknown; code scores each against the report's wording."
+     "interaction": "C-QUIZ: sort twenty statements into documented, inferred and unknown; code scores each against the report's wording.",
+     "minutes": 15
     }
    ]
   },
@@ -3124,7 +3337,9 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE + C-TAP: for five tracks, tap the tempo and mark sections on a listening map, then fill feel and palette; code checks tempo and section marks."
+     "interaction": "C-ARRANGE + C-TAP: for five tracks, tap the tempo and mark sections on a listening map, then fill feel and palette; code checks tempo and section marks.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "GENRE.15.02",
@@ -3139,7 +3354,8 @@
       "Snoman 2009, ch. 11-18, pp. 235-352"
      ],
      "status": "partly",
-     "interaction": "C-GRID: write the style's main drum pattern and two variations; code checks tempo, step positions and swing against the style's stated ranges."
+     "interaction": "C-GRID: write the style's main drum pattern and two variations; code checks tempo, step positions and swing against the style's stated ranges.",
+     "minutes": 15
     },
     {
      "id": "GENRE.15.03",
@@ -3156,7 +3372,8 @@
       "Snoman 2009, ch. 11, pp. 241"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: design a bass for the style and check its low end on the analyser; code measures pitch range and sub level."
+     "interaction": "C-RACK + C-SPECTRUM: design a bass for the style and check its low end on the analyser; code measures pitch range and sub level.",
+     "minutes": 20
     },
     {
      "id": "GENRE.15.04",
@@ -3171,7 +3388,9 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-PIANO + C-CHORD: play the style's scale, chords and a short motif on the keyboard; code checks the notes are in key and the chords are named right."
+     "interaction": "C-PIANO + C-CHORD: play the style's scale, chords and a short motif on the keyboard; code checks the notes are in key and the chords are named right.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "GENRE.15.05",
@@ -3186,7 +3405,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-MATCH + C-RACK: rebuild two or three signature sounds of the style from a target; code scores the match on spectrum and envelope."
+     "interaction": "C-MATCH + C-RACK: rebuild two or three signature sounds of the style from a target; code scores the match on spectrum and envelope.",
+     "minutes": 20
     },
     {
      "id": "GENRE.15.06",
@@ -3201,7 +3421,8 @@
       "Hockman 2013, '3.2.4', pp. 123-130"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-ABX: apply the style's known processing or edits to a loop and name each by ear; code checks answers, claiming nothing about any artist."
+     "interaction": "C-RACK + C-ABX: apply the style's known processing or edits to a loop and name each by ear; code checks answers, claiming nothing about any artist.",
+     "minutes": 20
     },
     {
      "id": "GENRE.15.07",
@@ -3218,7 +3439,8 @@
       "Snoman 2009, ch. 18, pp. 357"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: lay out a track in the style section by section beside a reference's sections; code checks section count and bar lengths."
+     "interaction": "C-ARRANGE: lay out a track in the style section by section beside a reference's sections; code checks section count and bar lengths.",
+     "minutes": 20
     },
     {
      "id": "GENRE.15.08",
@@ -3234,7 +3456,8 @@
       "Snoman 2009, ch. 11-18, pp. 235-358"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-STUDIO: write a guided 16-bar sketch, then extend it to a full arrangement; code checks tempo, bars, sections and clipping; feel is yours."
+     "interaction": "C-PROJECT + C-STUDIO: write a guided 16-bar sketch, then extend it to a full arrangement; code checks tempo, bars, sections and clipping; feel is yours.",
+     "minutes": 90
     },
     {
      "id": "GENRE.15.09",
@@ -3249,7 +3472,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1, 6-7"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-GRID: write a glitch-hop sketch at 100-110 with edited drums and moving mid bass; code checks tempo, edits and bass movement."
+     "interaction": "C-PROJECT + C-GRID: write a glitch-hop sketch at 100-110 with edited drums and moving mid bass; code checks tempo, edits and bass movement.",
+     "minutes": 90
     },
     {
      "id": "GENRE.15.10",
@@ -3266,7 +3490,8 @@
       "Hockman 2013, '3.2.4', pp. 123-130"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-GRID: write a breaks sketch at 130-135 with a chopped break and dominant bass; code checks tempo, chops and bass level."
+     "interaction": "C-PROJECT + C-GRID: write a breaks sketch at 130-135 with a chopped break and dominant bass; code checks tempo, chops and bass level.",
+     "minutes": 90
     },
     {
      "id": "GENRE.15.11",
@@ -3282,7 +3507,8 @@
       "Charles 2020, Dancecult 12(1), pp. 35-44"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-MIXER: write a psydub sketch with a dub bass and delay throws; code checks tempo and that delay sends are used; texture is yours to judge."
+     "interaction": "C-PROJECT + C-MIXER: write a psydub sketch with a dub bass and delay throws; code checks tempo and that delay sends are used; texture is yours to judge.",
+     "minutes": 90
     },
     {
      "id": "GENRE.15.12",
@@ -3299,7 +3525,8 @@
       "Snoman 2009, ch. 18, pp. 349-357"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-GRID: write an atmospheric jungle sketch at 165 with a chopped break, half-time bass and pads; code checks tempo, chops and bass rate."
+     "interaction": "C-PROJECT + C-GRID: write an atmospheric jungle sketch at 165 with a chopped break, half-time bass and pads; code checks tempo, chops and bass rate.",
+     "minutes": 90
     },
     {
      "id": "GENRE.15.13",
@@ -3315,7 +3542,8 @@
       "Snoman 2009, ch. 13, pp. 273"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-GRID: write a 140 BPM half-time sketch with sub weight; code checks tempo, snare on 3 and sub level; space is yours to judge."
+     "interaction": "C-PROJECT + C-GRID: write a 140 BPM half-time sketch with sub weight; code checks tempo, snare on 3 and sub level; space is yours to judge.",
+     "minutes": 90
     },
     {
      "id": "GENRE.15.14",
@@ -3330,7 +3558,8 @@
       "Snoman 2009, ch. 16, pp. 313-327"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-GRID: write a slow lo-fi break sketch with reduced bit depth and rate; code checks tempo and the reduction settings."
+     "interaction": "C-PROJECT + C-GRID: write a slow lo-fi break sketch with reduced bit depth and rate; code checks tempo and the reduction settings.",
+     "minutes": 90
     },
     {
      "id": "GENRE.15.15",
@@ -3345,7 +3574,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-GRID: write a breakbeat under psychill textures at 100-115; code checks tempo and break steps; textures are yours to judge."
+     "interaction": "C-PROJECT + C-GRID: write a breakbeat under psychill textures at 100-115; code checks tempo and break steps; textures are yours to judge.",
+     "minutes": 90
     },
     {
      "id": "GENRE.15.16",
@@ -3360,7 +3590,9 @@
       "Clayton 2000, '5.1.1; 10.3.4', pp. 57-59, 169-170"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-TAP: set percussion to a 7- or 10-beat tal with a tihai landing on the drop; code checks the cycle length and where the tihai lands."
+     "interaction": "C-PROJECT + C-TAP: set percussion to a 7- or 10-beat tal with a tihai landing on the drop; code checks the cycle length and where the tihai lands.",
+     "minutes": 90,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "GENRE.15.17",
@@ -3377,7 +3609,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-STUDIO: write a full track using your lineage map and list every borrowed idea; code checks structure, loudness and that each idea is named."
+     "interaction": "C-PROJECT + C-STUDIO: write a full track using your lineage map and list every borrowed idea; code checks structure, loudness and that each idea is named.",
+     "minutes": 120
     }
    ]
   }

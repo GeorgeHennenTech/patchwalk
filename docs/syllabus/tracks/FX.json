@@ -21,7 +21,8 @@
       "Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-229"
      ],
      "status": "sourced",
-     "interaction": "C-EQ, C-SPECTRUM: boost and cut one band on a held saw; code checks the spectrum changed only in that band while the measured pitch stayed the same."
+     "interaction": "C-EQ, C-SPECTRUM: boost and cut one band on a held saw; code checks the spectrum changed only in that band while the measured pitch stayed the same.",
+     "minutes": 20
     },
     {
      "id": "FX.1.02",
@@ -36,7 +37,8 @@
       "Owsinski 2013, ch. 7 'The magic high-pass filter', pdf p. 112"
      ],
      "status": "sourced",
-     "interaction": "C-EQ, C-CURVE: drag a low-pass and a high-pass cutoff to target frequencies; code reads the curve and checks each cutoff sits where the level is 3 dB down."
+     "interaction": "C-EQ, C-CURVE: drag a low-pass and a high-pass cutoff to target frequencies; code reads the curve and checks each cutoff sits where the level is 3 dB down.",
+     "minutes": 20
     },
     {
      "id": "FX.1.03",
@@ -52,7 +54,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Three-band EQ' (the split is two Butterworth filters, 24 dB an octave)"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE, C-SPECTRUM: switch slope between 6, 12 and 24 dB an octave on noise; code measures the fall one octave past the cutoff and you match each slope by ear."
+     "interaction": "C-CURVE, C-SPECTRUM: switch slope between 6, 12 and 24 dB an octave on noise; code measures the fall one octave past the cutoff and you match each slope by ear.",
+     "minutes": 20
     },
     {
      "id": "FX.1.04",
@@ -68,7 +71,8 @@
       "Puckette 2006, 8.3.3 'Shelving filter', p. 238"
      ],
      "status": "sourced",
-     "interaction": "C-EQ: tilt the top or bottom of a loop with a shelf to reach a target curve; code compares your corner frequency and gain with the target."
+     "interaction": "C-EQ: tilt the top or bottom of a loop with a shelf to reach a target curve; code compares your corner frequency and gain with the target.",
+     "minutes": 15
     },
     {
      "id": "FX.1.05",
@@ -84,7 +88,8 @@
       "Dattorro 1997, 2.4 'Musical filter topology', pp. 669-671"
      ],
      "status": "sourced",
-     "interaction": "C-EQ: set a bell's frequency, gain and width to match a shown curve; code scores each of the three controls separately so you see which one is off."
+     "interaction": "C-EQ: set a bell's frequency, gain and width to match a shown curve; code scores each of the three controls separately so you see which one is off.",
+     "minutes": 15
     },
     {
      "id": "FX.1.06",
@@ -99,7 +104,8 @@
       "Owsinski 2013, ch. 7 'EQ techniques' (narrow Q to cut, wide Q to boost), pdf p. 116"
      ],
      "status": "sourced",
-     "interaction": "C-EQ, C-ABX: set high and low Q bells and hear which is narrower; code measures the bandwidth and shows whether it shrank as you raised the gain."
+     "interaction": "C-EQ, C-ABX: set high and low Q bells and hear which is narrower; code measures the bandwidth and shows whether it shrank as you raised the gain.",
+     "minutes": 20
     },
     {
      "id": "FX.1.07",
@@ -115,7 +121,8 @@
       "Puckette 2006, 8.1.2 'Band-pass and stop-band filters', pp. 226-227"
      ],
      "status": "sourced",
-     "interaction": "C-EQ, C-SPECTRUM: notch out a planted hum tone; code checks the tone dropped at least 20 dB while neighbouring bands moved less than 1 dB."
+     "interaction": "C-EQ, C-SPECTRUM: notch out a planted hum tone; code checks the tone dropped at least 20 dB while neighbouring bands moved less than 1 dB.",
+     "minutes": 20
     },
     {
      "id": "FX.1.08",
@@ -131,7 +138,8 @@
       "Owsinski 2013, ch. 8 'Delay techniques' (band-limited delays at about 400 Hz to 2.5 kHz), pdf p. 131"
      ],
      "status": "sourced",
-     "interaction": "C-EQ, C-ABX: narrow a band-pass on a voice until it sounds like a telephone; code reports the remaining bandwidth and you mark where the note changes character."
+     "interaction": "C-EQ, C-ABX: narrow a band-pass on a voice until it sounds like a telephone; code reports the remaining bandwidth and you mark where the note changes character.",
+     "minutes": 20
     },
     {
      "id": "FX.1.09",
@@ -146,7 +154,8 @@
       "Senior 2011, 11.2 'Graphic EQ', p. 178"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-QUIZ: read about graphic, fixed, semi-parametric and parametric EQs, then label which controls each diagram's EQ offers; code marks each label."
+     "interaction": "C-READ, C-QUIZ: read about graphic, fixed, semi-parametric and parametric EQs, then label which controls each diagram's EQ offers; code marks each label.",
+     "minutes": 10
     },
     {
      "id": "FX.1.10",
@@ -162,7 +171,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Three-band EQ', 'Eight-band EQ', 'Channel EQ'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-QUIZ: open the three built-in EQs and confirm each is flat at start; code checks the null test, then you match each EQ to its band types."
+     "interaction": "C-STUDIO, C-QUIZ: open the three built-in EQs and confirm each is flat at start; code checks the null test, then you match each EQ to its band types.",
+     "minutes": 15
     },
     {
      "id": "FX.1.11",
@@ -177,7 +187,8 @@
       "Senior 2011, 11.2 'Some applications of notching', p. 177"
      ],
      "status": "sourced",
-     "interaction": "C-EQ: boost a narrow band and sweep it to find a planted ring in a loop, then cut there; code checks your cut is within a third of an octave."
+     "interaction": "C-EQ: boost a narrow band and sweep it to find a planted ring in a loop, then cut there; code checks your cut is within a third of an octave.",
+     "minutes": 10
     },
     {
      "id": "FX.1.12",
@@ -192,7 +203,8 @@
       "Owsinski 2013, ch. 7 'The frequency bands and what they do' (tables 7.1 and 7.2), pdf pp. 104-105"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM, C-QUIZ: solo drum, bass and synth parts and drag each onto the band map; code checks placements against each part's measured energy."
+     "interaction": "C-SPECTRUM, C-QUIZ: solo drum, bass and synth parts and drag each onto the band map; code checks placements against each part's measured energy.",
+     "minutes": 10
     },
     {
      "id": "FX.1.13",
@@ -207,7 +219,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section C, idea 18"
      ],
      "status": "sourced",
-     "interaction": "C-EQ, C-SCOPE: boost 6 dB on one band and cut 6 dB on another at the same frequency and width; code confirms the combined curve and output are flat."
+     "interaction": "C-EQ, C-SCOPE: boost 6 dB on one band and cut 6 dB on another at the same frequency and width; code confirms the combined curve and output are flat.",
+     "minutes": 20
     },
     {
      "id": "FX.1.14",
@@ -223,7 +236,8 @@
       "Puckette 2006, 8.3.11 'All-pass filters', p. 249"
      ],
      "status": "partly",
-     "interaction": "C-SCOPE, C-EQ: send a click through gentle and steep filters and compare the traces; code measures how much each smeared the click in time."
+     "interaction": "C-SCOPE, C-EQ: send a click through gentle and steep filters and compare the traces; code measures how much each smeared the click in time.",
+     "minutes": 15
     },
     {
      "id": "FX.1.15",
@@ -237,7 +251,8 @@
       "Senior 2011, 11.2 'Linear-phase EQ: pros and cons', pp. 183-184"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-SCOPE: read about linear-phase EQ, then spot the faint ring before a hit on two traces; code checks which trace you picked and shows the latency."
+     "interaction": "C-READ, C-SCOPE: read about linear-phase EQ, then spot the faint ring before a hit on two traces; code checks which trace you picked and shows the latency.",
+     "minutes": 10
     },
     {
      "id": "FX.1.16",
@@ -253,7 +268,8 @@
       "Dattorro 1997, 3.2.3 'Peak gain', p. 678"
      ],
      "status": "sourced",
-     "interaction": "C-RACK, C-SPECTRUM: raise resonance on a filtered saw and watch the peak grow at the cutoff; code flags clipping when loud input overloads the filter."
+     "interaction": "C-RACK, C-SPECTRUM: raise resonance on a filtered saw and watch the peak grow at the cutoff; code flags clipping when loud input overloads the filter.",
+     "minutes": 20
     },
     {
      "id": "FX.1.17",
@@ -267,7 +283,8 @@
       "Dattorro 1997, 3 'Chamberlin filter topology', pp. 674-677"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-FLOW: read about the state-variable filter, then switch its three outputs on one diagram; code checks you label low-pass, band-pass and high-pass correctly."
+     "interaction": "C-READ, C-FLOW: read about the state-variable filter, then switch its three outputs on one diagram; code checks you label low-pass, band-pass and high-pass correctly.",
+     "minutes": 10
     },
     {
      "id": "FX.1.18",
@@ -282,7 +299,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Resonators' (five tuned loops)"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRUM: tune a resonator to three notes and play clicks through it; code checks the pings land on the right pitches within 10 cents."
+     "interaction": "C-STUDIO, C-SPECTRUM: tune a resonator to three notes and play clicks through it; code checks the pings land on the right pitches within 10 cents.",
+     "minutes": 20
     },
     {
      "id": "FX.1.19",
@@ -299,7 +317,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Auto filter'"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-CURVE: set an auto filter's depth in octaves on a static loop; code reads the cutoff's actual swing and checks it matches the depth you set."
+     "interaction": "C-STUDIO, C-CURVE: set an auto filter's depth in octaves on a static loop; code reads the cutoff's actual swing and checks it matches the depth you set.",
+     "minutes": 20
     },
     {
      "id": "FX.1.20",
@@ -314,7 +333,8 @@
       "Senior 2011, 13.3 'Dynamic equalizers', pp. 212-214"
      ],
      "status": "sourced",
-     "interaction": "C-EQ, C-METER: set a dynamic EQ band to tame one harsh note; code checks that note drops while other notes in the phrase stay within 1 dB."
+     "interaction": "C-EQ, C-METER: set a dynamic EQ band to tame one harsh note; code checks that note drops while other notes in the phrase stay within 1 dB.",
+     "minutes": 20
     },
     {
      "id": "FX.1.21",
@@ -330,7 +350,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 44"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM, C-QUIZ: put one sine through EQ, delay, reverb, distortion and ring modulation; code counts spectral lines and you sort each effect into adds-nothing or adds-new."
+     "interaction": "C-SPECTRUM, C-QUIZ: put one sine through EQ, delay, reverb, distortion and ring modulation; code counts spectral lines and you sort each effect into adds-nothing or adds-new.",
+     "minutes": 10
     },
     {
      "id": "FX.1.22",
@@ -345,7 +366,8 @@
       "Owsinski 2013, ch. 7 'The goals of equalization', pdf p. 103"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM, C-EQ: play noise through a hidden EQ setting and redraw its curve from the analyser; code compares your curve with the real one."
+     "interaction": "C-SPECTRUM, C-EQ: play noise through a hidden EQ setting and redraw its curve from the analyser; code compares your curve with the real one.",
+     "minutes": 15
     },
     {
      "id": "FX.1.23",
@@ -362,7 +384,8 @@
       "Senior 2011, 11.2 'Basic mix EQ tools and techniques', pp. 173-184"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-QUIZ: hear ten before-and-after pairs and name band type, rough frequency and cut or boost; code scores each answer and replays any you missed."
+     "interaction": "C-ABX, C-QUIZ: hear ten before-and-after pairs and name band type, rough frequency and cut or boost; code scores each answer and replays any you missed.",
+     "minutes": 15
     }
    ],
    "interactive": "The main screen is the EQ (C-EQ) with a live spectrum behind its curve and a test sound playing through it. The learner drags band points to boost, cut, move and narrow bands, and the spectrum and the drawn curve change together within a second. Games such as \"find the boost\" and \"cut the mud\" ask for a target move; code measures the actual curve and spectrum and says how far off the frequency, gain and width are."
@@ -385,7 +408,8 @@
       "Owsinski 2013, ch. 9 'Types of dynamics control', pdf pp. 151-153"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-QUIZ: read how a dynamics processor turns its own volume knob, then sort compression, limiting, expansion and gating by what they do; code marks each."
+     "interaction": "C-READ, C-QUIZ: read how a dynamics processor turns its own volume knob, then sort compression, limiting, expansion and gating by what they do; code marks each.",
+     "minutes": 10
     },
     {
      "id": "FX.2.02",
@@ -400,7 +424,8 @@
       "Puckette 2006, 8.5 'Envelope followers', pp. 257-258"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE, C-CURVE: watch a drum loop become a level line, changing the smoothing; code checks you pick the smoothing setting that matches a target envelope."
+     "interaction": "C-SCOPE, C-CURVE: watch a drum loop become a level line, changing the smoothing; code checks you pick the smoothing setting that matches a target envelope.",
+     "minutes": 15
     },
     {
      "id": "FX.2.03",
@@ -415,7 +440,8 @@
       "Senior 2011, 9.1 'Compression with two controls', pp. 143-146"
      ],
      "status": "sourced",
-     "interaction": "C-COMP: lower the threshold on a drum loop until a set number of hits get turned down; code counts the hits in gain reduction and checks your count."
+     "interaction": "C-COMP: lower the threshold on a drum loop until a set number of hits get turned down; code counts the hits in gain reduction and checks your count.",
+     "minutes": 15
     },
     {
      "id": "FX.2.04",
@@ -430,7 +456,8 @@
       "Senior 2011, 9.2 'Compression ratio', pp. 151-153"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-METER: predict the output level for a steady tone at three ratios, then play it; code compares your predictions with the meter, within 0.5 dB."
+     "interaction": "C-COMP, C-METER: predict the output level for a steady tone at three ratios, then play it; code compares your predictions with the meter, within 0.5 dB.",
+     "minutes": 20
     },
     {
      "id": "FX.2.05",
@@ -445,7 +472,8 @@
       "Katz 2002, ch. 9 'How to manipulate dynamic range', pp. 109-116"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-CURVE: draw the transfer curve for three threshold, ratio and knee settings; code overlays the true curve and scores how close you drew it."
+     "interaction": "C-READ, C-CURVE: draw the transfer curve for three threshold, ratio and knee settings; code overlays the true curve and scores how close you drew it.",
+     "minutes": 10
     },
     {
      "id": "FX.2.06",
@@ -460,7 +488,8 @@
       "Senior 2011, 9.1 'The many faces of threshold and makeup gain', pp. 144-146"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-METER: set make-up gain so the compressed loop matches the original's loudness; code checks the match within 1 LU, then you compare by ear."
+     "interaction": "C-COMP, C-METER: set make-up gain so the compressed loop matches the original's loudness; code checks the match within 1 LU, then you compare by ear.",
+     "minutes": 20
     },
     {
      "id": "FX.2.07",
@@ -475,7 +504,8 @@
       "Senior 2011, 9.2 'Drum compression: three different settings', pp. 155-156"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-SCOPE: set attack so a set length of drum front passes through; code measures how many milliseconds of each hit escape compression."
+     "interaction": "C-COMP, C-SCOPE: set attack so a set length of drum front passes through; code measures how many milliseconds of each hit escape compression.",
+     "minutes": 20
     },
     {
      "id": "FX.2.08",
@@ -490,7 +520,8 @@
       "Senior 2011, 9.2 'Side effects of time settings', p. 157"
      ],
      "status": "sourced",
-     "interaction": "C-COMP: set release so gain recovers just before the next hit; code checks the gain-reduction trace returns near zero between hits without wobbling."
+     "interaction": "C-COMP: set release so gain recovers just before the next hit; code checks the gain-reduction trace returns near zero between hits without wobbling.",
+     "minutes": 15
     },
     {
      "id": "FX.2.09",
@@ -505,7 +536,8 @@
       "Senior 2011, 9.2 'Side effects of time settings', p. 157"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-ABX: adjust release until a loop pumps, then until it stops; code measures the gain swell between hits, and you judge where pumping suits the style."
+     "interaction": "C-COMP, C-ABX: adjust release until a loop pumps, then until it stops; code measures the gain swell between hits, and you judge where pumping suits the style.",
+     "minutes": 20
     },
     {
      "id": "FX.2.10",
@@ -520,7 +552,8 @@
       "Snoman 2009, ch. 2 'Practical compression', pp. 39-41"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-SCOPE, C-SPECTRUM: shorten attack and release on a bass note until the wave bends; code shows the new harmonics that appear."
+     "interaction": "C-COMP, C-SCOPE, C-SPECTRUM: shorten attack and release on a bass note until the wave bends; code shows the new harmonics that appear.",
+     "minutes": 20
     },
     {
      "id": "FX.2.11",
@@ -535,7 +568,8 @@
       "Senior 2011, 9.2 'Soft-knee compression', pp. 154-155"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-CURVE: compare hard and soft knee on the transfer curve and by ear; code shows the curve and checks you pick the softer setting in a blind pair."
+     "interaction": "C-COMP, C-CURVE: compare hard and soft knee on the transfer curve and by ear; code shows the curve and checks you pick the softer setting in a blind pair.",
+     "minutes": 20
     },
     {
      "id": "FX.2.12",
@@ -551,7 +585,8 @@
       "Senior 2011, 9.2 'Level detection: peak versus average', p. 158"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-METER: switch peak and RMS detection on a loop and watch the gain-reduction traces; code checks you identify which detector made which trace."
+     "interaction": "C-COMP, C-METER: switch peak and RMS detection on a loop and watch the gain-reduction traces; code checks you identify which detector made which trace.",
+     "minutes": 15
     },
     {
      "id": "FX.2.13",
@@ -565,7 +600,8 @@
       "Snoman 2009, ch. 2 'Hold control', p. 37"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-SCOPE: add hold to stop a gate flickering on a low note; code counts open-close cycles and checks the flicker is gone."
+     "interaction": "C-COMP, C-SCOPE: add hold to stop a gate flickering on a low note; code counts open-close cycles and checks the flicker is gone.",
+     "minutes": 20
     },
     {
      "id": "FX.2.14",
@@ -579,7 +615,8 @@
       "Senior 2011, 9.2 'Automatic attack and release times', p. 156"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-QUIZ: read about automatic attack and release, then pick which of two gain traces came from auto timing; code marks the answer."
+     "interaction": "C-READ, C-QUIZ: read about automatic attack and release, then pick which of two gain traces came from auto timing; code marks the answer.",
+     "minutes": 10
     },
     {
      "id": "FX.2.15",
@@ -594,7 +631,8 @@
       "Owsinski 2013, ch. 9 'Compression' (types of compressors), pdf pp. 154-155"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-TIMELINE, C-QUIZ: read about valve, optical, FET, VCA and digital compressors, then match each design to its timing trait; code marks each."
+     "interaction": "C-READ, C-TIMELINE, C-QUIZ: read about valve, optical, FET, VCA and digital compressors, then match each design to its timing trait; code marks each.",
+     "minutes": 10
     },
     {
      "id": "FX.2.16",
@@ -609,7 +647,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Compressor', 'Glue compressor'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-QUIZ: open both built-in compressors and label every control; code marks the labels and checks you find the glue compressor's fixed choices."
+     "interaction": "C-STUDIO, C-QUIZ: open both built-in compressors and label every control; code marks the labels and checks you find the glue compressor's fixed choices.",
+     "minutes": 15
     },
     {
      "id": "FX.2.17",
@@ -624,7 +663,8 @@
       "Senior 2011, 9.2 'Compressors in series', p. 154"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-ABX: chain two gentle compressors to reach the same gain reduction as one hard one; code checks the totals match, and you compare by ear."
+     "interaction": "C-COMP, C-ABX: chain two gentle compressors to reach the same gain reduction as one hard one; code checks the totals match, and you compare by ear.",
+     "minutes": 20
     },
     {
      "id": "FX.2.18",
@@ -640,7 +680,8 @@
       "Owsinski 2013, ch. 9 'Parallel compression', pdf pp. 164-165"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER, C-COMP: blend a heavily compressed copy under a dry loop; code checks the quiet detail rose while peak levels stayed within 1 dB of the original."
+     "interaction": "C-MIXER, C-COMP: blend a heavily compressed copy under a dry loop; code checks the quiet detail rose while peak levels stayed within 1 dB of the original.",
+     "minutes": 25
     },
     {
      "id": "FX.2.19",
@@ -657,7 +698,8 @@
       "Owsinski 2013, ch. 9 'Limiting', pdf p. 156"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-METER: set a limiter ceiling on a loop; code checks no peak passes the ceiling and shows how little the average level moved."
+     "interaction": "C-COMP, C-METER: set a limiter ceiling on a loop; code checks no peak passes the ceiling and shows how little the average level moved.",
+     "minutes": 20
     },
     {
      "id": "FX.2.20",
@@ -673,7 +715,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Limiter' (looks 1.5 ms ahead)"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-SCOPE: read about look-ahead, then measure the delay on a limited track against the dry one; code checks your number against the true latency."
+     "interaction": "C-READ, C-SCOPE: read about look-ahead, then measure the delay on a limited track against the dry one; code checks your number against the true latency.",
+     "minutes": 10
     },
     {
      "id": "FX.2.21",
@@ -688,7 +731,8 @@
       "Senior 2011, 10.1 'Expansion and gating', p. 163"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-CURVE, C-QUIZ: read the four ways to change dynamic range, then match four transfer curves to them; code marks each match."
+     "interaction": "C-READ, C-CURVE, C-QUIZ: read the four ways to change dynamic range, then match four transfer curves to them; code marks each match.",
+     "minutes": 10
     },
     {
      "id": "FX.2.22",
@@ -703,7 +747,8 @@
       "Senior 2011, 10.1 'Expansion: pre- or postcompression?', p. 164"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-SCOPE: set an expander to lower spill between drum hits; code checks the gaps drop by your target while the hits stay intact."
+     "interaction": "C-COMP, C-SCOPE: set an expander to lower spill between drum hits; code checks the gaps drop by your target while the hits stay intact.",
+     "minutes": 20
     },
     {
      "id": "FX.2.23",
@@ -719,7 +764,8 @@
       "Owsinski 2013, ch. 9 'Using a gate', pdf pp. 179-180"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-SCOPE: set a gate's threshold, range, attack, hold and release on a noisy drum; code checks the noise is cut without chopping any hit."
+     "interaction": "C-COMP, C-SCOPE: set a gate's threshold, range, attack, hold and release on a noisy drum; code checks the noise is cut without chopping any hit.",
+     "minutes": 20
     },
     {
      "id": "FX.2.24",
@@ -734,7 +780,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Gate' (how far under it closes)"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-SCOPE: add hysteresis to a gate on a note hovering near threshold; code counts opens and closes and checks the chatter stops."
+     "interaction": "C-COMP, C-SCOPE: add hysteresis to a gate on a note hovering near threshold; code counts opens and closes and checks the chatter stops.",
+     "minutes": 20
     },
     {
      "id": "FX.2.25",
@@ -749,7 +796,8 @@
       "Owsinski 2013, ch. 9 'Gating techniques', pdf pp. 180-181"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-SCOPE: shorten a drum's tail with a gate to a target length; code measures the decay time and checks range left some room sound."
+     "interaction": "C-COMP, C-SCOPE: shorten a drum's tail with a gate to a target length; code measures the decay time and checks range left some room sound.",
+     "minutes": 20
     },
     {
      "id": "FX.2.26",
@@ -763,7 +811,8 @@
       "Snoman 2009, ch. 6 'Creating professional loops' (gate as a distortion tool), p. 144"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-SCOPE, C-SPECTRUM: set gate times to zero on a kick and watch the low cycles square off; code shows the added harmonics."
+     "interaction": "C-COMP, C-SCOPE, C-SPECTRUM: set gate times to zero on a kick and watch the low cycles square off; code shows the added harmonics.",
+     "minutes": 20
     },
     {
      "id": "FX.2.27",
@@ -780,7 +829,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Drum bus' (transients)"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SCOPE: raise attacks and lower tails with a transient shaper; code measures the change in each hit's front and tail level."
+     "interaction": "C-STUDIO, C-SCOPE: raise attacks and lower tails with a transient shaper; code measures the change in each hit's front and tail level.",
+     "minutes": 20
     },
     {
      "id": "FX.2.28",
@@ -797,7 +847,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Compressor sidechain'"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-COMP: route a kick into a bass compressor's sidechain; code checks the bass dips on every kick and shows the gain trace."
+     "interaction": "C-FLOW, C-COMP: route a kick into a bass compressor's sidechain; code checks the bass dips on every kick and shows the gain trace.",
+     "minutes": 20
     },
     {
      "id": "FX.2.29",
@@ -812,7 +863,8 @@
       "Senior 2011, 14 'Ducking', pp. 221-222"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-METER: set a ducker so a pad drops a fixed amount while a voice plays; code checks the drop matches your setting whatever the voice level."
+     "interaction": "C-STUDIO, C-METER: set a ducker so a pad drops a fixed amount while a voice plays; code checks the drop matches your setting whatever the voice level.",
+     "minutes": 20
     },
     {
      "id": "FX.2.30",
@@ -828,7 +880,8 @@
       "Owsinski 2013, ch. 9 'Gating' (key input), pdf p. 159"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-COMP: open a gate on a pad from the drum track; code checks the pad sounds only during drum hits and shows the borrowed rhythm."
+     "interaction": "C-FLOW, C-COMP: open a gate on a pad from the drum track; code checks the pad sounds only during drum hits and shows the borrowed rhythm.",
+     "minutes": 20
     },
     {
      "id": "FX.2.31",
@@ -845,7 +898,8 @@
       "Owsinski 2013, ch. 9 'De-essing', pdf p. 157"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-EQ: put an EQ on the sidechain to catch harsh s sounds; code checks gain reduction happens only on the s sounds and reports any whole-sound dips."
+     "interaction": "C-COMP, C-EQ: put an EQ on the sidechain to catch harsh s sounds; code checks gain reduction happens only on the s sounds and reports any whole-sound dips.",
+     "minutes": 20
     },
     {
      "id": "FX.2.32",
@@ -862,7 +916,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Multiband dynamics'"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-SPECTRUM: split a loop into bands and compress the bass band alone; code checks the high band no longer dips on bass peaks."
+     "interaction": "C-COMP, C-SPECTRUM: split a loop into bands and compress the bass band alone; code checks the high band no longer dips on bass peaks.",
+     "minutes": 20
     },
     {
      "id": "FX.2.33",
@@ -878,7 +933,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Multiband dynamics' (lifted below a threshold)"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-METER: raise quiet parts with upward compression; code checks quiet passages rose while peaks moved less than 1 dB."
+     "interaction": "C-COMP, C-METER: raise quiet parts with upward compression; code checks quiet passages rose while peaks moved less than 1 dB.",
+     "minutes": 20
     },
     {
      "id": "FX.2.34",
@@ -894,7 +950,8 @@
       "Snoman 2009, ch. 2 'Practical compression', pp. 39-42"
      ],
      "status": "sourced",
-     "interaction": "C-COMP, C-ABX: push a compressor hard to swell sustain or snap attacks; code shows the envelope change, and you judge whether the shape works."
+     "interaction": "C-COMP, C-ABX: push a compressor hard to swell sustain or snap attacks; code shows the envelope change, and you judge whether the shape works.",
+     "minutes": 20
     },
     {
      "id": "FX.2.35",
@@ -908,7 +965,8 @@
       "Snoman 2009, ch. 6 'Creating professional loops' (compression for crunch), p. 144"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-COMP: chain two hard compressors on a drum loop until it turns gritty; code shows the added harmonics on the spectrum."
+     "interaction": "C-FLOW, C-COMP: chain two hard compressors on a drum loop until it turns gritty; code shows the added harmonics on the spectrum.",
+     "minutes": 20
     },
     {
      "id": "FX.2.36",
@@ -925,7 +983,8 @@
       "Senior 2011, 9 'Compressing for a reason', pp. 143-161"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-QUIZ: hear ten compressed sounds against their originals and say which control changed and which way; code scores each answer."
+     "interaction": "C-ABX, C-QUIZ: hear ten compressed sounds against their originals and say which control changed and which way; code scores each answer.",
+     "minutes": 15
     },
     {
      "id": "FX.2.37",
@@ -943,7 +1002,8 @@
       "Senior 2011, 10 'Beyond compression', pp. 163-170"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT, C-STUDIO: run one breakbeat through six dynamics devices and label each result on the waveform; code checks each device was active and changed the level trace."
+     "interaction": "C-PROJECT, C-STUDIO: run one breakbeat through six dynamics devices and label each result on the waveform; code checks each device was active and changed the level trace.",
+     "minutes": 60
     }
    ],
    "interactive": "The main screen is the dynamics view (C-COMP): a transfer curve, a gain-reduction meter and a level-over-time picture that scrolls with a drum loop. The learner changes one control at a time and sees exactly which hits were turned down and by how much. Code checks predictions such as the output level at a given ratio against the meter; whether the result feels better is left to the learner, compared at matched loudness."
@@ -967,7 +1027,8 @@
       "Snoman 2009, ch. 2 'Distortion', p. 56"
      ],
      "status": "sourced",
-     "interaction": "C-RACK, C-SPECTRUM: drive a sine into distortion and watch new harmonic lines appear; code labels each line and checks the fundamental pitch stayed put."
+     "interaction": "C-RACK, C-SPECTRUM: drive a sine into distortion and watch new harmonic lines appear; code labels each line and checks the fundamental pitch stayed put.",
+     "minutes": 20
     },
     {
      "id": "FX.3.02",
@@ -982,7 +1043,8 @@
       "Puckette 2006, 5.5 'Examples' (waveshaping curves), pp. 140-141"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE, C-SCOPE: drag a straight transfer curve into bends and watch the wave change; code counts the harmonics each bend adds."
+     "interaction": "C-CURVE, C-SCOPE: drag a straight transfer curve into bends and watch the wave change; code counts the harmonics each bend adds.",
+     "minutes": 20
     },
     {
      "id": "FX.3.03",
@@ -997,7 +1059,8 @@
       "Puckette 2006, 5.3 'Waveshaping', pp. 126-128"
      ],
      "status": "sourced",
-     "interaction": "C-RACK, C-SCOPE: raise drive on a fixed curve until a set share of the wave reaches the bend; code measures the clipped share and checks your setting."
+     "interaction": "C-RACK, C-SCOPE: raise drive on a fixed curve until a set share of the wave reaches the bend; code measures the clipped share and checks your setting.",
+     "minutes": 20
     },
     {
      "id": "FX.3.04",
@@ -1012,7 +1075,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 9"
      ],
      "status": "sourced",
-     "interaction": "C-RACK, C-SPECTRUM: put a fade before and after a clipper and compare; code measures brightness over time and checks you pick which order changed the tone."
+     "interaction": "C-RACK, C-SPECTRUM: put a fade before and after a clipper and compare; code measures brightness over time and checks you pick which order changed the tone.",
+     "minutes": 20
     },
     {
      "id": "FX.3.05",
@@ -1028,7 +1092,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Saturator' (Soft and Hard curves)"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE, C-SPECTRUM: compare hard and soft clip curves on a sine; code measures the high harmonics each adds and checks you name the curve from its spectrum."
+     "interaction": "C-CURVE, C-SPECTRUM: compare hard and soft clip curves on a sine; code measures the high harmonics each adds and checks you name the curve from its spectrum.",
+     "minutes": 20
     },
     {
      "id": "FX.3.06",
@@ -1044,7 +1109,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Saturator' (Uneven adds even harmonics)"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE, C-SPECTRUM: switch between a symmetric and the Uneven curve; code labels odd and even harmonics and checks you predict which appear."
+     "interaction": "C-CURVE, C-SPECTRUM: switch between a symmetric and the Uneven curve; code labels odd and even harmonics and checks you predict which appear.",
+     "minutes": 20
     },
     {
      "id": "FX.3.07",
@@ -1059,7 +1125,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 11"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE, C-SPECTRUM: add bias before a symmetric curve until even harmonics reach a target level; code measures the even-to-odd balance."
+     "interaction": "C-CURVE, C-SPECTRUM: add bias before a symmetric curve until even harmonics reach a target level; code measures the even-to-odd balance.",
+     "minutes": 20
     },
     {
      "id": "FX.3.08",
@@ -1074,7 +1141,8 @@
       "Puckette 2006, 5.5 'Examples', pp. 138-139"
      ],
      "status": "sourced",
-     "interaction": "C-RACK, C-SPECTRUM: distort two notes at once and predict the sum and difference tones; code finds the new lines and checks your predicted frequencies."
+     "interaction": "C-RACK, C-SPECTRUM: distort two notes at once and predict the sum and difference tones; code finds the new lines and checks your predicted frequencies.",
+     "minutes": 20
     },
     {
      "id": "FX.3.09",
@@ -1090,7 +1158,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Saturator' (Fold curve)"
      ],
      "status": "partly",
-     "interaction": "C-CURVE, C-SPECTRUM: raise the Fold curve's drive and watch energy spread unevenly; code tracks how the harmonic levels change as folds appear."
+     "interaction": "C-CURVE, C-SPECTRUM: raise the Fold curve's drive and watch energy spread unevenly; code tracks how the harmonic levels change as folds appear.",
+     "minutes": 20
     },
     {
      "id": "FX.3.10",
@@ -1106,7 +1175,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Crusher' (2 bits gave 5 levels)"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-METER: remove bits one at a time and predict the noise floor; code measures the noise and checks it rose about 6 dB per bit."
+     "interaction": "C-STUDIO, C-METER: remove bits one at a time and predict the noise floor; code measures the noise and checks it rose about 6 dB per bit.",
+     "minutes": 20
     },
     {
      "id": "FX.3.11",
@@ -1123,7 +1193,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Crusher' (keep one sample in N)"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRUM: reduce the sample rate on a sine and spot the mirrored lines; code marks the new frequencies and checks the ones you clicked."
+     "interaction": "C-STUDIO, C-SPECTRUM: reduce the sample rate on a sine and spot the mirrored lines; code marks the new frequencies and checks the ones you clicked.",
+     "minutes": 20
     },
     {
      "id": "FX.3.12",
@@ -1139,7 +1210,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Saturator' (no oversampling, and why)"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM, C-ABX: drive a high note and find the folded-back tones; code labels which lines are aliases and checks you heard them in an ABX test."
+     "interaction": "C-SPECTRUM, C-ABX: drive a high note and find the folded-back tones; code labels which lines are aliases and checks you heard them in an ABX test.",
+     "minutes": 20
     },
     {
      "id": "FX.3.13",
@@ -1154,7 +1226,8 @@
       "Snoman 2009, ch. 2 'Distortion', p. 56"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SCOPE, C-QUIZ: hear overdrive, distortion and fuzz on one riff; code measures how square each wave is and checks your ranking."
+     "interaction": "C-STUDIO, C-SCOPE, C-QUIZ: hear overdrive, distortion and fuzz on one riff; code measures how square each wave is and checks your ranking.",
+     "minutes": 20
     },
     {
      "id": "FX.3.14",
@@ -1169,7 +1242,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Amp, Cabinet, Pedal'"
      ],
      "status": "partly",
-     "interaction": "C-FLOW, C-SPECTRUM: switch the cabinet on and off after an amp; code shows the high end the cabinet removes, and you compare tone by ear."
+     "interaction": "C-FLOW, C-SPECTRUM: switch the cabinet on and off after an amp; code shows the high end the cabinet removes, and you compare tone by ear.",
+     "minutes": 20
     },
     {
      "id": "FX.3.15",
@@ -1184,7 +1258,8 @@
       "Owsinski 2013, ch. 8 'Types of delays' (tape), pdf p. 124"
      ],
      "status": "partly",
-     "interaction": "C-READ, C-QUIZ: read what makers mean by warm saturation, then sort claims into measurable and marketing; code marks each sort."
+     "interaction": "C-READ, C-QUIZ: read what makers mean by warm saturation, then sort claims into measurable and marketing; code marks each sort.",
+     "minutes": 10
     },
     {
      "id": "FX.3.16",
@@ -1200,7 +1275,8 @@
       "Snoman 2009, ch. 3 'Insert buss' (order of processors), pp. 70-74"
      ],
      "status": "partly",
-     "interaction": "C-FLOW, C-SPECTRUM: swap a filter before and after distortion; code compares both spectra and checks you identify which order is playing."
+     "interaction": "C-FLOW, C-SPECTRUM: swap a filter before and after distortion; code compares both spectra and checks you identify which order is playing.",
+     "minutes": 20
     },
     {
      "id": "FX.3.17",
@@ -1215,7 +1291,8 @@
       "Senior 2011, 12.1, p. 194"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER, C-METER: blend a hard-driven copy low under a clean sound; code checks the blend level and that compression kept its density steady."
+     "interaction": "C-MIXER, C-METER: blend a hard-driven copy low under a clean sound; code checks the blend level and that compression kept its density steady.",
+     "minutes": 25
     },
     {
      "id": "FX.3.18",
@@ -1230,7 +1307,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Drum bus'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SPECTRUM: turn up drive, crunch and boom one at a time on a drum bus; code shows which band each control changed."
+     "interaction": "C-STUDIO, C-SPECTRUM: turn up drive, crunch and boom one at a time on a drum bus; code shows which band each control changed.",
+     "minutes": 20
     },
     {
      "id": "FX.3.19",
@@ -1244,7 +1322,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Vinyl distortion'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-METER: add tracing, pinch and crackle, then press mono; code shows the octave and third harmonics and confirms pinch cancels in mono."
+     "interaction": "C-STUDIO, C-METER: add tracing, pinch and crackle, then press mono; code shows the octave and third harmonics and confirms pinch cancels in mono.",
+     "minutes": 20
     },
     {
      "id": "FX.3.20",
@@ -1259,7 +1338,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Erosion'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SPECTRUM: wobble a tiny delay with noise, then a sine; code shows the sidebands the sine version adds and checks you name each mode."
+     "interaction": "C-STUDIO, C-SPECTRUM: wobble a tiny delay with noise, then a sine; code shows the sidebands the sine version adds and checks you name each mode.",
+     "minutes": 20
     },
     {
      "id": "FX.3.21",
@@ -1277,7 +1357,8 @@
       "Snoman 2009, ch. 2 'Distortion', p. 56"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-QUIZ: hear eight distorted sounds and name the tool used; code scores each answer and shows the spectrum for any you missed."
+     "interaction": "C-ABX, C-QUIZ: hear eight distorted sounds and name the tool used; code scores each answer and shows the spectrum for any you missed.",
+     "minutes": 15
     }
    ],
    "interactive": "The main screen is a draggable transfer curve (C-CURVE) beside an oscilloscope and a spectrum analyser. The learner bends the curve or raises drive and watches the wave flatten and new harmonic lines appear on the spectrum at once. Code counts and labels the new harmonics and scores matching tasks; how pleasant the distortion sounds is the learner's call."
@@ -1302,7 +1383,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 29"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SCOPE: sweep one delayed copy from a second down to a millisecond; you mark where echo becomes doubling and tone change, and code shows the time at each mark."
+     "interaction": "C-STUDIO, C-SCOPE: sweep one delayed copy from a second down to a millisecond; you mark where echo becomes doubling and tone change, and code shows the time at each mark.",
+     "minutes": 20
     },
     {
      "id": "FX.4.02",
@@ -1318,7 +1400,8 @@
       "Owsinski 2013, ch. 8 'Using delays', pdf pp. 123-124"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-SCOPE: set time, feedback and mix to match a target echo pattern; code measures echo spacing, decay and level and scores each control."
+     "interaction": "C-FLOW, C-SCOPE: set time, feedback and mix to match a target echo pattern; code measures echo spacing, decay and level and scores each control.",
+     "minutes": 20
     },
     {
      "id": "FX.4.03",
@@ -1333,7 +1416,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Echo' (each echo half the last at 50%)"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE, C-METER: set feedback and predict the level of the third echo; code measures every echo and checks each is the same fraction of the last."
+     "interaction": "C-SCOPE, C-METER: set feedback and predict the level of the third echo; code measures every echo and checks each is the same fraction of the last.",
+     "minutes": 20
     },
     {
      "id": "FX.4.04",
@@ -1349,7 +1433,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Fixed on 25 Nov 2026' (Echo drive in the loop)"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-QUIZ: read why feedback above one runs away, then predict echo levels at three feedback settings; code marks each prediction."
+     "interaction": "C-READ, C-QUIZ: read why feedback above one runs away, then predict echo levels at three feedback settings; code marks each prediction.",
+     "minutes": 10
     },
     {
      "id": "FX.4.05",
@@ -1365,7 +1450,8 @@
       "Senior 2011, 17.1, pp. 257-258"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-QUIZ: work out quarter, eighth and sixteenth delay times for a given tempo; code checks each answer against the synced setting, within 1 ms."
+     "interaction": "C-STUDIO, C-QUIZ: work out quarter, eighth and sixteenth delay times for a given tempo; code checks each answer against the synced setting, within 1 ms.",
+     "minutes": 15
     },
     {
      "id": "FX.4.06",
@@ -1380,7 +1466,8 @@
       "Owsinski 2013, ch. 8 'Timing delays to the track', pdf p. 126"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SCOPE: set dotted and triplet delays on a beat; code marks where each echo lands against the grid and checks it falls between beats."
+     "interaction": "C-STUDIO, C-SCOPE: set dotted and triplet delays on a beat; code marks where each echo lands against the grid and checks it falls between beats.",
+     "minutes": 20
     },
     {
      "id": "FX.4.07",
@@ -1395,7 +1482,8 @@
       "Owsinski 2013, ch. 8 'Typical delay setups', pdf pp. 128-130"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SCOPE: set ping-pong and different left and right times, then run the click test; code shows which side each echo lands on."
+     "interaction": "C-STUDIO, C-SCOPE: set ping-pong and different left and right times, then run the click test; code shows which side each echo lands on.",
+     "minutes": 20
     },
     {
      "id": "FX.4.08",
@@ -1411,7 +1499,8 @@
       "Snoman 2009, ch. 2 'Digital delay', p. 55"
      ],
      "status": "partly",
-     "interaction": "C-FLOW, C-SPECTRUM: put a high-cut in the feedback loop and watch each echo darken; code measures the brightness of every echo in the train."
+     "interaction": "C-FLOW, C-SPECTRUM: put a high-cut in the feedback loop and watch each echo darken; code measures the brightness of every echo in the train.",
+     "minutes": 20
     },
     {
      "id": "FX.4.09",
@@ -1427,7 +1516,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Echo'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SPECTRUM: add wobble, drive and darkening to the Echo device; code measures pitch drift and high loss per echo and checks each is present."
+     "interaction": "C-STUDIO, C-SPECTRUM: add wobble, drive and darkening to the Echo device; code measures pitch drift and high loss per echo and checks each is present.",
+     "minutes": 20
     },
     {
      "id": "FX.4.10",
@@ -1442,7 +1532,8 @@
       "Owsinski 2013, ch. 8 'Types of delays', pdf p. 124"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-ABX: set a slapback on a vocal between 50 and 100 ms with little feedback; code checks the time and feedback range, and you judge the feel."
+     "interaction": "C-STUDIO, C-ABX: set a slapback on a vocal between 50 and 100 ms with little feedback; code checks the time and feedback range, and you judge the feel.",
+     "minutes": 20
     },
     {
      "id": "FX.4.11",
@@ -1458,7 +1549,8 @@
       "Senior 2011, 18.3 'Haas delays', pp. 267-268"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-SCOPE: shorten a delayed copy until it stops sounding like a repeat; you mark that point and code shows the time and the sideways pull."
+     "interaction": "C-ABX, C-SCOPE: shorten a delayed copy until it stops sounding like a repeat; you mark that point and code shows the time and the sideways pull.",
+     "minutes": 20
     },
     {
      "id": "FX.4.12",
@@ -1475,7 +1567,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 30"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM, C-QUIZ: delay a copy by a few milliseconds and predict the notch frequencies; code finds the real notches and checks your numbers."
+     "interaction": "C-SPECTRUM, C-QUIZ: delay a copy by a few milliseconds and predict the notch frequencies; code finds the real notches and checks your numbers.",
+     "minutes": 10
     },
     {
      "id": "FX.4.13",
@@ -1490,7 +1583,8 @@
       "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM, C-FLOW: add feedback to a comb and watch notches turn into peaks; code measures peak spacing and checks it equals one over the delay."
+     "interaction": "C-SPECTRUM, C-FLOW: add feedback to a comb and watch notches turn into peaks; code measures peak spacing and checks it equals one over the delay.",
+     "minutes": 15
     },
     {
      "id": "FX.4.14",
@@ -1506,7 +1600,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 34"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRUM: set a short delay with high feedback so a click rings at a target pitch; code measures the ring's pitch within 10 cents."
+     "interaction": "C-STUDIO, C-SPECTRUM: set a short delay with high feedback so a click rings at a target pitch; code measures the ring's pitch within 10 cents.",
+     "minutes": 20
     },
     {
      "id": "FX.4.15",
@@ -1521,7 +1616,8 @@
       "Puckette 2006, 7.10 'Non-recirculating comb filter as octave doubler', pp. 215-216"
      ],
      "status": "sourced",
-     "interaction": "C-RACK, C-SPECTRUM: delay a copy by half a period and add it; code checks the odd harmonics vanish and the pitch reads an octave higher."
+     "interaction": "C-RACK, C-SPECTRUM: delay a copy by half a period and add it; code checks the odd harmonics vanish and the pitch reads an octave higher.",
+     "minutes": 20
     },
     {
      "id": "FX.4.16",
@@ -1537,7 +1633,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 32"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE, C-QUIZ: send one click through several hidden effects and read their impulse responses; code checks which effect you name from each trace."
+     "interaction": "C-SCOPE, C-QUIZ: send one click through several hidden effects and read their impulse responses; code checks which effect you name from each trace.",
+     "minutes": 10
     },
     {
      "id": "FX.4.17",
@@ -1552,7 +1649,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 40"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRUM: lengthen and shorten a delay while it plays; code tracks the copy's pitch and checks you predict when it bends down or up."
+     "interaction": "C-STUDIO, C-SPECTRUM: lengthen and shorten a delay while it plays; code tracks the copy's pitch and checks you predict when it bends down or up.",
+     "minutes": 20
     },
     {
      "id": "FX.4.18",
@@ -1568,7 +1666,8 @@
       "Puckette 2006, 7.8 'Fidelity of interpolating delay lines', pp. 201-202"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-SPECTRUM: read about guessing between samples, then compare two delays on noise; code shows which lost highs and checks your pick."
+     "interaction": "C-READ, C-SPECTRUM: read about guessing between samples, then compare two delays on noise; code shows which lost highs and checks your pick.",
+     "minutes": 10
     },
     {
      "id": "FX.4.19",
@@ -1582,7 +1681,8 @@
       "Senior 2011, 17.1 'Multitap delay', p. 259"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-GRID: set several taps' times and levels to match a target echo rhythm; code compares the echo timings with the target pattern."
+     "interaction": "C-STUDIO, C-GRID: set several taps' times and levels to match a target echo rhythm; code compares the echo timings with the target pattern.",
+     "minutes": 20
     },
     {
      "id": "FX.4.20",
@@ -1596,7 +1696,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Filter delay'"
      ],
      "status": "partly",
-     "interaction": "C-FLOW, C-STUDIO: set three delays with their own band-pass and pan; code checks each echo's colour and position match the diagram."
+     "interaction": "C-FLOW, C-STUDIO: set three delays with their own band-pass and pan; code checks each echo's colour and position match the diagram.",
+     "minutes": 20
     },
     {
      "id": "FX.4.21",
@@ -1612,7 +1713,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Echo' (ducking)"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-COMP: duck a delay with its own input so echoes rise in gaps; code checks echo level drops while the dry part plays."
+     "interaction": "C-FLOW, C-COMP: duck a delay with its own input so echoes rise in gaps; code checks echo level drops while the dry part plays.",
+     "minutes": 20
     },
     {
      "id": "FX.4.22",
@@ -1628,7 +1730,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'One delay, many effects', row 19"
      ],
      "status": "partly",
-     "interaction": "C-FLOW, C-SPECTRUM: put a pitch shifter in the feedback loop; code tracks each echo's pitch and checks they climb by the interval you set."
+     "interaction": "C-FLOW, C-SPECTRUM: put a pitch shifter in the feedback loop; code tracks each echo's pitch and checks they climb by the interval you set.",
+     "minutes": 20
     },
     {
      "id": "FX.4.23",
@@ -1644,7 +1747,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section C, idea 13"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE, C-SPECTRUM: send a click through an all-pass; code shows the click spread in time while the spectrum stays flat within 0.1 dB."
+     "interaction": "C-SCOPE, C-SPECTRUM: send a click through an all-pass; code shows the click spread in time while the spectrum stays flat within 0.1 dB.",
+     "minutes": 15
     },
     {
      "id": "FX.4.24",
@@ -1660,7 +1764,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section C, idea 16"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-FLOW, C-QUIZ: read how adding or subtracting an all-pass copy gives a notch or a peak, then label two diagrams; code marks each label."
+     "interaction": "C-READ, C-FLOW, C-QUIZ: read how adding or subtracting an all-pass copy gives a notch or a peak, then label two diagrams; code marks each label.",
+     "minutes": 10
     },
     {
      "id": "FX.4.25",
@@ -1678,7 +1783,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'One delay, many effects', row 20"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE, C-ABX, C-QUIZ: hear a click through five blind delay effects and name each from sound and trace; code scores each answer."
+     "interaction": "C-SCOPE, C-ABX, C-QUIZ: hear a click through five blind delay effects and name each from sound and trace; code scores each answer.",
+     "minutes": 15
     }
    ],
    "interactive": "The main screen is a delay block diagram (C-FLOW) with a scope showing the echo train and a spectrum showing comb notches. The learner sends a single click or a loop through, changes time, feedback and mix, and sees each echo's timing and level drawn as it happens. Code measures echo spacing, decay per lap and notch positions and checks the learner's calculations against them."
@@ -1702,7 +1808,8 @@
       "Snoman 2009, ch. 2 'Reverb', p. 51"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-QUIZ: read what a reverb adds, then match five settings to blend, size, tone, sustain and spread; code marks each match."
+     "interaction": "C-READ, C-QUIZ: read what a reverb adds, then match five settings to blend, size, tone, sustain and spread; code marks each match.",
+     "minutes": 10
     },
     {
      "id": "FX.5.02",
@@ -1717,7 +1824,8 @@
       "Owsinski 2013, ch. 8 'Types of reverb', pdf pp. 132-134"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-SPECTRO: hear room, hall, plate, spring and chamber on one snare and compare their tails; code checks you name each type blind."
+     "interaction": "C-ABX, C-SPECTRO: hear room, hall, plate, spring and chamber on one snare and compare their tails; code checks you name each type blind.",
+     "minutes": 20
     },
     {
      "id": "FX.5.03",
@@ -1732,7 +1840,8 @@
       "Puckette 2006, 7.6 'Artificial reverberation', pp. 194-196"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-METER: set a reverb to a target decay time; code measures how long the tail takes to fall 60 dB and checks within 10%."
+     "interaction": "C-STUDIO, C-METER: set a reverb to a target decay time; code measures how long the tail takes to fall 60 dB and checks within 10%.",
+     "minutes": 20
     },
     {
      "id": "FX.5.04",
@@ -1748,7 +1857,8 @@
       "Dattorro 1997, 1 (predelay in figure 1), p. 662"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SCOPE: set pre-delay so a vocal's attack sits clear of the tail; code measures the gap and shows it on the trace."
+     "interaction": "C-STUDIO, C-SCOPE: set pre-delay so a vocal's attack sits clear of the tail; code measures the gap and shows it on the trace.",
+     "minutes": 20
     },
     {
      "id": "FX.5.05",
@@ -1763,7 +1873,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Reverb' (no early reflections in ours)"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE, C-ROOM: look at early reflections and tail on one impulse; code marks the boundary and checks where you placed it."
+     "interaction": "C-SCOPE, C-ROOM: look at early reflections and tail on one impulse; code marks the boundary and checks where you placed it.",
+     "minutes": 15
     },
     {
      "id": "FX.5.06",
@@ -1778,7 +1889,8 @@
       "Dattorro 1997, 1.3 'Discussion of the reverberator', p. 663"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SCOPE: raise diffusion and density on a drum until graininess goes; code measures echo spacing in the tail and shows when it smooths out."
+     "interaction": "C-STUDIO, C-SCOPE: raise diffusion and density on a drum until graininess goes; code measures echo spacing in the tail and shows when it smooths out.",
+     "minutes": 20
     },
     {
      "id": "FX.5.07",
@@ -1794,7 +1906,8 @@
       "Puckette 2006, 7.6.1 'Controlling reverberators', p. 196"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-SPECTRO: compare damping in the loop with a filter on the input; code shows highs dying faster each lap only in the loop version."
+     "interaction": "C-FLOW, C-SPECTRO: compare damping in the loop with a filter on the input; code shows highs dying faster each lap only in the loop version.",
+     "minutes": 20
     },
     {
      "id": "FX.5.08",
@@ -1810,7 +1923,8 @@
       "Dattorro 1997, 1 'Reverberation', pp. 662-664"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER, C-FLOW: set a return reverb fully wet and send three tracks to it; code checks the return carries no dry signal and each send is active."
+     "interaction": "C-MIXER, C-FLOW: set a return reverb fully wet and send three tracks to it; code checks the return carries no dry signal and each send is active.",
+     "minutes": 25
     },
     {
      "id": "FX.5.09",
@@ -1826,7 +1940,8 @@
       "Owsinski 2013, ch. 8 'Timing reverbs to the track', pdf pp. 135-137"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-QUIZ: work out pre-delay and decay as note lengths at the song tempo; code checks your times within 5 ms."
+     "interaction": "C-STUDIO, C-QUIZ: work out pre-delay and decay as note lengths at the song tempo; code checks your times within 5 ms.",
+     "minutes": 15
     },
     {
      "id": "FX.5.10",
@@ -1843,7 +1958,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 37"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-SCOPE: build a reverb one comb at a time, then add all-passes; code measures the echo density after each step."
+     "interaction": "C-FLOW, C-SCOPE: build a reverb one comb at a time, then add all-passes; code measures the echo density after each step.",
+     "minutes": 15
     },
     {
      "id": "FX.5.11",
@@ -1858,7 +1974,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Reverb' (now a plate after Dattorro 1997)"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-ABX: switch off each of the plate's five parts in turn on a snare; code shows each part's effect on the trace and checks you name the missing part."
+     "interaction": "C-FLOW, C-ABX: switch off each of the plate's five parts in turn on a snare; code shows each part's effect on the trace and checks you name the missing part.",
+     "minutes": 20
     },
     {
      "id": "FX.5.12",
@@ -1872,7 +1989,8 @@
       "Dattorro 1997, 1 'Reverberation', pp. 661-663"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-SCOPE: raise input diffusion on a click and watch it soften; code measures how long the burst spreads and flags the point where buzz appears."
+     "interaction": "C-FLOW, C-SCOPE: raise input diffusion on a click and watch it soften; code measures how long the burst spreads and flags the point where buzz appears.",
+     "minutes": 15
     },
     {
      "id": "FX.5.13",
@@ -1887,7 +2005,8 @@
       "Dattorro 1997, 1.3 'Discussion of the reverberator', p. 663"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-METER: set tank decay and measure what survives each lap; code checks your estimate and shows the tail never dying at one."
+     "interaction": "C-FLOW, C-METER: set tank decay and measure what survives each lap; code checks your estimate and shows the tail never dying at one.",
+     "minutes": 15
     },
     {
      "id": "FX.5.14",
@@ -1901,7 +2020,8 @@
       "Dattorro 1997, 1 'Reverberation', pp. 662-663"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-ABX: turn decay diffusion off to hear the loop's lap, then raise it; code measures the lap length and checks you identify it."
+     "interaction": "C-FLOW, C-ABX: turn decay diffusion off to hear the loop's lap, then raise it; code measures the lap length and checks you identify it.",
+     "minutes": 20
     },
     {
      "id": "FX.5.15",
@@ -1915,7 +2035,8 @@
       "Dattorro 1997, 1.3.7 'Delay modulation', p. 665"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-SPECTRO: switch the tank's wobble on and off on a held note; code shows the ringing peaks breaking up and the faint vibrato."
+     "interaction": "C-FLOW, C-SPECTRO: switch the tank's wobble on and off on a held note; code shows the ringing peaks breaking up and the faint vibrato.",
+     "minutes": 15
     },
     {
      "id": "FX.5.16",
@@ -1929,7 +2050,8 @@
       "Dattorro 1997, 1 'Reverberation' (output taps, table 2), pp. 662-665"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-METER: read how stereo is taken from one loop, then watch the correlation meter on a tail; code checks you read the correlation value correctly."
+     "interaction": "C-READ, C-METER: read how stereo is taken from one loop, then watch the correlation meter on a tail; code checks you read the correlation value correctly.",
+     "minutes": 10
     },
     {
      "id": "FX.5.17",
@@ -1943,7 +2065,8 @@
       "Dattorro 1997, 1.2 'Color', p. 663"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM: freeze a tail and click its strongest peaks; code finds the real peaks from the delay lengths and checks your clicks."
+     "interaction": "C-SPECTRUM: freeze a tail and click its strongest peaks; code finds the real peaks from the delay lengths and checks your clicks.",
+     "minutes": 10
     },
     {
      "id": "FX.5.18",
@@ -1958,7 +2081,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section C, idea 12"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRO, C-ABX: compare a thick and a thin tail and find the flutter; code shows the few beating modes and checks which tail you picked."
+     "interaction": "C-SPECTRO, C-ABX: compare a thick and a thin tail and find the flutter; code shows the few beating modes and checks which tail you picked.",
+     "minutes": 20
     },
     {
      "id": "FX.5.19",
@@ -1972,7 +2096,8 @@
       "Puckette 2006, 7.6.1 'Controlling reverberators', pp. 196-197"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-ROLL: freeze half a second of a note, then stack a chord one note at a time; code checks each frozen note's pitch is present."
+     "interaction": "C-STUDIO, C-ROLL: freeze half a second of a note, then stack a chord one note at a time; code checks each frozen note's pitch is present.",
+     "minutes": 20
     },
     {
      "id": "FX.5.20",
@@ -1988,7 +2113,8 @@
       "Senior 2011, 16.2 'Reverb designs: a brief field guide', p. 234"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-SPECTRUM, C-QUIZ: read about convolution, then convolve a sound with a non-room sound and predict the result; code shows the multiplied spectra."
+     "interaction": "C-READ, C-SPECTRUM, C-QUIZ: read about convolution, then convolve a sound with a non-room sound and predict the result; code shows the multiplied spectra.",
+     "minutes": 10
     },
     {
      "id": "FX.5.21",
@@ -2004,7 +2130,8 @@
       "Snoman 2009, ch. 6 (reverb then a gate on loops), p. 144"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SCOPE: gate a big reverb on a snare to a set length; code measures the cutoff time and checks the tail ends abruptly."
+     "interaction": "C-STUDIO, C-SCOPE: gate a big reverb on a snare to a set length; code measures the cutoff time and checks the tail ends abruptly.",
+     "minutes": 20
     },
     {
      "id": "FX.5.22",
@@ -2019,7 +2146,8 @@
       "Snoman 2009, ch. 6 'Sample reversing', p. 146"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SCOPE: reverse, add reverb, print and reverse back; code checks the swell rises into the note and ends on its attack."
+     "interaction": "C-STUDIO, C-SCOPE: reverse, add reverb, print and reverse back; code checks the swell rises into the note and ends on its attack.",
+     "minutes": 20
     },
     {
      "id": "FX.5.23",
@@ -2035,7 +2163,8 @@
       "Senior 2011, 16.3 'Balancing blend reverb', pp. 239-241"
      ],
      "status": "sourced",
-     "interaction": "C-EQ, C-SPECTRUM: cut lows and highs on a reverb return; code checks the return's low and high energy dropped, and you judge the size change by ear."
+     "interaction": "C-EQ, C-SPECTRUM: cut lows and highs on a reverb return; code checks the return's low and high energy dropped, and you judge the size change by ear.",
+     "minutes": 20
     },
     {
      "id": "FX.5.24",
@@ -2053,7 +2182,8 @@
       "Snoman 2009, ch. 2 'Reverb', pp. 51-53"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-QUIZ: hear eight reverbs and name type, rough decay and whether pre-delay or damping was high; code scores each part of the answer."
+     "interaction": "C-ABX, C-QUIZ: hear eight reverbs and name type, rough decay and whether pre-delay or damping was high; code scores each part of the answer.",
+     "minutes": 15
     }
    ],
    "interactive": "The main screen is a reverb built from visible blocks (C-FLOW): diffusers, the tank loop, damping filters and output taps, with a decay plot and spectrogram beside it. The learner switches blocks on and off and turns one control at a time on a snare or click. Code measures decay time, pre-delay and the tail's spectrum and checks guesses; whether a space suits the song is judged by ear against a reference."
@@ -2075,7 +2205,8 @@
       "Owsinski 2013, ch. 8 'Using modulation', pdf pp. 140-141"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE, C-FLOW: move one LFO between a delay, filter and level and change rate, depth and shape; code shows the measured movement on each target."
+     "interaction": "C-CURVE, C-FLOW: move one LFO between a delay, filter and level and change rate, depth and shape; code shows the measured movement on each target.",
+     "minutes": 20
     },
     {
      "id": "FX.6.02",
@@ -2091,7 +2222,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 41"
      ],
      "status": "sourced",
-     "interaction": "C-RACK, C-SPECTRO: set a wobbling delay fully wet, then mix in dry; code shows pitch drift and checks you name vibrato and chorus correctly."
+     "interaction": "C-RACK, C-SPECTRO: set a wobbling delay fully wet, then mix in dry; code shows pitch drift and checks you name vibrato and chorus correctly.",
+     "minutes": 20
     },
     {
      "id": "FX.6.03",
@@ -2107,7 +2239,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Chorus'"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-QUIZ: change each chorus control on a pad; code measures what changed and checks you match each control to its result."
+     "interaction": "C-STUDIO, C-QUIZ: change each chorus control on a pad; code measures what changed and checks you match each control to its result.",
+     "minutes": 15
     },
     {
      "id": "FX.6.04",
@@ -2124,7 +2257,8 @@
       "Owsinski 2013, ch. 8 'Types of modulation' (flanging), pdf p. 141"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRO: sweep a flanger and watch notches slide; code measures the notch range and checks it matches your delay settings."
+     "interaction": "C-STUDIO, C-SPECTRO: sweep a flanger and watch notches slide; code measures the notch range and checks it matches your delay settings.",
+     "minutes": 20
     },
     {
      "id": "FX.6.05",
@@ -2140,7 +2274,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Phaser and flanger' (stable at 90% feedback)"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRUM: raise flanger feedback until notches become peaks; code measures peak height as you turn it up."
+     "interaction": "C-STUDIO, C-SPECTRUM: raise flanger feedback until notches become peaks; code measures peak height as you turn it up.",
+     "minutes": 20
     },
     {
      "id": "FX.6.06",
@@ -2156,7 +2291,8 @@
       "Puckette 2006, 7.10, p. 211"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-ABX: raise a flanger's delay until it sounds like chorus; you mark the point and code shows the delay time and comb spacing there."
+     "interaction": "C-STUDIO, C-ABX: raise a flanger's delay until it sounds like chorus; you mark the point and code shows the delay time and comb spacing there.",
+     "minutes": 20
     },
     {
      "id": "FX.6.07",
@@ -2173,7 +2309,8 @@
       "Dattorro 1997, 2.4 'Musical filter topology', pp. 669-670"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-SPECTRUM: build a phaser from all-passes and count its notches; code checks your count and shows their uneven spacing."
+     "interaction": "C-FLOW, C-SPECTRUM: build a phaser from all-passes and count its notches; code checks your count and shows their uneven spacing.",
+     "minutes": 20
     },
     {
      "id": "FX.6.08",
@@ -2188,7 +2325,8 @@
       "Snoman 2009, ch. 2 'Phasers and flangers', pp. 54-55"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-SPECTRO: hear blind sweeps through a phaser and a flanger and name each; code scores your answers and shows the notch spacing."
+     "interaction": "C-ABX, C-SPECTRO: hear blind sweeps through a phaser and a flanger and name each; code scores your answers and shows the notch spacing.",
+     "minutes": 20
     },
     {
      "id": "FX.6.09",
@@ -2203,7 +2341,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Auto pan' (0 degrees is a tremolo)"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-METER: set tremolo free and then synced to sixteenths; code measures the level pulse rate and checks it matches the tempo."
+     "interaction": "C-STUDIO, C-METER: set tremolo free and then synced to sixteenths; code measures the level pulse rate and checks it matches the tempo.",
+     "minutes": 20
     },
     {
      "id": "FX.6.10",
@@ -2218,7 +2357,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Auto pan'"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-METER: set auto-pan on a pad; code tracks the sound's position over time and checks the swing matches your depth."
+     "interaction": "C-STUDIO, C-METER: set auto-pan on a pad; code tracks the sound's position over time and checks the swing matches your depth.",
+     "minutes": 20
     },
     {
      "id": "FX.6.11",
@@ -2233,7 +2373,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 3"
      ],
      "status": "sourced",
-     "interaction": "C-RACK, C-SPECTRUM: speed tremolo past 20 Hz and watch two new tones appear; code labels them and checks you predict their frequencies."
+     "interaction": "C-RACK, C-SPECTRUM: speed tremolo past 20 Hz and watch two new tones appear; code labels them and checks you predict their frequencies.",
+     "minutes": 20
     },
     {
      "id": "FX.6.12",
@@ -2248,7 +2389,8 @@
       "Puckette 2006, 5.5 'Examples' (ring modulation and spectra), pp. 134-135"
      ],
      "status": "sourced",
-     "interaction": "C-RACK, C-SPECTRUM: ring modulate a note with a sine and predict sum and difference partials; code finds them and checks your numbers."
+     "interaction": "C-RACK, C-SPECTRUM: ring modulate a note with a sine and predict sum and difference partials; code finds them and checks your numbers.",
+     "minutes": 20
     },
     {
      "id": "FX.6.13",
@@ -2263,7 +2405,8 @@
       "Puckette 2006, 5.5 'Examples', pp. 135-138"
      ],
      "status": "sourced",
-     "interaction": "C-RACK, C-SPECTRUM: set a sine carrier an octave below an odd-harmonic sound; code checks the result's pitch reads an octave lower."
+     "interaction": "C-RACK, C-SPECTRUM: set a sine carrier an octave below an odd-harmonic sound; code checks the result's pitch reads an octave lower.",
+     "minutes": 20
     },
     {
      "id": "FX.6.14",
@@ -2277,7 +2420,8 @@
       "Senior 2011, 12.1 'More added harmonics: high-speed modulation', pp. 193-194"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRUM: add fast tremolo or vibrato to a thin sound; code shows the sidebands it adds, and you judge whether it filled out."
+     "interaction": "C-STUDIO, C-SPECTRUM: add fast tremolo or vibrato to a thin sound; code shows the sidebands it adds, and you judge whether it filled out.",
+     "minutes": 20
     },
     {
      "id": "FX.6.15",
@@ -2292,7 +2436,8 @@
       "Senior 2011, 18.4 'Auto-panning and rotary speaker emulation', pp. 268-269"
      ],
      "status": "partly",
-     "interaction": "C-READ, C-FLOW, C-QUIZ: read about the rotary speaker, then wire chorus, tremolo and auto-pan to copy it; code checks the chain on the diagram."
+     "interaction": "C-READ, C-FLOW, C-QUIZ: read about the rotary speaker, then wire chorus, tremolo and auto-pan to copy it; code checks the chain on the diagram.",
+     "minutes": 10
     },
     {
      "id": "FX.6.16",
@@ -2308,7 +2453,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Auto pan' (speed in beats)"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-ARRANGE: set modulation rates in beats, a four-bar sweep and a sixteenth chop; code checks each cycle starts and ends on the bar."
+     "interaction": "C-STUDIO, C-ARRANGE: set modulation rates in beats, a four-bar sweep and a sixteenth chop; code checks each cycle starts and ends on the bar.",
+     "minutes": 25
     },
     {
      "id": "FX.6.17",
@@ -2325,7 +2471,8 @@
       "Owsinski 2013, ch. 8 'Using modulation', pdf pp. 140-143"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-QUIZ: hear six modulation effects on one pad and name each; code scores your answers and shows the spectrogram for any you missed."
+     "interaction": "C-ABX, C-QUIZ: hear six modulation effects on one pad and name each; code scores your answers and shows the spectrogram for any you missed.",
+     "minutes": 15
     }
    ],
    "interactive": "The main screen shows one LFO as a moving line (C-CURVE) wired to a delay, a filter or a level (C-FLOW), with a spectrogram showing notches sweep or sidebands appear. The learner moves rate, depth and shape and hears and sees each effect respond. Code reports the measured rate, notch spacing and sideband frequencies and scores the name-the-effect listening checks."
@@ -2347,7 +2494,8 @@
       "Senior 2011, 18.2 'Adjusting stereo spread', p. 262"
      ],
      "status": "sourced",
-     "interaction": "C-METER, C-QUIZ: hear sounds shared or different between speakers and place each on a stereo map; code checks positions against measured correlation."
+     "interaction": "C-METER, C-QUIZ: hear sounds shared or different between speakers and place each on a stereo map; code checks positions against measured correlation.",
+     "minutes": 10
     },
     {
      "id": "FX.7.02",
@@ -2361,7 +2509,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Utility' (pan as a balance)"
      ],
      "status": "partly",
-     "interaction": "C-MIXER, C-METER: turn the pan on a stereo track and watch each side's level; code shows one side dropping rather than the sound moving."
+     "interaction": "C-MIXER, C-METER: turn the pan on a stereo track and watch each side's level; code shows one side dropping rather than the sound moving.",
+     "minutes": 25
     },
     {
      "id": "FX.7.03",
@@ -2375,7 +2524,8 @@
       "Senior 2011, 18.2 'Adjusting stereo spread', pp. 262-264"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-SCOPE: convert a loop to mid and side and back; code checks the output nulls against the original, then you change one channel."
+     "interaction": "C-FLOW, C-SCOPE: convert a loop to mid and side and back; code checks the output nulls against the original, then you change one channel.",
+     "minutes": 20
     },
     {
      "id": "FX.7.04",
@@ -2390,7 +2540,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Utility' (width, mono)"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-METER: raise and lower side level to hit target widths; code measures width and checks mono at zero."
+     "interaction": "C-STUDIO, C-METER: raise and lower side level to hit target widths; code measures width and checks mono at zero.",
+     "minutes": 20
     },
     {
      "id": "FX.7.05",
@@ -2404,7 +2555,8 @@
       "Senior 2011, 18.2, pp. 263-264"
      ],
      "status": "sourced",
-     "interaction": "C-METER, C-ABX: fold a mix to mono and spot what disappears; code lists the side-only parts and checks which you heard vanish."
+     "interaction": "C-METER, C-ABX: fold a mix to mono and spot what disappears; code lists the side-only parts and checks which you heard vanish.",
+     "minutes": 20
     },
     {
      "id": "FX.7.06",
@@ -2419,7 +2571,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Utility' (flip left or right)"
      ],
      "status": "partly",
-     "interaction": "C-MIXER, C-SCOPE: flip one side's polarity and sum; code shows what cancelled and checks you find the shared part."
+     "interaction": "C-MIXER, C-SCOPE: flip one side's polarity and sum; code shows what cancelled and checks you find the shared part.",
+     "minutes": 25
     },
     {
      "id": "FX.7.07",
@@ -2435,7 +2588,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Utility' (bass mono below a frequency)"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-METER: high-pass the side signal at a target frequency; code checks the low end is mono below it and survives summing."
+     "interaction": "C-FLOW, C-METER: high-pass the side signal at a target frequency; code checks the low end is mono below it and survives summing.",
+     "minutes": 20
     },
     {
      "id": "FX.7.08",
@@ -2450,7 +2604,8 @@
       "Senior 2011, 18.2, p. 264"
      ],
      "status": "sourced",
-     "interaction": "C-EQ, C-METER: boost highs only in the sides; code checks top-end width rose while the centre spectrum stayed within 1 dB."
+     "interaction": "C-EQ, C-METER: boost highs only in the sides; code checks top-end width rose while the centre spectrum stayed within 1 dB.",
+     "minutes": 20
     },
     {
      "id": "FX.7.09",
@@ -2467,7 +2622,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'One delay, many effects', row 18"
      ],
      "status": "sourced",
-     "interaction": "C-METER, C-SPECTRUM: delay one side by 10 ms, then fold to mono; code shows the width gain and the comb that appears."
+     "interaction": "C-METER, C-SPECTRUM: delay one side by 10 ms, then fold to mono; code shows the width gain and the comb that appears.",
+     "minutes": 15
     },
     {
      "id": "FX.7.10",
@@ -2482,7 +2638,8 @@
       "Senior 2011, 18.3 'Pitch shifting' and 'A classic pitch-shifted delay patch', pp. 265-267"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-METER: shift two copies a few cents up and down and pan them apart; code measures the shift and resulting width."
+     "interaction": "C-STUDIO, C-METER: shift two copies a few cents up and down and pan them apart; code measures the shift and resulting width.",
+     "minutes": 20
     },
     {
      "id": "FX.7.11",
@@ -2497,7 +2654,8 @@
       "Senior 2011, 18.3 'EQ-based widening', pp. 264-265"
      ],
      "status": "sourced",
-     "interaction": "C-EQ, C-METER: put opposite EQ curves on left and right; code measures width rise and checks the mono sum stays even."
+     "interaction": "C-EQ, C-METER: put opposite EQ curves on left and right; code measures width rise and checks the mono sum stays even.",
+     "minutes": 20
     },
     {
      "id": "FX.7.12",
@@ -2512,7 +2670,8 @@
       "Senior 2011, 18.4 'Modulated enhancements', pp. 268-269"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-METER: set chorus and auto-pan with different timing per side; code shows width moving over time on the meter history."
+     "interaction": "C-STUDIO, C-METER: set chorus and auto-pan with different timing per side; code shows width moving over time on the meter history.",
+     "minutes": 20
     },
     {
      "id": "FX.7.13",
@@ -2528,7 +2687,8 @@
       "Senior 2011, 18 'Stereo enhancements', pp. 261-270"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-METER, C-QUIZ: hear eight stereo sounds, judge width and what each loses in mono; code scores your answers against measured width."
+     "interaction": "C-ABX, C-METER, C-QUIZ: hear eight stereo sounds, judge width and what each loses in mono; code scores your answers against measured width.",
+     "minutes": 15
     }
    ],
    "interactive": "The main screen is a stereo view: a correlation and width meter (C-METER), a goniometer-style picture and a mid/side flow diagram (C-FLOW). The learner widens, narrows and flips sounds, and a mono button folds the mix at any time. Code measures width, correlation and what is lost in mono and flags cancellation; how wide is too wide is left to the learner's ear."
@@ -2550,7 +2710,8 @@
       "Puckette 2006, 2.2 'Sampling', pp. 32-33"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRUM: double and halve a sound's speed and predict pitch and length; code measures both and checks your predictions."
+     "interaction": "C-STUDIO, C-SPECTRUM: double and halve a sound's speed and predict pitch and length; code measures both and checks your predictions.",
+     "minutes": 20
     },
     {
      "id": "FX.8.02",
@@ -2567,7 +2728,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section H, idea 43"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-FLOW, C-QUIZ: read how two sweeping delay lines shift pitch, then put the steps in order; code marks the order."
+     "interaction": "C-READ, C-FLOW, C-QUIZ: read how two sweeping delay lines shift pitch, then put the steps in order; code marks the order.",
+     "minutes": 10
     },
     {
      "id": "FX.8.03",
@@ -2582,7 +2744,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Shifter' (pitch mode's weak spot)"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-ABX: change a pitch shifter's window size from small to large; you mark where flutter becomes echo and code shows the window length."
+     "interaction": "C-STUDIO, C-ABX: change a pitch shifter's window size from small to large; you mark where flutter becomes echo and code shows the window length.",
+     "minutes": 20
     },
     {
      "id": "FX.8.04",
@@ -2598,7 +2761,8 @@
       "Roads 2001, 5 'Granular pitch shifting: Malah, Jones, and Parks' methods', p. 200"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-GRAIN: read about granular pitch shifting, then watch grains play faster on the source wave; code checks you predict the new pitch."
+     "interaction": "C-READ, C-GRAIN: read about granular pitch shifting, then watch grains play faster on the source wave; code checks you predict the new pitch.",
+     "minutes": 10
     },
     {
      "id": "FX.8.05",
@@ -2613,7 +2777,8 @@
       "Roads 2001, 5 'Granular pitch shifting with constant formants: Lent's method', pp. 200-201"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM, C-ABX: shift a voice with and without formant keeping; code shows the formant peaks move or stay and checks which you pick."
+     "interaction": "C-SPECTRUM, C-ABX: shift a voice with and without formant keeping; code shows the formant peaks move or stay and checks which you pick.",
+     "minutes": 20
     },
     {
      "id": "FX.8.06",
@@ -2628,7 +2793,8 @@
       "Puckette 2006, 2.6, pp. 56-57"
      ],
      "status": "sourced",
-     "interaction": "C-GRAIN, C-STUDIO: set a grain read point to creep slower than playback; code measures the new length and checks the pitch stayed the same."
+     "interaction": "C-GRAIN, C-STUDIO: set a grain read point to creep slower than playback; code measures the new length and checks the pitch stayed the same.",
+     "minutes": 20
     },
     {
      "id": "FX.8.07",
@@ -2642,7 +2808,8 @@
       "Puckette 2006, 9.5 'Phase' (stretching time with the phase vocoder), pp. 279-283"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-QUIZ: read how a phase vocoder stretches sound, then label its steps on a diagram; code marks each label."
+     "interaction": "C-READ, C-QUIZ: read how a phase vocoder stretches sound, then label its steps on a diagram; code marks each label.",
+     "minutes": 10
     },
     {
      "id": "FX.8.08",
@@ -2656,7 +2823,8 @@
       "Puckette 2006, 9.5.1 'Phase relationships between channels', pp. 283-284"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE, C-ABX: stretch a drum loop by growing amounts and find where it turns phasey; code shows attacks smearing at each stretch."
+     "interaction": "C-SCOPE, C-ABX: stretch a drum loop by growing amounts and find where it turns phasey; code shows attacks smearing at each stretch.",
+     "minutes": 20
     },
     {
      "id": "FX.8.09",
@@ -2672,7 +2840,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Shifter' (frequency mode)"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRUM: frequency-shift a note by set hertz; code shows partials moving by equal amounts and checks they are no longer multiples."
+     "interaction": "C-STUDIO, C-SPECTRUM: frequency-shift a note by set hertz; code shows partials moving by equal amounts and checks they are no longer multiples.",
+     "minutes": 20
     },
     {
      "id": "FX.8.10",
@@ -2687,7 +2856,8 @@
       "Roads 2001, 5 'Granular pitch-time changing with a harmonizer', p. 198"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRUM: add a copy shifted a fifth, then an octave; code checks the new pitch matches each interval."
+     "interaction": "C-STUDIO, C-SPECTRUM: add a copy shifted a fifth, then an octave; code checks the new pitch matches each interval.",
+     "minutes": 20
     },
     {
      "id": "FX.8.11",
@@ -2701,7 +2871,8 @@
       "Senior 2011, 12.2 'Pitch-shifting for density', pp. 195-196"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SPECTRUM: add an octave-down copy under a thin bass; code checks it reads one octave lower, and you set its level by ear."
+     "interaction": "C-STUDIO, C-SPECTRUM: add an octave-down copy under a thin bass; code checks it reads one octave lower, and you set its level by ear.",
+     "minutes": 20
     },
     {
      "id": "FX.8.12",
@@ -2716,7 +2887,8 @@
       "Puckette 2006, 7.7 'Variable and fractional shifts', pp. 198-201"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SPECTRO: automate a tape stop and a spin-up; code traces the pitch falling and rising with speed."
+     "interaction": "C-STUDIO, C-SPECTRO: automate a tape stop and a spin-up; code traces the pitch falling and rising with speed.",
+     "minutes": 20
     },
     {
      "id": "FX.8.13",
@@ -2733,7 +2905,8 @@
       "Puckette 2006, 9.7 'Examples' (timbre stamp), p. 291"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SPECTRO: use a drum loop to shape a held chord in a vocoder; code checks the chord's band levels follow the loop."
+     "interaction": "C-STUDIO, C-SPECTRO: use a drum loop to shape a held chord in a vocoder; code checks the chord's band levels follow the loop.",
+     "minutes": 20
     },
     {
      "id": "FX.8.14",
@@ -2749,7 +2922,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Grain delay' (to build)"
      ],
      "status": "partly",
-     "interaction": "C-GRAIN, C-STUDIO: set grain delay pitch and spray on a phrase; code measures the echoes' pitch and scatter."
+     "interaction": "C-GRAIN, C-STUDIO: set grain delay pitch and spray on a phrase; code measures the echoes' pitch and scatter.",
+     "minutes": 20
     },
     {
      "id": "FX.8.15",
@@ -2766,7 +2940,8 @@
       "Roads 2001, 5, pp. 195-201"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-QUIZ: hear a loop pitched, stretched, frequency-shifted and re-sped and name each change; code scores each answer."
+     "interaction": "C-ABX, C-QUIZ: hear a loop pitched, stretched, frequency-shifted and re-sped and name each change; code scores each answer.",
+     "minutes": 15
     }
    ],
    "interactive": "The main screen pairs a spectrum and spectrogram (C-SPECTRUM, C-SPECTRO) with a pitch and time device showing its windows or grains. The learner shifts, stretches or frequency-shifts a loop and sees partials move together, move apart or smear. Code measures the new pitch, partial spacing and length and checks the learner's predictions."
@@ -2788,7 +2963,8 @@
       "Roads 2001, 5 'Synthesis and transformation', pp. 182-183"
      ],
      "status": "partly",
-     "interaction": "C-READ, C-QUIZ: read what glitch tools do to short slices, then match five waveforms to repeat, reorder, reverse, cut and corrupt; code marks each."
+     "interaction": "C-READ, C-QUIZ: read what glitch tools do to short slices, then match five waveforms to repeat, reorder, reverse, cut and corrupt; code marks each.",
+     "minutes": 10
     },
     {
      "id": "FX.9.02",
@@ -2803,7 +2979,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Beat repeat'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SCOPE: set beat repeat's interval, offset and slice length; code marks where it grabbed and checks against a target grab."
+     "interaction": "C-STUDIO, C-SCOPE: set beat repeat's interval, offset and slice length; code marks where it grabbed and checks against a target grab.",
+     "minutes": 20
     },
     {
      "id": "FX.9.03",
@@ -2817,7 +2994,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Beat repeat'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SCOPE: set chance, gate and decay on beat repeat; code counts how often it fired over 16 bars and checks the rate matches your chance."
+     "interaction": "C-STUDIO, C-SCOPE: set chance, gate and decay on beat repeat; code counts how often it fired over 16 bars and checks the rate matches your chance.",
+     "minutes": 20
     },
     {
      "id": "FX.9.04",
@@ -2831,7 +3009,8 @@
       "Snoman 2009, ch. 6 'Working with loops' (stuttering a groove for a break or build), p. 142"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-ARRANGE: automate repeats that halve every bar into a drop; code checks each bar's slice length is half the last."
+     "interaction": "C-STUDIO, C-ARRANGE: automate repeats that halve every bar into a drop; code checks each bar's slice length is half the last.",
+     "minutes": 25
     },
     {
      "id": "FX.9.05",
@@ -2847,7 +3026,8 @@
       "Snoman 2009, ch. 6 (gating loops), p. 144"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-GRID: chop a held pad into a sixteenth pattern with a gate; code checks the openings land on your chosen steps."
+     "interaction": "C-STUDIO, C-GRID: chop a held pad into a sixteenth pattern with a gate; code checks the openings land on your chosen steps.",
+     "minutes": 20
     },
     {
      "id": "FX.9.06",
@@ -2861,7 +3041,8 @@
       "Roads 2001, 5 'Micromontage', pp. 182-186"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO: arrange very short sound pieces by hand on the timeline to match a target; code compares positions, within 10 ms."
+     "interaction": "C-STUDIO: arrange very short sound pieces by hand on the timeline to match a target; code compares positions, within 10 ms.",
+     "minutes": 15
     },
     {
      "id": "FX.9.07",
@@ -2876,7 +3057,8 @@
       "Roads 2001, 5 'Granulation from sound files with asynchronous playback', pp. 188-191"
      ],
      "status": "sourced",
-     "interaction": "C-GRAIN: change grain size, density and position on a phrase; code reports the grain count and spread as you turn a phrase into a cloud."
+     "interaction": "C-GRAIN: change grain size, density and position on a phrase; code reports the grain count and spread as you turn a phrase into a cloud.",
+     "minutes": 15
     },
     {
      "id": "FX.9.08",
@@ -2890,7 +3072,8 @@
       "Roads 2001, 5 'Selective granulation', p. 191"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-FLOW, C-QUIZ: read about selective granulation, then mark which branch of a split diagram is granulated; code marks it."
+     "interaction": "C-READ, C-FLOW, C-QUIZ: read about selective granulation, then mark which branch of a split diagram is granulated; code marks it.",
+     "minutes": 10
     },
     {
      "id": "FX.9.09",
@@ -2905,7 +3088,8 @@
       "Roads 2001, 5 'Filtering on a micro time scale', pp. 202-204"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-GRAIN, C-QUIZ: read about per-grain filtering, then pick which of two clouds has it; code shows the flickering spectrum and marks your pick."
+     "interaction": "C-READ, C-GRAIN, C-QUIZ: read about per-grain filtering, then pick which of two clouds has it; code shows the flickering spectrum and marks your pick.",
+     "minutes": 10
     },
     {
      "id": "FX.9.10",
@@ -2920,7 +3104,8 @@
       "Roads 2001, 5 'Dynamics processing on a micro time scale', pp. 204-205"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-QUIZ: read about dynamics at grain scale, then predict whether texture or level changes in three examples; code marks each."
+     "interaction": "C-READ, C-QUIZ: read about dynamics at grain scale, then predict whether texture or level changes in three examples; code marks each.",
+     "minutes": 10
     },
     {
      "id": "FX.9.11",
@@ -2934,7 +3119,8 @@
       "Roads 2001, 5 'Waveset and wavecycle distortions' and 'Waveset formation', pp. 205-207"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE: mark the upward zero crossings on a short wave; code finds the real wavesets and checks your marks."
+     "interaction": "C-SCOPE: mark the upward zero crossings on a short wave; code finds the real wavesets and checks your marks.",
+     "minutes": 10
     },
     {
      "id": "FX.9.12",
@@ -2948,7 +3134,8 @@
       "Roads 2001, 5 'Waveset transformations' (table), pp. 207-208"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE, C-ABX: apply omit, shuffle, reverse and repeat to a loop and identify each blind; code scores your answers."
+     "interaction": "C-SCOPE, C-ABX: apply omit, shuffle, reverse and repeat to a loop and identify each blind; code scores your answers.",
+     "minutes": 20
     },
     {
      "id": "FX.9.13",
@@ -2964,7 +3151,8 @@
       "Roads 2001, 5 'Convolutions with clouds of sonic particles', pp. 224-232"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-QUIZ: read about convolving with tiny sounds, then predict filter, echo or reverb for four impulse lengths; code marks each."
+     "interaction": "C-READ, C-QUIZ: read about convolving with tiny sounds, then predict filter, echo or reverb for four impulse lengths; code marks each.",
+     "minutes": 10
     },
     {
      "id": "FX.9.14",
@@ -2979,7 +3167,8 @@
       "Roads 2001, 5 'Spatialization of sound particles', pp. 221-224"
      ],
      "status": "sourced",
-     "interaction": "C-GRAIN, C-METER: scatter grains across the stereo field; code measures the spread on the width meter and checks your target."
+     "interaction": "C-GRAIN, C-METER: scatter grains across the stereo field; code measures the spread on the width meter and checks your target.",
+     "minutes": 20
     },
     {
      "id": "FX.9.15",
@@ -2995,7 +3184,8 @@
       "Snoman 2009, ch. 6 'Sample reversing', p. 146"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-SCOPE: reverse single hits and half-beats inside a loop; code checks the reversed slices start and end on grid points."
+     "interaction": "C-STUDIO, C-SCOPE: reverse single hits and half-beats inside a loop; code checks the reversed slices start and end on grid points.",
+     "minutes": 20
     },
     {
      "id": "FX.9.16",
@@ -3013,7 +3203,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Beat repeat', 'Crusher'"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT, C-STUDIO: automate beat repeat, gate, crusher and grains over eight bars and explain each move; code checks every device is used and automated."
+     "interaction": "C-PROJECT, C-STUDIO: automate beat repeat, gate, crusher and grains over eight bars and explain each move; code checks every device is used and automated.",
+     "minutes": 60
     },
     {
      "id": "FX.9.17",
@@ -3029,7 +3220,8 @@
       "Roads 2001, 5 'Transformation of microsound', pp. 179-233"
      ],
      "status": "partly",
-     "interaction": "C-ABX, C-QUIZ: hear eight glitches and name the tool; code scores each answer and shows the waveform for any you missed."
+     "interaction": "C-ABX, C-QUIZ: hear eight glitches and name the tool; code scores each answer and shows the waveform for any you missed.",
+     "minutes": 15
     }
    ],
    "interactive": "The main screen is the Studio (C-STUDIO) with a breakbeat loaded and a waveform view that marks every slice, repeat, grain or waveset the effect makes. The learner sets one glitch control at a time and sees where the effect grabbed and what it did. Code reports slice positions, lengths and repeat counts and scores the name-the-glitch checks; whether a glitch is musical is the learner's choice."
@@ -3049,7 +3241,8 @@
       "Snoman 2009, ch. 3 'Routing effects and processors', 'Insert buss', pp. 68-71"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-QUIZ: build an insert and a send version of one reverb; code checks both routings and you say what differs on the diagram."
+     "interaction": "C-FLOW, C-QUIZ: build an insert and a send version of one reverb; code checks both routings and you say what differs on the diagram.",
+     "minutes": 15
     },
     {
      "id": "FX.10.02",
@@ -3064,7 +3257,8 @@
       "Senior 2011, 16.2 'Essential reverb controls and setup', pp. 233-234"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER, C-FLOW: send three tracks to one return reverb; code checks each send is active and the return holds only wet sound."
+     "interaction": "C-MIXER, C-FLOW: send three tracks to one return reverb; code checks each send is active and the return holds only wet sound.",
+     "minutes": 25
     },
     {
      "id": "FX.10.03",
@@ -3079,7 +3273,8 @@
       "Snoman 2009, ch. 3 'Auxiliary buss', p. 69"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER, C-METER: lower a track's fader with pre- and post-fader sends; code shows which send kept feeding the effect."
+     "interaction": "C-MIXER, C-METER: lower a track's fader with pre- and post-fader sends; code shows which send kept feeding the effect.",
+     "minutes": 25
     },
     {
      "id": "FX.10.04",
@@ -3093,7 +3288,8 @@
       "Snoman 2009, ch. 3 'Mixing desk structure', pp. 63-67"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-FLOW, C-QUIZ: read the channel strip path, then drag its stages into order; code checks the order."
+     "interaction": "C-READ, C-FLOW, C-QUIZ: read the channel strip path, then drag its stages into order; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "FX.10.05",
@@ -3111,7 +3307,8 @@
       "Owsinski 2013, ch. 9 'Placement in the signal chain', pdf p. 161"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-ABX: reorder gate, compressor, EQ and effects on a drum; code shows each order's output and checks you match orders to results."
+     "interaction": "C-FLOW, C-ABX: reorder gate, compressor, EQ and effects on a drum; code shows each order's output and checks you match orders to results.",
+     "minutes": 20
     },
     {
      "id": "FX.10.06",
@@ -3125,7 +3322,8 @@
       "Senior 2011, 11.2 'What order should I put EQ and dynamics processors?', pp. 180-181"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-COMP: swap EQ before and after a compressor; code shows how the gain reduction changed with EQ first."
+     "interaction": "C-FLOW, C-COMP: swap EQ before and after a compressor; code shows how the gain reduction changed with EQ first.",
+     "minutes": 20
     },
     {
      "id": "FX.10.07",
@@ -3140,7 +3338,8 @@
       "Senior 2011, 13.1 'Equalizing parallel processors', p. 204"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-MIXER: split a signal, process one copy and blend it back; code checks both paths stay in time and level-match."
+     "interaction": "C-FLOW, C-MIXER: split a signal, process one copy and blend it back; code checks both paths stay in time and level-match.",
+     "minutes": 25
     },
     {
      "id": "FX.10.08",
@@ -3155,7 +3354,8 @@
       "Senior 2011, 13.1 'Equalizing parallel processors', pp. 204-205"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-EQ: filter a parallel distortion copy to keep only its mids; code checks the blended spectrum changed only in that band."
+     "interaction": "C-FLOW, C-EQ: filter a parallel distortion copy to keep only its mids; code checks the blended spectrum changed only in that band.",
+     "minutes": 20
     },
     {
      "id": "FX.10.09",
@@ -3170,7 +3370,8 @@
       "Senior 2011, 13.2 'Do-it-yourself multiband processing', pp. 209-211"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-SPECTRUM: split a bass into low, mid and high paths and treat each; code checks the bands sum flat before processing."
+     "interaction": "C-FLOW, C-SPECTRUM: split a bass into low, mid and high paths and treat each; code checks the bands sum flat before processing.",
+     "minutes": 20
     },
     {
      "id": "FX.10.10",
@@ -3185,7 +3386,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Compressor sidechain'"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-COMP: route a muted track into another track's compressor; code checks the sidechain still triggers."
+     "interaction": "C-FLOW, C-COMP: route a muted track into another track's compressor; code checks the sidechain still triggers.",
+     "minutes": 20
     },
     {
      "id": "FX.10.11",
@@ -3200,7 +3402,8 @@
       "Snoman 2009, ch. 3 'Mixing desk structure', pp. 63-66"
      ],
      "status": "partly",
-     "interaction": "C-METER, C-FLOW: set levels between devices to a target range; code reads each device's input and flags any that run too hot."
+     "interaction": "C-METER, C-FLOW: set levels between devices to a target range; code reads each device's input and flags any that run too hot.",
+     "minutes": 20
     },
     {
      "id": "FX.10.12",
@@ -3214,7 +3417,8 @@
       "Snoman 2009, ch. 3 'Automation', pp. 74-76"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO, C-CURVE: draw automation so a filter opens and a send rises in one section; code checks the moves fall within that section."
+     "interaction": "C-STUDIO, C-CURVE: draw automation so a filter opens and a send rises in one section; code checks the moves fall within that section.",
+     "minutes": 20
     },
     {
      "id": "FX.10.13",
@@ -3229,7 +3433,8 @@
       "Owsinski 2013, ch. 8 'Layering effects', pdf pp. 149-150"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-SCOPE: stack a short and a long delay or reverb; code shows both decays on the trace, and you judge the space by ear."
+     "interaction": "C-FLOW, C-SCOPE: stack a short and a long delay or reverb; code shows both decays on the trace, and you judge the space by ear.",
+     "minutes": 20
     },
     {
      "id": "FX.10.14",
@@ -3245,7 +3450,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Pitch shift' (about an eighth of a second late)"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-SCOPE: read about chain latency, then measure a pitch device's delay on a parallel path; code checks your number and shows the comb."
+     "interaction": "C-READ, C-SCOPE: read about chain latency, then measure a pitch device's delay on a parallel path; code checks your number and shows the comb.",
+     "minutes": 10
     },
     {
      "id": "FX.10.15",
@@ -3260,7 +3466,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'X6. Resampling'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO, C-SCOPE: print a chain to audio and null it against the live chain; code checks the printed file matches."
+     "interaction": "C-STUDIO, C-SCOPE: print a chain to audio and null it against the live chain; code checks the printed file matches.",
+     "minutes": 20
     },
     {
      "id": "FX.10.16",
@@ -3276,7 +3483,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'One delay, many effects', row 19"
      ],
      "status": "partly",
-     "interaction": "C-FLOW, C-METER: send a return into itself through a filter; code watches the level and warns before it runs away."
+     "interaction": "C-FLOW, C-METER: send a return into itself through a filter; code watches the level and warns before it runs away.",
+     "minutes": 20
     },
     {
      "id": "FX.10.17",
@@ -3292,7 +3500,8 @@
       "Snoman 2009, ch. 3 'Cables, mixing desks and effects busses', pp. 57-76"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW, C-QUIZ: read a routing diagram and put the processing steps in order; code marks your order and plays the result."
+     "interaction": "C-FLOW, C-QUIZ: read a routing diagram and put the processing steps in order; code marks your order and plays the result.",
+     "minutes": 15
     },
     {
      "id": "FX.10.18",
@@ -3310,7 +3519,8 @@
       "Senior 2011, 12 'Beyond EQ', pp. 191-201"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT, C-STUDIO: turn a saw bass into a glitch-hop bass with six devices and one line each; code checks six devices are active and the output does not clip."
+     "interaction": "C-PROJECT, C-STUDIO: turn a saw bass into a glitch-hop bass with six devices and one line each; code checks six devices are active and the output does not clip.",
+     "minutes": 60
     }
    ],
    "interactive": "The main screen is a live signal-flow diagram (C-FLOW) of a track with its inserts, sends and returns, beside the mixer (C-MIXER). The learner drags devices into new orders and reroutes sends, and pulses on the wires show where the sound goes. Code checks routing, levels between devices and latency and confirms the expected result; taste in chain design is left to the learner."

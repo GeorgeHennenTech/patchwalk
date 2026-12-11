@@ -19,7 +19,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Introduction', pp. 203-205"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-QUIZ: change tempo and pitch on a MIDI clip and an audio clip and record what changed; code checks your answers against what each clip did."
+     "interaction": "C-STUDIO + C-QUIZ: change tempo and pitch on a MIDI clip and an audio clip and record what changed; code checks your answers against what each clip did.",
+     "minutes": 15
     },
     {
      "id": "SAMPLE.1.02",
@@ -35,7 +36,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Digital audio: what the heck is sample rate and what are bits?', pp. 211-215"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: zoom into a wave until single readings show, then pick a sample rate and bit depth for a picture; code checks the answers."
+     "interaction": "C-SCOPE + C-QUIZ: zoom into a wave until single readings show, then pick a sample rate and bit depth for a picture; code checks the answers.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.1.03",
@@ -51,7 +53,8 @@
       "Snoman 2009, ch. 6 'Perceptual encoding', pp. 146-147"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: work out file sizes from rate, depth, channels and length, and pick the format that keeps everything; code checks the sums."
+     "interaction": "C-READ + C-QUIZ: work out file sizes from rate, depth, channels and length, and pick the format that keeps everything; code checks the sums.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.1.04",
@@ -66,7 +69,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'Sampler basics', row 6"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-SCOPE: trim a clip so it starts on its first sound with no silence at the end; code checks start and end within 5 ms."
+     "interaction": "C-STUDIO + C-SCOPE: trim a clip so it starts on its first sound with no silence at the end; code checks start and end within 5 ms.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.1.05",
@@ -80,7 +84,8 @@
       "Snoman 2009, ch. 6 (zero crossings at loop points), p. 137"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: cut a wave at a peak and at a zero crossing and hear both; code finds the jump at each cut and says which clicks."
+     "interaction": "C-SCOPE + C-ABX: cut a wave at a peak and at a zero crossing and hear both; code finds the jump at each cut and says which clicks.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.1.06",
@@ -94,7 +99,8 @@
       "Puckette 2006, 2.3 'Enveloping samplers', pp. 36-37"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: add short fades to each edge of three clips; code checks for clicks and passes when none are left."
+     "interaction": "C-STUDIO + C-SCOPE: add short fades to each edge of three clips; code checks for clicks and passes when none are left.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.1.07",
@@ -108,7 +114,8 @@
       "Snoman 2009, ch. 6 (cross-fading loop points), p. 137"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-METER: overlap two clips with a crossfade; code checks the level across the join stays within 1 dB."
+     "interaction": "C-STUDIO + C-METER: overlap two clips with a crossfade; code checks the level across the join stays within 1 dB.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.1.08",
@@ -123,7 +130,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Utility' (gain)"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-METER: normalise two clips to the same peak, then compare loudness; code shows equal peaks but different LUFS readings."
+     "interaction": "C-STUDIO + C-METER: normalise two clips to the same peak, then compare loudness; code shows equal peaks but different LUFS readings.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.1.09",
@@ -137,7 +145,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Utility' (remove offset)"
      ],
      "status": "partly",
-     "interaction": "C-SCOPE + C-STUDIO: find a drifted clip and remove its offset with the Utility; code measures the offset and checks it is near zero after."
+     "interaction": "C-SCOPE + C-STUDIO: find a drifted clip and remove its offset with the Utility; code measures the offset and checks it is near zero after.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.1.10",
@@ -152,7 +161,8 @@
       "Puckette 2006, 2.2 'Sampling' (backwards keeps the pitch), pp. 32-33"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-QUIZ: reverse a plucked note and describe the change; code checks the reversed attack and the pitch is unchanged."
+     "interaction": "C-STUDIO + C-QUIZ: reverse a plucked note and describe the change; code checks the reversed attack and the pitch is unchanged.",
+     "minutes": 15
     },
     {
      "id": "SAMPLE.1.11",
@@ -168,7 +178,9 @@
       "Patchwalk plan (docs/CURRICULUM.md), track J, 'Warping to tempo'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-TAP: mark beats in a clip and warp it to the grid; code checks each marker sits within 10 ms of its grid line."
+     "interaction": "C-STUDIO + C-TAP: mark beats in a clip and warp it to the grid; code checks each marker sits within 10 ms of its grid line.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.1.12",
@@ -182,7 +194,8 @@
       "Snoman 2009, ch. 6 'Working with loops', pp. 141-142"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-QUIZ: loop a clip a few samples too long, predict the drift after 64 bars, then hear it; code checks your prediction."
+     "interaction": "C-STUDIO + C-QUIZ: loop a clip a few samples too long, predict the drift after 64 bars, then hear it; code checks your prediction.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.1.13",
@@ -196,7 +209,8 @@
       "Snoman 2009, ch. 6 'Creating professional loops from records', p. 145"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-ROLL: cut a loop into hits and move them into a new variation; code checks the new order and flags hits that overlap."
+     "interaction": "C-STUDIO + C-ROLL: cut a loop into hits and move them into a new variation; code checks the new order and flags hits that overlap.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.1.14",
@@ -210,7 +224,8 @@
       "Roads 2001, 5 'Micromontage in a graphical sound editing and mixing program', pp. 183-184"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: zoom to single cycles and clean a drum edit; code checks the cut lands near a zero crossing and leaves no click."
+     "interaction": "C-STUDIO + C-SCOPE: zoom to single cycles and clean a drum edit; code checks the cut lands near a zero crossing and leaves no click.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.1.15",
@@ -226,7 +241,8 @@
       "Puckette 2006, 2.3, pp. 36-37"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STUDIO: trim, fade, crossfade and export a messy recording; code scans the export for clicks, silence and peak level."
+     "interaction": "C-QUIZ + C-STUDIO: trim, fade, crossfade and export a messy recording; code scans the export for clicks, silence and peak level.",
+     "minutes": 15
     }
    ],
    "interactive": "The editing lab shows a clip on the DAW timeline with a zoomable waveform, fade handles and a scope for close-up work. The learner trims, fades, crossfades, normalises and warps short recordings. Code finds clicks, silence, DC offset, peak level and beat drift, and marks each problem on the waveform. Musical choices, such as how long a shaping fade should be, are left to the learner."
@@ -249,7 +265,9 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Principles of sample-based synthesis', p. 205"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-PIANO: load a sound into the sampler and play it from three keys; code checks each note's speed change against its key."
+     "interaction": "C-STUDIO + C-PIANO: load a sound into the sampler and play it from three keys; code checks each note's speed change against its key.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.2.02",
@@ -264,7 +282,8 @@
       "Puckette 2006, 2.2 'Sampling', pp. 32-35"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-RACK: loop a short recording faster until it becomes a pitched tone; code measures the pitch and checks it against the loop rate."
+     "interaction": "C-SCOPE + C-RACK: loop a short recording faster until it becomes a pitched tone; code measures the pitch and checks it against the loop rate.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.2.03",
@@ -279,7 +298,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Pitch', p. 207"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SPECTRUM: set the root key so a sample plays in tune; code reads the pitch of each played note and checks within 10 cents."
+     "interaction": "C-STUDIO + C-SPECTRUM: set the root key so a sample plays in tune; code reads the pitch of each played note and checks within 10 cents.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.2.04",
@@ -294,7 +314,9 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Edit mapping', pp. 205-207"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-PIANO: map three samples to their own key zones with no gaps or overlaps; code checks the zone map."
+     "interaction": "C-STUDIO + C-PIANO: map three samples to their own key zones with no gaps or overlaps; code checks the zone map.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.2.05",
@@ -309,7 +331,9 @@
       "Snoman 2009, ch. 6 'Basic sampling practices', p. 140"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-PIANO: play one sample further from its root and mark where it stops sounding natural; code records your limit in semitones."
+     "interaction": "C-ABX + C-PIANO: play one sample further from its root and mark where it stops sounding natural; code records your limit in semitones.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.2.06",
@@ -324,7 +348,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Understanding, recording, and managing multisamples', pp. 219-221"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: plan where to record an instrument so no note stretches too far; code checks the largest stretch in your plan."
+     "interaction": "C-READ + C-QUIZ: plan where to record an instrument so no note stretches too far; code checks the largest stretch in your plan.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.2.07",
@@ -339,7 +364,9 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'Sampler basics', row 7"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-PIANO: set a drum to one-shot and a pad to held, then play short notes; code checks the drum plays fully and the pad stops."
+     "interaction": "C-STUDIO + C-PIANO: set a drum to one-shot and a pad to held, then play short notes; code checks the drum plays fully and the pad stops.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.2.08",
@@ -355,7 +382,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Looping', p. 209"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: mark loop points so a short sample sustains while held; code checks the loop plays while the key is down."
+     "interaction": "C-STUDIO + C-SCOPE: mark loop points so a short sample sustains while held; code checks the loop plays while the key is down.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.2.09",
@@ -371,7 +399,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Looping' (pitched and sustained samples), pp. 256-258"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: fix a bumpy loop by moving points or adding a crossfade; code measures the jump at the seam and passes when it is small."
+     "interaction": "C-SCOPE + C-ABX: fix a bumpy loop by moving points or adding a crossfade; code measures the jump at the seam and passes when it is small.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.2.10",
@@ -385,7 +414,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Release samples and control', p. 210"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear a sampled note with and without a release sample, then label which part is the release; code checks the label."
+     "interaction": "C-READ + C-QUIZ: hear a sampled note with and without a release sample, then label which part is the release; code checks the label.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.2.11",
@@ -400,7 +430,9 @@
       "Snoman 2009, ch. 6 'Basic sampling practices', pp. 140-141"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-PIANO: route velocity to filter cutoff and play soft and hard; code checks harder notes are measurably brighter."
+     "interaction": "C-STUDIO + C-PIANO: route velocity to filter cutoff and play soft and hard; code checks harder notes are measurably brighter.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.2.12",
@@ -415,7 +447,9 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Groups', pp. 207-209"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-PIANO: set up switching and crossfading velocity layers and play across them; code checks the right layers sound and counts voices used."
+     "interaction": "C-STUDIO + C-PIANO: set up switching and crossfading velocity layers and play across them; code checks the right layers sound and counts voices used.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.2.13",
@@ -430,7 +464,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Working with groups', pp. 233-235"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-FLOW: put samples into two groups and give each its own filter; code checks group membership and settings."
+     "interaction": "C-STUDIO + C-FLOW: put samples into two groups and give each its own filter; code checks group membership and settings.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.2.14",
@@ -444,7 +479,9 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Creating variations through round-robins and random sample selection', pp. 240-243"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-PIANO: set a round robin of three hits and play the same key six times; code checks no hit repeats back to back."
+     "interaction": "C-STUDIO + C-PIANO: set a round robin of three hits and play the same key six times; code checks no hit repeats back to back.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.2.15",
@@ -460,7 +497,8 @@
       "Snoman 2009, ch. 6, p. 143"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-STUDIO: shape a sample with the amp and filter envelopes and an LFO; code checks the level and brightness follow your curves."
+     "interaction": "C-CURVE + C-STUDIO: shape a sample with the amp and filter envelopes and an LFO; code checks the level and brightness follow your curves.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.2.16",
@@ -474,7 +512,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Adding effects', pp. 238-240"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-FLOW: insert effects on one group and on the whole instrument; code checks the routing and that each group is treated on its own."
+     "interaction": "C-STUDIO + C-FLOW: insert effects on one group and on the whole instrument; code checks the routing and that each group is treated on its own.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.2.17",
@@ -489,7 +528,8 @@
       "Puckette 2006, 2.5 'Interpolation', pp. 43-46"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: play a sample far from its root with rough and smooth interpolation and spot the grittier one; code scores your answers."
+     "interaction": "C-SCOPE + C-ABX: play a sample far from its root with rough and smooth interpolation and spot the grittier one; code scores your answers.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.2.18",
@@ -503,7 +543,8 @@
       "Snoman 2009, ch. 6, pp. 136-137"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label which part of a sample sits in memory and which streams from disk on a diagram; code checks the labels."
+     "interaction": "C-READ + C-QUIZ: label which part of a sample sits in memory and which streams from disk on a diagram; code checks the labels.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.2.19",
@@ -520,7 +561,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Sample parameters and effects', pp. 249-252"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-GRID: map, tune and set up a drum kit, then play a beat; code checks zones, one-shot, velocity and round robin settings."
+     "interaction": "C-PROJECT + C-GRID: map, tune and set up a drum kit, then play a beat; code checks zones, one-shot, velocity and round robin settings.",
+     "minutes": 60
     },
     {
      "id": "SAMPLE.2.20",
@@ -536,7 +578,8 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Techniques for custom sample sets', pp. 205-210"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STUDIO: set root, zone, loop, envelope and velocity for a held sound; code checks tuning and loop seams over two octaves."
+     "interaction": "C-QUIZ + C-STUDIO: set root, zone, loop, envelope and velocity for a held sound; code checks tuning and loop seams over two octaves.",
+     "minutes": 15
     }
    ],
    "interactive": "The sampler lab shows a keyboard with coloured zones, a waveform with loop markers, and the sampler's envelope and velocity pages. The learner maps samples to keys, sets roots, loops and layers, and plays the result from the MIDI keyboard. Code checks tuning across the keys, loop seams, velocity responses and which sample each note triggers. Whether an instrument sounds natural is left to the learner, with the source recording to compare."
@@ -559,7 +602,9 @@
       "Snoman 2009, ch. 6 'Working with loops', pp. 141-142"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-PIANO: slice a loop and play its hits from the keys in a new order; code checks each slice maps to its own key."
+     "interaction": "C-STUDIO + C-PIANO: slice a loop and play its hits from the keys in a new order; code checks each slice maps to its own key.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.3.02",
@@ -574,7 +619,8 @@
       "Hockman 2013, 4.2 'Onset detection', pp. 138-148"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: run transient slicing and fix missed soft hits and doubled flams; code compares your markers with an answer key."
+     "interaction": "C-STUDIO + C-SCOPE: run transient slicing and fix missed soft hits and doubled flams; code compares your markers with an answer key.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.3.03",
@@ -589,7 +635,8 @@
       "Hockman 2013, 3.2.3.2 'Segmentation methods', pp. 118-122"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: slice a loop to eighths and sixteenths and find hits that got split; code flags each split hit."
+     "interaction": "C-STUDIO + C-SCOPE: slice a loop to eighths and sixteenths and find hits that got split; code flags each split hit.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.3.04",
@@ -604,7 +651,8 @@
       "Hockman 2013, 3.2.3.2 'Segmentation methods', pp. 118-122"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: place every cut by hand; code checks each cut lands within 5 ms of a real hit start."
+     "interaction": "C-STUDIO + C-SCOPE: place every cut by hand; code checks each cut lands within 5 ms of a real hit start.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.3.05",
@@ -620,7 +668,9 @@
       "Snoman 2009, ch. 6 'Working with loops', pp. 141-142"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-PIANO: map slices to keys in order and play them back as the loop; code checks the order and timing against the source."
+     "interaction": "C-STUDIO + C-PIANO: map slices to keys in order and play them back as the loop; code checks the order and timing against the source.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.3.06",
@@ -635,7 +685,8 @@
       "Hockman and Davies 2015, 4 'Breakbeat resequencing', pdf p. 5"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-STUDIO: write a new beat from the slices on the step grid; code checks how many slices kept their original place."
+     "interaction": "C-GRID + C-STUDIO: write a new beat from the slices on the step grid; code checks how many slices kept their original place.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.3.07",
@@ -649,7 +700,8 @@
       "Hockman 2013, 3.2.5 'Downbeat preservation', pp. 130-131"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ABX: resequence a break with and without the first kick in place; code checks the downbeat kick. You judge which holds together."
+     "interaction": "C-GRID + C-ABX: resequence a break with and without the first kick in place; code checks the downbeat kick. You judge which holds together.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.3.08",
@@ -661,7 +713,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-SCOPE: set the sampler to one voice so each slice cuts the last; code checks no two slices overlap in the output."
+     "interaction": "C-STUDIO + C-SCOPE: set the sampler to one voice so each slice cuts the last; code checks no two slices overlap in the output.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.3.09",
@@ -677,7 +730,8 @@
       "Snoman 2009, ch. 6, p. 137"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: add short fades or release to slice ends; code scans every slice end for clicks."
+     "interaction": "C-STUDIO + C-SCOPE: add short fades or release to slice ends; code scans every slice end for clicks.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.3.10",
@@ -693,7 +747,8 @@
       "Snoman 2009, ch. 6 'Creative sampling', pp. 145-146"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SPECTRUM: pitch a snare slice up and a kick slice down; code checks the shift in semitones and the change in brightness."
+     "interaction": "C-STUDIO + C-SPECTRUM: pitch a snare slice up and a kick slice down; code checks the shift in semitones and the change in brightness.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.3.11",
@@ -707,7 +762,8 @@
       "Snoman 2009, ch. 6 'Working with loops', p. 142"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-ARRANGE: cut a song into four-bar sections on keys and try an order; code checks each section is exactly four bars."
+     "interaction": "C-STUDIO + C-ARRANGE: cut a song into four-bar sections on keys and try an order; code checks each section is exactly four bars.",
+     "minutes": 25
     },
     {
      "id": "SAMPLE.3.12",
@@ -722,7 +778,8 @@
       "Hockman 2013, 3.2.4 (multi-break layering), pp. 123-129"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-MIXER: layer new hits on top of a break; code checks the layers line up with the break's hits within 10 ms."
+     "interaction": "C-STUDIO + C-MIXER: layer new hits on top of a break; code checks the layers line up with the break's hits within 10 ms.",
+     "minutes": 25
     },
     {
      "id": "SAMPLE.3.13",
@@ -737,7 +794,8 @@
       "Hockman 2013, 3.2 'Breakbeat usage in HJDB', pp. 108-131"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-GRID: slice a funk break, resequence two bars, pitch one slice and add a layer; code checks each step was done."
+     "interaction": "C-PROJECT + C-GRID: slice a funk break, resequence two bars, pitch one slice and add a layer; code checks each step was done.",
+     "minutes": 90
     },
     {
      "id": "SAMPLE.3.14",
@@ -752,7 +810,8 @@
       "Hockman 2013, 3.2.3 'Segmentation', pp. 116-122"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STUDIO: slice one loop three ways and mark the bad cuts in each; code checks your marks against detected errors."
+     "interaction": "C-QUIZ + C-STUDIO: slice one loop three ways and mark the bad cuts in each; code checks your marks against detected errors.",
+     "minutes": 15
     }
    ],
    "interactive": "The slicing lab shows a break's waveform with slice markers, a pad grid where each slice gets a pad, and a step grid for new patterns. The learner slices loops by transient, by grid and by hand, then plays and resequences them. Code finds transients, checks cut positions, detects clicks at slice ends and measures timing of the new pattern. Whether a new beat feels like the source is left to the learner."
@@ -775,7 +834,8 @@
       "Snoman 2009, ch. 6, pp. 135-136"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: play a sample an octave up and down; code measures length and checks it halves and doubles."
+     "interaction": "C-STUDIO + C-SCOPE: play a sample an octave up and down; code measures length and checks it halves and doubles.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.4.02",
@@ -790,7 +850,8 @@
       "Puckette 2006, 2.2 'Sampling', pp. 32-33"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: work out the speed for several semitone shifts; code checks each answer within 1%."
+     "interaction": "C-READ + C-QUIZ: work out the speed for several semitone shifts; code checks each answer within 1%.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.4.03",
@@ -804,7 +865,8 @@
       "Puckette 2006, 2.2 'Sampling', pp. 33-34"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: speed up a voice and see its formant peaks move up; code shows the shift and checks your blind same-or-different answers."
+     "interaction": "C-SPECTRUM + C-ABX: speed up a voice and see its formant peaks move up; code shows the shift and checks your blind same-or-different answers.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.4.04",
@@ -819,7 +881,9 @@
       "Puckette 2006, 2.2 'Sampling', pp. 32, 34"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-SPECTRUM: speed up a retriggered click and press when it turns into a tone; code records your rate and shows the pitch that appears."
+     "interaction": "C-TAP + C-SPECTRUM: speed up a retriggered click and press when it turns into a tone; code records your rate and shows the pitch that appears.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.4.05",
@@ -834,7 +898,8 @@
       "Hockman 2013, 3.2.4 (pitch modification), pp. 123-129"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SPECTRUM: pitch an old drum up and down and describe each; code measures length and brightness change and checks your descriptions."
+     "interaction": "C-STUDIO + C-SPECTRUM: pitch an old drum up and down and describe each; code measures length and brightness change and checks your descriptions.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.4.06",
@@ -849,7 +914,8 @@
       "Puckette 2006, 9.5 'Phase', pp. 279-283"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: stretch a loop to a new tempo without changing pitch; code checks the new length and the pitch is unchanged."
+     "interaction": "C-STUDIO + C-SCOPE: stretch a loop to a new tempo without changing pitch; code checks the new length and the pitch is unchanged.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.4.07",
@@ -864,7 +930,8 @@
       "Roads 2001, 5 'Granular time stretching and shrinking in Cloud Generator', p. 199"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRO: stretch drums and a held note in two modes and pick the cleaner mode for each; code shows smeared attacks and scores your picks."
+     "interaction": "C-ABX + C-SPECTRO: stretch drums and a held note in two modes and pick the cleaner mode for each; code shows smeared attacks and scores your picks.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.4.08",
@@ -879,7 +946,8 @@
       "Roads 2001, 5 'Granulation', pp. 187-192"
      ],
      "status": "sourced",
-     "interaction": "C-GRAIN + C-STUDIO: make a granular read point creep, stop and run backwards; code checks pitch stays fixed while position moves as set."
+     "interaction": "C-GRAIN + C-STUDIO: make a granular read point creep, stop and run backwards; code checks pitch stays fixed while position moves as set.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.4.09",
@@ -894,7 +962,8 @@
       "Hockman 2013, 3.2.4 (time-stretching), pp. 123-129"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-ABX: fit a loop by re-pitch and by stretch and choose one; code reports pitch change and artefacts for each. The choice is yours."
+     "interaction": "C-STUDIO + C-ABX: fit a loop by re-pitch and by stretch and choose one; code reports pitch change and artefacts for each. The choice is yours.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.4.10",
@@ -909,7 +978,8 @@
       "Hockman 2013, 3.2.4 (tuning drums to the key), pp. 123-129"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-STUDIO: find a sample's pitch with the tuner and set root or fine tune; code checks it lands within 10 cents of a scale note."
+     "interaction": "C-SPECTRUM + C-STUDIO: find a sample's pitch with the tuner and set root or fine tune; code checks it lands within 10 cents of a scale note.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.4.11",
@@ -924,7 +994,8 @@
       "Puckette 2006, 2.6, pp. 50-54"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: drag a read point back and forth along a sample; code draws your hand speed as pitch and checks you hit a target shape."
+     "interaction": "C-STUDIO + C-SCOPE: drag a read point back and forth along a sample; code draws your hand speed as pitch and checks you hit a target shape.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.4.12",
@@ -939,7 +1010,8 @@
       "Snoman 2009, ch. 6, p. 142"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-STUDIO: fit three loops of different tempos to a song by re-pitch or stretch; code checks tempos and pitches. You explain each choice."
+     "interaction": "C-QUIZ + C-STUDIO: fit three loops of different tempos to a song by re-pitch or stretch; code checks tempos and pitches. You explain each choice.",
+     "minutes": 15
     }
    ],
    "interactive": "The pitch-and-time lab shows a clip with its pitch and length drawn side by side, a tuner, and switches for re-pitch, stretch and granular modes. The learner speeds up, slows down, stretches, freezes and tunes samples, hearing the trade between pitch and time. Code measures pitch, length, formant shift and stretch artefacts and checks each answer. Which artefacts are acceptable in a track is left to the learner."
@@ -962,7 +1034,8 @@
       "Snoman 2009, ch. 6, pp. 142-143"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-QUIZ: bounce a track's output to a new clip, trim it and answer a short check; code checks the bounce matches the live sound."
+     "interaction": "C-STUDIO + C-QUIZ: bounce a track's output to a new clip, trim it and answer a short check; code checks the bounce matches the live sound.",
+     "minutes": 15
     },
     {
      "id": "SAMPLE.5.02",
@@ -977,7 +1050,8 @@
       "Snoman 2009, ch. 6, p. 143"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-STUDIO: open the filter, stop LFOs and set fast attack and long release before sampling a synth; code checks each setting."
+     "interaction": "C-RACK + C-STUDIO: open the filter, stop LFOs and set fast attack and long release before sampling a synth; code checks each setting.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.5.03",
@@ -993,7 +1067,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'X6. Resampling'"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SPECTRUM: pitch a bounce down an octave; code checks length doubles and the spectrum moves down."
+     "interaction": "C-STUDIO + C-SPECTRUM: pitch a bounce down an octave; code checks length doubles and the spectrum moves down.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.5.04",
@@ -1008,7 +1083,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'X6. Resampling'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-FLOW: process, bounce and process again in two orders; code compares the two results and shows they differ."
+     "interaction": "C-STUDIO + C-FLOW: process, bounce and process again in two orders; code compares the two results and shows they differ.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.5.05",
@@ -1023,7 +1099,8 @@
       "Snoman 2009, ch. 6 'Transient slicing', p. 147"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: bounce a sweeping pad and cut off its slow start; code checks the new start is sudden and mid-sweep."
+     "interaction": "C-STUDIO + C-SCOPE: bounce a sweeping pad and cut off its slow start; code checks the new start is sudden and mid-sweep.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.5.06",
@@ -1039,7 +1116,8 @@
       "Snoman 2009, ch. 6 'Gritty sounds', p. 147"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SPECTRUM: lower a bounce's bit depth and sample rate; code checks the settings and shows the added grit."
+     "interaction": "C-STUDIO + C-SPECTRUM: lower a bounce's bit depth and sample rate; code checks the settings and shows the added grit.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.5.07",
@@ -1055,7 +1133,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'X6. Resampling'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-ROLL: bounce one driven bass note, slice it and re-pitch the slices into a phrase; code checks slice pitches against your notes."
+     "interaction": "C-STUDIO + C-ROLL: bounce one driven bass note, slice it and re-pitch the slices into a phrase; code checks slice pitches against your notes.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.5.08",
@@ -1071,7 +1150,8 @@
       "Puckette 2006, 5.3 'Waveshaping', pp. 129-130"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-SPECTRUM: distort, bounce, filter and distort again; code shows the harmonics added by each pass."
+     "interaction": "C-STUDIO + C-SPECTRUM: distort, bounce, filter and distort again; code shows the harmonics added by each pass.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.5.09",
@@ -1087,7 +1167,8 @@
       "Patchwalk plan (docs/LESSON_IDEAS.md), section B, idea 26"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-RACK: cut a bounce into single cycles and load them as frames; code checks cycle lengths and phase alignment."
+     "interaction": "C-STUDIO + C-RACK: cut a bounce into single cycles and load them as frames; code checks cycle lengths and phase alignment.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.5.10",
@@ -1103,7 +1184,9 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'X6. Resampling'"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-PIANO: freeze a reverb on a chord, bounce the tail and play it as a pad; code checks the loop seam and the pad's tuning."
+     "interaction": "C-STUDIO + C-PIANO: freeze a reverb on a chord, bounce the tail and play it as a pad; code checks the loop seam and the pad's tuning.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.5.11",
@@ -1118,7 +1201,8 @@
       "Snoman 2009, ch. 6 'Sample reversing', p. 146"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SCOPE: reverse a cymbal into a hit and join a reversed attack to a forward one; code checks the swell peaks on the hit."
+     "interaction": "C-STUDIO + C-SCOPE: reverse a cymbal into a hit and join a reversed attack to a forward one; code checks the swell peaks on the hit.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.5.12",
@@ -1132,7 +1216,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'X6. Resampling'"
      ],
      "status": "needs-source",
-     "interaction": "C-READ + C-QUIZ: answer why committing to audio helps finish, then freeze one chain; code checks the quiz and the freeze."
+     "interaction": "C-READ + C-QUIZ: answer why committing to audio helps finish, then freeze one chain; code checks the quiz and the freeze.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.5.13",
@@ -1149,7 +1234,8 @@
       "Patchwalk plan (docs/CURRICULUM.md), 'X6. Resampling'"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-STUDIO: resample one note five times with five processes and label each; code checks five labelled generations that differ measurably."
+     "interaction": "C-PROJECT + C-STUDIO: resample one note five times with five processes and label each; code checks five labelled generations that differ measurably.",
+     "minutes": 60
     }
    ],
    "interactive": "The resampling lab shows the DAW with a bounce button and a row of generation cards, each with its waveform and spectrum. The learner records their own sounds back to audio and processes them again and again. Code checks each bounce exists, measures pitch, length, bit depth and new harmonics, and shows how each generation differs from the last. Whether a new generation is better is left to the learner."
@@ -1172,7 +1258,8 @@
       "Snoman 2009, ch. 6 'Working with loops' (phrase sampling), p. 142"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-SCOPE: find the words in a vocal, trim each phrase and fade its edges; code checks for clicks and leftover silence."
+     "interaction": "C-STUDIO + C-SCOPE: find the words in a vocal, trim each phrase and fade its edges; code checks for clicks and leftover silence.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.6.02",
@@ -1186,7 +1273,8 @@
       "Snoman 2009, ch. 6, p. 142"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-ARRANGE: place one vocal phrase now and then through a track; code checks the placements against the bar lines."
+     "interaction": "C-STUDIO + C-ARRANGE: place one vocal phrase now and then through a track; code checks the placements against the bar lines.",
+     "minutes": 25
     },
     {
      "id": "SAMPLE.6.03",
@@ -1202,7 +1290,8 @@
       "Hockman 2013, 3.2.3 'Segmentation', pp. 116-122"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-GRID: slice a phrase into syllables on pads and play a new rhythm; code checks slices land on syllable starts."
+     "interaction": "C-STUDIO + C-GRID: slice a phrase into syllables on pads and play a new rhythm; code checks slices land on syllable starts.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.6.04",
@@ -1218,7 +1307,8 @@
       "Roads 2001, 5 'Granular pitch shifting with constant formants: Lent's method', pp. 200-201"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SPECTRUM: pitch a syllable by re-pitch and by formant-keeping shift; code shows which moved the formants and the length."
+     "interaction": "C-STUDIO + C-SPECTRUM: pitch a syllable by re-pitch and by formant-keeping shift; code shows which moved the formants and the length.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.6.05",
@@ -1233,7 +1323,9 @@
       "Snoman 2009, ch. 6 'Basic sampling practices', p. 140"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-PIANO: set a chop's root and play a melody with it; code checks each played note is in tune within 10 cents."
+     "interaction": "C-STUDIO + C-PIANO: set a chop's root and play a melody with it; code checks each played note is in tune within 10 cents.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SAMPLE.6.06",
@@ -1248,7 +1340,8 @@
       "Snoman 2009, ch. 6 'Pitch shifting', p. 146"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-SPECTRUM: copy a phrase, shift it up a fifth and blend it under; code checks the shift is seven semitones and it sits lower in level."
+     "interaction": "C-STUDIO + C-SPECTRUM: copy a phrase, shift it up a fifth and blend it under; code checks the shift is seven semitones and it sits lower in level.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.6.07",
@@ -1263,7 +1356,8 @@
       "Senior 2011, 10.1 'Expansion and gating', pp. 163-164"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-METER: set a gate to lower breaths between phrases; code checks the gaps drop by the set amount while words stay untouched."
+     "interaction": "C-COMP + C-METER: set a gate to lower breaths between phrases; code checks the gaps drop by the set amount while words stay untouched.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.6.08",
@@ -1279,7 +1373,8 @@
       "Owsinski 2013, ch. 9 'Using a de-esser', pdf pp. 177-178"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SPECTRUM: set a de-esser on the \"s\" band; code checks sibilant peaks fall and the rest of the voice is unchanged."
+     "interaction": "C-COMP + C-SPECTRUM: set a de-esser on the \"s\" band; code checks sibilant peaks fall and the rest of the voice is unchanged.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.6.09",
@@ -1294,7 +1389,8 @@
       "Owsinski 2013, ch. 8 'Delay techniques', pdf pp. 130-131"
      ],
      "status": "partly",
-     "interaction": "C-MIXER + C-ARRANGE: send only a phrase's last word to delay or reverb; code checks the send opens only on that word."
+     "interaction": "C-MIXER + C-ARRANGE: send only a phrase's last word to delay or reverb; code checks the send opens only on that word.",
+     "minutes": 25
     },
     {
      "id": "SAMPLE.6.10",
@@ -1309,7 +1405,8 @@
       "Roads 2001, 5 'Granulation', pp. 187-192"
      ],
      "status": "sourced",
-     "interaction": "C-GRAIN + C-SPECTRUM: granulate a held vowel into a pad; code checks the vowel's formants survive in the pad."
+     "interaction": "C-GRAIN + C-SPECTRUM: granulate a held vowel into a pad; code checks the vowel's formants survive in the pad.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.6.11",
@@ -1324,7 +1421,8 @@
       "Puckette 2006, 9.4.2 'Timbre stamping (classical vocoder)', pp. 278-279"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-SPECTRUM: route a voice into a vocoder on a synth; code checks the output follows the synth's pitch and the voice's formants."
+     "interaction": "C-STUDIO + C-SPECTRUM: route a voice into a vocoder on a synth; code checks the output follows the synth's pitch and the voice's formants.",
+     "minutes": 20
     },
     {
      "id": "SAMPLE.6.12",
@@ -1340,7 +1438,8 @@
       "Snoman 2009, ch. 6, pp. 142, 146"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-ROLL: write an eight-bar hook from one phrase with one delay and one reverb; code checks length, pitch and effects. Catchiness is your call."
+     "interaction": "C-PROJECT + C-ROLL: write an eight-bar hook from one phrase with one delay and one reverb; code checks length, pitch and effects. Catchiness is your call.",
+     "minutes": 60
     }
    ],
    "interactive": "The vocal chop lab shows a vocal clip with words marked, a pad grid for syllables, a piano roll and a small vocal effects chain. The learner chops phrases, re-pitches them, plays them as melodies and treats them with gates, de-essers, delays and reverbs. Code checks slice positions, pitch, formant shift, gate and de-esser action and send timing. Whether a hook is catchy is left to the learner."
@@ -1360,7 +1459,8 @@
       "Snoman 2009, ch. 6 'What is copyright?', p. 148"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label the work and the recording on a diagram for three samples; code checks each label."
+     "interaction": "C-READ + C-QUIZ: label the work and the recording on a diagram for three samples; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.7.02",
@@ -1374,7 +1474,8 @@
       "Snoman 2009, ch. 6 'What is copyright?', p. 148"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: say which rights are still live for four old pieces in new recordings; code checks against the reading."
+     "interaction": "C-READ + C-QUIZ: say which rights are still live for four old pieces in new recordings; code checks against the reading.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.7.03",
@@ -1388,7 +1489,8 @@
       "Snoman 2009, ch. 6 'Samples and clearance', pp. 148-149"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: mark six myths about short samples and small runs as true or false; code checks each and shows why."
+     "interaction": "C-READ + C-QUIZ: mark six myths about short samples and small runs as true or false; code checks each and shows why.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.7.04",
@@ -1402,7 +1504,8 @@
       "Snoman 2009, ch. 6 'How do you clear a sample?', p. 149"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: name who must clear a film line on a code-drawn chart (writer, performer, owner); code checks the answers."
+     "interaction": "C-READ + C-QUIZ: name who must clear a film line on a code-drawn chart (writer, performer, owner); code checks the answers.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.7.05",
@@ -1417,7 +1520,8 @@
       "Snoman 2009, ch. 22 'Clearing samples', pp. 464-466"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: put the clearance steps in order and match each owner to what they may ask; code checks both."
+     "interaction": "C-READ + C-QUIZ: put the clearance steps in order and match each owner to what they may ask; code checks both.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.7.06",
@@ -1429,7 +1533,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-READ + C-QUIZ: read a sample-pack licence and mark what it allows and forbids; code checks your marks."
+     "interaction": "C-READ + C-QUIZ: read a sample-pack licence and mark what it allows and forbids; code checks your marks.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.7.07",
@@ -1444,7 +1549,8 @@
       "Snoman 2009, ch. 6 'Creating professional loops from records', pp. 144-145"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort ten sound sources into yours from the start or needs clearing; code checks the sorting."
+     "interaction": "C-READ + C-QUIZ: sort ten sound sources into yours from the start or needs clearing; code checks the sorting.",
+     "minutes": 10
     },
     {
      "id": "SAMPLE.7.08",
@@ -1458,7 +1564,8 @@
       "Snoman 2009, ch. 6 'Samples and clearance', pp. 147-149"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: decide for eight cases which need clearance and from whom; code checks each answer. Not legal advice."
+     "interaction": "C-QUIZ: decide for eight cases which need clearance and from whom; code checks each answer. Not legal advice.",
+     "minutes": 15
     }
    ],
    "interactive": "The law unit uses short reading cards with a code-drawn diagram of the two rights in every sample: the written work and the recording. The learner sorts cases, follows a clearance flowchart and answers quick checks. Code checks each answer against the reading and shows the reason. Every screen says this is not legal advice and that the law differs by country."

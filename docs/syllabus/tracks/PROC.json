@@ -18,7 +18,8 @@
       "Farnell 2010, '1 Introduction', pp. 1-4"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear a fixed recording and a running process side by side, change the process live, then sort example sounds into recording or process."
+     "interaction": "C-READ + C-QUIZ: hear a fixed recording and a running process side by side, change the process live, then sort example sounds into recording or process.",
+     "minutes": 10
     },
     {
      "id": "PROC.1.02",
@@ -32,7 +33,8 @@
       "Farnell 2010, '8 Tools Introduction', pp. 147-148"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match each tool in the track to its job (patching, editing, analysing); code marks each match right or wrong at once."
+     "interaction": "C-READ + C-QUIZ: match each tool in the track to its job (patching, editing, analysing); code marks each match right or wrong at once.",
+     "minutes": 10
     },
     {
      "id": "PROC.1.03",
@@ -46,7 +48,8 @@
       "Farnell 2010, '9.1 Pure Data: Installing, Running, Testing', pp. 149-151"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: turn audio on and press the test tone; code confirms a signal reaches the output and shows its level, with fixes if it hears nothing."
+     "interaction": "C-PATCH + C-SCOPE: turn audio on and press the test tone; code confirms a signal reaches the output and shows its level, with fixes if it hears nothing.",
+     "minutes": 20
     },
     {
      "id": "PROC.1.04",
@@ -60,7 +63,8 @@
       "Farnell 2010, '9.2 How Does Pure Data Work?', pp. 151-153"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label the parts of a drawn patch (object, inlet, outlet, wire, message); code checks each label against the diagram."
+     "interaction": "C-READ + C-QUIZ: label the parts of a drawn patch (object, inlet, outlet, wire, message); code checks each label against the diagram.",
+     "minutes": 10
     },
     {
      "id": "PROC.1.05",
@@ -74,7 +78,8 @@
       "Farnell 2010, '9.2 Your First Patch; Edit Mode and Wiring; Patch Files', pp. 153-157"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: place two objects, wire them in edit mode and save; code checks the objects exist, the wire joins the right inlet, and the file saved."
+     "interaction": "C-PATCH: place two objects, wire them in edit mode and save; code checks the objects exist, the wire joins the right inlet, and the file saved.",
+     "minutes": 15
     },
     {
      "id": "PROC.1.06",
@@ -88,7 +93,8 @@
       "Farnell 2010, '9.3 Selectors; Bang; Float Messages; Number Box; Toggle Box', pp. 157-159"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: wire a bang, number box and toggle to a display; code sends clicks and checks the right bang or number arrives each time."
+     "interaction": "C-PATCH: wire a bang, number box and toggle to a display; code sends clicks and checks the right bang or number arrives each time.",
+     "minutes": 15
     },
     {
      "id": "PROC.1.07",
@@ -102,7 +108,8 @@
       "Farnell 2010, '9.3 Sliders and Other Numerical GUI Elements', pp. 159-160"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: add a slider that sets a tone's pitch over a given range; code moves the slider and checks the output stays inside that range."
+     "interaction": "C-PATCH: add a slider that sets a tone's pitch over a given range; code moves the slider and checks the output stays inside that range.",
+     "minutes": 15
     },
     {
      "id": "PROC.1.08",
@@ -116,7 +123,8 @@
       "Farnell 2010, '9.3 General Messages; Message Box; Symbolic Messages; Lists; Pointers', pp. 160-161"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: build a message box that sends a three-number list to unpack; code checks each number lands on the right outlet."
+     "interaction": "C-PATCH: build a message box that sends a three-number list to unpack; code checks each number lands on the right outlet.",
+     "minutes": 15
     },
     {
      "id": "PROC.1.09",
@@ -130,7 +138,8 @@
       "Farnell 2010, '9.3 Tables, Arrays, and Graphs', pp. 161-162"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: fill an array with a drawn shape and view it as a graph; code checks the array size and that the values match the shape."
+     "interaction": "C-PATCH + C-SCOPE: fill an array with a drawn shape and view it as a graph; code checks the array size and that the values match the shape.",
+     "minutes": 20
     },
     {
      "id": "PROC.1.10",
@@ -144,7 +153,8 @@
       "Farnell 2010, '9.4 Getting Help with Pure Data', pp. 162"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-QUIZ: open help patches to answer three questions about an unfamiliar object; code checks each answer."
+     "interaction": "C-PATCH + C-QUIZ: open help patches to answer three questions about an unfamiliar object; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "PROC.1.11",
@@ -160,7 +170,8 @@
       "Farnell 2010, '9 Exercises 1-3', pp. 163"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-QUIZ: build a counter, a number display and a tone patch from blank; code tests each patch's output and passes all three before moving on."
+     "interaction": "C-PATCH + C-QUIZ: build a counter, a number display and a tone patch from blank; code tests each patch's output and passes all three before moving on.",
+     "minutes": 15
     }
    ],
    "interactive": "The screen shows a Pure Data style canvas (C-PATCH) that runs in the browser, with a live oscilloscope beside it. The learner places objects, draws wires and clicks bangs, toggles and sliders, one new control per step. Code reads the patch itself and its output, so it can say straight away whether a wire is missing, a number arrived or a tone is sounding."
@@ -182,7 +193,8 @@
       "Farnell 2010, '10.1 Hot and Cold Inlets; Bad Evaluation Order', pp. 165"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: send numbers into left and right inlets of an adder and predict the output; code shows which inlet fired and marks each prediction."
+     "interaction": "C-PATCH: send numbers into left and right inlets of an adder and predict the output; code shows which inlet fired and marks each prediction.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.02",
@@ -196,7 +208,8 @@
       "Farnell 2010, '10.1 Trigger Objects; Making Cold Inlets Hot', pp. 165-166"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-FLOW: rewire a patch with trigger so messages leave in the right order; code logs the message order and checks it matches the goal."
+     "interaction": "C-PATCH + C-FLOW: rewire a patch with trigger so messages leave in the right order; code logs the message order and checks it matches the goal.",
+     "minutes": 20
     },
     {
      "id": "PROC.2.03",
@@ -210,7 +223,8 @@
       "Farnell 2010, '10.1 Float, Int, Symbol and List Objects; Merging Message Connections', pp. 166-167"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: store and recall values with float, int and symbol, then merge two lines; code sends test values and checks every recall."
+     "interaction": "C-PATCH: store and recall values with float, int and symbol, then merge two lines; code sends test values and checks every recall.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.04",
@@ -224,7 +238,8 @@
       "Farnell 2010, '10.2 Metronome; A Counter Timebase', pp. 167-168"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: build metro plus a float-and-add counter that counts to 16; code checks tick timing to within 1 ms and the count sequence."
+     "interaction": "C-PATCH: build metro plus a float-and-add counter that counts to 16; code checks tick timing to within 1 ms and the count sequence.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.05",
@@ -238,7 +253,8 @@
       "Farnell 2010, '10.2 Time Objects; Select', pp. 168-169"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: use delay, timer and select to fire a bang 500 ms after the number 3 arrives; code measures the delay and checks select's choice."
+     "interaction": "C-PATCH: use delay, timer and select to fire a bang 500 ms after the number 3 arrives; code measures the delay and checks select's choice.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.06",
@@ -252,7 +268,8 @@
       "Farnell 2010, '10.3 Route; Moses; Spigot; Swap; Change', pp. 169-171"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: steer a stream of messages with route, moses and spigot into the right boxes; code sends a test stream and checks each destination."
+     "interaction": "C-PATCH: steer a stream of messages with route, moses and spigot into the right boxes; code sends a test stream and checks each destination.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.07",
@@ -266,7 +283,8 @@
       "Farnell 2010, '10.3 Send and Receive; Broadcast Messages; Special Destinations; Message Sequences', pp. 171-172"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: replace three wires with send and receive pairs and write a message sequence; code checks every receiver gets the right values."
+     "interaction": "C-PATCH: replace three wires with send and receive pairs and write a message sequence; code checks every receiver gets the right values.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.08",
@@ -280,7 +298,8 @@
       "Farnell 2010, '10.4 List Objects and Operations', pp. 172-174"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: pack three numbers into a list, unpack it and substitute into a message with $1; code checks the resulting messages exactly."
+     "interaction": "C-PATCH: pack three numbers into a list, unpack it and substitute into a message with $1; code checks the resulting messages exactly.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.09",
@@ -294,7 +313,9 @@
       "Farnell 2010, '10.5 Input and Output: Print; MIDI', pp. 174-177"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-PIANO: print incoming MIDI notes and controller values to the console; code plays test notes and checks the printout matches."
+     "interaction": "C-PATCH + C-PIANO: print incoming MIDI notes and controller values to the console; code plays test notes and checks the printout matches.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "PROC.2.10",
@@ -308,7 +329,8 @@
       "Farnell 2010, '10.6 Arithmetic, Trigonometric and Random Number Objects', pp. 177-178"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: build arithmetic, sine and random number patches for given inputs; code checks results and that random values stay in range."
+     "interaction": "C-PATCH: build arithmetic, sine and random number patches for given inputs; code checks results and that random values stay in range.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.11",
@@ -322,7 +344,8 @@
       "Farnell 2010, '10.6 Comparative Objects; Boolean Logical Objects', pp. 178-179"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: make a gate that opens only when a number is between 10 and 20; code sends test numbers and checks every pass or block."
+     "interaction": "C-PATCH: make a gate that opens only when a number is between 10 and 20; code sends test numbers and checks every pass or block.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.12",
@@ -337,7 +360,8 @@
       "Farnell 2010, '10.7 Constrained Counting; Accumulator; Rounding; Scaling', pp. 179-180"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: build a wrap-around counter, an accumulator and a scaler from 0-127 to 20-2000; code feeds inputs and checks each output."
+     "interaction": "C-PATCH: build a wrap-around counter, an accumulator and a scaler from 0-127 to 20-2000; code feeds inputs and checks each output.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.13",
@@ -351,7 +375,8 @@
       "Farnell 2010, '10.7 Looping with Until; Message Complement; Random Selection; Weighted Random Selection', pp. 180-182"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: use until to loop eight times and make a weighted random choice; code counts the loops and checks the choice frequencies over 1000 tries."
+     "interaction": "C-PATCH: use until to loop eight times and make a weighted random choice; code counts the loops and checks the choice frequencies over 1000 tries.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.14",
@@ -365,7 +390,8 @@
       "Farnell 2010, '10.7 Delay Cascade; Last Float and Averages; Running Maximum; Float Low Pass', pp. 182-183"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: smooth a jumpy number stream with a running average and low pass; code compares jumpiness before and after."
+     "interaction": "C-PATCH + C-SCOPE: smooth a jumpy number stream with a running average and low pass; code compares jumpiness before and after.",
+     "minutes": 20
     },
     {
      "id": "PROC.2.15",
@@ -379,7 +405,8 @@
       "Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort drawn objects into audio or message types and pick the block size cost; code marks each choice."
+     "interaction": "C-READ + C-QUIZ: sort drawn objects into audio or message types and pick the block size cost; code marks each choice.",
+     "minutes": 10
     },
     {
      "id": "PROC.2.16",
@@ -393,7 +420,8 @@
       "Farnell 2010, '11.2 Fanout and Merging; Time and Resolution; Signal Block to Messages; Sending and Receiving Audio', pp. 186-187"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-METER: mix two tones, split one to two outputs and read a signal as numbers; code checks levels and the sampled values."
+     "interaction": "C-PATCH + C-METER: mix two tones, split one to two outputs and read a signal as numbers; code checks levels and the sampled values.",
+     "minutes": 20
     },
     {
      "id": "PROC.2.17",
@@ -407,7 +435,8 @@
       "Farnell 2010, '11.2 Audio Generators; Audio Line Objects; Audio Input and Output', pp. 187-189"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: make a sine, a noise source and a smooth glide with line~; code measures pitch, noise spectrum and the glide time."
+     "interaction": "C-PATCH + C-SCOPE: make a sine, a noise source and a smooth glide with line~; code measures pitch, noise spectrum and the glide time.",
+     "minutes": 20
     },
     {
      "id": "PROC.2.18",
@@ -422,7 +451,9 @@
       "Farnell 2010, '11.2 Example: A Simple MIDI Monosynth', pp. 189-190"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-PIANO: build a monosynth that plays the MIDI note pressed; code plays test notes and checks pitch and envelope start and end."
+     "interaction": "C-PATCH + C-PIANO: build a monosynth that plays the MIDI note pressed; code plays test notes and checks pitch and envelope start and end.",
+     "minutes": 60,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "PROC.2.19",
@@ -436,7 +467,8 @@
       "Farnell 2010, '11.2 Audio Filter Objects; Audio Arithmetic; Trigonometric and Math; Audio Delay Objects', pp. 190-192"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: put a low pass on noise and a delay on a tone; code measures the cutoff and delay time against the targets."
+     "interaction": "C-PATCH + C-SPECTRUM: put a low pass on noise and a delay on a tone; code measures the cutoff and delay time against the targets.",
+     "minutes": 20
     },
     {
      "id": "PROC.2.20",
@@ -450,7 +482,8 @@
       "Farnell 2010, '12.1 Subpatches; Copying; Deep Subpatches', pp. 193-195"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: tidy a messy patch into two subpatches without changing its sound; code compares output before and after to confirm it is identical."
+     "interaction": "C-PATCH: tidy a messy patch into two subpatches without changing its sound; code compares output before and after to confirm it is identical.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.21",
@@ -464,7 +497,8 @@
       "Farnell 2010, '12.1 Abstractions; Scope and $0', pp. 195-196"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: save an oscillator as an abstraction and use $0 names; code loads two copies and checks their names do not clash."
+     "interaction": "C-PATCH: save an oscillator as an abstraction and use $0 names; code loads two copies and checks their names do not clash.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.22",
@@ -478,7 +512,8 @@
       "Farnell 2010, '12.2 Instantiation; 12.3 Editing; 12.4 Parameters', pp. 196-198"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: create three abstraction instances with different pitch arguments; code checks each instance plays its own pitch."
+     "interaction": "C-PATCH: create three abstraction instances with different pitch arguments; code checks each instance plays its own pitch.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.23",
@@ -492,7 +527,8 @@
       "Farnell 2010, '12.5 Defaults and States', pp. 198-199"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: give an abstraction defaults and save and recall a state; code reloads the patch and checks values come back."
+     "interaction": "C-PATCH: give an abstraction defaults and save and recall a state; code reloads the patch and checks values come back.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.24",
@@ -506,7 +542,8 @@
       "Farnell 2010, '12.6 Common Abstraction Techniques', pp. 199-203"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: show an abstraction's sliders on its parent with graph on parent; code checks the controls are visible and still drive the sound."
+     "interaction": "C-PATCH: show an abstraction's sliders on its parent with graph on parent; code checks the controls are visible and still drive the sound.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.25",
@@ -521,7 +558,8 @@
       "Farnell 2010, '14.1 Channel Strip', pp. 219-221"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-METER: build a channel strip with log fader, mute and click-free fades; code checks the fader law and listens for clicks."
+     "interaction": "C-PATCH + C-METER: build a channel strip with log fader, mute and click-free fades; code checks the fader law and listens for clicks.",
+     "minutes": 20
     },
     {
      "id": "PROC.2.26",
@@ -535,7 +573,8 @@
       "Farnell 2010, '14.1 Panning; Crossfader; Demultiplexer', pp. 221-225"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-METER: build linear, square-root and cosine panners; code plots each pan law and shows which keeps loudness steady."
+     "interaction": "C-PATCH + C-METER: build linear, square-root and cosine panners; code plots each pan law and shows which keeps loudness steady.",
+     "minutes": 20
     },
     {
      "id": "PROC.2.27",
@@ -550,7 +589,8 @@
       "Farnell 2010, '14.2 Audio File Tools', pp. 225-227"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: play, record and loop a sound file; code checks the recording length and that the loop joins without a gap."
+     "interaction": "C-PATCH: play, record and loop a sound file; code checks the recording length and that the loop joins without a gap.",
+     "minutes": 15
     },
     {
      "id": "PROC.2.28",
@@ -564,7 +604,8 @@
       "Farnell 2010, '14.3 Timebase; Select Sequencer; Partitioning Time; Dividing Time', pp. 227-229"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-GRID: build a timebase driving a select sequencer of eight steps; code checks each step fires at the right time."
+     "interaction": "C-PATCH + C-GRID: build a timebase driving a select sequencer of eight steps; code checks each step fires at the right time.",
+     "minutes": 20
     },
     {
      "id": "PROC.2.29",
@@ -579,7 +620,8 @@
       "Farnell 2010, '14.3 Event-Synchronised LFO; List Sequencer; Textfile Control', pp. 229-232"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: sync an LFO to a bang and step a list from a text file; code checks the LFO restarts on time and steps match the file."
+     "interaction": "C-PATCH + C-SCOPE: sync an LFO to a bang and step a list from a text file; code checks the LFO restarts on time and steps match the file.",
+     "minutes": 20
     },
     {
      "id": "PROC.2.30",
@@ -595,7 +637,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track O, O4, O8"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build a chorus, flanger and simple reverb from delays; code measures delay sweep and decay time; whether it sounds good is your judgement."
+     "interaction": "C-PATCH + C-SPECTRO: build a chorus, flanger and simple reverb from delays; code measures delay sweep and decay time; whether it sounds good is your judgement.",
+     "minutes": 20
     },
     {
      "id": "PROC.2.31",
@@ -612,7 +655,8 @@
       "Farnell 2010, '14 Exercises 1-4', pp. 235"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-PROJECT: wire a mixer, sequencer and effect into one patch; code checks levels, step timing and the effect is active."
+     "interaction": "C-PATCH + C-PROJECT: wire a mixer, sequencer and effect into one patch; code checks levels, step timing and the effect is active.",
+     "minutes": 60
     }
    ],
    "interactive": "Each lesson opens a small C-PATCH canvas with a half-built patch and a goal card, such as 'make this counter wrap at 8'. The learner adds or rewires a few objects and presses run. Code sends test messages through the patch, compares what comes out with the expected values or sound, and highlights the box where things went wrong."
@@ -635,7 +679,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track O, O1"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: zoom into a wave until single samples show, then answer questions on sample rate and the -1 to 1 range; code checks answers."
+     "interaction": "C-SCOPE + C-QUIZ: zoom into a wave until single samples show, then answer questions on sample rate and the -1 to 1 range; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "PROC.3.02",
@@ -649,7 +694,8 @@
       "Farnell 2010, '7.2 Graphs', pp. 125-127"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-SPECTRO + C-QUIZ: match three sounds to their spectrum, spectrogram and waterfall pictures; code marks each match."
+     "interaction": "C-SPECTRUM + C-SPECTRO + C-QUIZ: match three sounds to their spectrum, spectrogram and waterfall pictures; code marks each match.",
+     "minutes": 15
     },
     {
      "id": "PROC.3.03",
@@ -664,7 +710,8 @@
       "Farnell 2010, '7.3 Generating Samples; Buffering; The Sound of Zero; The Sound of One', pp. 128-131"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: output zero, a constant and a sudden step; code shows the click in the spectrum and checks you made each signal."
+     "interaction": "C-PATCH + C-SCOPE: output zero, a constant and a sudden step; code shows the click in the spectrum and checks you made each signal.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.04",
@@ -679,7 +726,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track O, O2"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: build a phasor ramp and turn it into a sine with cos~; code checks the waveform shape and frequency."
+     "interaction": "C-PATCH + C-SCOPE: build a phasor ramp and turn it into a sine with cos~; code checks the waveform shape and frequency.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.05",
@@ -693,7 +741,8 @@
       "Farnell 2010, '7.3 Complex Harmonic Motion', pp. 134-136"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: add sines at 1, 2 and 3 times a base pitch; code checks each harmonic's frequency and level."
+     "interaction": "C-PATCH + C-SPECTRUM: add sines at 1, 2 and 3 times a base pitch; code checks each harmonic's frequency and level.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.06",
@@ -707,7 +756,8 @@
       "Farnell 2010, '7.3 Randomly, Suddenly and Slowly Moving Signals', pp. 136-141"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: make noise, single impulses and a slow wobble; code checks noise spectrum, impulse spacing and wobble rate."
+     "interaction": "C-PATCH + C-SCOPE: make noise, single impulses and a slow wobble; code checks noise spectrum, impulse spacing and wobble rate.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.07",
@@ -721,7 +771,8 @@
       "Farnell 2010, '7.3 Signal Programming Abstraction; A Csound Snippet; A CLM Snippet', pp. 141-142"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match lines of a Csound and CLM version to the boxes of the same Pd patch; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match lines of a Csound and CLM version to the boxes of the same Pd patch; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "PROC.3.08",
@@ -735,7 +786,8 @@
       "Farnell 2010, '13.1 Simple Signal Arithmetic; Limits', pp. 205-207"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: scale, offset and clip a sine to a target shape; code compares your waveform with the target trace."
+     "interaction": "C-PATCH + C-SCOPE: scale, offset and clip a sine to a target shape; code compares your waveform with the target trace.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.09",
@@ -750,7 +802,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track O, O6"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-CURVE: bend a sine through a curve, then square and root it; code measures the new harmonics against the expected ones."
+     "interaction": "C-PATCH + C-CURVE: bend a sine through a curve, then square and root it; code measures the new harmonics against the expected ones.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.10",
@@ -764,7 +817,8 @@
       "Farnell 2010, '13.1 Curved Envelopes', pp. 210-211"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-CURVE + C-MATCH: shape a curved attack and decay to match a target envelope; code scores how close the envelopes are."
+     "interaction": "C-PATCH + C-CURVE + C-MATCH: shape a curved attack and decay to match a target envelope; code scores how close the envelopes are.",
+     "minutes": 25
     },
     {
      "id": "PROC.3.11",
@@ -778,7 +832,8 @@
       "Farnell 2010, '13.2 Periodic Functions: Wrapping Ranges; Cosine Function', pp. 211-212"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: wrap a ramp into repeating ranges and feed cosine; code checks the period and shape of the result."
+     "interaction": "C-PATCH + C-SCOPE: wrap a ramp into repeating ranges and feed cosine; code checks the period and shape of the result.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.12",
@@ -792,7 +847,8 @@
       "Farnell 2010, '13.3 Polynomials; Expressions', pp. 212-213"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: write an expr formula that makes a given curve; code compares your output with the target curve."
+     "interaction": "C-PATCH + C-SCOPE: write an expr formula that makes a given curve; code compares your output with the target curve.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.13",
@@ -807,7 +863,8 @@
       "Farnell 2010, '13.4 Delay; Phase Cancellation', pp. 213-215"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: delay a sound and add it back; predict which frequencies cancel, and code checks the notches against your prediction."
+     "interaction": "C-PATCH + C-SPECTRUM: delay a sound and add it back; predict which frequencies cancel, and code checks the notches against your prediction.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.14",
@@ -822,7 +879,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track O, O3"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build a filter from short delays, then compare with lop~; code plots both responses and checks the cutoff."
+     "interaction": "C-PATCH + C-SPECTRUM: build a filter from short delays, then compare with lop~; code plots both responses and checks the cutoff.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.15",
@@ -836,7 +894,8 @@
       "Farnell 2010, '13.4 Integration; Differentiation', pp. 215-217"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: sum a signal to smooth it and difference it to sharpen it; code checks the slope change in the spectrum."
+     "interaction": "C-PATCH + C-SCOPE: sum a signal to smooth it and difference it to sharpen it; code checks the slope change in the spectrum.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.16",
@@ -850,7 +909,8 @@
       "Farnell 2010, '15 Technique Introduction: Layered Approach; The Middle Layer', pp. 239-241"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort parts of a sound design job into physics, middle and signal layers; code checks each placement."
+     "interaction": "C-READ + C-QUIZ: sort parts of a sound design job into physics, middle and signal layers; code checks each placement.",
+     "minutes": 10
     },
     {
      "id": "PROC.3.17",
@@ -865,7 +925,8 @@
       "Farnell 2010, '16.8 Implementation: Encapsulation; Internal Control; Interface', pp. 258-259"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-PATCH: wrap a given model so only three controls show; code checks the outside interface and that the sound still works."
+     "interaction": "C-READ + C-PATCH: wrap a given model so only three controls show; code checks the outside interface and that the sound still works.",
+     "minutes": 15
     },
     {
      "id": "PROC.3.18",
@@ -879,7 +940,8 @@
       "Farnell 2010, '16.9 Parameterisation: Decoupling; Orthogonality; Efficiency; Factoring', pp. 259-261"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: pick which pairs of parameters always move together and should collapse into one; code marks each pick."
+     "interaction": "C-READ + C-QUIZ: pick which pairs of parameters always move together and should collapse into one; code marks each pick.",
+     "minutes": 10
     },
     {
      "id": "PROC.3.19",
@@ -894,7 +956,8 @@
       "Farnell 2010, '17.1 Additive Synthesis', pp. 267-270"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-MATCH: sum sines with their own envelopes to match a target tone; code scores the spectrum and envelope match."
+     "interaction": "C-PATCH + C-MATCH: sum sines with their own envelopes to match a target tone; code scores the spectrum and envelope match.",
+     "minutes": 25
     },
     {
      "id": "PROC.3.20",
@@ -908,7 +971,8 @@
       "Farnell 2010, '17.2 Discrete Summation Synthesis', pp. 270-273"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: get many harmonics from one summation formula; code counts harmonics and checks their falloff."
+     "interaction": "C-PATCH + C-SPECTRUM: get many harmonics from one summation formula; code counts harmonics and checks their falloff.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.21",
@@ -922,7 +986,8 @@
       "Farnell 2010, '17.3 Precomputation', pp. 273-274"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-METER: precompute a waveform into a table and play it; code compares the processing cost with the live version."
+     "interaction": "C-PATCH + C-METER: precompute a waveform into a table and play it; code compares the processing cost with the live version.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.22",
@@ -936,7 +1001,8 @@
       "Farnell 2010, '18.1 Wavetable Synthesis; 18.2 Practical Wavetables', pp. 277-279"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: play one stored cycle from a table at several pitches; code shows the aliasing that appears high up."
+     "interaction": "C-PATCH + C-SPECTRUM: play one stored cycle from a table at several pitches; code shows the aliasing that appears high up.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.23",
@@ -950,7 +1016,8 @@
       "Farnell 2010, '18.3 Vector Synthesis', pp. 279-280"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-MATCH: crossfade four tables with two controls to match a target timbre; code scores the spectral match."
+     "interaction": "C-PATCH + C-MATCH: crossfade four tables with two controls to match a target timbre; code scores the spectral match.",
+     "minutes": 25
     },
     {
      "id": "PROC.3.24",
@@ -964,7 +1031,8 @@
       "Farnell 2010, '18.4 Wavescanning Synthesis', pp. 280-281"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: scan a window through a long table; code checks the tone changes along the scan as the spectrogram shows."
+     "interaction": "C-PATCH + C-SPECTRO: scan a window through a long table; code checks the tone changes along the scan as the spectrogram shows.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.25",
@@ -979,7 +1047,8 @@
       "Farnell 2010, '19.1 Waveshaping; Table Transfer Functions', pp. 283-285"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-CURVE: draw a transfer table and push a sine through it; code reports which harmonics appeared and how loud."
+     "interaction": "C-PATCH + C-CURVE: draw a transfer table and push a sine through it; code reports which harmonics appeared and how loud.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.26",
@@ -994,7 +1063,8 @@
       "Farnell 2010, '19.2 Chebyshev Polynomials', pp. 285-289"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: use Chebyshev curves to add only the 3rd and 5th harmonics; code checks no other harmonics appear."
+     "interaction": "C-PATCH + C-SPECTRUM: use Chebyshev curves to add only the 3rd and 5th harmonics; code checks no other harmonics appear.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.27",
@@ -1008,7 +1078,8 @@
       "Farnell 2010, '20.1 Amplitude Modulation', pp. 291-293"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: multiply two sines and predict the sideband frequencies; code checks the measured peaks against your answer."
+     "interaction": "C-PATCH + C-SPECTRUM: multiply two sines and predict the sideband frequencies; code checks the measured peaks against your answer.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.28",
@@ -1022,7 +1093,8 @@
       "Farnell 2010, '20.2 Adding Sidebands; 20.3 Cascade AM, with Other Spectra', pp. 293-295"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: add a carrier back and cascade two AM stages; code counts and places the new sidebands."
+     "interaction": "C-PATCH + C-SPECTRUM: add a carrier back and cascade two AM stages; code counts and places the new sidebands.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.29",
@@ -1036,7 +1108,8 @@
       "Farnell 2010, '20.4 Single Sideband Modulation', pp. 295-296"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: shift every partial by 100 Hz with single sideband; code checks each partial moved by the same amount."
+     "interaction": "C-PATCH + C-SPECTRUM: shift every partial by 100 Hz with single sideband; code checks each partial moved by the same amount.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.30",
@@ -1050,7 +1123,8 @@
       "Farnell 2010, '20.5 Frequency Modulation', pp. 296-301"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-MATCH: set FM ratio and index to match a target spectrum; code scores the peak positions and levels."
+     "interaction": "C-PATCH + C-MATCH: set FM ratio and index to match a target spectrum; code scores the peak positions and levels.",
+     "minutes": 25
     },
     {
      "id": "PROC.3.31",
@@ -1064,7 +1138,8 @@
       "Farnell 2010, '20.5 Negative Frequencies; Phase Modulation', pp. 301-303"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: push FM sidebands below zero and watch them fold back, then redo it with phase modulation; code marks folded peaks."
+     "interaction": "C-PATCH + C-SPECTRUM: push FM sidebands below zero and watch them fold back, then redo it with phase modulation; code marks folded peaks.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.32",
@@ -1079,7 +1154,8 @@
       "Farnell 2010, '21.1 Granular Synthesis: A Grain Generator', pp. 305-307"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-GRAIN + C-SCOPE: build one windowed grain; code checks its length and that the window starts and ends at silence."
+     "interaction": "C-PATCH + C-GRAIN + C-SCOPE: build one windowed grain; code checks its length and that the window starts and ends at silence.",
+     "minutes": 25
     },
     {
      "id": "PROC.3.33",
@@ -1093,7 +1169,8 @@
       "Farnell 2010, '21.1 Types of Granular Synthesis', pp. 307-309"
      ],
      "status": "sourced",
-     "interaction": "C-GRAIN + C-QUIZ: switch between synchronous, quasi-synchronous and asynchronous streams, then name each by ear; code checks each answer."
+     "interaction": "C-GRAIN + C-QUIZ: switch between synchronous, quasi-synchronous and asynchronous streams, then name each by ear; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "PROC.3.34",
@@ -1107,7 +1184,8 @@
       "Farnell 2010, '21.1 Sound Hybridisation', pp. 309-310"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-GRAIN: mix grains from two sources at set ratios; code measures how much of each source is in the result."
+     "interaction": "C-PATCH + C-GRAIN: mix grains from two sources at set ratios; code measures how much of each source is in the result.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.35",
@@ -1121,7 +1199,8 @@
       "Farnell 2010, '21.1 A Granular Texture Source', pp. 310-312"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-PROJECT: build a reusable grain cloud with density and spread controls; code checks the controls change grain rate and spread."
+     "interaction": "C-PATCH + C-PROJECT: build a reusable grain cloud with density and spread controls; code checks the controls change grain rate and spread.",
+     "minutes": 60
     },
     {
      "id": "PROC.3.36",
@@ -1135,7 +1214,8 @@
       "Farnell 2010, '21.2 Time and Pitch Alteration', pp. 312-313"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-GRAIN: halve a sound's length while keeping its pitch, then shift pitch without changing length; code measures both."
+     "interaction": "C-PATCH + C-GRAIN: halve a sound's length while keeping its pitch, then shift pitch without changing length; code measures both.",
+     "minutes": 20
     },
     {
      "id": "PROC.3.37",
@@ -1153,7 +1233,8 @@
       "Farnell 2010, '17-21 Techniques 1-5', pp. 267-313"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-MATCH + C-PROJECT: make one target tone five ways; code scores each match and shows their processing cost side by side."
+     "interaction": "C-PATCH + C-MATCH + C-PROJECT: make one target tone five ways; code scores each match and shows their processing cost side by side.",
+     "minutes": 60
     }
    ],
    "interactive": "A C-PATCH canvas sits above a live oscilloscope and spectrum analyser, so every change to a patch is seen and heard at once. The learner builds signals step by step, from a ramp to a sine to full synthesis methods, often trying to match a target tone. Code measures the waveform and spectrum and reports how close the result is, in plain numbers."
@@ -1175,7 +1256,8 @@
       "Farnell 2010, '23 Practicals Introduction', pp. 329-331"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: put the seven stages of a practical in order; code checks the order and explains any swap."
+     "interaction": "C-READ + C-QUIZ: put the seven stages of a practical in order; code checks the order and explains any swap.",
+     "minutes": 10
     },
     {
      "id": "PROC.4.02",
@@ -1189,7 +1271,8 @@
       "Farnell 2010, '24 Pedestrians: Analysis; Model; Method', pp. 333-334"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: read a beeper's pitch, beep length and gap from the spectrogram; code checks your numbers within 5%."
+     "interaction": "C-SPECTRO + C-QUIZ: read a beeper's pitch, beep length and gap from the spectrogram; code checks your numbers within 5%.",
+     "minutes": 10
     },
     {
      "id": "PROC.4.03",
@@ -1204,7 +1287,8 @@
       "Farnell 2010, '24 Pedestrians: DSP Implementation; Counter-Controlled Beeping; Conclusions; Exercises', pp. 334-335"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-MATCH: build the counter-driven beeper; code compares pitch, beep length and gaps with the target model."
+     "interaction": "C-PATCH + C-MATCH: build the counter-driven beeper; code compares pitch, beep length and gaps with the target model.",
+     "minutes": 25
     },
     {
      "id": "PROC.4.04",
@@ -1218,7 +1302,8 @@
       "Farnell 2010, '25 Phone Tones: Analysis; Model; Observation Point', pp. 337-338"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: read the two frequencies of dial, ringing and busy tones and pick the listener's position; code checks each answer."
+     "interaction": "C-SPECTRUM + C-QUIZ: read the two frequencies of dial, ringing and busy tones and pick the listener's position; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "PROC.4.05",
@@ -1233,7 +1318,8 @@
       "Farnell 2010, '25 Phone Tones: DSP Implementation', pp. 338-340"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build tones from sine pairs and pass them through a band-limited line; code checks frequencies and the line's band."
+     "interaction": "C-PATCH + C-SPECTRUM: build tones from sine pairs and pass them through a band-limited line; code checks frequencies and the line's band.",
+     "minutes": 20
     },
     {
      "id": "PROC.4.06",
@@ -1247,7 +1333,9 @@
       "Farnell 2010, '25 Phone Tones: Old-Style Pulse Dialer; Exercises', pp. 338-341"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-TAP: build the rotary click train for a dialled digit; code counts the clicks and checks their spacing."
+     "interaction": "C-PATCH + C-TAP: build the rotary click train for a dialled digit; code counts the clicks and checks their spacing.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "PROC.4.07",
@@ -1261,7 +1349,8 @@
       "Farnell 2010, '26 DTMF Tones: Analysis; Model', pp. 343"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: fill in the keypad grid's row and column tones; code checks every key's tone pair."
+     "interaction": "C-READ + C-QUIZ: fill in the keypad grid's row and column tones; code checks every key's tone pair.",
+     "minutes": 10
     },
     {
      "id": "PROC.4.08",
@@ -1276,7 +1365,8 @@
       "Farnell 2010, '26 DTMF Tones: Method; DSP Implementation; Exercises', pp. 343-345"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build a keypad that dials a sequence; code decodes your tones and checks they spell the right number."
+     "interaction": "C-PATCH + C-SPECTRUM: build a keypad that dials a sequence; code decodes your tones and checks they spell the right number.",
+     "minutes": 20
     },
     {
      "id": "PROC.4.09",
@@ -1291,7 +1381,8 @@
       "Farnell 2010, '27 Alarm Generator: LFO-Controlled Alarm; Two-Tone Alarm', pp. 347-348"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build an LFO-swept alarm and a two-tone alarm; code checks sweep range, rate and both tone pitches."
+     "interaction": "C-PATCH + C-SPECTRO: build an LFO-swept alarm and a two-tone alarm; code checks sweep range, rate and both tone pitches.",
+     "minutes": 20
     },
     {
      "id": "PROC.4.10",
@@ -1305,7 +1396,8 @@
       "Farnell 2010, '27 Alarm Generator: Three-Tone Alarm; Multitone Alarm', pp. 348-349"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: extend the alarm to three and more tones; code checks each tone's pitch and step timing."
+     "interaction": "C-PATCH + C-SPECTRO: extend the alarm to three and more tones; code checks each tone's pitch and step timing.",
+     "minutes": 20
     },
     {
      "id": "PROC.4.11",
@@ -1320,7 +1412,8 @@
       "Farnell 2010, '27 Alarm Generator: New Spectra from Old; A Four-Phase Wrapping Oscillator', pp. 349-350"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build the four-phase wrapping oscillator; code compares its spectrum with the target shape."
+     "interaction": "C-PATCH + C-SPECTRUM: build the four-phase wrapping oscillator; code compares its spectrum with the target shape.",
+     "minutes": 20
     },
     {
      "id": "PROC.4.12",
@@ -1334,7 +1427,8 @@
       "Farnell 2010, '27 Alarm Generator: A One-Shot Line Generator; Integrating the Parts', pp. 350"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: build a one-shot line that rises once and stops; code checks the ramp time and that it does not repeat."
+     "interaction": "C-PATCH + C-SCOPE: build a one-shot line that rises once and stops; code checks the ramp time and that it does not repeat.",
+     "minutes": 20
     },
     {
      "id": "PROC.4.13",
@@ -1348,7 +1442,8 @@
       "Farnell 2010, '27 Alarm Generator: Programming It; Results; Exercises', pp. 350-353"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-PROJECT: program five alarm presets with message lists; code plays each and checks it differs from the others in pitch or rhythm."
+     "interaction": "C-PATCH + C-PROJECT: program five alarm presets with message lists; code plays each and checks it differs from the others in pitch or rhythm.",
+     "minutes": 60
     },
     {
      "id": "PROC.4.14",
@@ -1362,7 +1457,8 @@
       "Farnell 2010, '28 Police: Analysis; Model', pp. 355-358"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: put the siren's parts (energy to street) in chain order on the diagram; code checks the order."
+     "interaction": "C-FLOW + C-QUIZ: put the siren's parts (energy to street) in chain order on the diagram; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "PROC.4.15",
@@ -1377,7 +1473,8 @@
       "Farnell 2010, '28 Police: Method; Log Waveform Oscillator', pp. 358-359"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build the log-shaped rising and falling sweep; code checks the sweep's low and high pitch and its curve."
+     "interaction": "C-PATCH + C-SPECTRO: build the log-shaped rising and falling sweep; code checks the sweep's low and high pitch and its curve.",
+     "minutes": 20
     },
     {
      "id": "PROC.4.16",
@@ -1391,7 +1488,8 @@
       "Farnell 2010, '28 Police: Distortion and Filter; Environment Echo; Putting It Together', pp. 359-361"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: add horn distortion, filtering and building echoes; code checks the echo delays and the horn's band."
+     "interaction": "C-PATCH + C-SPECTRUM: add horn distortion, filtering and building echoes; code checks the echo delays and the horn's band.",
+     "minutes": 20
     },
     {
      "id": "PROC.4.17",
@@ -1405,7 +1503,8 @@
       "Farnell 2010, '28 Police: Critique of Method; Spectral Approximation in the Time Domain; Exercises', pp. 361-363"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: compare the time-domain siren with a spectral version blind, then answer when the shortcut is good enough; code scores both."
+     "interaction": "C-ABX + C-QUIZ: compare the time-domain siren with a spectral version blind, then answer when the shortcut is good enough; code scores both.",
+     "minutes": 10
     },
     {
      "id": "PROC.4.18",
@@ -1421,7 +1520,8 @@
       "Farnell 2010, '24-28 Exercises', pp. 335-363"
      ],
      "status": "partly",
-     "interaction": "C-PATCH + C-PROJECT: assemble six interface and alarm sounds; code checks lengths, levels and clipping; how well they suit the app is yours to judge."
+     "interaction": "C-PATCH + C-PROJECT: assemble six interface and alarm sounds; code checks lengths, levels and clipping; how well they suit the app is yours to judge.",
+     "minutes": 60
     }
    ],
    "interactive": "Each practical opens with a recording-free target sound: a beeper, phone tone, alarm or siren made by a reference patch, shown on the spectrogram. The learner builds the matching patch in C-PATCH, one part at a time, following the analysis, model, method order. Code compares pitch, timing and spectrum with the target and shows where the two differ."
@@ -1443,7 +1543,8 @@
       "Farnell 2010, 'Practical Series - Nature: Natural Elements', pp. 407"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match each natural sound to its main physical process; code marks each match."
+     "interaction": "C-READ + C-QUIZ: match each natural sound to its main physical process; code marks each match.",
+     "minutes": 10
     },
     {
      "id": "PROC.5.02",
@@ -1457,7 +1558,8 @@
       "Farnell 2010, '34 Fire: Analysis; Model', pp. 409-412"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: label the hiss, crackle and roar regions on a fire's spectrogram; code checks each label's position."
+     "interaction": "C-SPECTRO + C-QUIZ: label the hiss, crackle and roar regions on a fire's spectrogram; code checks each label's position.",
+     "minutes": 10
     },
     {
      "id": "PROC.5.03",
@@ -1472,7 +1574,8 @@
       "Farnell 2010, '34 Fire: Hissing; Changing the Hissing Dynamics and Tone; Optimisations', pp. 413-414"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-MATCH: shape filtered noise into a burning hiss; code scores the noise band and level movement against the target."
+     "interaction": "C-PATCH + C-MATCH: shape filtered noise into a burning hiss; code scores the noise band and level movement against the target.",
+     "minutes": 25
     },
     {
      "id": "PROC.5.04",
@@ -1486,7 +1589,8 @@
       "Farnell 2010, '34 Fire: Crackling; Crackle Tone', pp. 414-415"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build random crackles; code measures crackle rate and brightness and checks they sit in the target range."
+     "interaction": "C-PATCH + C-SPECTRO: build random crackles; code measures crackle rate and brightness and checks they sit in the target range.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.05",
@@ -1500,7 +1604,8 @@
       "Farnell 2010, '34 Fire: Flames; Putting It All Together', pp. 416-417"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-FLOW: add the low flame roar and mix three layers under one intensity control; code checks each layer follows the control."
+     "interaction": "C-PATCH + C-FLOW: add the low flame roar and mix three layers under one intensity control; code checks each layer follows the control.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.06",
@@ -1514,7 +1619,8 @@
       "Farnell 2010, '35 Bubbles: Analysis', pp. 419-421"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: use the bubble size-to-pitch rule to predict three pitches; code computes the right answers and checks yours."
+     "interaction": "C-READ + C-QUIZ: use the bubble size-to-pitch rule to predict three pitches; code computes the right answers and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.5.07",
@@ -1529,7 +1635,8 @@
       "Farnell 2010, '35 Bubbles: Underwater Bubbles; Frequency; Surfacing Bubble Sounds', pp. 421-423"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: model one underwater and one surfacing bubble as rising tones; code checks start pitch, rise and decay."
+     "interaction": "C-PATCH + C-SPECTRO: model one underwater and one surfacing bubble as rising tones; code checks start pitch, rise and decay.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.08",
@@ -1543,7 +1650,8 @@
       "Farnell 2010, '35 Bubbles: Bubbling Pattern; Sound Generation; Polyphony; Bubble Factory', pp. 423-428"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: trigger bubbles with polyphony in natural clusters; code checks overlap, timing spread and that no voice is cut off."
+     "interaction": "C-PATCH: trigger bubbles with polyphony in natural clusters; code checks overlap, timing spread and that no voice is cut off.",
+     "minutes": 15
     },
     {
      "id": "PROC.5.09",
@@ -1557,7 +1665,8 @@
       "Farnell 2010, '36 Running Water: Analysis; Model', pp. 429-432"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label flow, turbulence and cavity on a drawn stream; code checks each label."
+     "interaction": "C-READ + C-QUIZ: label flow, turbulence and cavity on a drawn stream; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "PROC.5.10",
@@ -1572,7 +1681,8 @@
       "Farnell 2010, '36 Running Water: Simple Moving Water; Bilinear Exponential Distribution; Flowing Water Generator', pp. 432-435"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build moving water from random blips with the bilinear exponential spread; code plots your pitch spread against the target."
+     "interaction": "C-PATCH + C-SPECTRO: build moving water from random blips with the bilinear exponential spread; code plots your pitch spread against the target.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.11",
@@ -1586,7 +1696,8 @@
       "Farnell 2010, '37 Pouring', pp. 437-440"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: model pouring into a glass; code checks the resonance rises steadily as the glass fills."
+     "interaction": "C-PATCH + C-SPECTRO: model pouring into a glass; code checks the resonance rises steadily as the glass fills.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.12",
@@ -1600,7 +1711,8 @@
       "Farnell 2010, '38 Rain: Impacting a Solid Surface; Impacting on a Liquid', pp. 441-443"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: order the stages of a drop hitting a hard surface and hitting water; code checks both orders."
+     "interaction": "C-READ + C-QUIZ: order the stages of a drop hitting a hard surface and hitting water; code checks both orders.",
+     "minutes": 10
     },
     {
      "id": "PROC.5.13",
@@ -1615,7 +1727,8 @@
       "Farnell 2010, '38 Rain: Rain on Ground; Raindrops on Lamina', pp. 444"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build drops on the ground and on glass; code checks each drop's length and resonant band."
+     "interaction": "C-PATCH + C-SPECTRUM: build drops on the ground and on glass; code checks each drop's length and resonant band.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.14",
@@ -1630,7 +1743,8 @@
       "Farnell 2010, '38 Rain: Raindrops on Water; Interval and Frequency', pp. 445-446"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build drops on water with set timing and pitch spread; code measures both spreads against the target."
+     "interaction": "C-PATCH + C-SPECTRO: build drops on water with set timing and pitch spread; code measures both spreads against the target.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.15",
@@ -1644,7 +1758,8 @@
       "Farnell 2010, '38 Rain: General Ambient Rain Noise; Control Structure', pp. 447-449"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-METER: add general rain noise and one intensity control for all layers; code checks every layer rises and falls with it."
+     "interaction": "C-PATCH + C-METER: add general rain noise and one intensity control for all layers; code checks every layer rises and falls with it.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.16",
@@ -1658,7 +1773,8 @@
       "Farnell 2010, '39 Electricity: Analysis; Model', pp. 451-453"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match hum, buzz and spark to current, magnetism and heat; code marks each match."
+     "interaction": "C-READ + C-QUIZ: match hum, buzz and spark to current, magnetism and heat; code marks each match.",
+     "minutes": 10
     },
     {
      "id": "PROC.5.17",
@@ -1673,7 +1789,8 @@
       "Farnell 2010, '39 Electricity: Method; Implementation; Exercises', pp. 454-457"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build a 50 or 60 Hz hum, a buzz and sparks; code checks hum pitch and harmonics and spark rate."
+     "interaction": "C-PATCH + C-SPECTRUM: build a 50 or 60 Hz hum, a buzz and sparks; code checks hum pitch and harmonics and spark rate.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.18",
@@ -1687,7 +1804,8 @@
       "Farnell 2010, '40 Thunder: Analysis; Model', pp. 459-463"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: predict how far away thunder is from the flash-to-rumble gap; code computes the distance and checks yours."
+     "interaction": "C-READ + C-QUIZ: predict how far away thunder is from the flash-to-rumble gap; code computes the distance and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.5.19",
@@ -1702,7 +1820,8 @@
       "Farnell 2010, '40 Thunder: Strike Pattern Generator; Single Strike Sound Generator; Multistrike Sound Combo', pp. 463-465"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: build strike timing and one strike's crack; code checks the gaps between strikes and the attack sharpness."
+     "interaction": "C-PATCH + C-SCOPE: build strike timing and one strike's crack; code checks the gaps between strikes and the attack sharpness.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.20",
@@ -1716,7 +1835,8 @@
       "Farnell 2010, '40 Thunder: Damped N-Wave Rumble Generator', pp. 465-466"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: build a damped N-wave rumble; code checks the N shape on the scope and the decay time."
+     "interaction": "C-PATCH + C-SCOPE: build a damped N-wave rumble; code checks the N shape on the scope and the decay time.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.21",
@@ -1730,7 +1850,8 @@
       "Farnell 2010, '40 Thunder: Afterimage; Deep Noise; Environmental Echos', pp. 466-469"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: add deep noise and distant echoes; code checks echo delays and that distant echoes are duller."
+     "interaction": "C-PATCH + C-SPECTRO: add deep noise and distant echoes; code checks echo delays and that distant echoes are duller.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.22",
@@ -1744,7 +1865,8 @@
       "Farnell 2010, '41 Wind: Analysis; Model', pp. 471-474"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: say which object makes each wind sound (wire, leaf, opening); code marks each answer."
+     "interaction": "C-READ + C-QUIZ: say which object makes each wind sound (wire, leaf, opening); code marks each answer.",
+     "minutes": 10
     },
     {
      "id": "PROC.5.23",
@@ -1759,7 +1881,8 @@
       "Farnell 2010, '41 Wind: Control Layer; Stereo Panning', pp. 475-477"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: build a gust and squall control signal with stereo pan; code checks its range, speed and pan movement."
+     "interaction": "C-PATCH + C-SCOPE: build a gust and squall control signal with stereo pan; code checks its range, speed and pan movement.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.24",
@@ -1774,7 +1897,8 @@
       "Farnell 2010, '41 Wind: Wind Noise Generator', pp. 477-478"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: drive filtered noise with the control layer; code checks the noise level and band follow the gusts."
+     "interaction": "C-PATCH + C-SPECTRO: drive filtered noise with the control layer; code checks the noise level and band follow the gusts.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.25",
@@ -1788,7 +1912,8 @@
       "Farnell 2010, '41 Wind: Whistling; Tree Leaves; Howls', pp. 478-481"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: add whistling wires, leaves and howls; code checks whistle pitch rises with wind speed."
+     "interaction": "C-PATCH + C-SPECTRUM: add whistling wires, leaves and howls; code checks whistle pitch rises with wind speed.",
+     "minutes": 20
     },
     {
      "id": "PROC.5.26",
@@ -1805,7 +1930,8 @@
       "Farnell 2010, '34-41 Nature practicals', pp. 409-481"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-PROJECT: combine wind, rain, thunder and fire under scene controls; code checks levels, clipping and control links; the mood is yours to judge."
+     "interaction": "C-PATCH + C-PROJECT: combine wind, rain, thunder and fire under scene controls; code checks levels, clipping and control links; the mood is yours to judge.",
+     "minutes": 60
     }
    ],
    "interactive": "A natural sound such as fire, rain or wind is shown as layers in C-FLOW, each with its own spectrogram strip. The learner builds one layer at a time in C-PATCH and listens to it alone, then mixed with the others. Code checks measurable things (crackle rate, bubble pitch sweep, noise band) against the target; whether the whole scene sounds natural is left to the learner's ear, with a reference to compare."
@@ -1827,7 +1953,8 @@
       "Farnell 2010, 'Practical Series - Machines', pp. 483-484"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-FLOW + C-QUIZ: label the basic parts and control code on a machine diagram; code checks each label."
+     "interaction": "C-READ + C-FLOW + C-QUIZ: label the basic parts and control code on a machine diagram; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "PROC.6.02",
@@ -1841,7 +1968,8 @@
       "Farnell 2010, '42 Switches: Analysis; Model', pp. 485-486"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match switch parts (stop, rocker, spring, pole) to their part of a click waveform; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match switch parts (stop, rocker, spring, pole) to their part of a click waveform; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "PROC.6.03",
@@ -1856,7 +1984,8 @@
       "Farnell 2010, '42 Switches: Simple Switch Clicks; Slide Switch; Exercises', pp. 486-490"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: build two switch clicks and a slide switch; code checks click count, spacing and length."
+     "interaction": "C-PATCH + C-SCOPE: build two switch clicks and a slide switch; code checks click count, spacing and length.",
+     "minutes": 20
     },
     {
      "id": "PROC.6.04",
@@ -1870,7 +1999,8 @@
       "Farnell 2010, '43 Clocks: Analysis; Model', pp. 491-492"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: label energy source, escapement and body on an animated clock; code checks each label."
+     "interaction": "C-FLOW + C-QUIZ: label energy source, escapement and body on an animated clock; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "PROC.6.05",
@@ -1885,7 +2015,9 @@
       "Farnell 2010, '43 Clocks: Method; Results; Exercises', pp. 493-497"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-TAP: build tick-tock through a resonant body; code checks the tick interval is steady and tick and tock differ in tone."
+     "interaction": "C-PATCH + C-TAP: build tick-tock through a resonant body; code checks the tick interval is steady and tick and tock differ in tone.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "PROC.6.06",
@@ -1899,7 +2031,8 @@
       "Farnell 2010, '44 Motors: Analysis; Model', pp. 499-501"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: predict how rotor and brush tones change when speed doubles; code computes the answers and checks yours."
+     "interaction": "C-READ + C-QUIZ: predict how rotor and brush tones change when speed doubles; code computes the answers and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.6.07",
@@ -1914,7 +2047,8 @@
       "Farnell 2010, '44 Motors: Method; Results; Exercises', pp. 501-505"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build a motor that spins up and down; code checks pitch follows the speed control smoothly."
+     "interaction": "C-PATCH + C-SPECTRO: build a motor that spins up and down; code checks pitch follows the speed control smoothly.",
+     "minutes": 20
     },
     {
      "id": "PROC.6.08",
@@ -1928,7 +2062,8 @@
       "Farnell 2010, '45 Cars: Analysis; Model; Engine; Other Sources', pp. 507-509"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: work out firing rate from RPM for a four-stroke engine; code calculates the answer and checks yours."
+     "interaction": "C-READ + C-QUIZ: work out firing rate from RPM for a four-stroke engine; code calculates the answer and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.6.09",
@@ -1943,7 +2078,8 @@
       "Farnell 2010, '45 Cars: Changing Speed; Sputter and Jitter', pp. 509-511"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: add speed-linked pitch and random misfires; code checks firing rate follows speed and measures the jitter."
+     "interaction": "C-PATCH + C-SPECTRO: add speed-linked pitch and random misfires; code checks firing rate follows speed and measures the jitter.",
+     "minutes": 20
     },
     {
      "id": "PROC.6.10",
@@ -1957,7 +2093,8 @@
       "Farnell 2010, '45 Cars: A Toy Boat Engine', pp. 511"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: build a toy boat engine pulse; code checks pulse rate and shape against the target."
+     "interaction": "C-PATCH + C-SCOPE: build a toy boat engine pulse; code checks pulse rate and shape against the target.",
+     "minutes": 20
     },
     {
      "id": "PROC.6.11",
@@ -1971,7 +2108,8 @@
       "Farnell 2010, '45 Cars: Inertia for a Four-Cylinder Engine; Building the Four-Stroke Engine', pp. 511-513"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: add inertia so speed lags the throttle and build four cylinders; code checks the lag and the firing order spacing."
+     "interaction": "C-PATCH + C-SCOPE: add inertia so speed lags the throttle and build four cylinders; code checks the lag and the firing order spacing.",
+     "minutes": 20
     },
     {
      "id": "PROC.6.12",
@@ -1986,7 +2124,8 @@
       "Farnell 2010, '45 Cars: Exciting New Overtones; A Warping Circular Waveguide; Advanced Engine Design', pp. 513-515"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: add new overtones and a warping waveguide; code shows the extra peaks and checks they move with speed."
+     "interaction": "C-PATCH + C-SPECTRUM: add new overtones and a warping waveguide; code shows the extra peaks and checks they move with speed.",
+     "minutes": 20
     },
     {
      "id": "PROC.6.13",
@@ -2000,7 +2139,8 @@
       "Farnell 2010, '46 Fans', pp. 517-521"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build a fan from blade passes through air; code checks the blade-pass pitch equals blades times rotation rate."
+     "interaction": "C-PATCH + C-SPECTRUM: build a fan from blade passes through air; code checks the blade-pass pitch equals blades times rotation rate.",
+     "minutes": 20
     },
     {
      "id": "PROC.6.14",
@@ -2014,7 +2154,8 @@
       "Farnell 2010, '47 Jet Engine: Analysis; Operation; Gas Turbulence', pp. 523-525"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: put compressor, combustion and turbine in order on a jet diagram and match each to its sound; code checks both."
+     "interaction": "C-FLOW + C-QUIZ: put compressor, combustion and turbine in order on a jet diagram and match each to its sound; code checks both.",
+     "minutes": 10
     },
     {
      "id": "PROC.6.15",
@@ -2029,7 +2170,8 @@
       "Farnell 2010, '47 Jet Engine: Turbine Sounds; Housing and Resonances; Implementation', pp. 525-528"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build turbine whine and housing resonances; code checks whine pitch tracks speed and resonances stay fixed."
+     "interaction": "C-PATCH + C-SPECTRUM: build turbine whine and housing resonances; code checks whine pitch tracks speed and resonances stay fixed.",
+     "minutes": 20
     },
     {
      "id": "PROC.6.16",
@@ -2043,7 +2185,8 @@
       "Farnell 2010, '48 Helicopter: Analysis; Helicopter Sounds', pp. 529-533"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label engine, gearbox, rotors and blade slap on a helicopter diagram; code checks each label."
+     "interaction": "C-READ + C-QUIZ: label engine, gearbox, rotors and blade slap on a helicopter diagram; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "PROC.6.17",
@@ -2057,7 +2200,8 @@
       "Farnell 2010, '48 Helicopter: Directionality and Location; Vehicle Approach', pp. 533-535"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: move a helicopter around a listener and predict how blade slap changes; code checks each prediction."
+     "interaction": "C-ROOM + C-QUIZ: move a helicopter around a listener and predict how blade slap changes; code checks each prediction.",
+     "minutes": 10
     },
     {
      "id": "PROC.6.18",
@@ -2072,7 +2216,8 @@
       "Farnell 2010, '48 Helicopter: Method; Implementation', pp. 535-543"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-PROJECT: build timebase, pulses, slap, engine and body into a helicopter; code checks rotor rate and that each part sounds."
+     "interaction": "C-PATCH + C-PROJECT: build timebase, pulses, slap, engine and body into a helicopter; code checks rotor rate and that each part sounds.",
+     "minutes": 60
     },
     {
      "id": "PROC.6.19",
@@ -2087,7 +2232,8 @@
       "Farnell 2010, '42-48 Machine practicals', pp. 485-543"
      ],
      "status": "partly",
-     "interaction": "C-PATCH + C-PROJECT: give one machine start, run and stop states on one speed control; code checks each state and smooth changes between them."
+     "interaction": "C-PATCH + C-PROJECT: give one machine start, run and stop states on one speed control; code checks each state and smooth changes between them.",
+     "minutes": 60
     }
    ],
    "interactive": "A machine is drawn as moving parts (rotor, piston, blades, housing) beside the patch, animated by the same speed control that drives the sound. The learner builds each part in C-PATCH and turns the speed knob to hear and see the machine spin up and down. Code measures firing rates, pitches and resonances against the model's numbers and flags parts that do not follow the speed control."
@@ -2109,7 +2255,8 @@
       "Farnell 2010, 'Practical Series - Lifeforms', pp. 545-546"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort sounds into living or mechanical and name the clue; code marks each sort."
+     "interaction": "C-READ + C-QUIZ: sort sounds into living or mechanical and name the clue; code marks each sort.",
+     "minutes": 10
     },
     {
      "id": "PROC.7.02",
@@ -2123,7 +2270,8 @@
       "Farnell 2010, '49 Footsteps: Analysis; Action of the Foot; Modes of Movement; GRF Pressure Signatures; Locomotion Phases', pp. 547-550"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SCOPE + C-QUIZ: mark heel, roll and toe on a footstep force curve for walking and running; code checks each mark."
+     "interaction": "C-READ + C-SCOPE + C-QUIZ: mark heel, roll and toe on a footstep force curve for walking and running; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "PROC.7.03",
@@ -2137,7 +2285,8 @@
       "Farnell 2010, '49 Footsteps: Ground Texture Acoustics', pp. 550"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: match four footstep spectrograms to gravel, snow, wood and grass; code checks each match."
+     "interaction": "C-SPECTRO + C-QUIZ: match four footstep spectrograms to gravel, snow, wood and grass; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "PROC.7.04",
@@ -2152,7 +2301,9 @@
       "Farnell 2010, '49 Footsteps: Model; Method; Implementation', pp. 551-555"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-TAP: build a step generator with phase splitter and texture; code checks step rate and heel-to-toe timing."
+     "interaction": "C-PATCH + C-TAP: build a step generator with phase splitter and texture; code checks step rate and heel-to-toe timing.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "PROC.7.05",
@@ -2166,7 +2317,8 @@
       "Farnell 2010, '50 Insects: Field Cricket', pp. 557-559"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label file, plectrum and wing on a cricket diagram; code checks each label."
+     "interaction": "C-READ + C-QUIZ: label file, plectrum and wing on a cricket diagram; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "PROC.7.06",
@@ -2181,7 +2333,8 @@
       "Farnell 2010, '50 Insects: Flying Insects', pp. 559-560"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build an insect buzz at a set wingbeat rate; code checks the buzz's base pitch matches the rate."
+     "interaction": "C-PATCH + C-SPECTRUM: build an insect buzz at a set wingbeat rate; code checks the buzz's base pitch matches the rate.",
+     "minutes": 20
     },
     {
      "id": "PROC.7.07",
@@ -2195,7 +2348,8 @@
       "Farnell 2010, '50 Insects: Cicada', pp. 560-562"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: put the cicada's buckle, click and body resonance in order; code checks the order."
+     "interaction": "C-READ + C-QUIZ: put the cicada's buckle, click and body resonance in order; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "PROC.7.08",
@@ -2210,7 +2364,8 @@
       "Farnell 2010, '50 Insects: Implementation; Field Cricket', pp. 562-564"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build a cricket from pulses with synchronous AM; code checks pulse rate and carrier pitch."
+     "interaction": "C-PATCH + C-SPECTRUM: build a cricket from pulses with synchronous AM; code checks pulse rate and carrier pitch.",
+     "minutes": 20
     },
     {
      "id": "PROC.7.09",
@@ -2225,7 +2380,8 @@
       "Farnell 2010, '50 Insects: Cicada (implementation)', pp. 564-569"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build a cicada from buckling clicks into a body; code checks click rate and resonant band."
+     "interaction": "C-PATCH + C-SPECTRO: build a cicada from buckling clicks into a body; code checks click rate and resonant band.",
+     "minutes": 20
     },
     {
      "id": "PROC.7.10",
@@ -2239,7 +2395,8 @@
       "Farnell 2010, '51 Birds: Analysis; Model', pp. 571-573"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label the syrinx's two sides and say how two notes happen at once; code checks answers."
+     "interaction": "C-READ + C-QUIZ: label the syrinx's two sides and say how two notes happen at once; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "PROC.7.11",
@@ -2254,7 +2411,8 @@
       "Farnell 2010, '51 Birds: Method; Results; Exercises', pp. 573-577"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build a bird call with modulated oscillators and a resonator; code checks pitch range and sweep speed."
+     "interaction": "C-PATCH + C-SPECTRO: build a bird call with modulated oscillators and a resonator; code checks pitch range and sweep speed.",
+     "minutes": 20
     },
     {
      "id": "PROC.7.12",
@@ -2268,7 +2426,8 @@
       "Farnell 2010, '52 Mammals: Analysis; The Vocal Cords', pp. 579-581"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SCOPE + C-QUIZ: pick the vocal cord pulse train from three waveforms; code checks the choice."
+     "interaction": "C-READ + C-SCOPE + C-QUIZ: pick the vocal cord pulse train from three waveforms; code checks the choice.",
+     "minutes": 10
     },
     {
      "id": "PROC.7.13",
@@ -2282,7 +2441,8 @@
       "Farnell 2010, '52 Mammals: The Vocal Tract; Articulation', pp. 581-582"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: move tract shapes and predict where the peaks go; code checks each prediction."
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: move tract shapes and predict where the peaks go; code checks each prediction.",
+     "minutes": 10
     },
     {
      "id": "PROC.7.14",
@@ -2297,7 +2457,8 @@
       "Farnell 2010, '52 Mammals: Animal Sounds', pp. 582-584"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build an animal call from a pulse and moving filter; code checks pulse pitch and filter sweep."
+     "interaction": "C-PATCH + C-SPECTRO: build an animal call from a pulse and moving filter; code checks pulse pitch and filter sweep.",
+     "minutes": 20
     },
     {
      "id": "PROC.7.15",
@@ -2311,7 +2472,8 @@
       "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build vowels from formant filters on a pulse train; code checks formant peaks for each vowel."
+     "interaction": "C-PATCH + C-SPECTRUM: build vowels from formant filters on a pulse train; code checks formant peaks for each vowel.",
+     "minutes": 20
     },
     {
      "id": "PROC.7.16",
@@ -2325,7 +2487,8 @@
       "Farnell 2010, '52 Mammals: Other Tools; Exercises', pp. 585-589"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-QUIZ: try another voice tool and complete the mammal exercises; code checks formant targets and quiz answers."
+     "interaction": "C-PATCH + C-QUIZ: try another voice tool and complete the mammal exercises; code checks formant targets and quiz answers.",
+     "minutes": 15
     },
     {
      "id": "PROC.7.17",
@@ -2341,7 +2504,8 @@
       "Farnell 2010, '49-52 Lifeforms practicals', pp. 547-589"
      ],
      "status": "partly",
-     "interaction": "C-PATCH + C-PROJECT: build an invented creature with size and mood controls; code checks size lowers pitch; whether it seems alive is yours to judge."
+     "interaction": "C-PATCH + C-PROJECT: build an invented creature with size and mood controls; code checks size lowers pitch; whether it seems alive is yours to judge.",
+     "minutes": 60
     }
    ],
    "interactive": "Living sounds are built from a source and a body: a pulse, buzz or scrape fed into a filter that moves. The learner builds each creature in C-PATCH while the spectrum view shows formant peaks or wingbeat rates as they change. Code checks pitch, pulse rate and formant positions against the target; whether a creature sounds alive is judged by the learner against a reference."
@@ -2363,7 +2527,8 @@
       "Farnell 2010, 'Practical Series - Mayhem', pp. 591"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: answer what physics each violent sound uses and where such sounds are used with care; code checks answers."
+     "interaction": "C-READ + C-QUIZ: answer what physics each violent sound uses and where such sounds are used with care; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "PROC.8.02",
@@ -2377,7 +2542,8 @@
       "Farnell 2010, '53 Guns: Analysis; Detonation; Excitation; Expulsion and Gassing', pp. 593-595"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: mark detonation and gas release on a gunshot waveform; code checks each mark's time."
+     "interaction": "C-SCOPE + C-QUIZ: mark detonation and gas release on a gunshot waveform; code checks each mark's time.",
+     "minutes": 10
     },
     {
      "id": "PROC.8.03",
@@ -2391,7 +2557,8 @@
       "Farnell 2010, '53 Guns: Recoil and Automatic Weapons', pp. 595"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: order recoil and automatic action sounds in time; code checks the order."
+     "interaction": "C-READ + C-QUIZ: order recoil and automatic action sounds in time; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "PROC.8.04",
@@ -2405,7 +2572,8 @@
       "Farnell 2010, '53 Guns: Bullet Sound; Relative Intensity and Position', pp. 596"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: move a listener and predict when shockwave, muzzle and reflection arrive; code computes arrival times and checks yours."
+     "interaction": "C-ROOM + C-QUIZ: move a listener and predict when shockwave, muzzle and reflection arrive; code computes arrival times and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.8.05",
@@ -2420,7 +2588,8 @@
       "Farnell 2010, '53 Guns: Model; Method; Implementation', pp. 597-601"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: build and join the parts of a shot; code checks event order, gaps and peak level without clipping."
+     "interaction": "C-PATCH + C-SCOPE: build and join the parts of a shot; code checks event order, gaps and peak level without clipping.",
+     "minutes": 20
     },
     {
      "id": "PROC.8.06",
@@ -2435,7 +2604,8 @@
       "Farnell 2010, '53 Guns: Weapon Sound Variations; Suppression; Semi-Automatic Machine Pistol; Reload', pp. 601-605"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-METER: make variations, a suppressed shot, rapid fire and reload; code checks suppressed peak is lower and fire rate is right."
+     "interaction": "C-PATCH + C-METER: make variations, a suppressed shot, rapid fire and reload; code checks suppressed peak is lower and fire rate is right.",
+     "minutes": 20
     },
     {
      "id": "PROC.8.07",
@@ -2449,7 +2619,8 @@
       "Farnell 2010, '54 Explosions: Analysis; Rupture; Peak Overpressure; Detonation; High Explosive Weapons', pp. 607-609"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: mark rupture and the overpressure peak on a blast waveform; code checks each mark."
+     "interaction": "C-SCOPE + C-QUIZ: mark rupture and the overpressure peak on a blast waveform; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "PROC.8.08",
@@ -2463,7 +2634,8 @@
       "Farnell 2010, '54 Explosions: Explosion Sounds; Movement of the Explosion', pp. 609-611"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: predict direct and reflected arrival times for an explosion; code computes them and checks yours."
+     "interaction": "C-ROOM + C-QUIZ: predict direct and reflected arrival times for an explosion; code computes them and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.8.09",
@@ -2478,7 +2650,8 @@
       "Farnell 2010, '54 Explosions: Shockwave Impulse; Blast Noise; Blast Control; Fireball', pp. 612-615"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-METER: build shockwave, blast and fireball under one blast control; code checks each grows with the control and nothing clips."
+     "interaction": "C-PATCH + C-METER: build shockwave, blast and fireball under one blast control; code checks each grows with the control and nothing clips.",
+     "minutes": 20
     },
     {
      "id": "PROC.8.10",
@@ -2492,7 +2665,8 @@
       "Farnell 2010, '55 Rocket Launcher: Analysis; Model; Actions', pp. 617-620"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: fill in the launcher's state chart (empty, loaded, fired); code checks each state change."
+     "interaction": "C-READ + C-QUIZ: fill in the launcher's state chart (empty, loaded, fired); code checks each state change.",
+     "minutes": 10
     },
     {
      "id": "PROC.8.11",
@@ -2507,7 +2681,8 @@
       "Farnell 2010, '55 Rocket Launcher: Launch; Rocket; Reload; Handling Noise', pp. 621-625"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH: build launch, flight, reload and handling, each fired by its state; code steps through states and checks the right sound plays."
+     "interaction": "C-PATCH: build launch, flight, reload and handling, each fired by its state; code steps through states and checks the right sound plays.",
+     "minutes": 15
     },
     {
      "id": "PROC.8.12",
@@ -2521,7 +2696,8 @@
       "Farnell 2010, 'Practical Series - Science-Fiction', pp. 627-628"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: place classic sci-fi synth sounds on a timeline; code checks the order."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: place classic sci-fi synth sounds on a timeline; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "PROC.8.13",
@@ -2535,7 +2711,8 @@
       "Farnell 2010, '56 Transporter: Analysis; Model', pp. 629-630"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: name the whole-tone chord in a shimmer's spectrum; code checks the notes."
+     "interaction": "C-SPECTRUM + C-QUIZ: name the whole-tone chord in a shimmer's spectrum; code checks the notes.",
+     "minutes": 10
     },
     {
      "id": "PROC.8.14",
@@ -2550,7 +2727,8 @@
       "Farnell 2010, '56 Transporter: Method; Results; Exercises', pp. 630-633"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build the shimmer on a whole-tone chord; code checks the chord notes and shimmer rate."
+     "interaction": "C-PATCH + C-SPECTRUM: build the shimmer on a whole-tone chord; code checks the chord notes and shimmer rate.",
+     "minutes": 20
     },
     {
      "id": "PROC.8.15",
@@ -2565,7 +2743,8 @@
       "Farnell 2010, '57 R2D2: Analysis; Model; Random Line Slides', pp. 635-636"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SCOPE: build random line slides to drive the robot; code checks slide lengths and range."
+     "interaction": "C-PATCH + C-SCOPE: build random line slides to drive the robot; code checks slide lengths and range.",
+     "minutes": 20
     },
     {
      "id": "PROC.8.16",
@@ -2580,7 +2759,8 @@
       "Farnell 2010, '57 R2D2: FM Synthesiser; Complete Patch; Exercises', pp. 637-639"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build the FM voice and full chattering patch; code checks ratio and index move with the slides."
+     "interaction": "C-PATCH + C-SPECTRUM: build the FM voice and full chattering patch; code checks ratio and index move with the slides.",
+     "minutes": 20
     },
     {
      "id": "PROC.8.17",
@@ -2594,7 +2774,8 @@
       "Farnell 2010, '58 Red Alert: Analysis; General Spectrum and Formants; Autocorrelations; Waveform', pp. 641-644"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: read the alarm's formants and repeat period from its autocorrelation; code checks your numbers."
+     "interaction": "C-SPECTRUM + C-QUIZ: read the alarm's formants and repeat period from its autocorrelation; code checks your numbers.",
+     "minutes": 10
     },
     {
      "id": "PROC.8.18",
@@ -2609,7 +2790,8 @@
       "Farnell 2010, '58 Red Alert: Model; Method; Results; Exercises', pp. 644-646"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-MATCH: build the starship alarm from the analysis; code scores the spectrum and repeat rate against the target."
+     "interaction": "C-PATCH + C-MATCH: build the starship alarm from the analysis; code scores the spectrum and repeat rate against the target.",
+     "minutes": 25
     },
     {
      "id": "PROC.8.19",
@@ -2626,7 +2808,8 @@
       "Farnell 2010, '53-58 practicals', pp. 593-646"
      ],
      "status": "partly",
-     "interaction": "C-PATCH + C-PROJECT: design a small set of alien and weapon sounds; code checks levels and clipping; how believable they are is your call."
+     "interaction": "C-PATCH + C-PROJECT: design a small set of alien and weapon sounds; code checks levels and clipping; how believable they are is your call.",
+     "minutes": 60
     }
    ],
    "interactive": "Weapons, explosions and sci-fi sounds are shown as time-lines of events (detonation, shock, gas, echo) next to a level meter and spectrogram. The learner builds each event in C-PATCH and lines them up on the time-line. Code checks peak shapes, timing gaps and spectrum targets and warns about clipping; how believable an unreal sound is stays the learner's call."
@@ -2648,7 +2831,8 @@
       "Farnell 2010, '22.1 Game Objects; Object Methods; Object Views; Object Behaviours', pp. 315-316"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label objects, methods and views in a drawn game scene; code checks each label."
+     "interaction": "C-READ + C-QUIZ: label objects, methods and views in a drawn game scene; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.02",
@@ -2662,7 +2846,8 @@
       "Farnell 2010, '22.1 The Players; World Geometry; Stages; Platforms; Game Logic; Actors and Relevance', pp. 316-317"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: tick which actors in a scene matter for sound; code checks the picks."
+     "interaction": "C-READ + C-QUIZ: tick which actors in a scene matter for sound; code checks the picks.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.03",
@@ -2676,7 +2861,8 @@
       "Farnell 2010, '22.2 Samples or Procedural Audio?: Events versus Behaviours', pp. 318"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ABX: hear an event-fired sample and a behaviour-driven sound in a moving scene, then say which is which; code checks."
+     "interaction": "C-READ + C-ABX: hear an event-fired sample and a behaviour-driven sound in a moving scene, then say which is which; code checks.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.04",
@@ -2690,7 +2876,8 @@
       "Farnell 2010, '22.2 Limitations of Sample-Based Audio', pp. 318-319"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: pick which game situations a recording cannot handle; code marks each pick."
+     "interaction": "C-READ + C-QUIZ: pick which game situations a recording cannot handle; code marks each pick.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.05",
@@ -2704,7 +2891,8 @@
       "Farnell 2010, '22.3 Switching; Sequence and Randomisation; Blending', pp. 319"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match switching, sequencing, randomising and blending to short game examples; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match switching, sequencing, randomising and blending to short game examples; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.06",
@@ -2718,7 +2906,8 @@
       "Farnell 2010, '22.3 Grouping and Buses; Real-Time Controllers; Localisation', pp. 319-320"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: route scene sounds to buses and pick the controller for each; code checks every routing."
+     "interaction": "C-READ + C-QUIZ: route scene sounds to buses and pick the controller for each; code checks every routing.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.07",
@@ -2732,7 +2921,8 @@
       "Farnell 2010, '22.3 Ambiance; Attenuation and Damping; Replication and Alignment; Music Dialogue and Menus', pp. 320"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ROOM + C-QUIZ: move a listener away and predict level and damping changes; code checks each prediction."
+     "interaction": "C-READ + C-ROOM + C-QUIZ: move a listener away and predict level and damping changes; code checks each prediction.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.08",
@@ -2746,7 +2936,8 @@
       "Farnell 2010, '22.4 Deferred Form; Default Forms', pp. 321"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: say which sounds can be finished at run time and what their default form is; code checks answers."
+     "interaction": "C-READ + C-QUIZ: say which sounds can be finished at run time and what their default form is; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.09",
@@ -2760,7 +2951,8 @@
       "Farnell 2010, '22.4 Variety; Variable Cost; Dynamic LOAD', pp. 321-322"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: rank sounds by importance and give each a detail level; code checks the order and the cost total."
+     "interaction": "C-READ + C-QUIZ: rank sounds by importance and give each a detail level; code checks the order and the cost total.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.10",
@@ -2774,7 +2966,8 @@
       "Farnell 2010, '22.5 Dynamic Graph Configuration; Denormal and Drift Contingencies; Automatic Code Translation', pp. 323-324"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match the problems (live patch changes, denormals, translation) to their symptoms; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match the problems (live patch changes, denormals, translation) to their symptoms; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.11",
@@ -2788,7 +2981,8 @@
       "Farnell 2010, '22.5 Embedding a Pd Interpreter; Plugins; Cost Metrics; Hybrid Architectures; Hard Sounds', pp. 324-325"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: pick the right embedding option and cost metric for three projects; code marks each pick."
+     "interaction": "C-READ + C-QUIZ: pick the right embedding option and cost metric for three projects; code marks each pick.",
+     "minutes": 10
     },
     {
      "id": "PROC.9.12",
@@ -2804,7 +2998,8 @@
       "Farnell 2010, '16.8-16.9', pp. 258-261"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-PROJECT: wrap a practical with speed, size and distance controls and a default; code checks each control changes the sound."
+     "interaction": "C-PATCH + C-PROJECT: wrap a practical with speed, size and distance controls and a default; code checks each control changes the sound.",
+     "minutes": 60
     },
     {
      "id": "PROC.9.13",
@@ -2819,7 +3014,8 @@
       "Farnell 2010, '14.2 File Recorder', pp. 226"
      ],
      "status": "partly",
-     "interaction": "C-PATCH + C-STUDIO: record a procedural texture and place it in a project; code checks the file's length, level and no clipping."
+     "interaction": "C-PATCH + C-STUDIO: record a procedural texture and place it in a project; code checks the file's length, level and no clipping.",
+     "minutes": 60
     }
    ],
    "interactive": "A small top-down game scene shows objects that make sound, a listener, and controls for speed, size and distance. The learner wires procedural patches to these game controls and moves things around to hear the sound change. Code checks that each control actually changes the sound in the expected direction, and short quizzes check the engine ideas from the reading."
@@ -2841,7 +3037,8 @@
       "Farnell 2010, 'Practical Series - Idiophonics: Simple Material Interactions; Collisions; Forces', pp. 365-366"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match collision, friction and force to example object sounds; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match collision, friction and force to example object sounds; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "PROC.10.02",
@@ -2855,7 +3052,8 @@
       "Farnell 2010, '29 Telephone Bell: Analysis; Model', pp. 367-370"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-MODEL + C-QUIZ: change bell size and material and predict the pitch change; code computes it and checks yours."
+     "interaction": "C-READ + C-MODEL + C-QUIZ: change bell size and material and predict the pitch change; code computes it and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.10.03",
@@ -2870,7 +3068,8 @@
       "Farnell 2010, '29 Telephone Bell: Spectral Analysis; Summary of Model', pp. 370-375"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: read the bell's partial frequencies and decays off the measured spectrum; code checks your list within 2%."
+     "interaction": "C-SPECTRUM + C-QUIZ: read the bell's partial frequencies and decays off the measured spectrum; code checks your list within 2%.",
+     "minutes": 10
     },
     {
      "id": "PROC.10.04",
@@ -2884,7 +3083,8 @@
       "Farnell 2010, '29 Telephone Bell: Bell Oscillator; Envelope Generator; One Partial; Group; Testing the Group', pp. 376-378"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-MATCH: build one enveloped partial, then the group; code scores frequencies and decay times against the list."
+     "interaction": "C-PATCH + C-MATCH: build one enveloped partial, then the group; code scores frequencies and decay times against the list.",
+     "minutes": 25
     },
     {
      "id": "PROC.10.05",
@@ -2898,7 +3098,8 @@
       "Farnell 2010, '29 Telephone Bell: Adding a Striker; Building the Bell; Making a Box; A Buzzer with Two Bells', pp. 378-381"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: add striker, box resonance and a buzzer driving two bells; code checks strike rate and both bells sound."
+     "interaction": "C-PATCH + C-SPECTRO: add striker, box resonance and a buzzer driving two bells; code checks strike rate and both bells sound.",
+     "minutes": 20
     },
     {
      "id": "PROC.10.06",
@@ -2913,7 +3114,9 @@
       "Farnell 2010, '30 Bouncing', pp. 383-386"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-TAP: model a bouncing ball; code checks each gap is shorter and each hit softer by a steady ratio."
+     "interaction": "C-PATCH + C-TAP: model a bouncing ball; code checks each gap is shorter and each hit softer by a steady ratio.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "PROC.10.07",
@@ -2927,7 +3130,8 @@
       "Farnell 2010, '31 Rolling: Analysis; Model', pp. 387-389"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label pressure, path and roughness on a rolling diagram; code checks each label."
+     "interaction": "C-READ + C-QUIZ: label pressure, path and roughness on a rolling diagram; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "PROC.10.08",
@@ -2941,7 +3145,8 @@
       "Farnell 2010, '31 Rolling: Method; Implementation; Exercises', pp. 389-393"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build a rolling object over a rough surface; code checks the rumble rate follows rolling speed."
+     "interaction": "C-PATCH + C-SPECTRO: build a rolling object over a rough surface; code checks the rumble rate follows rolling speed.",
+     "minutes": 20
     },
     {
      "id": "PROC.10.09",
@@ -2955,7 +3160,8 @@
       "Farnell 2010, '32 Creaking: Analysis; Stick-Slip Motion', pp. 395-397"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SCOPE + C-QUIZ: mark stick and slip moments on a friction force trace; code checks each mark."
+     "interaction": "C-READ + C-SCOPE + C-QUIZ: mark stick and slip moments on a friction force trace; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "PROC.10.10",
@@ -2970,7 +3176,8 @@
       "Farnell 2010, '32 Creaking: Model; Method; Implementation', pp. 397-399"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRUM: build stick-slip pulses through a body for a door creak; code checks pulse rate and body resonance."
+     "interaction": "C-PATCH + C-SPECTRUM: build stick-slip pulses through a body for a door creak; code checks pulse rate and body resonance.",
+     "minutes": 20
     },
     {
      "id": "PROC.10.11",
@@ -2984,7 +3191,8 @@
       "Farnell 2010, '33 Boing: Analysis; Modes of Vibrating Bar', pp. 401-403"
      ],
      "status": "sourced",
-     "interaction": "C-WAVESIM + C-QUIZ: change a clamped bar's length and predict its first mode; code computes it and checks yours."
+     "interaction": "C-WAVESIM + C-QUIZ: change a clamped bar's length and predict its first mode; code computes it and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.10.12",
@@ -2999,7 +3207,8 @@
       "Farnell 2010, '33 Boing: Model; Method; Implementation', pp. 403-405"
      ],
      "status": "sourced",
-     "interaction": "C-PATCH + C-SPECTRO: build the nonlinear twang with slap; code checks pitch falls as the bar settles and the slap lands on time."
+     "interaction": "C-PATCH + C-SPECTRO: build the nonlinear twang with slap; code checks pitch falls as the bar settles and the slap lands on time.",
+     "minutes": 20
     },
     {
      "id": "PROC.10.13",
@@ -3016,7 +3225,8 @@
       "Farnell 2010, '29-33 Idiophonics practicals', pp. 367-405"
      ],
      "status": "partly",
-     "interaction": "C-PATCH + C-PROJECT: build struck, rolled and scraped objects sharing material controls; code checks each control changes all three."
+     "interaction": "C-PATCH + C-PROJECT: build struck, rolled and scraped objects sharing material controls; code checks each control changes all three.",
+     "minutes": 60
     }
    ],
    "interactive": "Struck, rolled and scraped objects are shown as code-drawn models (C-MODEL) beside a C-PATCH canvas and spectrum view. The learner reads measured partials off a spectrum, builds them into a patch and adds strikers, friction or bounces. Code compares partial frequencies, decay times and bounce timing with the target and shows the gaps as numbers."
@@ -3038,7 +3248,8 @@
       "Farnell 2010, '3.1 Elementary Physics: Energy; Force; Pressure; Work; Systems; Power', pp. 9-10"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: work out power and pressure for three short problems; code computes the answers and checks yours."
+     "interaction": "C-READ + C-QUIZ: work out power and pressure for three short problems; code computes the answers and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.02",
@@ -3052,7 +3263,8 @@
       "Farnell 2010, '3.1 Energy Sources; Matter and Mass; Force, Distance, Acceleration; Displacement; Excitation', pp. 10-12"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-MODEL + C-QUIZ: strike a model with more or less force and name the exciter in examples; code checks answers."
+     "interaction": "C-READ + C-MODEL + C-QUIZ: strike a model with more or less force and name the exciter in examples; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.03",
@@ -3066,7 +3278,8 @@
       "Farnell 2010, '3.2 Materials', pp. 12-17"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-MODEL + C-QUIZ: change stiffness and density on a bar and predict the pitch change; code checks each prediction."
+     "interaction": "C-READ + C-MODEL + C-QUIZ: change stiffness and density on a bar and predict the pitch change; code checks each prediction.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.04",
@@ -3081,7 +3294,8 @@
       "Farnell 2010, '3.3 Waves', pp. 17-25"
      ],
      "status": "sourced",
-     "interaction": "C-WAVESIM + C-QUIZ: change speed and frequency and compute the wavelength; code checks each answer."
+     "interaction": "C-WAVESIM + C-QUIZ: change speed and frequency and compute the wavelength; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.05",
@@ -3095,7 +3309,8 @@
       "Farnell 2010, '3.4 Boundaries', pp. 25-30"
      ],
      "status": "sourced",
-     "interaction": "C-WAVESIM + C-QUIZ: change a string's ends and predict its modes; code computes them and checks yours."
+     "interaction": "C-WAVESIM + C-QUIZ: change a string's ends and predict its modes; code computes them and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.06",
@@ -3109,7 +3324,8 @@
       "Farnell 2010, '3.4 Visualising Sound Waves; Shape; Entropy and Heat; Loss and Damping', pp. 30-32"
      ],
      "status": "sourced",
-     "interaction": "C-MODEL + C-QUIZ: raise damping and predict the new decay time; code measures it and checks yours."
+     "interaction": "C-MODEL + C-QUIZ: raise damping and predict the new decay time; code measures it and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.07",
@@ -3123,7 +3339,8 @@
       "Farnell 2010, '3.5 Analogues', pp. 32-37"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-FLOW + C-QUIZ: label potential, flow, resistance and capacitance on an example system; code checks each label."
+     "interaction": "C-READ + C-FLOW + C-QUIZ: label potential, flow, resistance and capacitance on an example system; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.08",
@@ -3137,7 +3354,8 @@
       "Farnell 2010, '4.1 Oscillators: Frequency of a Spinning Object; Relaxation; Quantisation', pp. 39-43"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-MODEL + C-QUIZ: set a relaxation oscillator's fill rate and predict the click rate; code checks your answer."
+     "interaction": "C-READ + C-MODEL + C-QUIZ: set a relaxation oscillator's fill rate and predict the click rate; code checks your answer.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.09",
@@ -3151,7 +3369,8 @@
       "Farnell 2010, '4.2 Simple Harmonic Oscillators', pp. 43-48"
      ],
      "status": "sourced",
-     "interaction": "C-MODEL + C-QUIZ: compute the frequency of a mass on a spring, a pendulum and a circuit; code checks each within 2%."
+     "interaction": "C-MODEL + C-QUIZ: compute the frequency of a mass on a spring, a pendulum and a circuit; code checks each within 2%.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.10",
@@ -3165,7 +3384,8 @@
       "Farnell 2010, '4.3 Complex Harmonic Oscillators', pp. 48-51"
      ],
      "status": "sourced",
-     "interaction": "C-WAVESIM + C-QUIZ: compare string, bar and membrane overtones and say which are harmonic; code checks answers."
+     "interaction": "C-WAVESIM + C-QUIZ: compare string, bar and membrane overtones and say which are harmonic; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.11",
@@ -3179,7 +3399,8 @@
       "Farnell 2010, '4.4 Driven Oscillations and Resonance', pp. 51-53"
      ],
      "status": "sourced",
-     "interaction": "C-MODEL + C-QUIZ: drive an oscillator near its own frequency and predict where the peak is; code checks your answer."
+     "interaction": "C-MODEL + C-QUIZ: drive an oscillator near its own frequency and predict where the peak is; code checks your answer.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.12",
@@ -3193,7 +3414,8 @@
       "Farnell 2010, '5.1 Acoustic Systems; 5.2 Intensity and Attenuation', pp. 55-62"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: compute the level drop at double and four times the distance; code checks each answer."
+     "interaction": "C-READ + C-QUIZ: compute the level drop at double and four times the distance; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.13",
@@ -3207,7 +3429,8 @@
       "Farnell 2010, '5.3 Other Propagation Effects', pp. 62-70"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ROOM + C-QUIZ: match each outdoor effect to a drawn situation, including Doppler shifts; code checks each match."
+     "interaction": "C-READ + C-ROOM + C-QUIZ: match each outdoor effect to a drawn situation, including Doppler shifts; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.14",
@@ -3221,7 +3444,8 @@
       "Farnell 2010, '5.4 Turbulence; Reynolds Number; Sounds of Turbulence', pp. 70-71"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: say whether given flows are turbulent and what they sound like; code checks answers."
+     "interaction": "C-READ + C-QUIZ: say whether given flows are turbulent and what they sound like; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.15",
@@ -3235,7 +3459,8 @@
       "Farnell 2010, '5.4 Pipes; Radiation from Pipes and Horns; Helmholtz Oscillator', pp. 71-74"
      ],
      "status": "sourced",
-     "interaction": "C-WAVESIM + C-QUIZ: change a bottle's neck and volume and predict its Helmholtz pitch; code computes it and checks yours."
+     "interaction": "C-WAVESIM + C-QUIZ: change a bottle's neck and volume and predict its Helmholtz pitch; code computes it and checks yours.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.16",
@@ -3249,7 +3474,8 @@
       "Farnell 2010, '6.1 Granularity; Events and Flows; Gabor Limit; Hirsh Limit; Streaming', pp. 89-92"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: find where clicks blur into a flow and where you can still hear their order; code records your thresholds."
+     "interaction": "C-ABX + C-QUIZ: find where clicks blur into a flow and where you can still hear their order; code records your thresholds.",
+     "minutes": 10
     },
     {
      "id": "PROC.11.17",
@@ -3267,7 +3493,8 @@
       "Farnell 2010, '3-5 Physical Sound; Oscillations; Acoustics', pp. 9-74"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: pick an object, then choose its energy source, exciter, resonator, losses and radiation from lists; code checks each pick against valid answers."
+     "interaction": "C-FLOW + C-QUIZ: pick an object, then choose its energy source, exciter, resonator, losses and radiation from lists; code checks each pick against valid answers.",
+     "minutes": 15
     }
    ],
    "interactive": "Short reading cards (C-READ) each come with a code-drawn simulation (C-WAVESIM or C-MODEL) the learner can poke: change a mass, a length or a material and hear what happens. Each card ends with a quick check, such as predicting a frequency or labelling a figure. Code computes the right answers from the physics formulas, so feedback is exact."

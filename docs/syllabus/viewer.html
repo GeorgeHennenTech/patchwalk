@@ -32,6 +32,8 @@ details.unit>summary span{color:var(--dim);font-weight:400;font-size:13px}
 .lesson .ix{font-size:13px;margin:2px 0 6px;color:#cfe9ee}.cc{color:var(--cyan);font-weight:600;cursor:help}
 nav .grp{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin:12px 8px 4px}
 .app{color:var(--warn)}
+.mins{margin-left:.6em;font-size:.8em;color:var(--dim,#888);white-space:nowrap}
+.ttime{font-size:.85em;color:var(--dim,#888);margin:-.3em 0 .4em}
 .legend{columns:2;font-size:13px;color:var(--dim)}.legend b{color:var(--cyan)}
 .gaps{background:#2a1f2a;border:1px solid #4a3040;border-radius:10px;padding:8px 14px;margin:12px 0 28px;font-size:14px}
 .flash{outline:2px solid var(--accent);border-radius:6px}
@@ -45,7 +47,9 @@ nav .grp{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spac
 const DATA=/*DATA*/null;
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const index={};DATA.tracks.forEach(t=>t.units.forEach(u=>{index[u.id]={unit:u};u.lessons.forEach(l=>index[l.id]={lesson:l,unit:u})}));
-const c=DATA.counts;$("#counts").textContent=`${c.total} lessons · ${c.starts} places to start · ${c.sourced||0} sourced · ${c.partly||0} partly · ${c["needs-source"]||0} need a source`;
+const c=DATA.counts;$("#counts").textContent=`${c.total} lessons · ${c.starts} places to start · ${c.sourced||0} sourced · ${c.partly||0} partly · ${c["needs-source"]||0} need a source · about ${Math.round((c.minutes||0)/60).toLocaleString()} hours in all`;
+function hm(m){const h=Math.floor(m/60),r=m%60;return h&&r?`${h} h ${r} min`:h?`${h} h`:`${r} min`}
+function sumMin(ls){return ls.reduce((a,l)=>a+(l.minutes||0),0)}
 function nameOf(id){const x=index[id];if(!x)return id+" (missing)";return x.lesson?x.lesson.title:x.unit.title+" (whole unit)"}
 function chip(id,cls){return `<a class="chip ${cls}" data-go="${esc(id)}" title="${esc(nameOf(id))}">${esc(id)}</a>`}
 function codes(s){return esc(s).replace(/C-[A-Z]+/g,m=>`<span class="cc" title="${esc((DATA.components||{})[m]||"")}">${(DATA.components||{})[m]||m}</span>`)}
@@ -57,9 +61,9 @@ function render(){
   t.units.forEach(u=>{
    const ls=u.lessons.filter(l=>(!st||l.status===st)&&(!so||!(l.requires||[]).length)&&(!q||(l.title+" "+l.teaches+" "+(l.sources||[]).join(" ")+" "+(l.interaction||"")+" "+l.id).toLowerCase().includes(q)));
    if(!ls.length)return;n+=ls.length;
-   th+=`<details class="unit" id="${esc(u.id)}" ${q||so||st?"open":""}><summary>${esc(u.id)} ${esc(u.title)}<span>${ls.length} lessons</span></summary><p class="usum">${esc(u.summary)}</p>${u.interactive?`<div class="inter"><b>Interactive:</b> ${esc(u.interactive)}</div>`:""}`+
+   th+=`<details class="unit" id="${esc(u.id)}" ${q||so||st?"open":""}><summary>${esc(u.id)} ${esc(u.title)}<span>${ls.length} lessons · ${hm(sumMin(ls))}</span></summary><p class="usum">${esc(u.summary)}</p>${u.interactive?`<div class="inter"><b>Interactive:</b> ${esc(u.interactive)}</div>`:""}`+
    ls.map(l=>{const req=l.requires||[],un=(DATA.unlocks[l.id]||[]);
-    return `<div class="lesson" id="${esc(l.id)}"><div><span class="id">${esc(l.id)}</span><span class="t">${esc(l.title)}</span></div><div class="d">${esc(l.teaches)}</div>${l.interaction?`<div class="ix">▶ ${codes(l.interaction)}</div>`:""}${l.preset?`<div class="ix">Preset: ${esc(l.preset)}</div>`:""}${l.app?`<div class="ix app">In Patchwalk today: ${esc(l.app)}</div>`:""}
+    return `<div class="lesson" id="${esc(l.id)}"><div><span class="id">${esc(l.id)}</span><span class="t">${esc(l.title)}</span>${l.minutes?`<span class="mins" title="${esc(l.practice||"")}">${l.minutes} min${l.practice?" + daily practice":""}</span>`:""}</div><div class="d">${esc(l.teaches)}</div>${l.interaction?`<div class="ix">▶ ${codes(l.interaction)}</div>`:""}${l.preset?`<div class="ix">Preset: ${esc(l.preset)}</div>`:""}${l.app?`<div class="ix app">In Patchwalk today: ${esc(l.app)}</div>`:""}
     <div class="meta">${req.length?"First: "+req.map(r=>chip(r,"req")).join(""):'<span class="start">● A place to start</span>'}
     <span>· ${esc(l.does)}</span><span class="st-${esc(l.status)}">· ${esc(l.status)}</span>${l.built?"<span>· built</span>":""}
     ${un.length?`<span>· Unlocks ${un.length}</span>`:""}</div>
@@ -68,7 +72,7 @@ function render(){
   if(!n)return;
   if((DATA.groups||{})[t.track])navh+=`<div class="grp">${esc(DATA.groups[t.track])}</div>`;
   navh+=`<a href="#T-${t.track}"><b>${esc(t.title)}</b><span>${n}</span></a>`;
-  mh+=`<section class="track" id="T-${t.track}"><h2>${esc(t.title)}</h2><p>${esc(t.summary)}</p>${th}${!q&&!st&&!so&&(t.gaps||[]).length?`<div class="gaps"><b>Still needs a text:</b><ul>${t.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul></div>`:""}</section>`;
+  mh+=`<section class="track" id="T-${t.track}"><h2>${esc(t.title)}</h2><p class="ttime">About ${Math.round(t.units.reduce((a,u)=>a+sumMin(u.lessons),0)/60)} hours for one pass through every lesson</p><p>${esc(t.summary)}</p>${th}${!q&&!st&&!so&&(t.gaps||[]).length?`<div class="gaps"><b>Still needs a text:</b><ul>${t.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul></div>`:""}</section>`;
  });
  if(!q&&!st&&!so)mh+=`<section class="track" id="T-PIECES"><h2>The interactive pieces</h2><p>Every lesson is built from these reusable pieces. Diagrams are drawn by code and move with the sound; code does the scoring.</p><div class="legend">${Object.entries(DATA.components||{}).map(([k,v])=>`<div><b>${esc(v)}</b></div>`).join("")}</div></section>`;
  navh+=`<div class="grp">Reference</div><a href="#T-PIECES"><b>The interactive pieces</b></a>`;

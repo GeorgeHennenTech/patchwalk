@@ -22,7 +22,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-FLOW + C-QUIZ: read the tour, then label each block of the synth diagram; code marks every label.",
-     "app": "differs: Osc A, B and C, sub, noise and two filters exist; the main oscillators are wavetable only, with no Multisample, Sample, Granular or Spectral kind"
+     "app": "differs: Osc A, B and C, sub, noise and two filters exist; the main oscillators are wavetable only, with no Multisample, Sample, Granular or Spectral kind",
+     "minutes": 10
     },
     {
      "id": "SERUM.1.02",
@@ -37,7 +38,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: play three notes from the on-screen keys and three from a MIDI or computer keyboard; code counts the notes received.",
-     "app": "differs: on-screen keys, computer keys and a MIDI keyboard work; the keys do not light for clip or arpeggiator notes"
+     "app": "differs: on-screen keys, computer keys and a MIDI keyboard work; the keys do not light for clip or arpeggiator notes",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.1.03",
@@ -52,7 +55,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: load a named preset, step to the next two with the arrows, then preview one; code checks which preset is loaded.",
-     "app": "not built yet (no preset loading or browser in the practice synth; lessons have \"hear it first\" demos)"
+     "app": "not built yet (no preset loading or browser in the practice synth; lessons have \"hear it first\" demos)",
+     "minutes": 15
     },
     {
      "id": "SERUM.1.04",
@@ -67,7 +71,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK: change four controls, then reset everything to the starting state; code compares every setting with the default.",
-     "app": "differs: each lesson has its own start state; there is no Init Preset button"
+     "app": "differs: each lesson has its own start state; there is no Init Preset button",
+     "minutes": 15
     },
     {
      "id": "SERUM.1.05",
@@ -82,7 +87,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: save a sound with a name, artist and description, then reload it; code compares the reloaded settings with the saved ones.",
-     "app": "not built yet (no saving, metadata or embedding)"
+     "app": "not built yet (no saving, metadata or embedding)",
+     "minutes": 15
     },
     {
      "id": "SERUM.1.06",
@@ -98,7 +104,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-STUDIO: play a chord, drag its render onto an audio track; code checks the clip length and pitch match the chord played.",
-     "app": "not built yet (no export of the last note)"
+     "app": "not built yet (no export of the last note)",
+     "minutes": 20
     },
     {
      "id": "SERUM.1.07",
@@ -113,7 +120,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK: set a cutoff to an exact target by dragging, then another by typing; code checks each value is within a small tolerance.",
-     "app": "differs: drag and Shift for fine moves exist; no scroll-wheel setting and no typed values (double-click resets instead)"
+     "app": "differs: drag and Shift for fine moves exist; no scroll-wheel setting and no typed values (double-click resets instead)",
+     "minutes": 15
     },
     {
      "id": "SERUM.1.08",
@@ -129,7 +137,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: hover a modulated knob and name its sources, then reset and bypass from the menu; code checks the routes changed.",
-     "app": "differs: reset by double-click exists; no tooltip listing sources and no knob right-click menu"
+     "app": "differs: reset by double-click exists; no tooltip listing sources and no knob right-click menu",
+     "minutes": 15
     },
     {
      "id": "SERUM.1.09",
@@ -145,7 +154,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: learn a hardware knob onto the cutoff, then lock the main volume and load a preset; code checks both survived.",
-     "app": "not built yet (no MIDI Learn, MIDI maps or Lock Parameter)"
+     "app": "not built yet (no MIDI Learn, MIDI maps or Lock Parameter)",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.1.10",
@@ -161,7 +172,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER: make three changes, undo two, redo one, then set the main level under a target peak; code checks state and meter.",
-     "app": "differs: main volume with a meter exists; no undo or redo"
+     "app": "differs: main volume with a meter exists; no undo or redo",
+     "minutes": 20
     },
     {
      "id": "SERUM.1.11",
@@ -176,7 +188,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK: switch Osc B on, Filter 1 on, then step the filter type twice with the arrows; code reads which modules and types are active.",
-     "app": "differs: on/off switches exist for oscillators and filters; type menus have no arrow stepping noted in the gap docs"
+     "app": "differs: on/off switches exist for oscillators and filters; type menus have no arrow stepping noted in the gap docs",
+     "minutes": 15
     },
     {
      "id": "SERUM.1.12",
@@ -192,7 +205,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: tune to a target interval with OCT and SEM, then make a one-octave siren by modulating CRS; code measures both.",
-     "app": "differs: OCT, SEM and FIN exist; no CRS knob (a wide-pitch target exists on Osc A only) and no global tuning target"
+     "app": "differs: OCT, SEM and FIN exist; no CRS knob (a wide-pitch target exists on Osc A only) and no global tuning target",
+     "minutes": 20
     },
     {
      "id": "SERUM.1.13",
@@ -208,7 +222,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: set Osc B to the third harmonic, then to a 2:1 ratio of Osc A; code measures the resulting frequency ratio.",
-     "app": "not built yet (semitones only)"
+     "app": "not built yet (semitones only)",
+     "minutes": 20
     },
     {
      "id": "SERUM.1.14",
@@ -224,7 +239,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW: send the sub Direct, Osc A to Filter 1 and Osc B half to each filter; code reads the routing and the signal-flow diagram.",
-     "app": "differs: Filter 1 can feed Filter 2 or run beside it; no per-source Filter/Main/Direct/None, filter balance knob or busses"
+     "app": "differs: Filter 1 can feed Filter 2 or run beside it; no per-source Filter/Main/Direct/None, filter balance knob or busses",
+     "minutes": 20
     },
     {
      "id": "SERUM.1.15",
@@ -240,7 +256,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW: copy Osc A with its modulation onto Osc B, then reset Osc A; code compares settings and routes of both.",
-     "app": "not built yet (no Lock Module, Init Module, copy, paste or swap)"
+     "app": "not built yet (no Lock Module, Init Module, copy, paste or swap)",
+     "minutes": 20
     },
     {
      "id": "SERUM.1.16",
@@ -256,7 +273,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-SPECTRUM: turn tracking off on one oscillator and play up the keys; code checks its pitch stays fixed.",
-     "app": "differs: a fixed-pitch setting exists for early lessons but not as a general switch; no pitch bend tracking option"
+     "app": "differs: a fixed-pitch setting exists for early lessons but not as a general switch; no pitch bend tracking option",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.1.17",
@@ -274,7 +293,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ + C-REVIEW: complete five timed tasks (type a value, route, reset, copy, undo); code checks each final state.",
-     "app": "differs: only the built tasks are asked; the rest are shown as Serum-only questions"
+     "app": "differs: only the built tasks are asked; the rest are shown as Serum-only questions",
+     "minutes": 15
     }
    ]
   },
@@ -299,7 +319,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-SCOPE + C-QUIZ: step through a table frame by frame and answer how many frames and points it holds; code marks the answers.",
-     "app": "differs: three small built-in tables (4 to 7 frames, 64 harmonics) instead of tables of up to 256 frames"
+     "app": "differs: three small built-in tables (4 to 7 frames, 64 harmonics) instead of tables of up to 256 frames",
+     "minutes": 10
     },
     {
      "id": "SERUM.2.02",
@@ -314,7 +335,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: switch views, read the frame number at a set position, then pick a named table; code checks view, table and answer.",
-     "app": "differs: the 2D picture exists; no 3D view, frame number, table loading or editor button"
+     "app": "differs: the 2D picture exists; no 3D view, frame number, table loading or editor button",
+     "minutes": 15
     },
     {
      "id": "SERUM.2.03",
@@ -330,7 +352,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-MATCH: sweep WT POS to match a hidden frame, then compare stepped and smooth sweeps by ear; code scores the spectrum.",
-     "app": "differs: position always blends smoothly (no stepped choice); only the built-in tables"
+     "app": "differs: position always blends smoothly (no stepped choice); only the built-in tables",
+     "minutes": 25
     },
     {
      "id": "SERUM.2.04",
@@ -346,7 +369,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: set PHASE so a fast-attack sine starts without a click; code checks the first sample sits near zero.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.05",
@@ -362,7 +386,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE + C-ABX: recreate the zap with eight voices, then remove it with RAND; code compares onsets across repeated notes.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 25
     },
     {
      "id": "SERUM.2.06",
@@ -378,7 +403,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE + C-QUIZ: play overlapping notes under each phase-memory option and predict the onset; code checks predictions against the scope.",
-     "app": "differs: only the \"All Voices\" behaviour; no Phase Legato, Contiguous or Per Voice"
+     "app": "differs: only the \"All Voices\" behaviour; no Phase Legato, Contiguous or Per Voice",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.07",
@@ -394,7 +420,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER: raise unison from one to sixteen voices; code checks the level stays within a small range and shows the voice count.",
-     "app": "differs: up to 7 voices; level compensation not checked in our engine"
+     "app": "differs: up to 7 voices; level compensation not checked in our engine",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.08",
@@ -410,7 +437,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-ABX: name each spacing mode by ear, then set RANGE to a target spread; code measures the voice pitches.",
-     "app": "differs: one spacing and no RANGE control"
+     "app": "differs: one spacing and no RANGE control",
+     "minutes": 25
     },
     {
      "id": "SERUM.2.09",
@@ -426,7 +454,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: pick the stack setting that matches a hidden target; code compares the octave and fifth peaks in the spectrum.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.10",
@@ -442,7 +471,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER: set width to a target stereo correlation, then blend to a target centre level; code reads correlation and level.",
-     "app": "differs: WIDTH exists (our Spread); no BLEND"
+     "app": "differs: WIDTH exists (our Spread); no BLEND",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.11",
@@ -459,7 +489,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-MATCH: spread WT POS across voices to match a thicker target; code compares the spectrum spread.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 25
     },
     {
      "id": "SERUM.2.12",
@@ -475,7 +506,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: step through three warp modes and set each to a target depth; code reads mode and amount.",
-     "app": "differs: one warp slot with a handful of modes; the picture bends live"
+     "app": "differs: one warp slot with a handful of modes; the picture bends live",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.13",
@@ -491,7 +523,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-MATCH: sweep Sync to a target harmonic peak, then soften it; code compares the spectrum.",
-     "app": "differs: Sync exists; no soft-sync fader"
+     "app": "differs: Sync exists; no soft-sync fader",
+     "minutes": 25
     },
     {
      "id": "SERUM.2.14",
@@ -507,7 +540,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE + C-QUIZ: match four scope traces to Bend, PWM, Asym + and Asym -; code marks each and checks your square PWM sweep.",
-     "app": "differs: our Bend acts like Asym + and our Squeeze is close to PWM; Bend +/-, Asym - and Asym +/- missing"
+     "app": "differs: our Bend acts like Asym + and our Squeeze is close to PWM; Bend +/-, Asym - and Asym +/- missing",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.15",
@@ -523,7 +557,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: set Flip to a target point and compare Mirror on and off; code reads the scope and the octave peak.",
-     "app": "differs: Mirror matches; Flip is our own version, not checked against Serum's rule"
+     "app": "differs: Mirror matches; Flip is our own version, not checked against Serum's rule",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.16",
@@ -539,7 +574,8 @@
      ],
      "status": "sourced",
      "interaction": "C-CURVE + C-RACK + C-SPECTRUM: draw a remap curve to match a target wave; code compares the scope trace and spectrum.",
-     "app": "not built yet (no Remap 1 to 4)"
+     "app": "not built yet (no Remap 1 to 4)",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.17",
@@ -556,7 +592,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: set Odd/Even to remove even harmonics, then Quantize to a target step count; code checks the harmonic list.",
-     "app": "differs: our \"Steps\" is close to Quantize; no Odd/Even"
+     "app": "differs: our \"Steps\" is close to Quantize; no Odd/Even",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.18",
@@ -572,7 +609,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: low-pass Osc A while Osc B stays bright; code checks only Osc A's top harmonics fell.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.19",
@@ -589,7 +627,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-ABX: rank five distortion warps by added harmonics, then match one by ear; code checks the ranking against measurement.",
-     "app": "differs: none of these in the oscillator; soft and hard clip exist only as effects"
+     "app": "differs: none of these in the oscillator; soft and hard clip exist only as effects",
+     "minutes": 25
     },
     {
      "id": "SERUM.2.20",
@@ -606,7 +645,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: match a target trace with a fold or shaper and a depth; code compares scope and spectrum.",
-     "app": "differs: none in the oscillator; fold exists only as an effect"
+     "app": "differs: none in the oscillator; fold exists only as an effect",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.21",
@@ -623,7 +663,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-MATCH: set FM from Osc B to a target brightness with B silent; code checks the sidebands and B's level.",
-     "app": "differs: FM from Osc B only, and only on Osc A"
+     "app": "differs: FM from Osc B only, and only on Osc A",
+     "minutes": 25
     },
     {
      "id": "SERUM.2.22",
@@ -639,7 +680,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-ABX: name the FM type of three heavy-FM tones by ear; code checks answers and shows each spectrum.",
-     "app": "differs: not confirmed which of the three our FM matches; no Exp type"
+     "app": "differs: not confirmed which of the three our FM matches; no Exp type",
+     "minutes": 25
     },
     {
      "id": "SERUM.2.23",
@@ -656,7 +698,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: compare FM and PD at equal depth and say which kept the pitch steadier; code measures both.",
-     "app": "not built yet (no PD warps)"
+     "app": "not built yet (no PD warps)",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.24",
@@ -673,7 +716,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: set AM, then RM, from Osc B and mark which keeps the original note; code checks the spectrum peaks.",
-     "app": "differs: ring from Osc B on Osc A only; no AM"
+     "app": "differs: ring from Osc B on Osc A only; no AM",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.25",
@@ -689,7 +733,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-MATCH: pair two warps to match a target, then swap them and say what changed; code compares both spectra.",
-     "app": "differs: one warp slot; no Swap Warps"
+     "app": "differs: one warp slot; no Swap Warps",
+     "minutes": 25
     },
     {
      "id": "SERUM.2.26",
@@ -705,7 +750,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER: pan Osc A and B to a brief and balance them under a peak ceiling; code reads pan positions and meter.",
-     "app": "matches (pan and level on Osc A, B and C)"
+     "app": "matches (pan and level on Osc A, B and C)",
+     "minutes": 20
     },
     {
      "id": "SERUM.2.27",
@@ -724,7 +770,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-MATCH + C-REVIEW: rebuild four hidden sounds from built controls; code scores spectrum and stereo match for each.",
-     "app": "differs: targets use only built controls (Sync, Bend, Squeeze, Mirror, FM and ring from B)"
+     "app": "differs: targets use only built controls (Sync, Bend, Squeeze, Mirror, FM and ring from B)",
+     "minutes": 15
     }
    ]
   },
@@ -749,7 +796,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: read the card, then predict which recording a soft low note and a hard high note will use; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.3.02",
@@ -764,7 +812,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-QUIZ: load an instrument, play soft and hard, and name the zone each used; code compares with the lit zone.",
-     "app": "not built yet (no Multisample mode or SFZ loading)"
+     "app": "not built yet (no Multisample mode or SFZ loading)",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.3.03",
@@ -780,7 +830,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE + C-SCOPE: override the envelope to a target shape with a synced delay; code compares the level trace.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.3.04",
@@ -796,7 +847,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-METER: set velocity tracking so soft and hard notes differ by a target level; code measures both.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.3.05",
@@ -811,7 +864,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-ABX: sweep TIMBRE on one held note and pick the brighter setting; code checks which zone played.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 25
     },
     {
      "id": "SERUM.3.06",
@@ -827,7 +881,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER + C-SPECTRUM: thicken a multisample with unison and a warp to a brief; code checks voice count, width and spectrum.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.3.07",
@@ -843,7 +898,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: convert one played note to a sample and then to a table; code checks the oscillator kind at each step.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.3.08",
@@ -860,7 +916,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-REVIEW: answer zone, envelope and timbre questions from pictures and sounds; code marks each answer.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     }
    ]
   },
@@ -884,7 +941,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: load your own short recording and play it across the keys; code checks a sample is loaded and playing.",
-     "app": "not built yet (the practice synth cannot play recordings)"
+     "app": "not built yet (the practice synth cannot play recordings)",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.4.02",
@@ -900,7 +959,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: rename three files so each plays at its true pitch on its root key; code checks the detected root notes.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.4.03",
@@ -916,7 +976,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: trim a recording to one word with the markers; code checks start and end against the target.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.4.04",
@@ -932,7 +993,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: set snap to zero and place a start with no click; code checks the start sample is a zero crossing.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.4.05",
@@ -950,7 +1012,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER: fade, normalise and reverse a clip to a brief, then reload; code checks peak level, direction and restored file.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.4.06",
@@ -966,7 +1029,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: set the threshold so a drum loop gives one slice per hit; code counts slices against the hits.",
-     "app": "not built yet (no slicing)"
+     "app": "not built yet (no slicing)",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.4.07",
@@ -982,7 +1047,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK: add, move and remove slices to match a target set; code compares slice positions within a small tolerance.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.4.08",
@@ -998,7 +1064,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-QUIZ: set root note and single-slice play to a brief, then predict what a key plays; code checks settings and answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.4.09",
@@ -1014,7 +1082,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-ROLL: send slices to a clip and check the notes start at the root; code reads the clip notes.",
-     "app": "not built yet (no clip player)"
+     "app": "not built yet (no clip player)",
+     "minutes": 20
     },
     {
      "id": "SERUM.4.10",
@@ -1030,7 +1099,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE + C-QUIZ: hear four held notes and name each loop mode; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.4.11",
@@ -1045,7 +1115,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: set a loop by typing LS and LE, then link its length and move it; code checks marker values.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.4.12",
@@ -1061,7 +1132,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: raise the loop crossfade until the join is smooth; code measures the jump at the join.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.4.13",
@@ -1078,7 +1150,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-STUDIO: fit a one-bar loop to the project tempo with sample length to BPM; code checks loop length against tempo.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.4.14",
@@ -1094,7 +1167,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER: add four voices with a span offset to a brief; code checks voice count, offsets and width.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.4.15",
@@ -1111,7 +1185,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: warp a sample, then switch it to a wavetable and sweep position; code checks the oscillator kind and spectrum.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.4.16",
@@ -1129,7 +1204,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-ROLL: slice a loop, play a new four-bar pattern and check it runs click-free at tempo; code checks slices, tempo and clicks.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     }
    ]
   },
@@ -1154,7 +1230,8 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-RACK: load a recording into the cloud and set start and end; code checks the sample and markers.",
-     "app": "not built yet (no granular oscillator)"
+     "app": "not built yet (no granular oscillator)",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.02",
@@ -1171,7 +1248,8 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-SPECTRO: freeze one moment, then stretch a phrase to twice its length; code measures position speed.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.03",
@@ -1186,7 +1264,9 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-PIANO: switch key tracking on and play two octaves; code checks the scan speed doubled.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.5.04",
@@ -1202,7 +1282,8 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-SCOPE: set a beat-synced density and a grain ceiling to a brief; code counts grain onsets per beat.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.05",
@@ -1218,7 +1299,8 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-SCOPE: set length as a percentage so grains just overlap; code measures grain length against spacing.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.06",
@@ -1234,7 +1316,8 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-CURVE + C-SCOPE: set amount and skew to match a target grain shape; code compares the measured grain envelope.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.07",
@@ -1249,7 +1332,8 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-ABX + C-QUIZ: match four grain sounds to their window shapes; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.08",
@@ -1267,7 +1351,8 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-METER + C-SPECTRO: add pan and pitch scatter to a brief; code measures stereo spread and pitch spread.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.09",
@@ -1283,7 +1368,8 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-SCOPE: turn loop grains on and set a crossfade; code checks grains stay inside the loop.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.10",
@@ -1299,7 +1385,8 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-FLOW: drag an LFO onto the dot and set its height to density; code checks both routes move.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.11",
@@ -1315,7 +1402,8 @@
      ],
      "status": "sourced",
      "interaction": "C-GRAIN + C-SCOPE + C-QUIZ: compare Together and Even spawn patterns and predict the onset picture; code checks onsets.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.12",
@@ -1331,7 +1419,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: warp the cloud, then switch it to a wavetable; code checks the oscillator kind and spectrum.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.5.13",
@@ -1349,7 +1438,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-GRAIN: build three textures to brief; code checks scan, density and scatter for each; you judge which works musically.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     }
    ]
   },
@@ -1375,7 +1465,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRO: load a recording and play it two octaves apart at the same speed; code checks length stays the same.",
-     "app": "not built yet (no spectral oscillator; we have a spectrogram view only)"
+     "app": "not built yet (no spectral oscillator; we have a spectrogram view only)",
+     "minutes": 20
     },
     {
      "id": "SERUM.6.02",
@@ -1391,7 +1482,8 @@
      ],
      "status": "sourced",
      "interaction": "C-SPECTRO + C-QUIZ: zoom to a marked band and point to where the hit and the tail are; code marks your clicks.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.6.03",
@@ -1408,7 +1500,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: set the limits to a target band, then sweep the low one with an LFO; code measures the band edges.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.6.04",
@@ -1424,7 +1517,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRO: set a loop with crossfade and then switch to manual; code checks loop markers and mode.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.6.05",
@@ -1440,7 +1534,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-STUDIO + C-PIANO: fit a loop to tempo, then play it a fifth up; code checks length and pitch.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.6.06",
@@ -1457,7 +1553,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE + C-ABX: stretch a drum loop with and without transients; code measures attack sharpness.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 25
     },
     {
      "id": "SERUM.6.07",
@@ -1473,7 +1570,8 @@
      ],
      "status": "sourced",
      "interaction": "C-CURVE + C-SPECTRUM: draw a filter curve to match a target response; code compares the output spectrum.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.6.08",
@@ -1488,7 +1586,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: use a wavetable as the filter and set mix to half; code checks filter source and wet level.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.6.09",
@@ -1505,7 +1604,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW: route an envelope to the dot with its height on the high limit; code checks the limit moves.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.6.10",
@@ -1521,7 +1621,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER + C-SPECTRUM: add unison with a span offset, then switch to a wavetable; code checks width and oscillator kind.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.6.11",
@@ -1539,7 +1640,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-REVIEW: pick the mode and the control for eight jobs; code marks each choice against the guide.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     }
    ]
   },
@@ -1563,7 +1665,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: set the sub two octaves under Osc A; code checks the sub's peak sits at a quarter of the frequency.",
-     "app": "differs: OCT -1 and -2 only; no CRS"
+     "app": "differs: OCT -1 and -2 only; no CRS",
+     "minutes": 20
     },
     {
      "id": "SERUM.7.02",
@@ -1580,7 +1683,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-ABX: rank the sub shapes by added harmonics, then pick one for a brief; code checks the ranking.",
-     "app": "differs: sine only"
+     "app": "differs: sine only",
+     "minutes": 25
     },
     {
      "id": "SERUM.7.03",
@@ -1596,7 +1700,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: choose a start phase so the sub starts at zero, then set its level; code checks first sample and meter.",
-     "app": "differs: pan and level exist; no PHASE or Contiguous"
+     "app": "differs: pan and level exist; no PHASE or Contiguous",
+     "minutes": 20
     },
     {
      "id": "SERUM.7.04",
@@ -1612,7 +1717,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-METER: match a hidden noise by colour, width and filter; code compares slope and correlation.",
-     "app": "differs: white and pink only; no brown, Geiger, STEREO or FILTER"
+     "app": "differs: white and pink only; no brown, Geiger, STEREO or FILTER",
+     "minutes": 20
     },
     {
      "id": "SERUM.7.05",
@@ -1628,7 +1734,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: load a mono recording as noise and answer why mono beats stereo here; code checks the file and answer.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.7.06",
@@ -1644,7 +1751,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: set one-shot with random start and play a chord; code checks each note's noise differs.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.7.07",
@@ -1659,7 +1767,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-SPECTRUM: switch key tracking on and play an octave; code checks the noise spectrum shifts by an octave.",
-     "app": "differs: pan and level exist; no PITCH, FINE or key tracking"
+     "app": "differs: pan and level exist; no PITCH, FINE or key tracking",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.7.08",
@@ -1676,7 +1786,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: set FM from the sub with the sub silent; code checks sidebands appear and the sub level is zero.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.7.09",
@@ -1693,7 +1804,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-METER + C-SPECTRUM: add sub and noise to a pluck; code checks low-end level, click length and peak; you judge the balance.",
-     "app": "differs: done with sine sub and plain noise until shapes and one-shot are built"
+     "app": "differs: done with sine sub and plain noise until shapes and one-shot are built",
+     "minutes": 60
     }
    ]
   },
@@ -1717,7 +1829,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW: send only Osc A to filter 1 and the noise to filter 2; code reads the routing and checks the flow diagram matches.",
-     "app": "differs: Filter 2 exists (simpler); the S/A/B/C/N switches are not built, so every source goes through filter 1"
+     "app": "differs: Filter 2 exists (simpler); the S/A/B/C/N switches are not built, so every source goes through filter 1",
+     "minutes": 20
     },
     {
      "id": "SERUM.8.02",
@@ -1734,7 +1847,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE + C-SPECTRUM: set a type and slope to match a target curve; code compares the measured response within 3 dB.",
-     "app": "differs: low, high, band and notch at 12 and 24 dB only; no 6 or 18 dB, no peak, no ladder (MG) type"
+     "app": "differs: low, high, band and notch at 12 and 24 dB only; no 6 or 18 dB, no peak, no ladder (MG) type",
+     "minutes": 20
     },
     {
      "id": "SERUM.8.03",
@@ -1751,7 +1865,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: name the Var job for five types, then raise FAT on a resonant sweep; code checks answers and the lower resonant peak.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.8.04",
@@ -1766,7 +1881,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE: set a dual low-plus-band type with Var to a second peak, then morph low to high; code compares curves to targets.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.8.05",
@@ -1784,7 +1900,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: tune a comb type so its peaks land on a target note; code checks the peak spacing in the spectrum.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.8.06",
@@ -1801,7 +1918,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-ABX: read each type's job, then match six short recordings to their type; code scores the matches.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.8.07",
@@ -1817,7 +1935,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: sweep a vowel filter's cutoff through three target vowels; code checks the formant peaks at each stop.",
-     "app": "differs: filter 1 has vowel types of our own design (not Formant-I/II/III); notch exists; distorted comb and scream types not built"
+     "app": "differs: filter 1 has vowel types of our own design (not Formant-I/II/III); notch exists; distorted comb and scream types not built",
+     "minutes": 20
     },
     {
      "id": "SERUM.8.08",
@@ -1834,7 +1953,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-ABX: read each model's job, then pick which of two recordings used the dirty ladder; code scores the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.8.09",
@@ -1851,7 +1971,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE + C-QUIZ: cycle the three views on an all-pass and a low-pass, then answer which view shows the change; code marks it.",
-     "app": "differs: response curve with the live spectrum is built; the phase view is not"
+     "app": "differs: response curve with the live spectrum is built; the phase view is not",
+     "minutes": 20
     },
     {
      "id": "SERUM.8.10",
@@ -1868,7 +1989,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE + C-SPECTRUM: drag the display to a target point, then key-track so brightness stays even over three octaves; code measures it.",
-     "app": "differs: dragging and resonance are built; key tracking is an amount, not Serum's octave-for-octave switch, and does not follow glide"
+     "app": "differs: dragging and resonance are built; key tracking is an amount, not Serum's octave-for-octave switch, and does not follow glide",
+     "minutes": 20
     },
     {
      "id": "SERUM.8.11",
@@ -1884,7 +2006,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: raise drive and measure the added harmonics, then compare Clean Mode; code checks the harmonic levels differ.",
-     "app": "differs: DRIVE is built; Clean Mode is not"
+     "app": "differs: DRIVE is built; Clean Mode is not",
+     "minutes": 20
     },
     {
      "id": "SERUM.8.12",
@@ -1900,7 +2023,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-METER: turn PAN until left is brighter than right by a target amount; code compares the two channel spectra.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.8.13",
@@ -1919,7 +2043,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-ABX: eight recordings and three job descriptions; name the family for each; code scores and sends misses to review.",
-     "app": "differs: only our own filter types can be played live; the rest are recordings"
+     "app": "differs: only our own filter types can be played live; the rest are recordings",
+     "minutes": 15
     }
    ]
   },
@@ -1943,7 +2068,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW: switch on Osc B and the noise from the mixer headers; code checks both are on everywhere in the patch.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.9.02",
@@ -1958,7 +2084,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: swap A and B, then copy A to C without modulation; code compares the oscillator settings and the matrix.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.9.03",
@@ -1974,7 +2101,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW: route a saw to the filters, the sub to Direct and the noise to None; code reads the routes and checks the diagram.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.9.04",
@@ -1990,7 +2118,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: turn the envelope button off on a drone source and see it carry on after release; code measures the tail length.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.9.05",
@@ -2007,7 +2136,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW: send two oscillators to one reverb bus at different amounts; code checks the send levels within 1 dB.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.9.06",
@@ -2024,7 +2154,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER: pan two midrange oscillators apart and set levels to a target balance; code reads pan and RMS per channel.",
-     "app": "differs: level and pan exist on each oscillator (A, B, C, sub, noise), not on a mixer page"
+     "app": "differs: level and pan exist on each oscillator (A, B, C, sub, noise), not on a mixer page",
+     "minutes": 20
     },
     {
      "id": "SERUM.9.07",
@@ -2040,7 +2171,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW: chain filter 1 into filter 2, then send filter 2 to BUS 1; code reads the routes from the patch.",
-     "app": "differs: filter 1 into filter 2, or side by side, is built; filter channels with pan, mix, level and sends are not"
+     "app": "differs: filter 1 into filter 2, or side by side, is built; filter channels with pan, mix, level and sends are not",
+     "minutes": 20
     },
     {
      "id": "SERUM.9.08",
@@ -2055,7 +2187,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW + C-METER: route BUS 1 into BUS 2, bypass the main chain, then balance main and direct; code checks routes and levels.",
-     "app": "differs: one main volume only; no busses, direct output or bypass from a mixer"
+     "app": "differs: one main volume only; no busses, direct output or bypass from a mixer",
+     "minutes": 20
     },
     {
      "id": "SERUM.9.09",
@@ -2073,7 +2206,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-METER: build the split, sweep the filter, and keep sub level steady; code measures the low band within 1 dB.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     }
    ]
   },
@@ -2097,7 +2231,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW + C-QUIZ: show which rack a bus-sent oscillator passes through; code marks the label-the-diagram check.",
-     "app": "differs: one rack with a fixed set of effects; no BUS racks"
+     "app": "differs: one rack with a fixed set of effects; no BUS racks",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.02",
@@ -2113,7 +2248,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW: build a three-module chain from empty; code reads the chain order and checks each module is present.",
-     "app": "differs: the effects are a fixed set switched on and off; no empty rack or rack presets"
+     "app": "differs: the effects are a fixed set switched on and off; no empty rack or rack presets",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.03",
@@ -2128,7 +2264,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-ABX: swap distortion and reverb order and hear the change; code checks the order and the learner's ABX answer.",
-     "app": "differs: reordering with arrow buttons and on/off are built; no dragging, copying, bypass-all or removing"
+     "app": "differs: reordering with arrow buttons and on/off are built; no dragging, copying, bypass-all or removing",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.04",
@@ -2144,7 +2281,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: copy the MAIN rack to BUS 1, then lock it; code reads both racks and the lock state.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.10.05",
@@ -2161,7 +2299,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: put an envelope on delay mix and play a chord; code shows the restart on each note and checks the quiz answer.",
-     "app": "differs: effects can be modulated on the slow path only (20 ms steps, following one note)"
+     "app": "differs: effects can be modulated on the slow path only (20 ms steps, following one note)",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.06",
@@ -2177,7 +2316,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: shift a tone so its harmonics stop being evenly spaced; code checks the partial spacing changed by the target Hz.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.07",
@@ -2193,7 +2333,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-MATCH: match a target chorus by setting delays, depth and filter; code compares spectrum and modulation rate.",
-     "app": "differs: RATE, DEPTH and MIX only; no BPM, delay times, feedback or filter"
+     "app": "differs: RATE, DEPTH and MIX only; no BPM, delay times, feedback or filter",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.08",
@@ -2210,7 +2351,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-COMP + C-METER: hit a target gain reduction, then switch to Limit and hold peaks under a ceiling; code reads both meters.",
-     "app": "differs: THRESH, RATIO, ATTACK, RELEASE and GAIN are built; no Limit mode or MIX"
+     "app": "differs: THRESH, RATIO, ATTACK, RELEASE and GAIN are built; no Limit mode or MIX",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.09",
@@ -2227,7 +2369,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-COMP + C-SPECTRUM: set crossovers, then duck only the low band on each beat; code measures the low band dipping.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.10",
@@ -2244,7 +2387,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRO: shorten and darken an impulse to a target decay; code measures decay time and high-frequency fall.",
-     "app": "differs: our reverb convolves generated noise; no loading, choosing or shaping an impulse"
+     "app": "differs: our reverb convolves generated noise; no loading, choosing or shaping an impulse",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.11",
@@ -2262,7 +2406,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: set a dotted ping-pong delay with a band filter; code measures echo times and side alternation.",
-     "app": "differs: time in ms or beats, FEEDBACK and MIX are built; no modes, triplet or dotted offsets, or filter"
+     "app": "differs: time in ms or beats, FEEDBACK and MIX are built; no modes, triplet or dotted offsets, or filter",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.12",
@@ -2279,7 +2424,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: compare a pre- and post-filtered distortion on one bass; code checks where the new harmonics sit.",
-     "app": "differs: four types (soft clip, hard clip, fold, crush); no pre/post filter; our crush reduces levels, not sample rate"
+     "app": "differs: four types (soft clip, hard clip, fold, crush); no pre/post filter; our crush reduces levels, not sample rate",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.13",
@@ -2296,7 +2442,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE + C-SPECTRUM: draw an uneven curve that raises the second harmonic to a target level; code measures it.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.14",
@@ -2312,7 +2459,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-EQ: match a target curve with the two switchable bands; code compares curves within 1.5 dB.",
-     "app": "differs: low shelf, moving mid and high shelf; no type switches and no Q"
+     "app": "differs: low shelf, moving mid and high shelf; no type switches and no Q",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.15",
@@ -2329,7 +2477,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE: put an envelope on the effect filter and play a chord; code checks the sweep restarts per note.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.16",
@@ -2346,7 +2495,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRO: set phaser poles and stereo phase so notches move opposite ways left and right; code checks both channels.",
-     "app": "differs: simple flanger and phaser exist; not all of these controls"
+     "app": "differs: simple flanger and phaser exist; not all of these controls",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.17",
@@ -2363,7 +2513,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER: widen a mono lead to a target correlation with Dimension; code reads the correlation meter.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.18",
@@ -2381,7 +2532,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRO: set pre-delay and damping to a target; code measures the gap before the tail and how fast the highs fall.",
-     "app": "differs: SIZE and MIX only"
+     "app": "differs: SIZE and MIX only",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.19",
@@ -2396,7 +2548,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-ABX: read the extra controls, then match three tails to their type; code scores the matches.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.20",
@@ -2412,7 +2565,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW + C-SPECTRUM: distort only above a split; code checks the low band is unchanged within 1 dB.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.21",
@@ -2428,7 +2582,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER: add reverb to the sides only; code checks the middle stays dry and correlation stays above target.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.22",
@@ -2445,7 +2600,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-METER: make the bass mono below 120 Hz on a wide patch; code checks low-band correlation reaches 1.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.10.23",
@@ -2463,7 +2619,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-FLOW: put modules in order and pick racks for three briefs; code marks the orders and routing.",
-     "app": "differs: only the effects we have can be heard; the others are diagrams"
+     "app": "differs: only the effects we have can be heard; the others are diagrams",
+     "minutes": 15
     }
    ]
   },
@@ -2486,7 +2643,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE + C-SCOPE: shape ENV 3 to a target, with ENV 1 shown faintly behind; code compares the measured envelope.",
-     "app": "differs: ENV 1 and ENV 2 only; ENV 1 shapes level but cannot be a source"
+     "app": "differs: ENV 1 and ENV 2 only; ENV 1 shapes level but cannot be a source",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.02",
@@ -2503,7 +2661,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE: bend the decay to match a target curve; code compares the measured fall within 10%.",
-     "app": "differs: one of three fixed shapes, shared by decay and release; no attack curve"
+     "app": "differs: one of three fixed shapes, shared by decay and release; no attack curve",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.03",
@@ -2520,7 +2679,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE: switch to beats and set a one-bar attack; code checks the attack equals one bar at the set tempo.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.04",
@@ -2536,7 +2696,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-FLOW: drag ENV 2 to wavetable position, then bypass it; code reads the connection and its bypass state.",
-     "app": "differs: drag-and-drop is built; no bypass or remove menu on the tab"
+     "app": "differs: drag-and-drop is built; no bypass or remove menu on the tab",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.05",
@@ -2552,7 +2713,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: copy LFO 1 to LFO 2 and change only the rate; code compares the two LFOs.",
-     "app": "differs: three LFOs; no copying"
+     "app": "differs: three LFOs; no copying",
+     "minutes": 15
     },
     {
      "id": "SERUM.11.06",
@@ -2568,7 +2730,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE: draw a target shape with points and curves; code samples the LFO and compares within 5%.",
-     "app": "differs: sixteen flat steps only; no points, curves or tools"
+     "app": "differs: sixteen flat steps only; no points, curves or tools",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.07",
@@ -2586,7 +2749,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: set envelope mode with a loop point so a shape plays once then cycles its end; code checks the measured output.",
-     "app": "differs: restart or free only; no envelope mode, loop point, chaos or sample-and-hold type"
+     "app": "differs: restart or free only; no envelope mode, loop point, chaos or sample-and-hold type",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.08",
@@ -2601,7 +2765,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: play a chord with MONO on and off; code checks whether the voices move together.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.09",
@@ -2617,7 +2782,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: set a dotted-eighth rate, then a 10x Hz rate; code measures both periods.",
-     "app": "differs: Hz or beats with six lengths and one triplet-like setting; no dotted, swing, 10x or HOST switch"
+     "app": "differs: Hz or beats with six lengths and one triplet-like setting; no dotted, swing, 10x or HOST switch",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.10",
@@ -2633,7 +2799,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: make a stepped LFO start late, fade in and lose its corners; code checks delay, rise time and smoothness.",
-     "app": "differs: RISE is built; no DELAY, SMOOTH or PHASE"
+     "app": "differs: RISE is built; no DELAY, SMOOTH or PHASE",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.11",
@@ -2649,7 +2816,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: set an LFO's depth on detune to a target with the handle; code reads the depth and the count shown.",
-     "app": "differs: rings and a depth handle per connection are built; no count, no Option-drag, tooltip only in the matrix"
+     "app": "differs: rings and a depth handle per connection are built; no count, no Option-drag, tooltip only in the matrix",
+     "minutes": 15
     },
     {
      "id": "SERUM.11.12",
@@ -2666,7 +2834,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: give the cutoff a negative envelope depth; code checks the cutoff falls as the envelope rises.",
-     "app": "differs: both directions and negative depths are built; the automatic choice on drop is not"
+     "app": "differs: both directions and negative depths are built; the automatic choice on drop is not",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.13",
@@ -2682,7 +2851,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: copy a frame into an LFO and compare shapes; code checks the two curves match.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.14",
@@ -2698,7 +2868,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE: let the mod wheel move one peak sideways; code samples the LFO at two wheel positions.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.15",
@@ -2713,7 +2884,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: connect, bypass and remove a source from one knob's menu; code reads each state.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.11.16",
@@ -2730,7 +2902,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE + C-PIANO: draw a velocity curve so soft notes stay dark; code measures brightness at three velocities.",
-     "app": "differs: velocity and key position work as straight lines; no drawn graphs"
+     "app": "differs: velocity and key position work as straight lines; no drawn graphs",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.11.17",
@@ -2747,7 +2921,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE: put one macro on cutoff, detune and drive, then let an LFO move the macro; code reads the routes.",
-     "app": "differs: four macros with three slots each; no swapping, no macro as a destination"
+     "app": "differs: four macros with three slots each; no swapping, no macro as a destination",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.18",
@@ -2763,7 +2938,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: let Osc B's output move A's level and hear the sidebands; code checks the new partials.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.11.19",
@@ -2780,7 +2956,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-ABX: six described movements and four recordings; name the source and mode; code scores and queues misses.",
-     "app": "differs: answers that need missing sources are shown, not played"
+     "app": "differs: answers that need missing sources are shown, not played",
+     "minutes": 15
     }
    ]
   },
@@ -2804,7 +2981,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: label the parts of three rows, then add one row by hand; code checks labels and the knob ring.",
-     "app": "differs: matrix rows with source, destination, amount and direction are built; fewer slots and sources than Serum's 64 and 49"
+     "app": "differs: matrix rows with source, destination, amount and direction are built; fewer slots and sources than Serum's 64 and 49",
+     "minutes": 15
     },
     {
      "id": "SERUM.12.02",
@@ -2821,7 +2999,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: give each note a random cutoff with note-on random; code checks values differ across ten notes.",
-     "app": "differs: mod wheel and velocity exist; the other matrix-only sources are not built"
+     "app": "differs: mod wheel and velocity exist; the other matrix-only sources are not built",
+     "minutes": 20
     },
     {
      "id": "SERUM.12.03",
@@ -2838,7 +3017,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-CURVE: curve and slow a stepped source to a target; code compares the sampled output within 10%.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.12.04",
@@ -2854,7 +3034,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: make vibrato appear only as the wheel goes down; code measures vibrato depth at three wheel positions.",
-     "app": "differs: an aux source ('Scaled by') is built; INV and the aux curve are not"
+     "app": "differs: an aux source ('Scaled by') is built; INV and the aux curve are not",
+     "minutes": 20
     },
     {
      "id": "SERUM.12.05",
@@ -2869,7 +3050,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: sort a messy matrix and bypass one row; code reads the order and the bypass state.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.12.06",
@@ -2885,7 +3067,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: create the vibrato helper and check its rows; code reads LFO, destination and wheel aux.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     }
    ]
   },
@@ -2909,7 +3092,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-SCOPE: play overlapping notes with legato on and off; code counts envelope restarts.",
-     "app": "matches"
+     "app": "matches",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.13.02",
@@ -2927,7 +3112,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-SCOPE: play a chord with legato on and mono off; code checks the filter envelope runs once.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.13.03",
@@ -2944,7 +3131,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: set four voices, keep the lowest note when stealing, and play five; code checks which note stops.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.13.04",
@@ -2961,7 +3150,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-SCOPE: match a target glide time and curve; code tracks the pitch and compares within 10%.",
-     "app": "differs: glide time is built as a straight slide; no CURVE"
+     "app": "differs: glide time is built as a straight slide; no CURVE",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.13.05",
@@ -2976,7 +3167,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-SCOPE: play a third and an octave with SCALED on; code checks the shorter glide on the third.",
-     "app": "differs: ALWAYS is built (every note or overlapped notes only); SCALED is not"
+     "app": "differs: ALWAYS is built (every note or overlapped notes only); SCALED is not",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ]
   },
@@ -3000,7 +3193,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: label the clip panes on a drawn diagram; code marks the labels.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.14.02",
@@ -3015,7 +3209,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-ROLL: start a new bank, set poly triggering and save it; code reads the bank state.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.14.03",
@@ -3031,7 +3226,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL + C-RACK: enter a target four-note riff; code compares pitch, start and length of each note.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.14.04",
@@ -3046,7 +3242,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: fix a messy clip with quantize, legato and conform to scale; code compares the result with the target.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.14.05",
@@ -3062,7 +3259,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL + C-QUIZ: set a 1/32 grid and fold to C minor; code reads the grid and visible rows.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.14.06",
@@ -3077,7 +3275,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL: shorten a clip to one bar and start it on beat 3; code reads the markers and notes.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.14.07",
@@ -3092,7 +3291,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: make the clip follow the played key and stop on release; code checks played notes against the keys.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.14.08",
@@ -3107,7 +3308,8 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL + C-QUIZ: set a random mode with quarter-note slices; code checks played slices differ from the written order.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.14.09",
@@ -3122,7 +3324,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: copy clip 1 to clip 2, then trigger both from keys; code reads slots and played notes.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.14.10",
@@ -3138,7 +3342,9 @@
      ],
      "status": "sourced",
      "interaction": "C-PIANO + C-ROLL: overdub a second part over a looping bar and commit; code checks both parts are in the clip.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.14.11",
@@ -3153,7 +3359,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: choose MIDI OUT settings for three setups; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.14.12",
@@ -3169,7 +3376,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-ROLL: record a macro sweep into a clip and play it back; code compares the recorded curve with the replay.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     }
    ]
   },
@@ -3193,7 +3401,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: match six panes to their jobs; code marks the answers.",
-     "app": "differs: a simple arpeggiator exists; not Serum's panes"
+     "app": "differs: a simple arpeggiator exists; not Serum's panes",
+     "minutes": 10
     },
     {
      "id": "SERUM.15.02",
@@ -3209,7 +3418,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: start a new bank, edit all slots' chance at once, and save; code reads the bank.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.15.03",
@@ -3225,7 +3435,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-ROLL: latch a chord and find the shape that plays a target order; code compares played notes.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.15.04",
@@ -3240,7 +3452,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-ROLL: start a pattern and save it under a name; code reads the saved pattern.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.15.05",
@@ -3255,7 +3468,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: set a chord step mode and a pendulum mode; code checks the played steps.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.15.06",
@@ -3271,7 +3486,9 @@
      ],
      "status": "sourced",
      "interaction": "C-ROLL + C-PIANO: draw an eight-step pattern with two accents; code compares steps and accent velocities.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.15.07",
@@ -3287,7 +3504,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: set a +12 shift over two ranges; code checks the played octaves.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.15.08",
@@ -3302,7 +3521,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-QUIZ: hear four range shapes and name them; code scores, then checks one built by the learner.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.15.09",
@@ -3317,7 +3538,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: latch a chord and turn thru on; code checks the chord sounds under the pattern after release.",
-     "app": "unknown"
+     "app": "unknown",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.15.10",
@@ -3332,7 +3555,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: set gate to half and chance to 75%; code measures note length and the share of steps played.",
-     "app": "differs: offset, repeats and chance not built; gate unknown"
+     "app": "differs: offset, repeats and chance not built; gate unknown",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.15.11",
@@ -3347,7 +3572,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: retrigger every bar and decay velocity to a target; code reads the played velocities.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.15.12",
@@ -3362,7 +3589,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: pick the right setting for three live-play setups; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     }
    ]
   },
@@ -3385,7 +3613,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: transpose by -5 and play a C; code checks the pitch heard is G.",
-     "app": "differs: octave keys only"
+     "app": "differs: octave keys only",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.16.02",
@@ -3401,7 +3631,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: set D dorian and play every white key; code checks each sounding note is in the scale.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.16.03",
@@ -3417,7 +3649,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-TAP: swing an arp's sixteenths to a target ratio; code measures the off-beat delay.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.16.04",
@@ -3433,7 +3667,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: put a sine below C3 and a saw above; code checks which oscillator sounds for test notes.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.16.05",
@@ -3449,7 +3685,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: add a bright layer above velocity 100; code checks the layer only at hard hits.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.16.06",
@@ -3464,7 +3702,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: choose preferences for three working situations; code marks the answers.",
-     "app": "differs: value readouts and double-click reset are built; the other preferences are not"
+     "app": "differs: value readouts and double-click reset are built; the other preferences are not",
+     "minutes": 10
     },
     {
      "id": "SERUM.16.07",
@@ -3480,7 +3719,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: match each setting to a controller's behaviour; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.16.08",
@@ -3497,7 +3737,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: set a four-step sequence on cutoff via Voice Mod 1; code checks four repeated notes differ in turn.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.16.09",
@@ -3513,7 +3755,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO + C-SPECTRUM: add cutoff randomness and measure ten notes; code checks the spread matches the setting.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.16.10",
@@ -3529,7 +3773,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM + C-ABX: compare a high note at two quality settings; code measures fold-back energy.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.16.11",
@@ -3546,7 +3791,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: step a level fast with smoothing on and off; code measures the edge time.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.16.12",
@@ -3563,7 +3809,9 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-PIANO: set A to 432 Hz and play A4; code measures the pitch within 1 cent.",
-     "app": "differs: fixed at 440 Hz; no tuning files"
+     "app": "differs: fixed at 440 Hz; no tuning files",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ]
   },
@@ -3587,7 +3835,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: move frame 4 to the start and select frames 2-3; code reads the frame order.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.17.02",
@@ -3603,7 +3852,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: add a sine at grid 4 and see the two-octave harmonic appear; code checks harmonic 4.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.03",
@@ -3620,7 +3870,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: draw harmonics 1, 3 and 5 to target levels; code compares the bars within 2 dB.",
-     "app": "differs: tables are made by our code from harmonic recipes; no harmonic drawing for the learner"
+     "app": "differs: tables are made by our code from harmonic recipes; no harmonic drawing for the learner",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.04",
@@ -3635,7 +3886,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: turn a saw into odd harmonics only with one command; code checks the even harmonics are gone.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.05",
@@ -3650,7 +3902,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: crop a table to frames 5-8, then reduce by half; code reads the frame count.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.17.06",
@@ -3665,7 +3918,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: sort a shuffled table so brightness rises; code measures brightness across positions.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.07",
@@ -3681,7 +3935,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: choose save or export for three needs; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.17.08",
@@ -3697,7 +3952,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: remove a frame's DC offset and fade its edges; code checks the mean and the end values.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.09",
@@ -3713,7 +3969,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: remove the fundamental from every frame; code checks harmonic 1 is gone across positions.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.10",
@@ -3729,7 +3986,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: build a PWM table from one square frame; code checks the pulse width changes across positions.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.11",
@@ -3746,7 +4004,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-ABX: compare crossfade and spectral morphs on a two-frame table; code checks the learner's same/different answers.",
-     "app": "differs: our tables always blend neighbouring frames' harmonics; no choice of morph"
+     "app": "differs: our tables always blend neighbouring frames' harmonics; no choice of morph",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.12",
@@ -3763,7 +4022,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: pick which of five recordings will import best; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.17.13",
@@ -3779,7 +4039,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: choose the import method for four sounds, then import one; code marks choices and checks the frame count.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.17.14",
@@ -3794,7 +4055,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: import with a typed 2048 cycle, then cross-fade edges; code checks the frame starts and ends meet.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.15",
@@ -3810,7 +4072,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-STUDIO: render the note in the Studio, import it and trim it; code checks cycle length and frame count.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     },
     {
      "id": "SERUM.17.16",
@@ -3825,7 +4088,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: replace frame 3 with a dropped wave; code compares frame 3 with the file.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.17",
@@ -3840,7 +4104,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRO: import a simple gradient image and sweep it with an LFO ramp; code checks frame count equals image width.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.17.18",
@@ -3855,7 +4120,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: choose the fix for two missing-file cases; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.17.19",
@@ -3871,7 +4137,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-ABX: rank three tables by how smoothly they sweep; code compares with the measured brightness steps.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.17.20",
@@ -3889,7 +4156,8 @@
      ],
      "status": "sourced",
      "interaction": "C-PROJECT + C-RACK + C-SPECTRUM: code checks frame count, rising brightness across the sweep and no clicks at frame edges.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 60
     }
    ]
   },
@@ -3913,7 +4181,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: type a formula for a sine, then a clipped sine; code compares the frames with targets.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.18.02",
@@ -3928,7 +4197,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SCOPE: halve the existing wave with in*0.5; code checks the new frame is half the old one.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.18.03",
@@ -3943,7 +4213,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: write a z formula whose brightness rises over the table; code measures brightness across positions.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.18.04",
@@ -3960,7 +4231,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: write a q formula that keeps the first eight harmonics; code checks the bars.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.18.05",
@@ -3975,7 +4247,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: put the save steps in order; code marks the order.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.18.06",
@@ -3990,7 +4263,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ + C-RACK: type three formulas; code compares each result with its target wave or spectrum.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     }
    ]
   },
@@ -4014,7 +4288,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: clear all connections but keep the LFO shapes; code checks the matrix is empty and shapes remain.",
-     "app": "differs: each lesson has a start state; there is no init button or partial reset"
+     "app": "differs: each lesson has a start state; there is no init button or partial reset",
+     "minutes": 15
     },
     {
      "id": "SERUM.19.02",
@@ -4029,7 +4304,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: pick the menu item for four needs; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.19.03",
@@ -4046,7 +4322,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-SPECTRUM: resample a filtered patch into Osc A; code checks a new table exists and matches the bar's spectrum.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 20
     },
     {
      "id": "SERUM.19.04",
@@ -4062,7 +4339,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: choose the MPE option for three playing styles; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.19.05",
@@ -4077,7 +4355,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: preview three presets with the arrow keys and load one; code reads the loaded preset.",
-     "app": "differs: lessons have hear-it-first demos; no presets browser"
+     "app": "differs: lessons have hear-it-first demos; no presets browser",
+     "minutes": 15
     },
     {
      "id": "SERUM.19.06",
@@ -4092,7 +4371,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-QUIZ: find all four-star bass presets in a practice folder; code checks the result list.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.19.07",
@@ -4108,7 +4388,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK: tag and rate three of your patches; code reads the stored category, tags and rating.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 15
     },
     {
      "id": "SERUM.19.08",
@@ -4123,7 +4404,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: put the steps to recover a deleted preset in order; code marks the order.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.19.09",
@@ -4138,7 +4420,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: fill a practice pack form and spot the missing field; code checks the form.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.19.10",
@@ -4153,7 +4436,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: pick the right line and value for three edits; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.19.11",
@@ -4168,7 +4452,8 @@
      ],
      "status": "sourced",
      "interaction": "C-READ + C-QUIZ: match six file types to their folders; code marks the answers.",
-     "app": "not built yet"
+     "app": "not built yet",
+     "minutes": 10
     },
     {
      "id": "SERUM.19.12",
@@ -4185,7 +4470,8 @@
      ],
      "status": "sourced",
      "interaction": "C-RACK + C-ABX + C-METER: replace 16 unison voices with 5 plus chorus; code checks width stays near target and voices drop.",
-     "app": "differs: unison up to 7 voices; chorus exists, but there are no shared busses"
+     "app": "differs: unison up to 7 voices; chorus exists, but there are no shared busses",
+     "minutes": 20
     },
     {
      "id": "SERUM.19.13",
@@ -4202,7 +4488,8 @@
      ],
      "status": "sourced",
      "interaction": "C-QUIZ: match twelve tasks to their shortcuts; code scores and queues misses for review.",
-     "app": "differs: Shift for fine moves and double-click reset are built; most other shortcuts are not"
+     "app": "differs: Shift for fine moves and double-click reset are built; most other shortcuts are not",
+     "minutes": 5
     }
    ]
   },
@@ -4230,7 +4517,8 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-RECIPE + C-METER: code checks the sub route, low-band mono, sub level steadiness and the match score.",
-     "app": "differs: sub routing, ladder types and Utility are not built yet"
+     "app": "differs: sub routing, ladder types and Utility are not built yet",
+     "minutes": 60
     },
     {
      "id": "SERUM.20.02",
@@ -4249,7 +4537,8 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-RECIPE + C-SPECTRO: code checks the wobble rate against the tempo and the macro ranges.",
-     "app": "differs: drawn LFO points, the distortion filter and eight macros are not built yet"
+     "app": "differs: drawn LFO points, the distortion filter and eight macros are not built yet",
+     "minutes": 60
     },
     {
      "id": "SERUM.20.03",
@@ -4270,7 +4559,8 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-RECIPE + C-SPECTRO: code checks formant movement over time and that the resampled table exists.",
-     "app": "differs: Formant-I/II/III, LFO point modulation and Resample to are not built yet"
+     "app": "differs: Formant-I/II/III, LFO point modulation and Resample to are not built yet",
+     "minutes": 60
     },
     {
      "id": "SERUM.20.04",
@@ -4292,7 +4582,8 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-RECIPE + C-ROLL: code checks glide times, legato restarts and accent brightness.",
-     "app": "differs: mono, legato and glide are built; Acid Ladder, glide CURVE and SCALED, the velocity graph and clips are not"
+     "app": "differs: mono, legato and glide are built; Acid Ladder, glide CURVE and SCALED, the velocity graph and clips are not",
+     "minutes": 60
     },
     {
      "id": "SERUM.20.05",
@@ -4314,7 +4605,8 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-RECIPE + C-SPECTRO: code checks the sweep never repeats within a bar and the reverb tail length.",
-     "app": "differs: the wavetable editor, LFO envelope mode, voice drift and the hall reverb are not built yet"
+     "app": "differs: the wavetable editor, LFO envelope mode, voice drift and the hall reverb are not built yet",
+     "minutes": 60
     },
     {
      "id": "SERUM.20.06",
@@ -4336,7 +4628,9 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-RECIPE + C-PIANO: code checks every played note is in key and echo times match the tempo.",
-     "app": "differs: a simple arp exists; key/scale, chance, range shapes, ping-pong and busses are not built yet"
+     "app": "differs: a simple arp exists; key/scale, chance, range shapes, ping-pong and busses are not built yet",
+     "minutes": 60,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.20.07",
@@ -4357,7 +4651,9 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-PIANO + C-SCOPE: code checks vibrato depth follows the wheel and each macro moves its targets.",
-     "app": "differs: the wheel, aux source, glide and four macros are built; aftertouch, MPE and macros 5-8 are not"
+     "app": "differs: the wheel, aux source, glide and four macros are built; aftertouch, MPE and macros 5-8 are not",
+     "minutes": 60,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.20.08",
@@ -4377,7 +4673,9 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-PIANO + C-SPECTRUM: code checks which layers sound for test notes and velocities.",
-     "app": "differs: key and velocity ranges and a mixer page are not built yet"
+     "app": "differs: key and velocity ranges and a mixer page are not built yet",
+     "minutes": 60,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "SERUM.20.09",
@@ -4398,7 +4696,8 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-RECIPE + C-SPECTRO: code checks the riser's rising brightness and that the impact lands on the bar.",
-     "app": "differs: Bode, LFO envelope mode and clips are not built yet"
+     "app": "differs: Bode, LFO envelope mode and clips are not built yet",
+     "minutes": 60
     },
     {
      "id": "SERUM.20.10",
@@ -4415,7 +4714,8 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-RECIPE + C-METER: code checks low-band mono, side-only reverb and the match score.",
-     "app": "differs: the splitters and Utility are not built yet"
+     "app": "differs: the splitters and Utility are not built yet",
+     "minutes": 60
     },
     {
      "id": "SERUM.20.11",
@@ -4435,7 +4735,8 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-RACK + C-SPECTRUM: code checks the table's harmonics, the preview clip and the stored tags.",
-     "app": "differs: the formula box, clips and preset saving are not built yet"
+     "app": "differs: the formula box, clips and preset saving are not built yet",
+     "minutes": 60
     },
     {
      "id": "SERUM.20.12",
@@ -4462,7 +4763,8 @@
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-RECIPE: code checks the checklist (routing, levels, mono lows, macros, saved clip); the learner judges fit to the brief.",
-     "app": "differs: can be done now only with the modules already built"
+     "app": "differs: can be done now only with the modules already built",
+     "minutes": 60
     }
    ]
   }

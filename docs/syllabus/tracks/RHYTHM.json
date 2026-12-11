@@ -18,7 +18,9 @@
       "Hockman 2013, '4.1 Rhythm and meter', pp. 135-136"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: tap the pulse of a loop for eight bars; code scores each tap early or late and passes when most land within 40 ms."
+     "interaction": "C-TAP: tap the pulse of a loop for eight bars; code scores each tap early or late and passes when most land within 40 ms.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.1.02",
@@ -33,7 +35,9 @@
       "Clayton 2000, '6.1 The concept of lay', pp. 75-76"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-TAP: set one loop to 90 then 140 BPM and tap each; code checks the tempo setting and your tapped tempo within 3 BPM."
+     "interaction": "C-GRID + C-TAP: set one loop to 90 then 140 BPM and tap each; code checks the tempo setting and your tapped tempo within 3 BPM.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.1.03",
@@ -48,7 +52,8 @@
       "Hockman 2013, '4.1 Rhythm and meter', pp. 135-136"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: set time signatures and count beats per bar in three loops; code checks each answer."
+     "interaction": "C-GRID + C-QUIZ: set time signatures and count beats per bar in three loops; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.1.04",
@@ -63,7 +68,8 @@
       "Senn et al 2018, 'Three layers', pp. 16"
      ],
      "status": "partly",
-     "interaction": "C-GRID: place hits on quarters, then eighths, then sixteenths of a 4/4 bar; code checks every hit is on the asked step."
+     "interaction": "C-GRID: place hits on quarters, then eighths, then sixteenths of a 4/4 bar; code checks every hit is on the asked step.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.1.05",
@@ -77,7 +83,9 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-TAP: count '1 e and a' and tap each sixteenth as the playhead moves; code scores the taps against the steps."
+     "interaction": "C-GRID + C-TAP: count '1 e and a' and tap each sixteenth as the playhead moves; code scores the taps against the steps.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.1.06",
@@ -91,7 +99,8 @@
       "Butler 2001, 'Turning the beat around', paras 5-6"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label the pulse, beat and bar layers on a drawn grid; code checks each label."
+     "interaction": "C-READ + C-QUIZ: label the pulse, beat and bar layers on a drawn grid; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.1.07",
@@ -106,7 +115,9 @@
       "Hockman 2013, '3.2.5 Downbeat preservation', pp. 130-132"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: hear five loops and tap on each bar's downbeat; code checks you found beat one, not just the pulse."
+     "interaction": "C-TAP: hear five loops and tap on each bar's downbeat; code checks you found beat one, not just the pulse.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.1.08",
@@ -120,7 +131,8 @@
       "Câmara 2016, '2.1 Methods: swing ratio', pp. 22-25"
      ],
      "status": "partly",
-     "interaction": "C-GRID: switch to the triplet grid and place hits on every triplet of beat 2; code checks the positions."
+     "interaction": "C-GRID: switch to the triplet grid and place hits on every triplet of beat 2; code checks the positions.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.1.09",
@@ -135,7 +147,8 @@
       "Snoman 2009, ch. 18, pp. 349"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: move the snare from 2 and 4 to 3 and say which feels half-time; code checks the move and the answer."
+     "interaction": "C-GRID + C-QUIZ: move the snare from 2 and 4 to 3 and say which feels half-time; code checks the move and the answer.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.1.10",
@@ -151,7 +164,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: drag each style onto its tempo range on a BPM line; code checks each placement."
+     "interaction": "C-READ + C-QUIZ: drag each style onto its tempo range on a BPM line; code checks each placement.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.1.11",
@@ -166,7 +180,8 @@
       "Senn et al 2018, 'Tempo', pp. 12, 20-21"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: play one pattern at 85, 110, 140 and 170 and answer what changed; code checks the tempos and the study fact."
+     "interaction": "C-GRID + C-QUIZ: play one pattern at 85, 110, 140 and 170 and answer what changed; code checks the tempos and the study fact.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.1.12",
@@ -180,7 +195,8 @@
       "Snoman 2009, ch. 12, pp. 268-270"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: mark 4-, 8- and 16-bar boundaries on a track; code checks each marker sits on the right bar."
+     "interaction": "C-ARRANGE: mark 4-, 8- and 16-bar boundaries on a track; code checks each marker sits on the right bar.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.1.13",
@@ -196,7 +212,9 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-TAP + C-QUIZ: tap the tempo of five loops and mark downbeats; code checks tempos within 3 BPM and downbeats within 50 ms."
+     "interaction": "C-TAP + C-QUIZ: tap the tempo of five loops and mark downbeats; code checks tempos within 3 BPM and downbeats within 50 ms.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     }
    ],
    "interactive": "A drum grid (C-GRID) of sixteen steps plays a loop, with a moving playhead and a beat counter above it. The learner taps along (C-TAP), sets tempos, switches between straight and triplet grids, and marks downbeats and phrase ends. Code scores every tap as early or late in milliseconds and checks tempos and markers against the loop's real values."
@@ -216,7 +234,8 @@
       "Senn et al 2018, 'Three layers', pp. 16"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: hear a beat with one layer muted and name the missing role; code checks each answer."
+     "interaction": "C-GRID + C-QUIZ: hear a beat with one layer muted and name the missing role; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.2.02",
@@ -231,7 +250,8 @@
       "Snoman 2009, ch. 11, pp. 238"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-SPECTRUM: solo the kick in a break and mark its band; code checks your band overlaps about 50 to 325 Hz."
+     "interaction": "C-GRID + C-SPECTRUM: solo the kick in a break and mark its band; code checks your band overlaps about 50 to 325 Hz.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.2.03",
@@ -246,7 +266,8 @@
       "Snoman 2009, ch. 11, pp. 238-239"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-SPECTRUM: mark the snare's band and layer a clap; code checks the band and that the clap lines up with the snare."
+     "interaction": "C-GRID + C-SPECTRUM: mark the snare's band and layer a clap; code checks the band and that the clap lines up with the snare.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.2.04",
@@ -260,7 +281,8 @@
       "Snoman 2009, ch. 11, pp. 235-236"
      ],
      "status": "partly",
-     "interaction": "C-GRID: set a choke group so a closed hat cuts the open hat; code plays it and checks the open hat stops on the closed hit."
+     "interaction": "C-GRID: set a choke group so a closed hat cuts the open hat; code plays it and checks the open hat stops on the closed hit.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.2.05",
@@ -274,7 +296,8 @@
       "Hockman 2013, '3.2.2 Selection', pp. 113-115"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: add a ride and a crash, then pick which break would be harder to slice; code checks the pattern and answer."
+     "interaction": "C-GRID + C-QUIZ: add a ride and a crash, then pick which break would be harder to slice; code checks the pattern and answer.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.2.06",
@@ -288,7 +311,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: hear real takes and mark the bars where tom fills fall; code checks your marks against the take."
+     "interaction": "C-GRID + C-QUIZ: hear real takes and mark the bars where tom fills fall; code checks your marks against the take.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.2.07",
@@ -304,7 +328,8 @@
       "Snoman 2009, ch. 18, pp. 350-352"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: add shaker and conga parts above a kit pattern; code checks the parts sit on distinct steps and above the kit's band."
+     "interaction": "C-GRID: add shaker and conga parts above a kit pattern; code checks the parts sit on distinct steps and above the kit's band.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.2.08",
@@ -318,7 +343,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', p. 37"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ABX: hear one pattern on two recorded kits and pick drums, room, mics or tape as the difference; code checks."
+     "interaction": "C-READ + C-ABX: hear one pattern on two recorded kits and pick drums, room, mics or tape as the difference; code checks.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.2.09",
@@ -333,7 +359,8 @@
       "Hockman and Davies 2015, pp. 2-5"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM: drag markers onto the kick and snare bands of a break; code checks them against the study's bands."
+     "interaction": "C-SPECTRUM: drag markers onto the kick and snare bands of a break; code checks them against the study's bands.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.2.10",
@@ -348,7 +375,8 @@
       "Snoman 2009, ch. 11, pp. 238-239"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-RACK: swap sampled hits for synthesized ones in one pattern; code checks the pattern is unchanged while you compare sounds."
+     "interaction": "C-GRID + C-RACK: swap sampled hits for synthesized ones in one pattern; code checks the pattern is unchanged while you compare sounds.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.2.11",
@@ -362,7 +390,8 @@
       "Snoman 2009, ch. 11, pp. 241"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-METER: layer two kicks on one step; code shows the level and low-end change and flags phase cancellation for you to hear."
+     "interaction": "C-GRID + C-METER: layer two kicks on one step; code shows the level and low-end change and flags phase cancellation for you to hear.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.2.12",
@@ -377,7 +406,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-SPECTRUM: pitch a kick or tom to the track's key; code reads the drum's note and checks it is in the key."
+     "interaction": "C-GRID + C-SPECTRUM: pitch a kick or tom to the track's key; code reads the drum's note and checks it is in the key.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.2.13",
@@ -391,7 +421,8 @@
       "Clayton 2000, '4.1 An outline of tal theory', pp. 43-44"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match tabla strokes to the right or left drum and their bols; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match tabla strokes to the right or left drum and their bols; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.2.14",
@@ -409,7 +440,8 @@
       "Senn et al 2018, 'Three layers', pp. 16"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: hear single hits and loops, then name each drum and its job; code marks each answer at once."
+     "interaction": "C-QUIZ: hear single hits and loops, then name each drum and its job; code marks each answer at once.",
+     "minutes": 5
     }
    ],
    "interactive": "A drum kit is laid out as pads, each linked to a spectrum view (C-SPECTRUM) that lights up the band that drum fills. The learner plays and swaps single hits in a pattern, tunes drums and sets choke groups. Code checks the measurable parts (frequency bands, pitch, choke behaviour), and listening quizzes ask the learner to name drums by ear, with instant right or wrong."
@@ -433,7 +465,8 @@
       "Senn et al 2018, 'Kick patterns', pp. 16-19"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: program a kick on every beat, then add hats and a snare; code checks each hit's step and the tempo."
+     "interaction": "C-GRID: program a kick on every beat, then add hats and a snare; code checks each hit's step and the tempo.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.02",
@@ -449,7 +482,8 @@
       "Snoman 2009, ch. 11, pp. 235"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: put snare or clap on 2 and 4 over a kick; code checks the backbeat positions."
+     "interaction": "C-GRID: put snare or clap on 2 and 4 over a kick; code checks the backbeat positions.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.03",
@@ -463,7 +497,8 @@
       "Senn et al 2018, 'Kick patterns', pp. 16-19"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: program the four kick types and sort unknown beats into them; code checks your patterns and sorting."
+     "interaction": "C-GRID + C-QUIZ: program the four kick types and sort unknown beats into them; code checks your patterns and sorting.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.04",
@@ -478,7 +513,8 @@
       "Senn et al 2018, 'Hi-hat patterns', pp. 16-17, 22"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: change only the hat rate from quarters to sixteenths; code checks kick and snare stay put and the hat rate is right."
+     "interaction": "C-GRID: change only the hat rate from quarters to sixteenths; code checks kick and snare stay put and the hat rate is right.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.05",
@@ -493,7 +529,8 @@
       "Snoman 2009, ch. 11, pp. 235-236"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: place an open hat on the 'and' of each beat; code checks all four off-beat positions."
+     "interaction": "C-GRID: place an open hat on the 'and' of each beat; code checks all four off-beat positions.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.06",
@@ -507,7 +544,8 @@
       "Senn et al 2018, 'Snare patterns', pp. 17-19"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: write sixteenth-note snare figures around the backbeat; code checks the backbeat stays and extra hits are on sixteenths."
+     "interaction": "C-GRID: write sixteenth-note snare figures around the backbeat; code checks the backbeat stays and extra hits are on sixteenths.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.07",
@@ -523,7 +561,8 @@
       "Snoman 2009, ch. 18, pp. 349"
      ],
      "status": "partly",
-     "interaction": "C-GRID: set 140 BPM and put the snare on beat 3; code checks tempo and snare position."
+     "interaction": "C-GRID: set 140 BPM and put the snare on beat 3; code checks tempo and snare position.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.08",
@@ -537,7 +576,8 @@
       "Snoman 2009, ch. 13, pp. 272-274"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: remove kicks 2 and 4 and shift what remains into a 2-step shape; code checks against the 2-step rules."
+     "interaction": "C-GRID: remove kicks 2 and 4 and shift what remains into a 2-step shape; code checks against the 2-step rules.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.09",
@@ -551,7 +591,8 @@
       "Snoman 2009, ch. 13, pp. 274"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: add snares just before or after the backbeat; code checks the extra hits are one sixteenth from 2 or 4."
+     "interaction": "C-GRID: add snares just before or after the backbeat; code checks the extra hits are one sixteenth from 2 or 4.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.10",
@@ -566,7 +607,8 @@
       "Snoman 2009, ch. 18, pp. 349-352"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: write three drum and bass variations at 165-185 BPM; code checks snare on 2 and 4 and that the kicks differ."
+     "interaction": "C-GRID: write three drum and bass variations at 165-185 BPM; code checks snare on 2 and 4 and that the kicks differ.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.11",
@@ -580,7 +622,8 @@
       "Snoman 2009, ch. 15, pp. 299-301"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: program a two-bar hip-hop beat at 80-110 BPM with a varied second bar; code checks tempo and that bar two differs."
+     "interaction": "C-GRID: program a two-bar hip-hop beat at 80-110 BPM with a varied second bar; code checks tempo and that bar two differs.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.12",
@@ -594,7 +637,8 @@
       "Snoman 2009, ch. 16, pp. 317-319"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: build a sparse kick-led trip-hop bar near 90 BPM; code checks tempo and hit count stays low."
+     "interaction": "C-GRID: build a sparse kick-led trip-hop bar near 90 BPM; code checks tempo and hit count stays low.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.13",
@@ -609,7 +653,8 @@
       "Snoman 2009, ch. 14, pp. 285-287"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: stack kickless percussion loops over a kick and offset them; code checks the offsets and that loops have no kick."
+     "interaction": "C-GRID: stack kickless percussion loops over a kick and offset them; code checks the offsets and that loops have no kick.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.14",
@@ -623,7 +668,8 @@
       "Snoman 2009, ch. 12, pp. 253-254"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: program a full kick on every beat with off-beat hats; code checks positions and kick velocity at maximum."
+     "interaction": "C-GRID: program a full kick on every beat with off-beat hats; code checks positions and kick velocity at maximum.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.15",
@@ -637,7 +683,8 @@
       "Snoman 2009, ch. 17, pp. 331-333"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: build a slow chill-out pattern with space; code checks tempo and empty steps; whether it breathes is your judgement."
+     "interaction": "C-GRID: build a slow chill-out pattern with space; code checks tempo and empty steps; whether it breathes is your judgement.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.16",
@@ -653,7 +700,8 @@
       "Butler 2001, 'Turning the beat around', paras 21"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: write a break-shaped bar with snares near 2 and 4 and kicks on weak sixteenths; code checks both rules."
+     "interaction": "C-GRID: write a break-shaped bar with snares near 2 and 4 and kicks on weak sixteenths; code checks both rules.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.17",
@@ -667,7 +715,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1, 6-7"
      ],
      "status": "partly",
-     "interaction": "C-GRID: program glitch-hop drums at 90-115 BPM with stutters; code checks tempo and finds the stutter repeats."
+     "interaction": "C-GRID: program glitch-hop drums at 90-115 BPM with stutters; code checks tempo and finds the stutter repeats.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.18",
@@ -681,7 +730,8 @@
       "Wikipedia, 'Electro (music)' (read for CURRICULUM.md plan as S7; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID: program a stiff syncopated electro pattern; code checks hits sit exactly on grid and count the syncopations."
+     "interaction": "C-GRID: program a stiff syncopated electro pattern; code checks hits sit exactly on grid and count the syncopations.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.19",
@@ -696,7 +746,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-ARRANGE: write a fill in the last bar of a four-bar phrase; code checks only that bar differs from the beat."
+     "interaction": "C-GRID + C-ARRANGE: write a fill in the last bar of a four-bar phrase; code checks only that bar differs from the beat.",
+     "minutes": 25
     },
     {
      "id": "RHYTHM.3.20",
@@ -712,7 +763,8 @@
       "Solberg 2014, Dancecult 6(1), pp. 70"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: write a snare roll speeding from eighths to thirty-seconds before a drop; code checks each section's note rate."
+     "interaction": "C-GRID: write a snare roll speeding from eighths to thirty-seconds before a drop; code checks each section's note rate.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.21",
@@ -726,7 +778,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "partly",
-     "interaction": "C-GRID: sketch a psybreaks pattern at 100-110 BPM; code checks tempo and the break-shape rules."
+     "interaction": "C-GRID: sketch a psybreaks pattern at 100-110 BPM; code checks tempo and the break-shape rules.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.3.22",
@@ -743,7 +796,8 @@
       "Snoman 2009, ch. 11-18, pp. 235-352"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-PROJECT: write eight bars each of four styles at their tempos; code checks tempo and each style's pattern rules."
+     "interaction": "C-GRID + C-PROJECT: write eight bars each of four styles at their tempos; code checks tempo and each style's pattern rules.",
+     "minutes": 60
     }
    ],
    "interactive": "Each lesson loads an empty C-GRID at the style's tempo with a goal card, such as 'kick on every beat, snare on 2 and 4'. The learner programs the pattern step by step and hears it loop. Code checks hit positions and tempo against the pattern rules and shows missing or extra hits on the grid; whether the beat feels right is left to the learner, with a reference loop to compare."
@@ -765,7 +819,8 @@
       "Snoman 2009, ch. 11, pp. 236"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: draw a velocity lane to give a flat hat bar a shape; code checks velocities now vary as the goal asks."
+     "interaction": "C-GRID: draw a velocity lane to give a flat hat bar a shape; code checks velocities now vary as the goal asks.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.4.02",
@@ -779,7 +834,8 @@
       "Senn et al 2018, 'Coding the patterns', pp. 6"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: set every hit to loud, medium, soft or ghost to match a chart; code checks each hit's level band."
+     "interaction": "C-GRID: set every hit to loud, medium, soft or ghost to match a chart; code checks each hit's level band.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.4.03",
@@ -795,7 +851,8 @@
       "Snoman 2009, ch. 12, pp. 253-254"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ABX: try several hat accent orders and pick one by ear; code checks each order was set correctly."
+     "interaction": "C-GRID + C-ABX: try several hat accent orders and pick one by ear; code checks each order was set correctly.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.4.04",
@@ -810,7 +867,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', p. 34"
      ],
      "status": "partly",
-     "interaction": "C-GRID: add ghost snares between backbeats at a real drummer's level; code checks they are quiet enough and on the right steps."
+     "interaction": "C-GRID: add ghost snares between backbeats at a real drummer's level; code checks they are quiet enough and on the right steps.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.4.05",
@@ -825,7 +883,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', pp. 34-35"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: accent weak sixteenths while keeping beat one strong; code checks accent positions and that beat one is loudest."
+     "interaction": "C-GRID: accent weak sixteenths while keeping beat one strong; code checks accent positions and that beat one is loudest.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.4.06",
@@ -839,7 +898,9 @@
       "Hockman 2013, '2.4 Origins of breakbeats', pp. 34-35"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TAP: tap where a funk band lands together; code checks your taps fall on beat one."
+     "interaction": "C-READ + C-TAP: tap where a funk band lands together; code checks your taps fall on beat one.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.4.07",
@@ -854,7 +915,9 @@
       "Snoman 2009, ch. 15, pp. 299-301"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-GRID: record a hat part on velocity pads; code scores timing and shows how many velocity levels you used."
+     "interaction": "C-PIANO + C-GRID: record a hat part on velocity pads; code scores timing and shows how many velocity levels you used.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.4.08",
@@ -868,7 +931,9 @@
       "Butler 2001, 'Turning the beat around', paras 16-19"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-QUIZ: hear a tick-tock with accents moved and tap the strong sound; code checks which sound you tapped."
+     "interaction": "C-TAP + C-QUIZ: hear a tick-tock with accents moved and tap the strong sound; code checks which sound you tapped.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.4.09",
@@ -883,7 +948,8 @@
       "Butler 2001, 'Turning the beat around', paras 21"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: accent steps 1, 4 and 7 of eight to hear 3+3+2; code checks the accent positions."
+     "interaction": "C-GRID: accent steps 1, 4 and 7 of eight to hear 3+3+2; code checks the accent positions.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.4.10",
@@ -898,7 +964,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID: put two or three samples on one pad in round-robin; code checks repeats cycle and no sample plays twice in a row."
+     "interaction": "C-GRID: put two or three samples on one pad in round-robin; code checks repeats cycle and no sample plays twice in a row.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.4.11",
@@ -912,7 +979,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: plot one drummer's snare velocities and mark the loud and ghost groups; code checks your split point."
+     "interaction": "C-GRID + C-QUIZ: plot one drummer's snare velocities and mark the loud and ghost groups; code checks your split point.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.4.12",
@@ -929,7 +997,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-MATCH: add accents and ghosts until a flat bar matches a reference; code scores velocity closeness per hit."
+     "interaction": "C-GRID + C-MATCH: add accents and ghosts until a flat bar matches a reference; code scores velocity closeness per hit.",
+     "minutes": 15
     }
    ],
    "interactive": "The drum grid gains a velocity lane under each row, drawn as bars of different heights. The learner draws or plays hits at four strengths and shapes accents and ghost notes, sometimes on velocity-sensitive pads. Code reads the velocities, groups them into loud, medium, soft and ghost, and checks the shape against the goal or a real drummer's take."
@@ -952,7 +1021,8 @@
       "Câmara 2016, '2.1 Methods', pp. 22-25"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: set swing to 60% and hear the long-short pairs; code checks the setting and shows the pair lengths."
+     "interaction": "C-GRID: set swing to 60% and hear the long-short pairs; code checks the setting and shows the pair lengths.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.02",
@@ -968,7 +1038,8 @@
       "Câmara 2016, '2.1 Methods', pp. 22-25"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: set 1:1, 1.2:1 and 2:1 swing and name each; code measures the ratios and checks your names."
+     "interaction": "C-GRID + C-QUIZ: set 1:1, 1.2:1 and 2:1 swing and name each; code measures the ratios and checks your names.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.03",
@@ -982,7 +1053,8 @@
       "Câmara 2016, '1.5 Traits of funk', pp. 9-11"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: apply swing to eighths, then sixteenths on one pattern; code checks which notes moved each time."
+     "interaction": "C-GRID: apply swing to eighths, then sixteenths on one pattern; code checks which notes moved each time.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.04",
@@ -997,7 +1069,8 @@
       "Câmara 2016, '3 Results', pp. 33-50"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: give two parts different swing amounts; code checks one part is straight and the other swung."
+     "interaction": "C-GRID: give two parts different swing amounts; code checks one part is straight and the other swung.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.05",
@@ -1011,7 +1084,8 @@
       "Câmara 2016, '3 Results: global swing', pp. 33-50"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read a chart of swing against tempo and answer what the funk data showed; code checks answers."
+     "interaction": "C-READ + C-QUIZ: read a chart of swing against tempo and answer what the funk data showed; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.5.06",
@@ -1025,7 +1099,8 @@
       "Câmara 2016, '3 Results: inter-instrument swing', pp. 33-50"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: rank drums, bass and guitar by measured swing from a chart; code checks the order."
+     "interaction": "C-READ + C-QUIZ: rank drums, bass and guitar by measured swing from a chart; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.5.07",
@@ -1040,7 +1115,8 @@
       "Senn et al 2016, 'Discussion', pp. 13-14"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: convert swing ratios to milliseconds at two tempos; code computes the right answers and checks yours."
+     "interaction": "C-READ + C-QUIZ: convert swing ratios to milliseconds at two tempos; code computes the right answers and checks yours.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.5.08",
@@ -1054,7 +1130,8 @@
       "Câmara 2016, '2.1 Methods', pp. 22"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: a staircase test shrinks swing differences until you miss; code finds your threshold and shows it beside the study's."
+     "interaction": "C-ABX: a staircase test shrinks swing differences until you miss; code finds your threshold and shows it beside the study's.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.09",
@@ -1068,7 +1145,8 @@
       "Senn et al 2016, 'Introduction', pp. 2-5"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: nudge single hits early or late by set amounts; code reads each offset and checks it matches the target."
+     "interaction": "C-GRID: nudge single hits early or late by set amounts; code reads each offset and checks it matches the target.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.10",
@@ -1082,7 +1160,8 @@
       "Senn et al 2016, 'Results', pp. 8-9, 15"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: pick the played take from its snapped copy blind; code scores your hit rate against chance."
+     "interaction": "C-ABX: pick the played take from its snapped copy blind; code scores your hit rate against chance.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.11",
@@ -1096,7 +1175,8 @@
       "Senn et al 2016, 'Method and results', pp. 3, 5, 8-10"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ABX: turn the looseness dial and say where it starts to feel wrong; code records the point beside the study's 40%."
+     "interaction": "C-GRID + C-ABX: turn the looseness dial and say where it starts to feel wrong; code records the point beside the study's 40%.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.5.12",
@@ -1110,7 +1190,8 @@
       "Frühauf et al 2013, 'Abstract; method', pp. 246, 249-250"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: rate bars with kick or snare 15 or 25 ms early or late; code compares your ratings with the study's pattern."
+     "interaction": "C-ABX: rate bars with kick or snare 15 or 25 ms early or late; code compares your ratings with the study's pattern.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.13",
@@ -1124,7 +1205,8 @@
       "Senn et al 2017, 'Studies A and C', pp. 1, 7, 11-13"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ABX: compare a fixed shift with a played feel blind; code checks whether you told them apart."
+     "interaction": "C-READ + C-ABX: compare a fixed shift with a played feel blind; code checks whether you told them apart.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.5.14",
@@ -1138,7 +1220,8 @@
       "Senn et al 2017, 'Study B', pp. 9-11"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: express the same ms offset as a share of the beat at two tempos; code checks your answers."
+     "interaction": "C-READ + C-QUIZ: express the same ms offset as a share of the beat at two tempos; code checks your answers.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.5.15",
@@ -1153,7 +1236,8 @@
       "Frühauf et al 2013, 'Results', pp. 250-255"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-ABX: move claps a few ms early and rate blind against on-grid; code records your preference beside the study's."
+     "interaction": "C-GRID + C-ABX: move claps a few ms early and rate blind against on-grid; code records your preference beside the study's.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.5.16",
@@ -1168,7 +1252,9 @@
       "Snoman 2009, ch. 15, pp. 299-301"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-GRID: record a hat part live and keep or snap hits; code shows each hit's offset so you can decide."
+     "interaction": "C-TAP + C-GRID: record a hat part live and keep or snap hits; code shows each hit's offset so you can decide.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.5.17",
@@ -1182,7 +1268,8 @@
       "Hove et al 2014, 'Introduction; results', pp. 1-2, 5"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: say which of a low and high note came 50 ms early; code scores you on low-early and high-early trials."
+     "interaction": "C-ABX: say which of a low and high note came 50 ms early; code scores you on low-early and high-early trials.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.18",
@@ -1196,7 +1283,9 @@
       "Hove et al 2014, 'Results', pp. 2, 5-6"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: tap along to low-high pairs; code measures whether your taps lean toward the lower note."
+     "interaction": "C-TAP: tap along to low-high pairs; code measures whether your taps lean toward the lower note.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.5.19",
@@ -1210,7 +1299,8 @@
       "Hove et al 2014, 'Model', pp. 3-4"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ABX: put kick a few ms before hat and say one hit or two; code finds where they fuse for you."
+     "interaction": "C-GRID + C-ABX: put kick a few ms before hat and say one hit or two; code finds where they fuse for you.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.5.20",
@@ -1225,7 +1315,8 @@
       "Hove et al 2014, 'Discussion', pp. 1, 3"
      ],
      "status": "partly",
-     "interaction": "C-GRID: keep kick and bass on grid while nudging the top parts; code checks the low parts stay within 2 ms of grid."
+     "interaction": "C-GRID: keep kick and bass on grid while nudging the top parts; code checks the low parts stay within 2 ms of grid.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.21",
@@ -1240,7 +1331,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-GRID: set timing hit by hit instead of a track swing; code checks offsets vary per hit; the report's claim stays unchecked."
+     "interaction": "C-GRID: set timing hit by hit instead of a track swing; code checks offsets vary per hit; the report's claim stays unchecked.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.22",
@@ -1254,7 +1346,8 @@
       "Câmara 2016, 'Part II: pickups; anticipations', pp. 62-79"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: mark pickups and anticipations in a funk bar; code checks each mark against the bar's notes."
+     "interaction": "C-GRID + C-QUIZ: mark pickups and anticipations in a funk bar; code checks each mark against the bar's notes.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.5.23",
@@ -1274,7 +1367,8 @@
       "Hove et al 2014, 'Results', pp. 5-6"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: answer what each timing study measured, sample size and effect size; code checks each answer."
+     "interaction": "C-QUIZ: answer what each timing study measured, sample size and effect size; code checks each answer.",
+     "minutes": 15
     }
    ],
    "interactive": "A swing knob and per-hit timing nudges sit on the drum grid, and an offset picture shows each hit's distance from the grid in milliseconds. The learner sets swing, nudges hits, and takes blind listening tests (C-ABX) on timing changes. Code measures swing ratios and offsets exactly and finds the learner's own hearing threshold; the studies' findings are shown beside each result."
@@ -1298,7 +1392,8 @@
       "Witek et al 2014, 'Introduction', pp. 1-2"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: pick the studies' definition of groove from four options; code checks the choice."
+     "interaction": "C-READ + C-QUIZ: pick the studies' definition of groove from four options; code checks the choice.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.02",
@@ -1313,7 +1408,8 @@
       "Witek et al 2014, 'Method', pp. 3-4"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: put the steps of a groove study in order; code checks the order."
+     "interaction": "C-READ + C-QUIZ: put the steps of a groove study in order; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.03",
@@ -1329,7 +1425,8 @@
       "Witek et al 2014, 'Method', pp. 3"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: click every syncopation in a bar; code finds them with the weak-then-empty-strong rule and checks yours."
+     "interaction": "C-GRID + C-QUIZ: click every syncopation in a bar; code finds them with the weak-then-empty-strong rule and checks yours.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.6.04",
@@ -1343,7 +1440,8 @@
       "Witek et al 2014, 'Method: syncopation index', pp. 3-4"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: score two bars with metre weights by hand; code computes the syncopation index and checks your totals."
+     "interaction": "C-GRID + C-QUIZ: score two bars with metre weights by hand; code computes the syncopation index and checks your totals.",
+     "minutes": 5
     },
     {
      "id": "RHYTHM.6.05",
@@ -1357,7 +1455,8 @@
       "Witek et al 2014, 'Results; discussion', pp. 6-7"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sketch the rating curve over syncopation on a chart; code checks for the upside-down U shape."
+     "interaction": "C-READ + C-QUIZ: sketch the rating curve over syncopation on a chart; code checks for the upside-down U shape.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.06",
@@ -1372,7 +1471,8 @@
       "Senn et al 2018, 'Results', pp. 13-14, 21"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: say how much of the ratings syncopation explained; code checks your answer against the study's 1%."
+     "interaction": "C-READ + C-QUIZ: say how much of the ratings syncopation explained; code checks your answer against the study's 1%.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.07",
@@ -1387,7 +1487,8 @@
       "Senn et al 2018, 'Density', pp. 13, 21-22, 25"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: count hits per beat in three patterns and give the study's effect size; code checks both."
+     "interaction": "C-GRID + C-QUIZ: count hits per beat in three patterns and give the study's effect size; code checks both.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.6.08",
@@ -1402,7 +1503,8 @@
       "Senn et al 2018, 'Swing', pp. 13, 20"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: rank syncopation, density and swing by effect size; code checks the order."
+     "interaction": "C-READ + C-QUIZ: rank syncopation, density and swing by effect size; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.09",
@@ -1416,7 +1518,8 @@
       "Senn et al 2018, 'Style bias and familiarity', pp. 16, 23-27"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: drag factors onto a bar chart of what explained ratings; code checks taste comes out largest."
+     "interaction": "C-READ + C-QUIZ: drag factors onto a bar chart of what explained ratings; code checks taste comes out largest.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.10",
@@ -1432,7 +1535,8 @@
       "Witek et al 2014, 'Discussion', pp. 7"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match each finding on expertise to its study; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match each finding on expertise to its study; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.11",
@@ -1446,7 +1550,8 @@
       "Senn et al 2018, 'Discussion', pp. 23-27"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: mark statements as supported link or unsupported cause claim; code checks each mark."
+     "interaction": "C-READ + C-QUIZ: mark statements as supported link or unsupported cause claim; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.12",
@@ -1460,7 +1565,8 @@
       "Senn et al 2016, 'Discussion', pp. 11-14"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort measures into 'wish to move' and 'actual movement'; code checks each sort."
+     "interaction": "C-READ + C-QUIZ: sort measures into 'wish to move' and 'actual movement'; code checks each sort.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.13",
@@ -1474,7 +1580,8 @@
       "Senn et al 2018, 'Style bias', pp. 16, 23-27"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: rate clips from liked and disliked styles; code works out whether your ratings follow style or pattern."
+     "interaction": "C-ABX: rate clips from liked and disliked styles; code works out whether your ratings follow style or pattern.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.6.14",
@@ -1490,7 +1597,8 @@
       "Witek et al 2014, 'Method', pp. 3-4"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: for three studies, pick what was tested and how far the result reaches; code checks each pick."
+     "interaction": "C-READ + C-QUIZ: for three studies, pick what was tested and how far the result reaches; code checks each pick.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.15",
@@ -1504,7 +1612,8 @@
       "Butler 2001, 'Turning the beat around', paras 5-9"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: shift one layer's accents by two or three sixteenths against another; code checks the offset and marks clashing accents."
+     "interaction": "C-GRID: shift one layer's accents by two or three sixteenths against another; code checks the offset and marks clashing accents.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.6.16",
@@ -1518,7 +1627,8 @@
       "Butler 2001, 'Turning the beat around', paras 12-15"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: pick which drawn arrangement has equal layers and no lead; code checks the choice."
+     "interaction": "C-READ + C-QUIZ: pick which drawn arrangement has equal layers and no lead; code checks the choice.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.6.17",
@@ -1537,7 +1647,8 @@
       "Witek et al 2014, 'Results', pp. 6-7"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: answer what was measured, effect sizes and unsupported claims; code checks each answer."
+     "interaction": "C-QUIZ: answer what was measured, effect sizes and unsupported claims; code checks each answer.",
+     "minutes": 15
     }
    ],
    "interactive": "Reading cards summarise each groove study with code-drawn charts of what was measured and how big the effect was. The learner scores syncopation by hand on a grid, rates clips in a mini study of their own, and answers checks on what each study does and does not show. Code computes syncopation scores and effect sizes, so every answer has an exact check."
@@ -1558,7 +1669,8 @@
       "Hockman and Davies 2015, pp. 1"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: pick the breakbeat definition and the decades breaks came from; code checks answers."
+     "interaction": "C-READ + C-QUIZ: pick the breakbeat definition and the decades breaks came from; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.7.02",
@@ -1573,7 +1685,8 @@
       "Câmara 2016, '1.4 History', pp. 3-9"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-GRID + C-QUIZ: mark the weak-beat accents in a funk bar; code checks each mark."
+     "interaction": "C-READ + C-GRID + C-QUIZ: mark the weak-beat accents in a funk bar; code checks each mark.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.7.03",
@@ -1587,7 +1700,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', p. 34"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: say which notes of a New Orleans beat split eighths into sixteenths; code checks answers."
+     "interaction": "C-READ + C-QUIZ: say which notes of a New Orleans beat split eighths into sixteenths; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.7.04",
@@ -1602,7 +1716,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', pp. 35-36"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: count the empty steps in a break and enter the number; code counts them and checks yours."
+     "interaction": "C-GRID: count the empty steps in a break and enter the number; code counts them and checks yours.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.7.05",
@@ -1616,7 +1731,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', p. 36"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: write eight bars of one bar plus three small changes; code checks exactly three bars differ."
+     "interaction": "C-GRID: write eight bars of one bar plus three small changes; code checks exactly three bars differ.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.7.06",
@@ -1631,7 +1747,8 @@
       "Snoman 2009, ch. 15, pp. 295-296"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: place two-copy break extension on a timeline before samplers; code checks the order."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: place two-copy break extension on a timeline before samplers; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.7.07",
@@ -1645,7 +1762,8 @@
       "Hockman 2013, '2.4.1 Hip hop', pp. 38-39"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: place the break compilation series on the timeline; code checks the years."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: place the break compilation series on the timeline; code checks the years.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.7.08",
@@ -1661,7 +1779,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 10"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-GRID: read the Amen transcription and program a pattern of the same kind; code checks kick and snare placement rules."
+     "interaction": "C-STAFF + C-GRID: read the Amen transcription and program a pattern of the same kind; code checks kick and snare placement rules.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.7.09",
@@ -1677,7 +1796,8 @@
       "Hockman 2013, '5 Classification', pp. 173-174"
      ],
      "status": "sourced",
-     "interaction": "C-STAFF + C-GRID: read the Apache transcription and add a bongo layer; code checks the bongo positions."
+     "interaction": "C-STAFF + C-GRID: read the Apache transcription and add a bongo layer; code checks the bongo positions.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.7.10",
@@ -1693,7 +1813,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 10-11"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: compare Funky Mule and Think with the Amen; code checks your marked kick and snare differences."
+     "interaction": "C-GRID + C-QUIZ: compare Funky Mule and Think with the Amen; code checks your marked kick and snare differences.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.7.11",
@@ -1709,7 +1830,8 @@
       "Hockman 2013, '5 Classification', pp. 173-174"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: try to pick the Amen kick from other kicks; code scores you beside the computer's 84%."
+     "interaction": "C-ABX + C-SPECTRUM: try to pick the Amen kick from other kicks; code scores you beside the computer's 84%.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.7.12",
@@ -1724,7 +1846,8 @@
       "Hockman 2013, '3.2.2 Selection', pp. 113-116"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: choose the best of four breaks to edit and say why; code checks the pick on sparseness and crashes."
+     "interaction": "C-QUIZ: choose the best of four breaks to edit and say why; code checks the pick on sparseness and crashes.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.7.13",
@@ -1739,7 +1862,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID: render a credited drummer's take as your own break; code checks the credit line is filled and the render plays."
+     "interaction": "C-GRID: render a credited drummer's take as your own break; code checks the credit line is filled and the render plays.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.7.14",
@@ -1754,7 +1878,8 @@
       "Hockman 2013, '3.2.1 Sourcing', pp. 111-113"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: order vinyl, sample CDs and online sources and match each to its legal question; code checks."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: order vinyl, sample CDs and online sources and match each to its legal question; code checks.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.7.15",
@@ -1769,7 +1894,8 @@
       "Hockman 2013, '3.2.3 Segmentation', pp. 116-117"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-COMP: prepare a rendered break with EQ, compression and transient shaping; code checks peaks and levels; the sound is yours to judge."
+     "interaction": "C-EQ + C-COMP: prepare a rendered break with EQ, compression and transient shaping; code checks peaks and levels; the sound is yours to judge.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.7.16",
@@ -1784,7 +1910,8 @@
       "Hockman 2013, '2.4.2 Hardcore', pp. 45-46"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-SPECTRUM: speed a break from 33 to 45 rpm; code checks the tempo and the pitch rise in semitones."
+     "interaction": "C-GRID + C-SPECTRUM: speed a break from 33 to 45 rpm; code checks the tempo and the pitch rise in semitones.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.7.17",
@@ -1800,7 +1927,8 @@
       "Hockman 2013, '2.4.2 Hardcore', pp. 41-44"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: layer a sped-up break over a steady kick at 130 BPM; code checks both run at 130 and stay in sync."
+     "interaction": "C-GRID: layer a sped-up break over a steady kick at 130 BPM; code checks both run at 130 and stay in sync.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.7.18",
@@ -1816,7 +1944,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 5"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ROLL: run a jungle-tempo break under half-rate bass and pads; code checks the half-rate relation."
+     "interaction": "C-GRID + C-ROLL: run a jungle-tempo break under half-rate bass and pads; code checks the half-rate relation.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.7.19",
@@ -1830,7 +1959,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 2-5, 13-15"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ABX: hear a live break and a programmed two-step beat and name each; code checks your answers."
+     "interaction": "C-READ + C-ABX: hear a live break and a programmed two-step beat and name each; code checks your answers.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.7.20",
@@ -1848,7 +1978,8 @@
       "Hockman and Davies 2015, pp. 1-4"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: name break-type patterns by kick placement and order events from 1967 to 1994; code checks both."
+     "interaction": "C-QUIZ: name break-type patterns by kick placement and order events from 1967 to 1994; code checks both.",
+     "minutes": 15
     }
    ],
    "interactive": "Breaks are shown as transcriptions on the drum grid next to a C-TIMELINE of their history, from 1960s records to 1990s jungle. The learner programs break-type patterns for their own kit, prepares a rendered break with EQ and compression, and layers it over other parts. Code checks kick and snare placement, tempo and pitch shifts; history checks are put-in-order quizzes."
@@ -1871,7 +2002,8 @@
       "Hockman 2013, '3.2.3 Segmentation', pp. 118-119"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: trigger a whole break from one key and loop it to tempo; code checks the loop length matches the bar."
+     "interaction": "C-GRID: trigger a whole break from one key and loop it to tempo; code checks the loop length matches the bar.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.02",
@@ -1887,7 +2019,9 @@
       "Hockman 2013, '3.1 Samplers', p. 81"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: play the loop from other keys to fit a target tempo; code checks the tempo and reports the pitch change."
+     "interaction": "C-PIANO: play the loop from other keys to fit a target tempo; code checks the tempo and reports the pitch change.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.8.03",
@@ -1901,7 +2035,8 @@
       "Hockman 2013, '3.2.3 Segmentation', p. 119"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: cut the first kick from the rest of the break; code checks the cut point sits at the kick's end."
+     "interaction": "C-GRID: cut the first kick from the rest of the break; code checks the cut point sits at the kick's end.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.04",
@@ -1915,7 +2050,8 @@
       "Hockman 2013, '3.2.3 Segmentation', p. 120"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: copy the loop, cut its first hit and start it later; code checks the cut and new start step."
+     "interaction": "C-GRID: copy the loop, cut its first hit and start it later; code checks the cut and new start step.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.05",
@@ -1931,7 +2067,8 @@
       "Hockman and Davies 2015, pp. 1, 5"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: slice the break into single hits, one per pad; code checks each slice starts on a hit's onset."
+     "interaction": "C-GRID: slice the break into single hits, one per pad; code checks each slice starts on a hit's onset.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.06",
@@ -1945,7 +2082,8 @@
       "Hockman 2013, '3.2.3 Segmentation', pp. 121-123"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ROLL: auto-slice and write a MIDI part that plays it back; code checks the playback matches the original."
+     "interaction": "C-GRID + C-ROLL: auto-slice and write a MIDI part that plays it back; code checks the playback matches the original.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.8.07",
@@ -1960,7 +2098,8 @@
       "Hockman and Davies 2015, pp. 5"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: reorder, repeat and drop slices into a new bar; code checks it differs from the source and stays one bar long."
+     "interaction": "C-GRID: reorder, repeat and drop slices into a new bar; code checks it differs from the source and stays one bar long.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.08",
@@ -1974,7 +2113,8 @@
       "Hockman and Davies 2015, pp. 5"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: shorten slices and leave silent gaps; code checks slice lengths and that gaps are silent."
+     "interaction": "C-GRID: shorten slices and leave silent gaps; code checks slice lengths and that gaps are silent.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.09",
@@ -1989,7 +2129,8 @@
       "Hockman 2013, '3.2.4 Arrangement and modification', p. 128"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-CURVE: shorten envelopes on overlapping slices; code checks no slice rings into the next."
+     "interaction": "C-GRID + C-CURVE: shorten envelopes on overlapping slices; code checks no slice rings into the next.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.8.10",
@@ -2003,7 +2144,8 @@
       "Hockman 2013, '3.2.4 Arrangement and modification', pp. 124-126"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: pitch single slices up or down; code reads each slice's pitch change in semitones and checks the targets."
+     "interaction": "C-GRID: pitch single slices up or down; code reads each slice's pitch change in semitones and checks the targets.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.11",
@@ -2018,7 +2160,8 @@
       "Hockman and Davies 2015, pp. 1, 6"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-SPECTRUM: raise a whole break and watch the kick leave the sub range; code checks the kick's new band."
+     "interaction": "C-GRID + C-SPECTRUM: raise a whole break and watch the kick leave the sub range; code checks the kick's new band.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.8.12",
@@ -2033,7 +2176,8 @@
       "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-SPECTRUM: distort one slice, then the whole break; code shows the added harmonics and checks for clipping."
+     "interaction": "C-GRID + C-SPECTRUM: distort one slice, then the whole break; code shows the added harmonics and checks for clipping.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.8.13",
@@ -2047,7 +2191,8 @@
       "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: reverse one slice per bar so it swells into the next hit; code checks one reversed slice per bar."
+     "interaction": "C-GRID: reverse one slice per bar so it swells into the next hit; code checks one reversed slice per bar.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.14",
@@ -2062,7 +2207,8 @@
       "Hockman and Davies 2015, pp. 2"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: layer a second break under the first, taking its kick or snare; code checks the two stay aligned."
+     "interaction": "C-GRID: layer a second break under the first, taking its kick or snare; code checks the two stay aligned.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.15",
@@ -2076,7 +2222,8 @@
       "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: alternate bars or half-bars between two breaks; code checks the switch points fall on bar or half-bar lines."
+     "interaction": "C-GRID: alternate bars or half-bars between two breaks; code checks the switch points fall on bar or half-bar lines.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.16",
@@ -2092,7 +2239,8 @@
       "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ABX: stretch a break without pitch change and spot the traces; code checks the tempo and scores your picks."
+     "interaction": "C-GRID + C-ABX: stretch a break without pitch change and spot the traces; code checks the tempo and scores your picks.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.8.17",
@@ -2107,7 +2255,8 @@
       "Hockman 2013, '3.2.4 Table 3.1', pp. 124-125"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-SPECTRUM: put a filter and then reverb on the break; code checks the cutoff and reverb tail length."
+     "interaction": "C-GRID + C-SPECTRUM: put a filter and then reverb on the break; code checks the cutoff and reverb tail length.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.8.18",
@@ -2122,7 +2271,8 @@
       "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: spread slices over twice the steps, then squeeze them; code checks half- and double-time spacing."
+     "interaction": "C-GRID: spread slices over twice the steps, then squeeze them; code checks half- and double-time spacing.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.19",
@@ -2137,7 +2287,8 @@
       "Hockman 2013, '3.2.4 Arrangement and modification', pp. 128-129"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-GRID: record the chop to audio and slice it again; code checks the new slices match the new hits."
+     "interaction": "C-STUDIO + C-GRID: record the chop to audio and slice it again; code checks the new slices match the new hits.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.8.20",
@@ -2152,7 +2303,8 @@
       "Hockman 2013, '3.1 Samplers', pp. 80-97"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-SPECTRUM: reduce bit depth and sample rate; code shows the lost high end and added noise; whether it suits is your call."
+     "interaction": "C-GRID + C-SPECTRUM: reduce bit depth and sample rate; code shows the lost high end and added noise; whether it suits is your call.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.8.21",
@@ -2167,7 +2319,8 @@
       "Hockman 2013, '3.2.5 Downbeat preservation', pp. 130-132"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: make one bar with a kick on the downbeat and one without; code checks each bar's first step."
+     "interaction": "C-GRID: make one bar with a kick on the downbeat and one without; code checks each bar's first step.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.22",
@@ -2183,7 +2336,8 @@
       "Hockman and Davies 2015, pp. 1, 5"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-FLOW: build the resequence-pitch-filter-distort-resample chain in order; code checks the chain order."
+     "interaction": "C-GRID + C-FLOW: build the resequence-pitch-filter-distort-resample chain in order; code checks the chain order.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.8.23",
@@ -2197,7 +2351,8 @@
       "Hockman 2013, '3.1.3 Trackers', pp. 103-108"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: edit a break row by row in a tracker view; code checks each row's slice number and pitch against the target."
+     "interaction": "C-GRID: edit a break row by row in a tracker view; code checks each row's slice number and pitch against the target.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.24",
@@ -2212,7 +2367,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-GRID: repeat a slice faster and faster into a fill; code checks the repeat rate speeds up across the fill."
+     "interaction": "C-GRID: repeat a slice faster and faster into a fill; code checks the repeat rate speeds up across the fill.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.25",
@@ -2227,7 +2383,8 @@
       "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-128"
      ],
      "status": "partly",
-     "interaction": "C-GRID: draw a gate pattern to chop silence into a break; code checks the silent steps match your gate."
+     "interaction": "C-GRID: draw a gate pattern to chop silence into a break; code checks the silent steps match your gate.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.8.26",
@@ -2242,7 +2399,8 @@
       "Hockman 2013, '5.3 Rhythmic modification', pp. 201-212"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: line up your chop with its source hit by hit; code shows which slices moved, repeated or vanished."
+     "interaction": "C-GRID + C-QUIZ: line up your chop with its source hit by hit; code shows which slices moved, repeated or vanished.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.8.27",
@@ -2259,7 +2417,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-PROJECT: build eight bars using four techniques; code detects the techniques used and the downbeat choice; groove is yours to judge."
+     "interaction": "C-GRID + C-PROJECT: build eight bars using four techniques; code detects the techniques used and the downbeat choice; groove is yours to judge.",
+     "minutes": 90
     }
    ],
    "interactive": "A rendered break is shown as a waveform cut into slices, each on its own pad, with the drum grid underneath for resequencing. The learner slices, reorders, pitches, reverses and processes the break, one technique per lesson. Code checks slice points against the hits, the new order, pitch amounts and timing; whether the new bar grooves is the learner's call, with the source break to compare."
@@ -2281,7 +2440,9 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-TAP: play triplets over quarters and tap where they meet; code checks your taps fall on beat one."
+     "interaction": "C-GRID + C-TAP: play triplets over quarters and tap where they meet; code checks your taps fall on beat one.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.9.02",
@@ -2295,7 +2456,8 @@
       "Butler 2001, 'Turning the beat around', paras 21-22"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: program 3+3+2 on kick or bass; code checks hits on eighths 1, 4 and 7."
+     "interaction": "C-GRID: program 3+3+2 on kick or bass; code checks hits on eighths 1, 4 and 7.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.9.03",
@@ -2309,7 +2471,8 @@
       "Butler 2001, 'Turning the beat around', paras 22"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: group sixteen steps 3+3+3+3+4 on a hat or synth; code checks the five hit positions."
+     "interaction": "C-GRID: group sixteen steps 3+3+3+3+4 on a hat or synth; code checks the five hit positions.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.9.04",
@@ -2323,7 +2486,8 @@
       "Butler 2001, 'Turning the beat around', paras 29-31"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: find maximally even patterns for 3, 5 and 7 hits; code checks your hits are spread as evenly as possible."
+     "interaction": "C-GRID: find maximally even patterns for 3, 5 and 7 hits; code checks your hits are spread as evenly as possible.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.9.05",
@@ -2337,7 +2501,8 @@
       "Butler 2001, 'Turning the beat around', paras 22-28"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match each view of 3+3+2 (meter or syncopation) to its argument; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match each view of 3+3+2 (meter or syncopation) to its argument; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.9.06",
@@ -2351,7 +2516,8 @@
       "Butler 2001, 'Turning the beat around', paras 5-7"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: shift one loop a few sixteenths later; code checks the shift and marks where it now clashes."
+     "interaction": "C-GRID: shift one loop a few sixteenths later; code checks the shift and marks where it now clashes.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.9.07",
@@ -2365,7 +2531,9 @@
       "Butler 2001, 'Turning the beat around', paras 16-19"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-QUIZ: tap the accent you hear in a repeating figure, then the other one; code checks you heard both."
+     "interaction": "C-TAP + C-QUIZ: tap the accent you hear in a repeating figure, then the other one; code checks you heard both.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.9.08",
@@ -2379,7 +2547,8 @@
       "Snoman 2009, ch. 14, pp. 285-287"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: run a 3/4 loop over 4/4 drums; enter when they realign, and code checks the 12-beat answer."
+     "interaction": "C-GRID: run a 3/4 loop over 4/4 drums; enter when they realign, and code checks the 12-beat answer.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.9.09",
@@ -2393,7 +2562,8 @@
       "Clayton 2000, '3.5 Additive or complex metre', pp. 37-41"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort meters into additive or divisive; code checks each sort."
+     "interaction": "C-READ + C-QUIZ: sort meters into additive or divisive; code checks each sort.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.9.10",
@@ -2407,7 +2577,9 @@
       "Clayton 2000, '10.2.4 Grouping structure', pp. 160-161"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-TAP: program 5, 7 and 9 with their usual splits and tap them back; code checks splits and tap timing."
+     "interaction": "C-GRID + C-TAP: program 5, 7 and 9 with their usual splits and tap them back; code checks splits and tap timing.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.9.11",
@@ -2421,7 +2593,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID: write a full pattern in 7/8 and in 5/4; code checks bar lengths and that every bar is filled."
+     "interaction": "C-GRID: write a full pattern in 7/8 and in 5/4; code checks bar lengths and that every bar is filled.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.9.12",
@@ -2436,7 +2609,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', pp. 35"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: set a cross-rhythm bass line against a funk beat; code checks the line's grouping crosses the beat."
+     "interaction": "C-GRID: set a cross-rhythm bass line against a funk beat; code checks the line's grouping crosses the beat.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.9.13",
@@ -2450,7 +2624,8 @@
       "Butler 2001, 'Turning the beat around', paras 33-35"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label each event in a bar as beginning, continuation or upbeat; code checks the labels."
+     "interaction": "C-READ + C-QUIZ: label each event in a bar as beginning, continuation or upbeat; code checks the labels.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.9.14",
@@ -2467,7 +2642,8 @@
       "Snoman 2009, ch. 14, pp. 285-287"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-PROJECT: add a 3+3+2 or 7-group layer over a glitch-hop beat for 16 bars; code checks the grouping holds."
+     "interaction": "C-GRID + C-PROJECT: add a 3+3+2 or 7-group layer over a glitch-hop beat for 16 bars; code checks the grouping holds.",
+     "minutes": 60
     }
    ],
    "interactive": "The drum grid can show several layers with different lengths, and a circle view draws each cycle as a ring so the learner sees where they meet. The learner programs groupings such as 3+3+2, cross-rhythms and odd meters, and taps them back. Code checks the groupings, counts how often layers line up and scores tapped timing."
@@ -2489,7 +2665,8 @@
       "Clayton 2000, '4.1 An outline of tal theory', pp. 43-44"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label matras and vibhags on a drawn tal circle; code checks each label."
+     "interaction": "C-READ + C-QUIZ: label matras and vibhags on a drawn tal circle; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.10.02",
@@ -2504,7 +2681,9 @@
       "Clayton 2000, '2.4.2 Images of cyclicity', pp. 18-23"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: tap sam each time the cycle returns; code scores each tap's timing against sam."
+     "interaction": "C-TAP: tap sam each time the cycle returns; code scores each tap's timing against sam.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.10.03",
@@ -2519,7 +2698,9 @@
       "Clayton 2000, '5.2.1 Clap patterns', pp. 61"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: clap on tali and wave on khali as the cycle plays; code checks each clap and wave position."
+     "interaction": "C-TAP: clap on tali and wave on khali as the cycle plays; code checks each clap and wave position.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.10.04",
@@ -2533,7 +2714,8 @@
       "Clayton 2000, '4.1 Table 4.1', pp. 44"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match bols to their sounds by ear; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match bols to their sounds by ear; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.10.05",
@@ -2549,7 +2731,8 @@
       "Clayton 2000, '5.2.3 Clap pattern and theka', pp. 64-66"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: sort strokes into full and empty and find the khali section; code checks both."
+     "interaction": "C-GRID + C-QUIZ: sort strokes into full and empty and find the khali section; code checks both.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.06",
@@ -2564,7 +2747,8 @@
       "Clayton 2000, '5.2.2 Theka and time measurement', pp. 62-64"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: program a theka bol by bol; code checks each stroke against the theka."
+     "interaction": "C-GRID: program a theka bol by bol; code checks each stroke against the theka.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.07",
@@ -2579,7 +2763,8 @@
       "Clayton 2000, '5.4.1 Theka and cyclicity', pp. 71-73"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: program tintal's theka over 16 matras with khali on 9; code checks every stroke and section."
+     "interaction": "C-GRID: program tintal's theka over 16 matras with khali on 9; code checks every stroke and section.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.08",
@@ -2594,7 +2779,9 @@
       "Clayton 2000, '5.3.1 Ten-matra tals', pp. 68"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-TAP: program jhaptal 2+3+2+3 and clap it; code checks strokes and clap-clap-wave-clap timing."
+     "interaction": "C-GRID + C-TAP: program jhaptal 2+3+2+3 and clap it; code checks strokes and clap-clap-wave-clap timing.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.10.09",
@@ -2610,7 +2797,9 @@
       "Clayton 2000, '5.3.1 Seven-matra tals', pp. 67"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-TAP: program rupak 3+2+2 and wave on sam; code checks the strokes and the wave on beat one."
+     "interaction": "C-GRID + C-TAP: program rupak 3+2+2 and wave on sam; code checks the strokes and the wave on beat one.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.10.10",
@@ -2625,7 +2814,8 @@
       "Clayton 2000, '5.3.1 Twelve-matra tals', pp. 69"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-ABX: program ektal in pairs and compare with 12 in threes; code checks the grouping and your pick."
+     "interaction": "C-GRID + C-ABX: program ektal in pairs and compare with 12 in threes; code checks the grouping and your pick.",
+     "minutes": 20
     },
     {
      "id": "RHYTHM.10.11",
@@ -2639,7 +2829,8 @@
       "Clayton 2000, '5.1.1 Common tals', pp. 58-59"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: program dadra 3+3 and kaharva 4+4; code checks each theka's strokes and sections."
+     "interaction": "C-GRID: program dadra 3+3 and kaharva 4+4; code checks each theka's strokes and sections.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.12",
@@ -2653,7 +2844,8 @@
       "Clayton 2000, '5.1.1 Common tals', pp. 57-59"
      ],
      "status": "sourced",
-     "interaction": "C-GRID + C-QUIZ: program dhamar and match three 14-beat groupings to their tals; code checks both."
+     "interaction": "C-GRID + C-QUIZ: program dhamar and match three 14-beat groupings to their tals; code checks both.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.13",
@@ -2667,7 +2859,8 @@
       "Clayton 2000, '5.1.1 Common tals', pp. 57-59"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match rare tals to their lengths; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match rare tals to their lengths; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.10.14",
@@ -2682,7 +2875,8 @@
       "Clayton 2000, '5.4 Cyclicity', pp. 71-73"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: mark sam on a cycle diagram and on a straight timeline; code checks both marks."
+     "interaction": "C-READ + C-QUIZ: mark sam on a cycle diagram and on a straight timeline; code checks both marks.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.10.15",
@@ -2697,7 +2891,8 @@
       "Clayton 2000, '6.1 Table 6.1', pp. 75-76"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: put the lay bands in order from slowest to fastest; code checks the order."
+     "interaction": "C-READ + C-QUIZ: put the lay bands in order from slowest to fastest; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.10.16",
@@ -2712,7 +2907,8 @@
       "Clayton 2000, '10.2.1 Terminology', pp. 155-157"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: play dugun, tigun and caugun against the tal; code checks two, three and four strokes per matra."
+     "interaction": "C-GRID: play dugun, tigun and caugun against the tal; code checks two, three and four strokes per matra.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.17",
@@ -2727,7 +2923,9 @@
       "Clayton 2000, '7.3.2 Acceleration', pp. 108-111"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: tap the matras through a performance; code plots your tempo over time and checks you caught the speed-up."
+     "interaction": "C-TAP: tap the matras through a performance; code plots your tempo over time and checks you caught the speed-up.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.10.18",
@@ -2741,7 +2939,8 @@
       "Clayton 2000, '7.2 Alap and jor', pp. 95-106"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: put alap, jor and the drum's entry in order; code checks the order."
+     "interaction": "C-READ + C-QUIZ: put alap, jor and the drum's entry in order; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.10.19",
@@ -2755,7 +2954,8 @@
       "Clayton 2000, '10.1 The concept of laykari', pp. 153-155"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: subdivide one matra in several ways; code checks each subdivision count."
+     "interaction": "C-GRID: subdivide one matra in several ways; code checks each subdivision count.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.20",
@@ -2770,7 +2970,8 @@
       "Clayton 2000, '10.2.4 Table 10.2', pp. 160-161"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: group pulses in 3, 4, 5, 7 and 9 using the usual splits; code checks each grouping."
+     "interaction": "C-GRID: group pulses in 3, 4, 5, 7 and 9 using the usual splits; code checks each grouping.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.21",
@@ -2784,7 +2985,8 @@
       "Clayton 2000, '10.2.4 Grouping structure', pp. 160-162"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: accent pulses in threes across tintal; code checks the accents and marks where they meet sam."
+     "interaction": "C-GRID: accent pulses in threes across tintal; code checks the accents and marks where they meet sam.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.22",
@@ -2799,7 +3001,8 @@
       "Clayton 2000, '10.3.4 Tihai', pp. 169-170"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: write a tihai that ends on sam; code checks the phrase repeats three times and the last note lands on sam."
+     "interaction": "C-GRID: write a tihai that ends on sam; code checks the phrase repeats three times and the last note lands on sam.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.23",
@@ -2813,7 +3016,8 @@
       "Clayton 2000, '10.3.4 Tihai', pp. 169"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: write one damdar and one bedam tihai; code checks rests and that both land on sam."
+     "interaction": "C-GRID: write one damdar and one bedam tihai; code checks rests and that both land on sam.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.24",
@@ -2827,7 +3031,8 @@
       "Clayton 2000, '10.3.5 Cakkardar and nauhar tihais', pp. 170-172"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: build a chakradar tihai; code checks each part is a tihai and only the third lands on sam."
+     "interaction": "C-GRID: build a chakradar tihai; code checks each part is a tihai and only the third lands on sam.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.25",
@@ -2841,7 +3046,8 @@
       "Clayton 2000, '10.4.2 Computation in laykari', pp. 176-177"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: work out phrase length, rests and start point so a tihai lands on sam; code computes the right start and checks yours."
+     "interaction": "C-QUIZ: work out phrase length, rests and start point so a tihai lands on sam; code computes the right start and checks yours.",
+     "minutes": 5
     },
     {
      "id": "RHYTHM.10.26",
@@ -2855,7 +3061,8 @@
       "Clayton 2000, '10.3.6 Sam and visam', pp. 172-173"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: end a phrase just before and just after sam; code checks each ending's distance from sam."
+     "interaction": "C-GRID: end a phrase just before and just after sam; code checks each ending's distance from sam.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.27",
@@ -2870,7 +3077,8 @@
       "Clayton 2000, '10.3.4 Tihai', pp. 169-170"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: mark where a mukhra starts and lands in a played cycle; code checks your marks."
+     "interaction": "C-READ + C-QUIZ: mark where a mukhra starts and lands in a played cycle; code checks your marks.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.10.28",
@@ -2884,7 +3092,8 @@
       "Clayton 2000, '7.3.3 The percussion accompaniment', pp. 111-112"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label theka, fills and solos on a performance timeline; code checks each label."
+     "interaction": "C-READ + C-QUIZ: label theka, fills and solos on a performance timeline; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.10.29",
@@ -2900,7 +3109,8 @@
       "Clayton 2000, '12.2 Metre and tal', pp. 199-203"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: say for each of six meter statements whether tal fits it; code checks against Clayton's answers."
+     "interaction": "C-READ + C-QUIZ: say for each of six meter statements whether tal fits it; code checks against Clayton's answers.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.10.30",
@@ -2915,7 +3125,9 @@
       "Clayton 2000, '4.1 An outline of tal theory', pp. 44"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: recite tintal and jhaptal while clapping and waving; code checks clap and wave timing; your spoken bols are yours to check."
+     "interaction": "C-TAP: recite tintal and jhaptal while clapping and waving; code checks clap and wave timing; your spoken bols are yours to check.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.10.31",
@@ -2933,7 +3145,8 @@
       "Clayton 2000, '5.1.1 Example 5.1', pp. 57-59"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: hear clap patterns and thekas and name the tal, length and khali; code checks each answer."
+     "interaction": "C-QUIZ: hear clap patterns and thekas and name the tal, length and khali; code checks each answer.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.10.32",
@@ -2948,7 +3161,8 @@
       "Clayton 2000, '10.3.4 Tihai', pp. 169-170"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-PROJECT: write a tihai over a 4/4 beat that lands on a drop's first beat; code checks the landing."
+     "interaction": "C-GRID + C-PROJECT: write a tihai over a 4/4 beat that lands on a drop's first beat; code checks the landing.",
+     "minutes": 60
     }
    ],
    "interactive": "A tal is drawn as a circle of matras, with sam at the top, claps and waves marked, and a playhead going round. The learner programs thekas on the grid, recites and claps along while code keeps time, and builds tihais that must land on sam. Code checks stroke positions, clap and wave timing, and whether the third tihai repeat lands exactly on sam."
@@ -2970,7 +3184,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', p. 35"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: pick the claim the thesis makes about a shared downbeat; code checks the pick."
+     "interaction": "C-READ + C-QUIZ: pick the claim the thesis makes about a shared downbeat; code checks the pick.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.11.02",
@@ -2985,7 +3200,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 2-5"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: match cross-rhythm traits to their claimed source; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match cross-rhythm traits to their claimed source; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.11.03",
@@ -2999,7 +3215,8 @@
       "Butler 2001, 'Turning the beat around', paras 23-26"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match each side of the grid debate to its argument; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match each side of the grid debate to its argument; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.11.04",
@@ -3013,7 +3230,8 @@
       "Butler 2001, 'Turning the beat around', paras 22"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: split prime-length bars like 7 and 11 into uneven beats; code checks each split adds up."
+     "interaction": "C-READ + C-QUIZ: split prime-length bars like 7 and 11 into uneven beats; code checks each split adds up.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.11.05",
@@ -3027,7 +3245,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID: load a songo, bembe or rhumba take and mark its repeating figure; code checks the figure's length and position."
+     "interaction": "C-GRID: load a songo, bembe or rhumba take and mark its repeating figure; code checks the figure's length and position.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.11.06",
@@ -3041,7 +3260,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: compare samba and baiao kick placement with a break; code checks your marked differences."
+     "interaction": "C-GRID + C-QUIZ: compare samba and baiao kick placement with a break; code checks your marked differences.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.11.07",
@@ -3055,7 +3275,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID: count the moving layers in afrobeat and highlife takes; code counts them and checks yours."
+     "interaction": "C-GRID: count the moving layers in afrobeat and highlife takes; code counts them and checks yours.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.11.08",
@@ -3069,7 +3290,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID: program a one drop and a steppers beat; code checks kick and snare on beat 3, then kicks on every beat."
+     "interaction": "C-GRID: program a one drop and a steppers beat; code checks kick and snare on beat 3, then kicks on every beat.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.11.09",
@@ -3084,7 +3306,8 @@
       "Clayton 2000, 'Glossary', pp. 211-215"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: match Karnatak jati names to their group sizes; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match Karnatak jati names to their group sizes; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.11.10",
@@ -3098,7 +3321,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID: program maqsum, baladi and saidi in low and high strokes; code checks each stroke position."
+     "interaction": "C-GRID: program maqsum, baladi and saidi in low and high strokes; code checks each stroke position.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.11.11",
@@ -3112,7 +3336,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-QUIZ: name dum, tek and ka by ear, then program them; code checks your names and positions."
+     "interaction": "C-GRID + C-QUIZ: name dum, tek and ka by ear, then program them; code checks your names and positions.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.11.12",
@@ -3126,7 +3351,9 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID + C-TAP: program 9/8 as 2+2+2+3 and tap it; code checks the grouping and your tap timing."
+     "interaction": "C-GRID + C-TAP: program 9/8 as 2+2+2+3 and tap it; code checks the grouping and your tap timing.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.11.13",
@@ -3140,7 +3367,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-READ + C-QUIZ: match daf, riq and bendir to region and strike style; code checks each match."
+     "interaction": "C-READ + C-QUIZ: match daf, riq and bendir to region and strike style; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.11.14",
@@ -3154,7 +3382,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-READ + C-QUIZ: label the tombak's strokes and count a 6/8 cycle; code checks both."
+     "interaction": "C-READ + C-QUIZ: label the tombak's strokes and count a 6/8 cycle; code checks both.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.11.15",
@@ -3168,7 +3397,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID: program the swung bhangra chaal on dhol; code checks the stroke positions and swing amount."
+     "interaction": "C-GRID: program the swung bhangra chaal on dhol; code checks the stroke positions and swing amount.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.11.16",
@@ -3182,7 +3412,9 @@
       "Clayton 2000, '2.4.2 Images of cyclicity', pp. 17-18"
      ],
      "status": "needs-source",
-     "interaction": "C-READ + C-TAP: clap along to a qawwali pattern; code checks your clap timing."
+     "interaction": "C-READ + C-TAP: clap along to a qawwali pattern; code checks your clap timing.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "RHYTHM.11.17",
@@ -3196,7 +3428,8 @@
       "No document in the folder covers this yet"
      ],
      "status": "needs-source",
-     "interaction": "C-READ + C-QUIZ: fill in tradition, terms and credits for a borrowed rhythm; code checks no required field is empty."
+     "interaction": "C-READ + C-QUIZ: fill in tradition, terms and credits for a borrowed rhythm; code checks no required field is empty.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.11.18",
@@ -3212,7 +3445,8 @@
       "Snoman 2009, ch. 14, pp. 285-287"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-PROJECT: run rupak or 9/8 under a 4/4 break and mark where they line up; code checks your markers."
+     "interaction": "C-GRID + C-PROJECT: run rupak or 9/8 under a 4/4 break and mark where they line up; code checks your markers.",
+     "minutes": 60
     }
    ],
    "interactive": "A world map (C-TIMELINE) links to short cycles from each tradition, each shown as a ring with its strokes in low and high rows. The learner loads real dataset takes, marks repeating figures and programs cycles such as maqsum or 9/8. Code checks stroke positions and groupings against the named pattern; reading-only topics end with a quick check, and the credit rules are part of each lesson."
@@ -3234,7 +3468,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: answer how big the dataset is, its meters and credit rule; code checks each answer."
+     "interaction": "C-READ + C-QUIZ: answer how big the dataset is, its meters and credit rule; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.12.02",
@@ -3249,7 +3484,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID: load one groove by four drummers; code plots their timing and loudness side by side, and you rank who plays behind."
+     "interaction": "C-GRID: load one groove by four drummers; code plots their timing and loudness side by side, and you rank who plays behind.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.12.03",
@@ -3263,7 +3499,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: read the offset picture and say who plays ahead and who behind; code checks against the measured averages."
+     "interaction": "C-GRID + C-QUIZ: read the offset picture and say who plays ahead and who behind; code checks against the measured averages.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.12.04",
@@ -3279,7 +3516,8 @@
       "Senn et al 2016, 'Results', pp. 8-9"
      ],
      "status": "partly",
-     "interaction": "C-ABX: pick the real take from snapped and one-loudness copies blind; code scores your hit rate against chance."
+     "interaction": "C-ABX: pick the real take from snapped and one-loudness copies blind; code scores your hit rate against chance.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.12.05",
@@ -3293,7 +3531,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: measure ghost notes against backbeats in decibels; code computes the gap and checks your reading."
+     "interaction": "C-GRID + C-QUIZ: measure ghost notes against backbeats in decibels; code computes the gap and checks your reading.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.12.06",
@@ -3308,7 +3547,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: read the hat loudness pattern across takes and name the accented steps; code checks your answer."
+     "interaction": "C-GRID + C-QUIZ: read the hat loudness pattern across takes and name the accented steps; code checks your answer.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.12.07",
@@ -3324,7 +3564,8 @@
       "Câmara 2016, '2.1 Methods', pp. 22-25"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: measure a shuffle take's swing ratio; code computes it and checks yours within 0.05."
+     "interaction": "C-GRID + C-QUIZ: measure a shuffle take's swing ratio; code computes it and checks yours within 0.05.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.12.08",
@@ -3338,7 +3579,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID: move a real take's feel onto your pattern with an amount control; code checks offsets scale with the amount."
+     "interaction": "C-GRID: move a real take's feel onto your pattern with an amount control; code checks offsets scale with the amount.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.12.09",
@@ -3353,7 +3595,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID: sort fills by length and reuse one shape; code checks your fill keeps the chosen shape."
+     "interaction": "C-GRID: sort fills by length and reuse one shape; code checks your fill keeps the chosen shape.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.12.10",
@@ -3368,7 +3611,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: compare a real half-time take with a programmed bar; code shows offset and velocity differences for you to name."
+     "interaction": "C-GRID + C-QUIZ: compare a real half-time take with a programmed bar; code shows offset and velocity differences for you to name.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.12.11",
@@ -3383,7 +3627,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: load a 6/8 or triplet take and find the hits off the straight grid; code checks each one."
+     "interaction": "C-GRID + C-QUIZ: load a 6/8 or triplet take and find the hits off the straight grid; code checks each one.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.12.12",
@@ -3399,7 +3644,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', p. 34"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-QUIZ: compare a New Orleans funk take with a rock take; code measures density, ghosts and swing and checks your comparisons."
+     "interaction": "C-GRID + C-QUIZ: compare a New Orleans funk take with a rock take; code measures density, ghosts and swing and checks your comparisons.",
+     "minutes": 10
     },
     {
      "id": "RHYTHM.12.13",
@@ -3414,7 +3660,8 @@
       "Senn et al 2017, 'Study C', pp. 11-13"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: repeat the looseness test after practice; code compares your new threshold with your first one."
+     "interaction": "C-ABX: repeat the looseness test after practice; code compares your new threshold with your first one.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.12.14",
@@ -3430,7 +3677,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-MATCH: rebuild a played bar by ear; code scores each hit's position and velocity against the take."
+     "interaction": "C-GRID + C-MATCH: rebuild a played bar by ear; code scores each hit's position and velocity against the take.",
+     "minutes": 15
     },
     {
      "id": "RHYTHM.12.15",
@@ -3446,7 +3694,8 @@
       "Hockman and Davies 2015, pp. 1, 5"
      ],
      "status": "partly",
-     "interaction": "C-GRID + C-PROJECT: render a credited take on your kit and chop it; code checks credit, slices and resequencing; groove is yours to judge."
+     "interaction": "C-GRID + C-PROJECT: render a credited take on your kit and chop it; code checks credit, slices and resequencing; groove is yours to judge.",
+     "minutes": 60
     }
    ],
    "interactive": "Real drummers' MIDI takes load into the grid with an offset picture and a velocity plot for every hit. The learner measures swing, ghost levels and hat accents, runs blind tests, and borrows a feel onto their own pattern with an amount control. Code does all the measuring and scoring, and shows the learner's numbers next to the dataset's."

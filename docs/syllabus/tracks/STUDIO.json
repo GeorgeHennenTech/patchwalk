@@ -22,7 +22,8 @@
       "Câmara 2016, '1.4', pp. 3-9"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE, C-QUIZ: place six events from the history unit on a line; code checks the order and shows the source for each."
+     "interaction": "C-TIMELINE, C-QUIZ: place six events from the history unit on a line; code checks the order and shows the source for each.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.1.02",
@@ -38,7 +39,9 @@
       "Câmara 2016, '1.5 Traits', pp. 9-11"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE, C-TAP: mark sections on a reference you load (it stays in the browser) and tap the One; code checks taps against the grid and that marks sit on bar lines; whether a passage is a break is your call."
+     "interaction": "C-ARRANGE, C-TAP: mark sections on a reference you load (it stays in the browser) and tap the One; code checks taps against the grid and that marks sit on bar lines; whether a passage is a break is your call.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "STUDIO.1.03",
@@ -57,7 +60,8 @@
       "Câmara 2016, '1.5 Traits of funk', pp. 9-11"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: build the bar; code checks the beat-1 accent, ghost-note velocities under a set level and a swing ratio inside the target window."
+     "interaction": "C-GRID: build the bar; code checks the beat-1 accent, ghost-note velocities under a set level and a swing ratio inside the target window.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.1.04",
@@ -75,7 +79,8 @@
       "Hockman 2013, '2.4 Origins of breakbeats', pp. 35"
      ],
      "status": "sourced",
-     "interaction": "C-GRID, C-ABX: remove hits and add a counter-line; code counts empty steps and off-beat onsets; an A/B with the busy version lets you judge which grooves more."
+     "interaction": "C-GRID, C-ABX: remove hits and add a counter-line; code counts empty steps and off-beat onsets; an A/B with the busy version lets you judge which grooves more.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.1.05",
@@ -92,7 +97,8 @@
       "Câmara 2016, 'Part II: pickups; anticipations', pp. 62-79"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL, C-GRID: write two bars against the groove; code reports how many bass notes land with the kick, how many anticipate it and how much of the bar is silent."
+     "interaction": "C-ROLL, C-GRID: write two bars against the groove; code reports how many bass notes land with the kick, how many anticipate it and how much of the bar is silent.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.1.06",
@@ -106,7 +112,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-RECIPE, C-MATCH: rebuild each sound step by step from a plain wave; code scores the match against the recipe's target; whether it fits funk is judged against your map."
+     "interaction": "C-RECIPE, C-MATCH: rebuild each sound step by step from a plain wave; code scores the match against the recipe's target; whether it fits funk is judged against your map.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.1.07",
@@ -124,7 +131,8 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I11"
      ],
      "status": "partly",
-     "interaction": "C-CHORD, C-ARRANGE, C-MIXER: code checks the vamp's notes are in the chosen mode, the break is eight bars on a phrase line and nothing clips; the balance is your judgement."
+     "interaction": "C-CHORD, C-ARRANGE, C-MIXER: code checks the vamp's notes are in the chosen mode, the break is eight bars on a phrase line and nothing clips; the balance is your judgement.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.1.08",
@@ -142,7 +150,8 @@
       "Hockman and Davies 2015, pp. 1, 5"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT, C-GRID: the brief checks tempo, eight bars, a bounced file with no clipping and timing looser than the grid; feel is yours to judge."
+     "interaction": "C-PROJECT, C-GRID: the brief checks tempo, eight bars, a bounced file with no clipping and timing looser than the grid; feel is yours to judge.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.1.09",
@@ -159,7 +168,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT, C-GRID: code checks one slice per hit, eight resequenced bars and whether the downbeat slice starts each bar; you say why you kept or broke it."
+     "interaction": "C-PROJECT, C-GRID: code checks one slice per hit, eight resequenced bars and whether the downbeat slice starts each bar; you say why you kept or broke it.",
+     "minutes": 120
     }
    ]
   },
@@ -184,7 +194,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 5"
      ],
      "status": "partly",
-     "interaction": "C-READ, C-QUIZ: read the card and its sources; a three-question check asks which claims rest on one footnote."
+     "interaction": "C-READ, C-QUIZ: read the card and its sources; a three-question check asks which claims rest on one footnote.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.2.02",
@@ -199,7 +210,8 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE, C-SPECTRO: mark drop-outs and echo throws on a reference you load; code checks marks sit on beats and counts them per section; naming what dropped out is yours."
+     "interaction": "C-ARRANGE, C-SPECTRO: mark drop-outs and echo throws on a reference you load; code checks marks sit on beats and counts them per section; naming what dropped out is yours.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.2.03",
@@ -214,7 +226,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "needs-source",
-     "interaction": "C-GRID: build both bars; code checks kick and snare placement for each pattern and plays them side by side."
+     "interaction": "C-GRID: build both bars; code checks kick and snare placement for each pattern and plays them side by side.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.2.04",
@@ -233,7 +246,8 @@
       "Roads 2015, Composing Electronic Music, ch. 6, 'Tape echo feedback', pp. 192"
      ],
      "status": "sourced",
-     "interaction": "C-GRID, C-FLOW: route hits to a delay; code checks the delay time is a note value of the tempo and shows each echo on the grid."
+     "interaction": "C-GRID, C-FLOW: route hits to a delay; code checks the delay time is a note value of the tempo and shows each echo on the grid.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.2.05",
@@ -249,7 +263,8 @@
       "Snoman 2009, ch. 17 Bass, pp. 340-342"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE, C-SPECTRUM: rebuild the bass in steps; code checks energy sits low with little above the cutoff and scores the match."
+     "interaction": "C-RECIPE, C-SPECTRUM: rebuild the bass in steps; code checks energy sits low with little above the cutoff and scores the match.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.2.06",
@@ -267,7 +282,8 @@
       "Roads 2015, Composing Electronic Music, ch. 7, 'The special case of bass melodies', pp. 233-234"
      ],
      "status": "partly",
-     "interaction": "C-ROLL: write four bars; code reports note density, rest share and range; whether it sings is yours to judge."
+     "interaction": "C-ROLL: write four bars; code reports note density, rest share and range; whether it sings is yours to judge.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.2.07",
@@ -285,7 +301,8 @@
       "Snoman 2009, ch. 2 'Digital delay', p. 55"
      ],
      "status": "partly",
-     "interaction": "C-RACK, C-SPECTRO: set chord, delay and loop filter; code checks each echo loses high energy compared with the one before."
+     "interaction": "C-RACK, C-SPECTRO: set chord, delay and loop filter; code checks each echo loses high energy compared with the one before.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.2.08",
@@ -300,7 +317,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U21"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK, C-CURVE: play the siren with the mod wheel; code checks pitch moves and the delay is tempo-synced; the dub link is marked unsourced."
+     "interaction": "C-RACK, C-CURVE: play the siren with the mod wheel; code checks pitch moves and the delay is tempo-synced; the dub link is marked unsourced.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.2.09",
@@ -319,7 +337,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Echo'"
      ],
      "status": "partly",
-     "interaction": "C-MIXER, C-STUDIO: record a live pass; code logs mutes and sends, checks they land near beat lines and that feedback never runs away; the musical choices are yours."
+     "interaction": "C-MIXER, C-STUDIO: record a live pass; code logs mutes and sends, checks they land near beat lines and that feedback never runs away; the musical choices are yours.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.2.10",
@@ -334,7 +353,8 @@
       "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 630-631"
      ],
      "status": "partly",
-     "interaction": "C-CHORD, C-ROLL: build the loop; code checks the notes fit the mode and names the chords; comparing with references is yours."
+     "interaction": "C-CHORD, C-ROLL: build the loop; code checks the notes fit the mode and names the chords; comparing with references is yours.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.2.11",
@@ -351,7 +371,8 @@
       "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: lay out both halves; code checks the version adds no new notes, only mutes, sends and effects."
+     "interaction": "C-ARRANGE: lay out both halves; code checks the version adds no new notes, only mutes, sends and effects.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.2.12",
@@ -371,7 +392,8 @@
       "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'Conceptualizing the Mix', pdf pp. 64-70"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM, C-METER: load references; code compares band energy and echo tails with your mix after matching loudness; what to change is yours."
+     "interaction": "C-SPECTRUM, C-METER: load references; code compares band energy and echo tails with your mix after matching loudness; what to change is yours.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.2.13",
@@ -388,7 +410,8 @@
       "Charles 2020, Dancecult 12(1), pp. 44"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT, C-STUDIO: the brief checks tempo, both halves present, logged desk moves and no clipping; feel and space are yours to judge."
+     "interaction": "C-PROJECT, C-STUDIO: the brief checks tempo, both halves present, logged desk moves and no clipping; feel and space are yours to judge.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.2.14",
@@ -403,7 +426,8 @@
       "Charles 2020, Dancecult 12(1), pp. 44"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT, C-MIXER: code checks the source is one of your earlier projects and lists the mutes and throws added; the result is yours to judge."
+     "interaction": "C-PROJECT, C-MIXER: code checks the source is one of your earlier projects and lists the mutes and throws added; the result is yours to judge.",
+     "minutes": 120
     }
    ]
   },
@@ -428,7 +452,8 @@
       "Hockman 2013, '3.1 SP-12, SP-1200 and MPC', pp. 97-99"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE, C-QUIZ: dJs looping breaks in the Bronx and drum samplers with pads shaped hip-hop production; order the events; code checks the order."
+     "interaction": "C-TIMELINE, C-QUIZ: dJs looping breaks in the Bronx and drum samplers with pads shaped hip-hop production; order the events; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.3.02",
@@ -443,7 +468,9 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE, C-TAP: tap the hats over a reference you load; code estimates the swing ratio from your taps."
+     "interaction": "C-ARRANGE, C-TAP: tap the hats over a reference you load; code estimates the swing ratio from your taps.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "STUDIO.3.03",
@@ -460,7 +487,9 @@
       "Pejrolo and Metcalfe 2017, ch. 7 'Sample parameters and effects', pp. 249-252"
      ],
      "status": "sourced",
-     "interaction": "C-TAP, C-GRID: play the beat; code shows each hit's offset in ms and velocity spread; it does not quantize unless you ask."
+     "interaction": "C-TAP, C-GRID: play the beat; code shows each hit's offset in ms and velocity spread; it does not quantize unless you ask.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "STUDIO.3.04",
@@ -479,7 +508,8 @@
       "Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SCOPE: rebuild the sound; code checks the pitch drop and the hold, and tunes it to the track's key."
+     "interaction": "C-RECIPE, C-SCOPE: rebuild the sound; code checks the pitch drop and the hold, and tunes it to the track's key.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.3.05",
@@ -498,7 +528,8 @@
       "Snoman 2009, ch. 6 'Creating professional loops from records', pp. 144-145"
      ],
      "status": "partly",
-     "interaction": "C-ROLL, C-QUIZ: map chops to pads; code checks slice starts at zero crossings; a quiz confirms the source is yours or cleared."
+     "interaction": "C-ROLL, C-QUIZ: map chops to pads; code checks slice starts at zero crossings; a quiz confirms the source is yours or cleared.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.3.06",
@@ -514,7 +545,8 @@
       "Owsinski 2013, ch. 17 interview with Jimmy Douglass (one engineer's view), on mixing rap and in the box, pdf pp. 252-256"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE, C-MIXER: code checks the loop length is constant and at least three drop-outs fall on bar lines."
+     "interaction": "C-ARRANGE, C-MIXER: code checks the loop length is constant and at least three drop-outs fall on bar lines.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.3.07",
@@ -533,7 +565,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 15, 'Arrangements', pp. 311-312"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: the brief checks tempo, length, drop-outs and no clipping; feel is yours."
+     "interaction": "C-PROJECT: the brief checks tempo, length, drop-outs and no clipping; feel is yours.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.3.08",
@@ -551,7 +584,8 @@
       "Senn et al 2016, 'Method and results', pp. 3, 5, 8-10"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT, C-GRID: code measures average offset and spread per drum against your first version; you judge where it stops grooving."
+     "interaction": "C-PROJECT, C-GRID: code measures average offset and spread per drum against your first version; you judge where it stops grooving.",
+     "minutes": 120
     }
    ]
   },
@@ -576,7 +610,8 @@
       "Charles 2020, Dancecult 12(1), pp. 40-41"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE, C-QUIZ: order the events and say which come from an AI-written report."
+     "interaction": "C-TIMELINE, C-QUIZ: order the events and say which come from an AI-written report.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.4.02",
@@ -591,7 +626,8 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: mark sections on a reference you load; code checks bar counts and sums section lengths."
+     "interaction": "C-ARRANGE: mark sections on a reference you load; code checks bar counts and sums section lengths.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.4.03",
@@ -607,7 +643,8 @@
       "Snoman 2009, ch. 16, pp. 315-319"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: code checks each variation differs from the main bar by at least two hits and the fill sits in the phrase's last bar."
+     "interaction": "C-GRID: code checks each variation differs from the main bar by at least two hits and the fill sits in the phrase's last bar.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.4.04",
@@ -624,7 +661,8 @@
       "Hockman 2013, '3.1 Samplers', pp. 80-97"
      ],
      "status": "sourced",
-     "interaction": "C-ABX, C-SPECTRUM: set the crusher; code reports bit depth and the lost highs; an ABX tests whether you can hear each step."
+     "interaction": "C-ABX, C-SPECTRUM: set the crusher; code reports bit depth and the lost highs; an ABX tests whether you can hear each step.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.4.05",
@@ -640,7 +678,8 @@
       "Snoman 2009, ch. 17 Bass, pp. 340-342"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE, C-MATCH: build the dark, moody bass the manual gives for trip-hop; rebuild the bass; code scores the match."
+     "interaction": "C-RECIPE, C-MATCH: build the dark, moody bass the manual gives for trip-hop; rebuild the bass; code scores the match.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.4.06",
@@ -656,7 +695,8 @@
       "Snoman 2009, ch. 17 Bass, pp. 340-342"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL: write a bass line that leaves room for the snare and moves on the phrase; code reports bass notes landing on snare hits and flags them."
+     "interaction": "C-ROLL: write a bass line that leaves room for the snare and moves on the phrase; code reports bass notes landing on snare hits and flags them.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.4.07",
@@ -671,7 +711,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Vinyl distortion'"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SPECTRUM: code checks the noise layer sits below the music by a set margin; style fit is yours."
+     "interaction": "C-RECIPE, C-SPECTRUM: code checks the noise layer sits below the music by a set margin; style fit is yours.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.4.08",
@@ -686,7 +727,8 @@
       "Snoman 2009, ch. 6 'Gritty sounds', p. 147"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE, C-ABX: compare clean and bounced versions; code shows the changed spectrum."
+     "interaction": "C-RECIPE, C-ABX: compare clean and bounced versions; code shows the changed spectrum.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.4.09",
@@ -703,7 +745,8 @@
       "Allen 2018, ch. 10.3 'Moby, Porcelain, Take Two', pp. 107 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-CHORD, C-ROLL: code names chords and inversions and measures voice movement in semitones."
+     "interaction": "C-CHORD, C-ROLL: code names chords and inversions and measures voice movement in semitones.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.4.10",
@@ -721,7 +764,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 17, 'Arrangement', pp. 345"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: code checks section labels and that verse 2 differs from verse 1 in at least one part."
+     "interaction": "C-ARRANGE: code checks section labels and that verse 2 differs from verse 1 in at least one part.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.4.11",
@@ -737,7 +781,8 @@
       "Owsinski 2013, ch. 4 'The Mechanics of Mixing', 'Conceptualizing the Mix', pdf pp. 64-70"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM, C-METER: code compares top-end energy and correlation with level-matched references."
+     "interaction": "C-SPECTRUM, C-METER: code compares top-end energy and correlation with level-matched references.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.4.12",
@@ -754,7 +799,8 @@
       "Snoman 2009, ch. 16, pp. 313-327"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: the brief checks tempo, sections, length and no clipping; mood is yours."
+     "interaction": "C-PROJECT: the brief checks tempo, sections, length and no clipping; mood is yours.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.4.13",
@@ -770,7 +816,8 @@
       "Charles 2020, Dancecult 12(1), pp. 40-41"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT, C-MIXER: code lists what changed from the first version; you explain the choice."
+     "interaction": "C-PROJECT, C-MIXER: code lists what changed from the first version; you explain the choice.",
+     "minutes": 120
     }
    ]
   },
@@ -794,7 +841,8 @@
       "Hockman 2013, '2.3 UK dance origins', pp. 30-31"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE, C-QUIZ: house grew in Chicago clubs after disco and reached Britain as acid house; order the events; code checks."
+     "interaction": "C-TIMELINE, C-QUIZ: house grew in Chicago clubs after disco and reached Britain as acid house; order the events; code checks.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.5.02",
@@ -809,7 +857,9 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE, C-TAP: mark sections on a reference you load; code checks bar counts."
+     "interaction": "C-ARRANGE, C-TAP: mark sections on a reference you load; code checks bar counts.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "STUDIO.5.03",
@@ -825,7 +875,8 @@
       "Snoman 2009, ch. 11 House Rhythms, pp. 235-241"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: code checks a kick on every beat and a change at each four-bar line."
+     "interaction": "C-GRID: code checks a kick on every beat and a change at each four-bar line.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.5.04",
@@ -840,7 +891,8 @@
       "Snoman 2009, ch. 11 Bass, pp. 241-245"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE, C-SCOPE: code checks bass notes avoid the kick's attack and scores the match."
+     "interaction": "C-RECIPE, C-SCOPE: code checks bass notes avoid the kick's attack and scores the match.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.5.05",
@@ -858,7 +910,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E5.5"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-MATCH: program a chord stab and a keys part; code scores each rebuild."
+     "interaction": "C-RECIPE, C-MATCH: program a chord stab and a keys part; code scores each rebuild.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.5.06",
@@ -875,7 +928,8 @@
       "Allen 2018, ch. 28 'Song Analysis: Get Lucky (Daft Punk)', pp. 234-239 (contents list only; chapter not in the preview)"
      ],
      "status": "partly",
-     "interaction": "C-ROLL, C-ARRANGE: code names the mode and checks each section starts on a phrase line."
+     "interaction": "C-ROLL, C-ARRANGE: code names the mode and checks each section starts on a phrase line.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.5.07",
@@ -892,7 +946,8 @@
       "Snoman 2009, ch. 19 'Mixing', pp. 387-390"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER, C-COMP: code checks kick peak level against the others and shows gain reduction on the bass."
+     "interaction": "C-MIXER, C-COMP: code checks kick peak level against the others and shows gain reduction on the bass.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.5.08",
@@ -912,7 +967,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 13, 'Arrangements', pp. 281-282"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: the brief checks tempo, a DJ-mixable intro, sections and no clipping."
+     "interaction": "C-PROJECT: the brief checks tempo, a DJ-mixable intro, sections and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.5.09",
@@ -926,7 +982,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-PROJECT: code lists the parts you replaced; whether it reads as organic house is yours to judge."
+     "interaction": "C-PROJECT: code lists the parts you replaced; whether it reads as organic house is yours to judge.",
+     "minutes": 120
     }
    ]
   },
@@ -950,7 +1007,8 @@
       "Hockman 2013, '2.4.2 Hardcore', p. 44"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE, C-QUIZ: techno was named on a 1988 compilation of Detroit records; order the events; code checks."
+     "interaction": "C-TIMELINE, C-QUIZ: techno was named on a 1988 compilation of Detroit records; order the events; code checks.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.6.02",
@@ -965,7 +1023,8 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE, C-SPECTRO: mark changes on a reference you load; code counts them per 16 bars."
+     "interaction": "C-ARRANGE, C-SPECTRO: mark changes on a reference you load; code counts them per 16 bars.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.6.03",
@@ -981,7 +1040,8 @@
       "Snoman 2009, ch. 14 Techno: Musical Analysis, pp. 284-291"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: code checks each loop's length and that layers do not double the same steps."
+     "interaction": "C-GRID: code checks each loop's length and that layers do not double the same steps.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.6.04",
@@ -996,7 +1056,8 @@
       "Snoman 2009, ch. 14, pp. 285-287"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: code shows where the loops realign and checks the cycle is 3 against 4."
+     "interaction": "C-GRID: code shows where the loops realign and checks the cycle is 3 against 4.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.6.05",
@@ -1012,7 +1073,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288-289"
      ],
      "status": "partly",
-     "interaction": "C-RACK, C-CURVE: record automation; code checks moves span at least 32 bars."
+     "interaction": "C-RACK, C-CURVE: record automation; code checks moves span at least 32 bars.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.6.06",
@@ -1029,7 +1091,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 288"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE, C-METER: code plots loudness by section and flags a single large peak."
+     "interaction": "C-ARRANGE, C-METER: code plots loudness by section and flags a single large peak.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.6.07",
@@ -1049,7 +1112,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 14, 'Techno', pp. 292"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: the brief checks tempo, length, recorded moves and no clipping."
+     "interaction": "C-PROJECT: the brief checks tempo, length, recorded moves and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.6.08",
@@ -1064,7 +1128,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-PROJECT, C-MIXER: put dub chords and echo throws over your techno; code lists added throws; fit is yours to judge."
+     "interaction": "C-PROJECT, C-MIXER: put dub chords and echo throws over your techno; code lists added throws; fit is yours to judge.",
+     "minutes": 120
     }
    ]
   },
@@ -1088,7 +1153,8 @@
       "Charles 2020, Dancecult 12(1), pp. 29"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE, C-QUIZ: trance in one manual, and psytrance's full-on and progressive branches in one article; order the events; code checks."
+     "interaction": "C-TIMELINE, C-QUIZ: trance in one manual, and psytrance's full-on and progressive branches in one article; order the events; code checks.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.7.02",
@@ -1105,7 +1171,8 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: mark breakdown, build and drop in three references and time each; code measures each section in bars."
+     "interaction": "C-ARRANGE: mark breakdown, build and drop in three references and time each; code measures each section in bars.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.7.03",
@@ -1123,7 +1190,8 @@
       "Charles 2020, Dancecult 12(1), pp. 30-31"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: program trance drums, then the same kit at the 148-150 the article gives for forest psytrance; code checks tempo and kick placement at both speeds."
+     "interaction": "C-GRID: program trance drums, then the same kit at the 148-150 the article gives for forest psytrance; code checks tempo and kick placement at both speeds.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.7.04",
@@ -1136,7 +1204,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-ROLL, C-GRID: write a bass that fills the off-beats around the kick; code checks bass notes avoid kick steps."
+     "interaction": "C-ROLL, C-GRID: write a bass that fills the off-beats around the kick; code checks bass notes avoid kick steps.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.7.05",
@@ -1152,7 +1221,8 @@
       "Snoman 2009, ch. 12 Melodic Timbres, pp. 263-264"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-METER: code scores the match and checks width stays mono-safe."
+     "interaction": "C-RECIPE, C-METER: code scores the match and checks width stays mono-safe.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.7.06",
@@ -1167,7 +1237,8 @@
       "Gotham et al 2022, Open Music Theory, 'Modal Schemas', pp. 630-631"
      ],
      "status": "partly",
-     "interaction": "C-ROLL, C-CHORD: write a minor-mode lead over a pedal; code checks notes fit the mode."
+     "interaction": "C-ROLL, C-CHORD: write a minor-mode lead over a pedal; code checks notes fit the mode.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.7.07",
@@ -1184,7 +1255,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266-270"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: build a 32-bar breakdown, roll and drop; code checks phrase lengths and the roll's final bar."
+     "interaction": "C-ARRANGE: build a 32-bar breakdown, roll and drop; code checks phrase lengths and the roll's final bar.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.7.08",
@@ -1201,7 +1273,8 @@
       "Charles 2020, Dancecult 12(1), pp. 30-31"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: grow the 16-bar forest sketch into a full track, or write a trance track; the brief checks tempo, sections and no clipping."
+     "interaction": "C-PROJECT: grow the 16-bar forest sketch into a full track, or write a trance track; the brief checks tempo, sections and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.7.09",
@@ -1217,7 +1290,8 @@
       "Charles 2020, Dancecult 12(1), pp. 33-35"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: invent a tag for your track and change drums, bass and timbre to fit it, as the article shows scenes doing; code lists the changes; you write what the tag means."
+     "interaction": "C-PROJECT: invent a tag for your track and change drums, bass and timbre to fit it, as the article shows scenes doing; code lists the changes; you write what the tag means.",
+     "minutes": 120
     }
    ]
   },
@@ -1241,7 +1315,8 @@
       "Alwakeel 2009, Dancecult 1(1), pp. 2-5"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE, C-QUIZ: ambient music was named in the 1970s; order the events; code checks."
+     "interaction": "C-TIMELINE, C-QUIZ: ambient music was named in the 1970s; order the events; code checks.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.8.02",
@@ -1256,7 +1331,8 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE, C-SPECTRO: code timestamps your marks and shows the spectrum between them."
+     "interaction": "C-ARRANGE, C-SPECTRO: code timestamps your marks and shows the spectrum between them.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.8.03",
@@ -1272,7 +1348,8 @@
       "Snoman 2009, ch. 17 Rhythm Timbres, pp. 333-336"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: write soft, small drums, or decide to leave them out; code checks drum level sits below the pads by a set margin."
+     "interaction": "C-GRID: write soft, small drums, or decide to leave them out; code checks drum level sits below the pads by a set margin.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.8.04",
@@ -1290,7 +1367,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E4.2"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SPECTRO: build warm pads and an evolving drone; code checks the drone changes over a minute."
+     "interaction": "C-RECIPE, C-SPECTRO: build warm pads and an evolving drone; code checks the drone changes over a minute.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.8.05",
@@ -1306,7 +1384,8 @@
       "Snoman 2009, ch. 17 Wind Instruments, pp. 338-340"
      ],
      "status": "partly",
-     "interaction": "C-ROLL, C-CHORD: write a melody over a weak or absent tonic with a soft wind-like lead; code names chords and marks where the tonic appears."
+     "interaction": "C-ROLL, C-CHORD: write a melody over a weak or absent tonic with a soft wind-like lead; code names chords and marks where the tonic appears.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.8.06",
@@ -1322,7 +1401,8 @@
       "Roads 2015, Composing Electronic Music, ch. 9, 'New mesostructures: masses, clusters, streams, and clouds', pp. 308-314"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: arrange as slowly shifting clouds rather than sections; code checks no two minutes are identical."
+     "interaction": "C-ARRANGE: arrange as slowly shifting clouds rather than sections; code checks no two minutes are identical.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.8.07",
@@ -1339,7 +1419,8 @@
       "Snoman 2009, ch. 17, pp. 331-345"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: grow the chill-out sketch into a full piece; the brief checks length, no clipping and slow change."
+     "interaction": "C-PROJECT: grow the chill-out sketch into a full piece; the brief checks length, no clipping and slow change.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.8.08",
@@ -1353,7 +1434,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-PROJECT: take the piece toward space ambient or tribal ambient; code lists changes; fit is yours."
+     "interaction": "C-PROJECT: take the piece toward space ambient or tribal ambient; code lists changes; fit is yours.",
+     "minutes": 120
     }
    ]
   },
@@ -1375,7 +1457,8 @@
       "Hockman 2013, '2.2-2.4.4', pp. 22-75"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE, C-QUIZ: place twelve events from 1988 to 1997; code checks the order."
+     "interaction": "C-TIMELINE, C-QUIZ: place twelve events from 1988 to 1997; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.9.02",
@@ -1392,7 +1475,9 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 5"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE, C-TAP: code estimates tempo from your taps and checks section bar counts."
+     "interaction": "C-ARRANGE, C-TAP: code estimates tempo from your taps and checks section bar counts.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "STUDIO.9.03",
@@ -1408,7 +1493,9 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 5"
      ],
      "status": "sourced",
-     "interaction": "C-TAP: tap the drums and then the bass to hear a fast break over a slower-feeling bass; code compares your two tap rates and shows the ratio."
+     "interaction": "C-TAP: tap the drums and then the bass to hear a fast break over a slower-feeling bass; code compares your two tap rates and shows the ratio.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "STUDIO.9.04",
@@ -1426,7 +1513,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: chop the break you wrote in the funk studio into the drum and bass pattern; code checks slice placement against the pattern and tempo."
+     "interaction": "C-GRID: chop the break you wrote in the funk studio into the drum and bass pattern; code checks slice placement against the pattern and tempo.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.9.05",
@@ -1443,7 +1531,8 @@
       "Hockman 2013, '3.2.4 Arrangement and modification', pp. 126-127"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: code checks each edit sits inside its bar and counts edits per eight bars."
+     "interaction": "C-GRID: code checks each edit sits inside its bar and counts edits per eight bars.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.9.06",
@@ -1459,7 +1548,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 2-5"
      ],
      "status": "sourced",
-     "interaction": "C-GRID, C-ABX: compare a chopped live break with two-step programming at the same tempo; code checks both bars; you judge the feel in an A/B."
+     "interaction": "C-GRID, C-ABX: compare a chopped live break with two-step programming at the same tempo; code checks both bars; you judge the feel in an A/B.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.9.07",
@@ -1477,7 +1567,8 @@
       "Snoman 2009, ch. 11, pp. 241"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SPECTRUM: code checks the sub's energy is below 100 Hz and in mono."
+     "interaction": "C-RECIPE, C-SPECTRUM: code checks the sub's energy is below 100 Hz and in mono.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.9.08",
@@ -1492,7 +1583,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U3 levels 3-5"
      ],
      "status": "needs-source",
-     "interaction": "C-RECIPE, C-MATCH: detune saws into a moving reese and keep long notes alive; code scores the match and shows the beating rate."
+     "interaction": "C-RECIPE, C-MATCH: detune saws into a moving reese and keep long notes alive; code scores the match and shows the beating rate.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.9.09",
@@ -1511,7 +1603,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E5.5"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE: design pads and stabs of the kind the thesis's atmospheric strand used; code scores each rebuild."
+     "interaction": "C-RECIPE: design pads and stabs of the kind the thesis's atmospheric strand used; code scores each rebuild.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.9.10",
@@ -1526,7 +1619,8 @@
       "Snoman 2009, ch. 18 Vocals and Sound FX, pp. 357"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE, C-ARRANGE: design effects and processed vocal sounds to bridge sections; code checks each effect ends on a phrase line."
+     "interaction": "C-RECIPE, C-ARRANGE: design effects and processed vocal sounds to bridge sections; code checks each effect ends on a phrase line.",
+     "minutes": 30
     },
     {
      "id": "STUDIO.9.11",
@@ -1543,7 +1637,8 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I15"
      ],
      "status": "partly",
-     "interaction": "C-CHORD, C-ROLL: write slow chords under fast drums; code names chords and counts changes per 8 bars."
+     "interaction": "C-CHORD, C-ROLL: write slow chords under fast drums; code names chords and counts changes per 8 bars.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.9.12",
@@ -1559,7 +1654,8 @@
       "Snoman 2009, ch. 18, pp. 357"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: arrange once in song form and once as one level that warps; code compares the two energy curves."
+     "interaction": "C-ARRANGE: arrange once in song form and once as one level that warps; code compares the two energy curves.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.9.13",
@@ -1577,7 +1673,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments; Drum Kick; Snare Drum; Hi-Hats and Cymbals', pp. 381-386"
      ],
      "status": "partly",
-     "interaction": "C-COMP, C-SPECTRUM: code shows gain reduction and band balance against level-matched references."
+     "interaction": "C-COMP, C-SPECTRUM: code shows gain reduction and band balance against level-matched references.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.9.14",
@@ -1595,7 +1692,8 @@
       "Christodoulou 2020, Dancecult 12(1), pp. 13-15"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: name ragga, atmospheric, techstep and drumfunk from written examples and the thesis's descriptions; code scores answers and links each to its source page."
+     "interaction": "C-QUIZ: name ragga, atmospheric, techstep and drumfunk from written examples and the thesis's descriptions; code scores answers and links each to its source page.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.9.15",
@@ -1614,7 +1712,8 @@
       "Snoman 2009, ch. 18, pp. 349-357"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: the brief checks tempo, sections, mono sub and no clipping."
+     "interaction": "C-PROJECT: the brief checks tempo, sections, mono sub and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.9.16",
@@ -1632,7 +1731,8 @@
       "Hockman 2013, '2.4.4.3 Techstep', pp. 72-75"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: take your track toward techstep or drumfunk and name what changed; code lists changed parts; you explain the choice."
+     "interaction": "C-PROJECT: take your track toward techstep or drumfunk and name what changed; code lists changed parts; you explain the choice.",
+     "minutes": 120
     }
    ]
   },
@@ -1655,7 +1755,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 51-61"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE, C-QUIZ: recap: from speed garage in 1996 to 2-step in 1997 and on to dubstep; order the events; code checks."
+     "interaction": "C-TIMELINE, C-QUIZ: recap: from speed garage in 1996 to 2-step in 1997 and on to dubstep; order the events; code checks.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.10.02",
@@ -1671,7 +1772,9 @@
       "Snoman 2009, ch. 13, pp. 272-273"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE, C-TAP: map the kick gaps, snare skips and vocal chops in three references; code checks your tapped kicks against the grid."
+     "interaction": "C-ARRANGE, C-TAP: map the kick gaps, snare skips and vocal chops in three references; code checks your tapped kicks against the grid.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "STUDIO.10.03",
@@ -1689,7 +1792,8 @@
       "Snoman 2009, ch. 13 Drum Rhythms, pp. 274-276"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: program 2-step with kicks removed and skipping snares, shaped with garage drum sounds; code checks kick and snare placement."
+     "interaction": "C-GRID: program 2-step with kicks removed and skipping snares, shaped with garage drum sounds; code checks kick and snare placement.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.10.04",
@@ -1708,7 +1812,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E5.5"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL, C-RECIPE: chop a vocal you own and program a bass and a stab; code checks chop starts and scores the stab."
+     "interaction": "C-ROLL, C-RECIPE: chop a vocal you own and program a bass and a stab; code checks chop starts and scores the stab.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.10.05",
@@ -1727,7 +1832,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 13, 'Arrangements', pp. 281-282"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: arrange from loop versions and punctuate with short effects; code checks section lengths."
+     "interaction": "C-ARRANGE: arrange from loop versions and punctuate with short effects; code checks section lengths.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.10.06",
@@ -1744,7 +1850,8 @@
       "Snoman 2009, ch. 19 'Mixing', 'Volume Adjustments; Drum Kick; Snare Drum; Hi-Hats and Cymbals', pp. 381-386"
      ],
      "status": "partly",
-     "interaction": "C-METER, C-SPECTRUM: compare your drum and vocal balance with references; code compares level-matched balance."
+     "interaction": "C-METER, C-SPECTRUM: compare your drum and vocal balance with references; code compares level-matched balance.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.10.07",
@@ -1763,7 +1870,8 @@
       "Snoman 2009, ch. 13, pp. 282"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: write a full 2-step track; the brief checks tempo, sections and no clipping."
+     "interaction": "C-PROJECT: write a full 2-step track; the brief checks tempo, sections and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.10.08",
@@ -1780,7 +1888,8 @@
       "Snoman 2009, ch. 13, pp. 273"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT, C-GRID: trade drums with a breaks pattern, as the breaks history describes; code lists drum changes."
+     "interaction": "C-PROJECT, C-GRID: trade drums with a breaks pattern, as the breaks history describes; code lists drum changes.",
+     "minutes": 120
     }
    ]
   },
@@ -1805,7 +1914,8 @@
       "Wikipedia, 'UK garage; Dubstep' (read for CURRICULUM.md plan as S8; not in the folder)"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE, C-QUIZ: london dubstep grew from garage between 2001 and 2006; order the events; code checks."
+     "interaction": "C-TIMELINE, C-QUIZ: london dubstep grew from garage between 2001 and 2006; order the events; code checks.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.11.02",
@@ -1821,7 +1931,8 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE, C-SPECTRO: map where the sub plays, where nothing plays and how long each lasts; code times your silence marks."
+     "interaction": "C-ARRANGE, C-SPECTRO: map where the sub plays, where nothing plays and how long each lasts; code times your silence marks.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.11.03",
@@ -1836,7 +1947,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM: measure sub and mid-bass in three references on an analyser; code reports band energy per reference."
+     "interaction": "C-SPECTRUM: measure sub and mid-bass in three references on an analyser; code reports band energy per reference.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.11.04",
@@ -1852,7 +1964,8 @@
       "Snoman 2009, ch. 18, pp. 349"
      ],
      "status": "partly",
-     "interaction": "C-GRID: program the half-time pattern at 140; code checks the snare on beat 3."
+     "interaction": "C-GRID: program the half-time pattern at 140; code checks the snare on beat 3.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.11.05",
@@ -1869,7 +1982,8 @@
       "Wikipedia, 'UK garage; Dubstep' (read for CURRICULUM.md plan as S8; not in the folder)"
      ],
      "status": "partly",
-     "interaction": "C-GRID: add shuffled garage hats over half-time; code checks swing on hats only."
+     "interaction": "C-GRID: add shuffled garage hats over half-time; code checks swing on hats only.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.11.06",
@@ -1888,7 +2002,8 @@
       "Snoman 2009, ch. 20 'Mastering', pp. 417-418"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-METER: build a clean sub that stays in mono; code checks mono correlation and low-band energy."
+     "interaction": "C-RECIPE, C-METER: build a clean sub that stays in mono; code checks mono correlation and low-band energy.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.11.07",
@@ -1906,7 +2021,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 55, 58"
      ],
      "status": "partly",
-     "interaction": "C-RACK, C-CURVE: add a mid layer that moves slowly; code checks LFO rate and depth."
+     "interaction": "C-RACK, C-CURVE: add a mid layer that moves slowly; code checks LFO rate and depth.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.11.08",
@@ -1919,7 +2035,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-RECIPE: add a siren and an echoed stab; code scores rebuilds; fit is yours."
+     "interaction": "C-RECIPE: add a siren and an echoed stab; code scores rebuilds; fit is yours.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.11.09",
@@ -1937,7 +2054,8 @@
       "Patchwalk docs/CURRICULUM.md, track I lesson I15"
      ],
      "status": "partly",
-     "interaction": "C-CHORD: hear why a track sits in minor and write a one-chord loop; code names the chord and mode."
+     "interaction": "C-CHORD: hear why a track sits in minor and write a one-chord loop; code names the chord and mode.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.11.10",
@@ -1953,7 +2071,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 55, 58"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: arrange with rests as part of the drop; code checks section lengths."
+     "interaction": "C-ARRANGE: arrange with rests as part of the drop; code checks section lengths.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.11.11",
@@ -1968,7 +2087,8 @@
       "Senior 2011, ch. 3 'Low-End Damage Limitation', 'Assignment', p. 55"
      ],
      "status": "sourced",
-     "interaction": "C-METER, C-SPECTRUM: set the low end on three systems and leave headroom; code reports LUFS and low-band share."
+     "interaction": "C-METER, C-SPECTRUM: set the low end on three systems and leave headroom; code reports LUFS and low-band share.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.11.12",
@@ -1987,7 +2107,8 @@
       "Snoman 2009, ch. 13, pp. 273"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: grow the early dubstep sketch into a full track; the brief checks tempo, mono sub and no clipping."
+     "interaction": "C-PROJECT: grow the early dubstep sketch into a full track; the brief checks tempo, mono sub and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.11.13",
@@ -2004,7 +2125,8 @@
       "Mouraviev 2024, Dancecult 16(1), pp. 55-56"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: take the track toward deep dubstep or psystep, away from the brostep traits the article contrasts; code lists changes; fit is yours."
+     "interaction": "C-PROJECT: take the track toward deep dubstep or psystep, away from the brostep traits the article contrasts; code lists changes; fit is yours.",
+     "minutes": 120
     }
    ]
   },
@@ -2027,7 +2149,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-2"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE, C-QUIZ: recap: the IDM name and its argument, an album series, and glitch from damaged CDs; code checks order and flags AI-report claims."
+     "interaction": "C-TIMELINE, C-QUIZ: recap: the IDM name and its argument, an album series, and glitch from damaged CDs; code checks order and flags AI-report claims.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.12.02",
@@ -2043,7 +2166,8 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: map tempo, density and form in three references; code times sections."
+     "interaction": "C-ARRANGE: map tempo, density and form in three references; code times sections.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.12.03",
@@ -2058,7 +2182,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRO: mark clicks, cuts, stutters and drop-outs; code timestamps your marks."
+     "interaction": "C-SPECTRO: mark clicks, cuts, stutters and drop-outs; code timestamps your marks.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.12.04",
@@ -2075,7 +2200,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID: chop and re-edit a break at high density; code counts slices per bar."
+     "interaction": "C-GRID: chop and re-edit a break at high density; code counts slices per bar.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.12.05",
@@ -2092,7 +2218,8 @@
       "Butler 2001, 'Turning the beat around', paras 29-31"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: add a layer in an odd grouping over a straight bar; code checks the grouping."
+     "interaction": "C-GRID: add a layer in an odd grouping over a straight bar; code checks the grouping.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.12.06",
@@ -2109,7 +2236,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U13"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SCOPE: make clicks and zaps from impulses and fast pitch envelopes; code checks envelope lengths in ms."
+     "interaction": "C-RECIPE, C-SCOPE: make clicks and zaps from impulses and fast pitch envelopes; code checks envelope lengths in ms.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.12.07",
@@ -2130,7 +2258,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Crusher' (keep one sample in N)"
      ],
      "status": "partly",
-     "interaction": "C-RACK, C-SPECTRUM: crush a bass with bit and rate reduction; code shows aliasing."
+     "interaction": "C-RACK, C-SPECTRUM: crush a bass with bit and rate reduction; code shows aliasing.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.12.08",
@@ -2146,7 +2275,8 @@
       "Patchwalk's own device notes (docs/STOCK_PLUGINS.md), 'Beat repeat', 'Crusher'"
      ],
      "status": "partly",
-     "interaction": "C-FLOW: chain repeat, gate, crusher and grains on a break; code logs automated moves."
+     "interaction": "C-FLOW: chain repeat, gate, crusher and grains on a break; code logs automated moves.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.12.09",
@@ -2162,7 +2292,8 @@
       "Roads 2001, Microsound, ch. 7, 'Microsound in Composition', pp. 301"
      ],
      "status": "sourced",
-     "interaction": "C-GRAIN: shuffle and omit wavesets and granulate a sound; code shows grains on the waveform."
+     "interaction": "C-GRAIN: shuffle and omit wavesets and granulate a sound; code shows grains on the waveform.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.12.10",
@@ -2181,7 +2312,8 @@
       "Roads 2015, Composing Electronic Music, ch. 7, 'The pitch-noise continuum as a function of granular density', pp. 210-211"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL, C-SPECTRUM: choose where the piece sits between pitch and noise; code measures pitch clarity."
+     "interaction": "C-ROLL, C-SPECTRUM: choose where the piece sits between pitch and noise; code measures pitch clarity.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.12.11",
@@ -2197,7 +2329,8 @@
       "Roads 2015, Composing Electronic Music, ch. 11, 'Economy of selection and human intervention', pp. 353-356"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: build form from moments and edit generated parts; code checks moment lengths."
+     "interaction": "C-ARRANGE: build form from moments and edit generated parts; code checks moment lengths.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.12.12",
@@ -2214,7 +2347,8 @@
       "Senior 2011, ch. 19 'Buss Compression, Automation, and Endgame', 'Effective Snagging', pp. 294-296"
      ],
      "status": "partly",
-     "interaction": "C-METER: compare quiet detail with references; code compares level-matched references."
+     "interaction": "C-METER: compare quiet detail with references; code compares level-matched references.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.12.13",
@@ -2235,7 +2369,8 @@
       "Roads 2015, Composing Electronic Music, ch. 9, 'Moment form', pp. 314-315"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: write a full IDM piece from your parts; the brief checks length and no clipping."
+     "interaction": "C-PROJECT: write a full IDM piece from your parts; the brief checks length and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.12.14",
@@ -2249,7 +2384,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-PROJECT: take it toward microsound or braindance; code lists changes."
+     "interaction": "C-PROJECT: take it toward microsound or braindance; code lists changes.",
+     "minutes": 120
     }
    ]
   },
@@ -2272,7 +2408,8 @@
       "Hockman and Davies 2015, pp. 1"
      ],
      "status": "needs-source",
-     "interaction": "C-TIMELINE, C-QUIZ: recap of the breaks lineage to the late-1990s London nights, with every disputed date shown both ways; code checks order and shows each event's source."
+     "interaction": "C-TIMELINE, C-QUIZ: recap of the breaks lineage to the late-1990s London nights, with every disputed date shown both ways; code checks order and shows each event's source.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.13.02",
@@ -2288,7 +2425,9 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE, C-TAP: map tempo, bass role and form in three references against the 125-140 the one description read gives; code estimates tempo from taps."
+     "interaction": "C-ARRANGE, C-TAP: map tempo, bass role and form in three references against the 125-140 the one description read gives; code estimates tempo from taps.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "STUDIO.13.03",
@@ -2302,7 +2441,8 @@
       "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-QUIZ: sort references by how sample-led or synth-led they sound; code records your sorting; no right answer is claimed."
+     "interaction": "C-QUIZ: sort references by how sample-led or synth-led they sound; code records your sorting; no right answer is claimed.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.13.04",
@@ -2320,7 +2460,8 @@
       "Senn et al 2018, 'Tempo', pp. 12, 20-21"
      ],
      "status": "partly",
-     "interaction": "C-GRID: chop your own break and resequence it at 130-135; code checks tempo and slice placement."
+     "interaction": "C-GRID: chop your own break and resequence it at 130-135; code checks tempo and slice placement.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.13.05",
@@ -2339,7 +2480,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T6.4"
      ],
      "status": "partly",
-     "interaction": "C-GRID, C-SCOPE: layer programmed kick and snare under the break; code checks layered hits align within a few ms."
+     "interaction": "C-GRID, C-SCOPE: layer programmed kick and snare under the break; code checks layered hits align within a few ms.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.13.06",
@@ -2355,7 +2497,8 @@
       "Snoman 2009, ch. 13, pp. 273"
      ],
      "status": "partly",
-     "interaction": "C-GRID: blend a 2-step pattern into a breaks bar; code compares the two patterns."
+     "interaction": "C-GRID: blend a 2-step pattern into a breaks bar; code compares the two patterns.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.13.07",
@@ -2376,7 +2519,8 @@
       "Snoman 2009, ch. 4 Generic Bass Guidelines, pp. 108-109"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE: build a layered bass with a moving mid; code scores the match."
+     "interaction": "C-RECIPE: build a layered bass with a moving mid; code scores the match.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.13.08",
@@ -2392,7 +2536,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 10, 'Musical relationship', pp. 213-214"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL: write a bass line that answers the break; code reports bass-kick overlaps."
+     "interaction": "C-ROLL: write a bass line that answers the break; code reports bass-kick overlaps.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.13.09",
@@ -2411,7 +2556,8 @@
       "Wikipedia, 'Nu skool breaks' (read for CURRICULUM.md plan as S1; not in the folder)"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE: design an acid line, a stab and a technical lead; code scores rebuilds."
+     "interaction": "C-RECIPE: design an acid line, a stab and a technical lead; code scores rebuilds.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.13.10",
@@ -2431,7 +2577,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U25"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE: design risers and tape stops for section changes; code checks lengths."
+     "interaction": "C-RECIPE: design risers and tape stops for section changes; code checks lengths.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.13.11",
@@ -2446,7 +2593,8 @@
       "Wikipedia, 'Breakbeat' (read for CURRICULUM.md plan as S2; not in the folder)"
      ],
      "status": "needs-source",
-     "interaction": "C-CHORD, C-ROLL: write pads and strings over a break, as in the progressive strand; code names chords."
+     "interaction": "C-CHORD, C-ROLL: write pads and strings over a break, as in the progressive strand; code names chords.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.13.12",
@@ -2464,7 +2612,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266-270"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: arrange with a mixable intro and a 32-bar build; code checks intro length and phrase lines."
+     "interaction": "C-ARRANGE: arrange with a mixable intro and a 32-bar build; code checks intro length and phrase lines.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.13.13",
@@ -2480,7 +2629,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
      ],
      "status": "partly",
-     "interaction": "C-MIXER, C-SPECTRUM: balance the break against kick and bass and compare with references; code compares band balance."
+     "interaction": "C-MIXER, C-SPECTRUM: balance the break against kick and bass and compare with references; code compares band balance.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.13.14",
@@ -2499,7 +2649,8 @@
       "Hockman 2013, '3.2.4', pp. 123-130"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: grow the breaks sketch into a full track; the brief checks tempo, sections and no clipping."
+     "interaction": "C-PROJECT: grow the breaks sketch into a full track; the brief checks tempo, sections and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.13.15",
@@ -2514,7 +2665,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-PROJECT: take the track toward a neighbour style; code lists changes."
+     "interaction": "C-PROJECT: take the track toward a neighbour style; code lists changes.",
+     "minutes": 120
     }
    ]
   },
@@ -2537,7 +2689,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "partly",
-     "interaction": "C-READ, C-QUIZ: psybreaks joins breakbeat percussion with psychedelic downtempo, per one article; code checks answers."
+     "interaction": "C-READ, C-QUIZ: psybreaks joins breakbeat percussion with psychedelic downtempo, per one article; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.14.02",
@@ -2553,7 +2706,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: map tempo, drums and textures in three references; code times sections."
+     "interaction": "C-ARRANGE: map tempo, drums and textures in three references; code times sections.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.14.03",
@@ -2568,7 +2722,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "partly",
-     "interaction": "C-GRID: develop the psybreaks pattern with your chopped break; code checks the pattern."
+     "interaction": "C-GRID: develop the psybreaks pattern with your chopped break; code checks the pattern.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.14.04",
@@ -2583,7 +2738,8 @@
       "Clayton 2000, '10.3.4 Tihai', pp. 169-170"
      ],
      "status": "sourced",
-     "interaction": "C-GRID: borrow a tihai for a fill; code checks the three repeats land on the downbeat."
+     "interaction": "C-GRID: borrow a tihai for a fill; code checks the three repeats land on the downbeat.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.14.05",
@@ -2598,7 +2754,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE: build a rolling bass under the break; code scores the match."
+     "interaction": "C-RECIPE: build a rolling bass under the break; code scores the match.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.14.06",
@@ -2616,7 +2773,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U19"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE: design liquid textures with several slow modulators; code checks modulation rates."
+     "interaction": "C-RECIPE: design liquid textures with several slow modulators; code checks modulation rates.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.14.07",
@@ -2633,7 +2791,8 @@
       "Pejrolo and Metcalfe 2017, 'Ring Modulation', pp. 84-85"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE: design alien tones and zaps; code scores rebuilds."
+     "interaction": "C-RECIPE: design alien tones and zaps; code scores rebuilds.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.14.08",
@@ -2651,7 +2810,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Articulating motion: choreographing the mix', p. 385"
      ],
      "status": "partly",
-     "interaction": "C-MIXER: move textures with pan and Doppler; code checks mono safety."
+     "interaction": "C-MIXER: move textures with pan and Doppler; code checks mono safety.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.14.09",
@@ -2667,7 +2827,8 @@
       "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 678-679"
      ],
      "status": "partly",
-     "interaction": "C-ROLL: write over a drone in Dorian or a mode from beyond Europe; code checks mode."
+     "interaction": "C-ROLL: write over a drone in Dorian or a mode from beyond Europe; code checks mode.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.14.10",
@@ -2685,7 +2846,8 @@
       "Snoman 2009, Dance Music Manual (2nd ed.), ch. 12, 'Trance', pp. 266-270"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: build with interweaving filters over the break; code checks phrase lines."
+     "interaction": "C-ARRANGE: build with interweaving filters over the break; code checks phrase lines.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.14.11",
@@ -2702,7 +2864,8 @@
       "Snoman 2009, ch. 20 'Mastering', 'Stereo Width', pp. 417-418"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM, C-METER: compare low end and width with references; code compares."
+     "interaction": "C-SPECTRUM, C-METER: compare low end and width with references; code compares.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.14.12",
@@ -2720,7 +2883,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: grow the psybreaks sketch into a full track; the brief checks tempo and no clipping."
+     "interaction": "C-PROJECT: grow the psybreaks sketch into a full track; the brief checks tempo and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.14.13",
@@ -2737,7 +2901,8 @@
       "Charles 2020, Dancecult 12(1), pp. 35-38"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: push toward forest psytrance tempo or toward psydub; code lists changes."
+     "interaction": "C-PROJECT: push toward forest psytrance tempo or toward psydub; code lists changes.",
+     "minutes": 120
     }
    ]
   },
@@ -2763,7 +2928,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 2-5"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE, C-QUIZ: recap: two meanings of glitch-hop, from abstract hip-hop with glitch to a later festival bass music; code checks order and flags unchecked claims."
+     "interaction": "C-TIMELINE, C-QUIZ: recap: two meanings of glitch-hop, from abstract hip-hop with glitch to a later festival bass music; code checks order and flags unchecked claims.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.15.02",
@@ -2779,7 +2945,8 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: map one early abstract reference and one later festival reference; code times sections."
+     "interaction": "C-ARRANGE: map one early abstract reference and one later festival reference; code times sections.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.15.03",
@@ -2794,7 +2961,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRO: mark stutters, gates and bass changes; code timestamps marks."
+     "interaction": "C-SPECTRO: mark stutters, gates and bass changes; code timestamps marks.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.15.04",
@@ -2811,7 +2979,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1, 6-7"
      ],
      "status": "partly",
-     "interaction": "C-GRID: give each drum its own swing; code shows per-hit offsets."
+     "interaction": "C-GRID: give each drum its own swing; code shows per-hit offsets.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.15.05",
@@ -2829,7 +2998,8 @@
       "Snoman 2009, ch. 6 'Working with loops' (stuttering a groove for a break or build), p. 142"
      ],
      "status": "partly",
-     "interaction": "C-GRID, C-FLOW: add stutters, gates and cuts for builds; code logs edits."
+     "interaction": "C-GRID, C-FLOW: add stutters, gates and cuts for builds; code logs edits.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.15.06",
@@ -2847,7 +3017,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U13"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO: resample and mangle hits; code checks generations."
+     "interaction": "C-STUDIO: resample and mangle hits; code checks generations.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.15.07",
@@ -2866,7 +3037,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE, C-SPECTRUM: split the bass into sub and mid; code checks the split."
+     "interaction": "C-RECIPE, C-SPECTRUM: split the bass into sub and mid; code checks the split.",
+     "minutes": 25
     },
     {
      "id": "STUDIO.15.08",
@@ -2883,7 +3055,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-RACK, C-CURVE: add stepped modulation and formants; code checks steps."
+     "interaction": "C-RACK, C-CURVE: add stepped modulation and formants; code checks steps.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.15.09",
@@ -2898,7 +3071,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE: rebuild glitch and lead sounds; code scores rebuilds."
+     "interaction": "C-RECIPE: rebuild glitch and lead sounds; code scores rebuilds.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.15.10",
@@ -2915,7 +3089,8 @@
       "Pejrolo and Metcalfe 2017, 'Building Granular Synthesizer Pads', pp. 318-324"
      ],
      "status": "partly",
-     "interaction": "C-GRAIN: build granular textures; code shows grains."
+     "interaction": "C-GRAIN: build granular textures; code shows grains.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.15.11",
@@ -2933,7 +3108,8 @@
       "Roads 2015, Composing Electronic Music, ch. 7, 'The special case of bass melodies', pp. 233-234"
      ],
      "status": "partly",
-     "interaction": "C-ROLL: write a bass melody with few chords; code names notes."
+     "interaction": "C-ROLL: write a bass melody with few chords; code names notes.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.15.12",
@@ -2951,7 +3127,8 @@
       "Patchwalk docs/CURRICULUM.md plan item X4 (outline only, not a text)"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: arrange intro, drop, switch-up and second drop; code checks lengths."
+     "interaction": "C-ARRANGE: arrange intro, drop, switch-up and second drop; code checks lengths.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.15.13",
@@ -2970,7 +3147,8 @@
       "Snoman 2009, ch. 20 'Mastering', 'Stereo Width', pp. 417-418"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM, C-METER: compare low end with references; code compares."
+     "interaction": "C-SPECTRUM, C-METER: compare low end with references; code compares.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.15.14",
@@ -2988,7 +3166,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1, 6-7"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: grow the glitch-hop sketch into a full track; the brief checks tempo and no clipping."
+     "interaction": "C-PROJECT: grow the glitch-hop sketch into a full track; the brief checks tempo and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.15.15",
@@ -3007,7 +3186,8 @@
       "Gilbert 2009, Dancecult 1(1), pp. 119"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: take the track toward a neighbour style; code lists changes."
+     "interaction": "C-PROJECT: take the track toward a neighbour style; code lists changes.",
+     "minutes": 120
     }
    ]
   },
@@ -3031,7 +3211,8 @@
       "Charles 2020, Dancecult 12(1), pp. 44"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-QUIZ: psydub joins psytrance sounds with dub and is usually written as dub from the start; code checks answers."
+     "interaction": "C-READ, C-QUIZ: psydub joins psytrance sounds with dub and is usually written as dub from the start; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.16.02",
@@ -3047,7 +3228,8 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-ARRANGE: map tempo, dub moves and textures; code times sections."
+     "interaction": "C-ARRANGE: map tempo, dub moves and textures; code times sections.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.16.03",
@@ -3062,7 +3244,8 @@
       "Charles 2020, Dancecult 12(1), pp. 35-38"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO: mark echo throws and texture changes; code timestamps marks."
+     "interaction": "C-SPECTRO: mark echo throws and texture changes; code timestamps marks.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.16.04",
@@ -3078,7 +3261,8 @@
       "Gillick et al 2019, Groove MIDI Dataset, info.csv and MIDI takes (CC BY 4.0; credit Gillick, Roberts, Engel, Eck, Bamman, Google Magenta)"
      ],
      "status": "partly",
-     "interaction": "C-GRID: program slow drums with a steppers kick; code checks placement."
+     "interaction": "C-GRID: program slow drums with a steppers kick; code checks placement.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.16.05",
@@ -3096,7 +3280,8 @@
       "Clayton 2000, '5.4.1 Theka and cyclicity', pp. 71-73"
      ],
      "status": "partly",
-     "interaction": "C-GRID: put percussion on a tal cycle under the beat; code checks the cycle."
+     "interaction": "C-GRID: put percussion on a tal cycle under the beat; code checks the cycle.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.16.06",
@@ -3113,7 +3298,8 @@
       "Snoman 2009, ch. 17 Bass, pp. 340-342"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE: build a dub bass with slow filter movement; code scores the match."
+     "interaction": "C-RECIPE: build a dub bass with slow filter movement; code scores the match.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.16.07",
@@ -3128,7 +3314,8 @@
       "Roads 2015, Composing Electronic Music, ch. 7, 'The special case of bass melodies', pp. 233-234"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL: write a spacious bass line with echoed notes; code reports rest share."
+     "interaction": "C-ROLL: write a spacious bass line with echoed notes; code reports rest share.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.16.08",
@@ -3145,7 +3332,8 @@
       "Pejrolo and Metcalfe 2017, 'Liquid', pp. 197"
      ],
      "status": "partly",
-     "interaction": "C-RECIPE: build liquid textures; code checks modulation."
+     "interaction": "C-RECIPE: build liquid textures; code checks modulation.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.16.09",
@@ -3162,7 +3350,8 @@
       "Snoman 2009, ch. 2 'Digital delay', p. 55"
      ],
      "status": "partly",
-     "interaction": "C-RACK: use dub chords and delay throws; code checks echoes darken."
+     "interaction": "C-RACK: use dub chords and delay throws; code checks echoes darken.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.16.10",
@@ -3177,7 +3366,8 @@
       "Charles 2020, Dancecult 12(1), pp. 44"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER: write parts meant to be dubbed from the start; code logs moves."
+     "interaction": "C-MIXER: write parts meant to be dubbed from the start; code logs moves.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.16.11",
@@ -3194,7 +3384,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R5.1"
      ],
      "status": "partly",
-     "interaction": "C-RACK: design a texture that bends a rule of hearing; code checks the illusion's parameters."
+     "interaction": "C-RACK: design a texture that bends a rule of hearing; code checks the illusion's parameters.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.16.12",
@@ -3214,7 +3405,8 @@
       "Roads 2015, Composing Electronic Music, ch. 7, 'Cyclic versus non-cyclic tunings', pp. 221-222"
      ],
      "status": "partly",
-     "interaction": "C-ROLL: write over a drone with a mode or microtones; code checks tuning."
+     "interaction": "C-ROLL: write over a drone with a mode or microtones; code checks tuning.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.16.13",
@@ -3230,7 +3422,8 @@
       "Roads 2015, Composing Electronic Music, ch. 6, 'Reverberant space as a cadence', pp. 189-190"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: arrange as a slow narrative with reverb tails as cadences; code plots energy."
+     "interaction": "C-ARRANGE: arrange as a slow narrative with reverb tails as cadences; code plots energy.",
+     "minutes": 20
     },
     {
      "id": "STUDIO.16.14",
@@ -3246,7 +3439,8 @@
       "Senior 2011, ch. 4 'From Subjective Impressions to Objective Results', 'The Art of Mix Referencing', pp. 64-72"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM: compare space and low end with references; code compares."
+     "interaction": "C-SPECTRUM: compare space and low end with references; code compares.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.16.15",
@@ -3264,7 +3458,8 @@
       "Charles 2020, Dancecult 12(1), pp. 35-44"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: grow the psydub sketch into a full track; the brief checks tempo and no clipping."
+     "interaction": "C-PROJECT: grow the psydub sketch into a full track; the brief checks tempo and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.16.16",
@@ -3280,7 +3475,8 @@
       "Charles 2020, Dancecult 12(1), pp. 36"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: take the track toward a related tag; code lists changes."
+     "interaction": "C-PROJECT: take the track toward a related tag; code lists changes.",
+     "minutes": 120
     }
    ]
   },
@@ -3304,7 +3500,8 @@
       "Charles 2020, Dancecult 12(1), pp. 33-35"
      ],
      "status": "sourced",
-     "interaction": "C-READ, C-QUIZ: genres work like tags rather than a family tree; code checks answers."
+     "interaction": "C-READ, C-QUIZ: genres work like tags rather than a family tree; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.17.02",
@@ -3319,7 +3516,8 @@
       "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: tag twenty tracks you love with studio traits; code counts recurring traits."
+     "interaction": "C-QUIZ: tag twenty tracks you love with studio traits; code counts recurring traits.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.17.03",
@@ -3337,7 +3535,8 @@
       "Roads 2015, Composing Electronic Music, ch. 2, 'The principle of economy of selection', pp. 14-15"
      ],
      "status": "partly",
-     "interaction": "C-READ, C-QUIZ: borrow structure while making every sound your own; code checks answers."
+     "interaction": "C-READ, C-QUIZ: borrow structure while making every sound your own; code checks answers.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.17.04",
@@ -3353,7 +3552,8 @@
       "Snoman 2009, ch. 11-18, pp. 235-358"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: put drums from one style under bass from another; code checks tempo match."
+     "interaction": "C-PROJECT: put drums from one style under bass from another; code checks tempo match.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.17.05",
@@ -3373,7 +3573,8 @@
       "Senn et al 2018, 'Tempo', pp. 12, 20-21"
      ],
      "status": "partly",
-     "interaction": "C-GRID: link styles through half and double time; code checks tempo ratios."
+     "interaction": "C-GRID: link styles through half and double time; code checks tempo ratios.",
+     "minutes": 15
     },
     {
      "id": "STUDIO.17.06",
@@ -3390,7 +3591,8 @@
       "Snoman 2009, ch. 13, pp. 273"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: blend breaks and 2-step drums; code lists blended patterns."
+     "interaction": "C-PROJECT: blend breaks and 2-step drums; code lists blended patterns.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.17.07",
@@ -3406,7 +3608,8 @@
       "Charles 2020, Dancecult 12(1), pp. 44"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT, C-MIXER: dub a track from another studio; code logs moves."
+     "interaction": "C-PROJECT, C-MIXER: dub a track from another studio; code logs moves.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.17.08",
@@ -3422,7 +3625,8 @@
       "Clayton 2000, '5.1.1; 10.3.4', pp. 57-59, 169-170"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: put a tal cycle under a bass track with care; code checks the cycle."
+     "interaction": "C-PROJECT: put a tal cycle under a bass track with care; code checks the cycle.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.17.09",
@@ -3439,7 +3643,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U1-U28"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT, C-RECIPE: build a palette of sounds you will reuse; code checks each sound is saved and tagged."
+     "interaction": "C-PROJECT, C-RECIPE: build a palette of sounds you will reuse; code checks each sound is saved and tagged.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.17.10",
@@ -3455,7 +3660,8 @@
       "Patchwalk docs/CURRICULUM.md plan item F4 (outline only, not a text)"
      ],
      "status": "partly",
-     "interaction": "C-READ: set limits that make your sound; code saves your rules."
+     "interaction": "C-READ: set limits that make your sound; code saves your rules.",
+     "minutes": 10
     },
     {
      "id": "STUDIO.17.11",
@@ -3473,7 +3679,8 @@
       "Roads 2015, Composing Electronic Music, ch. 9, 'Multiscale planning', pp. 298-305"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: write three tracks in your blend; the brief checks three tracks and no clipping."
+     "interaction": "C-PROJECT: write three tracks in your blend; the brief checks three tracks and no clipping.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.17.12",
@@ -3491,7 +3698,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT: revise the earlier capstone with the studios' tools; code lists changes."
+     "interaction": "C-PROJECT: revise the earlier capstone with the studios' tools; code lists changes.",
+     "minutes": 120
     },
     {
      "id": "STUDIO.17.13",
@@ -3506,7 +3714,8 @@
       "Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-11"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: name where each idea came from and how well it is sourced; code checks each element has a source label."
+     "interaction": "C-QUIZ: name where each idea came from and how well it is sourced; code checks each element has a source label.",
+     "minutes": 15
     }
    ]
   }

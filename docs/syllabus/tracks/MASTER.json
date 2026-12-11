@@ -22,7 +22,8 @@
       "Snoman 2009, ch. 20 'Mastering', 'Mastering Theory', pp. 399-400"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort ten problems into 'fix in the mix' or 'fix in mastering'; code scores the sort and explains each."
+     "interaction": "C-READ + C-QUIZ: sort ten problems into 'fix in the mix' or 'fix in mastering'; code scores the sort and explains each.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.02",
@@ -36,7 +37,8 @@
       "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', 'Some History; From Vinyl to the CD and Beyond', pp. 4-5"
      ],
      "status": "partly",
-     "interaction": "C-TIMELINE + C-QUIZ: place lathe, tape, CD and file mastering in order on a timeline; code checks your order."
+     "interaction": "C-TIMELINE + C-QUIZ: place lathe, tape, CD and file mastering in order on a timeline; code checks your order.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.03",
@@ -51,7 +53,8 @@
       "Owsinski 2013, ch. 12 'The Master Mix', 'Why Do I Have to Master, Anyway?', pdf pp. 218-219"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match three reasons to master with the problems they solve; code scores your matches."
+     "interaction": "C-READ + C-QUIZ: match three reasons to master with the problems they solve; code scores your matches.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.04",
@@ -65,7 +68,8 @@
       "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', 'Why It Sounds So Good When the Pros Do It; Experience Is the Key', pp. 6-7"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: rank what makes professional mastering sound good and answer why; code checks against the reading."
+     "interaction": "C-READ + C-QUIZ: rank what makes professional mastering sound good and answer why; code checks against the reading.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.05",
@@ -79,7 +83,8 @@
       "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'Editing and Premastering; At the Plant', p. 18"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: label a drawn chain from studio premaster to factory parts; code checks each label."
+     "interaction": "C-FLOW + C-QUIZ: label a drawn chain from studio premaster to factory parts; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.06",
@@ -93,7 +98,8 @@
       "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', pp. 19-21"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: tick which checks a mastering studio is responsible for from a list; code scores your picks."
+     "interaction": "C-QUIZ: tick which checks a mastering studio is responsible for from a list; code scores your picks.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.07",
@@ -107,7 +113,8 @@
       "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'Mastering With or Without a Producer Present?', pp. 24-25"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: weigh attended and unattended sessions in four scenarios; code checks your choice against the reading's reasons."
+     "interaction": "C-QUIZ: weigh attended and unattended sessions in four scenarios; code checks your choice against the reading's reasons.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.08",
@@ -121,7 +128,8 @@
       "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'The Mastering Workflow', pp. 25-34"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: put six workflow steps in order on a drawn chart; code checks the order."
+     "interaction": "C-FLOW + C-QUIZ: put six workflow steps in order on a drawn chart; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.09",
@@ -136,7 +144,8 @@
       "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', p. 7"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: decide self-master or send out in four situations; code checks your answers against the reading."
+     "interaction": "C-QUIZ: decide self-master or send out in four situations; code checks your answers against the reading.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.10",
@@ -151,7 +160,8 @@
       "Katz 2002, ch. 21 'Education, Education, Education', 'What Have We Learned?', pp. 263-264"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-REVIEW: set a weekly comparative-listening habit; code schedules it and logs each session you complete."
+     "interaction": "C-PROJECT + C-REVIEW: set a weekly comparative-listening habit; code schedules it and logs each session you complete.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.11",
@@ -165,7 +175,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Observations on mastering; Mastering choices; Production values in mastering', pp. 387-391"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match mastering choices in electronic pieces to their musical effects; code scores your matches."
+     "interaction": "C-READ + C-QUIZ: match mastering choices in electronic pieces to their musical effects; code scores your matches.",
+     "minutes": 10
     },
     {
      "id": "MASTER.1.12",
@@ -181,7 +192,8 @@
       "Owsinski 2008, ch. 1 'What Exactly Is Mastering?', pp. 3-7"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: answer questions on the job, its limits and handing it off; code scores each and sends misses to review."
+     "interaction": "C-QUIZ: answer questions on the job, its limits and handing it off; code scores each and sends misses to review.",
+     "minutes": 15
     }
    ],
    "interactive": "Each lesson is a short reading card (C-READ) with a figure drawn by code, such as a timeline from cutting lathe to streaming file or a flow chart of a mastering workflow. A quick check (C-QUIZ) follows: put steps in order, match jobs to who does them, or decide whether a problem belongs to the mix or the master. Code scores every answer and sends missed ideas to the review queue."
@@ -205,7 +217,8 @@
       "Katz 2002, ch. 6 'Monitoring', 'Elements of a High-Resolution Monitor System', pp. 75-77"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: label room, speakers, amplifier and converter on a drawn monitor chain; code checks labels and why each matters."
+     "interaction": "C-FLOW + C-QUIZ: label room, speakers, amplifier and converter on a drawn monitor chain; code checks labels and why each matters.",
+     "minutes": 10
     },
     {
      "id": "MASTER.2.02",
@@ -219,7 +232,8 @@
       "Katz 2002, ch. 6 'Monitoring', 'Why Accurate Monitors Are Needed', pp. 77-85"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: hear a master on a flattering speaker model and predict the fault on others; code checks your prediction."
+     "interaction": "C-ROOM + C-QUIZ: hear a master on a flattering speaker model and predict the fault on others; code checks your prediction.",
+     "minutes": 10
     },
     {
      "id": "MASTER.2.03",
@@ -235,7 +249,8 @@
       "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'Bass Management', pp. 174-176"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: see a track's bottom octave and answer which speakers can play it; code checks against the speaker curves."
+     "interaction": "C-SPECTRUM + C-QUIZ: see a track's bottom octave and answer which speakers can play it; code checks against the speaker curves.",
+     "minutes": 10
     },
     {
      "id": "MASTER.2.04",
@@ -249,7 +264,8 @@
       "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'What is a Calibrated Monitor System?; Monitor Controls', pp. 165-170"
      ],
      "status": "sourced",
-     "interaction": "C-METER: play pink noise and set your volume to the target level on the meter; code confirms the reading and saves the knob mark."
+     "interaction": "C-METER: play pink noise and set your volume to the target level on the meter; code confirms the reading and saves the knob mark.",
+     "minutes": 10
     },
     {
      "id": "MASTER.2.05",
@@ -263,7 +279,8 @@
       "Katz 2002, ch. 14 'Better Recordings, Part One: Monitor Calibration', 'Placing the Main Loudspeakers; Phantom Center Check', pp. 170-174"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-ABX: check speaker symmetry on a drawn room and run a phantom-centre test; code checks distances and your centre answer."
+     "interaction": "C-ROOM + C-ABX: check speaker symmetry on a drawn room and run a phantom-centre test; code checks distances and your centre answer.",
+     "minutes": 20
     },
     {
      "id": "MASTER.2.06",
@@ -278,7 +295,8 @@
       "Katz 2002, ch. 5 'Decibels for Dummies', 'The Paradox of the Digital OVER', pp. 61-63"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-SCOPE: read sample peaks on test files and spot the digital overs; code checks each reading."
+     "interaction": "C-METER + C-SCOPE: read sample peaks on test files and spot the digital overs; code checks each reading.",
+     "minutes": 15
     },
     {
      "id": "MASTER.2.07",
@@ -292,7 +310,8 @@
       "Katz 2002, ch. 5 'Decibels for Dummies', 'Oversampled Meters: Even More Sophisticated', p. 63"
      ],
      "status": "partly",
-     "interaction": "C-METER + C-SCOPE: measure a hot master with and without oversampling; code shows the peaks between samples and checks your values."
+     "interaction": "C-METER + C-SCOPE: measure a hot master with and without oversampling; code shows the peaks between samples and checks your values.",
+     "minutes": 15
     },
     {
      "id": "MASTER.2.08",
@@ -307,7 +326,8 @@
       "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', 'Summary of VU Inconsistencies and Errors', pp. 185-188"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: read VU, PPM and average meters on one track; code checks each reading and asks why they differ."
+     "interaction": "C-METER + C-QUIZ: read VU, PPM and average meters on one track; code checks each reading and asks why they differ.",
+     "minutes": 10
     },
     {
      "id": "MASTER.2.09",
@@ -323,7 +343,8 @@
       "Katz 2002, appendix 9 'Footnotes on the K-System', pp. 296-298"
      ],
      "status": "partly",
-     "interaction": "C-METER + C-QUIZ: set a K-14 scale and match monitor level; code checks the meter scale and your answers on the three scales."
+     "interaction": "C-METER + C-QUIZ: set a K-14 scale and match monitor level; code checks the meter scale and your answers on the three scales.",
+     "minutes": 10
     },
     {
      "id": "MASTER.2.10",
@@ -338,7 +359,8 @@
       "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', 'Equal Loudness', pp. 190-192"
      ],
      "status": "needs-source",
-     "interaction": "C-METER: read short-term, integrated and loudness-range values on your own track; code checks your readings."
+     "interaction": "C-METER: read short-term, integrated and loudness-range values on your own track; code checks your readings.",
+     "minutes": 10
     },
     {
      "id": "MASTER.2.11",
@@ -352,7 +374,8 @@
       "Katz 2002, ch. 16 'Analog and Digital Processing', 'FFT Measurements; FFT for Music', pp. 197-199"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: change an analyser's weighting and resolution on two masters; answer which differences are real; code checks."
+     "interaction": "C-SPECTRUM + C-QUIZ: change an analyser's weighting and resolution on two masters; answer which differences are real; code checks.",
+     "minutes": 10
     },
     {
      "id": "MASTER.2.12",
@@ -366,7 +389,8 @@
       "Katz 2002, ch. 16 'Analog and Digital Processing', 'What Makes it Sound Bright?; The Fallacy of Typical Weighting Curves', pp. 197-198"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: rank three masters by brightness by ear, then compare with measured high-frequency level; code shows where they disagree."
+     "interaction": "C-SPECTRUM + C-ABX: rank three masters by brightness by ear, then compare with measured high-frequency level; code shows where they disagree.",
+     "minutes": 15
     },
     {
      "id": "MASTER.2.13",
@@ -381,7 +405,8 @@
       "Katz 2002, ch. 3 'An Earientation Session', 'Speaking the Language', pp. 41-44"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: match words like 'boxy' and 'airy' to example sounds; code checks your matches against the filters applied."
+     "interaction": "C-ABX + C-QUIZ: match words like 'boxy' and 'airy' to example sounds; code checks your matches against the filters applied.",
+     "minutes": 15
     },
     {
      "id": "MASTER.2.14",
@@ -396,7 +421,8 @@
       "Katz 2002, ch. 3 'An Earientation Session', 'Learn to Recognize the Frequency Ranges; Learn to Identify Comb Filtering', pp. 44-46"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-ABX: name the band of a boost and spot comb filtering in test tracks; code scores your band within an octave."
+     "interaction": "C-EQ + C-ABX: name the band of a boost and spot comb filtering in test tracks; code scores your band within an octave.",
+     "minutes": 20
     },
     {
      "id": "MASTER.2.15",
@@ -411,7 +437,8 @@
       "Katz 2002, ch. 3 'An Earientation Session', 'Dynamics, Space and Depth', p. 46"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: hear a finished mix with added compression, reverb or depth change and say which; code checks your answer."
+     "interaction": "C-ABX: hear a finished mix with added compression, reverb or depth change and say which; code checks your answer.",
+     "minutes": 15
     },
     {
      "id": "MASTER.2.16",
@@ -425,7 +452,8 @@
       "Katz 2002, ch. 3 'An Earientation Session', 'Recognize Bad Edits, Wow and Flutter, Polarity Problems', pp. 47-48"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SCOPE: find bad edits, wow and polarity faults in test files; code checks the fault and its time position."
+     "interaction": "C-ABX + C-SCOPE: find bad edits, wow and polarity faults in test files; code checks the fault and its time position.",
+     "minutes": 20
     },
     {
      "id": "MASTER.2.17",
@@ -439,7 +467,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Choice of monitoring system', pp. 389-391"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: answer why one known system beats many, as one composer argues; code checks your recall."
+     "interaction": "C-READ + C-QUIZ: answer why one known system beats many, as one composer argues; code checks your recall.",
+     "minutes": 10
     },
     {
      "id": "MASTER.2.18",
@@ -457,7 +486,8 @@
       "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', pp. 185-196"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: read peak, true-peak, average and LUFS meters on test files and explain each; code scores the readings."
+     "interaction": "C-METER + C-QUIZ: read peak, true-peak, average and LUFS meters on test files and explain each; code scores the readings.",
+     "minutes": 15
     }
    ],
    "interactive": "A metering desk (C-METER) shows sample peak, true peak, VU, LUFS and a spectrum for the same file side by side. You play test files and your own track, calibrate your monitor level with pink noise, and read each meter; code checks your readings and explains differences. Ear-training steps (C-ABX) ask you to name boosted bands, hear comb filtering or spot polarity faults, with scores from code."
@@ -480,7 +510,8 @@
       "Owsinski 2008, ch. 2 'Some Digital Audio Basics', 'Sample Rate and Word Length', pp. 9-10"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: change sample rate and word length on a drawn wave and answer what each limits; code checks your answers."
+     "interaction": "C-SCOPE + C-QUIZ: change sample rate and word length on a drawn wave and answer what each limits; code checks your answers.",
+     "minutes": 10
     },
     {
      "id": "MASTER.3.02",
@@ -494,7 +525,8 @@
       "Katz 2002, ch. 4 'Wordlengths and Dither', 'The First Secret of Digital Audio', pp. 52-53"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: count the bits a gain change creates in a worked example; code checks your answer."
+     "interaction": "C-QUIZ: count the bits a gain change creates in a worked example; code checks your answer.",
+     "minutes": 10
     },
     {
      "id": "MASTER.3.03",
@@ -509,7 +541,8 @@
       "Owsinski 2008, ch. 6 'Mastering for CD', 'Dither', pp. 55-56"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: hear a fade truncated and dithered to 8 bits; code shows the distortion and checks you can tell them apart."
+     "interaction": "C-SCOPE + C-ABX: hear a fade truncated and dithered to 8 bits; code shows the distortion and checks you can tell them apart.",
+     "minutes": 20
     },
     {
      "id": "MASTER.3.04",
@@ -523,7 +556,8 @@
       "Katz 2002, ch. 4 'Wordlengths and Dither', 'Improved Dithering Techniques', pp. 55-57"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: compare flat and shaped dither; code draws where the noise moves and runs a same-or-different test."
+     "interaction": "C-SPECTRUM + C-ABX: compare flat and shaped dither; code draws where the noise moves and runs a same-or-different test.",
+     "minutes": 20
     },
     {
      "id": "MASTER.3.05",
@@ -538,7 +572,8 @@
       "Owsinski 2008, ch. 6 'Mastering for CD', 'Dither', pp. 55-56"
      ],
      "status": "sourced",
-     "interaction": "C-MASTER + C-FLOW: build an export chain with one dither at the end; code checks dither appears once, last."
+     "interaction": "C-MASTER + C-FLOW: build an export chain with one dither at the end; code checks dither appears once, last.",
+     "minutes": 25
     },
     {
      "id": "MASTER.3.06",
@@ -552,7 +587,8 @@
       "Katz 2002, ch. 4 'Wordlengths and Dither', 'The Sound Effects of Defective Digital Processors', pp. 57-58"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-SPECTRUM: hear faulty and clean processing on one file; code checks your pick and shows the added distortion."
+     "interaction": "C-ABX + C-SPECTRUM: hear faulty and clean processing on one file; code checks your pick and shows the added distortion.",
+     "minutes": 20
     },
     {
      "id": "MASTER.3.07",
@@ -567,7 +603,8 @@
       "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'To Normalize or Not to Normalize', p. 41"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: normalise a file to 0 dBFS and answer what it gained and cost; code checks your answer against the meters."
+     "interaction": "C-METER + C-QUIZ: normalise a file to 0 dBFS and answer what it gained and cost; code checks your answer against the meters.",
+     "minutes": 10
     },
     {
      "id": "MASTER.3.08",
@@ -581,7 +618,8 @@
       "Katz 2002, ch. 5 'Decibels for Dummies', 'The Myth of the Magic Clip Removal; Practice Safe Levels', p. 64"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-SCOPE: find the overs in a session and set gains so none remain; code checks every stage peaks below full scale."
+     "interaction": "C-METER + C-SCOPE: find the overs in a session and set gains so none remain; code checks every stage peaks below full scale.",
+     "minutes": 10
     },
     {
      "id": "MASTER.3.09",
@@ -595,7 +633,8 @@
       "Katz 2002, ch. 18 'High Sample Rates', 'High Sample Rates', pp. 221-226"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: answer questions on one engineer's case for high sample rates and the counter-arguments; code scores them."
+     "interaction": "C-READ + C-QUIZ: answer questions on one engineer's case for high sample rates and the counter-arguments; code scores them.",
+     "minutes": 10
     },
     {
      "id": "MASTER.3.10",
@@ -609,7 +648,8 @@
       "Katz 2002, ch. 19 'Jitter', 'Jitter', pp. 227-244"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: decide whether jitter matters in five home-studio cases; code checks each answer."
+     "interaction": "C-QUIZ: decide whether jitter matters in five home-studio cases; code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "MASTER.3.11",
@@ -623,7 +663,8 @@
       "Katz 2002, ch. 16 'Analog and Digital Processing', 'Analog and Digital Processing', pp. 199-210"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match measurements to good and poor analog and digital designs; code scores your matches."
+     "interaction": "C-READ + C-QUIZ: match measurements to good and poor analog and digital designs; code scores your matches.",
+     "minutes": 10
     },
     {
      "id": "MASTER.3.12",
@@ -637,7 +678,8 @@
       "Katz 2002, ch. 16 'Analog and Digital Processing', 'The Source-Quality Rule', p. 210"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: flag which plug-ins in a chain break the source-quality rule; code checks your flags."
+     "interaction": "C-FLOW + C-QUIZ: flag which plug-ins in a chain break the source-quality rule; code checks your flags.",
+     "minutes": 10
     },
     {
      "id": "MASTER.3.13",
@@ -652,7 +694,8 @@
       "Owsinski 2008, ch. 2 'Some Digital Audio Basics', 'Standard Audio File Formats', pp. 10-12"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: match file formats to delivery needs; code checks each match."
+     "interaction": "C-QUIZ: match file formats to delivery needs; code checks each match.",
+     "minutes": 10
     },
     {
      "id": "MASTER.3.14",
@@ -667,7 +710,8 @@
       "Owsinski 2008, ch. 12 'Internet Delivery Formats', 'Lossy Codecs; Lossless Codecs', pp. 129-133"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-SPECTRUM: try to pick out a lossy encode against the original; code scores the test and shows the discarded data."
+     "interaction": "C-ABX + C-SPECTRUM: try to pick out a lossy encode against the original; code scores the test and shows the discarded data.",
+     "minutes": 20
     },
     {
      "id": "MASTER.3.15",
@@ -682,7 +726,8 @@
       "Katz 2002, ch. 2 'Connecting It All Together', 'Connecting It All Together', pp. 35-40"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: put devices of a mastering path in order on a drawn chain; code checks the order."
+     "interaction": "C-FLOW + C-QUIZ: put devices of a mastering path in order on a drawn chain; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "MASTER.3.16",
@@ -696,7 +741,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'DC Offset Removal', p. 148"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-METER: find a DC offset and remove it; code checks the measured offset is near zero."
+     "interaction": "C-SCOPE + C-METER: find a DC offset and remove it; code checks the measured offset is near zero.",
+     "minutes": 20
     },
     {
      "id": "MASTER.3.17",
@@ -713,7 +759,8 @@
       "Owsinski 2008, ch. 2 'Some Digital Audio Basics', pp. 9-12"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: answer questions on word length, dither, normalising, formats and codecs; code scores each and schedules review."
+     "interaction": "C-QUIZ: answer questions on word length, dither, normalising, formats and codecs; code scores each and schedules review.",
+     "minutes": 15
     }
    ],
    "interactive": "A waveform and noise-floor view (C-SCOPE and C-SPECTRUM) zooms in on the quietest part of a fade so you can see and hear truncation, dither and noise shaping. You set word length, dither and export steps, and code checks that dither happens once, at the end, with no overs or DC offset. Listening tests (C-ABX) check whether you can hear a lossy encode or a faulty process against the original."
@@ -737,7 +784,8 @@
       "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Frequency Balance', p. 42"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-QUIZ: fix one problem with a narrow mix move and a broad mastering move; code shows the effect on every part."
+     "interaction": "C-EQ + C-QUIZ: fix one problem with a narrow mix move and a broad mastering move; code shows the effect on every part.",
+     "minutes": 10
     },
     {
      "id": "MASTER.4.02",
@@ -753,7 +801,8 @@
       "Owsinski 2008, ch. 4 'The Mechanics of Mastering', p. 42"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: compare three references and mark which fits the shaded balance range; code checks your mark."
+     "interaction": "C-SPECTRUM + C-ABX: compare three references and mark which fits the shaded balance range; code checks your mark.",
+     "minutes": 20
     },
     {
      "id": "MASTER.4.03",
@@ -767,7 +816,8 @@
       "Katz 2002, ch. 7 'Putting the Album Together', 'The Domino Effect', p. 98"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-ABX: make one cut and answer which other band now sounds different; code checks your answer against the change."
+     "interaction": "C-EQ + C-ABX: make one cut and answer which other band now sounds different; code checks your answer against the change.",
+     "minutes": 20
     },
     {
      "id": "MASTER.4.04",
@@ -782,7 +832,8 @@
       "Katz 2002, ch. 8 'Equalization Techniques', 'Specialized Music Genres', p. 100"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: match tonal curves to the styles they come from; code checks your matches."
+     "interaction": "C-SPECTRUM + C-QUIZ: match tonal curves to the styles they come from; code checks your matches.",
+     "minutes": 10
     },
     {
      "id": "MASTER.4.05",
@@ -798,7 +849,8 @@
       "Snoman 2009, ch. 20 'Mastering', pp. 404-405"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-QUIZ: convert five Q values to octaves and set them; code checks each conversion."
+     "interaction": "C-EQ + C-QUIZ: convert five Q values to octaves and set them; code checks each conversion.",
+     "minutes": 15
     },
     {
      "id": "MASTER.4.06",
@@ -812,7 +864,8 @@
       "Katz 2002, ch. 8 'Equalization Techniques', 'Shelving Equalizers', pp. 102-103"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: tilt a dull mix with two gentle shelves; code measures the tilt and checks loudness matched on bypass."
+     "interaction": "C-EQ + C-SPECTRUM: tilt a dull mix with two gentle shelves; code measures the tilt and checks loudness matched on bypass.",
+     "minutes": 20
     },
     {
      "id": "MASTER.4.07",
@@ -828,7 +881,8 @@
       "Snoman 2009, ch. 20 'Mastering', pp. 403, 406"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-ABX: raise a high-pass on a bass-music master until you hear weight go; code logs the cut-off and the low energy removed."
+     "interaction": "C-EQ + C-ABX: raise a high-pass on a bass-music master until you hear weight go; code logs the cut-off and the low energy removed.",
+     "minutes": 20
     },
     {
      "id": "MASTER.4.08",
@@ -842,7 +896,8 @@
       "Katz 2002, ch. 8 'Equalization Techniques', 'Fundamental or Harmonic?', pp. 105-106"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: fix a bass problem at its fundamental, then its harmonic; code shows what each move changed."
+     "interaction": "C-EQ + C-SPECTRUM: fix a bass problem at its fundamental, then its harmonic; code shows what each move changed.",
+     "minutes": 15
     },
     {
      "id": "MASTER.4.09",
@@ -856,7 +911,8 @@
       "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Frequency Feathering', pp. 42-43"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-ABX: compare one big boost with several small spread boosts; code checks total gain matches; you pick the smoother."
+     "interaction": "C-EQ + C-ABX: compare one big boost with several small spread boosts; code checks total gain matches; you pick the smoother.",
+     "minutes": 20
     },
     {
      "id": "MASTER.4.10",
@@ -871,7 +927,8 @@
       "Snoman 2009, ch. 20 'Mastering', pp. 405-406"
      ],
      "status": "sourced",
-     "interaction": "C-ABX: run a staircase test on half-decibel changes; code finds your threshold and logs it."
+     "interaction": "C-ABX: run a staircase test on half-decibel changes; code finds your threshold and logs it.",
+     "minutes": 15
     },
     {
      "id": "MASTER.4.11",
@@ -886,7 +943,8 @@
       "Katz 2002, ch. 8 'Equalization Techniques', 'Linear-phase Equalizers', p. 107"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: compare linear-phase and minimum-phase EQ on drums; code shows pre-echo and runs an ABX."
+     "interaction": "C-SCOPE + C-ABX: compare linear-phase and minimum-phase EQ on drums; code shows pre-echo and runs an ABX.",
+     "minutes": 20
     },
     {
      "id": "MASTER.4.12",
@@ -901,7 +959,8 @@
       "Katz 2002, ch. 8 'Equalization Techniques', 'Dynamic Equalization', p. 108"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-METER: tame harshness with a dynamic band; code checks the band acts only when the harshness flares."
+     "interaction": "C-EQ + C-METER: tame harshness with a dynamic band; code checks the band acts only when the harshness flares.",
+     "minutes": 20
     },
     {
      "id": "MASTER.4.13",
@@ -915,7 +974,8 @@
       "Snoman 2009, ch. 20 'Mastering', pp. 406-407"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-PROJECT: test three of one author's EQ claims on your track; code measures each move; you note whether the claim held."
+     "interaction": "C-EQ + C-PROJECT: test three of one author's EQ claims on your track; code measures each move; you note whether the claim held.",
+     "minutes": 10
     },
     {
      "id": "MASTER.4.14",
@@ -930,7 +990,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'MS Mastering', p. 149"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-METER: lift a dull vocal in the mid channel and clear a muddy side; code checks each move hits its channel only."
+     "interaction": "C-EQ + C-METER: lift a dull vocal in the mid channel and clear a muddy side; code checks each move hits its channel only.",
+     "minutes": 20
     },
     {
      "id": "MASTER.4.15",
@@ -945,7 +1006,8 @@
       "Katz 2002, ch. 16 'Analog and Digital Processing', 'Two Fine Equalizers, One Analog, One Digital', pp. 202-204"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: answer questions on one engineer's analog-digital comparison; code checks your recall."
+     "interaction": "C-READ + C-QUIZ: answer questions on one engineer's analog-digital comparison; code checks your recall.",
+     "minutes": 10
     },
     {
      "id": "MASTER.4.16",
@@ -961,7 +1023,8 @@
       "Katz 2002, ch. 8 'Equalization Techniques', pp. 99-108"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-ABX: identify broad boosts and cuts on finished mixes and choose a fix; code scores each answer."
+     "interaction": "C-EQ + C-ABX: identify broad boosts and cuts on finished mixes and choose a fix; code scores each answer.",
+     "minutes": 15
     }
    ],
    "interactive": "A mastering EQ (C-EQ) sits over the spectrum of a whole mix, with three reference tracks drawn as a shaded target range. You make broad, small moves, and code measures how the tilt changed and keeps loudness matched on bypass so louder never wins. Find-the-boost tests use half-decibel changes, and code scores your answers; whether the tone suits the style is checked against references, not by code."
@@ -984,7 +1047,8 @@
       "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', 'The Art of Decreasing Dynamic Range', pp. 109-112"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: see section-level and hit-level dynamics of a master and label each; code checks your labels."
+     "interaction": "C-METER + C-QUIZ: see section-level and hit-level dynamics of a master and label each; code checks your labels.",
+     "minutes": 10
     },
     {
      "id": "MASTER.5.02",
@@ -998,7 +1062,8 @@
       "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', 'Dynamics in Musical History', pp. 110-111"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: match pieces from different eras to their dynamic range; code checks against measured loudness range."
+     "interaction": "C-TIMELINE + C-QUIZ: match pieces from different eras to their dynamic range; code checks against measured loudness range.",
+     "minutes": 10
     },
     {
      "id": "MASTER.5.03",
@@ -1012,7 +1077,8 @@
       "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', 'The Four Varieties of Dynamic Range Modification', pp. 112-113"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: sort tools into four families by their drawn transfer curves; code scores the sort."
+     "interaction": "C-CURVE + C-QUIZ: sort tools into four families by their drawn transfer curves; code scores the sort.",
+     "minutes": 10
     },
     {
      "id": "MASTER.5.04",
@@ -1026,7 +1092,8 @@
       "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', 'Macrodynamic Manipulation; The Art of Changing Internal Levels of a Song', pp. 113-115"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-METER: ride a breakdown up or down; code measures the section-level change you made."
+     "interaction": "C-ARRANGE + C-METER: ride a breakdown up or down; code measures the section-level change you made.",
+     "minutes": 25
     },
     {
      "id": "MASTER.5.05",
@@ -1040,7 +1107,8 @@
       "Katz 2002, ch. 9 'Dynamic Range, Part One: Macrodynamics', 'How and When to Move the Fader', pp. 114-115"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-ABX: time and size three rides; code checks each lands at a phrase boundary and stays within 2 dB."
+     "interaction": "C-ARRANGE + C-ABX: time and size three rides; code checks each lands at a phrase boundary and stays within 2 dB.",
+     "minutes": 25
     },
     {
      "id": "MASTER.5.06",
@@ -1055,7 +1123,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Objective Characteristics; Attack and Release Times', pp. 117-121"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SCOPE: set attack and release on a full mix; code shows how much punch on each hit was kept."
+     "interaction": "C-COMP + C-SCOPE: set attack and release on a full mix; code shows how much punch on each hit was kept.",
+     "minutes": 20
     },
     {
      "id": "MASTER.5.07",
@@ -1069,7 +1138,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Adjusting the Impact of Music; The Mixing Engineer as Artist', p. 121"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ABX: compare a master that kept the mix's impact with one that flattened it; code measures crest factor for each."
+     "interaction": "C-METER + C-ABX: compare a master that kept the mix's impact with one that flattened it; code measures crest factor for each.",
+     "minutes": 15
     },
     {
      "id": "MASTER.5.08",
@@ -1083,7 +1153,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Typical Ratios and Thresholds; Fancy Compressor Controls', pp. 124-125"
      ],
      "status": "sourced",
-     "interaction": "C-COMP: set a mastering compressor within typical ratio and reduction ranges; code checks your settings stay inside them."
+     "interaction": "C-COMP: set a mastering compressor within typical ratio and reduction ranges; code checks your settings stay inside them.",
+     "minutes": 15
     },
     {
      "id": "MASTER.5.09",
@@ -1098,7 +1169,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Program Compression; Compression and Monitoring', p. 125"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-METER: judge compression at two monitor levels; code confirms the levels and logs how your setting changed."
+     "interaction": "C-COMP + C-METER: judge compression at two monitor levels; code confirms the levels and logs how your setting changed.",
+     "minutes": 15
     },
     {
      "id": "MASTER.5.10",
@@ -1114,7 +1186,8 @@
       "Snoman 2009, ch. 20 'Mastering', p. 416"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ABX: set up a matched bypass; code checks processed and unprocessed are within 0.5 LU."
+     "interaction": "C-METER + C-ABX: set up a matched bypass; code checks processed and unprocessed are within 0.5 LU.",
+     "minutes": 20
     },
     {
      "id": "MASTER.5.11",
@@ -1129,7 +1202,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Equalization or Multiband Compression?', p. 126"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-SPECTRO: for five tonal problems, choose EQ or multiband; code checks whether each problem is steady or comes and goes."
+     "interaction": "C-QUIZ + C-SPECTRO: for five tonal problems, choose EQ or multiband; code checks whether each problem is steady or comes and goes.",
+     "minutes": 15
     },
     {
      "id": "MASTER.5.12",
@@ -1144,7 +1218,8 @@
       "Snoman 2009, ch. 20 'Mastering', 'Dynamics', pp. 410-416"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-SPECTRUM: load one author's band settings and solo each band; code shows the reduction per band for you to listen to."
+     "interaction": "C-COMP + C-SPECTRUM: load one author's band settings and solo each band; code shows the reduction per band for you to listen to.",
+     "minutes": 20
     },
     {
      "id": "MASTER.5.13",
@@ -1159,7 +1234,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Compression, Stereo Image, and Depth', p. 127"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-METER: compress a spacious mix heavily; code measures how width and correlation change."
+     "interaction": "C-COMP + C-METER: compress a spacious mix heavily; code measures how width and correlation change.",
+     "minutes": 15
     },
     {
      "id": "MASTER.5.14",
@@ -1174,7 +1250,8 @@
       "Katz 2002, ch. 11 'Dynamic Range, Part Three: The Lost Processes', 'The Parallel Compression', pp. 133-138"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-MIXER: set up parallel compression on a master; code checks quiet detail rose while peaks stayed put."
+     "interaction": "C-COMP + C-MIXER: set up parallel compression on a master; code checks quiet detail rose while peaks stayed put.",
+     "minutes": 25
     },
     {
      "id": "MASTER.5.15",
@@ -1188,7 +1265,8 @@
       "Katz 2002, ch. 11 'Dynamic Range, Part Three: The Lost Processes', pp. 133-137"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-METER: apply upward expansion to an over-compressed mix; code measures crest factor regained."
+     "interaction": "C-COMP + C-METER: apply upward expansion to an over-compressed mix; code measures crest factor regained.",
+     "minutes": 20
     },
     {
      "id": "MASTER.5.16",
@@ -1203,7 +1281,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', pp. 121-125"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-ABX: find the glue point on a full track with matched bypass; code logs gain reduction; you judge where it starts to drain."
+     "interaction": "C-COMP + C-ABX: find the glue point on a full track with matched bypass; code logs gain reduction; you judge where it starts to drain.",
+     "minutes": 20
     },
     {
      "id": "MASTER.5.17",
@@ -1218,7 +1297,8 @@
       "Snoman 2009, ch. 20 'Mastering', 'Harmonic Exciters', pp. 416-417"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: add an exciter at a low setting; code shows the new harmonics and checks loudness matched."
+     "interaction": "C-SPECTRUM + C-ABX: add an exciter at a low setting; code shows the new harmonics and checks loudness matched.",
+     "minutes": 20
     },
     {
      "id": "MASTER.5.18",
@@ -1235,7 +1315,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', pp. 117-132"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX: spot over-compression, set a matched comparison and choose EQ or multiband; code scores each."
+     "interaction": "C-QUIZ + C-ABX: spot over-compression, set a matched comparison and choose EQ or multiband; code scores each.",
+     "minutes": 15
     }
    ],
    "interactive": "A whole-mix compressor (C-COMP) shows its transfer curve, gain reduction and a section-by-section loudness graph of the track. You set low ratios, attacks and releases, or ride sections by hand, while code measures crest factor and level between sections so you can see what was kept or lost. Every comparison is loudness-matched by code; the final call on punch and feel is yours."
@@ -1259,7 +1340,8 @@
       "Owsinski 2013, ch. 12 'The Master Mix', 'Competitive Level', pdf pp. 214-215"
      ],
      "status": "sourced",
-     "interaction": "C-MASTER + C-METER: push a limiter in steps; code plots loudness gained against peaks and distortion added."
+     "interaction": "C-MASTER + C-METER: push a limiter in steps; code plots loudness gained against peaks and distortion added.",
+     "minutes": 15
     },
     {
      "id": "MASTER.6.02",
@@ -1275,7 +1357,8 @@
       "Katz 2002, ch. 21 'Education, Education, Education', pp. 264-266"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-METER: rank five versions from healthy to crushed; code checks your order against measured crest factor."
+     "interaction": "C-ABX + C-METER: rank five versions from healthy to crushed; code checks your order against measured crest factor.",
+     "minutes": 20
     },
     {
      "id": "MASTER.6.03",
@@ -1291,7 +1374,8 @@
       "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Limiting', pp. 38-39"
      ],
      "status": "sourced",
-     "interaction": "C-COMP + C-MASTER: compare a limiter and a compressor on one mix; code shows what each changed on the waveform."
+     "interaction": "C-COMP + C-MASTER: compare a limiter and a compressor on one mix; code shows what each changed on the waveform.",
+     "minutes": 25
     },
     {
      "id": "MASTER.6.04",
@@ -1305,7 +1389,8 @@
       "Snoman 2009, ch. 20 'Mastering', 'Loudness Maximizers', pp. 418-419"
      ],
      "status": "sourced",
-     "interaction": "C-MASTER + C-METER: drive a limiter and read peak and loudness at each step; code checks your readings."
+     "interaction": "C-MASTER + C-METER: drive a limiter and read peak and loudness at each step; code checks your readings.",
+     "minutes": 25
     },
     {
      "id": "MASTER.6.05",
@@ -1319,7 +1404,8 @@
       "Snoman 2009, ch. 20 'Mastering', 'Threshold; Make-Up Gain; Release', pp. 418-419"
      ],
      "status": "sourced",
-     "interaction": "C-MASTER: set threshold, output and release by ear; code checks the true peak stays under the ceiling."
+     "interaction": "C-MASTER: set threshold, output and release by ear; code checks the true peak stays under the ceiling.",
+     "minutes": 20
     },
     {
      "id": "MASTER.6.06",
@@ -1333,7 +1419,8 @@
       "Snoman 2009, ch. 20 'Mastering', 'Brickwall/Soft Limiting', p. 419"
      ],
      "status": "sourced",
-     "interaction": "C-MASTER + C-SCOPE: compare brickwall and soft limiting; code counts the peaks that pass through each."
+     "interaction": "C-MASTER + C-SCOPE: compare brickwall and soft limiting; code counts the peaks that pass through each.",
+     "minutes": 25
     },
     {
      "id": "MASTER.6.07",
@@ -1348,7 +1435,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Clipping, Soft Clipping and Oversampled Clipping', pp. 127-128"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: compare hard, soft and oversampled clipping; code measures distortion and runs an ABX."
+     "interaction": "C-SCOPE + C-ABX: compare hard, soft and oversampled clipping; code measures distortion and runs an ABX.",
+     "minutes": 20
     },
     {
      "id": "MASTER.6.08",
@@ -1362,7 +1450,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'The Mastering Engineer's Dilemma', pp. 127-129"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: choose a response to a client asking for loud in three scenarios; code checks against one engineer's approach."
+     "interaction": "C-QUIZ: choose a response to a client asking for loud in three scenarios; code checks against one engineer's approach.",
+     "minutes": 10
     },
     {
      "id": "MASTER.6.09",
@@ -1377,7 +1466,8 @@
       "Katz 2002, appendix 1 'Radio Ready: The Truth', pp. 271-278"
      ],
      "status": "partly",
-     "interaction": "C-MASTER + C-QUIZ: put hot and moderate masters through a radio processor model; answer which sounds louder on air; code checks."
+     "interaction": "C-MASTER + C-QUIZ: put hot and moderate masters through a radio processor model; answer which sounds louder on air; code checks.",
+     "minutes": 15
     },
     {
      "id": "MASTER.6.10",
@@ -1391,7 +1481,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Stop Emulating Squashed CDs', p. 132"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: rank references by quality and by level; code measures loudness so you can see the difference."
+     "interaction": "C-METER + C-QUIZ: rank references by quality and by level; code measures loudness so you can see the difference.",
+     "minutes": 10
     },
     {
      "id": "MASTER.6.11",
@@ -1405,7 +1496,8 @@
       "Katz 2002, ch. 11 'Dynamic Range, Part Three: The Lost Processes', 'Compromises When Making Hot Masters', p. 137"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: put one engineer's compromises for hot masters in priority order; code checks your order."
+     "interaction": "C-QUIZ: put one engineer's compromises for hot masters in priority order; code checks your order.",
+     "minutes": 10
     },
     {
      "id": "MASTER.6.12",
@@ -1420,7 +1512,8 @@
       "Katz 2002, ch. 21 'Education, Education, Education', 'The Cure for Hypercompression: How Loud Should I Make It?', p. 266"
      ],
      "status": "needs-source",
-     "interaction": "C-MASTER + C-METER: measure a track's integrated loudness and predict each service's turn-down; code checks your prediction."
+     "interaction": "C-MASTER + C-METER: measure a track's integrated loudness and predict each service's turn-down; code checks your prediction.",
+     "minutes": 20
     },
     {
      "id": "MASTER.6.13",
@@ -1435,7 +1528,8 @@
       "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', pp. 190-193"
      ],
      "status": "partly",
-     "interaction": "C-MASTER + C-METER: set loudness targets for a club and a listening track; code checks each master hits its target."
+     "interaction": "C-MASTER + C-METER: set loudness targets for a club and a listening track; code checks each master hits its target.",
+     "minutes": 20
     },
     {
      "id": "MASTER.6.14",
@@ -1452,7 +1546,8 @@
       "Owsinski 2013, ch. 12 'The Master Mix', 'Tips for Hot Levels', pdf pp. 216-217"
      ],
      "status": "sourced",
-     "interaction": "C-MASTER + C-ABX: limit in 1 dB steps and pick your best trade; code plots punch lost against loudness gained."
+     "interaction": "C-MASTER + C-ABX: limit in 1 dB steps and pick your best trade; code plots punch lost against loudness gained.",
+     "minutes": 25
     },
     {
      "id": "MASTER.6.15",
@@ -1469,7 +1564,8 @@
       "Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', pp. 121-132"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: measure loudness, peaks and punch on three versions of one master; code checks each reading."
+     "interaction": "C-METER + C-QUIZ: measure loudness, peaks and punch on three versions of one master; code checks each reading.",
+     "minutes": 15
     }
    ],
    "interactive": "A mastering chain (C-MASTER) with a limiter shows input drive, ceiling, gain reduction, LUFS and true peak, plus a preview of how streaming services would turn the track down. You push a master from healthy to crushed and back, and code plots loudness gained against punch (crest factor) lost. Targets for club and listening tracks are checked by code; how loud is right is your decision."
@@ -1492,7 +1588,8 @@
       "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Depth Perception in Real Rooms', pp. 211-213"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: move a sound source in a drawn room and answer how reflections change distance; code checks your answers."
+     "interaction": "C-ROOM + C-QUIZ: move a sound source in a drawn room and answer how reflections change distance; code checks your answers.",
+     "minutes": 10
     },
     {
      "id": "MASTER.7.02",
@@ -1506,7 +1603,8 @@
       "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'The Haas Effect', pp. 213-214"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-ABX: delay one side of a click and point to the direction; code checks your answer against the delay."
+     "interaction": "C-SCOPE + C-ABX: delay one side of a click and point to the direction; code checks your answer against the delay.",
+     "minutes": 20
     },
     {
      "id": "MASTER.7.03",
@@ -1521,7 +1619,8 @@
       "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Haas in Mastering; Haas in Mixing', p. 214"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ABX: add a short delay for space and fold to mono; code measures the comb filtering in mono."
+     "interaction": "C-METER + C-ABX: add a short delay for space and fold to mono; code measures the comb filtering in mono.",
+     "minutes": 20
     },
     {
      "id": "MASTER.7.04",
@@ -1535,7 +1634,8 @@
       "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Front-To-Back Depth; Directivity of Musical Instruments', pp. 215-219"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: match recordings to the mic distance and room that made them; code scores your matches."
+     "interaction": "C-ROOM + C-QUIZ: match recordings to the mic distance and room that made them; code scores your matches.",
+     "minutes": 10
     },
     {
      "id": "MASTER.7.05",
@@ -1550,7 +1650,8 @@
       "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Influence of the Control Room Environment on Perceived Depth', p. 219"
      ],
      "status": "sourced",
-     "interaction": "C-ROOM + C-QUIZ: change control-room reflections and answer how perceived depth changes; code checks your answer."
+     "interaction": "C-ROOM + C-QUIZ: change control-room reflections and answer how perceived depth changes; code checks your answer.",
+     "minutes": 10
     },
     {
      "id": "MASTER.7.06",
@@ -1564,7 +1665,8 @@
       "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', 'Technological Impediments to Capturing Recorded Depth', p. 220"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: spot low resolution, heavy compression and missing reflections in examples; code checks your labels."
+     "interaction": "C-ABX + C-QUIZ: spot low resolution, heavy compression and missing reflections in examples; code checks your labels.",
+     "minutes": 10
     },
     {
      "id": "MASTER.7.07",
@@ -1580,7 +1682,8 @@
       "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Effects', pp. 47-48"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-EQ: add a little filtered reverb to a sparse mix; code checks the send level and return filtering."
+     "interaction": "C-MIXER + C-EQ: add a little filtered reverb to a sparse mix; code checks the send level and return filtering.",
+     "minutes": 25
     },
     {
      "id": "MASTER.7.08",
@@ -1596,7 +1699,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'MS Mastering', p. 149"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-SPECTRUM: widen highs more than mids and leave bass alone; code measures width per band."
+     "interaction": "C-METER + C-SPECTRUM: widen highs more than mids and leave bass alone; code measures width per band.",
+     "minutes": 20
     },
     {
      "id": "MASTER.7.09",
@@ -1610,7 +1714,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'First Check the Monitor Balance; Stereo Balance of the Program Material', pp. 145-146"
      ],
      "status": "sourced",
-     "interaction": "C-METER: check left-right balance and correct it gently; code measures the channel difference before and after."
+     "interaction": "C-METER: check left-right balance and correct it gently; code measures the channel difference before and after.",
+     "minutes": 15
     },
     {
      "id": "MASTER.7.10",
@@ -1624,7 +1729,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'K-Stereo Ambience', p. 154"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: answer questions on one designer's ambience-extraction device; code checks your recall."
+     "interaction": "C-READ + C-QUIZ: answer questions on one designer's ambience-extraction device; code checks your recall.",
+     "minutes": 10
     },
     {
      "id": "MASTER.7.11",
@@ -1640,7 +1746,8 @@
       "Senior 2011, ch. 18 'Stereo Enhancements', p. 264"
      ],
      "status": "partly",
-     "interaction": "C-METER + C-SPECTRUM: confirm centred bass, mono-safe width and no sub-20 Hz waste; code checks each and ticks the list."
+     "interaction": "C-METER + C-SPECTRUM: confirm centred bass, mono-safe width and no sub-20 Hz waste; code checks each and ticks the list.",
+     "minutes": 20
     },
     {
      "id": "MASTER.7.12",
@@ -1656,7 +1763,8 @@
       "Katz 2002, ch. 17 'How to Achieve Depth and Dimension', pp. 211-220"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: answer listening tests on depth, Haas tricks and safe width; code scores each."
+     "interaction": "C-ABX + C-QUIZ: answer listening tests on depth, Haas tricks and safe width; code scores each.",
+     "minutes": 15
     }
    ],
    "interactive": "A stereo picture (goniometer and correlation meter) and a depth map show a finished mix's width and space. You set Haas delays, frequency-dependent width and bass mono, and code measures correlation, left-right balance and the level lost in mono. Depth is judged by ear in listening tests, with code checking your answers against the change it made."
@@ -1678,7 +1786,8 @@
       "Katz 2002, ch. 7 'Putting the Album Together', 'Putting the Album Together', pp. 87-89"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-QUIZ: sequence five tracks and type why for each slot; code checks all tracks are placed and each has a reason."
+     "interaction": "C-ARRANGE + C-QUIZ: sequence five tracks and type why for each slot; code checks all tracks are placed and each has a reason.",
+     "minutes": 15
     },
     {
      "id": "MASTER.8.02",
@@ -1692,7 +1801,8 @@
       "Katz 2002, ch. 7 'Putting the Album Together', 'The Odd Man Out', p. 89"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: find the odd one in a set; code shows each track's loudness, tempo and tone so you can explain your pick."
+     "interaction": "C-METER + C-QUIZ: find the odd one in a set; code shows each track's loudness, tempo and tone so you can explain your pick.",
+     "minutes": 10
     },
     {
      "id": "MASTER.8.03",
@@ -1706,7 +1816,8 @@
       "Katz 2002, ch. 7 'Putting the Album Together', 'The Right Kind of Ending', p. 89"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-ABX: match three endings to the tracks that follow; code checks your matches."
+     "interaction": "C-ARRANGE + C-ABX: match three endings to the tracks that follow; code checks your matches.",
+     "minutes": 25
     },
     {
      "id": "MASTER.8.04",
@@ -1721,7 +1832,8 @@
       "Katz 2002, ch. 7 'Putting the Album Together', pp. 94-96"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE: set gaps between tracks by ear; code measures each gap and shows it against the default."
+     "interaction": "C-ARRANGE: set gaps between tracks by ear; code measures each gap and shows it against the default.",
+     "minutes": 20
     },
     {
      "id": "MASTER.8.05",
@@ -1735,7 +1847,8 @@
       "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Fades; Fade-Ins; Fade-Outs', pp. 44-46"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-ABX: make three fade-outs with different shapes and lengths; code checks each meets its target."
+     "interaction": "C-CURVE + C-ABX: make three fade-outs with different shapes and lengths; code checks each meets its target.",
+     "minutes": 20
     },
     {
      "id": "MASTER.8.06",
@@ -1749,7 +1862,8 @@
       "Katz 2002, ch. 7 'Putting the Album Together', 'The Tale of the Head and Tail', pp. 94-96"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-STUDIO: trim heads and tails of a set; code checks no attack is clipped and no tail is cut."
+     "interaction": "C-SCOPE + C-STUDIO: trim heads and tails of a set; code checks no attack is clipped and no tail is cut.",
+     "minutes": 20
     },
     {
      "id": "MASTER.8.07",
@@ -1763,7 +1877,8 @@
       "Katz 2002, ch. 7 'Putting the Album Together', 'Adding Room Tone', p. 96"
      ],
      "status": "sourced",
-     "interaction": "C-ARRANGE + C-METER: fill gaps with low room tone; code checks its level sits below a set limit."
+     "interaction": "C-ARRANGE + C-METER: fill gaps with low room tone; code checks its level sits below a set limit.",
+     "minutes": 25
     },
     {
      "id": "MASTER.8.08",
@@ -1780,7 +1895,8 @@
       "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Level', p. 33"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-ARRANGE: balance an EP by ear; code shows each track's loudness so you see where ears and meters differ."
+     "interaction": "C-METER + C-ARRANGE: balance an EP by ear; code shows each track's loudness so you see where ears and meters differ.",
+     "minutes": 25
     },
     {
      "id": "MASTER.8.09",
@@ -1795,7 +1911,8 @@
       "Owsinski 2008, ch. 4 'The Mechanics of Mastering', 'Editing; Edit Decision Lists (EDLs)', pp. 43-47"
      ],
      "status": "sourced",
-     "interaction": "C-STUDIO + C-PROJECT: make a length edit and note it on an edit sheet; code checks the edit is clean and logged."
+     "interaction": "C-STUDIO + C-PROJECT: make a length edit and note it on an edit sheet; code checks the edit is clean and logged.",
+     "minutes": 20
     },
     {
      "id": "MASTER.8.10",
@@ -1810,7 +1927,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'Vocal Up and Vocal Down Mixes; Mastering from Multitrack Stems', p. 149"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-MASTER: master from four stems; code checks the stems sum to the mix and logs the balance changes."
+     "interaction": "C-MIXER + C-MASTER: master from four stems; code checks the stems sum to the mix and logs the balance changes.",
+     "minutes": 25
     },
     {
      "id": "MASTER.8.11",
@@ -1822,7 +1940,8 @@
      ],
      "sources": [],
      "status": "needs-source",
-     "interaction": "C-READ + C-QUIZ: choose sequencing and level choices for an EP and a DJ release; code checks your answers."
+     "interaction": "C-READ + C-QUIZ: choose sequencing and level choices for an EP and a DJ release; code checks your answers.",
+     "minutes": 10
     },
     {
      "id": "MASTER.8.12",
@@ -1840,7 +1959,8 @@
       "Owsinski 2008, ch. 4 'The Mechanics of Mastering', pp. 33-48"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-MASTER: master a three-track EP; code checks order, gaps, fades, loudness match and export files; the notes are yours."
+     "interaction": "C-PROJECT + C-MASTER: master a three-track EP; code checks order, gaps, fades, loudness match and export files; the notes are yours.",
+     "minutes": 120
     }
    ],
    "interactive": "An album timeline (C-ARRANGE) lays several tracks end to end with gaps, fades and a loudness bar for each. You drag tracks into order, set gaps and fades, and balance levels across the set; code measures gaps, fade lengths, clean heads and tails, and loudness differences. Whether the order flows is your judgement, and the app asks you to write why."
@@ -1865,7 +1985,8 @@
       "Katz 2002, ch. 4 'Wordlengths and Dither', pp. 56-60"
      ],
      "status": "sourced",
-     "interaction": "C-MASTER + C-METER: export one master three ways; code reads each file back and checks rate, depth, dither and true peak."
+     "interaction": "C-MASTER + C-METER: export one master three ways; code reads each file back and checks rate, depth, dither and true peak.",
+     "minutes": 25
     },
     {
      "id": "MASTER.9.02",
@@ -1880,7 +2001,8 @@
       "Katz 2002, ch. 5 'Decibels for Dummies', pp. 61-64"
      ],
      "status": "partly",
-     "interaction": "C-METER + C-SCOPE: read the export's peak and loudness, fix the worst moment and re-export; code passes it when limits are met."
+     "interaction": "C-METER + C-SCOPE: read the export's peak and loudness, fix the worst moment and re-export; code passes it when limits are met.",
+     "minutes": 20
     },
     {
      "id": "MASTER.9.03",
@@ -1895,7 +2017,8 @@
       "Katz 2002, ch. 7 'Putting the Album Together', 'The CD Redbook; Redbook Limits', pp. 91-93"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: check four files against Red Book rules; code scores which pass."
+     "interaction": "C-QUIZ: check four files against Red Book rules; code scores which pass.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.04",
@@ -1910,7 +2033,8 @@
       "Owsinski 2008, ch. 6 'Mastering for CD', 'PQ Subcodes', pp. 57-59"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: label a drawn PQ list with starts, gaps and indexes; code checks each label."
+     "interaction": "C-QUIZ: label a drawn PQ list with starts, gaps and indexes; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.05",
@@ -1925,7 +2049,8 @@
       "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'PQ Lists', p. 22"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: spot valid and invalid ISRC codes and match them to tracks; code checks each."
+     "interaction": "C-QUIZ: spot valid and invalid ISRC codes and match them to tracks; code checks each.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.06",
@@ -1940,7 +2065,8 @@
       "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'Mastering Output Formats', pp. 23-24"
      ],
      "status": "partly",
-     "interaction": "C-QUIZ: pick a correct factory master for four cases; code checks your choices."
+     "interaction": "C-QUIZ: pick a correct factory master for four cases; code checks your choices.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.07",
@@ -1954,7 +2080,8 @@
       "Owsinski 2008, ch. 6 'Mastering for CD', 'Error Checking; Client Refs; Master Verification', pp. 63-66"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: build a verification checklist from a list of checks; code checks it covers errors, reference disc and approval."
+     "interaction": "C-PROJECT: build a verification checklist from a list of checks; code checks it covers errors, reference disc and approval.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.08",
@@ -1968,7 +2095,8 @@
       "Owsinski 2008, ch. 6 'Mastering for CD', 'How CDs (and DVDs) Work; How CDs Are Made', pp. 66-73"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: put the steps from glass master to pressed CD in order; code checks the order."
+     "interaction": "C-FLOW + C-QUIZ: put the steps from glass master to pressed CD in order; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.09",
@@ -1982,7 +2110,8 @@
       "Owsinski 2008, ch. 7 'Mastering for Vinyl', 'A Brief History of Vinyl; The Physics of Vinyl', pp. 75-84"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: decide which drawn waveforms would be hard to cut to vinyl; code checks against groove-width rules."
+     "interaction": "C-QUIZ: decide which drawn waveforms would be hard to cut to vinyl; code checks against groove-width rules.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.10",
@@ -1998,7 +2127,8 @@
       "Snoman 2009, ch. 21 'Publishing and Promotion', p. 437"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: check a mix's low-end mono and high-frequency peaks for vinyl; code shows the measurements for each answer."
+     "interaction": "C-METER + C-QUIZ: check a mix's low-end mono and high-frequency peaks for vinyl; code shows the measurements for each answer.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.11",
@@ -2013,7 +2143,8 @@
       "Roads 2015, ch. 12 'The art of mixing', 'Analog mastering for vinyl', pp. 387-388"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: label lacquer, stylus, lathe and console on a drawn cutting chain; code checks each label."
+     "interaction": "C-FLOW + C-QUIZ: label lacquer, stylus, lathe and console on a drawn cutting chain; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.12",
@@ -2027,7 +2158,8 @@
       "Owsinski 2008, ch. 7 'Mastering for Vinyl', 'How Records Are Pressed', pp. 88-89"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-QUIZ: order the four steps from lacquer to pressed record; code checks your order."
+     "interaction": "C-FLOW + C-QUIZ: order the four steps from lacquer to pressed record; code checks your order.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.13",
@@ -2041,7 +2173,8 @@
       "Owsinski 2008, ch. 8 'Mastering for Internet Distribution', 'The Source File; The Encoder', pp. 91-93"
      ],
      "status": "partly",
-     "interaction": "C-METER + C-ABX: encode from a good source with and without headroom; code measures clipping after decoding."
+     "interaction": "C-METER + C-ABX: encode from a good source with and without headroom; code measures clipping after decoding.",
+     "minutes": 20
     },
     {
      "id": "MASTER.9.14",
@@ -2056,7 +2189,8 @@
       "Owsinski 2013, ch. 12 'The Master Mix', 'MP3 Encoding', pdf pp. 221-222"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-QUIZ: compare bit rates and rate modes; code runs the listening test and checks file sizes you predict."
+     "interaction": "C-ABX + C-QUIZ: compare bit rates and rate modes; code runs the listening test and checks file sizes you predict.",
+     "minutes": 15
     },
     {
      "id": "MASTER.9.15",
@@ -2070,7 +2204,8 @@
       "Owsinski 2013, ch. 12 'The Master Mix', 'Mastered for iTunes', pdf pp. 222-224"
      ],
      "status": "partly",
-     "interaction": "C-METER + C-QUIZ: check a master for clipping after encoding; code measures it and asks what each service requires now."
+     "interaction": "C-METER + C-QUIZ: check a master for clipping after encoding; code measures it and asks what each service requires now.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.16",
@@ -2085,7 +2220,8 @@
       "Owsinski 2008, ch. 12 'Internet Delivery Formats', 'Streaming Audio', p. 133"
      ],
      "status": "needs-source",
-     "interaction": "C-MASTER + C-QUIZ: match files to distributors and preview normalisation; code checks your file choices."
+     "interaction": "C-MASTER + C-QUIZ: match files to distributors and preview normalisation; code checks your file choices.",
+     "minutes": 15
     },
     {
      "id": "MASTER.9.17",
@@ -2099,7 +2235,8 @@
       "Katz 2002, ch. 15 'Better Recordings, Part Two: The K-System', 'Metadata Control Words', p. 195"
      ],
      "status": "needs-source",
-     "interaction": "C-QUIZ: tick the metadata a release needs; code checks your list."
+     "interaction": "C-QUIZ: tick the metadata a release needs; code checks your list.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.18",
@@ -2113,7 +2250,8 @@
       "Owsinski 2008, ch. 11 'Mastering for Film and Television', 'Mastering Music for Film; Mastering for Television', pp. 123-126"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: answer questions on level and format needs for picture; code scores them."
+     "interaction": "C-READ + C-QUIZ: answer questions on level and format needs for picture; code scores them.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.19",
@@ -2128,7 +2266,8 @@
       "Owsinski 2008, ch. 10 'Surround Tools', 'Surround Tools', pp. 109-122"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: label channels and the LFE on a drawn surround layout; code checks each label."
+     "interaction": "C-READ + C-QUIZ: label channels and the LFE on a drawn surround layout; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "MASTER.9.20",
@@ -2145,7 +2284,8 @@
       "Owsinski 2008, ch. 7 'Mastering for Vinyl', pp. 75-89"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: pick file, dither and level for four release scenarios; code scores each choice."
+     "interaction": "C-QUIZ: pick file, dither and level for four release scenarios; code scores each choice.",
+     "minutes": 15
     }
    ],
    "interactive": "An export desk lists each format (streaming, CD, vinyl, download) with its rules: sample rate, bit depth, dither, peak limits and codes. You export your master, and code reads the file back to check its format, true peak, loudness and metadata, flagging anything that fails. Reading lessons on CD and vinyl use drawn figures and quizzes scored by code."
@@ -2168,7 +2308,8 @@
       "Owsinski 2008, ch. 5 'Preparation for Mastering', pp. 49-51"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-METER: prepare one track for mastering; code checks no limiter, headroom and no clicks, and asks for your notes."
+     "interaction": "C-PROJECT + C-METER: prepare one track for mastering; code checks no limiter, headroom and no clicks, and asks for your notes.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.02",
@@ -2182,7 +2323,8 @@
       "Katz 2002, appendix 3 'Preparing Tapes and Files', 'Level Check; Give Handles; What Sample Rate?', pp. 283-288"
      ],
      "status": "sourced",
-     "interaction": "C-METER + C-QUIZ: check five files for rate, peaks and handles; code reads each file and checks your pass or fail."
+     "interaction": "C-METER + C-QUIZ: check five files for rate, peaks and handles; code reads each file and checks your pass or fail.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.03",
@@ -2197,7 +2339,8 @@
       "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', 'Preparation Logs', pp. 21-22"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT: write a mastering sheet with order, fades and versions; code checks every field is filled and names match files."
+     "interaction": "C-PROJECT: write a mastering sheet with order, fades and versions; code checks every field is filled and names match files.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.04",
@@ -2213,7 +2356,8 @@
       "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', p. 24"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: choose the clearer brief from pairs of notes to an engineer; code scores your choices."
+     "interaction": "C-QUIZ: choose the clearer brief from pairs of notes to an engineer; code scores your choices.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.05",
@@ -2227,7 +2371,8 @@
       "Owsinski 2008, ch. 5 'Preparation for Mastering', 'Interview with Gannon Kashiwa', pp. 52-54"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: answer questions on one engineer's preparation advice; code checks your recall."
+     "interaction": "C-READ + C-QUIZ: answer questions on one engineer's preparation advice; code checks your recall.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.06",
@@ -2242,7 +2387,8 @@
       "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', pp. 27-30"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ: turn vague reactions to a reference master into clear change requests; code checks each names a part and a change."
+     "interaction": "C-QUIZ: turn vague reactions to a reference master into clear change requests; code checks each names a part and a change.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.07",
@@ -2256,7 +2402,8 @@
       "Owsinski 2008, ch. 17 interview with Greg Calbi (one engineer's view), on listening and level, pp. 161-165"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: compare one engineer's first-listen habit with yours in a short check; code scores the recall questions."
+     "interaction": "C-READ + C-QUIZ: compare one engineer's first-listen habit with yours in a short check; code scores the recall questions.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.08",
@@ -2273,7 +2420,8 @@
       "Owsinski 2008, ch. 20 interview with Bernie Grundman (one engineer's view), on mono, p. 195"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match mono-listening views to the engineers who hold them; code checks your matches."
+     "interaction": "C-READ + C-QUIZ: match mono-listening views to the engineers who hold them; code checks your matches.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.09",
@@ -2287,7 +2435,8 @@
       "Owsinski 2008, ch. 18 interview with David Cheppa (one engineer's view), on low end on vinyl, pp. 175-177"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: answer questions on bass-heavy music on disc, as one cutting engineer describes; code scores them."
+     "interaction": "C-READ + C-QUIZ: answer questions on bass-heavy music on disc, as one cutting engineer describes; code scores them.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.10",
@@ -2301,7 +2450,8 @@
       "Owsinski 2008, ch. 21 interview with Bob Katz (one engineer's view), on monitor level, pp. 205-207"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-METER: read Katz's monitor-level method, then set your level the same way; code confirms the reading."
+     "interaction": "C-READ + C-METER: read Katz's monitor-level method, then set your level the same way; code confirms the reading.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.11",
@@ -2315,7 +2465,8 @@
       "Owsinski 2008, ch. 22 interview with Bob Ludwig (one engineer's view), on the dynamics wars, pp. 211-212"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ: place loudness-race events on a timeline as one engineer tells them; code checks the order."
+     "interaction": "C-TIMELINE + C-QUIZ: place loudness-race events on a timeline as one engineer tells them; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "MASTER.10.12",
@@ -2333,7 +2484,8 @@
       "Katz 2002, ch. 1 'No Mastering Engineer Is an Island', pp. 25-34"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-MASTER: master your own track at home in order; code checks EQ size, gain reduction, true peak and export; the sound is yours to judge."
+     "interaction": "C-PROJECT + C-MASTER: master your own track at home in order; code checks EQ size, gain reduction, true peak and export; the sound is yours to judge.",
+     "minutes": 60
     },
     {
      "id": "MASTER.10.13",
@@ -2350,7 +2502,8 @@
       "Owsinski 2008, ch. 5 'Preparation for Mastering', pp. 49-54"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-QUIZ: assemble a complete mastering package for one track; code checks files, sheet and references are present and correct."
+     "interaction": "C-PROJECT + C-QUIZ: assemble a complete mastering package for one track; code checks files, sheet and references are present and correct.",
+     "minutes": 15
     }
    ],
    "interactive": "A mastering-package builder (C-PROJECT) holds your files, a mastering sheet, references and notes. Code checks the files themselves: sample rate, peaks below full scale, no limiter, handles at each end, clear names. Notes about feel and references are prompts for you to fill in, and reading lessons end with a short quiz."
@@ -2373,7 +2526,8 @@
       "Snoman 2009, ch. 20 'Mastering', 'Noise Reduction', pp. 400-401"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-ABX: hunt for hiss, hum, rumble and clicks in a mix; code checks each fault you mark and its time."
+     "interaction": "C-SPECTRO + C-ABX: hunt for hiss, hum, rumble and clicks in a mix; code checks each fault you mark and its time.",
+     "minutes": 20
     },
     {
      "id": "MASTER.11.02",
@@ -2387,7 +2541,8 @@
       "Katz 2002, ch. 12 'Noise Reduction', 'Simple Filtering; Complex Filtering', pp. 140-141"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: remove hum with notches at its harmonics; code checks each notch frequency and the hum left."
+     "interaction": "C-EQ + C-SPECTRUM: remove hum with notches at its harmonics; code checks each notch frequency and the hum left.",
+     "minutes": 20
     },
     {
      "id": "MASTER.11.03",
@@ -2402,7 +2557,8 @@
       "Katz 2002, ch. 12 'Noise Reduction', 'Noise Reduction', pp. 141-143"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-ABX: clean a noisy intro with a noise profile; code measures noise removed and flags watery artefacts."
+     "interaction": "C-SPECTRO + C-ABX: clean a noisy intro with a noise profile; code measures noise removed and flags watery artefacts.",
+     "minutes": 20
     },
     {
      "id": "MASTER.11.04",
@@ -2417,7 +2573,8 @@
       "Katz 2002, ch. 12 'Noise Reduction', pp. 142-143"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: decide whether to remove noise in three cases; code shows how much music masks the noise in each."
+     "interaction": "C-SPECTRO + C-QUIZ: decide whether to remove noise in three cases; code shows how much music masks the noise in each.",
+     "minutes": 10
     },
     {
      "id": "MASTER.11.05",
@@ -2431,7 +2588,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'Fixing Relative Polarity', p. 146"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-METER: check a master's polarity and fix one inverted channel; code checks correlation is positive after."
+     "interaction": "C-SCOPE + C-METER: check a master's polarity and fix one inverted channel; code checks correlation is positive after.",
+     "minutes": 20
     },
     {
      "id": "MASTER.11.06",
@@ -2445,7 +2603,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'Pitch and Time Correction', p. 148"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: find a mis-speed master by its pitch; code checks your answer against the measured tuning offset."
+     "interaction": "C-SPECTRUM + C-QUIZ: find a mis-speed master by its pitch; code checks your answer against the measured tuning offset.",
+     "minutes": 10
     },
     {
      "id": "MASTER.11.07",
@@ -2460,7 +2619,8 @@
       "Katz 2002, ch. 13 'Other Processing', 'Patching Order of Processes', pp. 151-152"
      ],
      "status": "sourced",
-     "interaction": "C-FLOW + C-ABX: try two orders of EQ, dynamics, noise reduction and limiting; code shows gain reduction for each order."
+     "interaction": "C-FLOW + C-ABX: try two orders of EQ, dynamics, noise reduction and limiting; code shows gain reduction for each order.",
+     "minutes": 20
     },
     {
      "id": "MASTER.11.08",
@@ -2474,7 +2634,8 @@
       "Katz 2002, ch. 12 'Noise Reduction', 'Specialized Processors', p. 142"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear an enhancer help one record and spoil another; code checks which version you preferred is the processed one."
+     "interaction": "C-ABX + C-QUIZ: hear an enhancer help one record and spoil another; code checks which version you preferred is the processed one.",
+     "minutes": 10
     }
    ],
    "interactive": "A spectrogram (C-SPECTRO) of a finished mix highlights hum lines, hiss, clicks and rumble so you can find and fix them. You place notches, set noise reduction and reorder the chain; code measures how much noise was removed and flags watery artefacts or new clicks. Whether a noise is worth removing is your call, helped by a before-and-after comparison."

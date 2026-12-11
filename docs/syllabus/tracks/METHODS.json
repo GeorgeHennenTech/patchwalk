@@ -21,7 +21,8 @@
       "Snoman 2009, 'Subtractive synthesizer', pp. 8-9"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-FLOW + C-QUIZ: read how subtractive synthesis carves a rich source, then put its stages in order on a diagram; code marks the order."
+     "interaction": "C-READ + C-FLOW + C-QUIZ: read how subtractive synthesis carves a rich source, then put its stages in order on a diagram; code marks the order.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.02",
@@ -36,7 +37,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 4.1: synth clarinet', p. 119"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: build a reedy clarinet from a square-type wave, gentle filter and soft attack; code scores spectrum and attack against a target."
+     "interaction": "C-RACK + C-MATCH: build a reedy clarinet from a square-type wave, gentle filter and soft attack; code scores spectrum and attack against a target.",
+     "minutes": 20
     },
     {
      "id": "METHODS.1.03",
@@ -52,7 +54,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 4.2: 1980s classic synth strings', p. 120"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: build a string-machine sound from detuned saws, slow attack and chorus; code compares spread, attack time and width with the target."
+     "interaction": "C-RACK + C-MATCH: build a string-machine sound from detuned saws, slow attack and chorus; code compares spread, attack time and width with the target.",
+     "minutes": 20
     },
     {
      "id": "METHODS.1.04",
@@ -68,7 +71,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 4.3: synth snare', p. 121"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-MATCH: build a snare from a short tone and filtered noise with two envelopes; code compares both decays and the noise band."
+     "interaction": "C-RACK + C-CURVE + C-MATCH: build a snare from a short tone and filtered noise with two envelopes; code compares both decays and the noise band.",
+     "minutes": 25
     },
     {
      "id": "METHODS.1.05",
@@ -83,7 +87,8 @@
       "Pejrolo and Metcalfe 2017, 'Hybrid synthesizers', pp. 94-95"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read about hardware, software and hybrid subtractive synths, then match each to a production job; code marks the matches."
+     "interaction": "C-READ + C-QUIZ: read about hardware, software and hybrid subtractive synths, then match each to a production job; code marks the matches.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.06",
@@ -98,7 +103,8 @@
       "Pejrolo and Metcalfe 2017, 'Analog modeling', pp. 263-264"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read what virtual analogue copies, then pick its two problems from a list; code marks your choices."
+     "interaction": "C-READ + C-QUIZ: read what virtual analogue copies, then pick its two problems from a list; code marks your choices.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.07",
@@ -114,7 +120,8 @@
       "Stilson and Smith 1996, 'Why simple discrete-time pulse trains are aliased', pdf pp. 1-2"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: step a wrapping counter sample by sample and mark where the jump falls between samples; code checks your mark."
+     "interaction": "C-SCOPE + C-QUIZ: step a wrapping counter sample by sample and mark where the jump falls between samples; code checks your mark.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.08",
@@ -130,7 +137,8 @@
       "Puckette 2006, 'The sampling theorem', pp. 59-61"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: follow how an infinite-harmonic jump folds back, then predict where one harmonic lands; code checks within 2%."
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: follow how an infinite-harmonic jump folds back, then predict where one harmonic lands; code checks within 2%.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.09",
@@ -145,7 +153,8 @@
       "Puckette 2006, 'Sawtooth wave', pp. 303-304"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: add sines up to the ceiling to build a saw; code confirms no fold-back and counts the sines you used."
+     "interaction": "C-RACK + C-SPECTRUM: add sines up to the ceiling to build a saw; code confirms no fold-back and counts the sines you used.",
+     "minutes": 20
     },
     {
      "id": "METHODS.1.10",
@@ -161,7 +170,8 @@
       "Puckette 2006, 'Over-sampling', pp. 307-308"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: read why tables thin out at higher notes, then pick the right table for three notes; code marks each."
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: read why tables thin out at higher notes, then pick the right table for three notes; code marks each.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.11",
@@ -176,7 +186,8 @@
       "Välimäki and Huovilainen 2006, 'Digital oscillators', p. 20"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: compare a raw saw with an oversampled one; code measures fold-back drop and CPU cost, then marks your trade-off answer."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: compare a raw saw with an oversampled one; code measures fold-back drop and CPU cost, then marks your trade-off answer.",
+     "minutes": 20
     },
     {
      "id": "METHODS.1.12",
@@ -191,7 +202,8 @@
       "Stilson and Smith 1996, 'Successive integration of BLIT', pdf pp. 8-9"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-SPECTRUM: sum a band-limited click train once and twice; code checks the results are a saw and a triangle."
+     "interaction": "C-SCOPE + C-SPECTRUM: sum a band-limited click train once and twice; code checks the results are a saw and a triangle.",
+     "minutes": 15
     },
     {
      "id": "METHODS.1.13",
@@ -205,7 +217,8 @@
       "Stilson and Smith 1996, 'Successive integration of BLIT (rectangle)', pdf pp. 9-10"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-CURVE: set the gap between positive and negative click trains to make a target pulse width; code measures width within 5%."
+     "interaction": "C-SCOPE + C-CURVE: set the gap between positive and negative click trains to make a target pulse width; code measures width within 5%.",
+     "minutes": 15
     },
     {
      "id": "METHODS.1.14",
@@ -219,7 +232,8 @@
       "Stilson and Smith 1996, 'Leaky integrators', pdf p. 10"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SCOPE + C-QUIZ: watch a plain sum drift and a leaky sum stay centred, then answer why; code marks the answer."
+     "interaction": "C-READ + C-SCOPE + C-QUIZ: watch a plain sum drift and a leaky sum stay centred, then answer why; code marks the answer.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.15",
@@ -233,7 +247,8 @@
       "Välimäki and Huovilainen 2006, 'Digital oscillators (differentiated parabolic waveform)', pp. 21-22"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: follow the squared-saw trick, then compare its fold-back with a raw saw; code shows both and marks your answer."
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: follow the squared-saw trick, then compare its fold-back with a raw saw; code shows both and marks your answer.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.16",
@@ -248,7 +263,8 @@
       "Välimäki and Huovilainen 2006, 'Pulse waveform', pp. 22-23"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SCOPE + C-QUIZ: see a pulse built from two band-limited saws, then label which saw makes which edge; code marks the labels."
+     "interaction": "C-READ + C-SCOPE + C-QUIZ: see a pulse built from two band-limited saws, then label which saw makes which edge; code marks the labels.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.17",
@@ -263,7 +279,8 @@
       "Puckette 2006, 'Sneaky triangle waves', p. 309"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: follow how a clean triangle comes from an improved saw or square, then order the steps; code marks the order."
+     "interaction": "C-READ + C-QUIZ: follow how a clean triangle comes from an improved saw or square, then order the steps; code marks the order.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.18",
@@ -278,7 +295,8 @@
       "Esqueda et al 2017, 'Antialiasing', pp. 195-196"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SCOPE + C-QUIZ: see a jump replaced by a short band-limited step, then label the step on the scope; code marks the label."
+     "interaction": "C-READ + C-SCOPE + C-QUIZ: see a jump replaced by a short band-limited step, then label the step on the scope; code marks the label.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.19",
@@ -293,7 +311,8 @@
       "Puckette 2006, 'One-pole low-pass filter', p. 236"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SPECTRUM: set one feedback amount to reach a target cutoff; code measures the one-pole curve and passes within 10%."
+     "interaction": "C-CURVE + C-SPECTRUM: set one feedback amount to reach a target cutoff; code measures the one-pole curve and passes within 10%.",
+     "minutes": 15
     },
     {
      "id": "METHODS.1.20",
@@ -307,7 +326,8 @@
       "Puckette 2006, 'Elementary filters; designing filters', pp. 229-240"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: drag a pole and a zero to make a target curve; code compares your curve with the target, passing within 2 dB."
+     "interaction": "C-CURVE + C-QUIZ: drag a pole and a zero to make a target curve; code compares your curve with the target, passing within 2 dB.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.21",
@@ -321,7 +341,8 @@
       "Puckette 2006, 'Butterworth filters', pp. 240-243"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-QUIZ: slide a zero to make low-pass, shelf and high-pass in turn; code checks the curve type at each stop."
+     "interaction": "C-CURVE + C-QUIZ: slide a zero to make low-pass, shelf and high-pass in turn; code checks the curve type at each stop.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.22",
@@ -336,7 +357,8 @@
       "Välimäki and Huovilainen 2006, 'Digital resonant filters; digital Moog filter', pp. 26-27"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-FLOW + C-QUIZ: follow the four-stage ladder with feedback, then label stages and the feedback path; code marks each label."
+     "interaction": "C-READ + C-FLOW + C-QUIZ: follow the four-stage ladder with feedback, then label stages and the feedback path; code marks each label.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.23",
@@ -351,7 +373,8 @@
       "Välimäki and Huovilainen 2006, 'Improved Moog filter', pp. 27-28"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-ABX: put clipping inside and outside the filter loop; code measures bass loss with resonance, and you name each blind."
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: put clipping inside and outside the filter loop; code measures bass loss with resonance, and you name each blind.",
+     "minutes": 25
     },
     {
      "id": "METHODS.1.24",
@@ -366,7 +389,8 @@
       "Välimäki and Huovilainen 2006, 'Filter type (Table 1)', pp. 28-29"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE: mix ladder stage outputs to make high-pass, band-pass and notch; code checks each resulting curve's shape."
+     "interaction": "C-RACK + C-CURVE: mix ladder stage outputs to make high-pass, band-pass and notch; code checks each resulting curve's shape.",
+     "minutes": 20
     },
     {
      "id": "METHODS.1.25",
@@ -381,7 +405,8 @@
       "Puckette 2006, 'Time-varying coefficients', pp. 245-247"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE + C-QUIZ: jump a ringing filter's settings and watch the ringing; code shows the glitch and quizzes what caused it."
+     "interaction": "C-RACK + C-SCOPE + C-QUIZ: jump a ringing filter's settings and watch the ringing; code shows the glitch and quizzes what caused it.",
+     "minutes": 20
     },
     {
      "id": "METHODS.1.26",
@@ -396,7 +421,8 @@
       "Szabo 2010, 'The super saw', p. 7"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: read how a supersaw was measured, then match its spectra to settings; code marks your matches."
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: read how a supersaw was measured, then match its spectra to settings; code marks your matches.",
+     "minutes": 10
     },
     {
      "id": "METHODS.1.27",
@@ -411,7 +437,8 @@
       "Szabo 2010, 'Shape', pp. 16-19"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: add a key-tracked high-pass under a saw stack; code checks lows fall and highs stay within 1 dB across three notes."
+     "interaction": "C-RACK + C-SPECTRUM: add a key-tracked high-pass under a saw stack; code checks lows fall and highs stay within 1 dB across three notes.",
+     "minutes": 20
     },
     {
      "id": "METHODS.1.28",
@@ -427,7 +454,8 @@
       "Szabo 2010, 'Discussion', pp. 24-26"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: hear a stack with and without leftover fold-back; code shows the fold-back lines, and the lesson says whether it sounds like air is your judgement."
+     "interaction": "C-SPECTRUM + C-ABX: hear a stack with and without leftover fold-back; code shows the fold-back lines, and the lesson says whether it sounds like air is your judgement.",
+     "minutes": 20
     },
     {
      "id": "METHODS.1.29",
@@ -443,7 +471,8 @@
       "Szabo 2010, 'Conclusions; discussion', pp. 23-27"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-RACK: build a supersaw pad and a stab from it; code checks detune, mix, phase and the tracking high-pass, and you judge the sound."
+     "interaction": "C-PROJECT + C-RACK: build a supersaw pad and a stab from it; code checks detune, mix, phase and the tracking high-pass, and you judge the sound.",
+     "minutes": 60
     },
     {
      "id": "METHODS.1.30",
@@ -462,7 +491,8 @@
       "Stilson and Smith 1996, 'Example spectra', pdf pp. 7-9"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: hear one high saw from five methods and rank their fold-back; code measures each and marks your ranking."
+     "interaction": "C-SPECTRUM + C-ABX: hear one high saw from five methods and rank their fold-back; code measures each and marks your ranking.",
+     "minutes": 20
     },
     {
      "id": "METHODS.1.31",
@@ -476,7 +506,8 @@
       "Välimäki and Huovilainen 2006, 'Conclusions', pp. 29-30"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-ABX + C-REVIEW: answer aliasing, oscillator and ladder questions and pick the cleaner of two saws by ear; code marks everything."
+     "interaction": "C-QUIZ + C-ABX + C-REVIEW: answer aliasing, oscillator and ladder questions and pick the cleaner of two saws by ear; code marks everything.",
+     "minutes": 15
     }
    ],
    "interactive": "A lab panel shows a digital saw being made several ways, with a spectrum that marks fold-back in a different colour from true harmonics. You switch methods, move points on filter diagrams, and build classic subtractive patches, and code measures the fold-back, the filter curve or the match to a target sound. Reading steps end in short checks where you label a diagram or order the stages, and code marks them."
@@ -498,7 +529,8 @@
       "Puckette 2006, 'Frequency and phase modulation', p. 132"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: speed a vibrato from a few hertz into the audio range and mark where it becomes a tone; code shows sidebands appearing."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: speed a vibrato from a few hertz into the audio range and mark where it becomes a tone; code shows sidebands appearing.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.02",
@@ -515,7 +547,8 @@
       "Snoman 2009, 'Frequency modulation (FM)', p. 27"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-FLOW + C-QUIZ: set carrier and modulator as sines and label each on the diagram; code checks the labels and the settings."
+     "interaction": "C-RACK + C-FLOW + C-QUIZ: set carrier and modulator as sines and label each on the diagram; code checks the labels and the settings.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.03",
@@ -529,7 +562,8 @@
       "Chowning 1973, 'Frequency modulation', pp. 526-527"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: predict sideband frequencies for a given carrier and modulator; code measures the peaks and passes within 2%."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: predict sideband frequencies for a given carrier and modulator; code measures the peaks and passes within 2%.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.04",
@@ -544,7 +578,8 @@
       "Pejrolo and Metcalfe 2017, 'Modulation index', p. 149"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: raise the index until energy reaches a target sideband; code measures sideband levels and checks your index."
+     "interaction": "C-RACK + C-SPECTRUM: raise the index until energy reaches a target sideband; code measures sideband levels and checks your index.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.05",
@@ -559,7 +594,8 @@
       "Pejrolo and Metcalfe 2017, 'Amplitude of sidebands', p. 150"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: sweep the index and stop where the carrier vanishes; code checks the carrier level is near zero."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: sweep the index and stop where the carrier vanishes; code checks the carrier level is near zero.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.06",
@@ -574,7 +610,8 @@
       "Pejrolo and Metcalfe 2017, 'Operators and the harmonic series', p. 145"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-ABX: set whole-number and off ratios and name which sounds pitched; code checks partials are harmonic and marks your answers."
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: set whole-number and off ratios and name which sounds pitched; code checks partials are harmonic and marks your answers.",
+     "minutes": 25
     },
     {
      "id": "METHODS.2.07",
@@ -588,7 +625,8 @@
       "Chowning 1973, 'Harmonic and inharmonic spectra', p. 529"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: predict which harmonics 1:1, 1:2 and 1:3 give, then play them; code marks your predictions against measured peaks."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: predict which harmonics 1:1, 1:2 and 1:3 give, then play them; code marks your predictions against measured peaks.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.08",
@@ -602,7 +640,8 @@
       "Chowning 1973, 'Reflected side frequencies', pp. 528-529"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: watch lower sidebands pass below zero and fold back flipped, then mark where they land; code checks your marks."
+     "interaction": "C-SPECTRUM + C-QUIZ: watch lower sidebands pass below zero and fold back flipped, then mark where they land; code checks your marks.",
+     "minutes": 10
     },
     {
      "id": "METHODS.2.09",
@@ -616,7 +655,8 @@
       "Chowning 1973, 'Implementation', p. 532"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: detune the modulator to a target beating speed; code measures the beat rate and passes within 10%."
+     "interaction": "C-RACK + C-SCOPE: detune the modulator to a target beating speed; code measures the beat rate and passes within 10%.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.10",
@@ -630,7 +670,8 @@
       "Chowning 1973, 'Harmonic and inharmonic spectra', p. 529"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-MATCH: set an unrelated ratio to match bell and metal targets; code compares partial positions with each target."
+     "interaction": "C-RACK + C-SPECTRUM + C-MATCH: set an unrelated ratio to match bell and metal targets; code compares partial positions with each target.",
+     "minutes": 25
     },
     {
      "id": "METHODS.2.11",
@@ -645,7 +686,8 @@
       "Chowning 1973, 'Dynamic spectra', pp. 526, 529, 531"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-SPECTRO: put an envelope on the index to match a target changing spectrum; code compares spectrogram movement over the note."
+     "interaction": "C-RACK + C-CURVE + C-SPECTRO: put an envelope on the index to match a target changing spectrum; code compares spectrogram movement over the note.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.12",
@@ -659,7 +701,8 @@
       "Chowning 1973, 'Dynamic spectra', pp. 529-530, 533"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: push the index high and describe each stage's character; code shows the spread and marks your stage labels."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: push the index high and describe each stage's character; code shows the spread and marks your stage labels.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.13",
@@ -674,7 +717,8 @@
       "Chowning 1973, 'Brass-like tones', pp. 531-532"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-MATCH: build a 1:1 brass tone with index following level; code checks brightness rises with level and scores against the target."
+     "interaction": "C-RACK + C-CURVE + C-MATCH: build a 1:1 brass tone with index following level; code checks brightness rises with level and scores against the target.",
+     "minutes": 25
     },
     {
      "id": "METHODS.2.14",
@@ -689,7 +733,9 @@
       "Chowning 1973, 'Brass-like tones', p. 532"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-PIANO + C-SPECTRUM: route velocity to level and index; code checks harder notes measure both louder and brighter."
+     "interaction": "C-RACK + C-PIANO + C-SPECTRUM: route velocity to level and index; code checks harder notes measure both louder and brighter.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.2.15",
@@ -704,7 +750,8 @@
       "Chowning 1973, 'Woodwind-like tones', p. 532"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: set the carrier at three times the modulator; code checks the strongest partial sits above the fundamental."
+     "interaction": "C-RACK + C-SPECTRUM: set the carrier at three times the modulator; code checks the strongest partial sits above the fundamental.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.16",
@@ -718,7 +765,8 @@
       "Chowning 1973, 'Woodwind-like tones', p. 532"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-MATCH: build a 3:2 reed with a falling index; code checks odd harmonics and compares the index fall with the target."
+     "interaction": "C-RACK + C-CURVE + C-MATCH: build a 3:2 reed with a falling index; code checks odd harmonics and compares the index fall with the target.",
+     "minutes": 25
     },
     {
      "id": "METHODS.2.17",
@@ -732,7 +780,8 @@
       "Chowning 1973, 'Implementation', pp. 532-533"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE: give index and level different envelopes; code checks the note's end measures different from its start in brightness."
+     "interaction": "C-RACK + C-CURVE: give index and level different envelopes; code checks the note's end measures different from its start in brightness.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.18",
@@ -747,7 +796,8 @@
       "Chowning 1973, 'Bell-like tones', p. 533"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-MATCH: build a bell with an unrelated ratio and slow-falling index; code compares partials and decay with a target bell."
+     "interaction": "C-RACK + C-CURVE + C-MATCH: build a bell with an unrelated ratio and slow-falling index; code compares partials and decay with a target bell.",
+     "minutes": 25
     },
     {
      "id": "METHODS.2.19",
@@ -761,7 +811,8 @@
       "Chowning 1973, 'Drum-like tones', p. 533"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-MATCH: shorten the bell recipe and lower its index into a drum; code compares length and spectrum with a target drum."
+     "interaction": "C-RACK + C-CURVE + C-MATCH: shorten the bell recipe and lower its index into a drum; code compares length and spectrum with a target drum.",
+     "minutes": 25
     },
     {
      "id": "METHODS.2.20",
@@ -775,7 +826,8 @@
       "Chowning 1973, 'Wood-drum-like tones', p. 533"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-MATCH: start the index very high and collapse it for a wood drum; code compares the knock and ring with a target."
+     "interaction": "C-RACK + C-CURVE + C-MATCH: start the index very high and collapse it for a wood drum; code compares the knock and ring with a target.",
+     "minutes": 25
     },
     {
      "id": "METHODS.2.21",
@@ -790,7 +842,8 @@
       "Pejrolo and Metcalfe 2017, 'Multiple carriers', p. 150"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: add a second carrier to place a peak at a target frequency; code measures the peak and passes within a semitone."
+     "interaction": "C-RACK + C-SPECTRUM: add a second carrier to place a peak at a target frequency; code measures the peak and passes within a semitone.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.22",
@@ -805,7 +858,8 @@
       "Snoman 2009, 'Frequency modulation (FM)', pp. 27-28"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-FLOW + C-QUIZ: read operator algorithm diagrams and mark each operator carrier or modulator; code marks every label."
+     "interaction": "C-READ + C-FLOW + C-QUIZ: read operator algorithm diagrams and mark each operator carrier or modulator; code marks every label.",
+     "minutes": 10
     },
     {
      "id": "METHODS.2.23",
@@ -820,7 +874,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 5.1 and 5.2', pp. 146-148"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: build saw-like and square-like tones from two operators; code checks the harmonic pattern of each."
+     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: build saw-like and square-like tones from two operators; code checks the harmonic pattern of each.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.24",
@@ -834,7 +889,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 5.3: reed pipe organ/oboe', pp. 148-149"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-FLOW + C-MATCH: build an organ or oboe tone from a small algorithm; code scores the spectrum against the target."
+     "interaction": "C-RACK + C-FLOW + C-MATCH: build an organ or oboe tone from a small algorithm; code scores the spectrum against the target.",
+     "minutes": 25
     },
     {
      "id": "METHODS.2.25",
@@ -848,7 +904,8 @@
       "Pejrolo and Metcalfe 2017, 'Noise, distortion, and feedback!', pp. 150-151"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: raise operator feedback to a saw-like stage and then noise; code checks each stop's measured spectrum."
+     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: raise operator feedback to a saw-like stage and then noise; code checks each stop's measured spectrum.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.26",
@@ -862,7 +919,8 @@
       "Pejrolo and Metcalfe 2017, 'Multiple modulators', p. 151"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-FLOW + C-SPECTRUM: compare chained and parallel modulators; code shows both spectra and quizzes which is which."
+     "interaction": "C-RACK + C-FLOW + C-SPECTRUM: compare chained and parallel modulators; code shows both spectra and quizzes which is which.",
+     "minutes": 20
     },
     {
      "id": "METHODS.2.27",
@@ -877,7 +935,9 @@
       "Pejrolo and Metcalfe 2017, 'Key sync/key tracking', p. 151"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-PIANO + C-SPECTRUM: set key sync and index scaling so high notes stay smooth; code checks brightness across the keyboard stays within limits."
+     "interaction": "C-RACK + C-PIANO + C-SPECTRUM: set key sync and index scaling so high notes stay smooth; code checks brightness across the keyboard stays within limits.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.2.28",
@@ -891,7 +951,8 @@
       "Puckette 2006, 'Frequency and phase modulation', pp. 132-134"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: compare phase and frequency modulation spectra, then answer why most synths use phase; code marks the answer."
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: compare phase and frequency modulation spectra, then answer why most synths use phase; code marks the answer.",
+     "minutes": 10
     },
     {
      "id": "METHODS.2.29",
@@ -908,7 +969,8 @@
       "Puckette 2006, 'Examples', p. 144"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: place FM, ring modulation and waveshaping on a diagram of partial-making methods; code marks each placement."
+     "interaction": "C-READ + C-QUIZ: place FM, ring modulation and waveshaping on a diagram of partial-making methods; code marks each placement.",
+     "minutes": 10
     },
     {
      "id": "METHODS.2.30",
@@ -923,7 +985,8 @@
       "Pejrolo and Metcalfe 2017, 'Sonic categories and FM patches', pp. 152-172"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-QUIZ: play FM basses, pianos, mallets, pads and organs and match each to its key settings; code marks the matches."
+     "interaction": "C-RACK + C-QUIZ: play FM basses, pianos, mallets, pads and organs and match each to its key settings; code marks the matches.",
+     "minutes": 15
     },
     {
      "id": "METHODS.2.31",
@@ -937,7 +1000,8 @@
       "Pejrolo and Metcalfe 2017, 'Mixing the FM bass; electric piano; mallets; pads', pp. 158-168"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-EQ + C-QUIZ: read why FM sounds turn thin or harsh, then find the harsh band on one; code checks your frequency within a third-octave."
+     "interaction": "C-READ + C-EQ + C-QUIZ: read why FM sounds turn thin or harsh, then find the harsh band on one; code checks your frequency within a third-octave.",
+     "minutes": 10
     },
     {
      "id": "METHODS.2.32",
@@ -953,7 +1017,8 @@
       "Pejrolo and Metcalfe 2017, 'Exercises', p. 173"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH + C-REVIEW: match three hidden FM sounds by ratio, index and envelope; code scores spectrum and movement, passing at 80%."
+     "interaction": "C-RACK + C-MATCH + C-REVIEW: match three hidden FM sounds by ratio, index and envelope; code scores spectrum and movement, passing at 80%.",
+     "minutes": 15
     },
     {
      "id": "METHODS.2.33",
@@ -968,7 +1033,8 @@
       "Pejrolo and Metcalfe 2017, 'Bass', pp. 155-158"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-RACK: build an FM growl bass with enveloped index, feedback and wheel ratio sweep; code checks each feature, and you judge the groove."
+     "interaction": "C-PROJECT + C-RACK: build an FM growl bass with enveloped index, feedback and wheel ratio sweep; code checks each feature, and you judge the groove.",
+     "minutes": 60
     }
    ],
    "interactive": "Two sine operators are shown with a live spectrum where each sideband is labelled by its distance from the carrier. You set ratio and index to predict where partials will land, then hear and see whether you were right, and code compares the measured peaks with your prediction. Recipe steps build brass, reeds, bells and drums, and code scores each against a target by spectrum and envelope."
@@ -991,7 +1057,8 @@
       "Puckette 2006, 'Examples', pp. 23-24"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-ABX: add harmonics 2 to 4 under a sine, then detune one until it separates; code measures the detune where you heard it split."
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: add harmonics 2 to 4 under a sine, then detune one until it separates; code measures the detune where you heard it split.",
+     "minutes": 25
     },
     {
      "id": "METHODS.3.02",
@@ -1007,7 +1074,8 @@
       "Puckette 2006, 'Square and symmetric triangle waves', pp. 304-305"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: add odd harmonics at falling strengths until a square appears; code compares your wave with an ideal square."
+     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: add odd harmonics at falling strengths until a square appears; code compares your wave with an ideal square.",
+     "minutes": 20
     },
     {
      "id": "METHODS.3.03",
@@ -1021,7 +1089,8 @@
       "Pejrolo and Metcalfe 2017, 'Additive synthesis: introduction', pp. 175-177"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: set each harmonic's level by hand to match a target; code compares harmonic levels within 3 dB, then you name the method."
+     "interaction": "C-RACK + C-MATCH: set each harmonic's level by hand to match a target; code compares harmonic levels within 3 dB, then you name the method.",
+     "minutes": 20
     },
     {
      "id": "METHODS.3.04",
@@ -1035,7 +1104,8 @@
       "Puckette 2006, 'Fourier transform as additive synthesis', pp. 265-266"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: read how the analyser's list is an additive recipe, then rebuild a sound from its readout; code marks the result."
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: read how the analyser's list is an additive recipe, then rebuild a sound from its readout; code marks the result.",
+     "minutes": 10
     },
     {
      "id": "METHODS.3.05",
@@ -1050,7 +1120,8 @@
       "Puckette 2006, 'Taxonomy of spectra', pp. 119-121"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: label a saw, a ring-modulated saw and noise as harmonic, inharmonic or noisy; code marks each label."
+     "interaction": "C-SPECTRUM + C-QUIZ: label a saw, a ring-modulated saw and noise as harmonic, inharmonic or noisy; code marks each label.",
+     "minutes": 15
     },
     {
      "id": "METHODS.3.06",
@@ -1066,7 +1137,8 @@
       "Puckette 2006, 'Designer spectra', p. 147"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: play notes under a fixed outline and mark what moved; code checks lines moved while the outline stayed."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: play notes under a fixed outline and mark what moved; code checks lines moved while the outline stayed.",
+     "minutes": 20
     },
     {
      "id": "METHODS.3.07",
@@ -1081,7 +1153,8 @@
       "Pejrolo and Metcalfe 2017, 'Harmonics' envelope', pp. 189-190"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-SPECTRO: give harmonics different envelopes to match a target tone change; code compares each harmonic's movement over time."
+     "interaction": "C-RACK + C-CURVE + C-SPECTRO: give harmonics different envelopes to match a target tone change; code compares each harmonic's movement over time.",
+     "minutes": 20
     },
     {
      "id": "METHODS.3.08",
@@ -1095,7 +1168,8 @@
       "Puckette 2006, 'Examples: additive synthesis', pp. 107-110"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: build a bell from eleven partials at set ratios, decays and two beating pairs; code checks partials and decays against the recipe."
+     "interaction": "C-RACK + C-MATCH: build a bell from eleven partials at set ratios, decays and two beating pairs; code checks partials and decays against the recipe.",
+     "minutes": 20
     },
     {
      "id": "METHODS.3.09",
@@ -1109,7 +1183,9 @@
       "Puckette 2006, 'Examples', pp. 110-111"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-PIANO + C-SPECTRUM: draw a fixed tone shape and play notes under it; code checks the outline holds while pitch changes."
+     "interaction": "C-CURVE + C-PIANO + C-SPECTRUM: draw a fixed tone shape and play notes under it; code checks the outline holds while pitch changes.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.3.10",
@@ -1124,7 +1200,8 @@
       "Puckette 2006, 'Examples', pp. 110-111"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-SPECTRO: set a hump silent at both edges and slide sines up; code checks the edges are silent and the loop is seamless."
+     "interaction": "C-RACK + C-CURVE + C-SPECTRO: set a hump silent at both edges and slide sines up; code checks the edges are silent and the loop is seamless.",
+     "minutes": 20
     },
     {
      "id": "METHODS.3.11",
@@ -1138,7 +1215,8 @@
       "Pejrolo and Metcalfe 2017, 'Harmonics' pitch', p. 190"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: move single harmonics off position and label results shimmering, metallic or bell-like; code marks labels from measured offsets."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: move single harmonics off position and label results shimmering, metallic or bell-like; code marks labels from measured offsets.",
+     "minutes": 20
     },
     {
      "id": "METHODS.3.12",
@@ -1152,7 +1230,8 @@
       "Pejrolo and Metcalfe 2017, 'Harmonics' pan', pp. 190-191"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-METER: pan harmonics apart to a target width; code measures stereo correlation and passes within the target range."
+     "interaction": "C-RACK + C-METER: pan harmonics apart to a target width; code measures stereo correlation and passes within the target range.",
+     "minutes": 20
     },
     {
      "id": "METHODS.3.13",
@@ -1166,7 +1245,8 @@
       "Pejrolo and Metcalfe 2017, 'Resynthesis in additive synthesis', pp. 178-179"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-RACK: analyse a recording into partials and play it back; code measures how close the resynthesis is to the original."
+     "interaction": "C-SPECTRO + C-RACK: analyse a recording into partials and play it back; code measures how close the resynthesis is to the original.",
+     "minutes": 20
     },
     {
      "id": "METHODS.3.14",
@@ -1180,7 +1260,8 @@
       "Pejrolo and Metcalfe 2017, 'Manipulating resynthesized sounds', pp. 179-180"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-CURVE: stretch, thin or move analysed partials to a brief; code checks the edited partial positions against what was asked."
+     "interaction": "C-SPECTRO + C-CURVE: stretch, thin or move analysed partials to a brief; code checks the edited partial positions against what was asked.",
+     "minutes": 20
     },
     {
      "id": "METHODS.3.15",
@@ -1195,7 +1276,8 @@
       "Pejrolo and Metcalfe 2017, 'The producer point of view on additive synthesis', pp. 182-184"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read additive against subtractive, then choose a method for five sound briefs; code marks each choice."
+     "interaction": "C-READ + C-QUIZ: read additive against subtractive, then choose a method for five sound briefs; code marks each choice.",
+     "minutes": 10
     },
     {
      "id": "METHODS.3.16",
@@ -1210,7 +1292,8 @@
       "Pejrolo and Metcalfe 2017, 'Pads', pp. 185-194"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-RACK: build a pad with moving harmonics, extra sources and effects; code checks movement and parts present, while how it sounds is yours."
+     "interaction": "C-PROJECT + C-RACK: build a pad with moving harmonics, extra sources and effects; code checks movement and parts present, while how it sounds is yours.",
+     "minutes": 60
     },
     {
      "id": "METHODS.3.17",
@@ -1224,7 +1307,8 @@
       "Pejrolo and Metcalfe 2017, 'The basic patch: four characters', pp. 194-202"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-RACK + C-ABX: take one additive patch to four characters; code checks each version differs measurably, and you judge if each fits its word."
+     "interaction": "C-PROJECT + C-RACK + C-ABX: take one additive patch to four characters; code checks each version differs measurably, and you judge if each fits its word.",
+     "minutes": 60
     },
     {
      "id": "METHODS.3.18",
@@ -1240,7 +1324,8 @@
       "Pejrolo and Metcalfe 2017, 'Exercises', p. 202"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX + C-MATCH: identify harmonic, stretched and inharmonic spectra, then rebuild one tone; code marks names and scores the rebuild."
+     "interaction": "C-SPECTRUM + C-ABX + C-MATCH: identify harmonic, stretched and inharmonic spectra, then rebuild one tone; code marks names and scores the rebuild.",
+     "minutes": 15
     }
    ],
    "interactive": "A row of sliders, one per harmonic, sits above a live scope and spectrum so you build a wave and watch it take shape. You set levels, ratios and envelopes for each partial to reach a goal, and code compares your spectrum and its movement over time against a target. Resynthesis steps analyse a recording into partials you can edit, and code checks the edited spectrum against what you were asked to make."
@@ -1263,7 +1348,8 @@
       "Bristow-Johnson 1996, 'Wavetable mechanics', pdf pp. 3-10"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-CURVE: drag a pointer's speed and direction across a stored cycle to hit target pitches and reverse; code checks speed and direction for each step."
+     "interaction": "C-SCOPE + C-CURVE: drag a pointer's speed and direction across a stored cycle to hit target pitches and reverse; code checks speed and direction for each step.",
+     "minutes": 15
     },
     {
      "id": "METHODS.4.02",
@@ -1277,7 +1363,9 @@
       "Stilson and Smith 1996, 'Wavetable synthesis', pdf pp. 3-4"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-PIANO + C-QUIZ: play three notes and watch the same cycle read faster or slower; code checks your predicted read speeds within 2%."
+     "interaction": "C-SCOPE + C-PIANO + C-QUIZ: play three notes and watch the same cycle read faster or slower; code checks your predicted read speeds within 2%.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.4.03",
@@ -1293,7 +1381,8 @@
       "Bristow-Johnson 1996, 'Wavetable mechanics', pdf pp. 3-10"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-SPECTRUM + C-ABX: compare none, straight-line and smooth interpolation; code measures added noise on each and marks your cleanest pick."
+     "interaction": "C-SCOPE + C-SPECTRUM + C-ABX: compare none, straight-line and smooth interpolation; code measures added noise on each and marks your cleanest pick.",
+     "minutes": 20
     },
     {
      "id": "METHODS.4.04",
@@ -1308,7 +1397,8 @@
       "Bristow-Johnson 1996, 'Equivalence to harmonic additive synthesis', pdf pp. 11-15"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: read why a table is a fixed set of harmonics, then match frames to their spectra; code marks the matches."
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: read why a table is a fixed set of harmonics, then match frames to their spectra; code marks the matches.",
+     "minutes": 10
     },
     {
      "id": "METHODS.4.05",
@@ -1324,7 +1414,8 @@
       "Bristow-Johnson 1996, 'Any way you slice it', pdf pp. 16-18"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-ABX: sweep in-phase and out-of-phase frames and mark the hollow dip; code checks your mark lands near the halfway point."
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: sweep in-phase and out-of-phase frames and mark the hollow dip; code checks your mark lands near the halfway point.",
+     "minutes": 25
     },
     {
      "id": "METHODS.4.06",
@@ -1338,7 +1429,8 @@
       "Pejrolo and Metcalfe 2017, 'Wavetable types', pp. 292-297"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read about four kinds of wavetable synthesis, then sort four diagrams into them; code marks the sort."
+     "interaction": "C-READ + C-QUIZ: read about four kinds of wavetable synthesis, then sort four diagrams into them; code marks the sort.",
+     "minutes": 10
     },
     {
      "id": "METHODS.4.07",
@@ -1353,7 +1445,8 @@
       "Pejrolo and Metcalfe 2017, 'Vector synthesis', pp. 293-294"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-MATCH: move a vector joystick by hand, then by envelope, to match a target blend path; code compares the four mix levels over time."
+     "interaction": "C-RACK + C-CURVE + C-MATCH: move a vector joystick by hand, then by envelope, to match a target blend path; code compares the four mix levels over time.",
+     "minutes": 25
     },
     {
      "id": "METHODS.4.08",
@@ -1368,7 +1461,8 @@
       "Snoman 2009, 'Samples and synthesis', p. 28"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: join a sampled attack to a synth sustain with no gap or jump; code checks the handover for level step and click."
+     "interaction": "C-RACK + C-SCOPE: join a sampled attack to a synth sustain with no gap or jump; code checks the handover for level step and click.",
+     "minutes": 20
     },
     {
      "id": "METHODS.4.09",
@@ -1383,7 +1477,8 @@
       "Pejrolo and Metcalfe 2017, ''Advanced' wavetable synthesis', p. 297"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-SPECTRO: scan frames with an envelope or LFO to match a target evolution; code compares spectrogram movement over the note."
+     "interaction": "C-RACK + C-CURVE + C-SPECTRO: scan frames with an envelope or LFO to match a target evolution; code compares spectrogram movement over the note.",
+     "minutes": 20
     },
     {
      "id": "METHODS.4.10",
@@ -1397,7 +1492,8 @@
       "Horner et al 1993, 'Introduction; wavetable synthesis', pp. 336-339"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: follow how an instrument is rebuilt from a few tables, then order the steps on a diagram; code marks the order."
+     "interaction": "C-READ + C-QUIZ: follow how an instrument is rebuilt from a few tables, then order the steps on a diagram; code marks the order.",
+     "minutes": 10
     },
     {
      "id": "METHODS.4.11",
@@ -1411,7 +1507,8 @@
       "Horner et al 1993, 'Wavetable matching; methods for determining basis spectra', pp. 339-346"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: compare an evolving search and a statistical method for choosing tables, then match each to its traits; code marks the matches."
+     "interaction": "C-READ + C-QUIZ: compare an evolving search and a statistical method for choosing tables, then match each to its traits; code marks the matches.",
+     "minutes": 10
     },
     {
      "id": "METHODS.4.12",
@@ -1425,7 +1522,8 @@
       "Horner et al 1993, 'Results; conclusions', pp. 346-355"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read the error-against-tables graph and estimate how many tables give a good match; code checks your reading within one table."
+     "interaction": "C-READ + C-QUIZ: read the error-against-tables graph and estimate how many tables give a good match; code checks your reading within one table.",
+     "minutes": 10
     },
     {
      "id": "METHODS.4.13",
@@ -1439,7 +1537,8 @@
       "Bristow-Johnson 1996, 'Data reduction, approximation, and error', pdf pp. 19-23"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: see a table set thinned, then label the error measure on its graph; code marks the label and your estimate."
+     "interaction": "C-READ + C-QUIZ: see a table set thinned, then label the error measure on its graph; code marks the label and your estimate.",
+     "minutes": 10
     },
     {
      "id": "METHODS.4.14",
@@ -1454,7 +1553,8 @@
       "Bristow-Johnson 1996, 'Interpolation in multiple dimensions', pdf pp. 24-25"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read about pitch-and-velocity interpolation, then pick which table plays for a key and velocity; code marks each pick."
+     "interaction": "C-READ + C-QUIZ: read about pitch-and-velocity interpolation, then pick which table plays for a key and velocity; code marks each pick.",
+     "minutes": 10
     },
     {
      "id": "METHODS.4.15",
@@ -1468,7 +1568,8 @@
       "Puckette 2006, 'The wavetable oscillator', pp. 29-31"
      ],
      "status": "partly",
-     "interaction": "C-CURVE + C-SPECTRUM: draw and generate cycles into a table to a frame brief; code checks each frame's harmonics match what was asked."
+     "interaction": "C-CURVE + C-SPECTRUM: draw and generate cycles into a table to a frame brief; code checks each frame's harmonics match what was asked.",
+     "minutes": 20
     },
     {
      "id": "METHODS.4.16",
@@ -1484,7 +1585,8 @@
       "Puckette 2006, 'Examples', p. 294"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-SPECTRO + C-ABX: cut a recording into frames, hear them lurch, then align phases; code measures the jump between frames and passes when smooth."
+     "interaction": "C-SCOPE + C-SPECTRO + C-ABX: cut a recording into frames, hear them lurch, then align phases; code measures the jump between frames and passes when smooth.",
+     "minutes": 25
     },
     {
      "id": "METHODS.4.17",
@@ -1499,7 +1601,8 @@
       "Bristow-Johnson 1996, 'Any way you slice it', pdf pp. 16-18"
      ],
      "status": "partly",
-     "interaction": "C-CURVE + C-SPECTRO: plan a frame morph so a sweep moves one way smoothly; code checks brightness changes steadily across frames with no jumps."
+     "interaction": "C-CURVE + C-SPECTRO: plan a frame morph so a sweep moves one way smoothly; code checks brightness changes steadily across frames with no jumps.",
+     "minutes": 20
     },
     {
      "id": "METHODS.4.18",
@@ -1514,7 +1617,8 @@
       "Pejrolo and Metcalfe 2017, 'Creating an aggressive pad patch with a wavetable synthesizer', pp. 301-309"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-RACK: build an aggressive wavetable pad with moving tables, filter, routes and effects; code checks each part, and you judge the result."
+     "interaction": "C-PROJECT + C-RACK: build an aggressive wavetable pad with moving tables, filter, routes and effects; code checks each part, and you judge the result.",
+     "minutes": 60
     },
     {
      "id": "METHODS.4.19",
@@ -1529,7 +1633,9 @@
       "Pejrolo and Metcalfe 2017, 'Rhythmic pads with the arpeggiator', pp. 309-310"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-PIANO: add the arpeggiator and synced modulation to a pad; code checks note timing and modulation lock to the tempo."
+     "interaction": "C-RACK + C-PIANO: add the arpeggiator and synced modulation to a pad; code checks note timing and modulation lock to the tempo.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.4.20",
@@ -1544,7 +1650,8 @@
       "Pejrolo and Metcalfe 2017, 'Electronic bass using wavetable synthesis', pp. 310-314"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-RACK: build a moving wavetable bass with an envelope scan and arpeggiator; code checks scan, timing and level, and you judge the groove."
+     "interaction": "C-PROJECT + C-RACK: build a moving wavetable bass with an envelope scan and arpeggiator; code checks scan, timing and level, and you judge the groove.",
+     "minutes": 60
     },
     {
      "id": "METHODS.4.21",
@@ -1560,7 +1667,8 @@
       "Pejrolo and Metcalfe 2017, 'Exercises', p. 324"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH + C-QUIZ: match a hidden table position and scan, then answer interpolation and phase questions; code scores and marks both."
+     "interaction": "C-RACK + C-MATCH + C-QUIZ: match a hidden table position and scan, then answer interpolation and phase questions; code scores and marks both.",
+     "minutes": 15
     }
    ],
    "interactive": "A stored single cycle is drawn with a moving pointer reading it, and the frames of a table are stacked so you can see the one being played. You move the pointer, change interpolation and scan through frames, and code measures the resulting spectrum, error and smoothness of the sweep. Reading steps on research about table choice end with label-the-graph checks that code marks."
@@ -1582,7 +1690,8 @@
       "Puckette 2006, 'Sampling', pp. 32-34"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: loop a short recording and raise its repeat rate until a pitch appears; code measures the pitch at the rate you stopped."
+     "interaction": "C-RACK + C-SCOPE: loop a short recording and raise its repeat rate until a pitch appears; code measures the pitch at the rate you stopped.",
+     "minutes": 20
     },
     {
      "id": "METHODS.5.02",
@@ -1596,7 +1705,9 @@
       "Puckette 2006, 'Sampling', pp. 32, 34"
      ],
      "status": "sourced",
-     "interaction": "C-TAP + C-ABX: speed up a click train and stop where clicks turn into a tone; code records your threshold and compares it with the usual range."
+     "interaction": "C-TAP + C-ABX: speed up a click train and stop where clicks turn into a tone; code records your threshold and compares it with the usual range.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.5.03",
@@ -1610,7 +1721,8 @@
       "Puckette 2006, 'Sampling', pp. 32-33"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-QUIZ: play a sample at double speed and backwards, then predict pitch and length; code measures both and marks your answers."
+     "interaction": "C-SCOPE + C-QUIZ: play a sample at double speed and backwards, then predict pitch and length; code measures both and marks your answers.",
+     "minutes": 15
     },
     {
      "id": "METHODS.5.04",
@@ -1625,7 +1737,8 @@
       "Puckette 2006, 'Sampling', pp. 33-34"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: transpose a spoken word and watch its strong regions move; code shows the shift and quizzes why the mouth sounds smaller."
+     "interaction": "C-SPECTRUM + C-ABX: transpose a spoken word and watch its strong regions move; code shows the shift and quizzes why the mouth sounds smaller.",
+     "minutes": 20
     },
     {
      "id": "METHODS.5.05",
@@ -1640,7 +1753,8 @@
       "Snoman 2009, 'Samples and synthesis', pp. 28-29"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-FLOW + C-QUIZ: read about sample-based synths, then label the diagram from recording to effects; code marks each label."
+     "interaction": "C-READ + C-FLOW + C-QUIZ: read about sample-based synths, then label the diagram from recording to effects; code marks each label.",
+     "minutes": 10
     },
     {
      "id": "METHODS.5.06",
@@ -1654,7 +1768,9 @@
       "Pejrolo and Metcalfe 2017, 'Edit mapping; pitch', pp. 205-207"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-QUIZ: set each sample's root key and range to a brief; code checks for gaps, overlaps and correct root pitch."
+     "interaction": "C-PIANO + C-QUIZ: set each sample's root key and range to a brief; code checks for gaps, overlaps and correct root pitch.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.5.07",
@@ -1670,7 +1786,9 @@
       "Pejrolo and Metcalfe 2017, 'Working with groups', pp. 233-235"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO: group samples and layer them by velocity; code plays soft and hard notes and checks the right recording sounds for each."
+     "interaction": "C-PIANO: group samples and layer them by velocity; code plays soft and hard notes and checks the right recording sounds for each.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.5.08",
@@ -1686,7 +1804,8 @@
       "Pejrolo and Metcalfe 2017, 'Looping (pitched and sustained samples)', pp. 256-259"
      ],
      "status": "sourced",
-     "interaction": "C-SCOPE + C-CURVE: find loop points and set a crossfade so a note holds; code detects clicks at the loop and passes when it is clean."
+     "interaction": "C-SCOPE + C-CURVE: find loop points and set a crossfade so a note holds; code detects clicks at the loop and passes when it is clean.",
+     "minutes": 20
     },
     {
      "id": "METHODS.5.09",
@@ -1700,7 +1819,9 @@
       "Pejrolo and Metcalfe 2017, 'Release samples and control', p. 210"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-SCOPE: add a release sample that plays on key-up; code checks it starts on release and not on key-down."
+     "interaction": "C-PIANO + C-SCOPE: add a release sample that plays on key-up; code checks it starts on release and not on key-down.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.5.10",
@@ -1715,7 +1836,8 @@
       "Puckette 2006, 'Enveloping samplers', pp. 36-37"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SCOPE: shape a sample with an envelope to start late, end early or fade at the loop; code compares the level trace with each brief."
+     "interaction": "C-CURVE + C-SCOPE: shape a sample with an envelope to start late, end early or fade at the loop; code compares the level trace with each brief.",
+     "minutes": 20
     },
     {
      "id": "METHODS.5.11",
@@ -1731,7 +1853,8 @@
       "Pejrolo and Metcalfe 2017, 'Adding effects', pp. 238-240"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-FLOW: put a filter, envelope and LFO on a recording; code checks each route and measures the movement it makes."
+     "interaction": "C-RACK + C-FLOW: put a filter, envelope and LFO on a recording; code checks each route and measures the movement it makes.",
+     "minutes": 20
     },
     {
      "id": "METHODS.5.12",
@@ -1745,7 +1868,9 @@
       "Pejrolo and Metcalfe 2017, 'Creating variations through round-robins and random sample selection', pp. 240-243"
      ],
      "status": "sourced",
-     "interaction": "C-PIANO + C-SCOPE: set round robin and random variation on one hit; code checks repeated hits play different recordings in the chosen order."
+     "interaction": "C-PIANO + C-SCOPE: set round robin and random variation on one hit; code checks repeated hits play different recordings in the chosen order.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.5.13",
@@ -1759,7 +1884,8 @@
       "Pejrolo and Metcalfe 2017, 'Being creative; Sound Design 7.1', pp. 210-211"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: reverse, re-pitch and filter a piano sample to a brief; code checks each change, while how far it travels is your call."
+     "interaction": "C-RACK + C-SPECTRUM: reverse, re-pitch and filter a piano sample to a brief; code checks each change, while how far it travels is your call.",
+     "minutes": 20
     },
     {
      "id": "METHODS.5.14",
@@ -1774,7 +1900,8 @@
       "Snoman 2009, 'Samples and synthesis', pp. 28-29"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: layer a recorded transient with synth oscillators; code checks timing alignment within 2 ms and the level balance."
+     "interaction": "C-RACK + C-SCOPE: layer a recorded transient with synth oscillators; code checks timing alignment within 2 ms and the level balance.",
+     "minutes": 20
     },
     {
      "id": "METHODS.5.15",
@@ -1789,7 +1916,9 @@
       "Pejrolo and Metcalfe 2017, 'Creating a beatbox drum kit', pp. 246-253"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-PIANO: record, map and process mouth sounds into a kit; code checks every pad sounds, levels match and nothing clips."
+     "interaction": "C-PROJECT + C-PIANO: record, map and process mouth sounds into a kit; code checks every pad sounds, levels match and nothing clips.",
+     "minutes": 60,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.5.16",
@@ -1804,7 +1933,9 @@
       "Pejrolo and Metcalfe 2017, 'Working with pitched and sustained samples', pp. 253-261"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-PIANO: record a pitched source at several notes, map and loop it; code checks tuning, range coverage and clean loops."
+     "interaction": "C-PROJECT + C-PIANO: record a pitched source at several notes, map and loop it; code checks tuning, range coverage and clean loops.",
+     "minutes": 60,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.5.17",
@@ -1818,7 +1949,9 @@
       "Pejrolo and Metcalfe 2017, 'Creating an acoustic drum library', pp. 217-235"
      ],
      "status": "sourced",
-     "interaction": "C-PROJECT + C-PIANO: plan and build a multisampled drum library with groups and round robin; code checks mapping, layers and variation order."
+     "interaction": "C-PROJECT + C-PIANO: plan and build a multisampled drum library with groups and round robin; code checks mapping, layers and variation order.",
+     "minutes": 60,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.5.18",
@@ -1834,7 +1967,8 @@
       "Pejrolo and Metcalfe 2017, 'Exercises', p. 261"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-SCOPE + C-REVIEW: answer mapping, layer and loop questions, then fix a clicking loop; code marks the quiz and detects whether the click is gone."
+     "interaction": "C-QUIZ + C-SCOPE + C-REVIEW: answer mapping, layer and loop questions, then fix a clicking loop; code marks the quiz and detects whether the click is gone.",
+     "minutes": 15
     }
    ],
    "interactive": "A key-map view shows each sample's root key, key range and velocity layer as blocks on a keyboard, with the waveform and loop points beside it. You map, layer and loop samples to a brief, and code checks root keys, ranges, layer order and whether a loop clicks. Projects list the checks code can run and say plainly that the instrument's feel is yours to judge."
@@ -1856,7 +1990,8 @@
       "Puckette 2006, 'Waveshaping', pp. 126-128"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SCOPE + C-SPECTRUM: fade a sine before and after a clipping curve; code checks harmonics change only before the curve and quizzes why."
+     "interaction": "C-CURVE + C-SCOPE + C-SPECTRUM: fade a sine before and after a clipping curve; code checks harmonics change only before the curve and quizzes why.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.02",
@@ -1871,7 +2006,8 @@
       "Puckette 2006, 'Examples', p. 140"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SPECTRUM + C-QUIZ: raise a curve's power and predict the highest harmonic; code measures it and marks your prediction."
+     "interaction": "C-CURVE + C-SPECTRUM + C-QUIZ: raise a curve's power and predict the highest harmonic; code measures it and marks your prediction.",
+     "minutes": 15
     },
     {
      "id": "METHODS.6.03",
@@ -1887,7 +2023,8 @@
       "Puckette 2006, 'Examples', pp. 138-139"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-ABX: distort two notes a fourth apart and other intervals; code shows the new low tone, and you pick which interval sounds clean."
+     "interaction": "C-RACK + C-SPECTRUM + C-ABX: distort two notes a fourth apart and other intervals; code shows the new low tone, and you pick which interval sounds clean.",
+     "minutes": 25
     },
     {
      "id": "METHODS.6.04",
@@ -1903,7 +2040,8 @@
       "Puckette 2006, 'Examples', pp. 141, 143"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SPECTRUM: bend a symmetric curve, a bowl curve and an offset; code checks odd only, even only and mixed harmonics for each."
+     "interaction": "C-CURVE + C-SPECTRUM: bend a symmetric curve, a bowl curve and an offset; code checks odd only, even only and mixed harmonics for each.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.05",
@@ -1918,7 +2056,8 @@
       "Puckette 2006, 'Examples', pp. 139-140"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SPECTRUM: load a special curve to turn a sine into one chosen harmonic; code checks only that harmonic remains."
+     "interaction": "C-CURVE + C-SPECTRUM: load a special curve to turn a sine into one chosen harmonic; code checks only that harmonic remains.",
+     "minutes": 15
     },
     {
      "id": "METHODS.6.06",
@@ -1933,7 +2072,8 @@
       "Puckette 2006, 'Pulse trains via waveshaping', p. 151"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SPECTRO + C-QUIZ: raise drive on a smooth curve and on a fold; code shows harmonic growth for each and marks which was orderly."
+     "interaction": "C-CURVE + C-SPECTRO + C-QUIZ: raise drive on a smooth curve and on a fold; code shows harmonic growth for each and marks which was orderly.",
+     "minutes": 15
     },
     {
      "id": "METHODS.6.07",
@@ -1948,7 +2088,8 @@
       "Puckette 2006, 'Waveshaping', pp. 127-129"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: multiply a sine by itself at two phases; code checks for the octave and measures the offset at each phase."
+     "interaction": "C-RACK + C-SCOPE + C-SPECTRUM: multiply a sine by itself at two phases; code checks for the octave and measures the offset at each phase.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.08",
@@ -1963,7 +2104,8 @@
       "Puckette 2006, 'Examples', pp. 134-135"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: ring-modulate a saw with a low then a high sine; code shows a crowded and a shifted spectrum and marks your labels."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: ring-modulate a saw with a low then a high sine; code shows a crowded and a shifted spectrum and marks your labels.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.09",
@@ -1978,7 +2120,8 @@
       "Puckette 2006, 'Examples', pp. 135-138"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: ring-modulate with a sine an octave below, then mix in the original; code checks the odd-harmonic octave-down tone appears."
+     "interaction": "C-RACK + C-SPECTRUM: ring-modulate with a sine an octave below, then mix in the original; code checks the odd-harmonic octave-down tone appears.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.10",
@@ -1993,7 +2136,8 @@
       "Puckette 2006, 'Examples', pp. 135, 138"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: set the ring carrier on an exact harmonic, then between harmonics; code checks pitch is kept on the harmonic and lost between."
+     "interaction": "C-RACK + C-SPECTRUM: set the ring carrier on an exact harmonic, then between harmonics; code checks pitch is kept on the harmonic and lost between.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.11",
@@ -2007,7 +2151,8 @@
       "Puckette 2006, 'Multiplying audio signals', pp. 123-125"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: lower the ring carrier until a difference tone bounces back; code marks where you predicted the bounce."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: lower the ring carrier until a difference tone bounces back; code marks where you predicted the bounce.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.12",
@@ -2022,7 +2167,8 @@
       "Puckette 2006, 'Pulse trains via waveshaping', pp. 151-152"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SCOPE: bend a sine with a steep curve and set input level for a target pulse width; code measures the width within 10%."
+     "interaction": "C-CURVE + C-SCOPE: bend a sine with a steep curve and set input level for a target pulse width; code measures the width within 10%.",
+     "minutes": 15
     },
     {
      "id": "METHODS.6.13",
@@ -2038,7 +2184,8 @@
       "Puckette 2006, 'Resulting spectra', pp. 154-156"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SCOPE: squeeze a bump into part of a cycle for a target pulse width; code compares the result with the waveshaped pulse train."
+     "interaction": "C-CURVE + C-SCOPE: squeeze a bump into part of a cycle for a target pulse width; code compares the result with the waveshaped pulse train.",
+     "minutes": 15
     },
     {
      "id": "METHODS.6.14",
@@ -2054,7 +2201,8 @@
       "Puckette 2006, 'Frequency and phase modulation', pp. 132-134"
      ],
      "status": "partly",
-     "interaction": "C-CURVE + C-SPECTRUM: bend read speed through part of a sine's cycle to a target brightness; code measures added harmonics within 2 dB."
+     "interaction": "C-CURVE + C-SPECTRUM: bend read speed through part of a sine's cycle to a target brightness; code measures added harmonics within 2 dB.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.15",
@@ -2069,7 +2217,8 @@
       "Esqueda et al 2017, 'Introduction; results', pp. 192, 197"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO + C-ABX: drive a sine into a folder and a clipper; code shows harmonics come and go in one, then you name each blind."
+     "interaction": "C-RACK + C-SPECTRO + C-ABX: drive a sine into a folder and a clipper; code shows harmonics come and go in one, then you name each blind.",
+     "minutes": 25
     },
     {
      "id": "METHODS.6.16",
@@ -2083,7 +2232,8 @@
       "Esqueda et al 2017, 'Circuit analysis; results', pp. 194, 197"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-SPECTRO: put an envelope on a folder's input level; code checks the tone changes over the note as the level moves."
+     "interaction": "C-RACK + C-CURVE + C-SPECTRO: put an envelope on a folder's input level; code checks the tone changes over the note as the level moves.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.17",
@@ -2098,7 +2248,8 @@
       "Esqueda et al 2017, 'Results', p. 197"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: add an offset before a symmetric fold; code checks harmonics change from odd only to odd and even."
+     "interaction": "C-RACK + C-SPECTRUM: add an offset before a symmetric fold; code checks harmonics change from odd only to odd and even.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.18",
@@ -2112,7 +2263,8 @@
       "Esqueda et al 2017, 'Single folding cell; mixing stages', pp. 192-194"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-CURVE + C-QUIZ: follow a classic folder's five stages, then match each stage to its curve; code marks the matches."
+     "interaction": "C-READ + C-CURVE + C-QUIZ: follow a classic folder's five stages, then match each stage to its curve; code marks the matches.",
+     "minutes": 10
     },
     {
      "id": "METHODS.6.19",
@@ -2126,7 +2278,8 @@
       "Esqueda et al 2017, 'Filtering stage', p. 195"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: set a soft low-pass after the folder to a target edge; code measures the top-end drop within 2 dB."
+     "interaction": "C-RACK + C-SPECTRUM: set a soft low-pass after the folder to a target edge; code measures the top-end drop within 2 dB.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.20",
@@ -2141,7 +2294,8 @@
       "Esqueda et al 2017, 'Antialiasing', pp. 195-196"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: compare a sharp-corner folder with a corrected one; code measures fold-back on each and marks which you named cleaner."
+     "interaction": "C-SPECTRUM + C-ABX: compare a sharp-corner folder with a corrected one; code measures fold-back on each and marks which you named cleaner.",
+     "minutes": 20
     },
     {
      "id": "METHODS.6.21",
@@ -2157,7 +2311,8 @@
       "Pejrolo and Metcalfe 2017, 'Buchla', pp. 13-14"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO + C-ABX: make one bright moving sound subtractively and one by folding with a gate; code checks both move, and you compare the character."
+     "interaction": "C-RACK + C-SPECTRO + C-ABX: make one bright moving sound subtractively and one by folding with a gate; code checks both move, and you compare the character.",
+     "minutes": 25
     },
     {
      "id": "METHODS.6.22",
@@ -2173,7 +2328,8 @@
       "Puckette 2006, 'Modulation', pp. 119-134"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-MATCH + C-REVIEW: name clipping, folding, ring modulation and phase distortion by ear, then match a drive; code marks and scores within 10%."
+     "interaction": "C-ABX + C-MATCH + C-REVIEW: name clipping, folding, ring modulation and phase distortion by ear, then match a drive; code marks and scores within 10%.",
+     "minutes": 15
     }
    ],
    "interactive": "A draggable shaping curve sits between an input scope and an output scope, with the spectrum below showing which harmonics the curve creates. You bend curves, change drive and ring frequencies to a goal, and code checks the measured harmonics, such as odd only or one exact harmonic, against what was asked. The checkpoint plays four shaped sounds and code marks which method you named."
@@ -2196,7 +2352,8 @@
       "Puckette 2006, 'Designer spectra', pp. 147-148"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-SPECTRUM: put two band-passes in parallel on a saw and play notes; code checks the peaks stay put while pitch moves."
+     "interaction": "C-RACK + C-CURVE + C-SPECTRUM: put two band-passes in parallel on a saw and play notes; code checks the peaks stay put while pitch moves.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.02",
@@ -2211,7 +2368,8 @@
       "Puckette 2006, 'Carrier/modulator model', pp. 148-151"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: read the carrier and modulator model, then label peak shape and centre on a spectrum; code marks the labels."
+     "interaction": "C-READ + C-SPECTRUM + C-QUIZ: read the carrier and modulator model, then label peak shape and centre on a spectrum; code marks the labels.",
+     "minutes": 10
     },
     {
      "id": "METHODS.7.03",
@@ -2226,7 +2384,8 @@
       "Puckette 2006, 'Examples', pp. 164-167"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: set a packet oscillator's position and width to a target formant; code measures centre and width within 10%."
+     "interaction": "C-RACK + C-SPECTRUM: set a packet oscillator's position and width to a target formant; code measures centre and width within 10%.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.04",
@@ -2241,7 +2400,8 @@
       "Puckette 2006, 'Examples', pp. 167-168"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-CURVE: cross-fade two neighbouring harmonics to slide a peak to a target; code checks the peak position as you move."
+     "interaction": "C-SPECTRUM + C-CURVE: cross-fade two neighbouring harmonics to slide a peak to a target; code checks the peak position as you move.",
+     "minutes": 15
     },
     {
      "id": "METHODS.7.05",
@@ -2256,7 +2416,8 @@
       "Puckette 2006, 'Examples', pp. 169-172"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-MATCH: set two formant knobs to make target vowels; code compares formant positions and checks they hold across notes."
+     "interaction": "C-RACK + C-SPECTRUM + C-MATCH: set two formant knobs to make target vowels; code compares formant positions and checks they hold across notes.",
+     "minutes": 25
     },
     {
      "id": "METHODS.7.06",
@@ -2270,7 +2431,8 @@
       "Puckette 2006, 'Resulting spectra', pp. 154-156"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: compare a smooth formant shape with one that has side bumps; code shows the ripples and marks which you heard as cleaner."
+     "interaction": "C-SPECTRUM + C-ABX: compare a smooth formant shape with one that has side bumps; code shows the ripples and marks which you heard as cleaner.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.07",
@@ -2286,7 +2448,8 @@
       "Puckette 2006, 'Examples', p. 172"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CURVE + C-SPECTRO: narrow a formant's bandwidth over the note to make a pluck; code measures bandwidth change against the target."
+     "interaction": "C-RACK + C-CURVE + C-SPECTRO: narrow a formant's bandwidth over the note to make a pluck; code measures bandwidth change against the target.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.08",
@@ -2301,7 +2464,8 @@
       "Puckette 2006, 'Designer spectra', pp. 147-148"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-CURVE + C-MATCH: set two or three band-pass peaks to make named vowels and glide between them; code compares peaks with vowel targets."
+     "interaction": "C-RACK + C-CURVE + C-MATCH: set two or three band-pass peaks to make named vowels and glide between them; code compares peaks with vowel targets.",
+     "minutes": 25
     },
     {
      "id": "METHODS.7.09",
@@ -2316,7 +2480,8 @@
       "Puckette 2006, 'Examples', p. 259"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: shift every partial up 100 Hz and predict the new positions; code measures them and shows the broken harmonic pattern."
+     "interaction": "C-RACK + C-SPECTRUM + C-QUIZ: shift every partial up 100 Hz and predict the new positions; code measures them and shows the broken harmonic pattern.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.10",
@@ -2331,7 +2496,8 @@
       "Puckette 2006, 'Fourier analysis of non-periodic signals', pp. 269-274"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: change window size and watch time and frequency detail trade off; code marks which window you pick for three briefs."
+     "interaction": "C-SPECTRO + C-QUIZ: change window size and watch time and frequency detail trade off; code marks which window you pick for three briefs.",
+     "minutes": 10
     },
     {
      "id": "METHODS.7.11",
@@ -2346,7 +2512,8 @@
       "Puckette 2006, 'Fourier analysis and reconstruction of audio signals', pp. 274-276"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-FLOW + C-QUIZ: follow the analyse, edit and resynthesise loop, then order its blocks on a diagram; code marks the order."
+     "interaction": "C-READ + C-FLOW + C-QUIZ: follow the analyse, edit and resynthesise loop, then order its blocks on a diagram; code marks the order.",
+     "minutes": 10
     },
     {
      "id": "METHODS.7.12",
@@ -2361,7 +2528,8 @@
       "Puckette 2006, 'Examples', pp. 287-289"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SPECTRUM: draw a spectral curve with a sharp cliff to a target; code compares the measured response with your drawing within 2 dB."
+     "interaction": "C-CURVE + C-SPECTRUM: draw a spectral curve with a sharp cliff to a target; code compares the measured response with your drawing within 2 dB.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.13",
@@ -2376,7 +2544,8 @@
       "Puckette 2006, 'Examples', p. 290"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-METER: learn a noise floor and set a spectral gate; code checks noise drops below target while the wanted sound keeps its level."
+     "interaction": "C-SPECTRUM + C-METER: learn a noise floor and set a spectral gate; code checks noise drops below target while the wanted sound keeps its level.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.14",
@@ -2392,7 +2561,8 @@
       "Puckette 2006, 'Examples', pp. 291-292"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: vocode a held chord with a drum loop or speech; code checks the chord's bands follow the modulator's band levels."
+     "interaction": "C-RACK + C-SPECTRO: vocode a held chord with a drum loop or speech; code checks the chord's bands follow the modulator's band levels.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.15",
@@ -2408,7 +2578,8 @@
       "Puckette 2006, 'Examples', pp. 292-293"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-SCOPE: stretch a sound to half speed at the same pitch, then freeze one moment; code checks length doubled and pitch held."
+     "interaction": "C-SPECTRO + C-SCOPE: stretch a sound to half speed at the same pitch, then freeze one moment; code checks length doubled and pitch held.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.16",
@@ -2422,7 +2593,8 @@
       "Puckette 2006, 'Phase relationships between channels', pp. 283-284"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-ABX: hear stretched and unstretched sounds and mark where it turns phasey; code shows phase smear, and the lesson says how much is fine is your call."
+     "interaction": "C-SPECTRO + C-ABX: hear stretched and unstretched sounds and mark where it turns phasey; code shows phase smear, and the lesson says how much is fine is your call.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.17",
@@ -2436,7 +2608,8 @@
       "Puckette 2006, 'Phase bashing', pp. 284-286"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-ABX + C-QUIZ: hear frames with and without phase forcing; code shows the smoother joins, then quizzes what it did to the sound."
+     "interaction": "C-SPECTRO + C-ABX + C-QUIZ: hear frames with and without phase forcing; code shows the smoother joins, then quizzes what it did to the sound.",
+     "minutes": 20
     },
     {
      "id": "METHODS.7.18",
@@ -2450,7 +2623,8 @@
       "Pejrolo and Metcalfe 2017, 'Spectral synthesis; Iris', pp. 180-182"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read about synths that edit spectra directly, then match each to how it mixes sampling, filtering and spectra; code marks matches."
+     "interaction": "C-READ + C-QUIZ: read about synths that edit spectra directly, then match each to how it mixes sampling, filtering and spectra; code marks matches.",
+     "minutes": 10
     },
     {
      "id": "METHODS.7.19",
@@ -2466,7 +2640,8 @@
       "Puckette 2006, 'Designer spectra', pp. 147-164"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM + C-MATCH + C-QUIZ: move formant peaks to match a vowel, then name which tool made four sounds; code scores peaks and marks names."
+     "interaction": "C-SPECTRUM + C-MATCH + C-QUIZ: move formant peaks to match a vowel, then name which tool made four sounds; code scores peaks and marks names.",
+     "minutes": 15
     }
    ],
    "interactive": "Formant peaks are drawn as movable humps over a live spectrum, and spectral tools show the sound as a picture you can edit band by band. You place peaks to make vowels, draw spectral curves, and stretch or freeze sounds, and code measures peak positions, band levels and duration against the goal. Where quality is a matter of taste, such as how phasey a stretch sounds, the lesson asks you to judge against a reference."
@@ -2486,7 +2661,8 @@
       "Pejrolo and Metcalfe 2017, 'Musique concrète; tape-based composition', pp. 3-6"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about tape composing and hear an example, then order its working steps; code marks the order."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about tape composing and hear an example, then order its working steps; code marks the order.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.02",
@@ -2498,7 +2674,8 @@
       "Pejrolo and Metcalfe 2017, 'Theremin', pp. 6-8"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about the theremin, hear its sound, then answer how it is played; code marks the answer."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about the theremin, hear its sound, then answer how it is played; code marks the answer.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.03",
@@ -2512,7 +2689,8 @@
       "Pejrolo and Metcalfe 2017, 'Hammond organ', pp. 8-10"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-RACK + C-QUIZ: read about drawbars, then set drawbars to match a target organ spectrum; code compares harmonic levels and marks the quiz."
+     "interaction": "C-READ + C-RACK + C-QUIZ: read about drawbars, then set drawbars to match a target organ spectrum; code compares harmonic levels and marks the quiz.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.04",
@@ -2524,7 +2702,8 @@
       "Pejrolo and Metcalfe 2017, 'RCA electronic music synthesizer', pp. 10-11"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about the RCA synthesizer, then place it on the timeline and label its paper input; code marks both."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about the RCA synthesizer, then place it on the timeline and label its paper input; code marks both.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.05",
@@ -2538,7 +2717,8 @@
       "Pejrolo and Metcalfe 2017, 'Moog', pp. 11-13"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-FLOW + C-QUIZ: read about Moog modulars, then patch a diagram from modules to a subtractive voice; code checks the patch."
+     "interaction": "C-READ + C-FLOW + C-QUIZ: read about Moog modulars, then patch a diagram from modules to a subtractive voice; code checks the patch.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.06",
@@ -2552,7 +2732,8 @@
       "Pejrolo and Metcalfe 2017, 'Buchla', pp. 13-14"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about Buchla's west coast design, then sort features into east and west coast; code marks the sort."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about Buchla's west coast design, then sort features into east and west coast; code marks the sort.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.07",
@@ -2566,7 +2747,8 @@
       "Pejrolo and Metcalfe 2017, 'Mellotron', pp. 14-15"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read about the Mellotron, then label the tape-per-key diagram and link it to the sampler; code marks each label."
+     "interaction": "C-READ + C-QUIZ: read about the Mellotron, then label the tape-per-key diagram and link it to the sampler; code marks each label.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.08",
@@ -2580,7 +2762,8 @@
       "Pejrolo and Metcalfe 2017, 'The road to polyphony', pp. 15-19"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: trace mono to polyphonic synths, then put the four stages in order; code marks the order."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: trace mono to polyphonic synths, then put the four stages in order; code marks the order.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.09",
@@ -2595,7 +2778,9 @@
       "Pejrolo and Metcalfe 2017, 'The MIDI standard', pp. 95-103"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-PIANO + C-QUIZ: play notes and watch the MIDI messages appear, then match messages to actions; code marks the matches."
+     "interaction": "C-READ + C-PIANO + C-QUIZ: play notes and watch the MIDI messages appear, then match messages to actions; code marks the matches.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "METHODS.8.10",
@@ -2609,7 +2794,8 @@
       "Pejrolo and Metcalfe 2017, 'Beyond MIDI: Open Sound Control', pp. 103-104"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read what Open Sound Control adds, then pick which of two systems fits three briefs; code marks each pick."
+     "interaction": "C-READ + C-QUIZ: read what Open Sound Control adds, then pick which of two systems fits three briefs; code marks each pick.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.11",
@@ -2623,7 +2809,8 @@
       "Pejrolo and Metcalfe 2017, 'Digitally controlled oscillator; Synclavier', pp. 21-22"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about digital control and the Synclavier, then place them on the timeline; code marks the placements."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about digital control and the Synclavier, then place them on the timeline; code marks the placements.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.12",
@@ -2639,7 +2826,8 @@
       "Chowning 1973, 'Introduction', p. 526"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: follow FM from Chowning's paper to the DX7, then order the milestones; code marks the order."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: follow FM from Chowning's paper to the DX7, then order the milestones; code marks the order.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.13",
@@ -2654,7 +2842,8 @@
       "Pejrolo and Metcalfe 2017, 'Digital sampling', pp. 23-25"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about early samplers, then match each change in production to its cause; code marks the matches."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about early samplers, then match each change in production to its cause; code marks the matches.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.14",
@@ -2668,7 +2857,8 @@
       "Pejrolo and Metcalfe 2017, 'Wavetable synthesis', pp. 25-27"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about early wavetable instruments, then pick what they could do that analogue could not; code marks the answer."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about early wavetable instruments, then pick what they could do that analogue could not; code marks the answer.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.15",
@@ -2682,7 +2872,8 @@
       "Pejrolo and Metcalfe 2017, 'Korg M1 workstation', pp. 27-28"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about the workstation, then label its parts on a diagram; code marks each label."
+     "interaction": "C-READ + C-TIMELINE + C-QUIZ: read about the workstation, then label its parts on a diagram; code marks each label.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.16",
@@ -2697,7 +2888,8 @@
       "Szabo 2010, 'Introduction', pp. 1-2"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-TIMELINE + C-ABX: read about virtual analogue and the supersaw, then pick the supersaw from three sounds; code marks the answer."
+     "interaction": "C-READ + C-TIMELINE + C-ABX: read about virtual analogue and the supersaw, then pick the supersaw from three sounds; code marks the answer.",
+     "minutes": 15
     },
     {
      "id": "METHODS.8.17",
@@ -2711,7 +2903,8 @@
       "Pejrolo and Metcalfe 2017, 'Instruments', pp. 90-95"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: compare hardware, controllers, modules, software and hybrids, then match each to a working setup; code marks the matches."
+     "interaction": "C-READ + C-QUIZ: compare hardware, controllers, modules, software and hybrids, then match each to a working setup; code marks the matches.",
+     "minutes": 10
     },
     {
      "id": "METHODS.8.18",
@@ -2728,7 +2921,8 @@
       "Pejrolo and Metcalfe 2017, 'How did we get here?', pp. 1-29"
      ],
      "status": "sourced",
-     "interaction": "C-TIMELINE + C-QUIZ + C-REVIEW: order ten instruments and methods and match each to its synthesis type; code marks every placement."
+     "interaction": "C-TIMELINE + C-QUIZ + C-REVIEW: order ten instruments and methods and match each to its synthesis type; code marks every placement.",
+     "minutes": 15
     }
    ],
    "interactive": "A timeline and family tree of synthesizers runs from tape to software, and each machine plays a short example when clicked. Each lesson is a short reading card with a code-drawn diagram, followed by a quick check such as placing the machine on the timeline or matching it to its method. Code marks each answer and links back to the lesson where that method is taught."

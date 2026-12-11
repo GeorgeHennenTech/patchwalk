@@ -19,7 +19,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E1.1"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: sort twenty words for a played sound into nouns, adjectives, verbs and imitations, then mark which point to a control; code checks against an answer key."
+     "interaction": "C-READ + C-QUIZ: sort twenty words for a played sound into nouns, adjectives, verbs and imitations, then mark which point to a control; code checks against an answer key.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.02",
@@ -33,7 +34,8 @@
       "Farnell 2010, '6.7 Procedural, Declarative, Imperative, Poetic and Cultural Knowledge', pp. 112-113"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: read a short sound brief and tag each line as how-it's-made, fact or meaning; code checks the tags and flags any missing kind."
+     "interaction": "C-READ + C-QUIZ: read a short sound brief and tag each line as how-it's-made, fact or meaning; code checks the tags and flags any missing kind.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.03",
@@ -45,7 +47,8 @@
       "Farnell 2010, '6.5 Listening Strategies', pp. 104-106"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: hear one clip three times, answering a cause, meaning or shape question each time; code scores the answers against labelled facts about the clip."
+     "interaction": "C-ABX + C-QUIZ: hear one clip three times, answering a cause, meaning or shape question each time; code scores the answers against labelled facts about the clip.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.1.04",
@@ -59,7 +62,8 @@
       "Farnell 2010, '6.5 Analytic Listening, Component Analysis, Signal Listening', pp. 106-107"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: click the source, body and room regions of a sound on its spectrogram and hear each alone; code checks clicks against marked regions."
+     "interaction": "C-SPECTRO + C-QUIZ: click the source, body and room regions of a sound on its spectrogram and hear each alone; code checks clicks against marked regions.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.05",
@@ -74,7 +78,8 @@
       "Pejrolo and Metcalfe 2017, 'Timbral Shape Over Time', pp. 43"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-MATCH: drag the four envelope stages to match a target note's shape; code compares the level-over-time traces and passes within 15%."
+     "interaction": "C-CURVE + C-MATCH: drag the four envelope stages to match a target note's shape; code compares the level-over-time traces and passes within 15%.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.1.06",
@@ -88,7 +93,8 @@
       "Farnell 2010, '6.1 Perception of Spectra; Brightness, Dullness and Spectral Centroid; Resonance, Flatness and Formants', pp. 86-88"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: rank four sounds from dull to bright and harmonic to clangy; code checks the ranking against measured spectral centre and overtone spacing."
+     "interaction": "C-SPECTRUM + C-ABX: rank four sounds from dull to bright and harmonic to clangy; code checks the ranking against measured spectral centre and overtone spacing.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.1.07",
@@ -102,7 +108,8 @@
       "Farnell 2010, '6.1 Perception of Temporal Structure: Granularity, Events and Flows', pp. 88-89"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRO + C-QUIZ: hear ten clips and sort each into event, stream or flow; code checks against onset counts it measured in each clip."
+     "interaction": "C-SPECTRO + C-QUIZ: hear ten clips and sort each into event, stream or flow; code checks against onset counts it measured in each clip.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.08",
@@ -117,7 +124,8 @@
       "Snoman 2009, ch. 4 Programming New Timbres, pp. 122-123"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-QUIZ: for each describing word, turn the control behind it; code measures the change (brightness, wobble rate, swell time) and says if it moved the right way."
+     "interaction": "C-RACK + C-QUIZ: for each describing word, turn the control behind it; code measures the change (brightness, wobble rate, swell time) and says if it moved the right way.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.1.09",
@@ -131,7 +139,8 @@
       "Snoman 2009, ch. 4 Programming New Timbres, pp. 123-125"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-QUIZ: hum or say along with a target, then pick filter, envelope or LFO as its moving part; code checks the choice. Your voice is not scored."
+     "interaction": "C-SPECTRUM + C-QUIZ: hum or say along with a target, then pick filter, envelope or LFO as its moving part; code checks the choice. Your voice is not scored.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.10",
@@ -145,7 +154,8 @@
       "Snoman 2009, ch. 4 Programming Theory, pp. 80-81"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE + C-MATCH: try both routes on one target, stripping a preset back and rebuilding from a saw; code scores each attempt's spectral match and shows which got closer."
+     "interaction": "C-RECIPE + C-MATCH: try both routes on one target, stripping a preset back and rebuilding from a saw; code scores each attempt's spectral match and shows which got closer.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.1.11",
@@ -159,7 +169,9 @@
       "Snoman 2009, ch. 4 Customizing Sounds, pp. 81"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-PIANO: shape a patch while a real riff loops, then compare it on one held note; code shows how velocity and note length change brightness and level."
+     "interaction": "C-RACK + C-PIANO: shape a patch while a real riff loops, then compare it on one held note; code shows how velocity and note length change brightness and level.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DESIGN.1.12",
@@ -174,7 +186,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E1.3"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-ABX: make one change, hear before and after, keep or undo; code logs each move and its measured effect so you can see which move did what."
+     "interaction": "C-RACK + C-ABX: make one change, hear before and after, keep or undo; code logs each move and its measured effect so you can see which move did what.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.1.13",
@@ -188,7 +201,8 @@
       "Snoman 2009, ch. 4 Programming Theory (introduction), pp. 77-79"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-SPECTRUM: play a sketch, mark the empty frequency ranges, then shape a sound into one; code checks that most of its energy lands in a marked gap."
+     "interaction": "C-MIXER + C-SPECTRUM: play a sketch, mark the empty frequency ranges, then shape a sound into one; code checks that most of its energy lands in a marked gap.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.1.14",
@@ -203,7 +217,8 @@
       "Snoman 2009, ch. 4 Timbre Effects, pp. 79-80"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ABX: switch a patch's effects off, reshape it, then switch them back; code compares the dry sound's attack and level so you hear what tails were hiding."
+     "interaction": "C-RACK + C-ABX: switch a patch's effects off, reshape it, then switch them back; code compares the dry sound's attack and level so you hear what tails were hiding.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.1.15",
@@ -217,7 +232,8 @@
       "Snoman 2009, ch. 4 Timbre Effects, pp. 79-80"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-METER: set kick, snare and bass to mono and widen one part; code reads the stereo correlation meter and passes when low parts stay above 0.9."
+     "interaction": "C-MIXER + C-METER: set kick, snare and bass to mono and widen one part; code reads the stereo correlation meter and passes when low parts stay above 0.9.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.1.16",
@@ -232,7 +248,8 @@
       "Snoman 2009, ch. 4 Customizing Sounds, pp. 81-82"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-ARRANGE: give four parts in a loop different envelopes; code compares their attack and release times and passes when no two are too alike."
+     "interaction": "C-CURVE + C-ARRANGE: give four parts in a loop different envelopes; code compares their attack and release times and passes when no two are too alike.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.1.17",
@@ -247,7 +264,8 @@
       "Snoman 2009, ch. 4 Customizing Sounds, pp. 82-83"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-ABX: sweep a 12 dB and a 24 dB filter on one part, then tell which is which by ear; code scores the blind answers."
+     "interaction": "C-CURVE + C-ABX: sweep a 12 dB and a 24 dB filter on one part, then tell which is which by ear; code scores the blind answers.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.1.18",
@@ -262,7 +280,8 @@
       "Snoman 2009, ch. 4 Customizing Sounds, pp. 83-84"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: sync an LFO to the song tempo at a set note length; code checks the measured LFO rate against the tempo grid."
+     "interaction": "C-RACK + C-SCOPE: sync an LFO to the song tempo at a set note length; code checks the measured LFO rate against the tempo grid.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.1.19",
@@ -277,7 +296,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E1.4"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: split a big sound into sub, body, top and air layers; code checks each layer's energy sits in its own band with little overlap."
+     "interaction": "C-RACK + C-SPECTRUM: split a big sound into sub, body, top and air layers; code checks each layer's energy sits in its own band with little overlap.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.1.20",
@@ -291,7 +311,8 @@
       "Farnell 2010, '16.3 Requirements Analysis Process', pp. 247-250"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: fill a brief form (job, place, stand-in) for a scene; code checks that every field is filled and the job is written as something testable."
+     "interaction": "C-READ + C-QUIZ: fill a brief form (job, place, stand-in) for a scene; code checks that every field is filled and the job is written as something testable.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.21",
@@ -305,7 +326,8 @@
       "Farnell 2010, '16.4 Research', pp. 250-252"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: put the research steps for a door slam in a sensible order and match each to what it tells you; code checks the order."
+     "interaction": "C-READ + C-QUIZ: put the research steps for a door slam in a sensible order and match each to what it tells you; code checks the order.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.22",
@@ -319,7 +341,8 @@
       "Farnell 2010, '16.5 Creating a Model; 16.6 Analysis', pp. 252-255"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-FLOW: label energy, source, body and space blocks on a model diagram for three sounds; code checks each label."
+     "interaction": "C-READ + C-FLOW: label energy, source, body and space blocks on a model diagram for three sounds; code checks each label.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.23",
@@ -335,7 +358,8 @@
       "Pejrolo and Metcalfe 2017, 'The Producer's Point of View on FM Synthesizers', pp. 151-152"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match eight sounds to the synthesis method that suits them best; code checks matches and shows the reason for each."
+     "interaction": "C-READ + C-QUIZ: match eight sounds to the synthesis method that suits them best; code checks matches and shows the reason for each.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.24",
@@ -350,7 +374,8 @@
       "Farnell 2010, '16.9 Parameterisation', pp. 259-261"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-QUIZ: assign a patch's controls to four macros, each named for one change listeners hear; code checks each macro moves one measured quality."
+     "interaction": "C-RACK + C-QUIZ: assign a patch's controls to four macros, each named for one change listeners hear; code checks each macro moves one measured quality.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.1.25",
@@ -363,7 +388,8 @@
       "Farnell 2010, '16.10 Practice and Psychology', pp. 261-264"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: set a short design timer, take a planned ear break, then answer a quick check on when to stop; code checks the answers."
+     "interaction": "C-READ + C-QUIZ: set a short design timer, take a planned ear break, then answer a quick check on when to stop; code checks the answers.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.26",
@@ -375,7 +401,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'The physicality of music; Organized sound; The open universe of sound', pp. 64-68"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match short pieces to their material, tool and form, and say how they connect; code checks the matches against labelled examples."
+     "interaction": "C-READ + C-QUIZ: match short pieces to their material, tool and form, and say how they connect; code checks the matches against labelled examples.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.27",
@@ -389,7 +416,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'From homogeneous notes to heterogeneous sound objects', pp. 68-72"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRO: label how three sound objects change inside themselves on their spectrograms; code checks the labels against marked changes."
+     "interaction": "C-READ + C-SPECTRO: label how three sound objects change inside themselves on their spectrograms; code checks the labels against marked changes.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.28",
@@ -403,7 +431,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'Sonic density, opacity, and transparency', pp. 74-76"
      ],
      "status": "sourced",
-     "interaction": "C-MIXER + C-ABX: add layers to a texture one at a time and say when you lose track of each part; code records your count. Only you can judge it."
+     "interaction": "C-MIXER + C-ABX: add layers to a texture one at a time and say when you lose track of each part; code records your count. Only you can judge it.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.1.29",
@@ -417,7 +446,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'Sound material and musical structure', pp. 78-80"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match a sound's envelope, pan path or filter curve to the passage shape it became; code checks the matches."
+     "interaction": "C-READ + C-QUIZ: match a sound's envelope, pan path or filter curve to the passage shape it became; code checks the matches.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.1.30",
@@ -431,7 +461,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'The universe of noises: defining noise; the pitch-noise continuum', pp. 96-98"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: blend a sine into noise and place six sounds on a tone-to-noise line; code measures each one's noisiness and checks your placement."
+     "interaction": "C-RACK + C-SPECTRUM: blend a sine into noise and place six sounds on a tone-to-noise line; code measures each one's noisiness and checks your placement.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.1.31",
@@ -449,7 +480,8 @@
       "Farnell 2010, '16.3-16.6', pp. 247-255"
      ],
      "status": "sourced",
-     "interaction": "C-QUIZ + C-RACK: describe five unknown sounds with words and controls, then plan one; code checks measurable words and the plan's fields, and says what it cannot judge."
+     "interaction": "C-QUIZ + C-RACK: describe five unknown sounds with words and controls, then plan one; code checks measurable words and the plan's fields, and says what it cannot judge.",
+     "minutes": 15
     }
    ],
    "interactive": "The screen shows a mystery sound with a word board beside it, a spectrum and envelope picture, and a dimmed synth rack. The learner tags the sound with words, then turns those words into synth moves one control at a time. Code measures brightness, envelope shape and noisiness, so it can tell whether a word like \"bright\" or \"slow attack\" fits the sound. Where a word is a matter of taste, the lesson says so and shows how other learners described the same sound."
@@ -472,7 +504,8 @@
       "Pejrolo and Metcalfe 2017, 'Sonic Categories and Subtractive Patches: Bass', pp. 128"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: label a kick-and-bass spectrum to show who owns which range, then answer three questions on a bass's jobs; code checks the labels."
+     "interaction": "C-READ + C-QUIZ: label a kick-and-bass spectrum to show who owns which range, then answer three questions on a bass's jobs; code checks the labels.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.2.02",
@@ -488,7 +521,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U1"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: build a sine sub and set attack and release until the scope shows no jumps; code detects clicks and smearing between notes."
+     "interaction": "C-RACK + C-SCOPE: build a sine sub and set attack and release until the scope shows no jumps; code detects clicks and smearing between notes.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.03",
@@ -505,7 +539,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U1 level 3"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: add drive until a small-speaker view shows overtones above 200 Hz; code checks they appear while the sub stays clean below."
+     "interaction": "C-RACK + C-SPECTRUM: add drive until a small-speaker view shows overtones above 200 Hz; code checks they appear while the sub stays clean below.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.04",
@@ -520,7 +555,8 @@
       "Snoman 2009, ch. 4 Deep Heavy Bass, pp. 102-103"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: stack oscillators an octave apart to match a heavy target bass; code compares spectrum and passes within 10%."
+     "interaction": "C-RACK + C-MATCH: stack oscillators an octave apart to match a heavy target bass; code compares spectrum and passes within 10%.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.05",
@@ -534,7 +570,8 @@
       "Snoman 2009, ch. 4 Moog Bass, pp. 104"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE: rebuild a classic analogue bass from a plain saw, step by step; code scores each step against the original preset."
+     "interaction": "C-RECIPE: rebuild a classic analogue bass from a plain saw, step by step; code scores each step against the original preset.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.06",
@@ -549,7 +586,8 @@
       "Pejrolo and Metcalfe 2017, 'Bass; Sequencing and Production Techniques for Analog Bass; Mixing the Analog Bass', pp. 128-131"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-FLOW: build a bass in the set order (oscillators, filter, envelopes) with later blocks locked; code checks each block's setting before unlocking the next."
+     "interaction": "C-RACK + C-FLOW: build a bass in the set order (oscillators, filter, envelopes) with later blocks locked; code checks each block's setting before unlocking the next.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.07",
@@ -566,7 +604,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E2.3"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ROLL: program an acid line with resonance, accents and glide; code checks accented notes are brighter and slides land on the right notes."
+     "interaction": "C-RACK + C-ROLL: program an acid line with resonance, accents and glide; code checks accented notes are brighter and slides land on the right notes.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.08",
@@ -582,7 +621,8 @@
       "Snoman 2009, ch. 13 The Niche Bass, pp. 276-278"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: make a bass filter sweep across each bar; code reads the spectrogram and checks the sweep repeats once per bar."
+     "interaction": "C-RACK + C-SPECTRO: make a bass filter sweep across each bar; code reads the spectrogram and checks the sweep repeats once per bar.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.09",
@@ -597,7 +637,8 @@
       "Snoman 2009, ch. 4 Techno 'Kick' Bass, pp. 106-107"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-MATCH: drag a pitch envelope until a short bass thumps like the target; code compares pitch drop and decay time."
+     "interaction": "C-CURVE + C-MATCH: drag a pitch envelope until a short bass thumps like the target; code compares pitch drop and decay time.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.10",
@@ -612,7 +653,8 @@
       "Snoman 2009, ch. 12 Bass Timbre, pp. 258-261"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: program a hard, bright off-beat bass to match a trance target; code compares brightness and note length and passes within 10%."
+     "interaction": "C-RACK + C-MATCH: program a hard, bright off-beat bass to match a trance target; code compares brightness and note length and passes within 10%.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.11",
@@ -627,7 +669,8 @@
       "Snoman 2009, ch. 4 'Pop' Bass; Generic Bass Guidelines, pp. 107-109"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: spot what breaks the bass rules in four short patches (stereo sub, long notes, moving sub); code checks each answer."
+     "interaction": "C-READ + C-QUIZ: spot what breaks the bass rules in four short patches (stereo sub, long notes, moving sub); code checks each answer.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.2.12",
@@ -644,7 +687,8 @@
       "Snoman 2009, ch. 18 The Bass, pp. 353-355"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-MATCH: detune two saws until their beating matches a target reese; code measures beating rate and passes within 10%."
+     "interaction": "C-RACK + C-MATCH: detune two saws until their beating matches a target reese; code measures beating rate and passes within 10%.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.13",
@@ -659,7 +703,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U3 levels 3-5"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-METER: add voices, filter movement and drive to a reese; code checks the sub below 100 Hz stays mono and undistorted."
+     "interaction": "C-RACK + C-METER: add voices, filter movement and drive to a reese; code checks the sub below 100 Hz stays mono and undistorted.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.14",
@@ -674,7 +719,8 @@
       "Snoman 2009, ch. 18 The Bass, pp. 353-355"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: add slow filter or pitch movement to a four-bar note; code checks that the spectrum keeps changing across the note."
+     "interaction": "C-RACK + C-SPECTRO: add slow filter or pitch movement to a four-bar note; code checks that the spectrum keeps changing across the note.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.15",
@@ -691,7 +737,8 @@
       "Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: put a synced LFO on the bass filter at a set note length; code checks the wobble rate against the tempo."
+     "interaction": "C-RACK + C-SCOPE: put a synced LFO on the bass filter at a set note length; code checks the wobble rate against the tempo.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.16",
@@ -706,7 +753,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U6 levels 3-5"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-ROLL: automate LFO rate and shape across four bars to match a target rhythm; code compares the measured wobble pattern bar by bar."
+     "interaction": "C-RACK + C-ROLL: automate LFO rate and shape across four bars to match a target rhythm; code compares the measured wobble pattern bar by bar.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.17",
@@ -722,7 +770,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U8"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: set FM ratios for a bass from metallic to vocal; code checks the partials stay in tune with the played note."
+     "interaction": "C-RACK + C-SPECTRUM: set FM ratios for a bass from metallic to vocal; code checks the partials stay in tune with the played note.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.18",
@@ -737,7 +786,8 @@
       "Pejrolo and Metcalfe 2017, 'Electronic Bass Using Wavetable Synthesis; Combining Arpeggiator and Modulation; Audio Effects', pp. 310-314"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: build a wavetable bass and add arpeggiator movement to match a target; code compares note pattern and spectrum."
+     "interaction": "C-RACK + C-MATCH: build a wavetable bass and add arpeggiator movement to match a target; code compares note pattern and spectrum.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.19",
@@ -752,7 +802,8 @@
       "Pejrolo and Metcalfe 2017, 'Electronic Bass Using Wavetable Synthesis', pp. 310-312"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: modulate table position, warp or pulse width inside each note; code checks that tone changes measurably within one note."
+     "interaction": "C-RACK + C-SPECTRO: modulate table position, warp or pulse width inside each note; code checks that tone changes measurably within one note.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.20",
@@ -768,7 +819,8 @@
       "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: sweep a formant filter through three vowels on a bass; code checks the formant peaks land near each vowel's targets."
+     "interaction": "C-RACK + C-SPECTRUM: sweep a formant filter through three vowels on a bass; code checks the formant peaks land near each vowel's targets.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.21",
@@ -784,7 +836,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U10"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-STUDIO: layer, comb-filter and distort a bass, then bounce it; code checks the bounce exists and has the comb-filter notches."
+     "interaction": "C-RACK + C-STUDIO: layer, comb-filter and distort a bass, then bounce it; code checks the bounce exists and has the comb-filter notches.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.22",
@@ -801,7 +854,8 @@
       "Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-ROLL: make an 808 bass with a pitch drop, held note and slide; code checks drop, slide target note and added overtones."
+     "interaction": "C-RACK + C-ROLL: make an 808 bass with a pitch drop, held note and slide; code checks drop, slide target note and added overtones.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.23",
@@ -818,7 +872,8 @@
       "Snoman 2009, ch. 4 Generic Bass Guidelines, pp. 108-109"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: split a bass into mono sub and filtered mid layer; code checks the sub is mono and the layers stay in phase."
+     "interaction": "C-RACK + C-SCOPE: split a bass into mono sub and filtered mid layer; code checks the sub is mono and the layers stay in phase.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.24",
@@ -834,7 +889,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T3.1-T3.4"
      ],
      "status": "partly",
-     "interaction": "C-CURVE + C-MATCH: give bass notes a filter snap and small pitch drop to match a target; code compares the first 50 ms of each note."
+     "interaction": "C-CURVE + C-MATCH: give bass notes a filter snap and small pitch drop to match a target; code compares the first 50 ms of each note.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.25",
@@ -849,7 +905,8 @@
       "Snoman 2009, ch. 4 Customizing Sounds, pp. 81-82"
      ],
      "status": "partly",
-     "interaction": "C-CURVE + C-QUIZ: turn one bass into pluck, stab and growl using only envelopes; code measures each shape and checks it fits its name."
+     "interaction": "C-CURVE + C-QUIZ: turn one bass into pluck, stab and growl using only envelopes; code measures each shape and checks it fits its name.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.2.26",
@@ -864,7 +921,9 @@
       "Patchwalk plan (not a book): IMPACTS.md T3.5"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-PIANO: route velocity to level and filter, then play soft and hard; code checks louder notes are measurably brighter."
+     "interaction": "C-RACK + C-PIANO: route velocity to level and filter, then play soft and hard; code checks louder notes are measurably brighter.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DESIGN.2.27",
@@ -880,7 +939,8 @@
       "Snoman 2009, ch. 16 Trip-Hop (bass), pp. 324-325"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ROLL: edit a bass line with one-at-a-time notes, small overlaps and bends; code checks overlaps and bends are present. Whether it sounds played is your call."
+     "interaction": "C-RACK + C-ROLL: edit a bass line with one-at-a-time notes, small overlaps and bends; code checks overlaps and bends are present. Whether it sounds played is your call.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.28",
@@ -896,7 +956,8 @@
       "Snoman 2009, ch. 17 Bass, pp. 340-342"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: build a dark dub bass from detuned oscillators under a low resonant filter; code compares spectrum to a target and passes within 10%."
+     "interaction": "C-RACK + C-MATCH: build a dark dub bass from detuned oscillators under a low resonant filter; code compares spectrum to a target and passes within 10%.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.29",
@@ -910,7 +971,8 @@
       "Snoman 2009, ch. 11 Bass, pp. 241-245"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-GRID: shape a round bass against a steady kick; code checks bass notes avoid the kick hits and some movement is present."
+     "interaction": "C-RACK + C-GRID: shape a round bass against a steady kick; code checks bass notes avoid the kick hits and some movement is present.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.2.30",
@@ -926,7 +988,9 @@
       "Snoman 2009, ch. 4 Timbre Effects (gaps between hits), pp. 79"
      ],
      "status": "partly",
-     "interaction": "C-ROLL + C-TAP: write a glitch-hop bass with short notes and rests; code checks note lengths and how much of each bar is silent."
+     "interaction": "C-ROLL + C-TAP: write a glitch-hop bass with short notes and rests; code checks note lengths and how much of each bar is silent.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DESIGN.2.31",
@@ -944,7 +1008,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U1-U11"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-RACK: build a sub, a moving mid bass and a talking or FM bass; code checks sub cleanness, mono and movement, and you explain how each hits."
+     "interaction": "C-PROJECT + C-RACK: build a sub, a moving mid bass and a talking or FM bass; code checks sub cleanness, mono and movement, and you explain how each hits.",
+     "minutes": 60
     }
    ],
    "interactive": "The bass lab shows a synth rack with only the needed modules lit, a spectrum split at the kick and sub range, and a scope for the low end. The learner builds each bass against a target and a looping kick and groove. Code measures pitch, sub cleanness, mono and phase, beating rate and filter movement, and scores how close the patch is to the target. How well a bass \"grooves\" is left to the learner's ear, with a reference to compare."
@@ -966,7 +1031,8 @@
       "Snoman 2009, ch. 4 Programming Leads, pp. 109-111"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-SPECTRUM: mark the free range in a mix where a lead could sit, then answer three questions; code checks the marked range against the mix spectrum."
+     "interaction": "C-READ + C-SPECTRUM: mark the free range in a mix where a lead could sit, then answer three questions; code checks the marked range against the mix spectrum.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.3.02",
@@ -981,7 +1047,8 @@
       "Pejrolo and Metcalfe 2017, 'Leads; Sequencing and Production Techniques for Subtractive Leads; Mixing the Subtractive Leads', pp. 137-140"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-FLOW: build a lead in order (oscillators, filter, envelopes) and play the given melody; code checks each block before unlocking the next."
+     "interaction": "C-RACK + C-FLOW: build a lead in order (oscillators, filter, envelopes) and play the given melody; code checks each block before unlocking the next.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.03",
@@ -997,7 +1064,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E3.1"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-METER: stack and detune saws to match a target width; code reads the correlation meter and checks detune amount."
+     "interaction": "C-RACK + C-METER: stack and detune saws to match a target width; code reads the correlation meter and checks detune amount.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.04",
@@ -1011,7 +1079,8 @@
       "Snoman 2009, ch. 4 Plucked Leads, pp. 112-114"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-MATCH: shorten a lead's envelopes into a pluck matching a target; code compares decay time and passes within 15%."
+     "interaction": "C-CURVE + C-MATCH: shorten a lead's envelopes into a pluck matching a target; code compares decay time and passes within 15%.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.05",
@@ -1026,7 +1095,8 @@
       "Snoman 2009, ch. 4 TB303 Leads, pp. 114"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ROLL: play an acid lead with accents and slides; code checks accent brightness and that slides land on the right notes."
+     "interaction": "C-RACK + C-ROLL: play an acid lead with accents and slides; code checks accent brightness and that slides land on the right notes.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.06",
@@ -1041,7 +1111,8 @@
       "Snoman 2009, ch. 4 Distorted Leads, pp. 114-115"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: drive a lead and filter after it; code checks energy above 8 kHz stays below a set level so it is not fizzy."
+     "interaction": "C-RACK + C-SPECTRUM: drive a lead and filter after it; code checks energy above 8 kHz stays below a set level so it is not fizzy.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.07",
@@ -1057,7 +1128,8 @@
       "Pejrolo and Metcalfe 2017, 'Theremin', pp. 6-8"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: make a gliding sine lead with vibrato; code measures vibrato rate and depth and glide time against the target."
+     "interaction": "C-RACK + C-SCOPE: make a gliding sine lead with vibrato; code measures vibrato rate and depth and glide time against the target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.08",
@@ -1071,7 +1143,8 @@
       "Snoman 2009, ch. 4 Hoovers, pp. 115-116"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE: rebuild the rave hoover from a single saw, one step at a time; code scores each step against the original."
+     "interaction": "C-RECIPE: rebuild the rave hoover from a single saw, one step at a time; code scores each step against the original.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.09",
@@ -1086,7 +1159,8 @@
       "Pejrolo and Metcalfe 2017, 'Hammond Organ', pp. 8-10"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: mix sine partials into an organ with a fast on-off envelope; code checks partial levels against a target drawbar setting."
+     "interaction": "C-RACK + C-SPECTRUM: mix sine partials into an organ with a fast on-off envelope; code checks partial levels against a target drawbar setting.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.10",
@@ -1100,7 +1174,8 @@
       "Snoman 2009, ch. 4 Generic Leads, pp. 117-118"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: say which lead rule each of four patches breaks (register, movement, envelope, effects); code checks the answers."
+     "interaction": "C-READ + C-QUIZ: say which lead rule each of four patches breaks (register, movement, envelope, effects); code checks the answers.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.3.11",
@@ -1117,7 +1192,9 @@
       "Pejrolo and Metcalfe 2017, 'Portamento/Glissando', pp. 86"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-PIANO: play a mono lead with legato and glide only on overlapping notes; code checks glide happens only where notes overlap."
+     "interaction": "C-RACK + C-PIANO: play a mono lead with legato and glide only on overlapping notes; code checks glide happens only where notes overlap.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DESIGN.3.12",
@@ -1134,7 +1211,8 @@
       "Pejrolo and Metcalfe 2017, 'Oscillator Sync', pp. 88-89"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: hard-sync two oscillators and sweep the synced one; code checks the spectrogram shows the moving sync peaks."
+     "interaction": "C-RACK + C-SPECTRO: hard-sync two oscillators and sweep the synced one; code checks the spectrogram shows the moving sync peaks.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.13",
@@ -1149,7 +1227,8 @@
       "Snoman 2009, ch. 17 Melodic Leads, pp. 336-337"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-MATCH: build a soft sine or triangle lead with slow envelopes; code compares brightness and attack time to a target."
+     "interaction": "C-RACK + C-MATCH: build a soft sine or triangle lead with slow envelopes; code compares brightness and attack time to a target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.14",
@@ -1165,7 +1244,9 @@
       "Pejrolo and Metcalfe 2017, 'Pitch Bend/Modulation Wheel', pp. 89-90"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-PIANO: add noise, delayed vibrato and mod wheel control; code checks vibrato starts late and the mod wheel changes depth."
+     "interaction": "C-RACK + C-PIANO: add noise, delayed vibrato and mod wheel control; code checks vibrato starts late and the mod wheel changes depth.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DESIGN.3.15",
@@ -1179,7 +1260,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 4.1 - Synth Clarinet', pp. 119"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE: build a clarinet tone from a square wave step by step; code checks odd harmonics lead and scores each step against the target."
+     "interaction": "C-RECIPE: build a clarinet tone from a square wave step by step; code checks odd harmonics lead and scores each step against the target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.16",
@@ -1194,7 +1276,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 5.1-5.3 (saw, square, reed pipe organ/oboe in FM)', pp. 146-149"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: set FM operators for reed, oboe and pipe organ tones; code compares each spectrum to its target."
+     "interaction": "C-RACK + C-SPECTRUM: set FM operators for reed, oboe and pipe organ tones; code compares each spectrum to its target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.17",
@@ -1208,7 +1291,8 @@
       "Pejrolo and Metcalfe 2017, 'Strings and Brass', pp. 136-137"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: program a brass and a string lead with filter envelope, unison and vibrato; code compares each to its target."
+     "interaction": "C-RACK + C-MATCH: program a brass and a string lead with filter envelope, unison and vibrato; code compares each to its target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.18",
@@ -1224,7 +1308,8 @@
       "Farnell 2010, '52 Mammals: The Vocal Tract; Human Vowels', pp. 581-585"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: move a formant filter between vowels on a lead; code checks formant peaks land near each vowel's targets."
+     "interaction": "C-RACK + C-SPECTRUM: move a formant filter between vowels on a lead; code checks formant peaks land near each vowel's targets.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.19",
@@ -1238,7 +1323,8 @@
       "Snoman 2009, ch. 12 Melodic Timbres, pp. 263-264"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-METER: design a bright, wide trance lead; code measures brightness and width against reference ranges. Whether it carries is your call."
+     "interaction": "C-RACK + C-METER: design a bright, wide trance lead; code measures brightness and width against reference ranges. Whether it carries is your call.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.20",
@@ -1252,7 +1338,8 @@
       "Snoman 2009, ch. 17 Wind Instruments, pp. 338-340"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: imitate a flute and pan pipe with filtered noise and soft tones; code compares breath noise level and spectrum."
+     "interaction": "C-RACK + C-MATCH: imitate a flute and pan pipe with filtered noise and soft tones; code compares breath noise level and spectrum.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.21",
@@ -1266,7 +1353,8 @@
       "Snoman 2009, ch. 17 Acoustic Guitars, pp. 337-338"
      ],
      "status": "sourced",
-     "interaction": "C-ROLL + C-QUIZ: edit a guitar part's strum timing, string noise and velocity, then spot the fake of two clips; code checks strum spread and velocity range."
+     "interaction": "C-ROLL + C-QUIZ: edit a guitar part's strum timing, string noise and velocity, then spot the fake of two clips; code checks strum spread and velocity range.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.3.22",
@@ -1280,7 +1368,8 @@
       "Snoman 2009, ch. 13 Motifs; Chords, pp. 278-280"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: design a short UK garage motif from detuned oscillators and a pitch envelope; code compares pitch drop and decay."
+     "interaction": "C-RACK + C-MATCH: design a short UK garage motif from detuned oscillators and a pitch envelope; code compares pitch drop and decay.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.3.23",
@@ -1296,7 +1385,8 @@
       "Snoman 2009, ch. 4 Generic Leads, pp. 117-118"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-MIXER: design a lead for a busy bass track; code checks it is not the loudest part and fills a free band. You judge if it is heard."
+     "interaction": "C-PROJECT + C-MIXER: design a lead for a busy bass track; code checks it is not the loudest part and fills a free band. You judge if it is heard.",
+     "minutes": 60
     }
    ],
    "interactive": "The lead lab shows the synth rack, a spectrum with the rest of a busy track drawn behind it, and a piano roll for the melody. The learner builds each lead against a target and plays it in context. Code measures pitch, glide, vibrato rate, unison width and where the lead's energy sits against the mix. Whether a lead feels right in the track is left to the learner, with a reference mix to compare."
@@ -1318,7 +1408,8 @@
       "Snoman 2009, ch. 4 Programming Pads, pp. 88-91"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear three pads in a mix and say which carries harmony and which fills space; code checks the answers against labelled examples."
+     "interaction": "C-READ + C-QUIZ: hear three pads in a mix and say which carries harmony and which fills space; code checks the answers against labelled examples.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.4.02",
@@ -1333,7 +1424,8 @@
       "Snoman 2009, ch. 4 Rise and Fall Pad, pp. 91"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-MATCH: drag filter and amp envelopes so a pad swells and fades like the target; code compares level and brightness over time."
+     "interaction": "C-CURVE + C-MATCH: drag filter and amp envelopes so a pad swells and fades like the target; code compares level and brightness over time.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.03",
@@ -1347,7 +1439,8 @@
       "Snoman 2009, ch. 4 Resonant Pads, pp. 91"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: move a resonant filter slowly across a pad; code checks the resonant peak travels across the spectrogram."
+     "interaction": "C-RACK + C-SPECTRO: move a resonant filter slowly across a pad; code checks the resonant peak travels across the spectrogram.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.04",
@@ -1362,7 +1455,8 @@
       "Snoman 2009, ch. 4 Swirling Pads, pp. 91-92"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-FLOW: put LFOs at different rates on different targets; code checks at least three targets move at unrelated rates."
+     "interaction": "C-RACK + C-FLOW: put LFOs at different rates on different targets; code checks at least three targets move at unrelated rates.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.05",
@@ -1376,7 +1470,8 @@
       "Snoman 2009, ch. 4 Thin Pads, pp. 92"
      ],
      "status": "sourced",
-     "interaction": "C-EQ + C-SPECTRUM: filter a pad to a thin band that avoids the main parts; code checks overlap with the vocal and bass bands stays low."
+     "interaction": "C-EQ + C-SPECTRUM: filter a pad to a thin band that avoids the main parts; code checks overlap with the vocal and bass bands stays low.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.06",
@@ -1391,7 +1486,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 4.2 - 1980s Classic Synth Strings', pp. 120"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE: rebuild 1980s synth strings from a saw: detune, slow attack, chorus; code scores each step against the original."
+     "interaction": "C-RECIPE: rebuild 1980s synth strings from a saw: detune, slow attack, chorus; code scores each step against the original.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.07",
@@ -1406,7 +1502,8 @@
       "Pejrolo and Metcalfe 2017, 'Pads; Sequencing and Production Techniques for Analog Pads; Mixing Subtractive Pads', pp. 131-136"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ROLL: build a pad, voice a chord progression and set its level; code checks voicings stay in a set range and the pad sits under the lead."
+     "interaction": "C-RACK + C-ROLL: build a pad, voice a chord progression and set its level; code checks voicings stay in a set range and the pad sits under the lead.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.08",
@@ -1421,7 +1518,8 @@
       "Pejrolo and Metcalfe 2017, 'Pads; Mixing the FM Pads', pp. 166-168"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: make an FM pad whose modulation depth changes slowly; code checks the spectrum brightens and darkens over the held note."
+     "interaction": "C-RACK + C-SPECTRO: make an FM pad whose modulation depth changes slowly; code checks the spectrum brightens and darkens over the held note.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.09",
@@ -1436,7 +1534,8 @@
       "Pejrolo and Metcalfe 2017, 'Sonic Categories and Additive Patches: Pads; Harmonics' Envelope', pp. 184-190"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-SPECTRO: draw an envelope for each harmonic; code checks the harmonics rise and fall at different times as drawn."
+     "interaction": "C-CURVE + C-SPECTRO: draw an envelope for each harmonic; code checks the harmonics rise and fall at different times as drawn.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.10",
@@ -1450,7 +1549,8 @@
       "Pejrolo and Metcalfe 2017, 'Harmonics' Pitch; Harmonics' Pan; Adding Other Sources; Effects', pp. 190-194"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-METER: detune and pan single harmonics; code checks pitch spread and stereo width reach the target."
+     "interaction": "C-RACK + C-METER: detune and pan single harmonics; code checks pitch spread and stereo width reach the target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.11",
@@ -1464,7 +1564,8 @@
       "Pejrolo and Metcalfe 2017, 'The Basic Patch; High Impact and Direct', pp. 194-197"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE: build a direct, high-impact additive pad step by step from the basic patch; code scores each step against the target."
+     "interaction": "C-RECIPE: build a direct, high-impact additive pad step by step from the basic patch; code scores each step against the target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.12",
@@ -1478,7 +1579,8 @@
       "Pejrolo and Metcalfe 2017, 'Liquid', pp. 197"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: make harmonics drift with soft modulation so the pad flows; code checks for smooth, steady spectral change with no sudden jumps."
+     "interaction": "C-RACK + C-SPECTRO: make harmonics drift with soft modulation so the pad flows; code checks for smooth, steady spectral change with no sudden jumps.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.13",
@@ -1493,7 +1595,8 @@
       "Pejrolo and Metcalfe 2017, 'Distant and Ethereal', pp. 197-201"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: push a pad far away with filtering, slow attack and reverb; code compares brightness, attack and wet level to a distant target."
+     "interaction": "C-RACK + C-MATCH: push a pad far away with filtering, slow attack and reverb; code compares brightness, attack and wet level to a distant target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.14",
@@ -1508,7 +1611,8 @@
       "Pejrolo and Metcalfe 2017, 'Disruptive and Aggressive', pp. 201-202"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: add dissonant harmonics and distortion to a pad; code measures roughness and inharmonic energy and checks they rose."
+     "interaction": "C-RACK + C-SPECTRUM: add dissonant harmonics and distortion to a pad; code measures roughness and inharmonic energy and checks they rose.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.15",
@@ -1523,7 +1627,8 @@
       "Pejrolo and Metcalfe 2017, 'Pads (physical modeling)', pp. 275-279"
      ],
      "status": "sourced",
-     "interaction": "C-MODEL + C-ABX: build a pad from a modelled string and compare it blind with an oscillator pad; code scores whether you can tell them apart."
+     "interaction": "C-MODEL + C-ABX: build a pad from a modelled string and compare it blind with an oscillator pad; code scores whether you can tell them apart.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.16",
@@ -1538,7 +1643,8 @@
       "Pejrolo and Metcalfe 2017, 'Ambient and Cinematic; Working on the Second Layer; Effects and Final Touches', pp. 279-290"
      ],
      "status": "sourced",
-     "interaction": "C-MODEL + C-MIXER: build an ambient texture in three layers (model, second layer, effects); code checks all three layers exist and are audible."
+     "interaction": "C-MODEL + C-MIXER: build an ambient texture in three layers (model, second layer, effects); code checks all three layers exist and are audible.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.4.17",
@@ -1553,7 +1659,8 @@
       "Pejrolo and Metcalfe 2017, 'Creating an Aggressive Pad Patch With a Wavetable Synthesizer', pp. 301-309"
      ],
      "status": "sourced",
-     "interaction": "C-RECIPE: build an aggressive wavetable pad in order: tables, balance, filter, matrix, effects; code scores each step against the target."
+     "interaction": "C-RECIPE: build an aggressive wavetable pad in order: tables, balance, filter, matrix, effects; code scores each step against the target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.18",
@@ -1567,7 +1674,8 @@
       "Pejrolo and Metcalfe 2017, 'Rhythmic Pads With the Arpeggiator', pp. 309-310"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ROLL: turn a held pad chord into a rhythm with the arpeggiator; code checks the note pattern and tempo sync."
+     "interaction": "C-RACK + C-ROLL: turn a held pad chord into a rhythm with the arpeggiator; code checks the note pattern and tempo sync.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.19",
@@ -1582,7 +1690,8 @@
       "Pejrolo and Metcalfe 2017, 'Building Granular Synthesizer Pads', pp. 318-324"
      ],
      "status": "sourced",
-     "interaction": "C-GRAIN + C-SPECTRO: build a two-layer granular pad, then make two variations; code checks each variation differs measurably from the first."
+     "interaction": "C-GRAIN + C-SPECTRO: build a two-layer granular pad, then make two variations; code checks each variation differs measurably from the first.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.20",
@@ -1598,7 +1707,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E4.2"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: modulate table, filter and pan with slow unrelated LFOs; code checks a minute of output for repeats and passes if none is found."
+     "interaction": "C-RACK + C-SPECTRO: modulate table, filter and pan with slow unrelated LFOs; code checks a minute of output for repeats and passes if none is found.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.21",
@@ -1612,7 +1722,8 @@
       "Snoman 2009, ch. 17 Chords/Pads, pp. 342-344"
      ],
      "status": "sourced",
-     "interaction": "C-CHORD + C-RACK: voice warm chords for a slow track and shape the pad; code checks voicing spread and soft attack against set ranges."
+     "interaction": "C-CHORD + C-RACK: voice warm chords for a slow track and shape the pad; code checks voicing spread and soft attack against set ranges.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.22",
@@ -1628,7 +1739,8 @@
       "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: combine formant filters and unison into a choir pad; code checks vowel peaks and unison width."
+     "interaction": "C-RACK + C-SPECTRUM: combine formant filters and unison into a choir pad; code checks vowel peaks and unison width.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.23",
@@ -1644,7 +1756,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E4.4"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: shape coloured noise with filters and reverb into an atmosphere; code checks it stays below the music and avoids the vocal band."
+     "interaction": "C-RACK + C-SPECTRUM: shape coloured noise with filters and reverb into an atmosphere; code checks it stays below the music and avoids the vocal band.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.4.24",
@@ -1659,7 +1772,8 @@
       "Pejrolo and Metcalfe 2017, 'Exercises (ch. 6)', pp. 202"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-SPECTRO: design a pad that changes for a full minute; code searches for repeating loops and reports any. Whether it stays interesting is your call."
+     "interaction": "C-PROJECT + C-SPECTRO: design a pad that changes for a full minute; code searches for repeating loops and reports any. Whether it stays interesting is your call.",
+     "minutes": 60
     }
    ],
    "interactive": "The pad lab shows the synth rack, a slowly scrolling spectrogram and an LFO panel where each modulator is drawn as a moving line. The learner shapes pads that swell, move and spread, playing held chords from the keyboard. Code measures attack and release times, how much the spectrum changes over time, stereo width and whether the pattern repeats. How beautiful or moving a pad feels is left to the learner, with a reference pad to compare."
@@ -1684,7 +1798,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E5.1"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-MATCH: set a short filter envelope so a note starts bright and dulls; code compares brightness over time to a target pluck."
+     "interaction": "C-CURVE + C-MATCH: set a short filter envelope so a note starts bright and dulls; code compares brightness over time to a target pluck.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.5.02",
@@ -1699,7 +1814,9 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U4 levels 2-3"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-PIANO: add resonance and velocity-to-envelope, then play soft and hard; code checks harder notes measurably open the filter more."
+     "interaction": "C-RACK + C-PIANO: add resonance and velocity-to-envelope, then play soft and hard; code checks harder notes measurably open the filter more.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DESIGN.5.03",
@@ -1714,7 +1831,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U4 level 4"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-SCOPE: add a tempo-synced delay to plucks; code checks the delay time matches the chosen note length."
+     "interaction": "C-RACK + C-SCOPE: add a tempo-synced delay to plucks; code checks the delay time matches the chosen note length.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.5.04",
@@ -1729,7 +1847,8 @@
       "Pejrolo and Metcalfe 2017, 'Percussive Pluck Patches; Compositional Considerations', pp. 269-275"
      ],
      "status": "sourced",
-     "interaction": "C-MODEL + C-MATCH: strike a modelled string or bar and drag strike point and damping to match a target pluck; code compares spectrum and decay."
+     "interaction": "C-MODEL + C-MATCH: strike a modelled string or bar and drag strike point and damping to match a target pluck; code compares spectrum and decay.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.5.05",
@@ -1743,7 +1862,9 @@
       "Pejrolo and Metcalfe 2017, 'Electric Pianos; Mixing the FM Electric Piano', pp. 159-163"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-PIANO: build an FM electric piano where velocity raises modulation; code checks hard notes have more upper partials at the attack."
+     "interaction": "C-RACK + C-PIANO: build an FM electric piano where velocity raises modulation; code checks hard notes have more upper partials at the attack.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DESIGN.5.06",
@@ -1757,7 +1878,8 @@
       "Pejrolo and Metcalfe 2017, 'Mallets; Mixing the FM Mallets', pp. 163-166"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: make a marimba and a vibraphone from FM with fast decays; code compares each one's partials and decay to its target."
+     "interaction": "C-RACK + C-MATCH: make a marimba and a vibraphone from FM with fast decays; code compares each one's partials and decay to its target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.5.07",
@@ -1773,7 +1895,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E5.4"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: set drawbar levels to match a target organ, then add key click; code compares harmonic levels and checks the click is there."
+     "interaction": "C-RACK + C-SPECTRUM: set drawbar levels to match a target organ, then add key click; code compares harmonic levels and checks the click is there.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.5.08",
@@ -1789,7 +1912,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U17"
      ],
      "status": "partly",
-     "interaction": "C-SPECTRUM + C-RACK: read a bell's partials from its spectrum and rebuild it from a few sines with their own decays; code compares ratios and decays."
+     "interaction": "C-SPECTRUM + C-RACK: read a bell's partials from its spectrum and rebuild it from a few sines with their own decays; code compares ratios and decays.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.5.09",
@@ -1804,7 +1928,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U17"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: ring-modulate two tones into metal; code shows the sum and difference partials and checks they match your predicted values."
+     "interaction": "C-RACK + C-SPECTRUM: ring-modulate two tones into metal; code shows the sum and difference partials and checks they match your predicted values.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.5.10",
@@ -1818,7 +1943,8 @@
       "Farnell 2010, '4.3 Complex Harmonic Oscillators: String, Bar or Rod, Cones, Membranes, Laminas', pp. 48-51"
      ],
      "status": "sourced",
-     "interaction": "C-WAVESIM + C-QUIZ: strike a bar, plate and membrane and predict their overtone spacing; code checks your prediction against the simulated modes."
+     "interaction": "C-WAVESIM + C-QUIZ: strike a bar, plate and membrane and predict their overtone spacing; code checks your prediction against the simulated modes.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.5.11",
@@ -1834,7 +1960,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E5.5"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-CHORD: program a one-key chord stab with a fast envelope; code checks the chord notes and that the stab ends within a set time."
+     "interaction": "C-RACK + C-CHORD: program a one-key chord stab with a fast envelope; code checks the chord notes and that the stab ends within a set time.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.5.12",
@@ -1849,7 +1976,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U20"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-SPECTRO: play a chord into filtered delay feedback; code checks each echo is darker than the one before."
+     "interaction": "C-RACK + C-SPECTRO: play a chord into filtered delay feedback; code checks each echo is darker than the one before.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.5.13",
@@ -1863,7 +1991,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 7.1 - Sampled Piano Manipulation', pp. 211"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: change a sampled piano's envelope, filter and pitch to match a target instrument; code compares envelope and spectrum."
+     "interaction": "C-RACK + C-MATCH: change a sampled piano's envelope, filter and pitch to match a target instrument; code compares envelope and spectrum.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.5.14",
@@ -1879,7 +2008,8 @@
       "Pejrolo and Metcalfe 2017, 'Exercises (ch. 5)', pp. 173"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-SPECTRUM: design a pluck, bell and key sound in one key; code checks tuning and that each sits in its own range. You judge if they fit."
+     "interaction": "C-PROJECT + C-SPECTRUM: design a pluck, bell and key sound in one key; code checks tuning and that each sits in its own range. You judge if they fit.",
+     "minutes": 60
     }
    ],
    "interactive": "The keys and bells lab shows the synth rack, a spectrum that labels each partial with its ratio to the lowest one, and a velocity panel. The learner builds short, struck tones and plays them soft and hard from the keyboard. Code measures decay times, partial ratios, brightness against velocity and tuning. Whether a set of sounds works together musically is left to the learner, with a reference to compare."
@@ -1899,7 +2029,8 @@
       "Snoman 2009, ch. 4 Programming Drums, pp. 92-93"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ABX: hear a sampled kick and a synthesised one retuned and lengthened, then answer three questions on what synthesis controls; code checks the answers."
+     "interaction": "C-READ + C-ABX: hear a sampled kick and a synthesised one retuned and lengthened, then answer three questions on what synthesis controls; code checks the answers.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.6.02",
@@ -1916,7 +2047,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T2.1"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: build a kick from a sine with a fast pitch drop; code measures the start and end pitch and checks the drop happens in under 100 ms."
+     "interaction": "C-RACK + C-SCOPE: build a kick from a sine with a fast pitch drop; code measures the start and end pitch and checks the drop happens in under 100 ms.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.03",
@@ -1932,7 +2064,8 @@
       "Snoman 2009, ch. 4 Kick Drums, pp. 93-95"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-MATCH: drag pitch envelope amount and decay to match thud, knock and zap targets; code compares each pitch curve."
+     "interaction": "C-CURVE + C-MATCH: drag pitch envelope amount and decay to match thud, knock and zap targets; code compares each pitch curve.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.04",
@@ -1947,7 +2080,8 @@
       "Snoman 2009, ch. 4 Kick Drums, pp. 93-95"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: add a tiny noise burst or high tone to a kick's start; code checks the click is under 10 ms long and adds high-end energy."
+     "interaction": "C-RACK + C-SCOPE: add a tiny noise burst or high tone to a kick's start; code checks the click is under 10 ms long and adds high-end energy.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.05",
@@ -1962,7 +2096,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md X5 'tuning drums to the key'"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-SPECTRUM: tune a kick's body to a note in the song's key; code reads its pitch and checks it is within 20 cents of the note."
+     "interaction": "C-RACK + C-SPECTRUM: tune a kick's body to a note in the song's key; code reads its pitch and checks it is within 20 cents of the note.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.06",
@@ -1978,7 +2113,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 4.3 - Synth Snare', pp. 121"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: mix a short tone and noise burst, each with its own envelope, into a snare; code compares tone pitch, noise decay and balance."
+     "interaction": "C-RACK + C-MATCH: mix a short tone and noise burst, each with its own envelope, into a snare; code compares tone pitch, noise decay and balance.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.07",
@@ -1993,7 +2129,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T2.4"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: build a clap from a few quick noise bursts and a tail; code counts the bursts and checks their spacing."
+     "interaction": "C-RACK + C-SCOPE: build a clap from a few quick noise bursts and a tail; code counts the bursts and checks their spacing.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.08",
@@ -2009,7 +2146,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U14"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-GRID: shape high-passed noise into closed and open hats and play them in a pattern; code checks each decay time and the open hat choking the closed."
+     "interaction": "C-RACK + C-GRID: shape high-passed noise into closed and open hats and play them in a pattern; code checks each decay time and the open hat choking the closed.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.09",
@@ -2024,7 +2162,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E6.3"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-SPECTRUM: mix square waves at unrelated pitches into a metallic hat; code checks the partials are inharmonic."
+     "interaction": "C-RACK + C-SPECTRUM: mix square waves at unrelated pitches into a metallic hat; code checks the partials are inharmonic.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.10",
@@ -2038,7 +2177,8 @@
       "Snoman 2009, ch. 4 Shakers, pp. 97"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-GRID: program a shaker from noise and set a swung pattern; code checks envelope shape and swing amount."
+     "interaction": "C-RACK + C-GRID: program a shaker from noise and set a swung pattern; code checks envelope shape and swing amount.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.11",
@@ -2052,7 +2192,8 @@
       "Snoman 2009, ch. 4 Cymbals, pp. 97-98"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: build a crash and a ride from noise and inharmonic tones with long decays; code compares decay and spectrum to each target."
+     "interaction": "C-RACK + C-MATCH: build a crash and a ride from noise and inharmonic tones with long decays; code compares decay and spectrum to each target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.12",
@@ -2067,7 +2208,8 @@
       "Snoman 2009, ch. 4 Cowbells, pp. 98-99"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: make a cowbell from two squares at a set interval through a band-pass; code checks the interval and band-pass centre."
+     "interaction": "C-RACK + C-SPECTRUM: make a cowbell from two squares at a set interval through a band-pass; code checks the interval and band-pass centre.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.13",
@@ -2081,7 +2223,8 @@
       "Snoman 2009, ch. 4 Congas, pp. 99"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: program conga hits from a sine with a slight pitch drop and short decay; code compares pitch curve and decay to a target."
+     "interaction": "C-RACK + C-MATCH: program conga hits from a sine with a slight pitch drop and short decay; code compares pitch curve and decay to a target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.14",
@@ -2095,7 +2238,8 @@
       "Snoman 2009, ch. 4 Tambourines, pp. 99-100"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-MATCH: build a tambourine from noise and metallic tones with a jingly envelope; code compares spectrum and envelope."
+     "interaction": "C-RACK + C-MATCH: build a tambourine from noise and metallic tones with a jingly envelope; code compares spectrum and envelope.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.15",
@@ -2110,7 +2254,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E6.4"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: make three toms tuned to set notes; code checks each pitch and that they keep the right order."
+     "interaction": "C-RACK + C-SPECTRUM: make three toms tuned to set notes; code checks each pitch and that they keep the right order.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.16",
@@ -2125,7 +2270,8 @@
       "Snoman 2009, ch. 4 Percussion Guidelines, pp. 100-101"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: find which percussion rule each of four sounds breaks (too long, untuned, stereo, repetitive); code checks the answers."
+     "interaction": "C-READ + C-QUIZ: find which percussion rule each of four sounds breaks (too long, untuned, stereo, repetitive); code checks the answers.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.6.17",
@@ -2141,7 +2287,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T6.4"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: layer a start, body and tail from different sources and line them up; code checks the layers' timing and phase at the join."
+     "interaction": "C-RACK + C-SCOPE: layer a start, body and tail from different sources and line them up; code checks the layers' timing and phase at the join.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.18",
@@ -2155,7 +2302,8 @@
       "Snoman 2009, ch. 11 House Rhythms, pp. 235-241"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-GRID: shape kick, snare and hats for a house groove; code measures each against house reference ranges. You judge the feel."
+     "interaction": "C-RACK + C-GRID: shape kick, snare and hats for a house groove; code measures each against house reference ranges. You judge the feel.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.19",
@@ -2169,7 +2317,8 @@
       "Snoman 2009, ch. 12 Rhythm Timbres, pp. 254-257"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-GRID: shape a hard trance kick and crisp hats; code compares kick punch and hat brightness to reference ranges."
+     "interaction": "C-RACK + C-GRID: shape a hard trance kick and crisp hats; code compares kick punch and hat brightness to reference ranges.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.20",
@@ -2183,7 +2332,8 @@
       "Snoman 2009, ch. 13 Drum Rhythms, pp. 274-276"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-GRID: program UK garage drum sounds in a shuffled two-step pattern; code checks swing amount and the skipped kick positions."
+     "interaction": "C-RACK + C-GRID: program UK garage drum sounds in a shuffled two-step pattern; code checks swing amount and the skipped kick positions.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.21",
@@ -2198,7 +2348,8 @@
       "Snoman 2009, ch. 14 Techno: Musical Analysis, pp. 284-291"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-GRID: build a distorted techno kick and percussion; code checks added harmonics and that the kick's low end stays strong."
+     "interaction": "C-RACK + C-GRID: build a distorted techno kick and percussion; code checks added harmonics and that the kick's low end stays strong.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.22",
@@ -2212,7 +2363,8 @@
       "Snoman 2009, ch. 15 The Rhythms, pp. 299-304"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-GRID: shape a heavy hip-hop kick, snare and long bass drum; code compares decays and low-end level to reference ranges."
+     "interaction": "C-RACK + C-GRID: shape a heavy hip-hop kick, snare and long bass drum; code compares decays and low-end level to reference ranges.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.23",
@@ -2227,7 +2379,8 @@
       "Snoman 2009, ch. 16 Trip-Hop: Musical Analysis (drums), pp. 315-318"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-STUDIO: program drums and resample them at low bit depth; code checks the bit depth and sample rate of the bounce."
+     "interaction": "C-RACK + C-STUDIO: program drums and resample them at low bit depth; code checks the bit depth and sample rate of the bounce.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.24",
@@ -2241,7 +2394,8 @@
       "Snoman 2009, ch. 17 Rhythm Timbres, pp. 333-336"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-GRID: make soft, short drums for a chill-out beat; code checks peak level and brightness stay below set limits."
+     "interaction": "C-RACK + C-GRID: make soft, short drums for a chill-out beat; code checks peak level and brightness stay below set limits.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.25",
@@ -2256,7 +2410,8 @@
       "Snoman 2009, ch. 18 Programming, pp. 349-352"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-GRID: build a layered break-style loop from programmed drums; code checks the tempo range and how many layered hits there are."
+     "interaction": "C-RACK + C-GRID: build a layered break-style loop from programmed drums; code checks the tempo range and how many layered hits there are.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.26",
@@ -2271,7 +2426,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U13"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: make clicks, blips and zaps from impulses and very fast pitch envelopes; code checks each is under 30 ms and labels its type."
+     "interaction": "C-RACK + C-SCOPE: make clicks, blips and zaps from impulses and very fast pitch envelopes; code checks each is under 30 ms and labels its type.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.6.27",
@@ -2288,7 +2444,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T2.C"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-GRID: build a full kit for a glitch-hop beat; code checks tuning, mono, length and level balance. You judge if the kit hangs together."
+     "interaction": "C-PROJECT + C-GRID: build a full kit for a glitch-hop beat; code checks tuning, mono, length and level balance. You judge if the kit hangs together.",
+     "minutes": 60
     }
    ],
    "interactive": "The drum lab shows the synth rack set up as a drum voice, a scope zoomed to the first 100 ms, and a step grid that plays the kit in a groove. The learner builds each drum from sines and noise and hears it in a pattern straight away. Code measures pitch drop, decay, click length, tuning to the key and how the hits line up. Whether a kit has the right feel for a genre is left to the learner, with a genre reference to compare."
@@ -2311,7 +2468,8 @@
       "Farnell 2010, '6.1 Attack; Transient and Rise Time', pp. 89-90"
      ],
      "status": "partly",
-     "interaction": "C-SCOPE + C-QUIZ: mark where the start, body and tail of three hits begin; code checks each mark against measured level changes."
+     "interaction": "C-SCOPE + C-QUIZ: mark where the start, body and tail of three hits begin; code checks each mark against measured level changes.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.7.02",
@@ -2326,7 +2484,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T1.3"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-CURVE: hear the same sound with 1, 10 and 50 ms attacks and rank by punch, then set one; code checks the ranking and measured attack."
+     "interaction": "C-ABX + C-CURVE: hear the same sound with 1, 10 and 50 ms attacks and rank by punch, then set one; code checks the ranking and measured attack.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.03",
@@ -2340,7 +2499,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T1.5-T1.6"
      ],
      "status": "needs-source",
-     "interaction": "C-CURVE + C-MATCH: change a hit's body pitch, length and tail to make it sound bigger, matching a target; code compares length and pitch."
+     "interaction": "C-CURVE + C-MATCH: change a hit's body pitch, length and tail to make it sound bigger, matching a target; code compares length and pitch.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.04",
@@ -2355,7 +2515,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T2.7"
      ],
      "status": "partly",
-     "interaction": "C-CURVE + C-SCOPE: draw a long pitch fall under a hit; code measures start and end pitch and the fall time."
+     "interaction": "C-CURVE + C-SCOPE: draw a long pitch fall under a hit; code measures start and end pitch and the fall time.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.05",
@@ -2371,7 +2532,8 @@
       "Farnell 2010, '54 Explosions: Analysis', pp. 607-611"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-MATCH: build a low, long, slightly driven boom; code compares length, low-end energy and added harmonics to a target."
+     "interaction": "C-RACK + C-MATCH: build a low, long, slightly driven boom; code compares length, low-end energy and added harmonics to a target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.06",
@@ -2386,7 +2548,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T2.5"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-SPECTRUM: build metal and glass hits from inharmonic tones; code checks partial ratios are inharmonic and the energy sits above the mix."
+     "interaction": "C-RACK + C-SPECTRUM: build metal and glass hits from inharmonic tones; code checks partial ratios are inharmonic and the energy sits above the mix.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.07",
@@ -2400,7 +2563,8 @@
       "Snoman 2009, ch. 4 Siren FX, pp. 119"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: put an LFO on pitch for a siren; code measures the rate and pitch range against the target."
+     "interaction": "C-RACK + C-SCOPE: put an LFO on pitch for a siren; code measures the rate and pitch range against the target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.08",
@@ -2414,7 +2578,8 @@
       "Snoman 2009, ch. 4 Whooping FX, pp. 119"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-MATCH: shape a fast pitch and filter envelope into a whoop; code compares the pitch curve to a target."
+     "interaction": "C-CURVE + C-MATCH: shape a fast pitch and filter envelope into a whoop; code compares the pitch curve to a target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.09",
@@ -2429,7 +2594,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U13"
      ],
      "status": "sourced",
-     "interaction": "C-CURVE + C-GRID: make a zap with a deep, fast pitch drop, then place zaps in rhythm; code checks drop speed and hit timing."
+     "interaction": "C-CURVE + C-GRID: make a zap with a deep, fast pitch drop, then place zaps in rhythm; code checks drop speed and hit timing.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.10",
@@ -2444,7 +2610,8 @@
       "Snoman 2009, ch. 4 Explosion FX, pp. 119-120"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: build an explosion from noise with a falling filter and long decay; code checks the spectrogram darkens over a long tail."
+     "interaction": "C-RACK + C-SPECTRO: build an explosion from noise with a falling filter and long decay; code checks the spectrogram darkens over a long tail.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.11",
@@ -2458,7 +2625,8 @@
       "Snoman 2009, ch. 4 Zipping FX, pp. 120"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SCOPE: use a saw LFO on pitch or filter for a zip; code measures LFO rate and shape."
+     "interaction": "C-RACK + C-SCOPE: use a saw LFO on pitch or filter for a zip; code measures LFO rate and shape.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.12",
@@ -2475,7 +2643,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E7.1"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ARRANGE: make a riser and time it to an eight-bar build; code checks pitch and brightness rise and that it peaks at the drop."
+     "interaction": "C-RACK + C-ARRANGE: make a riser and time it to an eight-bar build; code checks pitch and brightness rise and that it peaks at the drop.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.7.13",
@@ -2490,7 +2659,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T6.2"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ARRANGE: make a downlifter after a hit; code checks pitch and brightness fall and that it starts on the hit."
+     "interaction": "C-RACK + C-ARRANGE: make a downlifter after a hit; code checks pitch and brightness fall and that it starts on the hit.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.7.14",
@@ -2506,7 +2676,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 3.1 - Exploring Resonance and Self-Oscillation Using Pink Noise', pp. 64"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: sweep a resonant filter over noise; code checks the resonant peak moves across the set range."
+     "interaction": "C-RACK + C-SPECTRO: sweep a resonant filter over noise; code checks the resonant peak moves across the set range.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.15",
@@ -2523,7 +2694,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E7.3"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-FLOW: drive a self-oscillating filter with two envelopes and two LFOs into a whoosh; code checks all four sources are routed and moving."
+     "interaction": "C-RACK + C-FLOW: drive a self-oscillating filter with two envelopes and two LFOs into a whoosh; code checks all four sources are routed and moving.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.16",
@@ -2538,7 +2710,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T6.3"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-SCOPE: reverse a tail and line it up to end on a hit; code checks the reversed peak lands within 10 ms of the hit."
+     "interaction": "C-STUDIO + C-SCOPE: reverse a tail and line it up to end on a hit; code checks the reversed peak lands within 10 ms of the hit.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.17",
@@ -2553,7 +2726,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T6.4"
      ],
      "status": "needs-source",
-     "interaction": "C-MIXER + C-SPECTRUM: combine a boom, a crack and a splash into one hit; code checks each fills its own band and all start together."
+     "interaction": "C-MIXER + C-SPECTRUM: combine a boom, a crack and a splash into one hit; code checks each fills its own band and all start together.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.7.18",
@@ -2568,7 +2742,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E7.4"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-SCOPE: make stutters, gated cuts and bit-crushed bursts on one macro; code checks the repeat lengths and that the macro controls them."
+     "interaction": "C-RACK + C-SCOPE: make stutters, gated cuts and bit-crushed bursts on one macro; code checks the repeat lengths and that the macro controls them.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.19",
@@ -2582,7 +2757,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U25"
      ],
      "status": "needs-source",
-     "interaction": "C-CURVE + C-SCOPE: slow pitch and speed together into a tape stop; code checks both fall together over the set time."
+     "interaction": "C-CURVE + C-SCOPE: slow pitch and speed together into a tape stop; code checks both fall together over the set time.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.20",
@@ -2598,7 +2774,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E7.5"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-SPECTRUM: tune a riser, fall and impact to the track's key; code reads their pitches and checks each sits on a scale note."
+     "interaction": "C-RACK + C-SPECTRUM: tune a riser, fall and impact to the track's key; code reads their pitches and checks each sits on a scale note.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.7.21",
@@ -2612,7 +2789,8 @@
       "Snoman 2009, ch. 13 Sound Effects, pp. 280-281"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ARRANGE: program short garage effect sounds and place them at section changes; code checks they land on the right beats."
+     "interaction": "C-RACK + C-ARRANGE: program short garage effect sounds and place them at section changes; code checks they land on the right beats.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.7.22",
@@ -2626,7 +2804,8 @@
       "Snoman 2009, ch. 18 Vocals and Sound FX, pp. 357"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-ARRANGE: design effects and processed vocal sounds between drum and bass sections; code checks timing at the section joins."
+     "interaction": "C-RACK + C-ARRANGE: design effects and processed vocal sounds between drum and bass sections; code checks timing at the section joins.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.7.23",
@@ -2642,7 +2821,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T6.C"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-ARRANGE: build a riser, impact and fall in one key; code checks tuning and timing. Whether they share a character is your call."
+     "interaction": "C-PROJECT + C-ARRANGE: build a riser, impact and fall in one key; code checks tuning and timing. Whether they share a character is your call.",
+     "minutes": 60
     }
    ],
    "interactive": "The impacts lab shows the synth rack, a level-over-time picture split into start, body and tail, and a pitch curve for each sound. The learner builds hits, sweeps and risers and drops them into a short arrangement at a build or a drop. Code measures attack time, pitch fall, length, tuning to the key and timing against the bar. How exciting a transition feels is left to the learner, with a reference to compare."
@@ -2665,7 +2845,8 @@
       "Farnell 2010, '7.3 Randomly Moving Signals', pp. 136-137"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: hear white, pink and brown noise, name each blind and see its slope; code scores the answers."
+     "interaction": "C-SPECTRUM + C-ABX: hear white, pink and brown noise, name each blind and see its slope; code scores the answers.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.02",
@@ -2680,7 +2861,8 @@
       "Pejrolo and Metcalfe 2017, 'Sound Design 3.1 - Exploring Resonance and Self-Oscillation Using Pink Noise', pp. 64"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: raise filter resonance on noise until it whistles; code checks a clear pitched peak appears at the cutoff."
+     "interaction": "C-RACK + C-SPECTRUM: raise filter resonance on noise until it whistles; code checks a clear pitched peak appears at the cutoff.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.03",
@@ -2695,7 +2877,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U27"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: shape noise with a moving band-pass into wind; code checks the band moves slowly across the set range."
+     "interaction": "C-RACK + C-SPECTRO: shape noise with a moving band-pass into wind; code checks the band moves slowly across the set range.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.04",
@@ -2710,7 +2893,8 @@
       "Farnell 2010, '41 Wind: Control Layer', pp. 475-477"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-CURVE: drive wind level and filter with slow random movement; code checks level changes are slow, random and big enough to read as gusts."
+     "interaction": "C-RACK + C-CURVE: drive wind level and filter with slow random movement; code checks level changes are slow, random and big enough to read as gusts.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.05",
@@ -2724,7 +2908,8 @@
       "Farnell 2010, '41 Wind: Whistling; Tree Leaves; Howls', pp. 478-481"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: add resonant whistles that rise with the gusts; code checks the whistle pitch follows the wind level."
+     "interaction": "C-RACK + C-SPECTRO: add resonant whistles that rise with the gusts; code checks the whistle pitch follows the wind level.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.06",
@@ -2739,7 +2924,8 @@
       "Farnell 2010, '38 Rain', pp. 441-449"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: combine random clicks and filtered hiss into rain; code measures drop rate and hiss level against a target."
+     "interaction": "C-RACK + C-SPECTRO: combine random clicks and filtered hiss into rain; code measures drop rate and hiss level against a target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.07",
@@ -2753,7 +2939,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U27"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-MATCH: make surf from noise with slow swells in level and brightness; code compares swell period and brightness change to a target."
+     "interaction": "C-RACK + C-MATCH: make surf from noise with slow swells in level and brightness; code compares swell period and brightness change to a target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.08",
@@ -2767,7 +2954,8 @@
       "Farnell 2010, '34 Fire', pp. 409-417"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-MIXER: build fire from hiss, crackles and roar on three channels; code checks each layer's band and the crackle rate."
+     "interaction": "C-RACK + C-MIXER: build fire from hiss, crackles and roar on three channels; code checks each layer's band and the crackle rate.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.8.09",
@@ -2783,7 +2971,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R1.9"
      ],
      "status": "partly",
-     "interaction": "C-CURVE + C-SCOPE: shape one bubble from a short sine whose pitch rises as it fades; code checks the pitch rises and level falls."
+     "interaction": "C-CURVE + C-SCOPE: shape one bubble from a short sine whose pitch rises as it fades; code checks the pitch rises and level falls.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.10",
@@ -2799,7 +2988,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U26"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: trigger many bubbles at random pitches and times; code checks event rate and pitch spread against running water."
+     "interaction": "C-RACK + C-SPECTRO: trigger many bubbles at random pitches and times; code checks event rate and pitch spread against running water.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.11",
@@ -2813,7 +3003,8 @@
       "Farnell 2010, '37 Pouring', pp. 437-440"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: make a pour whose resonance rises as the glass fills; code checks the resonant peak climbs over the pour."
+     "interaction": "C-RACK + C-SPECTRO: make a pour whose resonance rises as the glass fills; code checks the resonant peak climbs over the pour.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.12",
@@ -2828,7 +3019,8 @@
       "Farnell 2010, '40 Thunder', pp. 459-469"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-MATCH: build a sharp crack and a long echoing rumble into thunder; code compares crack length and rumble decay to a target."
+     "interaction": "C-RACK + C-MATCH: build a sharp crack and a long echoing rumble into thunder; code compares crack length and rumble decay to a target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.13",
@@ -2843,7 +3035,8 @@
       "Farnell 2010, '39 Electricity', pp. 451-457"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: make mains hum, buzz and sparks; code checks the hum sits at 50 or 60 Hz with harmonics and sparks are short bursts."
+     "interaction": "C-RACK + C-SPECTRUM: make mains hum, buzz and sparks; code checks the hum sits at 50 or 60 Hz with harmonics and sparks are short bursts.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.14",
@@ -2859,7 +3052,8 @@
       "Pejrolo and Metcalfe 2017, 'Liquid', pp. 197"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: combine resonant blips, slow filter movement and echo into a liquid texture; code checks all three are present."
+     "interaction": "C-RACK + C-SPECTRO: combine resonant blips, slow filter movement and echo into a liquid texture; code checks all three are present.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.15",
@@ -2873,7 +3067,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'Environmental soundscapes; Virtual soundscapes', pp. 82-84"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear three soundscapes and match each to what it brings to a piece; code checks the matches."
+     "interaction": "C-READ + C-QUIZ: hear three soundscapes and match each to what it brings to a piece; code checks the matches.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.8.16",
@@ -2888,7 +3083,8 @@
       "Farnell 2010, 'Machines: Hyperreality and Artistic Licence', pp. 483"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: pitch down, filter and exaggerate a small sound until it seems huge; code checks the shift in pitch and low-end energy."
+     "interaction": "C-RACK + C-SPECTRUM: pitch down, filter and exaggerate a small sound until it seems huge; code checks the shift in pitch and low-end energy.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.8.17",
@@ -2904,7 +3100,8 @@
       "Farnell 2010, 'Nature practicals', pp. 407-481"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-ARRANGE: build thirty seconds of wind, rain and thunder from the synth; code checks all three layers are present. Realism is your call."
+     "interaction": "C-PROJECT + C-ARRANGE: build thirty seconds of wind, rain and thunder from the synth; code checks all three layers are present. Realism is your call.",
+     "minutes": 60
     }
    ],
    "interactive": "The nature lab shows the synth rack with noise sources and filters, a live spectrogram and a random-movement panel that draws each slow modulator. The learner builds wind, water, fire and weather from noise and short blips, following Farnell's analyses. Code measures noise colour, filter movement, event rate and pitch curves, and compares them to analysed recordings. How real a scene feels is left to the learner, with a recorded reference to compare."
@@ -2924,7 +3121,8 @@
       "Farnell 2010, 'Machines: Hyperreality and Artistic Licence; Basic Components', pp. 483-484"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-FLOW: label the pulses, bodies and noise in three machine patches; code checks the labels."
+     "interaction": "C-READ + C-FLOW: label the pulses, bodies and noise in three machine patches; code checks the labels.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.9.02",
@@ -2938,7 +3136,8 @@
       "Farnell 2010, '30 Bouncing', pp. 383-386"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: make bounces that come faster and quieter; code checks each gap and level shrinks by a steady ratio."
+     "interaction": "C-RACK + C-SCOPE: make bounces that come faster and quieter; code checks each gap and level shrinks by a steady ratio.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.03",
@@ -2952,7 +3151,8 @@
       "Farnell 2010, '31 Rolling', pp. 387-393"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: build a roll from rough noise and a slow uneven pulse; code checks pulse unevenness and noise band."
+     "interaction": "C-RACK + C-SPECTRO: build a roll from rough noise and a slow uneven pulse; code checks pulse unevenness and noise band.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.04",
@@ -2966,7 +3166,8 @@
       "Farnell 2010, '32 Creaking', pp. 395-399"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: make a creak from irregular pulses through a resonant body; code checks pulse irregularity and body resonance."
+     "interaction": "C-RACK + C-SCOPE: make a creak from irregular pulses through a resonant body; code checks pulse irregularity and body resonance.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.05",
@@ -2981,7 +3182,8 @@
       "Farnell 2010, '33 Boing', pp. 401-405"
      ],
      "status": "partly",
-     "interaction": "C-CURVE + C-SPECTRO: make a twanged ruler with a bending pitch and slap buzz; code checks the pitch bend and buzz rate."
+     "interaction": "C-CURVE + C-SPECTRO: make a twanged ruler with a bending pitch and slap buzz; code checks the pitch bend and buzz rate.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.06",
@@ -2995,7 +3197,8 @@
       "Farnell 2010, '42 Switches', pp. 485-490"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: build a switch click from a few tiny impacts close together; code counts the impacts and checks their spacing."
+     "interaction": "C-RACK + C-SCOPE: build a switch click from a few tiny impacts close together; code counts the impacts and checks their spacing.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.07",
@@ -3009,7 +3212,8 @@
       "Farnell 2010, '43 Clocks', pp. 491-497"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: make a tick-tock with two slightly different halves; code checks both resonances differ and timing is even."
+     "interaction": "C-RACK + C-SCOPE: make a tick-tock with two slightly different halves; code checks both resonances differ and timing is even.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.08",
@@ -3023,7 +3227,8 @@
       "Farnell 2010, '44 Motors', pp. 499-505"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: drive a motor's whine and brush noise from a speed control; code checks pitch and noise rise and fall with speed."
+     "interaction": "C-RACK + C-SPECTRO: drive a motor's whine and brush noise from a speed control; code checks pitch and noise rise and fall with speed.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.09",
@@ -3037,7 +3242,8 @@
       "Farnell 2010, '45 Cars', pp. 507-515"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: build an engine from firing pulses through a resonant exhaust and change speed; code checks firing rate follows the speed."
+     "interaction": "C-RACK + C-SPECTRUM: build an engine from firing pulses through a resonant exhaust and change speed; code checks firing rate follows the speed.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.10",
@@ -3051,7 +3257,8 @@
       "Farnell 2010, '46 Fans', pp. 517-521"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: chop noise with spinning blades into a fan; code checks the chop rate matches blade count times speed."
+     "interaction": "C-RACK + C-SPECTRO: chop noise with spinning blades into a fan; code checks the chop rate matches blade count times speed.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.11",
@@ -3065,7 +3272,8 @@
       "Farnell 2010, '47 Jet Engine', pp. 523-528"
      ],
      "status": "partly",
-     "interaction": "C-MIXER + C-SPECTRUM: layer a turbine whine over broad roar for a jet; code checks the whine's pitch and the roar's band."
+     "interaction": "C-MIXER + C-SPECTRUM: layer a turbine whine over broad roar for a jet; code checks the whine's pitch and the roar's band.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.9.12",
@@ -3080,7 +3288,8 @@
       "Farnell 2010, '48 Helicopter', pp. 529-543"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: build rotor slap from pulsed noise, add engine and a pass-by; code checks slap rate and the pass-by's level and pitch change."
+     "interaction": "C-RACK + C-SPECTRO: build rotor slap from pulsed noise, add engine and a pass-by; code checks slap rate and the pass-by's level and pitch change.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.13",
@@ -3094,7 +3303,8 @@
       "Farnell 2010, '24 Pedestrians; 25 Phone Tones; 26 DTMF Tones', pp. 333-345"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: recreate phone, keypad and crossing tones from sine pairs; code checks each pair's frequencies and timing."
+     "interaction": "C-RACK + C-SPECTRUM: recreate phone, keypad and crossing tones from sine pairs; code checks each pair's frequencies and timing.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.14",
@@ -3109,7 +3319,8 @@
       "Farnell 2010, '27 Alarm Generator', pp. 347-353"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: build two-tone, three-tone and warbling alarms; code checks pitches, step timing and warble rate."
+     "interaction": "C-RACK + C-SCOPE: build two-tone, three-tone and warbling alarms; code checks pitches, step timing and warble rate.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.15",
@@ -3124,7 +3335,8 @@
       "Farnell 2010, '28 Police', pp. 355-363"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-ROOM: make a siren through a horn and a street with echoes; code checks the distortion and the echo delays against the street model."
+     "interaction": "C-RACK + C-ROOM: make a siren through a horn and a street with echoes; code checks the distortion and the echo delays against the street model.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.16",
@@ -3139,7 +3351,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U21"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-SCOPE: play an LFO on pitch by hand and throw it into delay; code checks the delay feedback and logs your rate changes."
+     "interaction": "C-RACK + C-SCOPE: play an LFO on pitch by hand and throw it into delay; code checks the delay feedback and logs your rate changes.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.17",
@@ -3154,7 +3367,8 @@
       "Pejrolo and Metcalfe 2017, 'Sample-and-Hold', pp. 68"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: make computer bleeps from a sample-and-hold LFO on pitch; code checks the steps are random and the step rate is right."
+     "interaction": "C-RACK + C-SPECTRO: make computer bleeps from a sample-and-hold LFO on pitch; code checks the steps are random and the step rate is right.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.9.18",
@@ -3169,7 +3383,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E8.3"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: for eight everyday sounds, choose synthesis or recording and give the reason; code checks the choices against the reading."
+     "interaction": "C-READ + C-QUIZ: for eight everyday sounds, choose synthesis or recording and give the reason; code checks the choices against the reading.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.9.19",
@@ -3184,7 +3399,8 @@
       "Farnell 2010, 'Machines practicals', pp. 483-543"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-SPECTRO: build one machine that starts, runs and stops; code checks the three stages differ in pitch and rate. Whether it convinces is your call."
+     "interaction": "C-PROJECT + C-SPECTRO: build one machine that starts, runs and stops; code checks the three stages differ in pitch and rate. Whether it convinces is your call.",
+     "minutes": 60
     }
    ],
    "interactive": "The machines lab shows the synth rack, a pulse-train panel that draws each firing or click, and a speed slider that runs the machine up and down. The learner builds objects, engines and signals from pulses, bodies and noise. Code measures pulse rates, resonances, pitch pairs and how sound changes with speed, and compares them with the analysis. How convincing a machine sounds is left to the learner, with a recording to compare."
@@ -3207,7 +3423,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R1.1"
      ],
      "status": "partly",
-     "interaction": "C-FLOW + C-RACK: route an oscillator into band-pass filters as source and tube; code checks the routing and that the filter peaks shape the buzz."
+     "interaction": "C-FLOW + C-RACK: route an oscillator into band-pass filters as source and tube; code checks the routing and that the filter peaks shape the buzz.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.02",
@@ -3223,7 +3440,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R1.2"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: set three resonant peaks to make each vowel and glide between them; code checks the peaks against vowel targets."
+     "interaction": "C-RACK + C-SPECTRUM: set three resonant peaks to make each vowel and glide between them; code checks the peaks against vowel targets.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.03",
@@ -3238,7 +3456,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R1.3"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-ABX: move formants without changing pitch to make a creature bigger or smaller; code checks pitch held and formants moved."
+     "interaction": "C-RACK + C-ABX: move formants without changing pitch to make a creature bigger or smaller; code checks pitch held and formants moved.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.04",
@@ -3254,7 +3473,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R1.7"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: add roughness, noise and sub-tones to a voice for a growl; code checks each part is present."
+     "interaction": "C-RACK + C-SPECTRUM: add roughness, noise and sub-tones to a voice for a growl; code checks each part is present.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.05",
@@ -3270,7 +3490,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R1.4, R2.3"
      ],
      "status": "partly",
-     "interaction": "C-CURVE + C-SPECTRO: draw fast pitch curves for chirps, then two independent voices for a songbird; code compares curves to a recorded call."
+     "interaction": "C-CURVE + C-SPECTRO: draw fast pitch curves for chirps, then two independent voices for a songbird; code compares curves to a recorded call.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.06",
@@ -3286,7 +3507,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R1.5"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SCOPE: build a cricket from click trains through a resonant filter, pulsed in chirps; code checks click rate, pitch and chirp rhythm."
+     "interaction": "C-RACK + C-SCOPE: build a cricket from click trains through a resonant filter, pulsed in chirps; code checks click rate, pitch and chirp rhythm.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.07",
@@ -3300,7 +3522,8 @@
       "Farnell 2010, '50 Insects: Cicada', pp. 560-561, 564-566"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: build a cicada from fast clicks into a resonant body; code checks the click rate and body resonance."
+     "interaction": "C-RACK + C-SPECTRUM: build a cicada from fast clicks into a resonant body; code checks the click rate and body resonance.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.08",
@@ -3314,7 +3537,8 @@
       "Farnell 2010, '50 Insects: Flying Insects', pp. 559-560"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-CURVE: make a wingbeat buzz whose pitch and level move as it flies past; code checks the rise and fall in pitch and level."
+     "interaction": "C-RACK + C-CURVE: make a wingbeat buzz whose pitch and level move as it flies past; code checks the rise and fall in pitch and level.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.09",
@@ -3328,7 +3552,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R1.8"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-QUIZ: pulse a tone at slow rates and find where it reads as animal or machine; code records your rates and shows the even-versus-uneven timing."
+     "interaction": "C-RACK + C-QUIZ: pulse a tone at slow rates and find where it reads as animal or machine; code records your rates and shows the even-versus-uneven timing.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.10.10",
@@ -3342,7 +3567,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R2.1"
      ],
      "status": "needs-source",
-     "interaction": "C-CURVE + C-GRID: make very fast falling chirps and play them as percussion; code checks sweep time and hit timing."
+     "interaction": "C-CURVE + C-GRID: make very fast falling chirps and play them as percussion; code checks sweep time and hit timing.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.11",
@@ -3357,7 +3583,9 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R2.2"
      ],
      "status": "partly",
-     "interaction": "C-ABX + C-TAP: speed up a repeated note and press when it fuses into a buzz; code records your fusion rate and compares it to the usual range."
+     "interaction": "C-ABX + C-TAP: speed up a repeated note and press when it fuses into a buzz; code records your fusion rate and compares it to the usual range.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DESIGN.10.12",
@@ -3371,7 +3599,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R2.4"
      ],
      "status": "needs-source",
-     "interaction": "C-ROLL + C-SPECTRO: write a long gliding phrase that repeats with slow changes; code checks repeats are similar but never identical."
+     "interaction": "C-ROLL + C-SPECTRO: write a long gliding phrase that repeats with slow changes; code checks repeats are similar but never identical.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.13",
@@ -3387,7 +3616,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R2.6"
      ],
      "status": "partly",
-     "interaction": "C-STUDIO + C-QUIZ: change the speed of a creature recording and describe the new character; code checks speed ratios and your answers to a short quiz."
+     "interaction": "C-STUDIO + C-QUIZ: change the speed of a creature recording and describe the new character; code checks speed ratios and your answers to a short quiz.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.10.14",
@@ -3401,7 +3631,8 @@
       "Farnell 2010, '49 Footsteps', pp. 547-555"
      ],
      "status": "partly",
-     "interaction": "C-CURVE + C-MATCH: draw the heel-to-toe force of a step on gravel, snow or wood; code compares each step's envelope to a target."
+     "interaction": "C-CURVE + C-MATCH: draw the heel-to-toe force of a step on gravel, snow or wood; code compares each step's envelope to a target.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.15",
@@ -3415,7 +3646,8 @@
       "Snoman 2009, ch. 4 Dalek Voice, pp. 121"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRUM: ring-modulate a voice-like tone into a robot voice; code checks the sum and difference partials appear."
+     "interaction": "C-RACK + C-SPECTRUM: ring-modulate a voice-like tone into a robot voice; code checks the sum and difference partials appear.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.16",
@@ -3429,7 +3661,8 @@
       "Snoman 2009, ch. 4 Ghostly Noises, pp. 121"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: make a ghostly moan from noise, resonance and slow pitch movement; code checks the slow pitch drift and resonance."
+     "interaction": "C-RACK + C-SPECTRO: make a ghostly moan from noise, resonance and slow pitch movement; code checks the slow pitch drift and resonance.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.17",
@@ -3443,7 +3676,8 @@
       "Farnell 2010, '57 R2D2', pp. 635-639"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRO: make robot chatter from random pitch slides on an FM tone; code checks slide count, range and randomness."
+     "interaction": "C-RACK + C-SPECTRO: make robot chatter from random pitch slides on an FM tone; code checks slide count, range and randomness.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.18",
@@ -3455,7 +3689,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'Vocal sounds', pp. 80-81"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear four uses of voice beyond words and match each to its technique; code checks the matches."
+     "interaction": "C-READ + C-QUIZ: hear four uses of voice beyond words and match each to its technique; code checks the matches.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.10.19",
@@ -3470,7 +3705,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R3.1"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-METER: spread many slightly different copies of one creature into a field; code checks pitch and timing spread and stereo width."
+     "interaction": "C-RACK + C-METER: spread many slightly different copies of one creature into a field; code checks pitch and timing spread and stereo width.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.20",
@@ -3486,7 +3722,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R3.5"
      ],
      "status": "partly",
-     "interaction": "C-ROOM + C-MATCH: set filtering, level and reverb so a call sounds near, then far; code compares each to near and far targets."
+     "interaction": "C-ROOM + C-MATCH: set filtering, level and reverb so a call sounds near, then far; code compares each to near and far targets.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.10.21",
@@ -3503,7 +3740,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'Virtual soundscapes', pp. 83-84"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-ROOM: layer invented creatures, distance and weather into an imaginary forest; code checks layer count and distance cues. Atmosphere is your call."
+     "interaction": "C-PROJECT + C-ROOM: layer invented creatures, distance and weather into an imaginary forest; code checks layer count and distance cues. Atmosphere is your call.",
+     "minutes": 60
     },
     {
      "id": "DESIGN.10.22",
@@ -3518,7 +3756,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R1.C"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-RACK: design one creature voice with size and mood macros; code checks the macros move formants and pitch. Mood is judged by you."
+     "interaction": "C-PROJECT + C-RACK: design one creature voice with size and mood macros; code checks the macros move formants and pitch. Mood is judged by you.",
+     "minutes": 60
     }
    ],
    "interactive": "The creature lab shows a source-and-filter diagram, a spectrum with formant peaks marked, and a synth rack with size and mood macros. The learner builds voices, calls and insect sounds and moves them near and far. Code measures pitch curves, formant positions, pulse rates and distance cues such as level and brightness. Whether a creature feels alive or scary is left to the learner, with recorded calls to compare."
@@ -3541,7 +3780,8 @@
       "Pejrolo and Metcalfe 2017, 'Timbral Shape Over Time', pp. 43"
      ],
      "status": "sourced",
-     "interaction": "C-RACK + C-SPECTRO: add slow change to tone, level and pan; code checks all three move over thirty seconds."
+     "interaction": "C-RACK + C-SPECTRO: add slow change to tone, level and pan; code checks all three move over thirty seconds.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.11.02",
@@ -3556,7 +3796,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U19"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-FLOW: run several slow modulators on different targets; code checks rates are unrelated and the result does not repeat within a minute."
+     "interaction": "C-RACK + C-FLOW: run several slow modulators on different targets; code checks rates are unrelated and the result does not repeat within a minute.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.11.03",
@@ -3571,7 +3812,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R4.2"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-ABX: move two tones together and apart and mark where beating turns to roughness; code records your points and shows the measured gap."
+     "interaction": "C-RACK + C-ABX: move two tones together and apart and mark where beating turns to roughness; code records your points and shows the measured gap.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.11.04",
@@ -3587,7 +3829,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R4.3"
      ],
      "status": "sourced",
-     "interaction": "C-SPECTRUM + C-ABX: remove the fundamental and name the pitch you hear; code checks your answer against the missing note."
+     "interaction": "C-SPECTRUM + C-ABX: remove the fundamental and name the pitch you hear; code checks your answer against the missing note.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.11.05",
@@ -3601,7 +3844,8 @@
       "Farnell 2010, '6.1 Huggins Binaural Pitch; Bilsen Band Edge Pitch', pp. 86"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-QUIZ: on headphones, report the pitch heard from two different ear signals; code checks your answer against the built pitch."
+     "interaction": "C-ABX + C-QUIZ: on headphones, report the pitch heard from two different ear signals; code checks your answer against the built pitch.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.11.06",
@@ -3616,7 +3860,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R5.4"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-QUIZ: build a binaural beat at a set rate, then answer what is and is not shown; code checks the rate and quiz. Brain claims are not scored."
+     "interaction": "C-RACK + C-QUIZ: build a binaural beat at a set rate, then answer what is and is not shown; code checks the rate and quiz. Brain claims are not scored.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.11.07",
@@ -3631,7 +3876,9 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R4.5"
      ],
      "status": "sourced",
-     "interaction": "C-ABX + C-TAP: speed up alternating notes and press when one line splits into two; code records your split point at each interval."
+     "interaction": "C-ABX + C-TAP: speed up alternating notes and press when one line splits into two; code records your split point at each interval.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DESIGN.11.08",
@@ -3647,7 +3894,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R5.1"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-SPECTRUM: build stacked octaves with faded ends that loop up; code checks the octave spacing and fade curve make a seamless loop."
+     "interaction": "C-RACK + C-SPECTRUM: build stacked octaves with faded ends that loop up; code checks the octave spacing and fade curve make a seamless loop.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.11.09",
@@ -3661,7 +3909,9 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R5.2"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-TAP: build the endless-speedup rhythm and tap the beat you hear; code checks the layered tempos and records your taps."
+     "interaction": "C-STUDIO + C-TAP: build the endless-speedup rhythm and tap the beat you hear; code checks the layered tempos and records your taps.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
     },
     {
      "id": "DESIGN.11.10",
@@ -3676,7 +3926,8 @@
       "Pejrolo and Metcalfe 2017, 'Doppler Shift', pp. 41-42"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-METER: combine pan, level, filter and pitch shift into a fly-by; code checks all four change together at the pass."
+     "interaction": "C-RACK + C-METER: combine pan, level, filter and pitch shift into a fly-by; code checks all four change together at the pass.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.11.11",
@@ -3691,7 +3942,8 @@
       "Pejrolo and Metcalfe 2017, 'Ring Modulation', pp. 84-85"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: set FM and ring-mod ratios that give inharmonic partials; code checks the ratios are non-integer."
+     "interaction": "C-RACK + C-SPECTRUM: set FM and ring-mod ratios that give inharmonic partials; code checks the ratios are non-integer.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.11.12",
@@ -3706,7 +3958,8 @@
       "Farnell 2010, '56 Transporter', pp. 629-633"
      ],
      "status": "partly",
-     "interaction": "C-CHORD + C-RACK: sweep fast over a whole-tone chord; code checks the chord's intervals and sweep rate."
+     "interaction": "C-CHORD + C-RACK: sweep fast over a whole-tone chord; code checks the chord's intervals and sweep rate.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.11.13",
@@ -3721,7 +3974,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R5.6"
      ],
      "status": "needs-source",
-     "interaction": "C-RACK + C-ABX: morph a sound between voice, machine and instrument; code logs the morph position where you hear each change."
+     "interaction": "C-RACK + C-ABX: morph a sound between voice, machine and instrument; code logs the morph position where you hear each change.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.11.14",
@@ -3734,7 +3988,8 @@
       "Farnell 2010, '6.2 Acousmatic Sound', pp. 97"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear four sounds and guess their hidden causes, then reveal them; code checks guesses and shows how often you were wrong."
+     "interaction": "C-READ + C-QUIZ: hear four sounds and guess their hidden causes, then reveal them; code checks guesses and shows how often you were wrong.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.11.15",
@@ -3749,7 +4004,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R5.7"
      ],
      "status": "needs-source",
-     "interaction": "C-READ + C-QUIZ: hear a sound before and after a vowel filter and say what turned strange; code checks your choice against the labelled change."
+     "interaction": "C-READ + C-QUIZ: hear a sound before and after a vowel filter and say what turned strange; code checks your choice against the labelled change.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.11.16",
@@ -3763,7 +4019,8 @@
       "Farnell 2010, '6.2 Sound Cognition: Similarity, Matching, Classification, Identification, Recognition', pp. 93-96"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: put the steps of matching, classifying and recognising in order and pick which step a sound defeats; code checks both."
+     "interaction": "C-READ + C-QUIZ: put the steps of matching, classifying and recognising in order and pick which step a sound defeats; code checks both.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.11.17",
@@ -3777,7 +4034,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'Inside a sound object: the domain of microsound', pp. 72-74"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-GRAIN: shorten grains until you stop hearing them one by one and answer a check; code records your threshold and checks the quiz."
+     "interaction": "C-READ + C-GRAIN: shorten grains until you stop hearing them one by one and answer a check; code records your threshold and checks the quiz.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.11.18",
@@ -3790,7 +4048,8 @@
       "Farnell 2010, '6.2 Absence', pp. 97-98"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear passages with and without near-silence and label where silence does the work; code checks labels against marked gaps."
+     "interaction": "C-READ + C-QUIZ: hear passages with and without near-silence and label where silence does the work; code checks labels against marked gaps.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.11.19",
@@ -3806,7 +4065,8 @@
       "Patchwalk plan (not a book): BIOACOUSTICS.md R5.C"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-SPECTRO: design a moving, spatial texture and name two hearing rules it bends; code checks movement and stereo change. You judge if the rules bend."
+     "interaction": "C-PROJECT + C-SPECTRO: design a moving, spatial texture and name two hearing rules it bends; code checks movement and stereo change. You judge if the rules bend.",
+     "minutes": 60
     }
    ],
    "interactive": "The illusion lab shows a stereo panel that sends a different signal to each ear, a spectrum, a spectrogram and the synth rack with slow modulators. The learner builds beating, missing fundamentals, endless rises, stream splits and fly-bys, then designs psychedelic textures. Code builds each test exactly, measures what was played and records where the learner's own perception changes. The lab is plain about what is known: it scores the sound, not effects on the brain, and leaves taste to the learner."
@@ -3828,7 +4088,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-SCOPE: bounce a patch to audio and play it back; code checks the bounce exists and matches the live sound."
+     "interaction": "C-STUDIO + C-SCOPE: bounce a patch to audio and play it back; code checks the bounce exists and matches the live sound.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.12.02",
@@ -3843,7 +4104,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-SPECTRUM: pitch a bounce down an octave; code checks the length doubled and the spectrum moved down."
+     "interaction": "C-STUDIO + C-SPECTRUM: pitch a bounce down an octave; code checks the length doubled and the spectrum moved down.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.12.03",
@@ -3859,7 +4121,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E8.5"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-FLOW: build a sound in three passes, freezing each; code checks three bounces exist in order and each differs from the last."
+     "interaction": "C-STUDIO + C-FLOW: build a sound in three passes, freezing each; code checks three bounces exist in order and each differs from the last.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.12.04",
@@ -3874,7 +4137,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-SPECTRO: resample one bass note through filter and drive, re-pitch and chop it; code checks the chops' pitches and lengths."
+     "interaction": "C-STUDIO + C-SPECTRO: resample one bass note through filter and drive, re-pitch and chop it; code checks the chops' pitches and lengths.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.12.05",
@@ -3889,7 +4153,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-SPECTRUM: resample through distortion twice; code compares harmonics after each pass and shows what was added."
+     "interaction": "C-STUDIO + C-SPECTRUM: resample through distortion twice; code compares harmonics after each pass and shows what was added.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.12.06",
@@ -3904,7 +4169,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-RACK: turn a bounce into a wavetable and play it; code checks frames load and the scan is smooth."
+     "interaction": "C-STUDIO + C-RACK: turn a bounce into a wavetable and play it; code checks frames load and the scan is smooth.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.12.07",
@@ -3919,7 +4185,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-SCOPE: capture a reverb tail and loop it into a pad; code checks the loop point has no jump."
+     "interaction": "C-STUDIO + C-SCOPE: capture a reverb tail and loop it into a pad; code checks the loop point has no jump.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.12.08",
@@ -3934,7 +4201,8 @@
       "Farnell 2010, '16.10 Expediency; Flow', pp. 262-263"
      ],
      "status": "partly",
-     "interaction": "C-READ + C-QUIZ: answer a check on why committing helps finish, then commit one track; code checks the quiz and that the track is now audio."
+     "interaction": "C-READ + C-QUIZ: answer a check on why committing helps finish, then commit one track; code checks the quiz and that the track is now audio.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.12.09",
@@ -3949,7 +4217,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E9.1"
      ],
      "status": "sourced",
-     "interaction": "C-MATCH + C-RACK: write down a target's parts, then rebuild it with no hints; code scores the spectral and envelope match."
+     "interaction": "C-MATCH + C-RACK: write down a target's parts, then rebuild it with no hints; code scores the spectral and envelope match.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.12.10",
@@ -3964,7 +4233,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track E, E9.2"
      ],
      "status": "needs-source",
-     "interaction": "C-RECIPE + C-MATCH: rebuild a preset by ear, then open it and compare settings side by side; code scores your match and lists differences."
+     "interaction": "C-RECIPE + C-MATCH: rebuild a preset by ear, then open it and compare settings side by side; code scores your match and lists differences.",
+     "minutes": 25
     },
     {
      "id": "DESIGN.12.11",
@@ -3979,7 +4249,8 @@
       "Snoman 2009, ch. 4 Programming Basics, pp. 86-87"
      ],
      "status": "partly",
-     "interaction": "C-RACK + C-SPECTRUM: change a recreated sound step by step; code checks it moves far enough from the original. Whether it is yours is your call."
+     "interaction": "C-RACK + C-SPECTRUM: change a recreated sound step by step; code checks it moves far enough from the original. Whether it is yours is your call.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.12.12",
@@ -3993,7 +4264,8 @@
       "Snoman 2009, ch. 4 General Programming Tips, pp. 125-126"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: match ten programming habits to the problem each solves; code checks the matches."
+     "interaction": "C-READ + C-QUIZ: match ten programming habits to the problem each solves; code checks the matches.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.12.13",
@@ -4008,7 +4280,8 @@
       "Patchwalk plan (not a book): IMPACTS.md T1.1"
      ],
      "status": "needs-source",
-     "interaction": "C-SCOPE + C-ABX: rate kick samples by start, body and tail, then pick a snare; code shows measured lengths. Your pick is your judgement."
+     "interaction": "C-SCOPE + C-ABX: rate kick samples by start, body and tail, then pick a snare; code shows measured lengths. Your pick is your judgement.",
+     "minutes": 20
     },
     {
      "id": "DESIGN.12.14",
@@ -4022,7 +4295,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md X5 Choosing and keeping sounds"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-QUIZ: build a small kit, then name each sound blind; code checks your answers."
+     "interaction": "C-STUDIO + C-QUIZ: build a small kit, then name each sound blind; code checks your answers.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.12.15",
@@ -4037,7 +4311,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md X5 Choosing and keeping sounds"
      ],
      "status": "needs-source",
-     "interaction": "C-STUDIO + C-QUIZ: name, tag and set macros for five sounds, then search for one; code checks naming rules and that the search finds it."
+     "interaction": "C-STUDIO + C-QUIZ: name, tag and set macros for five sounds, then search for one; code checks naming rules and that the search finds it.",
+     "minutes": 15
     },
     {
      "id": "DESIGN.12.16",
@@ -4049,7 +4324,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'Sample libraries', pp. 86-87"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: weigh what sample libraries give and take in four cases; code checks your answers against the reading."
+     "interaction": "C-READ + C-QUIZ: weigh what sample libraries give and take in four cases; code checks your answers against the reading.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.12.17",
@@ -4063,7 +4339,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'Concrete sound material; Orchestral instrument sounds', pp. 80-82"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-QUIZ: hear an object recording and list ways to use it as material; code checks the list against a set of techniques."
+     "interaction": "C-READ + C-QUIZ: hear an object recording and list ways to use it as material; code checks the list against a set of techniques.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.12.18",
@@ -4077,7 +4354,8 @@
       "Roads 2015, ch. 4 'Creating sound materials', 'Analog synthesis; Digital synthesis', pp. 87-96"
      ],
      "status": "sourced",
-     "interaction": "C-READ + C-ABX: hear analogue and digital versions of one sound, guess which is which, then answer a check; code scores both."
+     "interaction": "C-READ + C-ABX: hear analogue and digital versions of one sound, guess which is which, then answer a check; code scores both.",
+     "minutes": 10
     },
     {
      "id": "DESIGN.12.19",
@@ -4096,7 +4374,8 @@
       "Patchwalk plan (not a book): CURRICULUM.md track U, U1-U28"
      ],
      "status": "partly",
-     "interaction": "C-PROJECT + C-STUDIO: design a full palette for one track; code checks every slot is filled, tuned and below clipping. Whether it fits is your call."
+     "interaction": "C-PROJECT + C-STUDIO: design a full palette for one track; code checks every slot is filled, tuned and below clipping. Whether it fits is your call.",
+     "minutes": 60
     }
    ],
    "interactive": "The resampling lab shows the built-in DAW with a bounce button, a clip view and a generation list where each bounce is drawn as a card with its spectrum. The learner bounces, re-pitches, processes and recreates sounds, then builds a small library and a full palette. Code checks bounce settings, pitch and length changes, spectrum matches against presets and library tags. Taste and whether a palette fits a track stay with the learner, with a reference track to compare."

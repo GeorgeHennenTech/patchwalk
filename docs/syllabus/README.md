@@ -11,6 +11,7 @@ It was written in a local session on the owner's Mac from the library texts in t
 | `tracks/*.json` | One file per track: the source of truth. Edit these. |
 | `SKELETON.md` | The rules, the lesson format, and every track and unit. |
 | `COMPONENTS.md` | The reusable interactive pieces (C-PIANO, C-RECIPE, C-ABX …) every lesson is built from, and the rules they follow. |
+| `BERKLEE_COMPARISON.md` | What Berklee's electronic music degrees teach that the syllabus does not, and what only a college can give (11 Dec 2026). |
 | `estimate.py` | `python3 -I estimate.py`: gives every lesson without one a `minutes` estimate (and a `practice` note for performed lessons). Hand-set times are kept; `--redo` recomputes all. |
 | `build.py` | `python3 -I build.py`: checks ids, prerequisites and loops, writes `SYLLABUS.md`, `CHECK.txt` and `Patchwalk Syllabus.html` (not committed; rebuild it). |
 | `viewer.html` | The template for that page (search, prerequisite links, "unlocks", interactive plans). |

@@ -1,0 +1,3349 @@
+{
+ "track": "DSP",
+ "title": "DSP: building sound from blocks",
+ "summary": "The hands-on patching track: build oscillators, shapers, modulators, delays, filters, dynamics, reverbs, spectral tools, physical models and bass-music patches from small blocks, the way sound designers work in modular environments, and hear and see every step on the scope and analyser. The theory lives in SYNTH, METHODS, FX, MODEL and ACOU; this track makes you build it.",
+ "units": [
+  {
+   "id": "DSP.1",
+   "title": "The patcher: blocks, cables and signals",
+   "summary": "How a patch is built from blocks and cables, the three kinds of signal that flow in them, and the scope and analyser that let you see what you hear.",
+   "interactive": "C-PATCH opens with a near-empty canvas: an output block with a safety limiter, a scope and an analyser already wired in. Each lesson unlocks a few new blocks; cables are colour-coded by signal type (audio, control, gate) and every cable can be probed with C-SCOPE or C-SPECTRUM by clicking it.",
+   "lessons": [
+    {
+     "id": "DSP.1.01",
+     "title": "Blocks and cables",
+     "teaches": "A patch is a set of small blocks joined by cables; sound flows out of one block's output and into another's input. Nothing sounds until a cable reaches the output.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.1.18"
+     ],
+     "sources": [
+      "Puckette 2006, 1.5 'Synthesizing a sinusoid', pp. 8-10",
+      "Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: drag a sine block to the output, hear it, then break and remake the cable; code checks the patch reaches the output and the scope shows a trace.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.1.02",
+     "title": "A safe output: limiter, level and ears",
+     "teaches": "Patches can jump from silence to full scale in one cable, so every patch ends in a level block and a limiter and you set a listening level before you start.",
+     "does": "lab",
+     "requires": [
+      "HEAR.12.09",
+      "DSP.1.01"
+     ],
+     "sources": [
+      "Puckette 2006, 1.2 'Units of amplitude', pp. 4-6",
+      "Puckette 2006, 1.3 'Controlling amplitude', pp. 6-7"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-METER: set a comfortable level with a reference tone, then patch a deliberately loud block and watch the limiter catch it on the meter; code checks the output never passes the ceiling.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.1.03",
+     "title": "Audio is a stream of numbers",
+     "teaches": "Every audio cable carries tens of thousands of numbers a second, usually between minus one and one; a block is a small rule that turns input numbers into output numbers.",
+     "does": "read",
+     "requires": [
+      "ACOU.11.01",
+      "DSP.1.01"
+     ],
+     "sources": [
+      "Puckette 2006, 2.2 'Sampling', pp. 32-35",
+      "Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-PATCH + C-SCOPE: zoom the scope until single samples show as dots; a number block reads the value under the cursor.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    },
+    {
+     "id": "DSP.1.04",
+     "title": "Audio, control and gate signals",
+     "teaches": "Patchers carry three kinds of signal: fast audio, slower control values for knobs and modulation, and on/off gates and triggers that start and stop things.",
+     "does": "read",
+     "requires": [
+      "DSP.1.03"
+     ],
+     "sources": [
+      "Puckette 2006, 3.2 'Control', pp. 61-63",
+      "Puckette 2006, 3.3 'Control streams', pp. 63-67"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-PATCH: cables change colour by type; quiz asks which type each of six cables carries (C-QUIZ).",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    },
+    {
+     "id": "DSP.1.05",
+     "title": "Turning control into audio and back",
+     "teaches": "A control value jumps in steps; smoothing it into an audio-rate ramp stops clicks, and sampling an audio signal turns it back into a control value.",
+     "does": "synth",
+     "requires": [
+      "DSP.1.04",
+      "SYNTH.11.03"
+     ],
+     "sources": [
+      "Puckette 2006, 3.4-3.5 'Converting from audio signals to numeric control streams; control streams in block diagrams', pp. 67-69",
+      "Puckette 2006, 3.10 'Examples' (converting controls to signals; signals to controls), pp. 80-83",
+      "Puckette 2006, 4.3 'Continuous and discontinuous control changes', pp. 94-98"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: move a volume knob with and without a smoothing block and see the stair steps on the scope; C-ABX asks which version zippers.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 30
+    },
+    {
+     "id": "DSP.1.06",
+     "title": "Maths blocks: add, multiply, offset, scale",
+     "teaches": "Multiplying a signal changes its level, adding a constant shifts it up or down, and those two moves map any range onto any other range.",
+     "does": "synth",
+     "requires": [
+      "DSP.1.03"
+     ],
+     "sources": [
+      "Farnell 2010, '13.1 Simple Signal Arithmetic; Limits', pp. 205-207",
+      "Puckette 2006, 1.3 'Controlling amplitude', pp. 6-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: map a -1 to 1 sine onto 0 to 1, then onto 200 to 2000; code reads the scope's minimum and maximum and checks the target range.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.1.07",
+     "title": "Probing a patch with the scope and analyser",
+     "teaches": "Clicking any cable shows its wave and spectrum, so you can find where a sound changes and test each block alone.",
+     "does": "lab",
+     "requires": [
+      "DSP.1.06",
+      "SYNTH.1.10"
+     ],
+     "sources": [
+      "Puckette 2006, 9.1 'Fourier analysis of periodic signals', pp. 263-265",
+      "Farnell 2010, '6.1 Perception of Spectra; Brightness, Dullness and Spectral Centroid; Resonance, Flatness and Formants', pp. 86-88"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE + C-SPECTRUM + C-SPECTRO: probe four cables in a given patch and match each to its picture; code scores the matches.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.1.08",
+     "title": "Mono and polyphonic patches",
+     "teaches": "A mono patch is one copy of the circuit; a polyphonic patch makes one copy per held note and adds them up, so per-note blocks and shared blocks behave differently.",
+     "does": "read",
+     "requires": [
+      "DSP.1.04",
+      "SYNTH.9.04"
+     ],
+     "sources": [
+      "Puckette 2006, 4.4-4.6 'Polyphony; voice allocation; voice tags', pp. 98-102",
+      "Puckette 2006, 4.7 'Encapsulation in Pd', pp. 102-103"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-PATCH + C-FLOW: play chords into a voice patch and watch copies appear in the flow view; quiz on which blocks should sit inside the voice (C-QUIZ).",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    },
+    {
+     "id": "DSP.1.09",
+     "title": "Grouping blocks into your own block",
+     "teaches": "A group of blocks can be wrapped into one new block with its own inputs, outputs and knobs, so a patch stays readable and parts can be reused.",
+     "does": "synth",
+     "requires": [
+      "DSP.1.06"
+     ],
+     "sources": [
+      "Puckette 2006, 4.7 'Encapsulation in Pd', pp. 102-103",
+      "Farnell 2010, '12.1 Abstractions; Scope and $0', pp. 195-196",
+      "Farnell 2010, '16.8 Implementation: Encapsulation; Internal Control; Interface', pp. 258-259"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH: wrap a level-and-offset pair into a block called 'range', give it two knobs and reuse it three times; code checks the group's inputs and outputs.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.1.10",
+     "title": "Checkpoint: read and fix a patch",
+     "teaches": "Find the faults in small patches: a missing cable, a control signal where audio is needed, an offset that silences a sound.",
+     "does": "quiz",
+     "requires": [
+      "DSP.1.07",
+      "DSP.1.05",
+      "DSP.1.09",
+      "DSP.1.02"
+     ],
+     "sources": [
+      "Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE + C-QUIZ: three broken patches; code checks each fix by measuring the output.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.2",
+   "title": "Numbers that make sound: the phasor and its children",
+   "summary": "Build every classic oscillator from one rising ramp, set its pitch from notes, then hear and tame aliasing.",
+   "interactive": "C-PATCH with a phasor block, maths blocks and a wavetable lookup; C-SCOPE shows the ramp and its child waves on one screen, and C-SPECTRUM marks harmonics and any fold-back in a different colour.",
+   "lessons": [
+    {
+     "id": "DSP.2.01",
+     "title": "The phasor: a ramp that wraps",
+     "teaches": "A phasor counts from 0 to 1 and jumps back, over and over; its speed is the pitch, and almost every oscillator is a phasor fed into something else.",
+     "does": "synth",
+     "requires": [
+      "DSP.1.06",
+      "METHODS.1.07"
+     ],
+     "sources": [
+      "Puckette 2006, 2.1 'The wavetable oscillator', pp. 29-31",
+      "Puckette 2006, 2.6 'Examples' (wavetable oscillator; wavetable lookup in general), pp. 47-50",
+      "Farnell 2010, '13.2 Periodic Functions: Wrapping Ranges; Cosine Function', pp. 211-212"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: patch a phasor at 1 Hz and watch it, then at 110 Hz and hear it; code checks the measured frequency.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.2.02",
+     "title": "Saw from a phasor",
+     "teaches": "Scaling the 0 to 1 ramp to -1 to 1 gives a saw wave; the jump at the wrap makes its full row of harmonics.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.01",
+      "SYNTH.2.14"
+     ],
+     "sources": [
+      "Puckette 2006, 10.1.1 'Sawtooth waves and symmetry', pp. 298-299",
+      "Puckette 2006, 10.3 'Fourier series of the elementary waveforms', pp. 302-307"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE + C-SPECTRUM: build the saw with a multiply and a subtract; code checks the DC offset is near zero and harmonics fall as 1/n.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.2.03",
+     "title": "Square and pulse from a comparison",
+     "teaches": "Comparing the phasor with a threshold gives a pulse; the threshold is the pulse width, and 0.5 is a square.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.02"
+     ],
+     "sources": [
+      "Puckette 2006, 10.2 'Dissecting classical waveforms', pp. 300-302",
+      "Farnell 2010, '10.6 Comparative Objects; Boolean Logical Objects', pp. 178-179"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: sweep the threshold and watch harmonics vanish at simple ratios; quiz on which harmonics drop at width 1/3 (C-QUIZ).",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.2.04",
+     "title": "Triangle from folding the ramp",
+     "teaches": "Taking the distance of the phasor from its middle (an absolute value) and rescaling it gives a triangle, with only odd, fast-falling harmonics.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.02"
+     ],
+     "sources": [
+      "Puckette 2006, 10.3 'Fourier series of the elementary waveforms', pp. 302-307",
+      "Puckette 2006, 10.4.2 'Sneaky triangle waves', p. 309",
+      "Farnell 2010, '13.1 Wave Shaping; Squaring and Roots', pp. 207-210"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: build the triangle from subtract, absolute value and scale; then tilt it toward a saw with a skew knob; code checks symmetry on the scope.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.2.05",
+     "title": "Sine from a phasor and a cosine block",
+     "teaches": "Feeding the phasor into a cosine block (or a sine table) gives a pure tone; the phasor is the position in the cycle and the cosine reads the shape.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.01"
+     ],
+     "sources": [
+      "Puckette 2006, 1.5 'Synthesizing a sinusoid', pp. 8-10",
+      "Puckette 2006, 2.1 'The wavetable oscillator', pp. 29-31",
+      "Farnell 2010, '13.2 Periodic Functions: Wrapping Ranges; Cosine Function', pp. 211-212"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: build the sine and check a single peak on the analyser; code checks for no other partials above -60 dB.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.2.06",
+     "title": "Any shape: reading a table with the phasor",
+     "teaches": "A phasor can read any drawn or recorded shape from a table; this is a wavetable oscillator, and the table's size and interpolation set how clean it sounds.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.05",
+      "SYNTH.2.09"
+     ],
+     "sources": [
+      "Puckette 2006, 2.1 'The wavetable oscillator', pp. 29-31",
+      "Puckette 2006, 2.5 'Interpolation', pp. 43-46",
+      "Bristow-Johnson 1996, 'Wavetable mechanics', pdf pp. 3-10",
+      "Farnell 2010, '18.1 Wavetable Synthesis; 18.2 Practical Wavetables', pp. 277-279"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-CURVE: draw one cycle into a table and play it; switch interpolation off and on and compare by ear (C-ABX).",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 30
+    },
+    {
+     "id": "DSP.2.07",
+     "title": "From note number to frequency",
+     "teaches": "Each semitone multiplies frequency by about 1.06 and each octave doubles it; a note-to-frequency block turns keyboard notes into phasor speeds.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.01",
+      "ACOU.2"
+     ],
+     "sources": [
+      "Puckette 2006, 1.9 'Examples' (conversion between frequency and pitch), p. 22",
+      "Puckette 2006, 1.4 'Frequency', pp. 7-8"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-PIANO: play the keyboard into the patch; code checks that A above middle C reads 440 Hz and an octave up reads 880.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.2.08",
+     "title": "Linear and exponential pitch modulation",
+     "teaches": "Adding hertz to a frequency (linear) sounds different from adding semitones (exponential): the same wobble is wide on low notes and narrow on high ones in hertz, but even in semitones.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.07"
+     ],
+     "sources": [
+      "Puckette 2006, 1.4 'Frequency', pp. 7-8",
+      "Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: apply one LFO both ways across three octaves and compare the spectrogram traces; C-ABX on which vibrato sounds even.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 30
+    },
+    {
+     "id": "DSP.2.09",
+     "title": "Hear aliasing in your own oscillator",
+     "teaches": "A naive saw played high folds harmonics back below the top of the range, making notes that move the wrong way; you can see them on the analyser.",
+     "does": "lab",
+     "requires": [
+      "DSP.2.02",
+      "ACOU.11.03",
+      "SYNTH.11.07"
+     ],
+     "sources": [
+      "Puckette 2006, 10.4 'Predicting and controlling foldover', p. 307",
+      "Puckette 2006, 3.10 'Examples' (sampling and foldover), pp. 78-80",
+      "Stilson and Smith 1996, 'Why simple discrete-time pulse trains are aliased', pdf pp. 1-3"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM + C-SPECTRO: glide your saw upward and mark the partials that go down; code counts fold-back partials above a threshold.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.2.10",
+     "title": "Oversampling: run the oscillator faster, then filter",
+     "teaches": "Running the oscillator at several times the sample rate and low-pass filtering before coming back down pushes most fold-back out of hearing range, at a cost in processing.",
+     "does": "lab",
+     "requires": [
+      "DSP.2.09",
+      "METHODS.1.11"
+     ],
+     "sources": [
+      "Puckette 2006, 10.4.1 'Over-sampling', pp. 307-308",
+      "Välimäki and Huovilainen 2006, 'Digital oscillators', pp. 20-25"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: switch the oversampling block between 1x, 2x, 4x and 8x and read the fold-back level; code plots fold-back against CPU load.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.2.11",
+     "title": "Smoothing the jump: the polyBLEP idea in words",
+     "teaches": "Most aliasing comes from the instant jump; rounding just the samples next to the jump with a small correction removes most of it cheaply. You use a ready-made block; no formula needed.",
+     "does": "read",
+     "requires": [
+      "DSP.2.09"
+     ],
+     "sources": [
+      "Välimäki and Huovilainen 2006, 'Digital oscillators', pp. 20-25",
+      "Stilson and Smith 1996, 'Bandlimited synthesis', pdf pp. 3-4",
+      "Esqueda et al 2017, 'Antialiasing', pp. 195-196",
+      "Puckette 2006, 10.4.3 'Transition splicing', pp. 309-312"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-PATCH + C-SCOPE: zoom into the jump of a naive and a corrected saw; C-ABX at a high note.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.2.12",
+     "title": "A cleaner saw by squaring and slope",
+     "teaches": "Squaring a ramp to make a smooth curve and then taking its slope gives back a saw with much less fold-back, built from three blocks.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.09",
+      "METHODS.1.15"
+     ],
+     "sources": [
+      "Välimäki and Huovilainen 2006, 'Digital oscillators (differentiated parabolic waveform)', pp. 21-22",
+      "Farnell 2010, '13.4 Integration; Differentiation', pp. 215-217"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: build square, difference and scale after the phasor; code compares fold-back level against the naive saw.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.2.13",
+     "title": "Checkpoint: six oscillators from one ramp",
+     "teaches": "Build saw, pulse, triangle, sine, table and a clean saw from one phasor, and name each by ear and on the analyser.",
+     "does": "quiz",
+     "requires": [
+      "DSP.2.03",
+      "DSP.2.04",
+      "DSP.2.06",
+      "DSP.2.10",
+      "DSP.2.12",
+      "DSP.2.08"
+     ],
+     "sources": [
+      "Puckette 2006, 10.3 'Fourier series of the elementary waveforms', pp. 302-307",
+      "Puckette 2006, 10.4 'Predicting and controlling foldover', p. 307"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM + C-QUIZ: blind playback of six oscillators; code scores names and checks your patched versions.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.3",
+   "title": "Shaping the wave with maths",
+   "summary": "Use maths blocks as waveshapers to clip, fold, rectify, crush and bend sound, and learn which shapes add which harmonics.",
+   "interactive": "C-PATCH with a shaper block whose transfer curve is drawn in C-CURVE; the curve, the scope and the analyser update together so the learner sees input level turn into harmonics.",
+   "lessons": [
+    {
+     "id": "DSP.3.01",
+     "title": "The transfer curve: input in, output out",
+     "teaches": "A waveshaper maps each input value to an output value; a straight line changes nothing, and any bend adds harmonics that depend on how hard you drive it.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.05",
+      "METHODS.6.01"
+     ],
+     "sources": [
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-132",
+      "Farnell 2010, '13.1 Wave Shaping; Squaring and Roots', pp. 207-210"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-CURVE + C-SPECTRUM: drive a sine into a drawn curve and watch harmonics appear as the curve bends.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.3.02",
+     "title": "Hard and soft clipping from blocks",
+     "teaches": "A minimum and a maximum block make a hard clip; a smooth curve such as tanh makes a soft one with fewer high harmonics.",
+     "does": "synth",
+     "requires": [
+      "DSP.3.01",
+      "FX.3.05"
+     ],
+     "sources": [
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-132",
+      "Farnell 2010, '13.1 Simple Signal Arithmetic; Limits', pp. 205-207"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: build both clippers and compare the harmonic slope; C-ABX at matched loudness with C-METER.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 30
+    },
+    {
+     "id": "DSP.3.03",
+     "title": "Bias: odd and even harmonics",
+     "teaches": "A symmetrical curve adds odd harmonics only; adding an offset before the curve makes it lopsided and brings in even harmonics, and a high-pass after removes the leftover offset.",
+     "does": "synth",
+     "requires": [
+      "DSP.3.02",
+      "METHODS.6.04"
+     ],
+     "sources": [
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-132",
+      "Puckette 2006, 5.5 'Examples' (waveshaping and difference tones; exponential waveshaping), pp. 138-141"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: add a bias knob before the clipper and watch the second harmonic rise; code checks the DC after the high-pass is near zero.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.3.04",
+     "title": "Rectifying: an octave up from absolute value",
+     "teaches": "Flipping the negative half of a wave upward (absolute value) doubles a sine's pitch and adds even harmonics; half-wave rectifying keeps the fundamental.",
+     "does": "synth",
+     "requires": [
+      "DSP.3.01"
+     ],
+     "sources": [
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-132",
+      "Farnell 2010, '13.1 Wave Shaping; Squaring and Roots', pp. 207-210"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE + C-SPECTRUM: full and half rectify a sine and a bass note; quiz on which one keeps the root (C-QUIZ).",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.3.05",
+     "title": "A wavefolder from blocks",
+     "teaches": "When the signal passes a limit, a folder reflects it back instead of flattening it; more input means more folds and a brighter, moving tone.",
+     "does": "synth",
+     "requires": [
+      "DSP.3.02",
+      "METHODS.6.15"
+     ],
+     "sources": [
+      "Esqueda et al 2017, 'Single folding cell; mixing stages', pp. 192-194",
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: build a fold from compare, subtract and multiply, then chain several; drive with an envelope and watch folds appear.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.3.06",
+     "title": "Taming a folder: filter after, oversample inside",
+     "teaches": "Folding makes sharp corners that alias; oversampling the folder and filtering gently afterward keep it clean.",
+     "does": "lab",
+     "requires": [
+      "DSP.3.05",
+      "DSP.2.10"
+     ],
+     "sources": [
+      "Esqueda et al 2017, 'Antialiasing', pp. 195-196",
+      "Esqueda et al 2017, 'Filtering stage', p. 195"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: compare the folder at 1x and 8x and with and without the gentle low-pass; code reports fold-back level.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.3.07",
+     "title": "Shapers that add one harmonic at a time",
+     "teaches": "Special polynomial curves turn a full-level sine into exactly its second, third or fourth harmonic, so you can mix harmonics by mixing curves.",
+     "does": "synth",
+     "requires": [
+      "DSP.3.01",
+      "METHODS.6.05"
+     ],
+     "sources": [
+      "Farnell 2010, '19.2 Chebyshev Polynomials', pp. 285-289",
+      "Puckette 2006, 5.5 'Examples' (waveshaping and difference tones; exponential waveshaping), pp. 138-141",
+      "Farnell 2010, '13.3 Polynomials; Expressions', pp. 212-213"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: load three curves and blend them; code checks the harmonic you aimed for is the strongest.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.3.08",
+     "title": "A bit crusher built by hand",
+     "teaches": "Multiply, round and divide: rounding to fewer steps adds a gritty, level-dependent noise, and the number of steps is the bit depth.",
+     "does": "synth",
+     "requires": [
+      "DSP.1.06",
+      "FX.3.10",
+      "ACOU.11.04"
+     ],
+     "sources": [
+      "Farnell 2010, '10.7 Constrained Counting; Accumulator; Rounding; Scaling', pp. 179-180"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE: step the scope trace into 16, 8 and 4 levels; C-ABX on a quiet and a loud note.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 30
+    },
+    {
+     "id": "DSP.3.09",
+     "title": "A sample-rate reducer from sample and hold",
+     "teaches": "Holding each value for several samples lowers the effective sample rate and folds high harmonics down into clangy new tones.",
+     "does": "synth",
+     "requires": [
+      "DSP.3.08",
+      "FX.3.11"
+     ],
+     "sources": [
+      "Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74",
+      "Puckette 2006, 3.10 'Examples' (sampling and foldover), pp. 78-80"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRO: drive a hold block from a phasor clock and lower its rate; spot mirrored partials on the spectrogram.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.3.10",
+     "title": "Shaper before or after the filter",
+     "teaches": "Shaping before a filter gives harmonics the filter can trim; shaping after a resonant filter makes the resonance itself distort and growl.",
+     "does": "lab",
+     "requires": [
+      "DSP.3.02",
+      "SYNTH.8.15"
+     ],
+     "sources": [
+      "Puckette 2006, 8.4.1 'Subtractive synthesis', pp. 250-251",
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-132"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-ABX: swap the order of two blocks and hear the difference; C-SPECTRUM side by side.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.3.11",
+     "title": "Checkpoint: name the shaper",
+     "teaches": "Identify clipping, folding, rectifying, bias and crushing from sound, scope and analyser.",
+     "does": "quiz",
+     "requires": [
+      "DSP.3.03",
+      "DSP.3.04",
+      "DSP.3.06",
+      "DSP.3.07",
+      "DSP.3.09",
+      "DSP.3.10"
+     ],
+     "sources": [
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-SCOPE + C-SPECTRUM: eight blind clips; code scores answers.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.4",
+   "title": "Phase tricks: bending the ramp",
+   "summary": "Change the phasor before the wave is read to get phase distortion, sync, phase modulation and feedback FM, all from blocks you already have.",
+   "interactive": "C-PATCH shows the phasor and the bent phasor on two C-SCOPE traces above the output, so the learner sees how bending the read position reshapes the wave.",
+   "lessons": [
+    {
+     "id": "DSP.4.01",
+     "title": "Phase distortion: bending the read speed",
+     "teaches": "Running a sine table fast for part of the cycle and slow for the rest keeps the pitch but sharpens the wave, like a filter sweep with no filter.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.05",
+      "METHODS.6.14"
+     ],
+     "sources": [
+      "Puckette 2006, 6.5 'Examples' (stretched wavetables), p. 172",
+      "Puckette 2006, 6.2 'Pulse trains', pp. 151-156"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-CURVE + C-SCOPE: bend the phasor with a drawn curve before the cosine; sweep the bend with an envelope.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.4.02",
+     "title": "Hard sync: one phasor resets another",
+     "teaches": "When a leader phasor wraps, it resets a follower; the follower's own speed then sets a moving peak in the tone while the pitch stays with the leader.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.01",
+      "SYNTH.8.02"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Oscillator Sync', pp. 88-89",
+      "Puckette 2006, 3.6 'Event detection', pp. 69-71"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE + C-SPECTRUM: patch the reset cable and sweep the follower; watch the peak move on the analyser.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.4.03",
+     "title": "Sync without the hard edge",
+     "teaches": "Resetting only near the follower's zero crossing, or flipping direction instead of resetting, keeps the sync sound with less fizz.",
+     "does": "synth",
+     "requires": [
+      "DSP.4.02",
+      "SYNTH.8.09"
+     ],
+     "sources": [
+      "Puckette 2006, 10.4.3 'Transition splicing', pp. 309-312"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-ABX: compare hard reset, reverse and windowed sync at matched loudness.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.4.04",
+     "title": "Phase modulation: adding a wave to the phasor",
+     "teaches": "Adding a second oscillator to the phasor before the cosine wobbles the read position; at audio speed this makes sidebands, which is how most 'FM' synths work.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.05",
+      "METHODS.2.28"
+     ],
+     "sources": [
+      "Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134",
+      "Puckette 2006, 5.5 'Examples' (phase modulation and FM), pp. 141-143",
+      "Farnell 2010, '20.5 Negative Frequencies; Phase Modulation', pp. 301-303"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: add a modulator to the phasor and raise its depth; code counts sidebands against the expected pattern.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.4.05",
+     "title": "Through-zero FM on the phasor's speed",
+     "teaches": "Modulating the phasor's speed instead of its position also makes sidebands, but drifts in pitch unless the modulator averages to zero; the two routes are compared side by side.",
+     "does": "lab",
+     "requires": [
+      "DSP.4.04",
+      "METHODS.2.02"
+     ],
+     "sources": [
+      "Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134",
+      "Chowning 1973, 'Frequency modulation', pp. 526-527",
+      "Farnell 2010, '20.5 Frequency Modulation', pp. 296-301"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM + C-METER: build both and check pitch stability with a tuner readout.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.4.06",
+     "title": "Ratios and the index as knobs",
+     "teaches": "Locking the modulator to a whole-number ratio of the note keeps it pitched; the depth knob (index) is a brightness control, so an envelope on it makes the tone move.",
+     "does": "synth",
+     "requires": [
+      "DSP.4.04",
+      "DSP.2.07"
+     ],
+     "sources": [
+      "Chowning 1973, 'Frequency modulation', pp. 526-527",
+      "Chowning 1973, 'Dynamic spectra', pp. 529-531"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-PIANO: add ratio and index blocks; play a bell and a bass by changing two numbers.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.4.07",
+     "title": "Feedback FM: a sine that modulates itself",
+     "teaches": "Feeding an oscillator's output back into its own phase turns a sine toward a saw, and past a point into noise; a little smoothing in the loop keeps it steady.",
+     "does": "synth",
+     "requires": [
+      "DSP.4.04",
+      "METHODS.2.25"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Noise, distortion, and feedback!', pp. 150-151",
+      "Puckette 2006, 5.5 'Examples' (phase modulation and FM), pp. 141-143"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE: raise feedback and watch the sine lean into a saw; code marks where the output turns noisy.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.4.08",
+     "title": "Ring and amplitude modulation as multiply",
+     "teaches": "Multiplying two signals gives sum and difference tones (ring modulation); adding an offset first keeps the original too (amplitude modulation).",
+     "does": "synth",
+     "requires": [
+      "DSP.1.06",
+      "SYNTH.8.05"
+     ],
+     "sources": [
+      "Puckette 2006, 5.2 'Multiplying audio signals', pp. 122-126",
+      "Puckette 2006, 5.5 'Examples' (ring modulation and spectra; octave divider), pp. 134-138",
+      "Farnell 2010, '20.1 Amplitude Modulation', pp. 291-293"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: multiply two sines, then add an offset; code checks the sideband positions.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.4.09",
+     "title": "A formant you can place: windowed sync",
+     "teaches": "Multiplying a fast sine by a window shape that restarts every cycle puts a peak where you choose, a simple way to build vowel-like tones.",
+     "does": "synth",
+     "requires": [
+      "DSP.4.02",
+      "DSP.4.08",
+      "METHODS.7.03"
+     ],
+     "sources": [
+      "Puckette 2006, 6.1 'Carrier/modulator model', pp. 148-151",
+      "Puckette 2006, 6.4 'Phase-aligned formant (PAF) generator', pp. 158-164"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: build a windowed carrier; drag the formant knob and watch the peak move while the pitch stays.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.4.10",
+     "title": "Checkpoint: phase tricks by ear",
+     "teaches": "Tell phase distortion, sync, phase modulation, feedback and ring modulation apart, and rebuild one from a target.",
+     "does": "quiz",
+     "requires": [
+      "DSP.4.01",
+      "DSP.4.03",
+      "DSP.4.05",
+      "DSP.4.06",
+      "DSP.4.07",
+      "DSP.4.09"
+     ],
+     "sources": [
+      "Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134",
+      "Puckette 2006, 5.2 'Multiplying audio signals', pp. 122-126"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-MATCH + C-PATCH: identify five clips, then match one by patching; code scores spectrum distance.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.5",
+   "title": "Modulation from blocks",
+   "summary": "Build envelopes, LFOs, slew, sample and hold, random and chaos sources, logic, clocks and counters, then sequencers, and route them anywhere.",
+   "interactive": "C-PATCH with control and gate blocks; every modulation cable has a mini scope so the learner sees the shape moving while hearing what it does. C-CURVE draws custom shapes.",
+   "lessons": [
+    {
+     "id": "DSP.5.01",
+     "title": "An envelope from ramps",
+     "teaches": "An envelope is a set of ramps started by a gate: rise on note-on, settle, then fall on note-off; you build it from a line block and the gate.",
+     "does": "synth",
+     "requires": [
+      "DSP.1.05",
+      "SYNTH.4.01"
+     ],
+     "sources": [
+      "Puckette 2006, 4.1 'Envelope generators', pp. 89-91",
+      "Puckette 2006, 4.8 'Examples' (ADSR envelope generator; transfer functions for amplitude control), pp. 103-107",
+      "Pejrolo and Metcalfe 2017, 'Envelope generators', pp. 71-73"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE + C-PIANO: build an attack-decay-sustain-release from ramp blocks; code checks the timing on the scope.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.5.02",
+     "title": "Curved envelopes by squaring",
+     "teaches": "Squaring or raising a straight ramp to a power bends it into the curved shapes ears expect for fades and pitch drops.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.01",
+      "SYNTH.4.08"
+     ],
+     "sources": [
+      "Puckette 2006, 4.2 'Linear and curved amplitude shapes', pp. 92-94",
+      "Farnell 2010, '13.1 Curved Envelopes', pp. 210-211"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-CURVE + C-ABX: compare straight and squared fades.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 30
+    },
+    {
+     "id": "DSP.5.03",
+     "title": "LFOs are slow oscillators",
+     "teaches": "Any oscillator from unit 2, slowed down below hearing, is an LFO; scale and offset map it onto a knob's useful range.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.01",
+      "DSP.1.06",
+      "SYNTH.5.01"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70",
+      "Farnell 2010, '14.3 Event-Synchronised LFO; List Sequencer; Textfile Control', pp. 229-232"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: feed a slow phasor-made triangle to a filter knob through a range block.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.5.04",
+     "title": "Slew: smoothing a jump into a glide",
+     "teaches": "A slew block lets a value move only so fast, turning steps into glides; it is also a one-pole low-pass on a control signal.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.03",
+      "SYNTH.11.04"
+     ],
+     "sources": [
+      "Farnell 2010, '10.7 Delay Cascade; Last Float and Averages; Running Maximum; Float Low Pass', pp. 182-183",
+      "Puckette 2006, 8.3.1 'One-pole low-pass filter', pp. 236-237"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: slew a stepped LFO and a pitch; set rise and fall separately.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.5.05",
+     "title": "Sample and hold",
+     "teaches": "A sample-and-hold block grabs its input on each trigger and holds it, turning noise into random steps or a slow wave into a staircase.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.03",
+      "SYNTH.5.07"
+     ],
+     "sources": [
+      "Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: sample noise with a clock and slew the result for random glides.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.5.06",
+     "title": "Random sources: noise, drift and weighted chance",
+     "teaches": "White noise, slowly smoothed random values and weighted random choices give movement that never repeats exactly.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.05",
+      "SYNTH.2.04"
+     ],
+     "sources": [
+      "Farnell 2010, '10.6 Arithmetic, Trigonometric and Random Number Objects', pp. 177-178",
+      "Pejrolo and Metcalfe 2017, 'Noise', pp. 57-59",
+      "Farnell 2010, '57 R2D2: Analysis; Model; Random Line Slides', pp. 635-636"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: compare white, filtered and stepped-and-slewed random; code checks each source's spread.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.5.07",
+     "title": "Gates and logic: and, or, compare",
+     "teaches": "Comparing a signal with a threshold makes a gate; and, or and not blocks combine gates into rhythms and conditions.",
+     "does": "synth",
+     "requires": [
+      "DSP.1.04"
+     ],
+     "sources": [
+      "Farnell 2010, '10.6 Comparative Objects; Boolean Logical Objects', pp. 178-179",
+      "Puckette 2006, 3.6 'Event detection', pp. 69-71"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: make a gate from an LFO crossing a threshold, then combine two with 'and'; quiz on the resulting rhythm (C-QUIZ).",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.5.08",
+     "title": "Clocks and dividers",
+     "teaches": "A clock is a phasor turned into ticks; counting ticks and resetting every N divides it into slower clocks for bars and phrases.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.07",
+      "DSP.2.01",
+      "RHYTHM.1"
+     ],
+     "sources": [
+      "Farnell 2010, '14.3 Timebase; Select Sequencer; Partitioning Time; Dividing Time', pp. 227-229",
+      "Farnell 2010, '10.7 Constrained Counting; Accumulator; Rounding; Scaling', pp. 179-180"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-GRID: drive a drum grid from your own clock and two dividers; code checks the divided rates.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.5.09",
+     "title": "A sequencer from a counter and a table",
+     "teaches": "A counter stepping through a table of values is a step sequencer; the table can hold pitches, filter amounts or anything else.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.08",
+      "SYNTH.5.08"
+     ],
+     "sources": [
+      "Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74",
+      "Puckette 2006, 3.10 'Examples' (analog-style sequencer; MIDI-style synthesizer), pp. 83-85",
+      "Pejrolo and Metcalfe 2017, 'Pattern sequencer', p. 88"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-PIANO: fill an 8-step table and clock it into your oscillator's pitch; code checks the notes played.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.5.10",
+     "title": "Uneven loops: two sequences of different length",
+     "teaches": "Running a 5-step and a 7-step sequence from one clock makes a pattern that takes 35 steps to repeat; probability gates add variation.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.09",
+      "RHYTHM.9"
+     ],
+     "sources": [
+      "Farnell 2010, '14.3 Event-Synchronised LFO; List Sequencer; Textfile Control', pp. 229-232",
+      "Farnell 2010, '10.6 Arithmetic, Trigonometric and Random Number Objects', pp. 177-178"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-GRID: modulate pitch with one counter and filter with another; code shows when they realign.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.5.11",
+     "title": "Modulating the modulators",
+     "teaches": "Cables can modulate another modulator's rate or depth, so one slow source can bring a fast wobble in and out.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.03",
+      "SYNTH.6.06"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87",
+      "Puckette 2006, 3.8 'Operations on control streams', pp. 74-77"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE: LFO on LFO rate and depth; C-SPECTRO shows the moving pattern.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.5.12",
+     "title": "A sound's own level as a modulator",
+     "teaches": "Following the level of an audio signal gives a control signal you can send anywhere, such as opening a filter when a drum hits.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.04",
+      "SYNTH.6.11"
+     ],
+     "sources": [
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254",
+      "Puckette 2006, 8.5 'Examples' (envelope followers), pp. 257-258"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: rectify and smooth a drum loop and use it to drive a filter; adjust smoothing and hear the change.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.5.13",
+     "title": "Quantising pitch to a scale",
+     "teaches": "Rounding a random or slow control to the nearest note of a scale turns wandering values into melodies.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.06",
+      "DSP.2.07",
+      "THEORY.3"
+     ],
+     "sources": [
+      "Farnell 2010, '10.7 Constrained Counting; Accumulator; Rounding; Scaling', pp. 179-180",
+      "Puckette 2006, 1.9 'Examples' (conversion between frequency and pitch), p. 22"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-PIANO: feed slewed random into a scale-rounding block; code checks every played note is in the chosen scale.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.5.14",
+     "title": "Project: a patch that plays itself for a minute",
+     "teaches": "Combine clock, counters, random and envelopes into a short evolving loop with no keyboard input.",
+     "does": "project",
+     "requires": [
+      "DSP.5.09",
+      "DSP.5.10",
+      "DSP.5.11",
+      "DSP.5.12",
+      "DSP.5.13",
+      "DSP.5.02"
+     ],
+     "sources": [
+      "Farnell 2010, '14.3 Timebase; Select Sequencer; Partitioning Time; Dividing Time', pp. 227-229",
+      "Farnell 2010, '14.3 Event-Synchronised LFO; List Sequencer; Textfile Control', pp. 229-232",
+      "Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-PATCH + C-SPECTRO: brief with a checklist; code checks the patch runs for 60 s without clipping or silence, and the learner judges whether it stays interesting.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "DSP.6",
+   "title": "Delays as building blocks",
+   "summary": "From the one-sample delay to combs, chorus, flanger, the plucked string and feedback networks: the delay line is the most useful block in the patcher.",
+   "interactive": "C-PATCH with delay-write and delay-read blocks, a feedback cable that turns red above a safe gain, and C-SPECTRUM showing comb teeth as they form.",
+   "lessons": [
+    {
+     "id": "DSP.6.01",
+     "title": "The one-sample delay",
+     "teaches": "Delaying by one sample and adding or subtracting gives the simplest low-pass and high-pass; this one block is the seed of every filter.",
+     "does": "synth",
+     "requires": [
+      "DSP.1.06",
+      "ACOU.4.11"
+     ],
+     "sources": [
+      "Puckette 2006, 8.2 'Elementary filters', pp. 229-235",
+      "Farnell 2010, '13.4 Delay; Phase Cancellation', pp. 213-215"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: add a signal to itself one sample late, then subtract; read the two frequency curves.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.6.02",
+     "title": "A delay line: write here, read later",
+     "teaches": "A delay line records the signal into a loop of memory and reads it back a set time later; read and write are separate blocks.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.01",
+      "FX.4.01"
+     ],
+     "sources": [
+      "Puckette 2006, 7.10 'Examples' (fixed, noninterpolating delay line; recirculating comb filter), pp. 208-209",
+      "Puckette 2006, 7.3 'Delay networks', pp. 180-184"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: delay a click by 250 ms and see two clicks.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.6.03",
+     "title": "Short delays make combs",
+     "teaches": "Adding a copy delayed by a few milliseconds cuts evenly spaced notches; feeding it back makes evenly spaced peaks that sound like a pitch.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.02",
+      "FX.4.12",
+      "FX.4.13"
+     ],
+     "sources": [
+      "Puckette 2006, 7.3 'Delay networks', pp. 180-184",
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189",
+      "Puckette 2006, 7.10 'Examples' (fixed, noninterpolating delay line; recirculating comb filter), pp. 208-209"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: set the delay by note number so the comb is tuned; code checks the comb peak at the note.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.6.04",
+     "title": "Feedback without blowing up",
+     "teaches": "Feedback gain below one dies away, at one rings forever, above one grows until it clips; a clip or soft shaper inside the loop keeps it safe.",
+     "does": "lab",
+     "requires": [
+      "DSP.6.03",
+      "FX.4.04"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189",
+      "Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-METER: raise feedback past one with and without a clip in the loop; the limiter stays on and code logs peak level.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.6.05",
+     "title": "Something in the loop",
+     "teaches": "A filter, shaper or pitch-shifter inside a feedback loop acts again on every pass, so echoes darken, dirty or climb.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.04",
+      "FX.4.22"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189",
+      "Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: put a low-pass, then a fold, then both in the loop; watch each echo change.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.6.06",
+     "title": "Moving the read point: fractional delay",
+     "teaches": "A delay time that moves smoothly needs to read between samples, using interpolation; moving it bends the pitch of what passes through.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.02",
+      "FX.4.18"
+     ],
+     "sources": [
+      "Puckette 2006, 7.7 'Variable and fractional shifts', pp. 196-201",
+      "Puckette 2006, 7.8 'Fidelity of interpolating delay lines', pp. 201-202",
+      "Puckette 2006, 2.5 'Interpolation', pp. 43-46"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: sweep the delay time with and without interpolation; C-ABX on the zipper.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 30
+    },
+    {
+     "id": "DSP.6.07",
+     "title": "Chorus from a wobbling delay",
+     "teaches": "A slow LFO moving a delay of about 10 to 30 ms, mixed with the dry signal, gives chorus; two LFOs out of step widen it to stereo.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.06",
+      "DSP.5.03",
+      "FX.6.02"
+     ],
+     "sources": [
+      "Farnell 2010, '14.4 Effects: Stereo Chorus/Flanger; Simple Reverberation', pp. 232-235",
+      "Puckette 2006, 7.9 'Pitch shifting', pp. 202-208"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRO: build mono, then stereo chorus; code checks the delay range stays in the chorus zone.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.6.08",
+     "title": "Flanger: a moving comb with feedback",
+     "teaches": "Shorter moving delays (under about 10 ms) sweep a comb up and down; feedback deepens the peaks into the familiar jet sound.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.07",
+      "DSP.6.03",
+      "FX.6.04"
+     ],
+     "sources": [
+      "Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211",
+      "Farnell 2010, '14.4 Effects: Stereo Chorus/Flanger; Simple Reverberation', pp. 232-235",
+      "Snoman 2009, ch. 2 'Phasers and flangers', pp. 54-55"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: turn your chorus into a flanger with two knobs; watch the moving comb.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.6.09",
+     "title": "Karplus-Strong: a pluck from a burst and a loop",
+     "teaches": "A short noise burst into a tuned delay loop with gentle averaging in the feedback becomes a plucked string; loop length sets pitch and averaging sets decay.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.03",
+      "DSP.6.01",
+      "MODEL.2.03"
+     ],
+     "sources": [
+      "Karplus and Strong 1983, 'Plucked-String Algorithm', pp. 44-45",
+      "Karjalainen et al 1998, 'single delay-loop (SDL) model; figures 2-3', pdf pp. 2-5",
+      "Välimäki et al 2006, §9.4 'The Karplus-Strong algorithm', pp. 53"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-PIANO + C-SCOPE: build the string, then play it; code checks the pitch against the keyboard.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.6.10",
+     "title": "Tuning the string: fractional loop length",
+     "teaches": "A loop of whole samples can only hit some pitches; a small all-pass or interpolation block makes up the fraction so high notes stay in tune.",
+     "does": "lab",
+     "requires": [
+      "DSP.6.09",
+      "DSP.6.06",
+      "MODEL.2.06"
+     ],
+     "sources": [
+      "Karjalainen et al 1998, 'fractional delay filter', pdf pp. 5-7",
+      "Karplus and Strong 1983, 'Modifications in the Basic Algorithm', pp. 46-48"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-PIANO: play a high scale with and without the tuning block; code reports cents error per note.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.6.11",
+     "title": "A diffuser: all-passes in a chain",
+     "teaches": "An all-pass delay passes every frequency at the same level but smears it in time; a few in series turn a click into a short wash.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.03",
+      "FX.4.23"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.11 'All-pass filters', p. 249",
+      "Dattorro 1997, 1.3 'Discussion of the reverberator' (all-pass diffusers), pp. 663-664",
+      "Puckette 2006, 8.5 'Examples' (making and using all-pass filters), p. 261"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE + C-SPECTRUM: chain four all-passes; see the click spread on the scope while the spectrum stays flat.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.6.12",
+     "title": "Checkpoint: build it from delays",
+     "teaches": "Rebuild a comb, a chorus, a flanger and a pluck from delay blocks to match four targets.",
+     "does": "quiz",
+     "requires": [
+      "DSP.6.05",
+      "DSP.6.08",
+      "DSP.6.10",
+      "DSP.6.11"
+     ],
+     "sources": [
+      "Puckette 2006, 7.3 'Delay networks', pp. 180-184",
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189"
+     ],
+     "status": "sourced",
+     "interaction": "C-MATCH + C-PATCH + C-QUIZ: four targets; code scores match.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.7",
+   "title": "Filters from scratch",
+   "summary": "Build low-pass and high-pass filters by averaging, then the all-pass, the state-variable filter, resonance and self-oscillation, filter FM and a driven ladder.",
+   "interactive": "C-PATCH with delay, multiply and add blocks; C-SPECTRUM runs noise through every filter so its curve is drawn live, and C-CURVE lets the learner drag the cutoff.",
+   "lessons": [
+    {
+     "id": "DSP.7.01",
+     "title": "Averaging is a low-pass filter",
+     "teaches": "Mixing each new sample with some of the last output smooths fast wiggles and keeps slow ones; one knob sets the cutoff.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.01",
+      "METHODS.1.19"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.1 'One-pole low-pass filter', pp. 236-237",
+      "Farnell 2010, '13.4 Filters; User-Friendly Filters', pp. 215"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: build the one-pole low-pass from three blocks; move the coefficient and watch the curve.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.7.02",
+     "title": "High-pass by subtracting the low-pass",
+     "teaches": "Taking the low-passed signal away from the original leaves the highs; the same trick gives a DC blocker that removes offsets.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.01"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.2 'One-pole, one-zero high-pass filter', pp. 237-238",
+      "Farnell 2010, '13.4 Filters; User-Friendly Filters', pp. 215"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: subtract and compare; use it to clean the offset from your biased clipper.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.7.03",
+     "title": "Stacking poles: steeper slopes",
+     "teaches": "Two or four one-pole filters in a row give 12 or 24 dB per octave; they still have no resonance on their own.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.01",
+      "SYNTH.3.04"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.6 'Butterworth filters', pp. 240-243",
+      "Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-229"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: chain one to four stages; code reads the slope.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.7.04",
+     "title": "The all-pass filter, built by hand",
+     "teaches": "Combining a delay with feedforward and feedback of opposite sign gives a filter that passes all frequencies equally but shifts their timing.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.01",
+      "SYNTH.3.15"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.11 'All-pass filters', p. 249",
+      "Puckette 2006, 8.5 'Examples' (making and using all-pass filters), p. 261"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM + C-SCOPE: build it; the spectrum stays flat while the scope shows the shifted wave.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.7.05",
+     "title": "Phaser from all-passes",
+     "teaches": "Mixing a signal with an all-pass chain makes notches; moving the all-passes with an LFO sweeps them, which is a phaser.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.04",
+      "DSP.5.03",
+      "FX.6.07"
+     ],
+     "sources": [
+      "Puckette 2006, 8.5 'Examples' (making and using all-pass filters), p. 261",
+      "Snoman 2009, ch. 2 'Phasers and flangers', pp. 54-55"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: four, then eight stages; count the notches.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.7.06",
+     "title": "The state-variable filter",
+     "teaches": "Two integrators in a loop with feedback give low-pass, band-pass and high-pass outputs at once from one tuned circuit.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.01",
+      "SYNTH.3.03"
+     ],
+     "sources": [
+      "Dattorro 1997, 3 'Chamberlin filter topology', pp. 674-677",
+      "Farnell 2010, '13.4 Integration; Differentiation', pp. 215-217"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: build the loop and probe the three outputs; code checks they cross at the cutoff.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.7.07",
+     "title": "Resonance is feedback around the filter",
+     "teaches": "Feeding the band-pass back more strongly makes a peak at the cutoff; turn it up and the filter rings and gets louder.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.06",
+      "SYNTH.3.16"
+     ],
+     "sources": [
+      "Dattorro 1997, 3.2.3 'Peak gain', p. 678",
+      "Puckette 2006, 8.3.10 'Impulse responses of recirculating filters', pp. 246-249",
+      "Pejrolo and Metcalfe 2017, 'Sound Design 3.1: exploring resonance and self-oscillation using pink noise', pp. 62-64"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM + C-METER: raise resonance on pink noise and watch the peak and the level.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.7.08",
+     "title": "Self-oscillation: a filter that sings",
+     "teaches": "With enough feedback the filter makes a sine at its cutoff with no input; key-track the cutoff and it plays notes.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.07",
+      "DSP.2.07"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Sound Design 3.1: exploring resonance and self-oscillation using pink noise', pp. 62-64",
+      "Dattorro 1997, 2.3 'Resonator', pp. 668-669"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-PIANO: play the self-oscillating filter; code checks tuning across two octaves.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.7.09",
+     "title": "Moving the cutoff fast and safely",
+     "teaches": "A filter whose cutoff jumps can click or blow up; smoothing the cutoff and choosing a stable design keep fast sweeps clean.",
+     "does": "lab",
+     "requires": [
+      "DSP.7.06",
+      "DSP.5.04",
+      "METHODS.1.25"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.9 'Time-varying coefficients', pp. 245-246",
+      "Dattorro 1997, 3 'Chamberlin filter topology', pp. 674-677"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: sweep with a square LFO, then a slewed one; code flags clicks.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.7.10",
+     "title": "Filter FM: audio on the cutoff",
+     "teaches": "Modulating the cutoff at audio rate adds sidebands and grit; with resonance it gives metallic, vocal or snarling tones.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.07",
+      "DSP.4.04"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.9 'Time-varying coefficients', pp. 245-246",
+      "Puckette 2006, 8.4.1 'Subtractive synthesis', pp. 250-251"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRUM: patch the oscillator into the cutoff and raise the depth.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.7.11",
+     "title": "A driven ladder: saturation inside the loop",
+     "teaches": "Four stages with a soft clip in each and feedback from the end give the classic thick low-pass; drive changes the character, not just the level.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.03",
+      "DSP.7.07",
+      "DSP.3.02",
+      "METHODS.1.22"
+     ],
+     "sources": [
+      "Välimäki and Huovilainen 2006, 'Digital Moog filter', pp. 26-28",
+      "Välimäki and Huovilainen 2006, 'Improved Moog filter', pp. 27-28"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM + C-ABX: build it with and without the shapers inside and compare at high resonance.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 30
+    },
+    {
+     "id": "DSP.7.12",
+     "title": "A bank of band-passes",
+     "teaches": "Several band-pass filters in parallel, each with its own centre and level, carve vowels and resonant bodies.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.06",
+      "METHODS.7.08"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.4-8.3.5 'Band-pass filter; peaking and stop-band filter', pp. 239-240",
+      "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: set three bands for an 'ah' and an 'ee'; code compares peak positions with vowel tables.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.7.13",
+     "title": "Checkpoint: filters from scratch",
+     "teaches": "Build a one-pole, a state-variable and a ladder, and name filter types and slopes from the analyser.",
+     "does": "quiz",
+     "requires": [
+      "DSP.7.02",
+      "DSP.7.05",
+      "DSP.7.08",
+      "DSP.7.09",
+      "DSP.7.10",
+      "DSP.7.11",
+      "DSP.7.12"
+     ],
+     "sources": [
+      "Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-229"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-SPECTRUM + C-PATCH: six curves to name and one filter to build; code scores.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.8",
+   "title": "Dynamics from blocks",
+   "summary": "Build an envelope follower, then a compressor, gate, ducker and transient shaper from it.",
+   "interactive": "C-PATCH with a level detector, a gain-computer drawn in C-CURVE and a gain block; C-METER shows input, output and gain reduction over time.",
+   "lessons": [
+    {
+     "id": "DSP.8.01",
+     "title": "The level detector",
+     "teaches": "Rectify, then smooth with separate attack and release: this follower tracks a signal's level and is the heart of every dynamics processor.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.12",
+      "FX.2.02"
+     ],
+     "sources": [
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254",
+      "Puckette 2006, 8.5 'Examples' (envelope followers), pp. 257-258"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: build it and overlay its output on the drum waveform; code checks attack and release times.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.8.02",
+     "title": "A compressor from a detector and a curve",
+     "teaches": "Turn the detected level into decibels, apply a threshold and ratio curve, and use the result to turn the signal down.",
+     "does": "synth",
+     "requires": [
+      "DSP.8.01",
+      "FX.2.05"
+     ],
+     "sources": [
+      "Puckette 2006, 9.4.1 'Narrow-band companding', pp. 276-278",
+      "Snoman 2009, ch. 2 'Compression theory', pp. 31-35",
+      "Puckette 2006, 1.2 'Units of amplitude', pp. 4-6"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-CURVE + C-METER: draw the transfer curve; code compares your compressor with the built-in one on a test loop.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.8.03",
+     "title": "Knee, make-up and peak versus average",
+     "teaches": "Rounding the curve's corner, adding gain back and choosing a fast peak or slow average detector change how obvious the compression is.",
+     "does": "lab",
+     "requires": [
+      "DSP.8.02",
+      "FX.2.11",
+      "FX.2.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 2 'Compression theory', pp. 31-35",
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-ABX + C-METER: switch each option and judge; code shows the gain trace.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.8.04",
+     "title": "A gate with hysteresis",
+     "teaches": "A gate closes below a threshold; two thresholds (open high, close lower) and a hold time stop it chattering.",
+     "does": "synth",
+     "requires": [
+      "DSP.8.01",
+      "DSP.5.07",
+      "FX.2.24"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 2 'Noise gates', pp. 48-50",
+      "Puckette 2006, 3.6 'Event detection', pp. 69-71"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE: gate a noisy drum loop; code counts open-close flips with and without hysteresis.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.8.05",
+     "title": "Ducking from another signal",
+     "teaches": "Feeding the detector from a kick instead of the bass makes the bass dip on every kick; the same patch pumps pads and delays.",
+     "does": "synth",
+     "requires": [
+      "DSP.8.02",
+      "FX.2.29"
+     ],
+     "sources": [
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254",
+      "Snoman 2009, ch. 2 'Compression theory', pp. 31-35"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-METER: key a bass from a kick; code checks the dip lines up with each kick.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.8.06",
+     "title": "A transient shaper from two followers",
+     "teaches": "A fast follower minus a slow one is large only at the start of a hit; using that difference as gain boosts or softens attacks.",
+     "does": "synth",
+     "requires": [
+      "DSP.8.01",
+      "FX.2.27"
+     ],
+     "sources": [
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE: overlay fast, slow and difference; turn attack up and down on a drum loop.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.8.07",
+     "title": "Multiband: split, process, sum",
+     "teaches": "Splitting with low-pass and high-pass filters that add back to the original lets each band be compressed or distorted on its own.",
+     "does": "synth",
+     "requires": [
+      "DSP.8.02",
+      "DSP.7.02",
+      "FX.2.32"
+     ],
+     "sources": [
+      "Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-229",
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRUM: build a two-band split, check the sum is flat, then compress only the top.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.8.08",
+     "title": "Look-ahead: delay the audio, not the detector",
+     "teaches": "Delaying the audio a few milliseconds while the detector hears it early lets a limiter act before the peak arrives.",
+     "does": "lab",
+     "requires": [
+      "DSP.8.02",
+      "DSP.6.02",
+      "FX.2.20"
+     ],
+     "sources": [
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254",
+      "Puckette 2006, 7.3 'Delay networks', pp. 180-184"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-METER: build a look-ahead limiter; code checks no sample passes the ceiling.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.8.09",
+     "title": "Checkpoint: dynamics built by hand",
+     "teaches": "Rebuild a compressor, a gate and a ducker to match three processed loops.",
+     "does": "quiz",
+     "requires": [
+      "DSP.8.03",
+      "DSP.8.04",
+      "DSP.8.05",
+      "DSP.8.06",
+      "DSP.8.07",
+      "DSP.8.08"
+     ],
+     "sources": [
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254"
+     ],
+     "status": "partly",
+     "interaction": "C-MATCH + C-PATCH + C-QUIZ: three targets; code compares gain traces.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.9",
+   "title": "Space: reverbs from blocks",
+   "summary": "Build a plate reverb after Dattorro, a feedback-delay-network reverb, and shimmer and freeze effects.",
+   "interactive": "C-PATCH with a reverb template that is filled in block by block; C-SCOPE shows the impulse response growing denser, C-SPECTRO shows the tail's colour.",
+   "lessons": [
+    {
+     "id": "DSP.9.01",
+     "title": "Combs and all-passes: the first reverbs",
+     "teaches": "Parallel feedback combs make a decaying tail and all-passes in series thicken it; the result is metallic until the parts are chosen with care.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.03",
+      "DSP.6.11",
+      "FX.5.10"
+     ],
+     "sources": [
+      "Puckette 2006, 7.6 'Artificial reverberation', pp. 193-196",
+      "Farnell 2010, '14.4 Effects: Stereo Chorus/Flanger; Simple Reverberation', pp. 232-235"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: build four combs and two all-passes; listen to a click and hear the ringing.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.9.02",
+     "title": "Plate reverb, part 1: input diffusion",
+     "teaches": "A short pre-delay, a gentle low-pass and four all-passes smear the input before it reaches the loop.",
+     "does": "synth",
+     "requires": [
+      "DSP.9.01",
+      "FX.5.11"
+     ],
+     "sources": [
+      "Dattorro 1997, 1 'Reverberation' (figure 1), pp. 660-663",
+      "Dattorro 1997, 1.3 'Discussion of the reverberator' (all-pass diffusers), pp. 663-664"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-FLOW: build the input section following the diagram; code checks the impulse density.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.9.03",
+     "title": "Plate reverb, part 2: the tank",
+     "teaches": "Two cross-fed delay loops, each with an all-pass, a damping filter and a decay gain, trap the sound; taps from inside give the output.",
+     "does": "synth",
+     "requires": [
+      "DSP.9.02",
+      "FX.5.13"
+     ],
+     "sources": [
+      "Dattorro 1997, 1 'Reverberation' (figure 1), pp. 660-663",
+      "Dattorro 1997, 1.3 'Discussion of the reverberator' (all-pass diffusers), pp. 663-664"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE + C-SPECTRO: finish the tank and set decay and damping; code measures the decay time.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.9.04",
+     "title": "Plate reverb, part 3: a slow wobble in the tank",
+     "teaches": "Slowly moving two delays in the tank breaks up ringing notes and makes the tail smoother.",
+     "does": "synth",
+     "requires": [
+      "DSP.9.03",
+      "DSP.6.06",
+      "FX.5.15"
+     ],
+     "sources": [
+      "Dattorro 1997, 1.3.7 'Delay modulation', p. 665"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-ABX: switch modulation on and off on a sustained note.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.9.05",
+     "title": "A feedback delay network",
+     "teaches": "Several delays whose outputs are mixed back into all inputs through a balanced mixing block give a dense, even tail that is easy to control.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.03",
+      "DSP.6.04"
+     ],
+     "sources": [
+      "Puckette 2006, 7.5 'Power conservation and complex delay networks', pp. 189-193",
+      "Puckette 2006, 7.6 'Artificial reverberation', pp. 193-196",
+      "Puckette 2006, 7.6.1 'Controlling reverberators', pp. 196-197"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: build a four-delay network with a mixing block; code checks the loop keeps its energy when decay is set to one.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.9.06",
+     "title": "Decay time and damping per band",
+     "teaches": "A filter in each loop makes highs die sooner than lows, the way real rooms do; separate decay controls set the colour of the tail.",
+     "does": "lab",
+     "requires": [
+      "DSP.9.05",
+      "FX.5.07"
+     ],
+     "sources": [
+      "Puckette 2006, 7.6.1 'Controlling reverberators', pp. 196-197",
+      "Dattorro 1997, 1 'Reverberation' (figure 1), pp. 660-663"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRO: set bright and dark tails and read the decay per band.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.9.07",
+     "title": "Freeze: an endless tail",
+     "teaches": "Setting the loop gain to one and stopping new input holds the tail forever; it becomes a pad from any sound.",
+     "does": "synth",
+     "requires": [
+      "DSP.9.05",
+      "FX.5.19"
+     ],
+     "sources": [
+      "Puckette 2006, 7.5 'Power conservation and complex delay networks', pp. 189-193"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-METER: freeze a chord and check the level stays steady for 30 s.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.9.08",
+     "title": "Shimmer: a pitch shifter inside the loop",
+     "teaches": "Putting an octave-up shifter in the reverb loop makes each pass rise, so the tail climbs into a bright halo.",
+     "does": "synth",
+     "requires": [
+      "DSP.9.05",
+      "DSP.6.05",
+      "FX.8.02"
+     ],
+     "sources": [
+      "Puckette 2006, 7.9 'Pitch shifting', pp. 202-208",
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: add the shifter in the loop and watch octaves stack; keep a low-pass in the loop to tame it.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.9.09",
+     "title": "Project: your own reverb",
+     "teaches": "Design a reverb with its own character, for example dark and huge or short and metallic, and use it on a bass-music loop.",
+     "does": "project",
+     "requires": [
+      "DSP.9.04",
+      "DSP.9.06",
+      "DSP.9.07",
+      "DSP.9.08"
+     ],
+     "sources": [
+      "Dattorro 1997, 1 'Reverberation' (figure 1), pp. 660-663",
+      "Puckette 2006, 7.6 'Artificial reverberation', pp. 193-196"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-PATCH + C-METER: code checks decay time, stability and no clipping; the learner judges the character.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "DSP.10",
+   "title": "Pitch and time",
+   "summary": "Build a pitch shifter from two delay lines, a granular engine from a buffer and windows, ring and frequency shifting.",
+   "interactive": "C-PATCH with buffer, window and grain blocks; C-GRAIN shows grains on the source wave while C-SPECTRO shows the pitch moving.",
+   "lessons": [
+    {
+     "id": "DSP.10.01",
+     "title": "A moving delay changes pitch",
+     "teaches": "When the delay time grows, the output plays slower and lower; when it shrinks, faster and higher; a sawtooth on the delay time gives a steady shift until it jumps back.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.06",
+      "FX.4.17"
+     ],
+     "sources": [
+      "Puckette 2006, 7.9 'Pitch shifting', pp. 202-208",
+      "Puckette 2006, 7.7 'Variable and fractional shifts', pp. 196-201"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE + C-SPECTRUM: drive the delay time with a slow ramp; code reads the shifted pitch.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.10.02",
+     "title": "A pitch shifter from two delays and two windows",
+     "teaches": "Two ramped delays half a cycle apart, each faded in and out by a window, cover each other's jumps and give a smooth shift.",
+     "does": "synth",
+     "requires": [
+      "DSP.10.01",
+      "FX.8.02"
+     ],
+     "sources": [
+      "Puckette 2006, 7.9 'Pitch shifting', pp. 202-208",
+      "Puckette 2006, 7.10 'Examples' (reverberator; pitch shifter), pp. 218-220"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: build both taps and the crossfade; code checks the shift in semitones.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.10.03",
+     "title": "Window size: flutter against echo",
+     "teaches": "Short windows give a buzzy flutter; long ones give audible echoes; the right size depends on the sound.",
+     "does": "lab",
+     "requires": [
+      "DSP.10.02",
+      "FX.8.03"
+     ],
+     "sources": [
+      "Puckette 2006, 7.9 'Pitch shifting', pp. 202-208"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-ABX: try three window sizes on voice and bass.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.10.04",
+     "title": "Recording into a buffer and reading it back",
+     "teaches": "A buffer block records sound; a phasor can read it at any speed or direction, which is a sampler built by hand.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.06",
+      "SAMPLE.2"
+     ],
+     "sources": [
+      "Puckette 2006, 2.2 'Sampling', pp. 32-35",
+      "Puckette 2006, 2.6 'Examples' (looping samplers; overlapping sample looper), pp. 52-57"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: record a phrase, then read it back at half speed and backwards.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.10.05",
+     "title": "A grain: a window times a slice",
+     "teaches": "Multiplying a short slice of buffer by a smooth window gives one grain; many overlapping grains make a cloud.",
+     "does": "synth",
+     "requires": [
+      "DSP.10.04",
+      "GRAIN.3.01"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Anatomy of a Grain', pp. 87-90",
+      "Roads 2001, Microsound, ch. 3, 'The Grain Generator', pp. 90-91",
+      "Farnell 2010, '21.1 Granular Synthesis: A Grain Generator', pp. 305-307"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-GRAIN + C-SCOPE: build one grain voice, then four overlapping voices.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.10.06",
+     "title": "Granular engine: position, size, density, spray",
+     "teaches": "A clock sets density, a slewed random sets position spray and each grain's speed sets its pitch, so time and pitch can be changed separately.",
+     "does": "synth",
+     "requires": [
+      "DSP.10.05",
+      "DSP.5.06",
+      "DSP.5.08",
+      "GRAIN.3.21"
+     ],
+     "sources": [
+      "Roads 2001, 5 'Granulation from sound files with asynchronous playback', pp. 188-191",
+      "Farnell 2010, '21.1 A Granular Texture Source', pp. 310-312",
+      "Farnell 2010, '21.2 Time and Pitch Alteration', pp. 312-313"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-GRAIN + C-SPECTRO: freeze a moment of a vocal and spread it; code checks grain rate and overlap.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.10.07",
+     "title": "Ring modulation as an effect",
+     "teaches": "Multiplying any sound by a sine makes sum and difference tones that ignore the harmony, giving bell, robot or metallic colours.",
+     "does": "synth",
+     "requires": [
+      "DSP.4.08",
+      "FX.6.12"
+     ],
+     "sources": [
+      "Puckette 2006, 5.2 'Multiplying audio signals', pp. 122-126",
+      "Puckette 2006, 6.3 'Movable ring modulation', pp. 156-158",
+      "Pejrolo and Metcalfe 2017, 'Ring Modulation', pp. 84-85"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: ring-modulate a bass with a tuned and a fixed sine; compare.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.10.08",
+     "title": "Frequency shifting in words",
+     "teaches": "A frequency shifter moves every partial up by the same number of hertz, which breaks harmonic ratios; it is built from two ring modulators fed by signals a quarter-cycle apart.",
+     "does": "read",
+     "requires": [
+      "DSP.10.07",
+      "FX.8.09"
+     ],
+     "sources": [
+      "Puckette 2006, 8.4.3 'Single sideband modulation', pp. 254-255",
+      "Puckette 2006, 8.5 'Examples' (single sideband modulation), pp. 259-260",
+      "Farnell 2010, '20.4 Single Sideband Modulation', pp. 295-296"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-PATCH + C-SPECTRUM: use a ready-made shifter block; see why the partials stop lining up.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    },
+    {
+     "id": "DSP.10.09",
+     "title": "Checkpoint: pitch, time or frequency?",
+     "teaches": "Tell pitch shifting, time-stretching, granular freezing, ring modulation and frequency shifting apart and rebuild one.",
+     "does": "quiz",
+     "requires": [
+      "DSP.10.03",
+      "DSP.10.06",
+      "DSP.10.08"
+     ],
+     "sources": [
+      "Puckette 2006, 7.9 'Pitch shifting', pp. 202-208",
+      "Roads 2001, 5 'Pitch shifting on a micro time scale', pp. 195-198"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-SPECTRO + C-MATCH: five clips and one rebuild; code scores.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.11",
+   "title": "Spectral: working on the frequencies",
+   "summary": "See the FFT as pictures, then freeze, blur, filter and gate a sound in the frequency domain, and build a vocoder from a filter bank.",
+   "interactive": "C-PATCH with a spectral frame block that turns a stream into frames of bins and back; C-SPECTRO shows the bins the learner is editing.",
+   "lessons": [
+    {
+     "id": "DSP.11.01",
+     "title": "The FFT in pictures",
+     "teaches": "The FFT measures how much of each frequency is in a short window; doing it again and again gives the spectrogram, and the inverse turns bins back into sound.",
+     "does": "read",
+     "requires": [
+      "ACOU.11.11",
+      "GRAIN.6.04"
+     ],
+     "sources": [
+      "Puckette 2006, 9.3 'Fourier analysis of non-periodic signals', pp. 269-274",
+      "Puckette 2006, 9.4 'Fourier analysis and reconstruction of audio signals', pp. 274-276",
+      "Puckette 2006, 9.7 'Examples' (Fourier analysis and resynthesis in Pd), pp. 286-291"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SPECTRO + C-PATCH: pass a sound through analysis and resynthesis unchanged and null-test it.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    },
+    {
+     "id": "DSP.11.02",
+     "title": "Window size: sharp in time or sharp in pitch",
+     "teaches": "Long windows separate close pitches but smear attacks; short windows keep attacks but blur pitch.",
+     "does": "lab",
+     "requires": [
+      "DSP.11.01",
+      "GRAIN.6.06"
+     ],
+     "sources": [
+      "Puckette 2006, 9.3 'Fourier analysis of non-periodic signals', pp. 269-274",
+      "Puckette 2006, 9.4 'Fourier analysis and reconstruction of audio signals', pp. 274-276"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-PATCH + C-ABX: change the window and listen to a drum and a chord.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.11.03",
+     "title": "Spectral filtering: draw the curve",
+     "teaches": "Multiplying each bin by a drawn gain gives any EQ curve, including impossible brick-wall ones.",
+     "does": "synth",
+     "requires": [
+      "DSP.11.01",
+      "METHODS.7.12"
+     ],
+     "sources": [
+      "Puckette 2006, 9.4 'Fourier analysis and reconstruction of audio signals', pp. 274-276",
+      "Puckette 2006, 9.7 'Examples' (Fourier analysis and resynthesis in Pd), pp. 286-291"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-CURVE + C-SPECTRUM: draw a comb of gains and hear it.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.11.04",
+     "title": "Spectral gate: keep only the loud bins",
+     "teaches": "Setting quiet bins to zero removes noise or leaves only the strongest partials, a thin glassy version of the sound.",
+     "does": "synth",
+     "requires": [
+      "DSP.11.03",
+      "METHODS.7.13"
+     ],
+     "sources": [
+      "Puckette 2006, 9.4.1 'Narrow-band companding', pp. 276-278"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRO: raise the gate threshold on a noisy pad.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.11.05",
+     "title": "Spectral freeze and blur",
+     "teaches": "Holding one frame's magnitudes and letting phases run on freezes a moment; averaging frames over time blurs it into a wash.",
+     "does": "synth",
+     "requires": [
+      "DSP.11.01",
+      "DSP.5.05"
+     ],
+     "sources": [
+      "Puckette 2006, 9.5 'Phase', pp. 279-283",
+      "Puckette 2006, 9.6 'Phase bashing', pp. 284-286",
+      "Puckette 2006, 9.7 'Examples' (timbre stamp; phase vocoder time bender), pp. 291-293"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: trigger a freeze with a gate and blur with a slew on the bins.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.11.06",
+     "title": "Timbre stamping: one sound's shape on another",
+     "teaches": "Using one sound's bin levels to shape another's turns a pad into speech or a bass into a choir.",
+     "does": "synth",
+     "requires": [
+      "DSP.11.03",
+      "METHODS.7.14"
+     ],
+     "sources": [
+      "Puckette 2006, 9.4.2 'Timbre stamping (classical vocoder)', pp. 278-279",
+      "Puckette 2006, 9.7 'Examples' (timbre stamp; phase vocoder time bender), pp. 291-293"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRO: stamp a vocal onto a saw chord.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.11.07",
+     "title": "A classic vocoder from a filter bank",
+     "teaches": "Splitting the voice and the synth into matching bands, following each voice band's level and using it on the synth band rebuilds the vocoder without the FFT.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.12",
+      "DSP.8.01",
+      "FX.8.13"
+     ],
+     "sources": [
+      "Puckette 2006, 9.4.2 'Timbre stamping (classical vocoder)', pp. 278-279",
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: build eight bands, then sixteen; code checks band centres are spread evenly in octaves.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.11.08",
+     "title": "Phase vocoder stretch in words",
+     "teaches": "Reading frames slower than they were written stretches time; keeping each bin's phase moving correctly stops it going phasey.",
+     "does": "read",
+     "requires": [
+      "DSP.11.02",
+      "METHODS.7.16"
+     ],
+     "sources": [
+      "Puckette 2006, 9.5 'Phase', pp. 279-283",
+      "Puckette 2006, 9.6 'Phase bashing', pp. 284-286",
+      "Puckette 2006, 9.7 'Examples' (timbre stamp; phase vocoder time bender), pp. 291-293"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-PATCH + C-ABX: stretch a drum loop with and without phase correction.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.11.09",
+     "title": "Checkpoint: spectral by ear and eye",
+     "teaches": "Name spectral filtering, gating, freezing, stamping and stretching from sound and spectrogram.",
+     "does": "quiz",
+     "requires": [
+      "DSP.11.04",
+      "DSP.11.05",
+      "DSP.11.06",
+      "DSP.11.07",
+      "DSP.11.08"
+     ],
+     "sources": [
+      "Puckette 2006, 9.4 'Fourier analysis and reconstruction of audio signals', pp. 274-276"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-SPECTRO: six clips; code scores.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.12",
+   "title": "Physical models from blocks",
+   "summary": "Combine exciters, delay loops, filters and resonators into plucked, struck, bowed-ish and resonant-body models, then bend them into new instruments.",
+   "interactive": "C-PATCH with exciter, delay-loop and resonator blocks beside C-MODEL, so the learner moves a pluck point or damping on the model and sees the patch values change.",
+   "lessons": [
+    {
+     "id": "DSP.12.01",
+     "title": "Exciter and resonator",
+     "teaches": "Most physical models are a short push (a burst, click or noise) into something that rings; changing the push changes the hit, changing the resonator changes the instrument.",
+     "does": "read",
+     "requires": [
+      "DSP.6.09",
+      "MODEL.1"
+     ],
+     "sources": [
+      "Karjalainen et al 1998, 'single delay-loop (SDL) model; figures 2-3', pdf pp. 2-5",
+      "Farnell 2010, '15 Technique Introduction: Layered Approach; The Middle Layer', pp. 239-241"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-PATCH + C-FLOW: swap three exciters into one loop and hear each.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    },
+    {
+     "id": "DSP.12.02",
+     "title": "Pluck position as a comb",
+     "teaches": "Plucking near the end of a string brightens it; a short comb on the exciter copies that, removing harmonics at the pluck point.",
+     "does": "synth",
+     "requires": [
+      "DSP.12.01",
+      "DSP.6.03",
+      "MODEL.2.07"
+     ],
+     "sources": [
+      "Karjalainen et al 1998, 'excitation position as a comb filter (figure 6)', pdf pp. 5-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: add a comb before the loop and sweep its delay.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.12.03",
+     "title": "Drums and noise from the same loop",
+     "teaches": "Flipping the sign of the feedback at random turns the plucked loop into drum-like noise.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.09"
+     ],
+     "sources": [
+      "Karplus and Strong 1983, 'Drum Algorithm', pp. 46"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: add a random sign flip; tune the decay.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.12.04",
+     "title": "A modal bank: resonant filters as modes",
+     "teaches": "A struck bar or bell can be modelled as a set of ringing band-pass filters at its mode frequencies, each with its own decay.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.12",
+      "MODEL.11.02"
+     ],
+     "sources": [
+      "Välimäki et al 2006, §6.2 'Filter-based modal methods', pp. 20",
+      "Farnell 2010, '29 Telephone Bell: Bell Oscillator; Envelope Generator; One Partial; Group; Testing the Group', pp. 376-378"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: set six resonators from a bell's partial list and strike them.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.12.05",
+     "title": "A body as a filter",
+     "teaches": "Running a string through a few fixed resonances adds the body of an instrument; swapping bodies changes the instrument while keeping the string.",
+     "does": "synth",
+     "requires": [
+      "DSP.12.04",
+      "MODEL.9.10"
+     ],
+     "sources": [
+      "Välimäki et al 2006, §9.3 'Instrument body modelling by digital filters', pp. 52-53"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-ABX: one string through three body filters.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.12.06",
+     "title": "A bowed-ish loop: steady push with a stick-slip shaper",
+     "teaches": "Feeding a steady signal through a shaper that grips and releases, inside the string loop, keeps a note going like a bow.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.09",
+      "DSP.3.01",
+      "MODEL.3.01"
+     ],
+     "sources": [
+      "Välimäki et al 2006, §11.1.1 'Bowed strings', pp. 57-58",
+      "Farnell 2010, '32 Creaking: Analysis; Stick-Slip Motion', pp. 395-397"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE: drive the loop with pressure and speed knobs; find the zone where it speaks.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.12.07",
+     "title": "A blown tube: noise, a loop and a reflection",
+     "teaches": "Breath noise into a delay loop with a sign flip at the end and a soft shaper gives flute- and reed-like tones.",
+     "does": "synth",
+     "requires": [
+      "DSP.12.01",
+      "MODEL.10.11"
+     ],
+     "sources": [
+      "Välimäki et al 2006, §11.2 'Case study: nonlinear string model using time-varying allpass filters', pp. 62-64",
+      "Farnell 2010, '45 Cars: Exciting New Overtones; A Warping Circular Waveguide; Advanced Engine Design', pp. 513-515"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-PIANO: build the loop and play it; code checks pitch tracks the keyboard.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.12.08",
+     "title": "Impossible instruments",
+     "teaches": "Changing loop length, damping or body while a note rings makes instruments no material could be: stretching strings, melting bells.",
+     "does": "synth",
+     "requires": [
+      "DSP.12.05",
+      "DSP.12.06",
+      "MODEL.10.20"
+     ],
+     "sources": [
+      "Välimäki et al 2006, §11.3 'Modelling of time-varying phenomena', pp. 64-66",
+      "Farnell 2010, '33 Boing: Model; Method; Implementation', pp. 403-405"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: modulate the loop length and the modal frequencies with LFOs.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.12.09",
+     "title": "Project: a playable physical model",
+     "teaches": "Build one model you can play from the keyboard with at least two expressive controls.",
+     "does": "project",
+     "requires": [
+      "DSP.12.02",
+      "DSP.12.03",
+      "DSP.12.08",
+      "DSP.12.07"
+     ],
+     "sources": [
+      "Karjalainen et al 1998, 'single delay-loop (SDL) model; figures 2-3', pdf pp. 2-5",
+      "Välimäki et al 2006, §6.2 'Filter-based modal methods', pp. 20"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-PATCH + C-PIANO: code checks tuning and range; the learner judges playability.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 60,
+     "practice": "then about 10 minutes a day until it passes"
+    }
+   ]
+  },
+  {
+   "id": "DSP.13",
+   "title": "Chaos and feedback as sound design",
+   "summary": "Make feedback loops that sing, keep them safe, add nonlinear feedback and build no-input patches.",
+   "interactive": "C-PATCH with a mandatory safety limiter and a loop-gain meter on each feedback cable; C-SPECTRO shows the loop's behaviour slide from steady to chaotic.",
+   "lessons": [
+    {
+     "id": "DSP.13.01",
+     "title": "A feedback loop that sings",
+     "teaches": "A loop with a filter and a soft clip settles into a tone set by the loop delay and the filter; small changes push it to new pitches.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.04",
+      "DSP.6.05"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189",
+      "Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: build a loop with a band-pass and a clip; play the delay time like a pitch.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.13.02",
+     "title": "Keeping feedback safe",
+     "teaches": "A limiter in the loop and on the output, a DC blocker, a high-pass and a mute button stop a runaway patch from hurting ears or speakers.",
+     "does": "lab",
+     "requires": [
+      "DSP.13.01",
+      "DSP.7.02",
+      "HEAR.12"
+     ],
+     "sources": [
+      "Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211",
+      "Farnell 2010, '22.5 Dynamic Graph Configuration; Denormal and Drift Contingencies; Automatic Code Translation', pp. 323-324"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-METER: a fault-finding drill where code injects a runaway; the learner adds the guards and code checks peaks stay below the ceiling.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.13.03",
+     "title": "Nonlinear feedback: the shaper in the loop",
+     "teaches": "A wavefolder or clipper inside the loop turns steady tones into rough, splitting, bursting ones as the gain rises.",
+     "does": "synth",
+     "requires": [
+      "DSP.13.01",
+      "DSP.3.05"
+     ],
+     "sources": [
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-132",
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: raise fold amount in the loop and mark where the tone splits.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.13.04",
+     "title": "Cross-modulating oscillators",
+     "teaches": "Two oscillators modulating each other's pitch or phase can lock, beat or go chaotic depending on depth.",
+     "does": "synth",
+     "requires": [
+      "DSP.4.07",
+      "DSP.4.04"
+     ],
+     "sources": [
+      "Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134",
+      "Pejrolo and Metcalfe 2017, 'Noise, distortion, and feedback!', pp. 150-151"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE: two sines cross-modulating; watch the scope's X-Y view as depth rises.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.13.05",
+     "title": "Chaos sources: iterated maps",
+     "teaches": "Feeding a value through a simple curve and back into itself each clock tick gives sequences that settle, repeat or never repeat, depending on one knob.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.05",
+      "DSP.3.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PATCH + C-SCOPE: build a clocked map from multiply and subtract; sweep its knob and use it as a modulator.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.13.06",
+     "title": "No-input patches",
+     "teaches": "A mixer or effects chain fed back into itself, with filters and gains as the only controls, makes sound from its own noise.",
+     "does": "synth",
+     "requires": [
+      "DSP.13.02",
+      "DSP.13.03",
+      "FX.10.16"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-METER + C-SPECTRO: build a three-block loop with no source; code checks the guards are in place before audio starts.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.13.07",
+     "title": "Steering chaos: slow controls on wild loops",
+     "teaches": "Slow LFOs, envelopes and followers on loop gain and filter turn unpredictable feedback into something you can play.",
+     "does": "synth",
+     "requires": [
+      "DSP.13.06",
+      "DSP.5.12"
+     ],
+     "sources": [
+      "Puckette 2006, 3.8 'Operations on control streams', pp. 74-77"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: map a macro to loop gain and filter; record a 30 s performance.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.13.08",
+     "title": "Checkpoint: safe chaos",
+     "teaches": "Build a singing loop, a nonlinear loop and a no-input patch, each passing the safety checks.",
+     "does": "quiz",
+     "requires": [
+      "DSP.13.07",
+      "DSP.13.05",
+      "DSP.13.04"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-METER + C-QUIZ: code checks peaks, DC and guards; quiz on what each guard does.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.14",
+   "title": "Voices, polyphony and performance",
+   "summary": "Turn a mono patch into a playable instrument: voice handling, unison, glide, macros, expression and MPE.",
+   "interactive": "C-PATCH in voice mode with C-PIANO input; a voice monitor shows which copy plays which note, and every performance control has a scope.",
+   "lessons": [
+    {
+     "id": "DSP.14.01",
+     "title": "Voice allocation and stealing",
+     "teaches": "When more notes are held than there are voices, the patch must choose which to cut; oldest, quietest and same-note rules sound different.",
+     "does": "lab",
+     "requires": [
+      "DSP.1.08",
+      "SYNTH.9.04"
+     ],
+     "sources": [
+      "Puckette 2006, 4.4-4.6 'Polyphony; voice allocation; voice tags', pp. 98-102",
+      "Puckette 2006, 4.8 'Examples' (polyphonic synthesis: sampler), pp. 111-116"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-PIANO: play past the voice limit with three stealing rules; C-ABX.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.14.02",
+     "title": "Stealing without clicks",
+     "teaches": "A stolen voice needs a very fast fade before it restarts; a switch-and-ramp block does this.",
+     "does": "synth",
+     "requires": [
+      "DSP.14.01",
+      "SYNTH.11.12"
+     ],
+     "sources": [
+      "Puckette 2006, 4.3 'Continuous and discontinuous control changes', pp. 94-98",
+      "Puckette 2006, 4.8 'Examples' (polyphonic synthesis: sampler), pp. 111-116"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SCOPE: add the fade and check the scope for jumps.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.14.03",
+     "title": "Unison and a supersaw from blocks",
+     "teaches": "Copies of an oscillator inside each voice, spread in pitch and stereo, give thickness; the detune curve and mix decide the character.",
+     "does": "synth",
+     "requires": [
+      "DSP.14.01",
+      "DSP.2.02",
+      "SYNTH.9.10"
+     ],
+     "sources": [
+      "Szabo 2010, 'Detune', pp. 8-12",
+      "Szabo 2010, 'Mix', pp. 13-15",
+      "Szabo 2010, 'Phase', pp. 20-22"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: build seven saws with a detune and mix knob; code compares with the measured supersaw curve.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.14.04",
+     "title": "Mono, legato and glide",
+     "teaches": "In mono mode a new note can restart the envelope or not, and a slew on pitch gives glide; bass lines often want legato glide.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.04",
+      "DSP.5.01",
+      "SYNTH.9.03"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Unison/voice stacking; portamento', pp. 86-87",
+      "Puckette 2006, 4.3 'Continuous and discontinuous control changes', pp. 94-98"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-PIANO: play a bass line with retrigger on and off.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.14.05",
+     "title": "Macros: one knob, many cables",
+     "teaches": "A macro block sends one movement through range blocks to several destinations, each with its own direction and amount.",
+     "does": "synth",
+     "requires": [
+      "DSP.1.09",
+      "SYNTH.7.01"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87",
+      "Farnell 2010, '16.9 Parameterisation: Decoupling; Orthogonality; Efficiency; Factoring', pp. 259-261"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-CURVE: build a 'grit' macro driving drive, fold and filter with different curves.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.14.06",
+     "title": "Velocity, wheels and pressure",
+     "teaches": "Velocity, mod wheel, pitch bend and pressure arrive as control signals per note or per channel; scaling them well makes a patch feel played.",
+     "does": "synth",
+     "requires": [
+      "DSP.14.05",
+      "SYNTH.7.26",
+      "SYNTH.7.30"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Pitch Bend/Modulation Wheel', pp. 89-90",
+      "Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-PIANO: map velocity to fold and pressure to filter; code checks the response curve.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.14.07",
+     "title": "MPE: expression for each note",
+     "teaches": "With MPE each note gets its own bend, pressure and slide, so a voice patch can bend one note of a chord.",
+     "does": "synth",
+     "requires": [
+      "DSP.14.06",
+      "DAW.9.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PATCH + C-PIANO: route per-note pressure and slide inside the voice; test with an MPE controller or the on-screen fallback.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.14.08",
+     "title": "Cost: what makes a patch heavy",
+     "teaches": "Oversampling, many voices, long FFTs and big delay networks cost the most; sharing blocks outside the voice saves work.",
+     "does": "lab",
+     "requires": [
+      "DSP.14.01",
+      "DSP.2.10"
+     ],
+     "sources": [
+      "Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186",
+      "Farnell 2010, '22.5 Dynamic Graph Configuration; Denormal and Drift Contingencies; Automatic Code Translation', pp. 323-324"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-METER: read the patch's CPU meter as you add voices and oversampling.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.14.09",
+     "title": "Checkpoint: a playable voice",
+     "teaches": "Turn an earlier mono patch into an eight-voice instrument with glide, a macro and velocity.",
+     "does": "quiz",
+     "requires": [
+      "DSP.14.02",
+      "DSP.14.03",
+      "DSP.14.04",
+      "DSP.14.07",
+      "DSP.14.08"
+     ],
+     "sources": [
+      "Puckette 2006, 4.4-4.6 'Polyphony; voice allocation; voice tags', pp. 98-102"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-PIANO + C-QUIZ: code checks voice count, click-free stealing and mappings.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    }
+   ]
+  },
+  {
+   "id": "DSP.15",
+   "title": "Bass-music patches from blocks",
+   "summary": "Build growls, reese, wobble, formant growl, feedback-driven neuro-style bass and slow psychedelic movement from the blocks of the earlier units.",
+   "interactive": "C-PATCH with a bass test bench: a clean sub reference, a kick, a mono check and C-SPECTRUM split at 100 Hz, so every bass patch is checked for low end as well as tone.",
+   "lessons": [
+    {
+     "id": "DSP.15.01",
+     "title": "Sub plus mid: the two-layer bass",
+     "teaches": "A clean sine sub kept mono under a separately shaped mid layer lets you distort and move the mid without losing weight.",
+     "does": "synth",
+     "requires": [
+      "DSP.2.05",
+      "DSP.8.07",
+      "MIX.11.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sub-Bass, pp. 103-104",
+      "Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-229"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRUM + C-METER: build the split; code checks the sub is mono and the mid has little below 100 Hz.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.15.02",
+     "title": "Reese from blocks",
+     "teaches": "Two or more detuned saws beating slowly, through a low-pass and some drive, give the classic rolling bass; the detune amount sets the speed of the roll.",
+     "does": "synth",
+     "requires": [
+      "DSP.14.03",
+      "DSP.7.11",
+      "DESIGN.2.12"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18 The Bass, pp. 353-355",
+      "Szabo 2010, 'Detune', pp. 8-12"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: build it and match beat rate to tempo; code reads the beat rate.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.15.03",
+     "title": "Reese movement: phasing, comb and slow filters",
+     "teaches": "A slowly moving comb or phaser and a drifting filter on the reese keep long notes alive.",
+     "does": "synth",
+     "requires": [
+      "DSP.15.02",
+      "DSP.7.05",
+      "DSP.6.08"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 2 'Phasers and flangers', pp. 54-55"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: add movement blocks one at a time and compare.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.15.04",
+     "title": "Wobble: tempo-locked filter and fold",
+     "teaches": "A clock-synced LFO on filter and fold depth, with rate changes from a sequencer, makes the wobble; shapes other than sine change its feel.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.08",
+      "DSP.5.09",
+      "DSP.7.11",
+      "DESIGN.2.15"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70",
+      "Farnell 2010, '14.3 Event-Synchronised LFO; List Sequencer; Textfile Control', pp. 229-232"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SCOPE: drive LFO rate from a step sequence; code checks the rate locks to the tempo.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.15.05",
+     "title": "Growl: FM, fold and a moving filter",
+     "teaches": "Phase modulation for harmonics, a folder for grit and a band-pass that moves gives the talking growl; each block adds one layer of movement.",
+     "does": "synth",
+     "requires": [
+      "DSP.4.06",
+      "DSP.3.05",
+      "DSP.7.12",
+      "DESIGN.2.25"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Sonic Categories and FM Patches: Bass; Mixing the FM Bass', pp. 154-159",
+      "Chowning 1973, 'Dynamic spectra', pp. 529-531",
+      "Esqueda et al 2017, 'Single folding cell; mixing stages', pp. 192-194"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: build the chain and map a macro across all three.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.15.06",
+     "title": "Formant growl: vowels from a filter bank",
+     "teaches": "Morphing a three-band vowel filter between 'oo', 'ah' and 'ee' with an LFO or sequence makes the bass talk.",
+     "does": "synth",
+     "requires": [
+      "DSP.7.12",
+      "DSP.15.05",
+      "DESIGN.2.20"
+     ],
+     "sources": [
+      "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585",
+      "Puckette 2006, 6.1 'Carrier/modulator model', pp. 148-151"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRUM: crossfade between vowel settings; code checks the formant positions.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.15.07",
+     "title": "Feedback bass: a comb loop in the chain",
+     "teaches": "A short tuned comb with feedback and a shaper inside, fed by a bass, adds metallic, screaming resonance that follows the note.",
+     "does": "synth",
+     "requires": [
+      "DSP.6.03",
+      "DSP.13.03",
+      "DSP.15.05"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189",
+      "Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRUM: tune the comb to the note and ride the feedback with a macro; the safety limiter stays on.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.15.08",
+     "title": "Resample and rebuild",
+     "teaches": "Recording a bass patch into a buffer and replaying it through new blocks (pitched down, granulated, shaped again) builds layers no single patch makes.",
+     "does": "synth",
+     "requires": [
+      "DSP.10.04",
+      "DSP.10.06",
+      "DESIGN.12.03"
+     ],
+     "sources": [
+      "Puckette 2006, 2.6 'Examples' (looping samplers; overlapping sample looper), pp. 52-57",
+      "Roads 2001, 5 'Granulation from sound files with asynchronous playback', pp. 188-191"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: record four bars, then build a second patch that plays the recording.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.15.09",
+     "title": "Psychedelic movement: slow modulators on everything",
+     "teaches": "Several unsynced slow LFOs and random sources on pitch, filter, stereo delay and phase give movement that never quite repeats.",
+     "does": "synth",
+     "requires": [
+      "DSP.5.11",
+      "DSP.5.06",
+      "DSP.6.07",
+      "DESIGN.11.02"
+     ],
+     "sources": [
+      "Puckette 2006, 3.8 'Operations on control streams', pp. 74-77",
+      "Farnell 2010, '10.6 Arithmetic, Trigonometric and Random Number Objects', pp. 177-178"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-SPECTRO: add four slow sources at prime-number rates; code reports how long until the pattern repeats.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.15.10",
+     "title": "Check the low end of a wild patch",
+     "teaches": "Heavy processing can push the sub off-centre, add DC or mask the kick; a mono check, a DC meter and a kick test catch it.",
+     "does": "lab",
+     "requires": [
+      "DSP.15.01",
+      "DSP.8.05",
+      "MIX.11.12"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.2 'One-pole, one-zero high-pass filter', pp. 237-238",
+      "Snoman 2009, ch. 4 Sub-Bass, pp. 103-104"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-METER + C-SPECTRUM: run every bass you built through the bench; code flags problems.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.15.11",
+     "title": "Checkpoint: bass by ear",
+     "teaches": "Identify reese, wobble, growl, formant and feedback basses, and the main blocks behind each.",
+     "does": "quiz",
+     "requires": [
+      "DSP.15.03",
+      "DSP.15.04",
+      "DSP.15.06",
+      "DSP.15.07",
+      "DSP.15.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18 The Bass, pp. 353-355"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ + C-SPECTRO: ten clips; code scores.",
+     "minutes": 15
+    },
+    {
+     "id": "DSP.15.12",
+     "title": "Project: a bass rack you built yourself",
+     "teaches": "Build three bass patches from blocks for one tempo and key, each with two macros, and use them in a 16-bar loop.",
+     "does": "project",
+     "requires": [
+      "DSP.15.08",
+      "DSP.15.09",
+      "DSP.15.10"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18 The Bass, pp. 353-355",
+      "Pejrolo and Metcalfe 2017, 'Electronic Bass Using Wavetable Synthesis', pp. 310-312"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-PATCH + C-METER: code checks key, tempo lock, mono sub and peaks; the learner judges impact.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "DSP.16",
+   "title": "Translating patches to other environments",
+   "summary": "Map the blocks of this track onto Bitwig's Grid, Max gen~, Pure Data and modular synths, and learn to read other people's patches.",
+   "interactive": "C-PATCH shows a learner's patch beside a translation table; C-READ cards list the matching modules or objects, and C-QUIZ checks the mapping.",
+   "lessons": [
+    {
+     "id": "DSP.16.01",
+     "title": "The same idea, different names",
+     "teaches": "Phasor, delay, multiply, slew and sample-and-hold exist in every environment under different names; learning the idea lets you move between them.",
+     "does": "read",
+     "requires": [
+      "DSP.2.01",
+      "DSP.6.02",
+      "DSP.5.05"
+     ],
+     "sources": [
+      "Farnell 2010, '16.7 Methods', pp. 255-258"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: match ten blocks to their names in four environments.",
+     "minutes": 10
+    },
+    {
+     "id": "DSP.16.02",
+     "title": "Pure Data: objects and tilde signals",
+     "teaches": "In Pure Data, objects ending in a tilde carry audio and the rest carry messages; the patches of this track map almost one to one.",
+     "does": "read",
+     "requires": [
+      "DSP.16.01",
+      "PROC.1.04",
+      "PROC.2.15"
+     ],
+     "sources": [
+      "Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186",
+      "Farnell 2010, '11.2 Audio Generators; Audio Line Objects; Audio Input and Output', pp. 187-189",
+      "Puckette 2006, 7.10 'Examples' (fixed, noninterpolating delay line; recirculating comb filter), pp. 208-209"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-PATCH: open a track patch and its Pure Data equivalent side by side.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 15
+    },
+    {
+     "id": "DSP.16.03",
+     "title": "Max gen~: one-sample patching",
+     "teaches": "gen~ runs a patch one sample at a time, so single-sample feedback (needed for filters and some oscillators) works directly; block-based patchers need a minimum delay in loops.",
+     "does": "read",
+     "requires": [
+      "DSP.16.01",
+      "DSP.6.01",
+      "DAW.19.05"
+     ],
+     "sources": [
+      "Puckette 2006, 7.10 'Examples' (order of execution; block size and the shortest loop), pp. 211-214"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: decide which of six patches need one-sample feedback.",
+     "minutes": 10
+    },
+    {
+     "id": "DSP.16.04",
+     "title": "Bitwig Grid: modules and polyphony",
+     "teaches": "The Grid has phase, shaper, delay and logic modules and runs in voices; the polyphony ideas of unit 14 apply directly.",
+     "does": "read",
+     "requires": [
+      "DSP.16.01",
+      "DSP.1.08"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: map a growl patch onto Grid module types.",
+     "minutes": 10
+    },
+    {
+     "id": "DSP.16.05",
+     "title": "Modular and VCV Rack: voltages and jacks",
+     "teaches": "In modular, audio, control and gates are all voltages on the same kind of cable, so ranges and offsets matter more and polyphony is usually limited.",
+     "does": "read",
+     "requires": [
+      "DSP.16.01",
+      "DSP.1.04"
+     ],
+     "sources": [
+      "Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74",
+      "Puckette 2006, 3.10 'Examples' (analog-style sequencer; MIDI-style synthesizer), pp. 83-85"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: convert a patch's ranges to volts per octave and gate levels.",
+     "minutes": 10
+    },
+    {
+     "id": "DSP.16.06",
+     "title": "Feedback loops and block size",
+     "teaches": "Many environments process blocks of samples, so a feedback loop cannot be shorter than a block unless you change the block size or use a one-sample patcher.",
+     "does": "lab",
+     "requires": [
+      "DSP.16.03",
+      "DSP.6.09"
+     ],
+     "sources": [
+      "Puckette 2006, 7.10 'Examples' (order of execution; block size and the shortest loop), pp. 211-214"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH + C-SPECTRUM: build a Karplus-Strong loop at block sizes 1, 64 and 256 and read the highest pitch reachable.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 20
+    },
+    {
+     "id": "DSP.16.07",
+     "title": "Reading someone else's patch",
+     "teaches": "Find the output, trace back to the sources, label each block's job and probe the cables; a messy patch becomes a signal-flow diagram.",
+     "does": "lab",
+     "requires": [
+      "DSP.16.01",
+      "SYNTH.13.01"
+     ],
+     "sources": [
+      "Farnell 2010, '16.8 Implementation: Encapsulation; Internal Control; Interface', pp. 258-259",
+      "Farnell 2010, '16.9 Parameterisation: Decoupling; Orthogonality; Efficiency; Factoring', pp. 259-261"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH + C-FLOW + C-SCOPE: label every block in a supplied patch; code checks labels.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 25
+    },
+    {
+     "id": "DSP.16.08",
+     "title": "Checkpoint: translate a patch",
+     "teaches": "Translate one of your patches into a written module list for two other environments.",
+     "does": "quiz",
+     "requires": [
+      "DSP.16.02",
+      "DSP.16.04",
+      "DSP.16.05",
+      "DSP.16.06",
+      "DSP.16.07"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-QUIZ + C-READ: code checks the mapping table; the learner builds it in their own environment if they have one.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "DSP.17",
+   "title": "Projects and capstones",
+   "summary": "Pull the track together: a synth voice, an effect and a self-playing generative patch, each designed, built, tested and documented.",
+   "interactive": "C-PROJECT briefs with C-PATCH, the bass test bench and meters; C-REVIEW mixes in checks from earlier units before each capstone.",
+   "lessons": [
+    {
+     "id": "DSP.17.01",
+     "title": "Review: blocks you will need",
+     "teaches": "A short spaced review of oscillators, shapers, delays, filters and modulators before the capstones.",
+     "does": "quiz",
+     "requires": [
+      "DSP.4.06",
+      "DSP.7.11",
+      "DSP.6.04",
+      "DSP.8.01"
+     ],
+     "sources": [
+      "Puckette 2006, 2.1 'The wavetable oscillator', pp. 29-31",
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189",
+      "Puckette 2006, 8.3.1 'One-pole low-pass filter', pp. 236-237"
+     ],
+     "status": "sourced",
+     "interaction": "C-REVIEW + C-QUIZ: mixed checks from units 2 to 8.",
+     "minutes": 5
+    },
+    {
+     "id": "DSP.17.02",
+     "title": "Plan a patch: describe, sketch, choose blocks",
+     "teaches": "Start from a sound description, sketch the signal flow, pick the blocks and decide which knobs the player needs.",
+     "does": "read",
+     "requires": [
+      "DSP.16.07",
+      "DESIGN.1"
+     ],
+     "sources": [
+      "Farnell 2010, '16.7 Methods', pp. 255-258",
+      "Farnell 2010, '16.9 Parameterisation: Decoupling; Orthogonality; Efficiency; Factoring', pp. 259-261",
+      "Farnell 2010, '15 Technique Introduction: Layered Approach; The Middle Layer', pp. 239-241"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-FLOW: write a one-page plan with a flow sketch.",
+     "minutes": 10
+    },
+    {
+     "id": "DSP.17.03",
+     "title": "Capstone: a custom synth voice",
+     "teaches": "Design and build a polyphonic voice with its own oscillator, shaper, filter and modulation, plus four macros, and record a short demo.",
+     "does": "project",
+     "requires": [
+      "DSP.17.02",
+      "DSP.14.03",
+      "DSP.14.06",
+      "DSP.7.08"
+     ],
+     "sources": [
+      "Puckette 2006, 4.4-4.6 'Polyphony; voice allocation; voice tags', pp. 98-102",
+      "Puckette 2006, 8.4.1 'Subtractive synthesis', pp. 250-251",
+      "Farnell 2010, '16.9 Parameterisation: Decoupling; Orthogonality; Efficiency; Factoring', pp. 259-261"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-PATCH + C-PIANO: code checks tuning, voices, clicks and peaks; the learner judges the sound.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 120,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "DSP.17.04",
+     "title": "Capstone: a custom effect",
+     "teaches": "Design an effect no stock plugin makes, combining at least a delay network, a filter and a dynamics or spectral block, with safe feedback.",
+     "does": "project",
+     "requires": [
+      "DSP.17.02",
+      "DSP.9.08",
+      "DSP.11.07",
+      "DSP.13.02"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189",
+      "Dattorro 1997, 1 'Reverberation' (figure 1), pp. 660-663",
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-PATCH + C-METER: code checks stability, latency and peaks; the learner judges character.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 120
+    },
+    {
+     "id": "DSP.17.05",
+     "title": "Capstone: a self-playing generative patch",
+     "teaches": "Build a patch that plays for five minutes on its own, with clocks, chance, chaos and evolving timbre, and decide how it begins and ends.",
+     "does": "project",
+     "requires": [
+      "DSP.17.02",
+      "DSP.13.07",
+      "DSP.5.10",
+      "ARRANGE.9.13"
+     ],
+     "sources": [
+      "Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74",
+      "Farnell 2010, '14.3 Timebase; Select Sequencer; Partitioning Time; Dividing Time', pp. 227-229"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-PATCH + C-SPECTRO: code checks run time, level and that it does not loop exactly; the learner judges interest.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 120
+    },
+    {
+     "id": "DSP.17.06",
+     "title": "Capstone: a bass-music track part from your own blocks",
+     "teaches": "Use only patches you built in this track for the bass, one lead or texture, and the main effect in a 32-bar section.",
+     "does": "project",
+     "requires": [
+      "DSP.17.02",
+      "DSP.15.10",
+      "DSP.15.09"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 18 The Bass, pp. 353-355"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-PATCH + C-METER: code checks key, tempo, mono low end and loudness; the learner judges the result.",
+     "app": "not built yet: needs the block patcher (C-PATCH)",
+     "minutes": 120
+    },
+    {
+     "id": "DSP.17.07",
+     "title": "Document and share a patch",
+     "teaches": "Write a short guide to one of your patches: what it does, a flow sketch, the knobs, safe settings and what you would change next.",
+     "does": "project",
+     "requires": [
+      "DSP.17.02"
+     ],
+     "sources": [
+      "Farnell 2010, '16.8 Implementation: Encapsulation; Internal Control; Interface', pp. 258-259"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-FLOW + C-READ: code checks every knob is described; the learner writes the rest.",
+     "minutes": 60
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Zavalishin, The Art of VA Filter Design (free from Native Instruments): stable, zero-delay-feedback state-variable and ladder filters for units 7 and 15 (DSP.7, DSP.15).",
+  "Julius O. Smith III's free online books (Introduction to Digital Filters; Physical Audio Signal Processing; Spectral Audio Signal Processing; Mathematics of the DFT): filters, delay networks and FDN reverbs, waveguides and the FFT (DSP.6, DSP.7, DSP.9, DSP.11, DSP.12).",
+  "Zölzer (ed.), DAFX: Digital Audio Effects: dynamics, pitch shifting, spectral processing and nonlinear effects built from blocks (DSP.8, DSP.10, DSP.11, DSP.13).",
+  "Reiss and McPherson, Audio Effects: Theory, Implementation and Application: compressor, gate, transient shaper and modulation-effect structures (DSP.6, DSP.8).",
+  "Pirkle, Designing Software Synthesizer Plug-Ins in C++ and Designing Audio Effect Plugins in C++: polyBLEP oscillators, voice handling, envelope design and reverb structures, read for the block diagrams (DSP.2, DSP.5, DSP.9, DSP.14).",
+  "Wakefield and Taylor, Generating Sound and Organizing Time (Max gen~): one-sample patching, phasor-based oscillators, chaos and feedback patches (DSP.2, DSP.4, DSP.13, DSP.16).",
+  "Bitwig Studio user guide, The Grid chapter (maker's view): module names and polyphony for the translation unit (DSP.16).",
+  "Strange, Electronic Music: Systems, Techniques and Controls: modular voltages, sequencers, sample and hold and patching practice (DSP.5, DSP.16).",
+  "A text on chaotic and iterated-map sound sources and no-input feedback practice; nothing in the folder covers DSP.13.05 or the no-input lessons in depth.",
+  "A text on MPE and per-note expression in patch design (DSP.14.07).",
+  "A source on bass-music sound design with block diagrams (growl, reese, formant and feedback basses) beyond Snoman 2009 and Pejrolo and Metcalfe 2017 (DSP.15)."
+ ]
+}

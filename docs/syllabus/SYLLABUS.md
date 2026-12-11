@@ -1,10 +1,10 @@
 # Patchwalk syllabus
 
-5129 lessons in 25 tracks. 68 lessons need nothing first (places to start). Sourced: 3866, partly: 892, needs a source: 371.
+5811 lessons in 28 tracks. 174 lessons need nothing first (places to start). Sourced: 4230, partly: 1163, needs a source: 418.
 
 Each lesson lists what must be understood first. The course is a map, not a line.
 
-Estimated time, one focused pass through every lesson: about 1,601 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
+Estimated time, one focused pass through every lesson: about 1,842 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
 
 | Track | Units | Lessons | Time |
 |---|---|---|---|
@@ -21,17 +21,20 @@ Estimated time, one focused pass through every lesson: about 1,601 hours. Lesson
 | GRAIN · Microsound and granular | 8 | 166 | 48 h |
 | DESIGN · Sound design | 13 | 288 | 98 h |
 | PROC · Procedural audio | 11 | 221 | 68 h |
+| DSP · DSP: building sound from blocks | 17 | 172 | 76 h |
+| M4L · Max for Live: building your own devices | 12 | 164 | 56 h |
 | DAW · The built-in DAW and Ableton Live 11 | 32 | 470 | 150 h |
 | SAMPLE · Sampling and audio editing | 7 | 94 | 32 h |
 | FX · Effects and signal processing (what each tool does) | 10 | 210 | 64 h |
 | ARRANGE · Composition and arrangement | 13 | 219 | 73 h |
 | MIX · Mixing (using the tools in a mix) | 14 | 252 | 80 h |
-| VOCAL · Vocal production | 6 | 46 | 16 h |
+| VOCAL · Vocal production | 19 | 199 | 77 h |
 | MASTER · Mastering | 11 | 161 | 42 h |
 | ROOM · Rooms, monitoring and sound systems | 8 | 120 | 24 h |
 | GENRE · Genres and their history | 16 | 232 | 62 h |
 | DECON · Sound recipes: taking presets apart | 10 | 112 | 53 h |
 | STUDIO · Genre studios: write in a style | 18 | 213 | 132 h |
+| HISTORY · Music history beyond electronic music | 20 | 193 | 49 h |
 | BUSINESS · Releasing and working with others | 5 | 55 | 10 h |
 | PROJECT · Putting it together | – | later | – |
 
@@ -13391,6 +13394,1902 @@ The physical ideas Farnell's models rest on: energy, materials, waves, oscillato
 - Farnell's companion patches are online, not in the folder; lessons will need fresh patches written for the app.
 - Track O in CURRICULUM.md (envelope follower, Fourier transform by eye) is only partly covered: Farnell gives graphs but not an envelope follower; a DSP text (Puckette, The Theory and Technique of Electronic Music) would fill it.
 
+## DSP · DSP: building sound from blocks
+
+*About 76 hours.* The hands-on patching track: build oscillators, shapers, modulators, delays, filters, dynamics, reverbs, spectral tools, physical models and bass-music patches from small blocks, the way sound designers work in modular environments, and hear and see every step on the scope and analyser. The theory lives in SYNTH, METHODS, FX, MODEL and ACOU; this track makes you build it.
+
+### DSP.1 The patcher: blocks, cables and signals (3 h 25 min)
+
+How a patch is built from blocks and cables, the three kinds of signal that flow in them, and the scope and analyser that let you see what you hear.
+
+*Interactive:* C-PATCH opens with a near-empty canvas: an output block with a safety limiter, a scope and an analyser already wired in. Each lesson unlocks a few new blocks; cables are colour-coded by signal type (audio, control, gate) and every cable can be probed with C-SCOPE or C-SPECTRUM by clicking it.
+
+- **DSP.1.01 Blocks and cables** (25 min) — A patch is a set of small blocks joined by cables; sound flows out of one block's output and into another's input. Nothing sounds until a cable reaches the output.  
+  *First:* SYNTH.1.18. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: drag a sine block to the output, hear it, then break and remake the cable; code checks the patch reaches the output and the scope shows a trace.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 1.5 'Synthesizing a sinusoid', pp. 8-10; Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186
+- **DSP.1.02 A safe output: limiter, level and ears** (20 min) — Patches can jump from silence to full scale in one cable, so every patch ends in a level block and a limiter and you set a listening level before you start.  
+  *First:* HEAR.12.09, DSP.1.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-PATCH + C-METER: set a comfortable level with a reference tone, then patch a deliberately loud block and watch the limiter catch it on the meter; code checks the output never passes the ceiling.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 1.2 'Units of amplitude', pp. 4-6; Puckette 2006, 1.3 'Controlling amplitude', pp. 6-7
+- **DSP.1.03 Audio is a stream of numbers** (15 min) — Every audio cable carries tens of thousands of numbers a second, usually between minus one and one; a block is a small rule that turns input numbers into output numbers.  
+  *First:* ACOU.11.01, DSP.1.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-PATCH + C-SCOPE: zoom the scope until single samples show as dots; a number block reads the value under the cursor.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 2.2 'Sampling', pp. 32-35; Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186
+- **DSP.1.04 Audio, control and gate signals** (15 min) — Patchers carry three kinds of signal: fast audio, slower control values for knobs and modulation, and on/off gates and triggers that start and stop things.  
+  *First:* DSP.1.03. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-PATCH: cables change colour by type; quiz asks which type each of six cables carries (C-QUIZ).  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 3.2 'Control', pp. 61-63; Puckette 2006, 3.3 'Control streams', pp. 63-67
+- **DSP.1.05 Turning control into audio and back** (30 min) — A control value jumps in steps; smoothing it into an audio-rate ramp stops clicks, and sampling an audio signal turns it back into a control value.  
+  *First:* DSP.1.04, SYNTH.11.03. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: move a volume knob with and without a smoothing block and see the stair steps on the scope; C-ABX asks which version zippers.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 3.4-3.5 'Converting from audio signals to numeric control streams; control streams in block diagrams', pp. 67-69; Puckette 2006, 3.10 'Examples' (converting controls to signals; signals to controls), pp. 80-83; Puckette 2006, 4.3 'Continuous and discontinuous control changes', pp. 94-98
+- **DSP.1.06 Maths blocks: add, multiply, offset, scale** (25 min) — Multiplying a signal changes its level, adding a constant shifts it up or down, and those two moves map any range onto any other range.  
+  *First:* DSP.1.03. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: map a -1 to 1 sine onto 0 to 1, then onto 200 to 2000; code reads the scope's minimum and maximum and checks the target range.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '13.1 Simple Signal Arithmetic; Limits', pp. 205-207; Puckette 2006, 1.3 'Controlling amplitude', pp. 6-7
+- **DSP.1.07 Probing a patch with the scope and analyser** (25 min) — Clicking any cable shows its wave and spectrum, so you can find where a sound changes and test each block alone.  
+  *First:* DSP.1.06, SYNTH.1.10. *Does:* lab. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE + C-SPECTRUM + C-SPECTRO: probe four cables in a given patch and match each to its picture; code scores the matches.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 9.1 'Fourier analysis of periodic signals', pp. 263-265; Farnell 2010, '6.1 Perception of Spectra; Brightness, Dullness and Spectral Centroid; Resonance, Flatness and Formants', pp. 86-88
+- **DSP.1.08 Mono and polyphonic patches** (15 min) — A mono patch is one copy of the circuit; a polyphonic patch makes one copy per held note and adds them up, so per-note blocks and shared blocks behave differently.  
+  *First:* DSP.1.04, SYNTH.9.04. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-PATCH + C-FLOW: play chords into a voice patch and watch copies appear in the flow view; quiz on which blocks should sit inside the voice (C-QUIZ).  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 4.4-4.6 'Polyphony; voice allocation; voice tags', pp. 98-102; Puckette 2006, 4.7 'Encapsulation in Pd', pp. 102-103
+- **DSP.1.09 Grouping blocks into your own block** (20 min) — A group of blocks can be wrapped into one new block with its own inputs, outputs and knobs, so a patch stays readable and parts can be reused.  
+  *First:* DSP.1.06. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH: wrap a level-and-offset pair into a block called 'range', give it two knobs and reuse it three times; code checks the group's inputs and outputs.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 4.7 'Encapsulation in Pd', pp. 102-103; Farnell 2010, '12.1 Abstractions; Scope and $0', pp. 195-196; Farnell 2010, '16.8 Implementation: Encapsulation; Internal Control; Interface', pp. 258-259
+- **DSP.1.10 Checkpoint: read and fix a patch** (15 min) — Find the faults in small patches: a missing cable, a control signal where audio is needed, an offset that silences a sound.  
+  *First:* DSP.1.07, DSP.1.05, DSP.1.09, DSP.1.02. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE + C-QUIZ: three broken patches; code checks each fix by measuring the output.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186
+
+### DSP.2 Numbers that make sound: the phasor and its children (5 h 15 min)
+
+Build every classic oscillator from one rising ramp, set its pitch from notes, then hear and tame aliasing.
+
+*Interactive:* C-PATCH with a phasor block, maths blocks and a wavetable lookup; C-SCOPE shows the ramp and its child waves on one screen, and C-SPECTRUM marks harmonics and any fold-back in a different colour.
+
+- **DSP.2.01 The phasor: a ramp that wraps** (25 min) — A phasor counts from 0 to 1 and jumps back, over and over; its speed is the pitch, and almost every oscillator is a phasor fed into something else.  
+  *First:* DSP.1.06, METHODS.1.07. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: patch a phasor at 1 Hz and watch it, then at 110 Hz and hear it; code checks the measured frequency.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 2.1 'The wavetable oscillator', pp. 29-31; Puckette 2006, 2.6 'Examples' (wavetable oscillator; wavetable lookup in general), pp. 47-50; Farnell 2010, '13.2 Periodic Functions: Wrapping Ranges; Cosine Function', pp. 211-212
+- **DSP.2.02 Saw from a phasor** (25 min) — Scaling the 0 to 1 ramp to -1 to 1 gives a saw wave; the jump at the wrap makes its full row of harmonics.  
+  *First:* DSP.2.01, SYNTH.2.14. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE + C-SPECTRUM: build the saw with a multiply and a subtract; code checks the DC offset is near zero and harmonics fall as 1/n.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 10.1.1 'Sawtooth waves and symmetry', pp. 298-299; Puckette 2006, 10.3 'Fourier series of the elementary waveforms', pp. 302-307
+- **DSP.2.03 Square and pulse from a comparison** (25 min) — Comparing the phasor with a threshold gives a pulse; the threshold is the pulse width, and 0.5 is a square.  
+  *First:* DSP.2.02. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: sweep the threshold and watch harmonics vanish at simple ratios; quiz on which harmonics drop at width 1/3 (C-QUIZ).  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 10.2 'Dissecting classical waveforms', pp. 300-302; Farnell 2010, '10.6 Comparative Objects; Boolean Logical Objects', pp. 178-179
+- **DSP.2.04 Triangle from folding the ramp** (25 min) — Taking the distance of the phasor from its middle (an absolute value) and rescaling it gives a triangle, with only odd, fast-falling harmonics.  
+  *First:* DSP.2.02. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: build the triangle from subtract, absolute value and scale; then tilt it toward a saw with a skew knob; code checks symmetry on the scope.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 10.3 'Fourier series of the elementary waveforms', pp. 302-307; Puckette 2006, 10.4.2 'Sneaky triangle waves', p. 309; Farnell 2010, '13.1 Wave Shaping; Squaring and Roots', pp. 207-210
+- **DSP.2.05 Sine from a phasor and a cosine block** (25 min) — Feeding the phasor into a cosine block (or a sine table) gives a pure tone; the phasor is the position in the cycle and the cosine reads the shape.  
+  *First:* DSP.2.01. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: build the sine and check a single peak on the analyser; code checks for no other partials above -60 dB.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 1.5 'Synthesizing a sinusoid', pp. 8-10; Puckette 2006, 2.1 'The wavetable oscillator', pp. 29-31; Farnell 2010, '13.2 Periodic Functions: Wrapping Ranges; Cosine Function', pp. 211-212
+- **DSP.2.06 Any shape: reading a table with the phasor** (30 min) — A phasor can read any drawn or recorded shape from a table; this is a wavetable oscillator, and the table's size and interpolation set how clean it sounds.  
+  *First:* DSP.2.05, SYNTH.2.09. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-CURVE: draw one cycle into a table and play it; switch interpolation off and on and compare by ear (C-ABX).  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 2.1 'The wavetable oscillator', pp. 29-31; Puckette 2006, 2.5 'Interpolation', pp. 43-46; Bristow-Johnson 1996, 'Wavetable mechanics', pdf pp. 3-10; Farnell 2010, '18.1 Wavetable Synthesis; 18.2 Practical Wavetables', pp. 277-279
+- **DSP.2.07 From note number to frequency** (25 min, then about 10 minutes a day until it passes) — Each semitone multiplies frequency by about 1.06 and each octave doubles it; a note-to-frequency block turns keyboard notes into phasor speeds.  
+  *First:* DSP.2.01, ACOU.2. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-PIANO: play the keyboard into the patch; code checks that A above middle C reads 440 Hz and an octave up reads 880.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 1.9 'Examples' (conversion between frequency and pitch), p. 22; Puckette 2006, 1.4 'Frequency', pp. 7-8
+- **DSP.2.08 Linear and exponential pitch modulation** (30 min) — Adding hertz to a frequency (linear) sounds different from adding semitones (exponential): the same wobble is wide on low notes and narrow on high ones in hertz, but even in semitones.  
+  *First:* DSP.2.07. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: apply one LFO both ways across three octaves and compare the spectrogram traces; C-ABX on which vibrato sounds even.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 1.4 'Frequency', pp. 7-8; Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134
+- **DSP.2.09 Hear aliasing in your own oscillator** (25 min) — A naive saw played high folds harmonics back below the top of the range, making notes that move the wrong way; you can see them on the analyser.  
+  *First:* DSP.2.02, ACOU.11.03, SYNTH.11.07. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM + C-SPECTRO: glide your saw upward and mark the partials that go down; code counts fold-back partials above a threshold.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 10.4 'Predicting and controlling foldover', p. 307; Puckette 2006, 3.10 'Examples' (sampling and foldover), pp. 78-80; Stilson and Smith 1996, 'Why simple discrete-time pulse trains are aliased', pdf pp. 1-3
+- **DSP.2.10 Oversampling: run the oscillator faster, then filter** (20 min) — Running the oscillator at several times the sample rate and low-pass filtering before coming back down pushes most fold-back out of hearing range, at a cost in processing.  
+  *First:* DSP.2.09, METHODS.1.11. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: switch the oversampling block between 1x, 2x, 4x and 8x and read the fold-back level; code plots fold-back against CPU load.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 10.4.1 'Over-sampling', pp. 307-308; Välimäki and Huovilainen 2006, 'Digital oscillators', pp. 20-25
+- **DSP.2.11 Smoothing the jump: the polyBLEP idea in words** (20 min) — Most aliasing comes from the instant jump; rounding just the samples next to the jump with a small correction removes most of it cheaply. You use a ready-made block; no formula needed.  
+  *First:* DSP.2.09. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-PATCH + C-SCOPE: zoom into the jump of a naive and a corrected saw; C-ABX at a high note.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Välimäki and Huovilainen 2006, 'Digital oscillators', pp. 20-25; Stilson and Smith 1996, 'Bandlimited synthesis', pdf pp. 3-4; Esqueda et al 2017, 'Antialiasing', pp. 195-196; Puckette 2006, 10.4.3 'Transition splicing', pp. 309-312
+- **DSP.2.12 A cleaner saw by squaring and slope** (25 min) — Squaring a ramp to make a smooth curve and then taking its slope gives back a saw with much less fold-back, built from three blocks.  
+  *First:* DSP.2.09, METHODS.1.15. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: build square, difference and scale after the phasor; code compares fold-back level against the naive saw.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Välimäki and Huovilainen 2006, 'Digital oscillators (differentiated parabolic waveform)', pp. 21-22; Farnell 2010, '13.4 Integration; Differentiation', pp. 215-217
+- **DSP.2.13 Checkpoint: six oscillators from one ramp** (15 min) — Build saw, pulse, triangle, sine, table and a clean saw from one phasor, and name each by ear and on the analyser.  
+  *First:* DSP.2.03, DSP.2.04, DSP.2.06, DSP.2.10, DSP.2.12, DSP.2.08. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM + C-QUIZ: blind playback of six oscillators; code scores names and checks your patched versions.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 10.3 'Fourier series of the elementary waveforms', pp. 302-307; Puckette 2006, 10.4 'Predicting and controlling foldover', p. 307
+
+### DSP.3 Shaping the wave with maths (4 h 30 min)
+
+Use maths blocks as waveshapers to clip, fold, rectify, crush and bend sound, and learn which shapes add which harmonics.
+
+*Interactive:* C-PATCH with a shaper block whose transfer curve is drawn in C-CURVE; the curve, the scope and the analyser update together so the learner sees input level turn into harmonics.
+
+- **DSP.3.01 The transfer curve: input in, output out** (25 min) — A waveshaper maps each input value to an output value; a straight line changes nothing, and any bend adds harmonics that depend on how hard you drive it.  
+  *First:* DSP.2.05, METHODS.6.01. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-CURVE + C-SPECTRUM: drive a sine into a drawn curve and watch harmonics appear as the curve bends.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.3 'Waveshaping', pp. 126-132; Farnell 2010, '13.1 Wave Shaping; Squaring and Roots', pp. 207-210
+- **DSP.3.02 Hard and soft clipping from blocks** (30 min) — A minimum and a maximum block make a hard clip; a smooth curve such as tanh makes a soft one with fewer high harmonics.  
+  *First:* DSP.3.01, FX.3.05. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: build both clippers and compare the harmonic slope; C-ABX at matched loudness with C-METER.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.3 'Waveshaping', pp. 126-132; Farnell 2010, '13.1 Simple Signal Arithmetic; Limits', pp. 205-207
+- **DSP.3.03 Bias: odd and even harmonics** (25 min) — A symmetrical curve adds odd harmonics only; adding an offset before the curve makes it lopsided and brings in even harmonics, and a high-pass after removes the leftover offset.  
+  *First:* DSP.3.02, METHODS.6.04. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: add a bias knob before the clipper and watch the second harmonic rise; code checks the DC after the high-pass is near zero.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.3 'Waveshaping', pp. 126-132; Puckette 2006, 5.5 'Examples' (waveshaping and difference tones; exponential waveshaping), pp. 138-141
+- **DSP.3.04 Rectifying: an octave up from absolute value** (25 min) — Flipping the negative half of a wave upward (absolute value) doubles a sine's pitch and adds even harmonics; half-wave rectifying keeps the fundamental.  
+  *First:* DSP.3.01. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE + C-SPECTRUM: full and half rectify a sine and a bass note; quiz on which one keeps the root (C-QUIZ).  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.3 'Waveshaping', pp. 126-132; Farnell 2010, '13.1 Wave Shaping; Squaring and Roots', pp. 207-210
+- **DSP.3.05 A wavefolder from blocks** (25 min) — When the signal passes a limit, a folder reflects it back instead of flattening it; more input means more folds and a brighter, moving tone.  
+  *First:* DSP.3.02, METHODS.6.15. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: build a fold from compare, subtract and multiply, then chain several; drive with an envelope and watch folds appear.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Esqueda et al 2017, 'Single folding cell; mixing stages', pp. 192-194; Puckette 2006, 5.3 'Waveshaping', pp. 126-132
+- **DSP.3.06 Taming a folder: filter after, oversample inside** (20 min) — Folding makes sharp corners that alias; oversampling the folder and filtering gently afterward keep it clean.  
+  *First:* DSP.3.05, DSP.2.10. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: compare the folder at 1x and 8x and with and without the gentle low-pass; code reports fold-back level.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Esqueda et al 2017, 'Antialiasing', pp. 195-196; Esqueda et al 2017, 'Filtering stage', p. 195
+- **DSP.3.07 Shapers that add one harmonic at a time** (25 min) — Special polynomial curves turn a full-level sine into exactly its second, third or fourth harmonic, so you can mix harmonics by mixing curves.  
+  *First:* DSP.3.01, METHODS.6.05. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: load three curves and blend them; code checks the harmonic you aimed for is the strongest.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '19.2 Chebyshev Polynomials', pp. 285-289; Puckette 2006, 5.5 'Examples' (waveshaping and difference tones; exponential waveshaping), pp. 138-141; Farnell 2010, '13.3 Polynomials; Expressions', pp. 212-213
+- **DSP.3.08 A bit crusher built by hand** (30 min) — Multiply, round and divide: rounding to fewer steps adds a gritty, level-dependent noise, and the number of steps is the bit depth.  
+  *First:* DSP.1.06, FX.3.10, ACOU.11.04. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE: step the scope trace into 16, 8 and 4 levels; C-ABX on a quiet and a loud note.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '10.7 Constrained Counting; Accumulator; Rounding; Scaling', pp. 179-180
+- **DSP.3.09 A sample-rate reducer from sample and hold** (25 min) — Holding each value for several samples lowers the effective sample rate and folds high harmonics down into clangy new tones.  
+  *First:* DSP.3.08, FX.3.11. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRO: drive a hold block from a phasor clock and lower its rate; spot mirrored partials on the spectrogram.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74; Puckette 2006, 3.10 'Examples' (sampling and foldover), pp. 78-80
+- **DSP.3.10 Shaper before or after the filter** (25 min) — Shaping before a filter gives harmonics the filter can trim; shaping after a resonant filter makes the resonance itself distort and growl.  
+  *First:* DSP.3.02, SYNTH.8.15. *Does:* lab. *Status:* partly  
+  *Interaction:* C-PATCH + C-ABX: swap the order of two blocks and hear the difference; C-SPECTRUM side by side.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.4.1 'Subtractive synthesis', pp. 250-251; Puckette 2006, 5.3 'Waveshaping', pp. 126-132
+- **DSP.3.11 Checkpoint: name the shaper** (15 min) — Identify clipping, folding, rectifying, bias and crushing from sound, scope and analyser.  
+  *First:* DSP.3.03, DSP.3.04, DSP.3.06, DSP.3.07, DSP.3.09, DSP.3.10. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-SCOPE + C-SPECTRUM: eight blind clips; code scores answers.  
+  *Sources:* Puckette 2006, 5.3 'Waveshaping', pp. 126-132
+
+### DSP.4 Phase tricks: bending the ramp (4 h)
+
+Change the phasor before the wave is read to get phase distortion, sync, phase modulation and feedback FM, all from blocks you already have.
+
+*Interactive:* C-PATCH shows the phasor and the bent phasor on two C-SCOPE traces above the output, so the learner sees how bending the read position reshapes the wave.
+
+- **DSP.4.01 Phase distortion: bending the read speed** (25 min) — Running a sine table fast for part of the cycle and slow for the rest keeps the pitch but sharpens the wave, like a filter sweep with no filter.  
+  *First:* DSP.2.05, METHODS.6.14. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-CURVE + C-SCOPE: bend the phasor with a drawn curve before the cosine; sweep the bend with an envelope.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 6.5 'Examples' (stretched wavetables), p. 172; Puckette 2006, 6.2 'Pulse trains', pp. 151-156
+- **DSP.4.02 Hard sync: one phasor resets another** (25 min) — When a leader phasor wraps, it resets a follower; the follower's own speed then sets a moving peak in the tone while the pitch stays with the leader.  
+  *First:* DSP.2.01, SYNTH.8.02. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE + C-SPECTRUM: patch the reset cable and sweep the follower; watch the peak move on the analyser.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Oscillator Sync', pp. 88-89; Puckette 2006, 3.6 'Event detection', pp. 69-71
+- **DSP.4.03 Sync without the hard edge** (25 min) — Resetting only near the follower's zero crossing, or flipping direction instead of resetting, keeps the sync sound with less fizz.  
+  *First:* DSP.4.02, SYNTH.8.09. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-ABX: compare hard reset, reverse and windowed sync at matched loudness.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 10.4.3 'Transition splicing', pp. 309-312
+- **DSP.4.04 Phase modulation: adding a wave to the phasor** (25 min) — Adding a second oscillator to the phasor before the cosine wobbles the read position; at audio speed this makes sidebands, which is how most 'FM' synths work.  
+  *First:* DSP.2.05, METHODS.2.28. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: add a modulator to the phasor and raise its depth; code counts sidebands against the expected pattern.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134; Puckette 2006, 5.5 'Examples' (phase modulation and FM), pp. 141-143; Farnell 2010, '20.5 Negative Frequencies; Phase Modulation', pp. 301-303
+- **DSP.4.05 Through-zero FM on the phasor's speed** (25 min) — Modulating the phasor's speed instead of its position also makes sidebands, but drifts in pitch unless the modulator averages to zero; the two routes are compared side by side.  
+  *First:* DSP.4.04, METHODS.2.02. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM + C-METER: build both and check pitch stability with a tuner readout.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134; Chowning 1973, 'Frequency modulation', pp. 526-527; Farnell 2010, '20.5 Frequency Modulation', pp. 296-301
+- **DSP.4.06 Ratios and the index as knobs** (25 min, then about 10 minutes a day until it passes) — Locking the modulator to a whole-number ratio of the note keeps it pitched; the depth knob (index) is a brightness control, so an envelope on it makes the tone move.  
+  *First:* DSP.4.04, DSP.2.07. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-PIANO: add ratio and index blocks; play a bell and a bass by changing two numbers.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Chowning 1973, 'Frequency modulation', pp. 526-527; Chowning 1973, 'Dynamic spectra', pp. 529-531
+- **DSP.4.07 Feedback FM: a sine that modulates itself** (25 min) — Feeding an oscillator's output back into its own phase turns a sine toward a saw, and past a point into noise; a little smoothing in the loop keeps it steady.  
+  *First:* DSP.4.04, METHODS.2.25. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE: raise feedback and watch the sine lean into a saw; code marks where the output turns noisy.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Noise, distortion, and feedback!', pp. 150-151; Puckette 2006, 5.5 'Examples' (phase modulation and FM), pp. 141-143
+- **DSP.4.08 Ring and amplitude modulation as multiply** (25 min) — Multiplying two signals gives sum and difference tones (ring modulation); adding an offset first keeps the original too (amplitude modulation).  
+  *First:* DSP.1.06, SYNTH.8.05. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: multiply two sines, then add an offset; code checks the sideband positions.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.2 'Multiplying audio signals', pp. 122-126; Puckette 2006, 5.5 'Examples' (ring modulation and spectra; octave divider), pp. 134-138; Farnell 2010, '20.1 Amplitude Modulation', pp. 291-293
+- **DSP.4.09 A formant you can place: windowed sync** (25 min) — Multiplying a fast sine by a window shape that restarts every cycle puts a peak where you choose, a simple way to build vowel-like tones.  
+  *First:* DSP.4.02, DSP.4.08, METHODS.7.03. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: build a windowed carrier; drag the formant knob and watch the peak move while the pitch stays.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 6.1 'Carrier/modulator model', pp. 148-151; Puckette 2006, 6.4 'Phase-aligned formant (PAF) generator', pp. 158-164
+- **DSP.4.10 Checkpoint: phase tricks by ear** (15 min) — Tell phase distortion, sync, phase modulation, feedback and ring modulation apart, and rebuild one from a target.  
+  *First:* DSP.4.01, DSP.4.03, DSP.4.05, DSP.4.06, DSP.4.07, DSP.4.09. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-MATCH + C-PATCH: identify five clips, then match one by patching; code scores spectrum distance.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134; Puckette 2006, 5.2 'Multiplying audio signals', pp. 122-126
+
+### DSP.5 Modulation from blocks (6 h 30 min)
+
+Build envelopes, LFOs, slew, sample and hold, random and chaos sources, logic, clocks and counters, then sequencers, and route them anywhere.
+
+*Interactive:* C-PATCH with control and gate blocks; every modulation cable has a mini scope so the learner sees the shape moving while hearing what it does. C-CURVE draws custom shapes.
+
+- **DSP.5.01 An envelope from ramps** (25 min, then about 10 minutes a day until it passes) — An envelope is a set of ramps started by a gate: rise on note-on, settle, then fall on note-off; you build it from a line block and the gate.  
+  *First:* DSP.1.05, SYNTH.4.01. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE + C-PIANO: build an attack-decay-sustain-release from ramp blocks; code checks the timing on the scope.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 4.1 'Envelope generators', pp. 89-91; Puckette 2006, 4.8 'Examples' (ADSR envelope generator; transfer functions for amplitude control), pp. 103-107; Pejrolo and Metcalfe 2017, 'Envelope generators', pp. 71-73
+- **DSP.5.02 Curved envelopes by squaring** (30 min) — Squaring or raising a straight ramp to a power bends it into the curved shapes ears expect for fades and pitch drops.  
+  *First:* DSP.5.01, SYNTH.4.08. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-CURVE + C-ABX: compare straight and squared fades.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 4.2 'Linear and curved amplitude shapes', pp. 92-94; Farnell 2010, '13.1 Curved Envelopes', pp. 210-211
+- **DSP.5.03 LFOs are slow oscillators** (25 min) — Any oscillator from unit 2, slowed down below hearing, is an LFO; scale and offset map it onto a knob's useful range.  
+  *First:* DSP.2.01, DSP.1.06, SYNTH.5.01. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: feed a slow phasor-made triangle to a filter knob through a range block.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70; Farnell 2010, '14.3 Event-Synchronised LFO; List Sequencer; Textfile Control', pp. 229-232
+- **DSP.5.04 Slew: smoothing a jump into a glide** (25 min) — A slew block lets a value move only so fast, turning steps into glides; it is also a one-pole low-pass on a control signal.  
+  *First:* DSP.5.03, SYNTH.11.04. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: slew a stepped LFO and a pitch; set rise and fall separately.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '10.7 Delay Cascade; Last Float and Averages; Running Maximum; Float Low Pass', pp. 182-183; Puckette 2006, 8.3.1 'One-pole low-pass filter', pp. 236-237
+- **DSP.5.05 Sample and hold** (25 min) — A sample-and-hold block grabs its input on each trigger and holds it, turning noise into random steps or a slow wave into a staircase.  
+  *First:* DSP.5.03, SYNTH.5.07. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: sample noise with a clock and slew the result for random glides.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74
+- **DSP.5.06 Random sources: noise, drift and weighted chance** (25 min) — White noise, slowly smoothed random values and weighted random choices give movement that never repeats exactly.  
+  *First:* DSP.5.05, SYNTH.2.04. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: compare white, filtered and stepped-and-slewed random; code checks each source's spread.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '10.6 Arithmetic, Trigonometric and Random Number Objects', pp. 177-178; Pejrolo and Metcalfe 2017, 'Noise', pp. 57-59; Farnell 2010, '57 R2D2: Analysis; Model; Random Line Slides', pp. 635-636
+- **DSP.5.07 Gates and logic: and, or, compare** (25 min) — Comparing a signal with a threshold makes a gate; and, or and not blocks combine gates into rhythms and conditions.  
+  *First:* DSP.1.04. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: make a gate from an LFO crossing a threshold, then combine two with 'and'; quiz on the resulting rhythm (C-QUIZ).  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '10.6 Comparative Objects; Boolean Logical Objects', pp. 178-179; Puckette 2006, 3.6 'Event detection', pp. 69-71
+- **DSP.5.08 Clocks and dividers** (25 min) — A clock is a phasor turned into ticks; counting ticks and resetting every N divides it into slower clocks for bars and phrases.  
+  *First:* DSP.5.07, DSP.2.01, RHYTHM.1. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-GRID: drive a drum grid from your own clock and two dividers; code checks the divided rates.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '14.3 Timebase; Select Sequencer; Partitioning Time; Dividing Time', pp. 227-229; Farnell 2010, '10.7 Constrained Counting; Accumulator; Rounding; Scaling', pp. 179-180
+- **DSP.5.09 A sequencer from a counter and a table** (25 min, then about 10 minutes a day until it passes) — A counter stepping through a table of values is a step sequencer; the table can hold pitches, filter amounts or anything else.  
+  *First:* DSP.5.08, SYNTH.5.08. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-PIANO: fill an 8-step table and clock it into your oscillator's pitch; code checks the notes played.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74; Puckette 2006, 3.10 'Examples' (analog-style sequencer; MIDI-style synthesizer), pp. 83-85; Pejrolo and Metcalfe 2017, 'Pattern sequencer', p. 88
+- **DSP.5.10 Uneven loops: two sequences of different length** (25 min) — Running a 5-step and a 7-step sequence from one clock makes a pattern that takes 35 steps to repeat; probability gates add variation.  
+  *First:* DSP.5.09, RHYTHM.9. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-GRID: modulate pitch with one counter and filter with another; code shows when they realign.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '14.3 Event-Synchronised LFO; List Sequencer; Textfile Control', pp. 229-232; Farnell 2010, '10.6 Arithmetic, Trigonometric and Random Number Objects', pp. 177-178
+- **DSP.5.11 Modulating the modulators** (25 min) — Cables can modulate another modulator's rate or depth, so one slow source can bring a fast wobble in and out.  
+  *First:* DSP.5.03, SYNTH.6.06. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE: LFO on LFO rate and depth; C-SPECTRO shows the moving pattern.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87; Puckette 2006, 3.8 'Operations on control streams', pp. 74-77
+- **DSP.5.12 A sound's own level as a modulator** (25 min) — Following the level of an audio signal gives a control signal you can send anywhere, such as opening a filter when a drum hits.  
+  *First:* DSP.5.04, SYNTH.6.11. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: rectify and smooth a drum loop and use it to drive a filter; adjust smoothing and hear the change.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.4.2 'Envelope following', pp. 252-254; Puckette 2006, 8.5 'Examples' (envelope followers), pp. 257-258
+- **DSP.5.13 Quantising pitch to a scale** (25 min, then about 10 minutes a day until it passes) — Rounding a random or slow control to the nearest note of a scale turns wandering values into melodies.  
+  *First:* DSP.5.06, DSP.2.07, THEORY.3. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-PIANO: feed slewed random into a scale-rounding block; code checks every played note is in the chosen scale.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '10.7 Constrained Counting; Accumulator; Rounding; Scaling', pp. 179-180; Puckette 2006, 1.9 'Examples' (conversion between frequency and pitch), p. 22
+- **DSP.5.14 Project: a patch that plays itself for a minute** (60 min) — Combine clock, counters, random and envelopes into a short evolving loop with no keyboard input.  
+  *First:* DSP.5.09, DSP.5.10, DSP.5.11, DSP.5.12, DSP.5.13, DSP.5.02. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-PATCH + C-SPECTRO: brief with a checklist; code checks the patch runs for 60 s without clipping or silence, and the learner judges whether it stays interesting.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '14.3 Timebase; Select Sequencer; Partitioning Time; Dividing Time', pp. 227-229; Farnell 2010, '14.3 Event-Synchronised LFO; List Sequencer; Textfile Control', pp. 229-232; Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74
+
+### DSP.6 Delays as building blocks (4 h 45 min)
+
+From the one-sample delay to combs, chorus, flanger, the plucked string and feedback networks: the delay line is the most useful block in the patcher.
+
+*Interactive:* C-PATCH with delay-write and delay-read blocks, a feedback cable that turns red above a safe gain, and C-SPECTRUM showing comb teeth as they form.
+
+- **DSP.6.01 The one-sample delay** (25 min) — Delaying by one sample and adding or subtracting gives the simplest low-pass and high-pass; this one block is the seed of every filter.  
+  *First:* DSP.1.06, ACOU.4.11. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: add a signal to itself one sample late, then subtract; read the two frequency curves.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.2 'Elementary filters', pp. 229-235; Farnell 2010, '13.4 Delay; Phase Cancellation', pp. 213-215
+- **DSP.6.02 A delay line: write here, read later** (25 min) — A delay line records the signal into a loop of memory and reads it back a set time later; read and write are separate blocks.  
+  *First:* DSP.6.01, FX.4.01. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: delay a click by 250 ms and see two clicks.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.10 'Examples' (fixed, noninterpolating delay line; recirculating comb filter), pp. 208-209; Puckette 2006, 7.3 'Delay networks', pp. 180-184
+- **DSP.6.03 Short delays make combs** (25 min) — Adding a copy delayed by a few milliseconds cuts evenly spaced notches; feeding it back makes evenly spaced peaks that sound like a pitch.  
+  *First:* DSP.6.02, FX.4.12, FX.4.13. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: set the delay by note number so the comb is tuned; code checks the comb peak at the note.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.3 'Delay networks', pp. 180-184; Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189; Puckette 2006, 7.10 'Examples' (fixed, noninterpolating delay line; recirculating comb filter), pp. 208-209
+- **DSP.6.04 Feedback without blowing up** (20 min) — Feedback gain below one dies away, at one rings forever, above one grows until it clips; a clip or soft shaper inside the loop keeps it safe.  
+  *First:* DSP.6.03, FX.4.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-METER: raise feedback past one with and without a clip in the loop; the limiter stays on and code logs peak level.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189; Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211
+- **DSP.6.05 Something in the loop** (25 min) — A filter, shaper or pitch-shifter inside a feedback loop acts again on every pass, so echoes darken, dirty or climb.  
+  *First:* DSP.6.04, FX.4.22. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: put a low-pass, then a fold, then both in the loop; watch each echo change.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189; Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211
+- **DSP.6.06 Moving the read point: fractional delay** (30 min) — A delay time that moves smoothly needs to read between samples, using interpolation; moving it bends the pitch of what passes through.  
+  *First:* DSP.6.02, FX.4.18. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: sweep the delay time with and without interpolation; C-ABX on the zipper.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.7 'Variable and fractional shifts', pp. 196-201; Puckette 2006, 7.8 'Fidelity of interpolating delay lines', pp. 201-202; Puckette 2006, 2.5 'Interpolation', pp. 43-46
+- **DSP.6.07 Chorus from a wobbling delay** (25 min) — A slow LFO moving a delay of about 10 to 30 ms, mixed with the dry signal, gives chorus; two LFOs out of step widen it to stereo.  
+  *First:* DSP.6.06, DSP.5.03, FX.6.02. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRO: build mono, then stereo chorus; code checks the delay range stays in the chorus zone.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '14.4 Effects: Stereo Chorus/Flanger; Simple Reverberation', pp. 232-235; Puckette 2006, 7.9 'Pitch shifting', pp. 202-208
+- **DSP.6.08 Flanger: a moving comb with feedback** (25 min) — Shorter moving delays (under about 10 ms) sweep a comb up and down; feedback deepens the peaks into the familiar jet sound.  
+  *First:* DSP.6.07, DSP.6.03, FX.6.04. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: turn your chorus into a flanger with two knobs; watch the moving comb.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211; Farnell 2010, '14.4 Effects: Stereo Chorus/Flanger; Simple Reverberation', pp. 232-235; Snoman 2009, ch. 2 'Phasers and flangers', pp. 54-55
+- **DSP.6.09 Karplus-Strong: a pluck from a burst and a loop** (25 min, then about 10 minutes a day until it passes) — A short noise burst into a tuned delay loop with gentle averaging in the feedback becomes a plucked string; loop length sets pitch and averaging sets decay.  
+  *First:* DSP.6.03, DSP.6.01, MODEL.2.03. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-PIANO + C-SCOPE: build the string, then play it; code checks the pitch against the keyboard.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Karplus and Strong 1983, 'Plucked-String Algorithm', pp. 44-45; Karjalainen et al 1998, 'single delay-loop (SDL) model; figures 2-3', pdf pp. 2-5; Välimäki et al 2006, §9.4 'The Karplus-Strong algorithm', pp. 53
+- **DSP.6.10 Tuning the string: fractional loop length** (20 min, then about 10 minutes a day until it passes) — A loop of whole samples can only hit some pitches; a small all-pass or interpolation block makes up the fraction so high notes stay in tune.  
+  *First:* DSP.6.09, DSP.6.06, MODEL.2.06. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-PIANO: play a high scale with and without the tuning block; code reports cents error per note.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Karjalainen et al 1998, 'fractional delay filter', pdf pp. 5-7; Karplus and Strong 1983, 'Modifications in the Basic Algorithm', pp. 46-48
+- **DSP.6.11 A diffuser: all-passes in a chain** (25 min) — An all-pass delay passes every frequency at the same level but smears it in time; a few in series turn a click into a short wash.  
+  *First:* DSP.6.03, FX.4.23. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE + C-SPECTRUM: chain four all-passes; see the click spread on the scope while the spectrum stays flat.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.3.11 'All-pass filters', p. 249; Dattorro 1997, 1.3 'Discussion of the reverberator' (all-pass diffusers), pp. 663-664; Puckette 2006, 8.5 'Examples' (making and using all-pass filters), p. 261
+- **DSP.6.12 Checkpoint: build it from delays** (15 min) — Rebuild a comb, a chorus, a flanger and a pluck from delay blocks to match four targets.  
+  *First:* DSP.6.05, DSP.6.08, DSP.6.10, DSP.6.11. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-MATCH + C-PATCH + C-QUIZ: four targets; code scores match.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.3 'Delay networks', pp. 180-184; Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189
+
+### DSP.7 Filters from scratch (5 h 15 min)
+
+Build low-pass and high-pass filters by averaging, then the all-pass, the state-variable filter, resonance and self-oscillation, filter FM and a driven ladder.
+
+*Interactive:* C-PATCH with delay, multiply and add blocks; C-SPECTRUM runs noise through every filter so its curve is drawn live, and C-CURVE lets the learner drag the cutoff.
+
+- **DSP.7.01 Averaging is a low-pass filter** (25 min) — Mixing each new sample with some of the last output smooths fast wiggles and keeps slow ones; one knob sets the cutoff.  
+  *First:* DSP.6.01, METHODS.1.19. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: build the one-pole low-pass from three blocks; move the coefficient and watch the curve.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.3.1 'One-pole low-pass filter', pp. 236-237; Farnell 2010, '13.4 Filters; User-Friendly Filters', pp. 215
+- **DSP.7.02 High-pass by subtracting the low-pass** (25 min) — Taking the low-passed signal away from the original leaves the highs; the same trick gives a DC blocker that removes offsets.  
+  *First:* DSP.7.01. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: subtract and compare; use it to clean the offset from your biased clipper.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.3.2 'One-pole, one-zero high-pass filter', pp. 237-238; Farnell 2010, '13.4 Filters; User-Friendly Filters', pp. 215
+- **DSP.7.03 Stacking poles: steeper slopes** (25 min) — Two or four one-pole filters in a row give 12 or 24 dB per octave; they still have no resonance on their own.  
+  *First:* DSP.7.01, SYNTH.3.04. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: chain one to four stages; code reads the slope.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.3.6 'Butterworth filters', pp. 240-243; Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-229
+- **DSP.7.04 The all-pass filter, built by hand** (25 min) — Combining a delay with feedforward and feedback of opposite sign gives a filter that passes all frequencies equally but shifts their timing.  
+  *First:* DSP.6.01, SYNTH.3.15. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM + C-SCOPE: build it; the spectrum stays flat while the scope shows the shifted wave.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.3.11 'All-pass filters', p. 249; Puckette 2006, 8.5 'Examples' (making and using all-pass filters), p. 261
+- **DSP.7.05 Phaser from all-passes** (25 min) — Mixing a signal with an all-pass chain makes notches; moving the all-passes with an LFO sweeps them, which is a phaser.  
+  *First:* DSP.7.04, DSP.5.03, FX.6.07. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: four, then eight stages; count the notches.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.5 'Examples' (making and using all-pass filters), p. 261; Snoman 2009, ch. 2 'Phasers and flangers', pp. 54-55
+- **DSP.7.06 The state-variable filter** (25 min) — Two integrators in a loop with feedback give low-pass, band-pass and high-pass outputs at once from one tuned circuit.  
+  *First:* DSP.7.01, SYNTH.3.03. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: build the loop and probe the three outputs; code checks they cross at the cutoff.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Dattorro 1997, 3 'Chamberlin filter topology', pp. 674-677; Farnell 2010, '13.4 Integration; Differentiation', pp. 215-217
+- **DSP.7.07 Resonance is feedback around the filter** (25 min) — Feeding the band-pass back more strongly makes a peak at the cutoff; turn it up and the filter rings and gets louder.  
+  *First:* DSP.7.06, SYNTH.3.16. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM + C-METER: raise resonance on pink noise and watch the peak and the level.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Dattorro 1997, 3.2.3 'Peak gain', p. 678; Puckette 2006, 8.3.10 'Impulse responses of recirculating filters', pp. 246-249; Pejrolo and Metcalfe 2017, 'Sound Design 3.1: exploring resonance and self-oscillation using pink noise', pp. 62-64
+- **DSP.7.08 Self-oscillation: a filter that sings** (25 min, then about 10 minutes a day until it passes) — With enough feedback the filter makes a sine at its cutoff with no input; key-track the cutoff and it plays notes.  
+  *First:* DSP.7.07, DSP.2.07. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-PIANO: play the self-oscillating filter; code checks tuning across two octaves.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Sound Design 3.1: exploring resonance and self-oscillation using pink noise', pp. 62-64; Dattorro 1997, 2.3 'Resonator', pp. 668-669
+- **DSP.7.09 Moving the cutoff fast and safely** (20 min) — A filter whose cutoff jumps can click or blow up; smoothing the cutoff and choosing a stable design keep fast sweeps clean.  
+  *First:* DSP.7.06, DSP.5.04, METHODS.1.25. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: sweep with a square LFO, then a slewed one; code flags clicks.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.3.9 'Time-varying coefficients', pp. 245-246; Dattorro 1997, 3 'Chamberlin filter topology', pp. 674-677
+- **DSP.7.10 Filter FM: audio on the cutoff** (25 min) — Modulating the cutoff at audio rate adds sidebands and grit; with resonance it gives metallic, vocal or snarling tones.  
+  *First:* DSP.7.07, DSP.4.04. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRUM: patch the oscillator into the cutoff and raise the depth.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.3.9 'Time-varying coefficients', pp. 245-246; Puckette 2006, 8.4.1 'Subtractive synthesis', pp. 250-251
+- **DSP.7.11 A driven ladder: saturation inside the loop** (30 min) — Four stages with a soft clip in each and feedback from the end give the classic thick low-pass; drive changes the character, not just the level.  
+  *First:* DSP.7.03, DSP.7.07, DSP.3.02, METHODS.1.22. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM + C-ABX: build it with and without the shapers inside and compare at high resonance.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Välimäki and Huovilainen 2006, 'Digital Moog filter', pp. 26-28; Välimäki and Huovilainen 2006, 'Improved Moog filter', pp. 27-28
+- **DSP.7.12 A bank of band-passes** (25 min) — Several band-pass filters in parallel, each with its own centre and level, carve vowels and resonant bodies.  
+  *First:* DSP.7.06, METHODS.7.08. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: set three bands for an 'ah' and an 'ee'; code compares peak positions with vowel tables.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.3.4-8.3.5 'Band-pass filter; peaking and stop-band filter', pp. 239-240; Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585
+- **DSP.7.13 Checkpoint: filters from scratch** (15 min) — Build a one-pole, a state-variable and a ladder, and name filter types and slopes from the analyser.  
+  *First:* DSP.7.02, DSP.7.05, DSP.7.08, DSP.7.09, DSP.7.10, DSP.7.11, DSP.7.12. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-SPECTRUM + C-PATCH: six curves to name and one filter to build; code scores.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-229
+
+### DSP.8 Dynamics from blocks (3 h 30 min)
+
+Build an envelope follower, then a compressor, gate, ducker and transient shaper from it.
+
+*Interactive:* C-PATCH with a level detector, a gain-computer drawn in C-CURVE and a gain block; C-METER shows input, output and gain reduction over time.
+
+- **DSP.8.01 The level detector** (25 min) — Rectify, then smooth with separate attack and release: this follower tracks a signal's level and is the heart of every dynamics processor.  
+  *First:* DSP.5.12, FX.2.02. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: build it and overlay its output on the drum waveform; code checks attack and release times.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.4.2 'Envelope following', pp. 252-254; Puckette 2006, 8.5 'Examples' (envelope followers), pp. 257-258
+- **DSP.8.02 A compressor from a detector and a curve** (25 min) — Turn the detected level into decibels, apply a threshold and ratio curve, and use the result to turn the signal down.  
+  *First:* DSP.8.01, FX.2.05. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-CURVE + C-METER: draw the transfer curve; code compares your compressor with the built-in one on a test loop.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 9.4.1 'Narrow-band companding', pp. 276-278; Snoman 2009, ch. 2 'Compression theory', pp. 31-35; Puckette 2006, 1.2 'Units of amplitude', pp. 4-6
+- **DSP.8.03 Knee, make-up and peak versus average** (25 min) — Rounding the curve's corner, adding gain back and choosing a fast peak or slow average detector change how obvious the compression is.  
+  *First:* DSP.8.02, FX.2.11, FX.2.12. *Does:* lab. *Status:* partly  
+  *Interaction:* C-PATCH + C-ABX + C-METER: switch each option and judge; code shows the gain trace.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Snoman 2009, ch. 2 'Compression theory', pp. 31-35; Puckette 2006, 8.4.2 'Envelope following', pp. 252-254
+- **DSP.8.04 A gate with hysteresis** (25 min) — A gate closes below a threshold; two thresholds (open high, close lower) and a hold time stop it chattering.  
+  *First:* DSP.8.01, DSP.5.07, FX.2.24. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE: gate a noisy drum loop; code counts open-close flips with and without hysteresis.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Snoman 2009, ch. 2 'Noise gates', pp. 48-50; Puckette 2006, 3.6 'Event detection', pp. 69-71
+- **DSP.8.05 Ducking from another signal** (25 min) — Feeding the detector from a kick instead of the bass makes the bass dip on every kick; the same patch pumps pads and delays.  
+  *First:* DSP.8.02, FX.2.29. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-METER: key a bass from a kick; code checks the dip lines up with each kick.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.4.2 'Envelope following', pp. 252-254; Snoman 2009, ch. 2 'Compression theory', pp. 31-35
+- **DSP.8.06 A transient shaper from two followers** (25 min) — A fast follower minus a slow one is large only at the start of a hit; using that difference as gain boosts or softens attacks.  
+  *First:* DSP.8.01, FX.2.27. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE: overlay fast, slow and difference; turn attack up and down on a drum loop.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.4.2 'Envelope following', pp. 252-254
+- **DSP.8.07 Multiband: split, process, sum** (25 min) — Splitting with low-pass and high-pass filters that add back to the original lets each band be compressed or distorted on its own.  
+  *First:* DSP.8.02, DSP.7.02, FX.2.32. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRUM: build a two-band split, check the sum is flat, then compress only the top.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-229; Puckette 2006, 8.4.2 'Envelope following', pp. 252-254
+- **DSP.8.08 Look-ahead: delay the audio, not the detector** (20 min) — Delaying the audio a few milliseconds while the detector hears it early lets a limiter act before the peak arrives.  
+  *First:* DSP.8.02, DSP.6.02, FX.2.20. *Does:* lab. *Status:* partly  
+  *Interaction:* C-PATCH + C-METER: build a look-ahead limiter; code checks no sample passes the ceiling.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.4.2 'Envelope following', pp. 252-254; Puckette 2006, 7.3 'Delay networks', pp. 180-184
+- **DSP.8.09 Checkpoint: dynamics built by hand** (15 min) — Rebuild a compressor, a gate and a ducker to match three processed loops.  
+  *First:* DSP.8.03, DSP.8.04, DSP.8.05, DSP.8.06, DSP.8.07, DSP.8.08. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-MATCH + C-PATCH + C-QUIZ: three targets; code compares gain traces.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.4.2 'Envelope following', pp. 252-254
+
+### DSP.9 Space: reverbs from blocks (4 h 15 min)
+
+Build a plate reverb after Dattorro, a feedback-delay-network reverb, and shimmer and freeze effects.
+
+*Interactive:* C-PATCH with a reverb template that is filled in block by block; C-SCOPE shows the impulse response growing denser, C-SPECTRO shows the tail's colour.
+
+- **DSP.9.01 Combs and all-passes: the first reverbs** (25 min) — Parallel feedback combs make a decaying tail and all-passes in series thicken it; the result is metallic until the parts are chosen with care.  
+  *First:* DSP.6.03, DSP.6.11, FX.5.10. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: build four combs and two all-passes; listen to a click and hear the ringing.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.6 'Artificial reverberation', pp. 193-196; Farnell 2010, '14.4 Effects: Stereo Chorus/Flanger; Simple Reverberation', pp. 232-235
+- **DSP.9.02 Plate reverb, part 1: input diffusion** (25 min) — A short pre-delay, a gentle low-pass and four all-passes smear the input before it reaches the loop.  
+  *First:* DSP.9.01, FX.5.11. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-FLOW: build the input section following the diagram; code checks the impulse density.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Dattorro 1997, 1 'Reverberation' (figure 1), pp. 660-663; Dattorro 1997, 1.3 'Discussion of the reverberator' (all-pass diffusers), pp. 663-664
+- **DSP.9.03 Plate reverb, part 2: the tank** (25 min) — Two cross-fed delay loops, each with an all-pass, a damping filter and a decay gain, trap the sound; taps from inside give the output.  
+  *First:* DSP.9.02, FX.5.13. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE + C-SPECTRO: finish the tank and set decay and damping; code measures the decay time.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Dattorro 1997, 1 'Reverberation' (figure 1), pp. 660-663; Dattorro 1997, 1.3 'Discussion of the reverberator' (all-pass diffusers), pp. 663-664
+- **DSP.9.04 Plate reverb, part 3: a slow wobble in the tank** (25 min) — Slowly moving two delays in the tank breaks up ringing notes and makes the tail smoother.  
+  *First:* DSP.9.03, DSP.6.06, FX.5.15. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-ABX: switch modulation on and off on a sustained note.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Dattorro 1997, 1.3.7 'Delay modulation', p. 665
+- **DSP.9.05 A feedback delay network** (25 min) — Several delays whose outputs are mixed back into all inputs through a balanced mixing block give a dense, even tail that is easy to control.  
+  *First:* DSP.6.03, DSP.6.04. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: build a four-delay network with a mixing block; code checks the loop keeps its energy when decay is set to one.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.5 'Power conservation and complex delay networks', pp. 189-193; Puckette 2006, 7.6 'Artificial reverberation', pp. 193-196; Puckette 2006, 7.6.1 'Controlling reverberators', pp. 196-197
+- **DSP.9.06 Decay time and damping per band** (20 min) — A filter in each loop makes highs die sooner than lows, the way real rooms do; separate decay controls set the colour of the tail.  
+  *First:* DSP.9.05, FX.5.07. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRO: set bright and dark tails and read the decay per band.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.6.1 'Controlling reverberators', pp. 196-197; Dattorro 1997, 1 'Reverberation' (figure 1), pp. 660-663
+- **DSP.9.07 Freeze: an endless tail** (25 min) — Setting the loop gain to one and stopping new input holds the tail forever; it becomes a pad from any sound.  
+  *First:* DSP.9.05, FX.5.19. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-METER: freeze a chord and check the level stays steady for 30 s.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.5 'Power conservation and complex delay networks', pp. 189-193
+- **DSP.9.08 Shimmer: a pitch shifter inside the loop** (25 min) — Putting an octave-up shifter in the reverb loop makes each pass rise, so the tail climbs into a bright halo.  
+  *First:* DSP.9.05, DSP.6.05, FX.8.02. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: add the shifter in the loop and watch octaves stack; keep a low-pass in the loop to tame it.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.9 'Pitch shifting', pp. 202-208; Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189
+- **DSP.9.09 Project: your own reverb** (60 min) — Design a reverb with its own character, for example dark and huge or short and metallic, and use it on a bass-music loop.  
+  *First:* DSP.9.04, DSP.9.06, DSP.9.07, DSP.9.08. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT + C-PATCH + C-METER: code checks decay time, stability and no clipping; the learner judges the character.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Dattorro 1997, 1 'Reverberation' (figure 1), pp. 660-663; Puckette 2006, 7.6 'Artificial reverberation', pp. 193-196
+
+### DSP.10 Pitch and time (3 h 25 min)
+
+Build a pitch shifter from two delay lines, a granular engine from a buffer and windows, ring and frequency shifting.
+
+*Interactive:* C-PATCH with buffer, window and grain blocks; C-GRAIN shows grains on the source wave while C-SPECTRO shows the pitch moving.
+
+- **DSP.10.01 A moving delay changes pitch** (25 min) — When the delay time grows, the output plays slower and lower; when it shrinks, faster and higher; a sawtooth on the delay time gives a steady shift until it jumps back.  
+  *First:* DSP.6.06, FX.4.17. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE + C-SPECTRUM: drive the delay time with a slow ramp; code reads the shifted pitch.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.9 'Pitch shifting', pp. 202-208; Puckette 2006, 7.7 'Variable and fractional shifts', pp. 196-201
+- **DSP.10.02 A pitch shifter from two delays and two windows** (25 min) — Two ramped delays half a cycle apart, each faded in and out by a window, cover each other's jumps and give a smooth shift.  
+  *First:* DSP.10.01, FX.8.02. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: build both taps and the crossfade; code checks the shift in semitones.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.9 'Pitch shifting', pp. 202-208; Puckette 2006, 7.10 'Examples' (reverberator; pitch shifter), pp. 218-220
+- **DSP.10.03 Window size: flutter against echo** (25 min) — Short windows give a buzzy flutter; long ones give audible echoes; the right size depends on the sound.  
+  *First:* DSP.10.02, FX.8.03. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-ABX: try three window sizes on voice and bass.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.9 'Pitch shifting', pp. 202-208
+- **DSP.10.04 Recording into a buffer and reading it back** (25 min) — A buffer block records sound; a phasor can read it at any speed or direction, which is a sampler built by hand.  
+  *First:* DSP.2.06, SAMPLE.2. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: record a phrase, then read it back at half speed and backwards.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 2.2 'Sampling', pp. 32-35; Puckette 2006, 2.6 'Examples' (looping samplers; overlapping sample looper), pp. 52-57
+- **DSP.10.05 A grain: a window times a slice** (25 min) — Multiplying a short slice of buffer by a smooth window gives one grain; many overlapping grains make a cloud.  
+  *First:* DSP.10.04, GRAIN.3.01. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-GRAIN + C-SCOPE: build one grain voice, then four overlapping voices.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Roads 2001, Microsound, ch. 3, 'Anatomy of a Grain', pp. 87-90; Roads 2001, Microsound, ch. 3, 'The Grain Generator', pp. 90-91; Farnell 2010, '21.1 Granular Synthesis: A Grain Generator', pp. 305-307
+- **DSP.10.06 Granular engine: position, size, density, spray** (25 min) — A clock sets density, a slewed random sets position spray and each grain's speed sets its pitch, so time and pitch can be changed separately.  
+  *First:* DSP.10.05, DSP.5.06, DSP.5.08, GRAIN.3.21. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-GRAIN + C-SPECTRO: freeze a moment of a vocal and spread it; code checks grain rate and overlap.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Roads 2001, 5 'Granulation from sound files with asynchronous playback', pp. 188-191; Farnell 2010, '21.1 A Granular Texture Source', pp. 310-312; Farnell 2010, '21.2 Time and Pitch Alteration', pp. 312-313
+- **DSP.10.07 Ring modulation as an effect** (25 min) — Multiplying any sound by a sine makes sum and difference tones that ignore the harmony, giving bell, robot or metallic colours.  
+  *First:* DSP.4.08, FX.6.12. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: ring-modulate a bass with a tuned and a fixed sine; compare.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.2 'Multiplying audio signals', pp. 122-126; Puckette 2006, 6.3 'Movable ring modulation', pp. 156-158; Pejrolo and Metcalfe 2017, 'Ring Modulation', pp. 84-85
+- **DSP.10.08 Frequency shifting in words** (15 min) — A frequency shifter moves every partial up by the same number of hertz, which breaks harmonic ratios; it is built from two ring modulators fed by signals a quarter-cycle apart.  
+  *First:* DSP.10.07, FX.8.09. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-PATCH + C-SPECTRUM: use a ready-made shifter block; see why the partials stop lining up.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.4.3 'Single sideband modulation', pp. 254-255; Puckette 2006, 8.5 'Examples' (single sideband modulation), pp. 259-260; Farnell 2010, '20.4 Single Sideband Modulation', pp. 295-296
+- **DSP.10.09 Checkpoint: pitch, time or frequency?** (15 min) — Tell pitch shifting, time-stretching, granular freezing, ring modulation and frequency shifting apart and rebuild one.  
+  *First:* DSP.10.03, DSP.10.06, DSP.10.08. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-SPECTRO + C-MATCH: five clips and one rebuild; code scores.  
+  *Sources:* Puckette 2006, 7.9 'Pitch shifting', pp. 202-208; Roads 2001, 5 'Pitch shifting on a micro time scale', pp. 195-198
+
+### DSP.11 Spectral: working on the frequencies (3 h 20 min)
+
+See the FFT as pictures, then freeze, blur, filter and gate a sound in the frequency domain, and build a vocoder from a filter bank.
+
+*Interactive:* C-PATCH with a spectral frame block that turns a stream into frames of bins and back; C-SPECTRO shows the bins the learner is editing.
+
+- **DSP.11.01 The FFT in pictures** (15 min) — The FFT measures how much of each frequency is in a short window; doing it again and again gives the spectrogram, and the inverse turns bins back into sound.  
+  *First:* ACOU.11.11, GRAIN.6.04. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-SPECTRO + C-PATCH: pass a sound through analysis and resynthesis unchanged and null-test it.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 9.3 'Fourier analysis of non-periodic signals', pp. 269-274; Puckette 2006, 9.4 'Fourier analysis and reconstruction of audio signals', pp. 274-276; Puckette 2006, 9.7 'Examples' (Fourier analysis and resynthesis in Pd), pp. 286-291
+- **DSP.11.02 Window size: sharp in time or sharp in pitch** (25 min) — Long windows separate close pitches but smear attacks; short windows keep attacks but blur pitch.  
+  *First:* DSP.11.01, GRAIN.6.06. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-PATCH + C-ABX: change the window and listen to a drum and a chord.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 9.3 'Fourier analysis of non-periodic signals', pp. 269-274; Puckette 2006, 9.4 'Fourier analysis and reconstruction of audio signals', pp. 274-276
+- **DSP.11.03 Spectral filtering: draw the curve** (25 min) — Multiplying each bin by a drawn gain gives any EQ curve, including impossible brick-wall ones.  
+  *First:* DSP.11.01, METHODS.7.12. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-CURVE + C-SPECTRUM: draw a comb of gains and hear it.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 9.4 'Fourier analysis and reconstruction of audio signals', pp. 274-276; Puckette 2006, 9.7 'Examples' (Fourier analysis and resynthesis in Pd), pp. 286-291
+- **DSP.11.04 Spectral gate: keep only the loud bins** (25 min) — Setting quiet bins to zero removes noise or leaves only the strongest partials, a thin glassy version of the sound.  
+  *First:* DSP.11.03, METHODS.7.13. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRO: raise the gate threshold on a noisy pad.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 9.4.1 'Narrow-band companding', pp. 276-278
+- **DSP.11.05 Spectral freeze and blur** (25 min) — Holding one frame's magnitudes and letting phases run on freezes a moment; averaging frames over time blurs it into a wash.  
+  *First:* DSP.11.01, DSP.5.05. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: trigger a freeze with a gate and blur with a slew on the bins.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 9.5 'Phase', pp. 279-283; Puckette 2006, 9.6 'Phase bashing', pp. 284-286; Puckette 2006, 9.7 'Examples' (timbre stamp; phase vocoder time bender), pp. 291-293
+- **DSP.11.06 Timbre stamping: one sound's shape on another** (25 min) — Using one sound's bin levels to shape another's turns a pad into speech or a bass into a choir.  
+  *First:* DSP.11.03, METHODS.7.14. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRO: stamp a vocal onto a saw chord.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 9.4.2 'Timbre stamping (classical vocoder)', pp. 278-279; Puckette 2006, 9.7 'Examples' (timbre stamp; phase vocoder time bender), pp. 291-293
+- **DSP.11.07 A classic vocoder from a filter bank** (25 min) — Splitting the voice and the synth into matching bands, following each voice band's level and using it on the synth band rebuilds the vocoder without the FFT.  
+  *First:* DSP.7.12, DSP.8.01, FX.8.13. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: build eight bands, then sixteen; code checks band centres are spread evenly in octaves.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 9.4.2 'Timbre stamping (classical vocoder)', pp. 278-279; Puckette 2006, 8.4.2 'Envelope following', pp. 252-254
+- **DSP.11.08 Phase vocoder stretch in words** (20 min) — Reading frames slower than they were written stretches time; keeping each bin's phase moving correctly stops it going phasey.  
+  *First:* DSP.11.02, METHODS.7.16. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-PATCH + C-ABX: stretch a drum loop with and without phase correction.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 9.5 'Phase', pp. 279-283; Puckette 2006, 9.6 'Phase bashing', pp. 284-286; Puckette 2006, 9.7 'Examples' (timbre stamp; phase vocoder time bender), pp. 291-293
+- **DSP.11.09 Checkpoint: spectral by ear and eye** (15 min) — Name spectral filtering, gating, freezing, stamping and stretching from sound and spectrogram.  
+  *First:* DSP.11.04, DSP.11.05, DSP.11.06, DSP.11.07, DSP.11.08. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-SPECTRO: six clips; code scores.  
+  *Sources:* Puckette 2006, 9.4 'Fourier analysis and reconstruction of audio signals', pp. 274-276
+
+### DSP.12 Physical models from blocks (4 h 10 min)
+
+Combine exciters, delay loops, filters and resonators into plucked, struck, bowed-ish and resonant-body models, then bend them into new instruments.
+
+*Interactive:* C-PATCH with exciter, delay-loop and resonator blocks beside C-MODEL, so the learner moves a pluck point or damping on the model and sees the patch values change.
+
+- **DSP.12.01 Exciter and resonator** (15 min) — Most physical models are a short push (a burst, click or noise) into something that rings; changing the push changes the hit, changing the resonator changes the instrument.  
+  *First:* DSP.6.09, MODEL.1. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-PATCH + C-FLOW: swap three exciters into one loop and hear each.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Karjalainen et al 1998, 'single delay-loop (SDL) model; figures 2-3', pdf pp. 2-5; Farnell 2010, '15 Technique Introduction: Layered Approach; The Middle Layer', pp. 239-241
+- **DSP.12.02 Pluck position as a comb** (25 min) — Plucking near the end of a string brightens it; a short comb on the exciter copies that, removing harmonics at the pluck point.  
+  *First:* DSP.12.01, DSP.6.03, MODEL.2.07. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: add a comb before the loop and sweep its delay.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Karjalainen et al 1998, 'excitation position as a comb filter (figure 6)', pdf pp. 5-7
+- **DSP.12.03 Drums and noise from the same loop** (25 min) — Flipping the sign of the feedback at random turns the plucked loop into drum-like noise.  
+  *First:* DSP.6.09. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: add a random sign flip; tune the decay.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Karplus and Strong 1983, 'Drum Algorithm', pp. 46
+- **DSP.12.04 A modal bank: resonant filters as modes** (25 min) — A struck bar or bell can be modelled as a set of ringing band-pass filters at its mode frequencies, each with its own decay.  
+  *First:* DSP.7.12, MODEL.11.02. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: set six resonators from a bell's partial list and strike them.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Välimäki et al 2006, §6.2 'Filter-based modal methods', pp. 20; Farnell 2010, '29 Telephone Bell: Bell Oscillator; Envelope Generator; One Partial; Group; Testing the Group', pp. 376-378
+- **DSP.12.05 A body as a filter** (25 min) — Running a string through a few fixed resonances adds the body of an instrument; swapping bodies changes the instrument while keeping the string.  
+  *First:* DSP.12.04, MODEL.9.10. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-ABX: one string through three body filters.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Välimäki et al 2006, §9.3 'Instrument body modelling by digital filters', pp. 52-53
+- **DSP.12.06 A bowed-ish loop: steady push with a stick-slip shaper** (25 min) — Feeding a steady signal through a shaper that grips and releases, inside the string loop, keeps a note going like a bow.  
+  *First:* DSP.6.09, DSP.3.01, MODEL.3.01. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE: drive the loop with pressure and speed knobs; find the zone where it speaks.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Välimäki et al 2006, §11.1.1 'Bowed strings', pp. 57-58; Farnell 2010, '32 Creaking: Analysis; Stick-Slip Motion', pp. 395-397
+- **DSP.12.07 A blown tube: noise, a loop and a reflection** (25 min, then about 10 minutes a day until it passes) — Breath noise into a delay loop with a sign flip at the end and a soft shaper gives flute- and reed-like tones.  
+  *First:* DSP.12.01, MODEL.10.11. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-PIANO: build the loop and play it; code checks pitch tracks the keyboard.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Välimäki et al 2006, §11.2 'Case study: nonlinear string model using time-varying allpass filters', pp. 62-64; Farnell 2010, '45 Cars: Exciting New Overtones; A Warping Circular Waveguide; Advanced Engine Design', pp. 513-515
+- **DSP.12.08 Impossible instruments** (25 min) — Changing loop length, damping or body while a note rings makes instruments no material could be: stretching strings, melting bells.  
+  *First:* DSP.12.05, DSP.12.06, MODEL.10.20. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: modulate the loop length and the modal frequencies with LFOs.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Välimäki et al 2006, §11.3 'Modelling of time-varying phenomena', pp. 64-66; Farnell 2010, '33 Boing: Model; Method; Implementation', pp. 403-405
+- **DSP.12.09 Project: a playable physical model** (60 min, then about 10 minutes a day until it passes) — Build one model you can play from the keyboard with at least two expressive controls.  
+  *First:* DSP.12.02, DSP.12.03, DSP.12.08, DSP.12.07. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT + C-PATCH + C-PIANO: code checks tuning and range; the learner judges playability.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Karjalainen et al 1998, 'single delay-loop (SDL) model; figures 2-3', pdf pp. 2-5; Välimäki et al 2006, §6.2 'Filter-based modal methods', pp. 20
+
+### DSP.13 Chaos and feedback as sound design (3 h 5 min)
+
+Make feedback loops that sing, keep them safe, add nonlinear feedback and build no-input patches.
+
+*Interactive:* C-PATCH with a mandatory safety limiter and a loop-gain meter on each feedback cable; C-SPECTRO shows the loop's behaviour slide from steady to chaotic.
+
+- **DSP.13.01 A feedback loop that sings** (25 min) — A loop with a filter and a soft clip settles into a tone set by the loop delay and the filter; small changes push it to new pitches.  
+  *First:* DSP.6.04, DSP.6.05. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: build a loop with a band-pass and a clip; play the delay time like a pitch.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189; Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211
+- **DSP.13.02 Keeping feedback safe** (20 min) — A limiter in the loop and on the output, a DC blocker, a high-pass and a mute button stop a runaway patch from hurting ears or speakers.  
+  *First:* DSP.13.01, DSP.7.02, HEAR.12. *Does:* lab. *Status:* partly  
+  *Interaction:* C-PATCH + C-METER: a fault-finding drill where code injects a runaway; the learner adds the guards and code checks peaks stay below the ceiling.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211; Farnell 2010, '22.5 Dynamic Graph Configuration; Denormal and Drift Contingencies; Automatic Code Translation', pp. 323-324
+- **DSP.13.03 Nonlinear feedback: the shaper in the loop** (25 min) — A wavefolder or clipper inside the loop turns steady tones into rough, splitting, bursting ones as the gain rises.  
+  *First:* DSP.13.01, DSP.3.05. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: raise fold amount in the loop and mark where the tone splits.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.3 'Waveshaping', pp. 126-132; Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189
+- **DSP.13.04 Cross-modulating oscillators** (25 min) — Two oscillators modulating each other's pitch or phase can lock, beat or go chaotic depending on depth.  
+  *First:* DSP.4.07, DSP.4.04. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE: two sines cross-modulating; watch the scope's X-Y view as depth rises.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134; Pejrolo and Metcalfe 2017, 'Noise, distortion, and feedback!', pp. 150-151
+- **DSP.13.05 Chaos sources: iterated maps** (25 min) — Feeding a value through a simple curve and back into itself each clock tick gives sequences that settle, repeat or never repeat, depending on one knob.  
+  *First:* DSP.5.05, DSP.3.01. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-PATCH + C-SCOPE: build a clocked map from multiply and subtract; sweep its knob and use it as a modulator.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+- **DSP.13.06 No-input patches** (25 min) — A mixer or effects chain fed back into itself, with filters and gains as the only controls, makes sound from its own noise.  
+  *First:* DSP.13.02, DSP.13.03, FX.10.16. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-METER + C-SPECTRO: build a three-block loop with no source; code checks the guards are in place before audio starts.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189
+- **DSP.13.07 Steering chaos: slow controls on wild loops** (25 min) — Slow LFOs, envelopes and followers on loop gain and filter turn unpredictable feedback into something you can play.  
+  *First:* DSP.13.06, DSP.5.12. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: map a macro to loop gain and filter; record a 30 s performance.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 3.8 'Operations on control streams', pp. 74-77
+- **DSP.13.08 Checkpoint: safe chaos** (15 min) — Build a singing loop, a nonlinear loop and a no-input patch, each passing the safety checks.  
+  *First:* DSP.13.07, DSP.13.05, DSP.13.04. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-PATCH + C-METER + C-QUIZ: code checks peaks, DC and guards; quiz on what each guard does.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189
+
+### DSP.14 Voices, polyphony and performance (3 h 30 min)
+
+Turn a mono patch into a playable instrument: voice handling, unison, glide, macros, expression and MPE.
+
+*Interactive:* C-PATCH in voice mode with C-PIANO input; a voice monitor shows which copy plays which note, and every performance control has a scope.
+
+- **DSP.14.01 Voice allocation and stealing** (25 min, then about 10 minutes a day until it passes) — When more notes are held than there are voices, the patch must choose which to cut; oldest, quietest and same-note rules sound different.  
+  *First:* DSP.1.08, SYNTH.9.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-PIANO: play past the voice limit with three stealing rules; C-ABX.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 4.4-4.6 'Polyphony; voice allocation; voice tags', pp. 98-102; Puckette 2006, 4.8 'Examples' (polyphonic synthesis: sampler), pp. 111-116
+- **DSP.14.02 Stealing without clicks** (25 min) — A stolen voice needs a very fast fade before it restarts; a switch-and-ramp block does this.  
+  *First:* DSP.14.01, SYNTH.11.12. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SCOPE: add the fade and check the scope for jumps.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 4.3 'Continuous and discontinuous control changes', pp. 94-98; Puckette 2006, 4.8 'Examples' (polyphonic synthesis: sampler), pp. 111-116
+- **DSP.14.03 Unison and a supersaw from blocks** (25 min) — Copies of an oscillator inside each voice, spread in pitch and stereo, give thickness; the detune curve and mix decide the character.  
+  *First:* DSP.14.01, DSP.2.02, SYNTH.9.10. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: build seven saws with a detune and mix knob; code compares with the measured supersaw curve.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Szabo 2010, 'Detune', pp. 8-12; Szabo 2010, 'Mix', pp. 13-15; Szabo 2010, 'Phase', pp. 20-22
+- **DSP.14.04 Mono, legato and glide** (25 min, then about 10 minutes a day until it passes) — In mono mode a new note can restart the envelope or not, and a slew on pitch gives glide; bass lines often want legato glide.  
+  *First:* DSP.5.04, DSP.5.01, SYNTH.9.03. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-PIANO: play a bass line with retrigger on and off.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Unison/voice stacking; portamento', pp. 86-87; Puckette 2006, 4.3 'Continuous and discontinuous control changes', pp. 94-98
+- **DSP.14.05 Macros: one knob, many cables** (25 min) — A macro block sends one movement through range blocks to several destinations, each with its own direction and amount.  
+  *First:* DSP.1.09, SYNTH.7.01. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PATCH + C-CURVE: build a 'grit' macro driving drive, fold and filter with different curves.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87; Farnell 2010, '16.9 Parameterisation: Decoupling; Orthogonality; Efficiency; Factoring', pp. 259-261
+- **DSP.14.06 Velocity, wheels and pressure** (25 min, then about 10 minutes a day until it passes) — Velocity, mod wheel, pitch bend and pressure arrive as control signals per note or per channel; scaling them well makes a patch feel played.  
+  *First:* DSP.14.05, SYNTH.7.26, SYNTH.7.30. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-PIANO: map velocity to fold and pressure to filter; code checks the response curve.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Pitch Bend/Modulation Wheel', pp. 89-90; Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87
+- **DSP.14.07 MPE: expression for each note** (25 min, then about 10 minutes a day until it passes) — With MPE each note gets its own bend, pressure and slide, so a voice patch can bend one note of a chord.  
+  *First:* DSP.14.06, DAW.9.01. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-PATCH + C-PIANO: route per-note pressure and slide inside the voice; test with an MPE controller or the on-screen fallback.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+- **DSP.14.08 Cost: what makes a patch heavy** (20 min) — Oversampling, many voices, long FFTs and big delay networks cost the most; sharing blocks outside the voice saves work.  
+  *First:* DSP.14.01, DSP.2.10. *Does:* lab. *Status:* partly  
+  *Interaction:* C-PATCH + C-METER: read the patch's CPU meter as you add voices and oversampling.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186; Farnell 2010, '22.5 Dynamic Graph Configuration; Denormal and Drift Contingencies; Automatic Code Translation', pp. 323-324
+- **DSP.14.09 Checkpoint: a playable voice** (15 min, then about 10 minutes a day until it passes) — Turn an earlier mono patch into an eight-voice instrument with glide, a macro and velocity.  
+  *First:* DSP.14.02, DSP.14.03, DSP.14.04, DSP.14.07, DSP.14.08. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-PATCH + C-PIANO + C-QUIZ: code checks voice count, click-free stealing and mappings.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 4.4-4.6 'Polyphony; voice allocation; voice tags', pp. 98-102
+
+### DSP.15 Bass-music patches from blocks (5 h 25 min)
+
+Build growls, reese, wobble, formant growl, feedback-driven neuro-style bass and slow psychedelic movement from the blocks of the earlier units.
+
+*Interactive:* C-PATCH with a bass test bench: a clean sub reference, a kick, a mono check and C-SPECTRUM split at 100 Hz, so every bass patch is checked for low end as well as tone.
+
+- **DSP.15.01 Sub plus mid: the two-layer bass** (25 min) — A clean sine sub kept mono under a separately shaped mid layer lets you distort and move the mid without losing weight.  
+  *First:* DSP.2.05, DSP.8.07, MIX.11.08. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRUM + C-METER: build the split; code checks the sub is mono and the mid has little below 100 Hz.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Snoman 2009, ch. 4 Sub-Bass, pp. 103-104; Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-229
+- **DSP.15.02 Reese from blocks** (25 min) — Two or more detuned saws beating slowly, through a low-pass and some drive, give the classic rolling bass; the detune amount sets the speed of the roll.  
+  *First:* DSP.14.03, DSP.7.11, DESIGN.2.12. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: build it and match beat rate to tempo; code reads the beat rate.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Snoman 2009, ch. 18 The Bass, pp. 353-355; Szabo 2010, 'Detune', pp. 8-12
+- **DSP.15.03 Reese movement: phasing, comb and slow filters** (25 min) — A slowly moving comb or phaser and a drifting filter on the reese keep long notes alive.  
+  *First:* DSP.15.02, DSP.7.05, DSP.6.08. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: add movement blocks one at a time and compare.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Snoman 2009, ch. 2 'Phasers and flangers', pp. 54-55
+- **DSP.15.04 Wobble: tempo-locked filter and fold** (25 min) — A clock-synced LFO on filter and fold depth, with rate changes from a sequencer, makes the wobble; shapes other than sine change its feel.  
+  *First:* DSP.5.08, DSP.5.09, DSP.7.11, DESIGN.2.15. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SCOPE: drive LFO rate from a step sequence; code checks the rate locks to the tempo.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70; Farnell 2010, '14.3 Event-Synchronised LFO; List Sequencer; Textfile Control', pp. 229-232
+- **DSP.15.05 Growl: FM, fold and a moving filter** (25 min) — Phase modulation for harmonics, a folder for grit and a band-pass that moves gives the talking growl; each block adds one layer of movement.  
+  *First:* DSP.4.06, DSP.3.05, DSP.7.12, DESIGN.2.25. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: build the chain and map a macro across all three.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Sonic Categories and FM Patches: Bass; Mixing the FM Bass', pp. 154-159; Chowning 1973, 'Dynamic spectra', pp. 529-531; Esqueda et al 2017, 'Single folding cell; mixing stages', pp. 192-194
+- **DSP.15.06 Formant growl: vowels from a filter bank** (25 min) — Morphing a three-band vowel filter between 'oo', 'ah' and 'ee' with an LFO or sequence makes the bass talk.  
+  *First:* DSP.7.12, DSP.15.05, DESIGN.2.20. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRUM: crossfade between vowel settings; code checks the formant positions.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585; Puckette 2006, 6.1 'Carrier/modulator model', pp. 148-151
+- **DSP.15.07 Feedback bass: a comb loop in the chain** (25 min) — A short tuned comb with feedback and a shaper inside, fed by a bass, adds metallic, screaming resonance that follows the note.  
+  *First:* DSP.6.03, DSP.13.03, DSP.15.05. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRUM: tune the comb to the note and ride the feedback with a macro; the safety limiter stays on.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189; Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211
+- **DSP.15.08 Resample and rebuild** (25 min) — Recording a bass patch into a buffer and replaying it through new blocks (pitched down, granulated, shaped again) builds layers no single patch makes.  
+  *First:* DSP.10.04, DSP.10.06, DESIGN.12.03. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: record four bars, then build a second patch that plays the recording.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 2.6 'Examples' (looping samplers; overlapping sample looper), pp. 52-57; Roads 2001, 5 'Granulation from sound files with asynchronous playback', pp. 188-191
+- **DSP.15.09 Psychedelic movement: slow modulators on everything** (25 min) — Several unsynced slow LFOs and random sources on pitch, filter, stereo delay and phase give movement that never quite repeats.  
+  *First:* DSP.5.11, DSP.5.06, DSP.6.07, DESIGN.11.02. *Does:* synth. *Status:* partly  
+  *Interaction:* C-PATCH + C-SPECTRO: add four slow sources at prime-number rates; code reports how long until the pattern repeats.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 3.8 'Operations on control streams', pp. 74-77; Farnell 2010, '10.6 Arithmetic, Trigonometric and Random Number Objects', pp. 177-178
+- **DSP.15.10 Check the low end of a wild patch** (25 min) — Heavy processing can push the sub off-centre, add DC or mask the kick; a mono check, a DC meter and a kick test catch it.  
+  *First:* DSP.15.01, DSP.8.05, MIX.11.12. *Does:* lab. *Status:* partly  
+  *Interaction:* C-PATCH + C-METER + C-SPECTRUM: run every bass you built through the bench; code flags problems.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 8.3.2 'One-pole, one-zero high-pass filter', pp. 237-238; Snoman 2009, ch. 4 Sub-Bass, pp. 103-104
+- **DSP.15.11 Checkpoint: bass by ear** (15 min) — Identify reese, wobble, growl, formant and feedback basses, and the main blocks behind each.  
+  *First:* DSP.15.03, DSP.15.04, DSP.15.06, DSP.15.07, DSP.15.10. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-QUIZ + C-SPECTRO: ten clips; code scores.  
+  *Sources:* Snoman 2009, ch. 18 The Bass, pp. 353-355
+- **DSP.15.12 Project: a bass rack you built yourself** (60 min) — Build three bass patches from blocks for one tempo and key, each with two macros, and use them in a 16-bar loop.  
+  *First:* DSP.15.08, DSP.15.09, DSP.15.10. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-PATCH + C-METER: code checks key, tempo lock, mono sub and peaks; the learner judges impact.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Snoman 2009, ch. 18 The Bass, pp. 353-355; Pejrolo and Metcalfe 2017, 'Electronic Bass Using Wavetable Synthesis', pp. 310-312
+
+### DSP.16 Translating patches to other environments (1 h 55 min)
+
+Map the blocks of this track onto Bitwig's Grid, Max gen~, Pure Data and modular synths, and learn to read other people's patches.
+
+*Interactive:* C-PATCH shows a learner's patch beside a translation table; C-READ cards list the matching modules or objects, and C-QUIZ checks the mapping.
+
+- **DSP.16.01 The same idea, different names** (10 min) — Phasor, delay, multiply, slew and sample-and-hold exist in every environment under different names; learning the idea lets you move between them.  
+  *First:* DSP.2.01, DSP.6.02, DSP.5.05. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: match ten blocks to their names in four environments.  
+  *Sources:* Farnell 2010, '16.7 Methods', pp. 255-258
+- **DSP.16.02 Pure Data: objects and tilde signals** (15 min) — In Pure Data, objects ending in a tilde carry audio and the rest carry messages; the patches of this track map almost one to one.  
+  *First:* DSP.16.01, PROC.1.04, PROC.2.15. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-PATCH: open a track patch and its Pure Data equivalent side by side.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '11.1 Audio Objects: Connections; Blocks; CPU Use', pp. 185-186; Farnell 2010, '11.2 Audio Generators; Audio Line Objects; Audio Input and Output', pp. 187-189; Puckette 2006, 7.10 'Examples' (fixed, noninterpolating delay line; recirculating comb filter), pp. 208-209
+- **DSP.16.03 Max gen~: one-sample patching** (10 min) — gen~ runs a patch one sample at a time, so single-sample feedback (needed for filters and some oscillators) works directly; block-based patchers need a minimum delay in loops.  
+  *First:* DSP.16.01, DSP.6.01, DAW.19.05. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: decide which of six patches need one-sample feedback.  
+  *Sources:* Puckette 2006, 7.10 'Examples' (order of execution; block size and the shortest loop), pp. 211-214
+- **DSP.16.04 Bitwig Grid: modules and polyphony** (10 min) — The Grid has phase, shaper, delay and logic modules and runs in voices; the polyphony ideas of unit 14 apply directly.  
+  *First:* DSP.16.01, DSP.1.08. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-READ + C-QUIZ: map a growl patch onto Grid module types.  
+- **DSP.16.05 Modular and VCV Rack: voltages and jacks** (10 min) — In modular, audio, control and gates are all voltages on the same kind of cable, so ranges and offsets matter more and polyphony is usually limited.  
+  *First:* DSP.16.01, DSP.1.04. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: convert a patch's ranges to volts per octave and gate levels.  
+  *Sources:* Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74; Puckette 2006, 3.10 'Examples' (analog-style sequencer; MIDI-style synthesizer), pp. 83-85
+- **DSP.16.06 Feedback loops and block size** (20 min) — Many environments process blocks of samples, so a feedback loop cannot be shorter than a block unless you change the block size or use a one-sample patcher.  
+  *First:* DSP.16.03, DSP.6.09. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-PATCH + C-SPECTRUM: build a Karplus-Strong loop at block sizes 1, 64 and 256 and read the highest pitch reachable.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.10 'Examples' (order of execution; block size and the shortest loop), pp. 211-214
+- **DSP.16.07 Reading someone else's patch** (25 min) — Find the output, trace back to the sources, label each block's job and probe the cables; a messy patch becomes a signal-flow diagram.  
+  *First:* DSP.16.01, SYNTH.13.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-PATCH + C-FLOW + C-SCOPE: label every block in a supplied patch; code checks labels.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Farnell 2010, '16.8 Implementation: Encapsulation; Internal Control; Interface', pp. 258-259; Farnell 2010, '16.9 Parameterisation: Decoupling; Orthogonality; Efficiency; Factoring', pp. 259-261
+- **DSP.16.08 Checkpoint: translate a patch** (15 min) — Translate one of your patches into a written module list for two other environments.  
+  *First:* DSP.16.02, DSP.16.04, DSP.16.05, DSP.16.06, DSP.16.07. *Does:* quiz. *Status:* needs-source  
+  *Interaction:* C-QUIZ + C-READ: code checks the mapping table; the learner builds it in their own environment if they have one.  
+
+### DSP.17 Projects and capstones (9 h 15 min)
+
+Pull the track together: a synth voice, an effect and a self-playing generative patch, each designed, built, tested and documented.
+
+*Interactive:* C-PROJECT briefs with C-PATCH, the bass test bench and meters; C-REVIEW mixes in checks from earlier units before each capstone.
+
+- **DSP.17.01 Review: blocks you will need** (5 min) — A short spaced review of oscillators, shapers, delays, filters and modulators before the capstones.  
+  *First:* DSP.4.06, DSP.7.11, DSP.6.04, DSP.8.01. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-REVIEW + C-QUIZ: mixed checks from units 2 to 8.  
+  *Sources:* Puckette 2006, 2.1 'The wavetable oscillator', pp. 29-31; Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189; Puckette 2006, 8.3.1 'One-pole low-pass filter', pp. 236-237
+- **DSP.17.02 Plan a patch: describe, sketch, choose blocks** (10 min) — Start from a sound description, sketch the signal flow, pick the blocks and decide which knobs the player needs.  
+  *First:* DSP.16.07, DESIGN.1. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-FLOW: write a one-page plan with a flow sketch.  
+  *Sources:* Farnell 2010, '16.7 Methods', pp. 255-258; Farnell 2010, '16.9 Parameterisation: Decoupling; Orthogonality; Efficiency; Factoring', pp. 259-261; Farnell 2010, '15 Technique Introduction: Layered Approach; The Middle Layer', pp. 239-241
+- **DSP.17.03 Capstone: a custom synth voice** (120 min, then about 10 minutes a day until it passes) — Design and build a polyphonic voice with its own oscillator, shaper, filter and modulation, plus four macros, and record a short demo.  
+  *First:* DSP.17.02, DSP.14.03, DSP.14.06, DSP.7.08. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-PATCH + C-PIANO: code checks tuning, voices, clicks and peaks; the learner judges the sound.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 4.4-4.6 'Polyphony; voice allocation; voice tags', pp. 98-102; Puckette 2006, 8.4.1 'Subtractive synthesis', pp. 250-251; Farnell 2010, '16.9 Parameterisation: Decoupling; Orthogonality; Efficiency; Factoring', pp. 259-261
+- **DSP.17.04 Capstone: a custom effect** (120 min) — Design an effect no stock plugin makes, combining at least a delay network, a filter and a dynamics or spectral block, with safe feedback.  
+  *First:* DSP.17.02, DSP.9.08, DSP.11.07, DSP.13.02. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-PATCH + C-METER: code checks stability, latency and peaks; the learner judges character.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189; Dattorro 1997, 1 'Reverberation' (figure 1), pp. 660-663; Puckette 2006, 8.4.2 'Envelope following', pp. 252-254
+- **DSP.17.05 Capstone: a self-playing generative patch** (120 min) — Build a patch that plays for five minutes on its own, with clocks, chance, chaos and evolving timbre, and decide how it begins and ends.  
+  *First:* DSP.17.02, DSP.13.07, DSP.5.10, ARRANGE.9.13. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-PATCH + C-SPECTRO: code checks run time, level and that it does not loop exactly; the learner judges interest.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Puckette 2006, 3.7 'Audio signals as control' (analog sequencer; sample and hold), pp. 71-74; Farnell 2010, '14.3 Timebase; Select Sequencer; Partitioning Time; Dividing Time', pp. 227-229
+- **DSP.17.06 Capstone: a bass-music track part from your own blocks** (120 min) — Use only patches you built in this track for the bass, one lead or texture, and the main effect in a 32-bar section.  
+  *First:* DSP.17.02, DSP.15.10, DSP.15.09. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-PATCH + C-METER: code checks key, tempo, mono low end and loudness; the learner judges the result.  
+  *In Patchwalk today:* not built yet: needs the block patcher (C-PATCH)  
+  *Sources:* Snoman 2009, ch. 18 The Bass, pp. 353-355
+- **DSP.17.07 Document and share a patch** (60 min) — Write a short guide to one of your patches: what it does, a flow sketch, the knobs, safe settings and what you would change next.  
+  *First:* DSP.17.02. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-FLOW + C-READ: code checks every knob is described; the learner writes the rest.  
+  *Sources:* Farnell 2010, '16.8 Implementation: Encapsulation; Internal Control; Interface', pp. 258-259
+
+**Gaps in DSP:**
+
+- Zavalishin, The Art of VA Filter Design (free from Native Instruments): stable, zero-delay-feedback state-variable and ladder filters for units 7 and 15 (DSP.7, DSP.15).
+- Julius O. Smith III's free online books (Introduction to Digital Filters; Physical Audio Signal Processing; Spectral Audio Signal Processing; Mathematics of the DFT): filters, delay networks and FDN reverbs, waveguides and the FFT (DSP.6, DSP.7, DSP.9, DSP.11, DSP.12).
+- Zölzer (ed.), DAFX: Digital Audio Effects: dynamics, pitch shifting, spectral processing and nonlinear effects built from blocks (DSP.8, DSP.10, DSP.11, DSP.13).
+- Reiss and McPherson, Audio Effects: Theory, Implementation and Application: compressor, gate, transient shaper and modulation-effect structures (DSP.6, DSP.8).
+- Pirkle, Designing Software Synthesizer Plug-Ins in C++ and Designing Audio Effect Plugins in C++: polyBLEP oscillators, voice handling, envelope design and reverb structures, read for the block diagrams (DSP.2, DSP.5, DSP.9, DSP.14).
+- Wakefield and Taylor, Generating Sound and Organizing Time (Max gen~): one-sample patching, phasor-based oscillators, chaos and feedback patches (DSP.2, DSP.4, DSP.13, DSP.16).
+- Bitwig Studio user guide, The Grid chapter (maker's view): module names and polyphony for the translation unit (DSP.16).
+- Strange, Electronic Music: Systems, Techniques and Controls: modular voltages, sequencers, sample and hold and patching practice (DSP.5, DSP.16).
+- A text on chaotic and iterated-map sound sources and no-input feedback practice; nothing in the folder covers DSP.13.05 or the no-input lessons in depth.
+- A text on MPE and per-note expression in patch design (DSP.14.07).
+- A source on bass-music sound design with block diagrams (growl, reese, formant and feedback basses) beyond Snoman 2009 and Pejrolo and Metcalfe 2017 (DSP.15).
+
+## M4L · Max for Live: building your own devices
+
+*About 56 hours.* From an empty patch to finished, shareable Max for Live devices: Max messages, MIDI effects, MSP audio effects, instruments, modulators, the Live API, JavaScript and gen~. Done in Ableton Live Suite; Patchwalk shows the steps, draws the patches and checks the saved devices.
+
+### M4L.1 Getting started with Max for Live (2 h 30 min)
+
+What Max for Live is, which edition of Live it needs, and how to open, edit, save and get help on a device.
+
+*Interactive:* Reading cards with drawn patches and short quizzes; each hands-on step is done in Live, then the learner uploads the saved .amxd and code checks its objects and cords.
+
+- **M4L.1.01 What Max for Live is** (10 min) — Know that Max for Live lets you build your own instruments, audio effects and MIDI effects inside Live, and can also reach into the Live Set itself.  
+  *First:* DAW.19.04. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: sort six jobs into instrument, audio effect, MIDI effect or Live Set tool; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton Live 11 Manual, ch. 27 'Max for Live', p. 651
+- **M4L.1.02 Which Live you need** (10 min) — Know that Max for Live comes with Live Suite and is not in the Lite, Intro or Standard editions, and that an outside Max install can be pointed to in the preferences.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: three true-or-false facts about editions and setup; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton Live 11 Manual, ch. 27 'Max for Live; 27.1 Setting Up Max for Live', pp. 651-652
+- **M4L.1.03 Max, MSP, gen~ and Pure Data: one family** (10 min) — See that Max handles messages, MSP handles audio, gen~ works one sample at a time, and Pure Data is a close relative, so what you learned in Pd carries over.  
+  *First:* PROC.1.04. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: match four jobs to Max, MSP, gen~ or Pd; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 1.8 'About the Software Examples', pp. 15-16; Cycling '74, Max documentation, Gen guide, 'Gen Overview' (online, free; not in the folder)
+- **M4L.1.04 Opening an empty device in the editor** (15 min) — Drag an empty Max Audio Effect onto a track, press Edit, and find the patcher window with plugin~ already joined to plugout~.  
+  *First:* M4L.1.01, DAW.19.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* Patchwalk shows the steps beside a drawn default patch; the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (plugin~ to plugout~ present).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton Live 11 Manual, ch. 27 '27.3 Editing Max for Live Devices', pp. 653-654
+- **M4L.1.05 Objects, messages and patch cords** (20 min) — Place an object box and a message box, join them with a patch cord, and tell an outlet from an inlet.  
+  *First:* M4L.1.04, PROC.1.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; then build it in Max, save the .amxd and upload; code checks the same cords in the file.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Hello' (online, free; not in the folder); Ableton Live 11 Manual, ch. 27 '27.3 Editing Max for Live Devices', p. 653
+- **M4L.1.06 Locked and unlocked** (15 min) — Switch between editing a patch (unlocked) and using it (locked), and know why a click does different things in each.  
+  *First:* M4L.1.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-QUIZ: for five actions, say locked or unlocked; then a short build in Max; the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Hello' (online, free; not in the folder)
+- **M4L.1.07 Saving a device and where it lives** (15 min) — Save a device as an .amxd file in the User Library, and know that devices are separate files, not stored inside the Live Set.  
+  *First:* M4L.1.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-QUIZ on save locations, then the learner uploads the saved .amxd; code checks it opens and names its device type.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton Live 11 Manual, ch. 27 '27.2 Using Max for Live Devices; 27.3 Editing', pp. 652-654
+- **M4L.1.08 The Max Console and print** (20 min) — Send any message to a print object and read it in the Max Console, the first tool for finding out what a patch is doing.  
+  *First:* M4L.1.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: wire a number into print; code checks the cord; in Max, the learner pastes the Console line and code compares it with the expected text.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Hello' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Max Console' (online, free on GitHub; not in the folder)
+- **M4L.1.09 Help files and the Reference** (10 min) — Open an object's help patch and its Reference page, and use them to find what each inlet and outlet expects.  
+  *First:* M4L.1.05. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: from a drawn help patch, name what goes into each inlet; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton Live 11 Manual, ch. 27 '27.5 Learning Max Programming', p. 655; Cycling '74, Max documentation, Max tutorial 'Hello' (online, free; not in the folder)
+- **M4L.1.10 Max is not Pd: differences that trip you up** (10 min) — Spot the differences that catch Pd users: striped audio cords, whole numbers versus decimals in number boxes and maths objects, and different object names.  
+  *First:* M4L.1.05, PROC.2.01. *Does:* read. *Status:* partly  
+  *Interaction:* C-QUIZ: for six small patches, predict the result in Max and in Pd; code marks each.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 1.8 'About the Software Examples', pp. 15-16; Cycling '74, Max documentation, Max tutorial 'Simple Math' (online, free; not in the folder)
+- **M4L.1.11 Checkpoint: build, save and reopen** (15 min) — Show you can make an empty device, add a printed message, lock it, save it and reopen it in a new Live Set.  
+  *First:* M4L.1.06, M4L.1.07, M4L.1.08. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-PROJECT checklist; the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (message box to print, saved in the User Library).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton Live 11 Manual, ch. 27 'Max for Live', pp. 651-655
+
+### M4L.2 Max messages: Pd ideas in Max (4 h 40 min)
+
+The message side of Max, mapped from the Pure Data you already know: numbers, lists, order, timing, routing and reusable pieces.
+
+*Interactive:* Each lesson pairs a drawn patch in Patchwalk's patch view (C-PATCH, which runs Pd-style patches in the browser) with the same patch built in Max; code checks the uploaded device's objects and cords, and a quiz checks predictions.
+
+- **M4L.2.01 Bangs and number boxes** (20 min) — Use button and number boxes, and know that Max keeps whole numbers and decimal numbers apart unless you ask for decimals.  
+  *First:* M4L.1.05, PROC.1.06. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Bang!' (online, free; not in the folder); Cycling '74, Max documentation, Max tutorial 'Numbers and Lists' (online, free; not in the folder)
+- **M4L.2.02 Messages, lists and $1** (15 min) — Build message boxes that hold several words or numbers, and use $1 to drop an incoming number into a message.  
+  *First:* M4L.2.01, PROC.1.08. *Does:* daw. *Status:* partly  
+  *Interaction:* C-QUIZ: predict the output of four message boxes with $1 and $2; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Numbers and Lists' (online, free; not in the folder)
+- **M4L.2.03 Right to left: the order of events** (15 min) — Know that Max sends from outlets right to left and that only the left inlet makes most objects act.  
+  *First:* M4L.2.02, PROC.2.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-PATCH: fan one number to three objects and predict the order; code runs the patch and marks each prediction.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Message Ordering' (online, free; not in the folder); Farnell 2010, '10.1 Hot and Cold Inlets; Bad Evaluation Order', p. 165
+- **M4L.2.04 trigger: making order explicit** (20 min) — Use trigger (t) to decide exactly which message goes first, instead of relying on where boxes sit on screen.  
+  *First:* M4L.2.03, PROC.2.02. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (a trigger feeds the cold inlet first).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Message Ordering' (online, free; not in the folder); Farnell 2010, '10.1 Trigger Objects; Making Cold Inlets Hot', pp. 165-166
+- **M4L.2.05 metro and toggle** (20 min) — Start and stop a steady stream of bangs with a toggle and a metro, and set its speed in milliseconds.  
+  *First:* M4L.2.01, PROC.2.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Metro and Toggle' (online, free; not in the folder); Puckette 2006, 3.8 'Operations on control streams', pp. 74-77
+- **M4L.2.06 Counting steps with counter** (20 min) — Count bangs from a metro round a loop of eight or sixteen steps, the heart of every sequencer.  
+  *First:* M4L.2.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (counter set to 0-15).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'counter' (online, free; not in the folder); Farnell 2010, '10.2 Metronome; A Counter Timebase', pp. 167-168
+- **M4L.2.07 Maths and scaling** (15 min) — Do sums on messages and map one range onto another with scale, such as 0-127 onto 200-5000 Hz.  
+  *First:* M4L.2.01, PROC.2.12. *Does:* daw. *Status:* partly  
+  *Interaction:* C-QUIZ: five scaling sums; code marks them; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Simple Math' (online, free; not in the folder); Cycling '74, Max documentation, Max tutorial 'Data Scaling' (online, free; not in the folder)
+- **M4L.2.08 random and drunk** (20 min) — Make random numbers in a range, and random walks that only step a little from the last value.  
+  *First:* M4L.2.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Random Drawing' (online, free; not in the folder); Cycling '74, Max reference, 'drunk' (online, free; not in the folder)
+- **M4L.2.09 select and route** (20 min) — Pick out particular numbers with select and send messages to different places by their first word with route.  
+  *First:* M4L.2.02, PROC.2.06. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-PATCH: send six messages through route and predict each outlet; code marks it; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 3.9 'Control operations in Pd', pp. 77-78; Cycling '74, Max reference, 'route' (online, free; not in the folder)
+- **M4L.2.10 gate and switch** (20 min) — Open and close a path for messages with gate, and choose between several inputs with switch.  
+  *First:* M4L.2.09. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Controlling Data Flow' (online, free; not in the folder)
+- **M4L.2.11 send and receive** (20 min) — Pass messages between parts of a patch without cords, and know why names should be made private to each device.  
+  *First:* M4L.2.02, PROC.2.07. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Remote Messaging' (online, free; not in the folder); Cycling '74, Max documentation, Max for Live guide 'Symbols' (online, free; not in the folder)
+- **M4L.2.12 Lists: pack, unpack and zl** (15 min) — Build lists from separate numbers, split them again, and use zl to measure, join, reverse or pick from a list.  
+  *First:* M4L.2.02, PROC.2.08. *Does:* daw. *Status:* partly  
+  *Interaction:* C-QUIZ: predict four zl results; code marks them; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'List Processing' (online, free; not in the folder); Cycling '74, Max documentation, Max tutorial 'Numbers and Lists' (online, free; not in the folder)
+- **M4L.2.13 Subpatchers** (15 min) — Fold part of a patch into a p subpatcher with its own inlets and outlets to keep the main patch readable.  
+  *First:* M4L.2.11, PROC.2.20. *Does:* daw. *Status:* partly  
+  *Interaction:* Patchwalk shows a messy patch and where to cut it; the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (a subpatcher with two inlets and one outlet).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Encapsulation' (online, free; not in the folder)
+- **M4L.2.14 Abstractions and private names** (15 min) — Save a patch as an abstraction to reuse it, pass it arguments, and start names with --- so two copies of a device do not talk to each other.  
+  *First:* M4L.2.13, PROC.2.21. *Does:* daw. *Status:* partly  
+  *Interaction:* C-QUIZ: which names leak between two devices; code marks it; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Abstractions' (online, free; not in the folder); Cycling '74, Max documentation, Max for Live guide 'Symbols' (online, free; not in the folder)
+- **M4L.2.15 Live's clock: note values and the transport** (15 min) — Set a metro in note values such as 16n so it follows Live's tempo and starts with Live's transport.  
+  *First:* M4L.2.05, DAW.2.01. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner sets metro to 16n, changes Live's tempo and uploads the .amxd plus a Console capture; code checks the metro's time format and the bang spacing at two tempos.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Timing' (online, free; not in the folder); Cycling '74, Max documentation, Max for Live guide 'Timing' (online, free; not in the folder)
+- **M4L.2.16 Checkpoint: order and flow** (15 min) — Show you can predict message order, route messages and handle lists in Max.  
+  *First:* M4L.2.04, M4L.2.10, M4L.2.12. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-QUIZ: eight drawn patches, predict each output; code scores them; C-REVIEW adds misses to the review queue.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Message Ordering' (online, free; not in the folder); Cycling '74, Max documentation, Max tutorial 'Controlling Data Flow' (online, free; not in the folder); Cycling '74, Max documentation, Max tutorial 'List Processing' (online, free; not in the folder)
+
+### M4L.3 MIDI devices (5 h)
+
+Build MIDI effects that change, add and invent notes: transposer, chords, scale quantiser, arpeggiator, step sequencer, chance and polyrhythm.
+
+*Interactive:* Patchwalk shows the patch and a piano roll (C-ROLL) of what the device should do to a test clip; the learner records the device's output into a clip in Live and uploads the .amxd and the MIDI file; code reads both and compares notes, timing and velocities.
+
+- **M4L.3.01 The MIDI effect skeleton** (20 min) — Open an empty Max MIDI Effect and see midiin joined to midiout, passing every MIDI message through untouched.  
+  *First:* M4L.1.04, DAW.15.01. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: trace MIDI from midiin to midiout in a drawn patch; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Creating MIDI Effects' (online, free; not in the folder)
+- **M4L.3.02 Reading notes: midiparse and notein** (15 min, then about 10 minutes a day until it passes) — Split raw MIDI into pitch and velocity, and know that a note-off often arrives as a note with velocity 0.  
+  *First:* M4L.3.01, PROC.2.09. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PIANO: play three notes while the learner watches numbers change; C-QUIZ on note-off; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MIDI tutorial 'Basics' (online, free; not in the folder); Cycling '74, Max documentation, MIDI tutorial 'Parsing' (online, free; not in the folder)
+- **M4L.3.03 makenote: notes with a length** (15 min) — Use makenote to send a note-on and the matching note-off a set time later.  
+  *First:* M4L.3.02. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections; the learner records the output into a clip; code checks every note has its note-off at the set length.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MIDI tutorial 'Note Management' (online, free; not in the folder)
+- **M4L.3.04 A transposer** (15 min) — Shift every incoming note by a set number of semitones while keeping velocity and note-offs matched.  
+  *First:* M4L.3.02. *Does:* daw. *Status:* partly  
+  *Interaction:* C-ROLL shows the test clip and the target; the learner uploads the .amxd and the recorded MIDI; code checks every note moved by the set interval.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MIDI tutorial 'Parsing' (online, free; not in the folder)
+- **M4L.3.05 Velocity curves** (15 min) — Reshape velocity with a drawn curve or a table so soft playing gets louder, or hard playing gets gentler.  
+  *First:* M4L.3.04, DAW.20.10. *Does:* daw. *Status:* partly  
+  *Interaction:* C-CURVE: draw the target curve; the learner rebuilds it in Max and uploads the recorded MIDI; code compares output velocities to the curve.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Data Scaling' (online, free; not in the folder); Cycling '74, Max reference, 'table' (online, free; not in the folder)
+- **M4L.3.06 A chord generator** (15 min) — Turn one note into a chord by adding fixed intervals, and send all the note-offs too.  
+  *First:* M4L.3.04, THEORY.5.02. *Does:* daw. *Status:* partly  
+  *Interaction:* C-CHORD shows the target chord; code reads the recorded MIDI and checks each note became the right triad.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MIDI tutorial 'Note Management' (online, free; not in the folder)
+- **M4L.3.07 A scale quantiser** (15 min) — Snap any incoming note to the nearest note of a chosen scale and key.  
+  *First:* M4L.3.04, THEORY.3.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-ROLL: a chromatic run goes in; code checks every recorded note is in the chosen scale and moved by no more than one semitone.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Data Collections' (online, free; not in the folder); Cycling '74, Max reference, 'table' (online, free; not in the folder)
+- **M4L.3.08 No stuck notes** (15 min) — Keep track of which notes are held so a changed setting never leaves a note hanging, and use flush to clear them.  
+  *First:* M4L.3.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-QUIZ: find the stuck-note bug in a drawn patch; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (flush present before midiout).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'flush' (online, free; not in the folder); Puckette 2006, 4.6 'Voice tags', pp. 99-102
+- **M4L.3.09 Arpeggiator: holding the notes** (15 min, then about 10 minutes a day until it passes) — Keep a list of the notes currently held, adding on note-on and removing on note-off.  
+  *First:* M4L.3.06, M4L.2.12, M4L.2.15. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PIANO: hold and release notes while Patchwalk shows the expected list; the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MIDI tutorial 'Basic Sequencing' (online, free; not in the folder); Cycling '74, Max documentation, Max tutorial 'List Processing' (online, free; not in the folder)
+- **M4L.3.10 Arpeggiator: order, rate and gate** (15 min) — Step through the held notes up, down or at random, at a rate synced to Live, with a gate that sets note length.  
+  *First:* M4L.3.09, DAW.20.02. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner records the arpeggio of a held C minor chord; code checks the note order, step time and note length.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MIDI tutorial 'Advanced Sequencing' (online, free; not in the folder)
+- **M4L.3.11 A step sequencer** (15 min) — Build a sixteen-step sequencer with live.step or a multislider driven by a synced counter.  
+  *First:* M4L.2.15, M4L.2.06, M4L.3.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID shows the target pattern; code reads the recorded MIDI and checks pitch and timing step by step.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MIDI tutorial 'Basic Sequencing' (online, free; not in the folder); Cycling '74, Max reference, 'live.step' (online, free; not in the folder)
+- **M4L.3.12 Chance on every step** (15 min) — Give each step a probability so the pattern plays a little differently each time round.  
+  *First:* M4L.3.11, DAW.8.15. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner records 32 bars; code counts how often each step played and checks it is close to the set chance.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Data Structures and Probability' (online, free; not in the folder)
+- **M4L.3.13 Weighted choices and Markov chains** (15 min) — Pick the next note from a table of chances that depends on the current note, so melodies follow rules but still surprise.  
+  *First:* M4L.3.12, ARRANGE.9.04. *Does:* daw. *Status:* partly  
+  *Interaction:* C-QUIZ: read a small chance table and predict likely next notes; code compares the learner's recorded melody's note-to-note counts with the table.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Data Structures and Probability' (online, free; not in the folder); Cycling '74, Max reference, 'prob' (online, free; not in the folder)
+- **M4L.3.14 A polyrhythm generator** (15 min) — Run two or more counters of different lengths from one clock so three-against-four and other cycles line up and drift apart.  
+  *First:* M4L.3.11, RHYTHM.9.01. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID shows the target 3:4 grid; code checks onsets in the recorded MIDI against it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MIDI tutorial 'Advanced Sequencing' (online, free; not in the folder); Cycling '74, Max documentation, Max tutorial 'Timing' (online, free; not in the folder)
+- **M4L.3.15 Evenly spread hits** (15 min) — Spread a number of hits as evenly as possible over a number of steps, and rotate the pattern.  
+  *First:* M4L.3.14, RHYTHM.9.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-GRID: choose 5 hits over 16 steps; code checks the learner's recorded pattern against the most even spacing.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+- **M4L.3.16 MIDI Tools in Live 12** (10 min) — Know that Live 12 adds Max for Live MIDI Tools that generate or transform notes in a clip, using live.miditool.in and live.miditool.out, and that Live 11 does not have them.  
+  *First:* M4L.3.04. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: generator or transformation, and which Live version; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Creating MIDI Tools' (online, free; not in the folder)
+- **M4L.3.17 Project: your own MIDI effect** (60 min) — Design and build a MIDI effect that combines at least two ideas from this unit, such as a scale-locked chance arpeggiator.  
+  *First:* M4L.3.07, M4L.3.10, M4L.3.12. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections, plus a recorded clip; code checks scale, timing and stuck notes; the learner judges if it is musical.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Creating MIDI Effects' (online, free; not in the folder); Cycling '74, Max documentation, MIDI tutorial 'Advanced Sequencing' (online, free; not in the folder)
+
+### M4L.4 MSP: audio in Max (5 h 50 min)
+
+Signals, oscillators, levels and smooth changes, then audio effects built from scratch: tremolo, ring modulator, filters, delay, safe feedback and distortion.
+
+*Interactive:* Each effect is drawn and heard in Patchwalk first (C-PATCH runs a Pd-style version in the browser, with C-SCOPE and C-SPECTRUM); the learner then builds it in Max and uploads the .amxd and a short render; code checks the patch and measures the audio (level, spectrum, delay time, decay).
+
+- **M4L.4.01 Control rate and audio rate** (10 min) — Know the difference between messages that arrive now and then and audio signals that flow every sample, and why Max keeps them apart.  
+  *First:* M4L.2.05, PROC.2.15. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: sort ten objects into message or signal; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 3.2 'Control'; 3.3 'Control streams', pp. 61-67; Cycling '74, Max documentation, MSP tutorial 'How MSP Works' (online, free; not in the folder)
+- **M4L.4.02 Signal objects and audio on** (20 min) — Recognise MSP objects by the ~ in their names and their striped cords, and know that inside Live the audio is always on.  
+  *First:* M4L.4.01, M4L.1.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'Test Tone' (online, free; not in the folder)
+- **M4L.4.03 cycle~ and phasor~** (15 min) — Make a sine with cycle~ and a rising ramp with phasor~, and set their frequencies with numbers or signals.  
+  *First:* M4L.4.02, PROC.2.17. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SCOPE shows both shapes; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (pitch and shape).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 1.5 'Synthesizing a sinusoid', pp. 8-10; Puckette 2006, 2.1 'The Wavetable Oscillator', pp. 29-31; Cycling '74, Max documentation, MSP tutorial 'Adjustable Oscillator' (online, free; not in the folder)
+- **M4L.4.04 Gain and decibels** (15 min) — Turn volume up and down by multiplying, convert decibels to gain with dbtoa, and keep levels below full scale.  
+  *First:* M4L.4.03, ACOU.3.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-QUIZ: five dB-to-gain sums; then the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (level at -12 dBFS within 0.5 dB, read with C-METER).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 1.2 'Units of Amplitude'; 1.3 'Controlling Amplitude', pp. 4-7
+- **M4L.4.05 Smooth changes with line~** (20 min) — Ramp a gain or frequency smoothly with line~ so knob moves do not click or crackle.  
+  *First:* M4L.4.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-ABX: hear a jumped and a ramped gain change; then the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (no clicks found at the change).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 4.3 'Continuous and discontinuous control changes', pp. 94-98; Cycling '74, Max documentation, MSP tutorial 'Adjustable Oscillator' (online, free; not in the folder)
+- **M4L.4.06 Envelopes with adsr~** (15 min) — Shape each note's loudness with adsr~, started and released by note-on and note-off.  
+  *First:* M4L.4.05, SYNTH.4.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE shows the target envelope; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (attack and release times).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 4.1 'Envelope Generators'; 4.2 'Linear and Curved Amplitude Shapes', pp. 89-94; Cycling '74, Max reference, 'adsr~' (online, free; not in the folder)
+- **M4L.4.07 plugin~ and plugout~** (20 min) — Build every audio effect between plugin~ and plugout~, and know that anything not reaching plugout~ is silent.  
+  *First:* M4L.4.02, DAW.19.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (both channels pass).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton Live 11 Manual, ch. 27 '27.3 Editing Max for Live Devices', p. 653; Cycling '74, Max documentation, Max for Live guide 'Creating Audio Devices' (online, free; not in the folder)
+- **M4L.4.08 Seeing inside: meters and scopes** (15 min) — Put live.meter~, scope~ and spectroscope~ inside a device to watch what the audio is doing while you patch.  
+  *First:* M4L.4.07. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (a meter on each channel).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'Signals and Meters' (online, free; not in the folder); Cycling '74, Max documentation, MSP tutorial 'Oscilloscopes and Spectroscopes' (online, free; not in the folder)
+- **M4L.4.09 A tremolo** (15 min) — Multiply the audio by a slow wave to make a tremolo, with rate and depth controls.  
+  *First:* M4L.4.07, M4L.4.03, FX.6.09. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-METER shows the target level wobble; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (wobble rate and depth).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 5.2 'Multiplying audio signals', pp. 122-124; Cycling '74, Max documentation, MSP tutorial 'Tremolo and Ring Modulation' (online, free; not in the folder)
+- **M4L.4.10 A ring modulator** (15 min) — Speed the tremolo's wave up into the audio range and hear new sum and difference tones appear.  
+  *First:* M4L.4.09, FX.6.12. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: a 440 Hz sine through a 100 Hz ring modulator; code checks peaks at 340 and 540 Hz in the render.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 5.2 'Multiplying audio signals', pp. 122-124; Cycling '74, Max documentation, MSP tutorial 'Tremolo and Ring Modulation' (online, free; not in the folder)
+- **M4L.4.11 A filter: svf~ and lores~** (15 min) — Add a resonant low-pass filter with cutoff and resonance, and switch svf~ between low, high, band and notch.  
+  *First:* M4L.4.07, SYNTH.3.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: noise through the filter; code finds the cutoff in the render within a third of an octave.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-227; Cycling '74, Max documentation, MSP tutorial 'Simple Filters' (online, free; not in the folder); Cycling '74, Max documentation, MSP tutorial 'Variable-type filters' (online, free; not in the folder)
+- **M4L.4.12 biquad~ and filtergraph~** (15 min) — Draw a filter shape with filtergraph~ and let it set biquad~, for EQ bells, shelves and notches.  
+  *First:* M4L.4.11, FX.1.06. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: make a 6 dB bell at 1 kHz; code measures the bell in the render.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 8.3 'Designing filters', pp. 235-240; Cycling '74, Max documentation, MSP tutorial 'Variable-type filters' (online, free; not in the folder)
+- **M4L.4.13 A delay: tapin~ and tapout~** (15 min) — Write audio into a delay line with tapin~ and read it back later with tapout~, mixed with the dry sound.  
+  *First:* M4L.4.07, FX.4.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SCOPE: a click in, an echo out; code measures the echo time in the render within 1 ms.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 7.3 'Delay networks', pp. 180-184; Cycling '74, Max documentation, MSP tutorial 'Simple Delay Lines' (online, free; not in the folder)
+- **M4L.4.14 Feedback without blowing up** (15 min) — Feed the delay back into itself below 100%, and add a limiter or soft clip in the loop so it can never run away.  
+  *First:* M4L.4.13, FX.4.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SCOPE: each echo a fraction of the last; code checks the render decays and never passes 0 dBFS, even at the highest setting.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189; Cycling '74, Max documentation, MSP tutorial 'Delay Lines with Feedback' (online, free; not in the folder)
+- **M4L.4.15 Delay times in note values** (15 min) — Set delay times from Live's tempo in note values such as dotted eighths, so echoes stay in time when the tempo changes.  
+  *First:* M4L.4.13, M4L.2.15, FX.4.05. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner renders at two tempos; code checks the echo time matches a dotted eighth at each.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Timing' (online, free; not in the folder); Cycling '74, Max reference, 'tapout~' (online, free; not in the folder)
+- **M4L.4.16 A simple distortion** (15 min) — Push the signal into a curve with tanh~ or overdrive~ and hear loudness turn into new harmonics.  
+  *First:* M4L.4.07, FX.3.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: a sine in; code counts the new harmonics in the render as drive rises.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 5.3 'Waveshaping', pp. 126-128; Cycling '74, Max documentation, MSP tutorial 'Distortion' (online, free; not in the folder)
+- **M4L.4.17 Distortion and aliasing** (10 min) — Know why hard distortion makes tones above the top of the spectrum fold back down, and how running faster inside the effect helps.  
+  *First:* M4L.4.16, FX.3.12. *Does:* read. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: a high sine through hard clipping, with and without oversampling; C-QUIZ: point at the folded tones; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 10.4 'Predicting and controlling foldover', pp. 307-309
+- **M4L.4.18 Panning and stereo in a device** (15 min) — Treat left and right separately, pan with equal-power curves, and keep mono-safe stereo.  
+  *First:* M4L.4.07, FX.7.01. *Does:* daw. *Status:* partly  
+  *Interaction:* C-METER shows stereo correlation; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (level stays even across the pan).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'Simple panning' (online, free; not in the folder); Cycling '74, Max documentation, MSP tutorial 'Stereo panning' (online, free; not in the folder)
+- **M4L.4.19 Checkpoint: MSP basics** (15 min) — Show you can read and predict small MSP patches: levels, ramps, filters and delays.  
+  *First:* M4L.4.05, M4L.4.12, M4L.4.14, M4L.4.16. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ: eight drawn patches, predict level, pitch or echo time; code scores them.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 1.2-1.3; 4.3; 7.3-7.4, pp. 4-7, 94-98, 180-189
+- **M4L.4.20 Project: a dub delay effect** (60 min) — Build a delay with filtered, softly driven feedback and synced times, ready to use on a track.  
+  *First:* M4L.4.14, M4L.4.15, M4L.4.11, M4L.4.16. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT: the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (synced time, safe feedback, darker repeats); the learner judges the sound against a reference.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189; Cycling '74, Max documentation, MSP tutorial 'Delay Lines with Feedback' (online, free; not in the folder)
+
+### M4L.5 Building instruments (5 h 10 min)
+
+From one voice to many: a monophonic synth, poly~ and voice allocation, a subtractive synth, an FM synth, a sampler and a granular instrument.
+
+*Interactive:* C-PIANO plays the learner's instrument from a MIDI keyboard while Patchwalk shows the patch; the learner uploads the .amxd and a render of a test clip; code checks voices, pitch, envelopes and spectrum.
+
+- **M4L.5.01 The instrument skeleton** (20 min) — Open an empty Max Instrument: MIDI comes in, audio must leave through plugout~.  
+  *First:* M4L.3.02, M4L.4.07. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Creating Devices' (online, free; not in the folder); Cycling '74, Max documentation, MSP tutorial 'Mapping MIDI to MSP' (online, free; not in the folder)
+- **M4L.5.02 A monophonic synth** (15 min, then about 10 minutes a day until it passes) — Turn note numbers into frequency with mtof, drive an oscillator, and shape it with an envelope.  
+  *First:* M4L.5.01, M4L.4.06, PROC.2.18. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-PIANO plays a test line; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (pitch of each note within 5 cents).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'MIDI Synthesizer' (online, free; not in the folder); Puckette 2006, 4.1 'Envelope Generators', pp. 89-92
+- **M4L.5.03 Why one voice is not enough** (10 min) — Know what polyphony means and why an instrument needs a bank of voices and a rule for which voice plays each note.  
+  *First:* M4L.5.02, SYNTH.9.04. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: with four voices and five notes, which note is cut; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 4.4 'Polyphony'; 4.5 'Voice allocation', pp. 98-99
+- **M4L.5.04 poly~: one voice in its own patch** (15 min) — Put one voice in an abstraction and load several copies of it inside poly~.  
+  *First:* M4L.5.03, M4L.2.14. *Does:* daw. *Status:* sourced  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (poly~ with 8 voices, in~ and out~ in the voice).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'Creating Polyphonic Abstractions' (online, free; not in the folder); Puckette 2006, 4.7 'Encapsulation in Pd', pp. 102-103
+- **M4L.5.05 Voice allocation and stealing** (15 min, then about 10 minutes a day until it passes) — Send each note to a free voice with note messages and decide what happens when every voice is busy.  
+  *First:* M4L.5.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-PIANO: play a six-note chord on a four-voice instrument; code reads the render and counts sounding notes.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 4.5 'Voice allocation'; 4.6 'Voice tags', pp. 98-102; Cycling '74, Max documentation, MSP tutorial 'Creating Polyphonic Abstractions' (online, free; not in the folder)
+- **M4L.5.06 Muting idle voices** (15 min) — Tell poly~ when a voice is finished with thispoly~ so silent voices stop using the processor.  
+  *First:* M4L.5.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (thispoly~ busy and mute messages present).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 4.3.1 'Muting', p. 95; Cycling '74, Max reference, 'thispoly~' (online, free; not in the folder)
+- **M4L.5.07 Subtractive synth: oscillators** (15 min) — Mix two oscillators with detune into a rich source ready for filtering.  
+  *First:* M4L.5.05, SYNTH.2.06. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM shows the target; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (beating rate from detune).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'Analog-style synthesis' (online, free; not in the folder); Puckette 2006, 8.4.1 'Subtractive synthesis', pp. 250-251
+- **M4L.5.08 Subtractive synth: filter envelope and key tracking** (15 min) — Move the filter with its own envelope and let higher notes open it further.  
+  *First:* M4L.5.07, SYNTH.4.04, SYNTH.3.06. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: code follows brightness over each rendered note and checks it opens then settles.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'Subtractive synthesis' (online, free; not in the folder); Puckette 2006, 8.4.1 'Subtractive synthesis', pp. 250-251
+- **M4L.5.09 Clean oscillators: avoiding aliasing** (10 min) — Know why a raw ramp makes folded tones on high notes and use band-limited oscillators such as saw~ and rect~.  
+  *First:* M4L.5.07, ACOU.11.03. *Does:* read. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: compare phasor~ and saw~ on a high note; C-QUIZ: which one aliases; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 10.4 'Predicting and controlling foldover', pp. 307-312; Cycling '74, Max reference, 'saw~' (online, free; not in the folder)
+- **M4L.5.10 An FM synth: carrier and modulator** (15 min) — Let one oscillator wobble another's frequency fast enough to make new tones, with ratio and index controls.  
+  *First:* M4L.5.05, METHODS.2.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: set ratio 2 and index 1; code checks the rendered sidebands.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134; Cycling '74, Max documentation, MSP tutorial 'FM Synthesis' (online, free; not in the folder)
+- **M4L.5.11 FM synth: an envelope on the index** (15 min) — Give the FM index its own envelope so notes start bright and grow darker.  
+  *First:* M4L.5.10, METHODS.2.11. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRO: code measures brightness falling over each rendered note.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'FM Synthesis' (online, free; not in the folder); Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134
+- **M4L.5.12 buffer~: holding a sample** (15 min) — Load a sound file into buffer~, see it in a waveform display, and know its length in milliseconds and samples.  
+  *First:* M4L.5.01, SAMPLE.2.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (buffer~ named with --- and a waveform view).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 2.2 'Sampling', pp. 32-36; Cycling '74, Max documentation, MSP tutorial 'Record and Play Samples' (online, free; not in the folder)
+- **M4L.5.13 A sampler with groove~** (15 min, then about 10 minutes a day until it passes) — Play a buffer at any speed with groove~, set by the note played, with loop points and an envelope.  
+  *First:* M4L.5.12, M4L.5.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-PIANO: play C3 and C4; code checks the rendered pitch moves an octave.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'Sample Playback with Loops' (online, free; not in the folder); Cycling '74, Max documentation, MSP tutorial 'MIDI Sampler' (online, free; not in the folder); Puckette 2006, 2.3 'Enveloping samplers', pp. 36-37
+- **M4L.5.14 Drop a sample onto the device** (15 min) — Let the user drag a file from Live's browser onto the device with live.drop and load it into the buffer.  
+  *First:* M4L.5.13. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (live.drop feeds the buffer's replace message).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'live.drop' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Saving Parameters' (online, free on GitHub; not in the folder)
+- **M4L.5.15 Granular: one grain** (15 min) — Read a short windowed slice of a buffer from any position to make a single grain.  
+  *First:* M4L.5.12, GRAIN.3.01, PROC.3.32. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRAIN draws the grain on the wave; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (grain length and window).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 2.3 'Enveloping samplers', pp. 36-37; Cycling '74, Max documentation, MSP tutorial 'Granular synthesis' (online, free; not in the folder)
+- **M4L.5.16 Granular: a cloud with poly~** (15 min) — Fire many overlapping grains from poly~ voices with random position, pitch and pan.  
+  *First:* M4L.5.15, M4L.5.05, GRAIN.3.21. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRAIN shows the target cloud; code measures grain density and spread in the render.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'Granular synthesis' (online, free; not in the folder); Cycling '74, Max documentation, MSP tutorial 'Creating Polyphonic Abstractions' (online, free; not in the folder)
+- **M4L.5.17 Checkpoint: instruments** (15 min) — Show you can trace a note from notein through voice allocation to plugout~ and predict what each part does.  
+  *First:* M4L.5.06, M4L.5.08, M4L.5.13. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ: label a drawn poly~ instrument and predict four results; code scores it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 4.4-4.6, pp. 98-102; Cycling '74, Max documentation, MSP tutorial 'Creating Polyphonic Abstractions' (online, free; not in the folder)
+- **M4L.5.18 Project: a playable instrument** (60 min) — Finish one instrument from this unit (subtractive, FM, sampler or granular) with at least six useful controls.  
+  *First:* M4L.5.17. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (polyphony, no clicks, safe level); the learner judges the sound and playability.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'Subtractive synthesis' (online, free; not in the folder); Cycling '74, Max documentation, MSP tutorial 'FM Synthesis' (online, free; not in the folder); Cycling '74, Max documentation, MSP tutorial 'Granular synthesis' (online, free; not in the folder)
+
+### M4L.6 Interface and parameters (4 h 10 min)
+
+Make a device behave like a real Live device: live.* controls, names, ranges and units, automation and mapping, saved state, presets and a tidy face.
+
+*Interactive:* Patchwalk shows a mock device face and the target parameter settings; the learner uploads the .amxd and code reads each parameter's names, range, unit style, initial value and presentation position from the file.
+
+- **M4L.6.01 Why devices use live.* objects** (10 min) — Know that live.dial and its relatives become real Live parameters that can be automated, mapped and saved, unlike plain Max controls.  
+  *First:* M4L.1.05. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: which of six controls Live can automate; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'User Interfaces' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, '[live.*] Objects' (online, free on GitHub; not in the folder)
+- **M4L.6.02 live.dial and live.numbox** (15 min) — Add a dial and a number box and wire them to an earlier patch in place of plain number boxes.  
+  *First:* M4L.6.01. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (live.dial drives the gain).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'User Interfaces' (online, free; not in the folder); Cycling '74, Max reference, 'live.dial' (online, free; not in the folder)
+- **M4L.6.03 Menus, tabs and buttons** (15 min) — Use live.menu and live.tab to choose between modes and live.text or live.toggle for switches.  
+  *First:* M4L.6.02. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (a menu picks the filter type).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'User Interfaces' (online, free; not in the folder); Cycling '74, Max reference, 'live.menu' (online, free; not in the folder)
+- **M4L.6.04 Parameter names** (15 min) — Give every control a short name for the face and a clear, unique long name for automation lanes and mapping.  
+  *First:* M4L.6.02. *Does:* daw. *Status:* partly  
+  *Interaction:* Code reads all long and short names from the .amxd and flags duplicates or default names.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Parameters' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Parameter Names' (online, free on GitHub; not in the folder)
+- **M4L.6.05 Ranges, units and curves** (15 min) — Set each control's range and unit (Hz, ms, dB, %) and an exponent so a frequency knob spends its travel where the ear needs it.  
+  *First:* M4L.6.04, ACOU.3.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-CURVE shows where the knob's midpoint should land; code reads range, unit and exponent from the file.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Parameters' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Parameter Type and Unit Style' (online, free on GitHub; not in the folder)
+- **M4L.6.06 The Parameters window** (15 min) — See and edit every parameter of a device in one table, including order and visibility.  
+  *First:* M4L.6.04. *Does:* daw. *Status:* partly  
+  *Interaction:* Code checks the uploaded device's parameter order matches the face from left to right.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Parameters Window' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Parameters Window' (online, free on GitHub; not in the folder)
+- **M4L.6.07 Automation** (15 min) — Record and draw automation for your own device's controls in Live, and choose which controls should not be automated.  
+  *First:* M4L.6.04, DAW.17.01. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner uploads the .amxd and the saved Live Set; code checks the automatable flags and that an automation lane names the long name.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Automation' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Automation' (online, free on GitHub; not in the folder)
+- **M4L.6.08 Mapping: MIDI, Macros and Push** (15 min) — Map your device's controls to a hardware knob, a Rack Macro, and know how they appear on a control surface.  
+  *First:* M4L.6.07, DAW.16.14, DAW.19.22. *Does:* daw. *Status:* partly  
+  *Interaction:* C-QUIZ on what mapping needs; code checks the mappable controls in the uploaded file have sensible ranges.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'MIDI Mapping' (online, free on GitHub; not in the folder); Ableton, Max for Live Production Guidelines, 'Push Support' (online, free on GitHub; not in the folder)
+- **M4L.6.09 Saving state with the Live Set** (15 min) — Choose which values are stored with the Set, set initial values, and use pattr for things that are not controls, such as a loaded sample's name.  
+  *First:* M4L.6.04. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner saves a Set, reopens it and uploads the .amxd; code checks initial-value and visibility settings.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Pattr' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Saving Parameters' (online, free on GitHub; not in the folder); Ableton, Max for Live Production Guidelines, 'Initialization' (online, free on GitHub; not in the folder)
+- **M4L.6.10 Presets for your device** (15 min) — Save presets for a Max device in the User Library so they stay linked to the device file.  
+  *First:* M4L.6.09, DAW.15.07. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-QUIZ: what breaks a preset; then the learner uploads a preset file; code checks it points to the device.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton Live 11 Manual, ch. 27 '27.2 Using Max for Live Devices', pp. 652-653; Ableton, Max for Live Production Guidelines, 'Presets' (online, free on GitHub; not in the folder)
+- **M4L.6.11 Presentation mode** (15 min) — Arrange only the controls the user needs in presentation mode, set the device to open in it, and keep within Live's device height.  
+  *First:* M4L.6.02. *Does:* daw. *Status:* partly  
+  *Interaction:* Patchwalk draws the target face; code reads presentation positions and checks nothing hangs off the device.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Presentation Mode' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Device Width' (online, free on GitHub; not in the folder)
+- **M4L.6.12 Colours, fonts and Live themes** (15 min) — Use Live's theme colours and fonts so the device matches Live in light and dark themes.  
+  *First:* M4L.6.11. *Does:* daw. *Status:* partly  
+  *Interaction:* Code checks the uploaded device uses theme colours rather than fixed colours.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Live Color Themes' (online, free on GitHub; not in the folder); Ableton, Max for Live Production Guidelines, 'Fonts' (online, free on GitHub; not in the folder)
+- **M4L.6.13 Info text** (15 min) — Write a one-line hint for each control so Live's Info View explains it.  
+  *First:* M4L.6.04. *Does:* daw. *Status:* partly  
+  *Interaction:* Code checks every visible control has info text.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Info Text' (online, free on GitHub; not in the folder)
+- **M4L.6.14 Project: give a device a proper face** (60 min) — Take your dub delay from the MSP unit and give it named, ranged, mapped controls, presets and a tidy face.  
+  *First:* M4L.6.05, M4L.6.10, M4L.6.11, M4L.6.13, M4L.4.20. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: code runs every parameter and face check from this unit on the uploaded .amxd; the learner judges whether it is easy to use.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Parameters' (online, free on GitHub; not in the folder); Ableton, Max for Live Production Guidelines, 'Design' (online, free on GitHub; not in the folder)
+
+### M4L.7 Modulators (3 h 15 min)
+
+Devices that move other devices' controls: an LFO that can reach any parameter, random modulators and an envelope follower.
+
+*Interactive:* Patchwalk shows the modulation shape (C-CURVE) and the target control; the learner records the target's automation or a render in Live and uploads it with the .amxd; code compares the movement with the shape.
+
+- **M4L.7.01 How a modulator reaches another knob** (10 min) — Know that a device can change another device's parameter through the Live API by its id, like the LFO device you have used.  
+  *First:* M4L.6.07, DAW.19.11. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: trace the path from modulator to target in a drawn diagram; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Live API Overview' (online, free; not in the folder); Cycling '74, Max reference, 'live.remote~' (online, free; not in the folder)
+- **M4L.7.02 Choosing a target** (15 min) — Add a Map button that lets the user click any control in Live, and keep its id so the device can reach it.  
+  *First:* M4L.7.01. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (a mapping id reaches the remote object).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'live.remote~' (online, free; not in the folder); Cycling '74, Max documentation, Max for Live guide 'Creating Live API Devices' (online, free; not in the folder)
+- **M4L.7.03 live.remote~ or live.modulate~** (10 min) — Choose between taking over a control completely and adding a wobble around where the user left it.  
+  *First:* M4L.7.02. *Does:* read. *Status:* partly  
+  *Interaction:* C-QUIZ: for four jobs, take over or modulate; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'live.remote~' (online, free; not in the folder); Cycling '74, Max reference, 'live.modulate~' (online, free; not in the folder)
+- **M4L.7.04 An LFO device: shapes from a ramp** (15 min) — Make sine, triangle, square and saw shapes from one phasor~ and send the chosen shape to the target.  
+  *First:* M4L.7.03, M4L.4.03, SYNTH.5.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SCOPE shows each target shape; code compares the target's recorded movement with the chosen shape.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 1.7 'Periodic Signals', pp. 12-15; Cycling '74, Max reference, 'phasor~' (online, free; not in the folder)
+- **M4L.7.05 Rate, depth and offset** (15 min) — Sync the LFO's rate to Live's tempo and set how far and around which point it moves the target.  
+  *First:* M4L.7.04, M4L.2.15, SYNTH.5.04. *Does:* daw. *Status:* partly  
+  *Interaction:* Code checks the recorded movement's period at two tempos and its depth.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Timing' (online, free; not in the folder); Cycling '74, Max reference, 'live.modulate~' (online, free; not in the folder)
+- **M4L.7.06 Sample and hold** (15 min) — Grab a new random value on every beat and hold it, for stepped random movement.  
+  *First:* M4L.7.04, SYNTH.5.07. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE shows steps; code checks the recorded target changes only on the beat.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 3.7 'Audio signals as control', pp. 71-74; Cycling '74, Max reference, 'sah~' (online, free; not in the folder)
+- **M4L.7.07 Smoothed random** (15 min) — Glide between random values with a slew so the movement wanders instead of jumping.  
+  *First:* M4L.7.06. *Does:* daw. *Status:* partly  
+  *Interaction:* Code measures the largest jump in the recorded movement and checks it stays under the set slew.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Farnell 2010, '10.7 Last Float and Averages; Float Low Pass', pp. 182-183; Cycling '74, Max reference, 'slide~' (online, free; not in the folder)
+- **M4L.7.08 An envelope follower** (15 min) — Turn the loudness of incoming audio into a control signal with rise and fall times and send it to any control.  
+  *First:* M4L.7.03, M4L.4.07, DAW.19.12. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-METER: drums drive a filter; code checks the cutoff rises on each hit in the recorded automation.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 8.4.2 'Envelope following', pp. 252-254; Cycling '74, Max documentation, MSP tutorial 'Envelope Following' (online, free; not in the folder)
+- **M4L.7.09 Audio rate or message rate** (10 min) — Know when modulation must run as audio for smooth fast movement and when messages are enough and cheaper.  
+  *First:* M4L.7.03. *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ: four modulator jobs, audio or messages; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 3.4 'Converting from audio signals to numeric control streams', pp. 67-68; Ableton, Max for Live Production Guidelines, 'CPU Load' (online, free on GitHub; not in the folder)
+- **M4L.7.10 One modulator, several targets** (15 min) — Send one shape to several controls, each with its own depth and direction.  
+  *First:* M4L.7.05. *Does:* daw. *Status:* partly  
+  *Interaction:* Code checks two recorded targets move with the same period and the set depths.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'live.modulate~' (online, free; not in the folder)
+- **M4L.7.11 Project: a modulator for evolving bass** (60 min) — Build a modulator that mixes a synced LFO, a smoothed random source and an envelope follower, to keep long bass notes moving.  
+  *First:* M4L.7.05, M4L.7.07, M4L.7.08, M4L.7.10, DESIGN.2.14. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections, plus recorded automation; code checks each source moves the target; the learner judges the result on a bass.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'live.modulate~' (online, free; not in the folder); Puckette 2006, 8.4.2 'Envelope following', pp. 252-254
+
+### M4L.8 The Live API (3 h 20 min)
+
+Reach into the Live Set: the Live Object Model, live.path, live.object and live.observer, the transport, tracks, devices, clips and their notes.
+
+*Interactive:* Patchwalk draws the part of the Live Object Model each lesson uses as a tree; the learner builds the device in Live and uploads the .amxd with a Console capture; code checks the paths, properties and calls in the patch and the values printed.
+
+- **M4L.8.01 The Live Object Model** (10 min) — See the Live Set as a tree of objects (song, tracks, clip slots, clips, devices, parameters), each with properties and functions.  
+  *First:* M4L.2.12, M4L.1.07. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: place six things on the drawn tree; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Live API Overview' (online, free; not in the folder); Cycling '74, Live Object Model reference, 'Song' (online, free; not in the folder)
+- **M4L.8.02 Paths and ids: live.path** (15 min) — Write a path such as live_set tracks 0 and turn it into an id that other objects can use.  
+  *First:* M4L.8.01. *Does:* daw. *Status:* partly  
+  *Interaction:* C-QUIZ: write paths for four targets; code checks them; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Creating Live API Devices' (online, free; not in the folder); Cycling '74, Max reference, 'live.path' (online, free; not in the folder)
+- **M4L.8.03 live.object: get, set and call** (15 min) — Read a property, change it and call a function on the object an id points to.  
+  *First:* M4L.8.02. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections; code checks the Console shows the track's name.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'live.object' (online, free; not in the folder); Cycling '74, Live Object Model reference, 'Track' (online, free; not in the folder)
+- **M4L.8.04 live.observer: listening for changes** (15 min) — Follow a property so the device hears about every change without asking again and again.  
+  *First:* M4L.8.03. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections; code checks the Console capture shows each change once.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'live.observer' (online, free; not in the folder)
+- **M4L.8.05 Starting safely: live.thisdevice** (15 min) — Wait for live.thisdevice before using the API, because the Set is not ready the moment the device loads.  
+  *First:* M4L.8.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-QUIZ: find the start-up bug; then code checks the uploaded patch triggers API calls from live.thisdevice.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'live.thisdevice' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Initialization' (online, free on GitHub; not in the folder)
+- **M4L.8.06 Tempo and transport** (15 min) — Read and follow Live's tempo and play state, and set the tempo from the device.  
+  *First:* M4L.8.04, M4L.8.05. *Does:* daw. *Status:* partly  
+  *Interaction:* Code checks the patch observes tempo and is_playing and the Console shows the tempo change.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Live Object Model reference, 'Song' (online, free; not in the folder); Cycling '74, Max reference, 'transport' (online, free; not in the folder)
+- **M4L.8.07 Controlling tracks** (15 min) — Mute, solo, arm and change the volume of tracks from a device.  
+  *First:* M4L.8.03. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (paths to mute and to mixer_device volume).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Live Object Model reference, 'Track' (online, free; not in the folder); Cycling '74, Live Object Model reference, 'MixerDevice' (online, free; not in the folder)
+- **M4L.8.08 Devices and parameters** (15 min) — List the devices on a track and read or set any of their parameters through the API.  
+  *First:* M4L.8.07, M4L.7.02. *Does:* daw. *Status:* partly  
+  *Interaction:* Code checks the Console capture lists the track's devices and one parameter's value.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Live Object Model reference, 'Device' (online, free; not in the folder); Cycling '74, Live Object Model reference, 'DeviceParameter' (online, free; not in the folder)
+- **M4L.8.09 Clip slots and scenes** (15 min) — Fire clips and scenes, and make an empty clip in a slot.  
+  *First:* M4L.8.07. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (fire and create_clip calls).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Live Object Model reference, 'ClipSlot' (online, free; not in the folder); Cycling '74, Live Object Model reference, 'Scene' (online, free; not in the folder)
+- **M4L.8.10 Reading a clip's notes** (15 min) — Get a clip's notes as a dictionary of pitch, start, length and velocity.  
+  *First:* M4L.8.09. *Does:* daw. *Status:* partly  
+  *Interaction:* C-ROLL shows the test clip; code compares the learner's printed notes with it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Live Object Model reference, 'Clip' (online, free; not in the folder); Cycling '74, Max reference, 'dict' (online, free; not in the folder)
+- **M4L.8.11 Writing notes into a clip** (15 min) — Add new notes to a clip and change or remove existing ones.  
+  *First:* M4L.8.10. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner exports the clip as MIDI; code checks the written notes match the target.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Live Object Model reference, 'Clip' (online, free; not in the folder)
+- **M4L.8.12 Undo and not flooding Live** (10 min) — Know that API changes go into Live's undo history and that changing things too often can slow Live down.  
+  *First:* M4L.8.11. *Does:* read. *Status:* partly  
+  *Interaction:* C-QUIZ: which three patterns fill the undo history; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Undo History' (online, free on GitHub; not in the folder); Ableton, Max for Live Production Guidelines, 'Playback' (online, free on GitHub; not in the folder)
+- **M4L.8.13 A clip-generating tool** (15 min) — Build a device that writes a new clip of notes from a scale, a rhythm and a chance setting, at the press of a button.  
+  *First:* M4L.8.11, M4L.3.07, M4L.3.13. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner exports the generated clip; code checks length, scale and note count against the settings.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Live Object Model reference, 'Clip' (online, free; not in the folder); Cycling '74, Live Object Model reference, 'ClipSlot' (online, free; not in the folder)
+- **M4L.8.14 Checkpoint: the Live API** (15 min) — Show you can write paths, choose get, set, call or observe, and start the API safely.  
+  *First:* M4L.8.06, M4L.8.08, M4L.8.12. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-QUIZ: eight API jobs; code scores each path and action.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Live API Overview' (online, free; not in the folder); Cycling '74, Live Object Model reference, 'Song' (online, free; not in the folder)
+
+### M4L.9 JavaScript in Max (2 h 15 min)
+
+When typed code is easier than boxes: the v8 and js objects, inlets and outlets, lists, timing limits and the Live API from JavaScript.
+
+*Interactive:* Patchwalk shows the script beside a drawn patch and runs small tests on pasted code in the browser; the learner builds the device in Live and uploads the .amxd and the .js file; code runs the script's functions on test inputs and compares outputs.
+
+- **M4L.9.01 When text beats boxes** (10 min) — Know the jobs JavaScript does better than patching, such as loops, tables and rules, and the jobs it must not do, such as audio.  
+  *First:* M4L.2.16. *Does:* read. *Status:* partly  
+  *Interaction:* C-QUIZ: six jobs, boxes or code; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, JavaScript guide, 'JavaScript Objects' (online, free; not in the folder)
+- **M4L.9.02 v8 and js** (10 min) — Know that v8 is the newer JavaScript object and js the older one, and that new work should use v8 where your Max has it.  
+  *First:* M4L.9.01. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, JavaScript guide, 'JavaScript Objects' (online, free; not in the folder)
+- **M4L.9.03 Your first script** (15 min) — Write a script with one inlet and one outlet that doubles any number it gets.  
+  *First:* M4L.9.02. *Does:* daw. *Status:* partly  
+  *Interaction:* Code runs the uploaded script on test numbers and checks every output.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Basic JavaScripting' (online, free; not in the folder); Cycling '74, Max documentation, JavaScript guide, 'Input' (online, free; not in the folder); Cycling '74, Max documentation, JavaScript guide, 'Output' (online, free; not in the folder)
+- **M4L.9.04 Lists, arrays and memory** (15 min) — Handle incoming lists, keep values between messages, and send lists out.  
+  *First:* M4L.9.03. *Does:* daw. *Status:* partly  
+  *Interaction:* Code runs the uploaded script on test lists and checks the outputs.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, JavaScript guide, 'Special Functions' (online, free; not in the folder); Cycling '74, Max documentation, JavaScript guide, 'Global Code and Initialization' (online, free; not in the folder)
+- **M4L.9.05 JavaScript and timing** (10 min) — Know that scripts run on Max's slower thread, so they can arrive late for tight MIDI timing, and how to keep timing in the patch instead.  
+  *First:* M4L.9.03, M4L.2.15. *Does:* read. *Status:* partly  
+  *Interaction:* C-QUIZ: which of four designs keeps notes in time; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, JavaScript guide, 'JavaScript, Threading, and Priority' (online, free; not in the folder)
+- **M4L.9.06 Tasks and arguments** (15 min) — Use a Task to repeat a function and read arguments typed into the object box.  
+  *First:* M4L.9.05. *Does:* daw. *Status:* partly  
+  *Interaction:* Code runs the script with test arguments and checks the result.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Tasks, Arguments, and Globals' (online, free; not in the folder); Cycling '74, Max documentation, JavaScript guide, 'Arguments' (online, free; not in the folder)
+- **M4L.9.07 The Live API from JavaScript** (15 min) — Use LiveAPI in a script to read and set the same things live.object can, in fewer boxes.  
+  *First:* M4L.9.04, M4L.8.03. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections; code checks the Console capture shows the track count.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, JavaScript guide, 'Available APIs' (online, free; not in the folder); Cycling '74, Max documentation, Max for Live guide 'Creating Live API Devices' (online, free; not in the folder)
+- **M4L.9.08 A Markov melody in a script** (15 min) — Write the chance table from the MIDI unit as a script that picks each next note.  
+  *First:* M4L.9.04, M4L.3.13. *Does:* daw. *Status:* partly  
+  *Interaction:* Code runs the script many times and checks the note-to-note counts follow the table.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, JavaScript guide, 'Special Functions' (online, free; not in the folder); Cycling '74, Max documentation, Max tutorial 'Data Structures and Probability' (online, free; not in the folder)
+- **M4L.9.09 A clip tool in a script** (15 min) — Rebuild the clip-generating tool as a script that writes notes into a clip.  
+  *First:* M4L.9.07, M4L.8.11. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner exports the generated clip; code checks it against the settings.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, JavaScript guide, 'Available APIs' (online, free; not in the folder); Cycling '74, Live Object Model reference, 'Clip' (online, free; not in the folder)
+- **M4L.9.10 Checkpoint: boxes or code** (15 min) — Show you can decide when to use a script and read a short one.  
+  *First:* M4L.9.05, M4L.9.08. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-QUIZ: read three short scripts and predict their output; code scores them.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, JavaScript guide, 'JavaScript, Threading, and Priority' (online, free; not in the folder)
+
+### M4L.10 gen~: one sample at a time (4 h 15 min)
+
+Sample-level DSP inside Max: why one-sample feedback needs gen~, and oscillators, filters, a plucked string, a waveshaper and a wavefolder built from scratch.
+
+*Interactive:* Patchwalk runs a matching one-sample patch in the browser with C-SCOPE and C-SPECTRUM; the learner builds the gen~ patch in Live and uploads the .amxd and a render; code checks the gen~ operators and measures the audio.
+
+- **M4L.10.01 Why gen~** (10 min) — Know that ordinary MSP works in blocks of samples, so a feedback loop can be no shorter than a block, while gen~ works one sample at a time.  
+  *First:* M4L.4.14, M4L.4.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: shortest loop delay at a 64-sample block and 44.1 kHz; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 7.10 'Examples' (block size and feedback), pp. 211-213; Cycling '74, Max documentation, Gen guide, 'Gen Overview' (online, free; not in the folder)
+- **M4L.10.02 Inside gen~: in, out and operators** (20 min) — Open a gen~ patcher, use in and out, and connect simple maths operators.  
+  *First:* M4L.10.01. *Does:* daw. *Status:* partly  
+  *Interaction:* C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Gen guide, 'Gen~ Operators' (online, free; not in the folder); Cycling '74, Max documentation, Gen guide, 'Common Operators' (online, free; not in the folder)
+- **M4L.10.03 history: one sample of memory** (15 min) — Use history to remember the last sample, the building block of every filter and feedback loop.  
+  *First:* M4L.10.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SCOPE: an impulse in, a decaying train out; code checks the render's decay rate.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Gen guide, 'Gen Overview' (online, free; not in the folder); Puckette 2006, 8.2.3 'Elementary recirculating filter', p. 232
+- **M4L.10.04 Oscillators from scratch** (15 min) — Build a ramp by adding a step each sample and wrapping, then bend it into sine and other shapes.  
+  *First:* M4L.10.03, M4L.4.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: code checks the rendered pitch within 2 cents.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 2.1 'The Wavetable Oscillator', pp. 29-31; Cycling '74, Max documentation, Gen guide, 'Gen~ Operators' (online, free; not in the folder)
+- **M4L.10.05 A one-pole low-pass** (15 min) — Mix each new sample with the last output to make the simplest smoothing filter.  
+  *First:* M4L.10.03, SYNTH.3.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: noise in; code finds the cutoff in the render.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 8.3.1 'One-pole low-pass filter', pp. 236-237
+- **M4L.10.06 A resonant filter from scratch** (15 min) — Build a two-pole resonant filter with two history steps and change its settings smoothly.  
+  *First:* M4L.10.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: code measures the resonant peak's frequency and height in the render.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 8.3.4 'Band-pass filter', pp. 239-240; Puckette 2006, 8.3.9 'Time-varying coefficients', pp. 245-246
+- **M4L.10.07 delay inside gen~** (15 min) — Use delay in gen~ for feedback loops of any length, down to one sample.  
+  *First:* M4L.10.03, M4L.4.14. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SCOPE: code checks echo time and decay in the render.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189; Cycling '74, Max documentation, Gen guide, 'Gen Overview' (online, free; not in the folder)
+- **M4L.10.08 A plucked string** (15 min) — Fill a short delay with a burst of noise and filter its feedback so it rings like a plucked string.  
+  *First:* M4L.10.07, M4L.10.05, FX.4.14. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: code checks the rendered pitch matches the delay length and the note decays.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Karplus and Strong 1983, 'Plucked-String Algorithm', pp. 43-46; Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189
+- **M4L.10.09 A waveshaper** (15 min) — Send each sample through a curve such as tanh to add harmonics, with drive and output gain.  
+  *First:* M4L.10.02, METHODS.6.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE draws the curve; code counts harmonics in the render.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 5.3 'Waveshaping', pp. 126-132
+- **M4L.10.10 Oversampling a waveshaper** (15 min) — Run the shaper at a higher rate so its new harmonics do not fold back as harsh tones.  
+  *First:* M4L.10.09, M4L.4.17. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: code compares folded tones in renders with and without oversampling.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 10.4.1 'Over-sampling', pp. 307-309
+- **M4L.10.11 A wavefolder** (15 min) — Fold the wave back on itself when it passes a limit, so more drive brings more and more harmonics.  
+  *First:* M4L.10.09, METHODS.6.15. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SCOPE shows the folded shape; code checks brightness rises with drive in the render.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Esqueda et al 2017, 'Single folding cell; mixing stages', pp. 192-194; Puckette 2006, 5.3 'Waveshaping', pp. 126-132
+- **M4L.10.12 Codebox and GenExpr** (15 min) — Write the same filter as a few lines of GenExpr in a codebox, and know when text is clearer than boxes.  
+  *First:* M4L.10.05. *Does:* daw. *Status:* partly  
+  *Interaction:* Code compares renders of the boxed and the coded filter and checks they match.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Gen guide, 'Gen Expr' (online, free; not in the folder)
+- **M4L.10.13 Controls in gen~** (15 min) — Bring live.dial values into gen~ as params and smooth them inside so changes do not click.  
+  *First:* M4L.10.02, M4L.6.05. *Does:* daw. *Status:* partly  
+  *Interaction:* the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (no clicks when the control jumps).  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Gen guide, 'Common Operators' (online, free; not in the folder); Cycling '74, Max documentation, Gen guide, 'Gen Overview' (online, free; not in the folder)
+- **M4L.10.14 Project: a gen~ effect for bass** (60 min) — Build a bass effect in gen~ that combines a resonant filter, an oversampled shaper or folder, and a short feedback delay.  
+  *First:* M4L.10.06, M4L.10.10, M4L.10.11, M4L.10.13. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT: the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (level safe, no runaway feedback, low aliasing); the learner judges the sound on a bass line.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 5.3; 8.3; 10.4, pp. 126-132, 235-246, 307-309
+
+### M4L.11 Polishing and sharing (2 h 10 min)
+
+Make devices that are light on the processor, report their latency, freeze cleanly, survive updates and pass a final checklist before sharing.
+
+*Interactive:* Reading cards and checklists in Patchwalk; the learner uploads the frozen .amxd and code reads the file for frozen dependencies, latency setting, parameter names, unused objects and Console errors captured during a test.
+
+- **M4L.11.01 Measuring CPU in a real Set** (15 min) — Measure how much processor your device uses with several copies running among other devices, and find the costly parts.  
+  *First:* M4L.5.06, DAW.21.04. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner reports CPU readings with one and eight copies; code checks the readings are given and compares them with a target.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'CPU Load' (online, free on GitHub; not in the folder)
+- **M4L.11.02 Latency** (10 min) — Tell Live how much delay your device adds so the rest of the Set can be kept in line.  
+  *First:* M4L.1.07, DAW.15.13. *Does:* read. *Status:* partly  
+  *Interaction:* C-QUIZ: which devices add latency; code checks the uploaded file's latency setting where needed.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Latency' (online, free on GitHub; not in the folder)
+- **M4L.11.03 Same sound at any sample rate** (10 min) — Make delay times, filters and envelopes depend on time, not on sample counts, so the device sounds the same at 44.1 and 96 kHz.  
+  *First:* M4L.4.13, ACOU.11.09. *Does:* read. *Status:* partly  
+  *Interaction:* The learner renders at two sample rates; code checks echo time and filter cutoff match.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)
+- **M4L.11.04 Freezing a device** (15 min) — Freeze a device so its abstractions, samples and pictures travel inside the file.  
+  *First:* M4L.1.07. *Does:* daw. *Status:* sourced  
+  *Interaction:* Code checks the uploaded file is frozen and holds every file the patch uses.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton Live 11 Manual, ch. 27 '27.4 Max Dependencies', pp. 654-655; Cycling '74, Max documentation, Max for Live guide 'Freezing' (online, free; not in the folder)
+- **M4L.11.05 Unfreezing and keeping the source** (10 min) — Keep working from the unfrozen original and only freeze copies for sharing.  
+  *First:* M4L.11.04. *Does:* read. *Status:* partly  
+  *Interaction:* C-QUIZ: order the steps for editing a frozen device; code checks the order.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Unfreezing' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Version Management' (online, free on GitHub; not in the folder)
+- **M4L.11.06 Dependencies and the Project window** (15 min) — See every file a device depends on in the Project window and gather them in one place.  
+  *First:* M4L.11.04, M4L.2.14. *Does:* daw. *Status:* sourced  
+  *Interaction:* Code lists the dependencies in the uploaded file and checks none are missing.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton Live 11 Manual, ch. 27 '27.4 Max Dependencies', p. 654; Ableton, Max for Live Production Guidelines, 'Project Window' (online, free on GitHub; not in the folder)
+- **M4L.11.07 Versions without breaking old Sets** (10 min) — Change a device without breaking Sets that already use it: never rename long names, and add a version number for big changes.  
+  *First:* M4L.11.05, M4L.6.04. *Does:* read. *Status:* partly  
+  *Interaction:* Code compares two uploaded versions and flags changed long names.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Updates' (online, free on GitHub; not in the folder); Ableton, Max for Live Production Guidelines, 'Version Management' (online, free on GitHub; not in the folder)
+- **M4L.11.08 Testing a device** (15 min) — Test with playback starting and stopping, undo, many copies and the Console open for errors.  
+  *First:* M4L.1.08, M4L.8.12. *Does:* daw. *Status:* partly  
+  *Interaction:* The learner pastes the Console after the test routine; code checks there are no errors.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Testing' (online, free on GitHub; not in the folder); Ableton, Max for Live Production Guidelines, 'Max Console' (online, free on GitHub; not in the folder); Ableton, Max for Live Production Guidelines, 'Playback' (online, free on GitHub; not in the folder)
+- **M4L.11.09 A readable patch** (15 min) — Tidy a patch with straight cords, comments and subpatchers so you can read it in a year.  
+  *First:* M4L.2.13. *Does:* daw. *Status:* partly  
+  *Interaction:* Code counts comments, crossing cords and unused objects in the uploaded patch.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Patch Formatting' (online, free on GitHub; not in the folder)
+- **M4L.11.10 The final checklist** (5 min) — Run through the production checklist on one of your devices and fix what fails.  
+  *First:* M4L.11.01, M4L.11.02, M4L.11.03, M4L.11.06, M4L.11.07, M4L.11.08, M4L.11.09, M4L.6.13. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-PROJECT checklist: code runs every file check from this unit; the learner ticks the ones only a person can judge.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)
+- **M4L.11.11 Sharing a device** (10 min) — Share a frozen device with a short description, version number and instructions, and know what to include.  
+  *First:* M4L.11.10. *Does:* read. *Status:* partly  
+  *Interaction:* C-QUIZ: what goes with a shared device; code marks it.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Sharing' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)
+
+### M4L.12 Projects and capstones (13 h 5 min)
+
+Bring everything together in finished devices: a generative melody device, an effect for psychedelic bass music, a modulator suite, a full instrument and a clip tool, then use them in a track.
+
+*Interactive:* C-PROJECT briefs with checklists; the learner uploads frozen .amxd files, renders and MIDI; code runs the file checks, audio measurements and note checks from earlier units and says plainly what only the learner can judge.
+
+- **M4L.12.01 Plan a capstone device** (120 min) — Write a short brief for a device: what it does, its controls, how it will be checked, and which earlier lessons it uses.  
+  *First:* M4L.11.10. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: a brief form; code checks every field is filled and each named lesson exists.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)
+- **M4L.12.02 Capstone: a generative melody device** (120 min) — Build a MIDI device that writes melodies from a scale, a chance table and a rhythm, with controls a musician can play.  
+  *First:* M4L.12.01, M4L.3.13, M4L.3.07, M4L.6.14. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: code checks scale, timing and stuck notes in recorded MIDI and the device file checks; the learner judges the melodies.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max tutorial 'Data Structures and Probability' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)
+- **M4L.12.03 Capstone: an effect for psychedelic bass** (120 min) — Build an audio effect for heavy, moving bass: filter, shaper or folder, synced feedback delay and a built-in modulator, with a safe low end.  
+  *First:* M4L.12.01, M4L.10.14, M4L.7.11, M4L.4.20, DESIGN.11.01. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: code checks level, low-end mono, aliasing and feedback safety in renders; the learner judges the movement and character.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Puckette 2006, 5.3; 7.4; 8.3, pp. 126-132, 184-189, 235-246; Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)
+- **M4L.12.04 Capstone: a modulator suite** (120 min) — Build one device with several modulation sources and several targets, each with depth and a clear display.  
+  *First:* M4L.12.01, M4L.7.11, M4L.6.14. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: code checks recorded movement on each target and the file checks; the learner judges how easy it is to use.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max reference, 'live.modulate~' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Modulation' (online, free on GitHub; not in the folder)
+- **M4L.12.05 Capstone: a full instrument** (120 min) — Finish a polyphonic instrument with presets, a tidy face, safe levels and low CPU.  
+  *First:* M4L.12.01, M4L.5.18, M4L.6.14, M4L.11.01. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: code checks polyphony, pitch, clicks, level and CPU readings; the learner judges the sound.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, MSP tutorial 'Creating Polyphonic Abstractions' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)
+- **M4L.12.06 Capstone: a clip tool for your workflow** (120 min) — Build a tool that saves you time in your own tracks, such as variations of a bass clip, by writing notes through the Live API.  
+  *First:* M4L.12.01, M4L.8.13, M4L.8.12. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: code checks the generated clips against the tool's settings and the undo behaviour; the learner judges how useful it is.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Live Object Model reference, 'Clip' (online, free; not in the folder); Ableton, Max for Live Production Guidelines, 'Undo History' (online, free on GitHub; not in the folder)
+- **M4L.12.07 Use your devices in a track** (60 min) — Finish a short track in which at least two of your own devices do important work, and note what you would change in them.  
+  *First:* M4L.12.02, M4L.12.03. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: the learner uploads the track and the devices; code checks loudness and clipping and that the devices load; the learner judges the music.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)
+- **M4L.12.08 Final review** (5 min) — Show you still know the key ideas from every unit: order, signals, voices, parameters, the API and gen~.  
+  *First:* M4L.2.16, M4L.4.19, M4L.5.17, M4L.8.14, M4L.9.10, M4L.10.01. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-REVIEW + C-QUIZ: a mixed set of questions from every unit; code scores them and sends misses back to the review queue.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite with Max for Live  
+  *Sources:* Cycling '74, Max documentation, Max for Live guide 'Live API Overview' (online, free; not in the folder); Puckette 2006, 3.2; 4.5; 7.10, pp. 61-63, 98-99, 211-213
+
+**Gaps in M4L:**
+
+- A book-length Max textbook in the folder: Cipriani and Giri, 'Electronic Music and Sound Design: Theory and Practice with Max' (ConTempoNet, several volumes), would source most Max and MSP lessons now resting on online Cycling '74 pages.
+- A gen~ text: Wakefield and Taylor, 'Generating Sound and Organizing Time: Thinking with gen~, Book 1' (Cycling '74, 2022), would source the gen~ unit beyond Puckette's theory.
+- Evenly spread rhythms (M4L.3.15): a text on maximally even or Euclidean rhythms (for example Toussaint's work on the geometry of musical rhythm) is not in the folder.
+- The Live API, JavaScript (v8) and MIDI Tools lessons rely only on Cycling '74's online reference and Ableton's online Production Guidelines; a printed or saved copy in the folder would make them 'sourced'.
+- The owner's manual is Live 11; MIDI Tools and some API features need Live 12. A Live 12 manual would source those lessons.
+
 ## DAW · The built-in DAW and Ableton Live 11
 
 *About 150 hours.* Every feature of Ableton Live 11, taught in the app's own Studio where it exists and in Ableton where it doesn't yet: views, clips, warping, MIDI, routing, mixing, recording, racks, automation, and every stock effect and instrument. Each lesson says how Patchwalk's Studio compares today.
@@ -19463,7 +21362,7 @@ How mixing grew up, and methods described by working engineers, each taught as o
 
 ## VOCAL · Vocal production
 
-*About 16 hours.* Taking a vocal from raw to crisp, clear and unique: recording at home, comping, tuning, the vocal chain, space, and effects that make a voice your own.
+*About 77 hours.* From raw voice to expert vocal production: how the voice makes sound, recording, editing, tuning, dynamics, tone, space, stacks, sound-design vocals, genre treatments, ear training, translation and a mastery tier of rebuilds, a chain library and a full song.
 
 ### VOCAL.1 Getting a vocal to work with (1 h 40 min)
 
@@ -19566,8 +21465,9 @@ Clean low end, presence and air, compression, de-essing and saturation, in an or
   *Interaction:* C-COMP + C-SPECTRO: set a de-esser; code measures S peaks and checks the vowels are untouched.  
   *Sources:* Owsinski 2013, pdf pp. 177-179; Senior 2011, pdf pp. 225-228
 - **VOCAL.3.07 Saturation for edge and density** (20 min) — A little drive adds harmonics that help a voice cut through on small speakers.  
-  *First:* FX.3.15, VOCAL.3.04. *Does:* daw. *Status:* needs-source  
+  *First:* FX.3.15, VOCAL.3.04. *Does:* daw. *Status:* partly  
   *Interaction:* C-RACK + C-SPECTRUM: add saturation in parallel; code measures added harmonics and level match.  
+  *Sources:* Senior 2011, 'Beyond EQ' (distortion for harmonic density, used in parallel), pdf pp. 203-205
 - **VOCAL.3.08 Parallel compression for weight** (25 min) — Blend a squashed copy under the clean vocal.  
   *First:* FX.2.18, MIX.6.11, VOCAL.3.04. *Does:* daw. *Status:* partly  
   *Interaction:* C-MIXER + C-COMP: blend a parallel bus; code checks the blend and the peak level.  
@@ -19674,7 +21574,7 @@ Turning a voice into a sound of its own: vocoder, formant, lo-fi, distortion, re
   *First:* VOCAL.5.01, VOCAL.5.06, VOCAL.5.08. *Does:* project. *Status:* partly  
   *Interaction:* C-RACK + C-REVIEW: save a vocal effects rack; code checks it loads and processes a test phrase.  
 
-### VOCAL.6 Vocal projects (2 h)
+### VOCAL.6 Vocal projects (6 h)
 
 Whole vocals from raw to finished.
 
@@ -19688,12 +21588,718 @@ Whole vocals from raw to finished.
   *First:* VOCAL.5, VOCAL.6.01. *Does:* project. *Status:* partly  
   *Interaction:* C-PROJECT + C-ABX: three versions in one beat; code checks each meets its brief.  
   *Sources:* Owsinski 2013, pdf pp. 142-201
+- **VOCAL.6.03 Level 1 checkpoint: a clean, crisp, placed vocal** (60 min) — Show the basics: a comped, tuned vocal with a crisp chain and a fitting space.  
+  *First:* VOCAL.1.07, VOCAL.2.07, VOCAL.3.12, VOCAL.4.07. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT + C-ABX: code checks timing, tuning, low end, sibilance, level spread and space; a short blind test.  
+  *Sources:* Senior 2011, pdf pp. 111-127, 217-261; Owsinski 2013, pdf pp. 109-179
+- **VOCAL.6.04 Level 2 checkpoint: recorded, edited and tuned by you** (60 min) — Record your own vocal session and take it to an edit-ready, tuned lead and stack.  
+  *First:* VOCAL.8.14, VOCAL.9.12, VOCAL.10.12. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT: code checks recording levels, noise, edits, stack timing and note centres.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 168-180; Senior 2011, pdf pp. 97-117
+- **VOCAL.6.05 Level 3 checkpoint: dynamics, tone and space by ear** (60 min) — Process a vocal to a brief and pass the vocal ear-training exam.  
+  *First:* VOCAL.11.14, VOCAL.12.12, VOCAL.13.12, VOCAL.17.10. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT + C-ABX: code checks the chain against the brief; blind tests on each stage.  
+  *Sources:* Senior 2011, pdf pp. 188-264; Owsinski 2013, pdf pp. 120-179
+- **VOCAL.6.06 Level 4 checkpoint: stacks, sound design and style** (60 min) — Produce a stacked chorus, a sound-design vocal part and a genre treatment in one track.  
+  *First:* VOCAL.14.11, VOCAL.15.15, VOCAL.16.09. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: code checks stack timing and pan, effect timing and level; the learner judges style against references.  
+  *Sources:* Owsinski 2013, pdf pp. 73, 131-144; Ableton Live 11 Manual, pp. 499-515
+
+### VOCAL.7 The voice as a sound source (2 h)
+
+How folds, breath, the throat and mouth make a voice, and what each part means for recording and processing.
+
+*Interactive:* The voice lab: sing or speak into C-VOICE and see the pitch line, a live spectrum with formant peaks marked, and a spectrogram where bursts, hiss and vowels are coloured. Code labels what it can measure (pitch, formants, noise bands); the learner names the rest.
+
+- **VOCAL.7.01 Folds, breath and the buzz** (10 min) — The vocal folds chop the breath into pulses; that buzz is rich in harmonics and sets the pitch. Everything a processor does later starts from this raw buzz.  
+  *First:* MODEL.8.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-SCOPE: sing an 'ah' and freeze the trace; mark one pulse period; code checks it against the measured pitch.  
+  *Sources:* Howard and Angus 2009, §4.5 'The Speaking and Singing Voice', pp. 217-219; Moore 2012, ch. 9, '2B Speech Production and Speech Acoustics', pp. 317-323
+- **VOCAL.7.02 The throat and mouth shape the buzz** (10 min) — The tract works as a set of resonances (formants) that lift some harmonics and sink others; moving tongue, jaw and lips moves them.  
+  *First:* MODEL.8.03, MODEL.8.04. *Does:* read. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-VOICE: sing 'ee', 'ah' and 'oo' on one pitch; code marks F1 and F2 and checks they move the way the table says.  
+  *Sources:* Howard and Angus 2009, §4.5 'The Speaking and Singing Voice', pp. 219-223; Peterson and Barney 1952, 'Table of averages of fundamental and formant frequencies', pp. 183
+- **VOCAL.7.03 Vowels decide where an EQ bites** (15 min) — Because each vowel puts its peaks in a different place, a fixed narrow boost or cut hits some words much harder than others.  
+  *First:* VOCAL.7.02, MIX.5.08. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-EQ: sweep a narrow boost across a sung line; code shows which words get louder at each setting.  
+  *Sources:* Senior 2011, pdf p. 225; Hillenbrand et al 1995, 'Table V and figures of average formant values', pp. 3103-3105
+- **VOCAL.7.04 Consonants: bursts, hiss and hum** (10 min) — Plosives (p, b, t) are short bursts, fricatives (s, f, sh) are noise, nasals and vowels are pitched; each needs different care in recording and processing.  
+  *First:* HEAR.14.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-QUIZ: label the bursts, hiss and voiced parts of a spoken line; code checks each label against the analysis.  
+  *Sources:* Moore 2012, ch. 9, '2B Speech Production and Speech Acoustics', pp. 317-323; Snoman 2009, ch. 7 'Recording Vocals', pdf p. 174; Snoman 2009, ch. 7 'Vocoders', pdf p. 183
+- **VOCAL.7.05 Why S sounds cut** (15 min) — Hiss with most of its energy high up sounds sharp, and sharpness grows as the band moves higher; that is why a lifted top end makes S sounds sting.  
+  *First:* HEAR.7.11, VOCAL.7.04. *Does:* read. *Status:* sourced  
+  *Interaction:* C-ABX + C-METER: hear noise bands at 4, 7 and 10 kHz at equal loudness; code computes their sharpness and you rank them.  
+  *Sources:* Fastl and Zwicker 2007, ch. 9 'Sharpness and Sensory Pleasantness', pp. 239-243; Katz 2002, 'Sibilance Controllers (De-Essers)', pdf p. 152
+- **VOCAL.7.06 The singer's formant: how a voice cuts through** (10 min) — Trained singers cluster energy near 3 kHz so the voice carries over a band; processing can help or hide that cluster.  
+  *First:* MODEL.8.13. *Does:* read. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: compare a trained and an untrained sung vowel; code measures the energy near 3 kHz relative to the whole.  
+  *Sources:* Howard and Angus 2009, §4.5 'The Speaking and Singing Voice', pp. 222-225
+- **VOCAL.7.07 What words really need** (15 min) — Speech stays understandable through heavy filtering and noise, so 'understandable' and 'crisp' are different goals; crispness is a production choice.  
+  *First:* HEAR.14.08. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX: narrow the band of a spoken line step by step; code finds where you stop understanding the words and where it stops sounding crisp.  
+  *Sources:* Moore 2012, ch. 9, '7 The Resistance of Speech to Corrupting Influences', pp. 343-345
+- **VOCAL.7.08 Speech is fast: respect the consonants** (10 min) — Consonants carry most of the words and last only tens of milliseconds, so a late gate, a clumsy fade or a slow edit can swallow them.  
+  *First:* HEAR.14.02, VOCAL.7.04. *Does:* read. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-QUIZ: measure the length of five consonants; code checks your marks; then spot which of three edits cut one off.  
+  *Sources:* Moore 2012, ch. 9, '3A The Rate at Which Speech Sounds Occur', pp. 323-324; Senior 2011, pdf p. 106
+- **VOCAL.7.09 A voice is never steady** (10 min) — Held notes drift, waver and carry vibrato; tuning and pitch effects must know which movement is a mistake and which is the voice.  
+  *First:* MODEL.8.15, EAR.7.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-VOICE: hold a note for five seconds; code draws your pitch line and measures drift (cents), vibrato rate (Hz) and vibrato depth (cents).  
+  *Sources:* Howard and Angus 2009, §4.5 'The Speaking and Singing Voice', pp. 226-228 (pitch drift in unaccompanied singing); Cook 1990 PhD thesis, §2.2-2.3 'A Study of Singer Jitter and Drift; Rules for Synthesis of Jitter and Drift', pp. 73-84 (scan: section known from the contents page)
+- **VOCAL.7.10 Checkpoint: the voice by eye and ear** (15 min) — Read a spectrogram of a sung phrase: vowels, plosives, sibilants, breaths and vibrato.  
+  *First:* VOCAL.7.03, VOCAL.7.05, VOCAL.7.08, VOCAL.7.09. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-SPECTRO: label ten regions of a spectrogram; code scores.  
+  *Sources:* Moore 2012, ch. 9, '2B Speech Production and Speech Acoustics', pp. 317-323; Howard and Angus 2009, §4.5 'The Speaking and Singing Voice', pp. 217-225
+
+### VOCAL.8 Recording in depth (4 h 5 min)
+
+Microphones, polar patterns, distance and the room, the singer's headphone mix, gain staging, and recording the many takes, doubles and extras a modern vocal needs.
+
+*Interactive:* The vocal booth: a top-down room (C-ROOM) with a singer, a microphone you can turn and move, absorbers you can place, and the recording's meter and spectrogram beside it. Code measures level, noise floor, low-end build-up, room tail and bleed; it cannot judge the performance, so the learner rates that.
+
+- **VOCAL.8.01 Dynamic, condenser and ribbon** (10 min) — How each type turns air into voltage, and why condensers are the usual studio vocal mic while dynamics suit loud and handheld singing.  
+  *First:* VOCAL.1.02. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: match six vocal situations to a mic type and say why; code checks.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', 'Microphone Technology', pdf pp. 169-171; Snoman 2009, ch. 8 'Recording Real Instruments', pdf pp. 187-188
+- **VOCAL.8.02 Polar patterns: what the mic hears from the sides** (10 min) — Cardioid, figure-of-eight and omni pick up the room and the speakers in very different amounts; the pattern decides where to put absorbers.  
+  *First:* VOCAL.8.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ROOM: turn a cardioid, a figure-of-eight and an omni mic in a small room; code shows how much reflected sound each picks up.  
+  *Sources:* Snoman 2009, ch. 8 'Recording Real Instruments', pdf p. 187
+- **VOCAL.8.03 Proximity effect: closer means more bass** (15 min) — Moving a directional mic close lifts the low end; use it for warmth and intimacy, or step back when the voice gets boomy.  
+  *First:* VOCAL.8.02. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-METER: record one line at 5, 15 and 30 cm; code measures the change below 200 Hz and the level change.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 175-176
+- **VOCAL.8.04 Distance, walls and the room in the take** (15 min) — Close placement keeps the room out; a mic near a wall or in the room's centre picks up reflections that thin or colour the voice, and reverb captured now cannot be removed later.  
+  *First:* VOCAL.8.03, ROOM.3.09. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ROOM + C-SPECTRO: try three positions; code measures comb-filter notches and room tail; you place two absorbers and measure again.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf p. 173; Everest and Pohlmann 2022, 'Comb Filters in Microphone Placement', pdf pp. 249-250; Snoman 2009, ch. 8, pdf p. 187
+- **VOCAL.8.05 Plosives and the pop shield** (15 min) — A pop shield a few centimetres from the mic, or angling the mic, stops the p and b blasts that are hard to repair afterwards.  
+  *First:* VOCAL.8.03, VOCAL.7.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SCOPE + C-SPECTRO: record 'Peter picked a pepper' with and without a shield; code finds low-frequency thumps and counts them.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 174-175
+- **VOCAL.8.06 The singer's headphone mix** (15 min) — A full, well-balanced cue mix with the voice loud enough and a touch of reverb helps timing and pitch; closed phones can boost bass and hide pitch.  
+  *First:* ROOM.2.03, VOCAL.1.02. *Does:* read. *Status:* sourced  
+  *Interaction:* C-MIXER: build a cue mix from a session (vocal level, light reverb, a pitch reference); a checklist names what code can check (levels, no clipping).  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 172-173; Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 177-178
+- **VOCAL.8.07 Keeping the click and the beat out of the mic** (15 min) — Loud or leaky headphones put the beat into the vocal track; lower the cue, choose closed phones, or take one side off for pitch.  
+  *First:* VOCAL.8.06. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SPECTRO: record a line with a loud click in the phones; code measures the bleed in the gaps; record again until it is below the target.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf p. 178; Senior 2011, pdf pp. 96-97
+- **VOCAL.8.08 Gain staging from mic to DAW** (10 min) — A mic's tiny signal needs a preamp; set it so the loudest phrase peaks well below full scale and keep that headroom through every device.  
+  *First:* VOCAL.1.03, FX.10.11. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER: set the preamp for a quiet verse and a loud chorus; code checks peaks, noise floor and that no stage clips.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf p. 171; Owsinski 2013, 'Gain Staging', pdf pp. 209-211
+- **VOCAL.8.09 Compressing on the way in, or not** (10 min) — A gentle compressor while recording can catch a stray peak, but it cannot be undone; many prefer to record clean and compress later.  
+  *First:* VOCAL.8.08, FX.2.03. *Does:* read. *Status:* sourced  
+  *Interaction:* C-COMP + C-QUIZ: set a tracking compressor so only the loudest words touch it; code checks gain reduction stays under 3 dB elsewhere.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 173, 175
+- **VOCAL.8.10 Many takes: whole passes or line by line** (15 min) — Whole passes keep the flow; line-by-line keeps energy for hard parts. Most vocals are three or more passes, comped later.  
+  *First:* DAW.14.13. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-STUDIO: record five passes of a verse into take lanes; code checks each lane is complete and labelled.  
+  *Sources:* Senior 2011, pdf pp. 119-120; Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 176-177, 179
+- **VOCAL.8.11 Punch-ins that match** (20 min) — Re-sing a whole line with the lines around it so breath, tone and level match the take you are fixing.  
+  *First:* VOCAL.8.10. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-STUDIO + C-SPECTRO: punch in one line; code compares level and spectrum either side of the join.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', 'Editing Vocals', pdf p. 179
+- **VOCAL.8.12 Recording doubles and harmonies** (20 min) — Sing doubles to the comped lead, not to the demo, and sing harmonies against a guide so timing and vowels match.  
+  *First:* VOCAL.8.10, THEORY.4. *Does:* daw. *Status:* partly  
+  *Interaction:* C-STUDIO + C-ROLL: record a double and a third-above harmony; code measures start and end timing against the lead.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf p. 179; Senior 2011, pdf pp. 272-273
+- **VOCAL.8.13 Ad-libs, whispers and extras** (15 min) — Record ad-libs, 'oohs', whispers and spoken lines as separate passes and name them, so they can be found and treated on their own.  
+  *First:* VOCAL.8.10. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-STUDIO: record three extra passes; code checks they sit on their own named tracks.  
+  *Sources:* Senior 2011, pdf pp. 96-98; Snoman 2009, ch. 7 'Recording Vocals', pdf p. 177
+- **VOCAL.8.14 Checkpoint: a session ready to edit** (60 min) — Record a lead, a double, a harmony and ad-libs with clean levels, low noise and no bleed.  
+  *First:* VOCAL.8.05, VOCAL.8.08, VOCAL.8.11, VOCAL.8.13. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT: code checks peaks, noise floor, plosive thumps, bleed in the gaps and track names; the learner rates the performance against a checklist.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 169-179
+
+### VOCAL.9 Editing like a pro (4 h 20 min)
+
+Organising, clip gain, breaths, clicks, plosives, noise, spectral repair, invisible crossfades and timing a lead and its stack.
+
+*Interactive:* The edit desk: waveform and spectrogram on one timeline, with clip-gain lines, fades and a spectral brush. Code finds clicks, thumps, steps at edits, noise in gaps and timing offsets between lead and stack, and reports what is left after each fix.
+
+- **VOCAL.9.01 Organise and split before you process** (20 min) — Put verse, chorus, ad-libs and harmonies on their own named tracks so each gets its own settings.  
+  *First:* DAW.13.04, VOCAL.8.13. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-MIXER: split a vocal into five tracks by section and role; code checks names, colours and that nothing was lost.  
+  *Sources:* Senior 2011, 'Multing', pdf pp. 97-98; Senior 2011, pdf pp. 93-95
+- **VOCAL.9.02 Clip gain before compression** (20 min) — Even out loud and quiet phrases with clip gain first, so the compressor does a small, even job instead of fighting big jumps.  
+  *First:* VOCAL.1.07, FX.2.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE + C-METER: set clip gain phrase by phrase; code measures the spread of phrase levels before the compressor.  
+  *Sources:* Owsinski 2013, 'Clip Level Adjustment', pdf p. 195; Ableton Live 11 Manual, §8.2.5 'Clip Gain and Pitch', p. 169
+- **VOCAL.9.03 Breaths: keep, lower or cut** (20 min) — Breaths make a vocal sound human; lower the loud ones, keep the ones that lead into a phrase, and never cut so hard the silence sounds fake.  
+  *First:* VOCAL.9.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-CURVE: lower breaths to a target range; code checks each sits below the words and no cut is abrupt.  
+  *Sources:* Senior 2011, pdf p. 106; Owsinski 2013, pdf pp. 186-187
+- **VOCAL.9.04 Mouth clicks and lip smacks** (15 min) — Clicks show as thin vertical lines on a spectrogram; remove them with a short fade, a redraw or a spectral fix.  
+  *First:* VOCAL.9.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-SPECTRO: find and fix every click in a verse; code counts what is left and checks the words are untouched.  
+  *Sources:* Owsinski 2013, 'Removing Clicks and Pops', pdf p. 191
+- **VOCAL.9.05 Repairing plosive thumps** (20 min) — A pop is a burst of low end lasting a few milliseconds; high-pass just that moment, turn it down, or replace the word.  
+  *First:* VOCAL.8.05, FX.1.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ + C-SPECTRO: fix four pops; code measures low-frequency energy at each before and after.  
+  *Sources:* Owsinski 2013, 'Eliminating Unwanted Distortion', pdf pp. 194-195; Snoman 2009, ch. 7 'Recording Vocals', pdf p. 174
+- **VOCAL.9.06 Noise between phrases: gate, expander or leave it** (20 min) — A gate silences gaps but can chop word ends; an expander or hand edits are often gentler, and a little noise is fine.  
+  *First:* FX.2.22, VOCAL.9.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-COMP + C-SPECTRO: clean the gaps three ways; code measures noise in the gaps and checks word ends are intact.  
+  *Sources:* Owsinski 2013, 'Removing Noise', pdf p. 189; Senior 2011, 'Dynamic Noise Reduction', pdf p. 222
+- **VOCAL.9.07 Spectral repair: noise profiles** (15 min) — Teach a noise reducer what the background sounds like from a gap, then let it turn that pattern down band by band; too much leaves watery artefacts.  
+  *First:* VOCAL.9.06, MASTER.11.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-SPECTRO: take a profile from a gap and set the amount; code measures the noise drop and flags artefacts in the words.  
+  *Sources:* Puckette 2006, §9.4.1 'Narrow-band companding: noise suppression', p. 277; Puckette 2006, example 'Narrow-band companding: noise suppression', pp. 289-290; Senior 2011, 'Dynamic Noise Reduction', pdf p. 222
+- **VOCAL.9.08 Spectral repair: painting out a sound** (15 min) — Select a chair creak, a cough or a phone buzz on the spectrogram and turn down only that patch, leaving the voice around it.  
+  *First:* VOCAL.9.07. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-SPECTRO: remove three marked noises with a spectral brush; code measures each patch and checks the vocal bands nearby.  
+- **VOCAL.9.09 Crossfades that disappear** (20 min) — Hide edits in noisy consonants or matching waveforms, with a short crossfade, so no click or level step gives them away.  
+  *First:* VOCAL.1.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SCOPE + C-ABX: make ten edits; code checks for steps in the waveform and you try to spot them blind.  
+  *Sources:* Senior 2011, pdf pp. 106-108; Owsinski 2013, 'Fixing Bad Fades', pdf p. 193
+- **VOCAL.9.10 Timing a lead without killing the feel** (20 min) — Fix words that pull the groove, judged against the drums by ear, and leave small pushes and drags that give the line its feel.  
+  *First:* VOCAL.1.06, DAW.7.06. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID + C-ABX: tighten a verse; code measures onsets against the beat and checks you did not snap every word.  
+  *Sources:* Senior 2011, pdf pp. 104-108; Owsinski 2013, pdf pp. 197-199
+- **VOCAL.9.11 Tightening stacks to the lead** (15 min) — Line up doubles and harmonies to the lead's starts and especially its ends, where stray S and T sounds give a stack away.  
+  *First:* VOCAL.9.10, VOCAL.4.04. *Does:* daw. *Status:* partly  
+  *Interaction:* C-SPECTRO: align three stack parts; code measures start and end differences against the lead (target under 20 ms).  
+  *Sources:* Senior 2011, pdf pp. 104-108; Owsinski 2013, pdf p. 198
+- **VOCAL.9.12 Checkpoint: an edit-ready vocal** (60 min) — Take a raw session to a clean, organised, timed lead and stack, ready for processing.  
+  *First:* VOCAL.9.04, VOCAL.9.05, VOCAL.9.07, VOCAL.9.11. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT: code checks clicks, thumps, gap noise, edit steps, phrase-level spread and stack timing.  
+  *Sources:* Senior 2011, pdf pp. 97-108; Owsinski 2013, pdf pp. 189-199
+
+### VOCAL.10 Tuning in depth (3 h 15 min)
+
+Note-by-note editing: note centres, drift, vibrato, transitions, formants, real-time correction, hard tune as an instrument, and tuning a stack.
+
+*Interactive:* The pitch editor: the vocal's pitch line drawn over a piano roll (C-VOICE analysis + C-CURVE), with note blobs you can move, flatten, and reshape. Code measures cents from target, drift, vibrato rate and depth, and transition times; blind A/B tests check the result still sounds sung.
+
+- **VOCAL.10.01 Reading the pitch line** (10 min) — Tell apart a note's centre, its scoop in, its vibrato, its drift and its slide out before touching anything.  
+  *First:* VOCAL.2.02, VOCAL.7.09. *Does:* read. *Status:* sourced  
+  *Interaction:* C-VOICE + C-QUIZ: label the parts of five pitch lines; code checks.  
+  *Sources:* Owsinski 2013, 'Pitch Correction', pdf pp. 199-201; Senior 2011, pdf pp. 111-114
+- **VOCAL.10.02 Move the centre, not every wobble** (15 min) — Shift a whole note so its average lands in tune and leave its inner movement alone.  
+  *First:* VOCAL.10.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE: correct eight notes by centre only; code checks each centre within 10 cents and that the inner movement is unchanged.  
+  *Sources:* Senior 2011, pdf pp. 114-115
+- **VOCAL.10.03 Drift inside a long note** (15 min) — A held note that sags or climbs can be partly straightened; take out some drift, not all, or the note goes dead.  
+  *First:* VOCAL.10.02. *Does:* daw. *Status:* partly  
+  *Interaction:* C-CURVE: reduce drift on three held notes; code measures drift before and after and warns below 2 cents of movement.  
+  *Sources:* Senior 2011, pdf p. 114; Howard and Angus 2009, §4.5 'The Speaking and Singing Voice', pp. 226-228
+- **VOCAL.10.04 Shaping vibrato** (15 min) — Vibrato can be made deeper, shallower or later in the note; keep its rate natural.  
+  *First:* VOCAL.10.02. *Does:* daw. *Status:* partly  
+  *Interaction:* C-CURVE: halve the vibrato on one note and delay its start on another; code measures depth, rate and onset.  
+  *Sources:* Senior 2011, pdf p. 114
+- **VOCAL.10.05 Transitions and slides between notes** (15 min) — The slide between notes carries style; correction that snaps or bends the wrong way makes a voice sound synthetic.  
+  *First:* VOCAL.10.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE: set the transition time on four note changes; code measures each slide and compares with the original.  
+  *Sources:* Senior 2011, pdf p. 112; Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 179-180
+- **VOCAL.10.06 Leave the noisy parts alone** (20 min) — Breaths, S sounds and rasp confuse pitch detection; split them off or bypass correction on them.  
+  *First:* VOCAL.10.05, VOCAL.7.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-CURVE: mark the unpitched parts of a line; code checks no correction touches them.  
+  *Sources:* Senior 2011, pdf pp. 111-112
+- **VOCAL.10.07 Formants after big pitch moves** (20 min) — Moving a note far changes its apparent size; hold or nudge the formants so the voice stays the same singer.  
+  *First:* VOCAL.2.04, VOCAL.10.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-ABX: move a note up 4 semitones with and without formant hold; code measures the formant peaks.  
+  *Sources:* Senior 2011, pdf p. 113; Owsinski 2013, pdf p. 201; Roads 2001, Microsound, ch. 5, 'Granular Pitch Shifting with Constant Formants', pp. 200-201
+- **VOCAL.10.08 Real-time correction: speed and scale** (15 min) — Retune speed sets how fast a note is pulled to the scale; slow and gentle for natural, matched to each region, and the right scale or it pulls to wrong notes.  
+  *First:* VOCAL.2.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE: set speed and scale for a verse and a chorus separately; code counts notes pulled to a wrong pitch.  
+  *Sources:* Senior 2011, pdf pp. 113-115
+- **VOCAL.10.09 Hard tune as an instrument** (20 min) — Write and sing for the effect: wide leaps, fast runs and held notes show the step; drive the tuner from MIDI to choose every note.  
+  *First:* VOCAL.10.08. *Does:* daw. *Status:* partly  
+  *Interaction:* C-ROLL + C-CURVE: drive the tuner from a MIDI melody; code checks the output follows your notes and the steps are instant.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf p. 180; Owsinski 2013, pdf p. 200
+- **VOCAL.10.10 Tuning doubles and harmonies** (20 min) — Tune stack parts to the lead's own pitch rather than to perfect pitch, and leave a few cents of difference so the stack stays thick.  
+  *First:* VOCAL.10.02, VOCAL.9.11. *Does:* daw. *Status:* partly  
+  *Interaction:* C-VOICE + C-CURVE: tune a double and a harmony; code measures cents from the lead (or the right interval) and checks it is not 0.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', 'Vocal Effects', pdf p. 181; Owsinski 2013, pdf p. 144
+- **VOCAL.10.11 A sung melody into MIDI** (15 min) — Convert a vocal line to notes to double it with a synth, build harmonies, or check what was sung.  
+  *First:* DAW.10.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-ROLL: convert a line and clean the result; code compares the notes with the pitch analysis.  
+  *Sources:* Ableton Live 11 Manual, §12.3 'Convert Melody to New MIDI Track', p. 232
+- **VOCAL.10.12 Checkpoint: tune a lead and its stack** (15 min) — Tune a full verse and chorus so it is in tune, still sounds sung, and the stack sits with the lead.  
+  *First:* VOCAL.10.04, VOCAL.10.06, VOCAL.10.07, VOCAL.10.10. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-VOICE + C-ABX: code checks note centres, vibrato kept and stack intervals; a blind test checks listeners cannot pick the tuned version as processed.  
+  *Sources:* Senior 2011, pdf pp. 111-117; Owsinski 2013, pdf pp. 199-201
+
+### VOCAL.11 Dynamics in depth (3 h 50 min)
+
+A dynamics plan from clip gain to rides, compressor types, serial and peak control, dynamic EQ and multiband for harshness, de-essing in depth, and limiting.
+
+*Interactive:* The dynamics bench: a vocal through a chain of C-COMP units, each with its transfer curve and gain-reduction trace over the words, plus a spectrogram for S sounds. Code measures word-level spread, gain reduction per stage and sibilance peaks; ABX tests check the change is heard.
+
+- **VOCAL.11.01 A dynamics plan: clip gain, compress, ride** (10 min) — Big jumps go to clip gain, word-to-word evenness to compression, and the last details to rides; each stage does less work.  
+  *First:* VOCAL.9.02, VOCAL.3.10. *Does:* read. *Status:* sourced  
+  *Interaction:* C-FLOW + C-QUIZ: put six level problems in the right stage; code checks.  
+  *Sources:* Owsinski 2013, 'Compressing Vocals', pdf pp. 168-169; Senior 2011, 'Vocal Rides', pdf pp. 303-304
+- **VOCAL.11.02 Compressor types on a voice** (20 min) — FET, optical, VCA and valve designs react differently to the same voice: fast and bright, smooth and slow, clean and precise, or warm.  
+  *First:* FX.2.15. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX + C-COMP: the same phrase at the same gain reduction through four designs; see each attack shape and name them blind.  
+  *Sources:* Owsinski 2013, 'Compressor Differences', pdf p. 155; Owsinski 2013, pdf pp. 176-177; Snoman 2009, ch. 7 'Recording Vocals', pdf p. 181
+- **VOCAL.11.03 Attack and release on words** (15 min) — A slow attack lets consonants through for clarity; a fast one flattens them. Release decides whether the compressor breathes with the phrase or pumps.  
+  *First:* FX.2.07, FX.2.08, VOCAL.3.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-COMP: set attack and release on a fast rap and a slow ballad; code measures consonant level and gain-reduction recovery between words.  
+  *Sources:* Owsinski 2013, pdf pp. 168-169; Senior 2011, pdf pp. 166-169
+- **VOCAL.11.04 Serial compression: light stages** (15 min) — Two or three compressors each taking a few dB sound more natural than one doing all the work.  
+  *First:* VOCAL.3.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-COMP: build a three-stage chain; code checks no stage exceeds 4 dB and the total matches a target.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf p. 181; Senior 2011, 'Compressors in Series', pdf p. 165
+- **VOCAL.11.05 Catch the peaks first** (20 min) — A fast limiter or clipper before the compressor catches the odd shout so the main compressor can be set for tone.  
+  *First:* VOCAL.11.04, FX.2.19. *Does:* daw. *Status:* partly  
+  *Interaction:* C-COMP + C-METER: add a peak stage; code measures how many words it touches (target: only the loudest few).  
+  *Sources:* Owsinski 2013, pdf p. 176
+- **VOCAL.11.06 Harshness that comes and goes: dynamic EQ** (20 min) — Some notes ring harshly only when the singer pushes; a dynamic EQ band cuts that peak only when it appears.  
+  *First:* MIX.7.07, VOCAL.7.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ + C-SPECTRO: find the harsh note, set a dynamic band; code checks the peak drops on loud notes and not on quiet ones.  
+  *Sources:* Senior 2011, pdf pp. 224-227
+- **VOCAL.11.07 Multiband on a vocal: chest, honk and fizz** (15 min) — Treat the low, middle and top of a voice as separate parts, each with its own light compression.  
+  *First:* MIX.7.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-COMP: set three bands on a voice that booms on low notes; code measures each band's spread.  
+  *Sources:* Senior 2011, pdf pp. 220-223; Owsinski 2013, 'Multi-Band Compression', pdf p. 156
+- **VOCAL.11.08 De-essing: split-band or wideband** (20 min) — A split-band de-esser turns down only the S band; a wideband one ducks the whole voice. Each suits different voices and settings.  
+  *First:* VOCAL.3.06. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-ABX + C-SPECTRO: de-ess one line both ways; code measures S peaks and vowel level, and you pick blind.  
+  *Sources:* Senior 2011, pdf pp. 217-218, 225-228; Owsinski 2013, pdf pp. 177-179
+- **VOCAL.11.09 Finding this singer's S** (10 min) — Every voice and mic puts its S in a different place; listen to the detector, sweep, and set the threshold so S sounds natural, not lisped.  
+  *First:* VOCAL.11.08, VOCAL.7.05. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: find the S band of three singers; code compares with the measured sibilance peak.  
+  *Sources:* Owsinski 2013, pdf pp. 178-179
+- **VOCAL.11.10 Where the de-esser goes** (5 min) — Compression and bright EQ raise S sounds, so de-ess after them, and before distortion that adds top end.  
+  *First:* VOCAL.11.08. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-FLOW + C-QUIZ: place the de-esser in four chains and explain one; code checks.  
+  *Sources:* Senior 2011, pdf p. 228; Owsinski 2008, The Mastering Engineer's Handbook, 'De-Essers', pdf p. 47
+- **VOCAL.11.11 De-essing by hand** (20 min) — Turn down each S with clip gain for the most natural result on an exposed vocal.  
+  *First:* VOCAL.11.08, VOCAL.9.02. *Does:* daw. *Status:* partly  
+  *Interaction:* C-CURVE + C-SPECTRO: lower every S in a verse; code checks each drops by your target and the vowels next to it do not.  
+  *Sources:* Owsinski 2013, 'Clip Level Adjustment', pdf p. 195
+- **VOCAL.11.12 De-essing the reverb and delay sends** (25 min) — S sounds splash across a reverb and repeat in a delay; a de-esser on the send cleans the effect while the dry voice keeps its bite.  
+  *First:* VOCAL.11.08, FX.10.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-MIXER + C-COMP: de-ess only the send; code measures S level in the reverb return and in the dry vocal.  
+  *Sources:* Senior 2011, pdf p. 252
+- **VOCAL.11.13 Limiting a vocal for loud genres** (20 min) — A last limiter holds a dense vocal at a steady level against loud beats; too much flattens it.  
+  *First:* MASTER.6.07, VOCAL.11.04. *Does:* daw. *Status:* partly  
+  *Interaction:* C-COMP + C-METER: add a limiter; code measures peak-to-average ratio and flags over-limiting.  
+  *Sources:* Owsinski 2013, pdf pp. 156-157
+- **VOCAL.11.14 Checkpoint: set and hear the dynamics** (15 min) — Set a full dynamics chain on a raw vocal and pass blind tests on what each stage did.  
+  *First:* VOCAL.11.03, VOCAL.11.06, VOCAL.11.09. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-COMP + C-ABX: code measures word spread, gain reduction per stage and sibilance; then ten blind A/B questions.  
+  *Sources:* Owsinski 2013, pdf pp. 154-179; Senior 2011, pdf pp. 214-228
+
+### VOCAL.12 Tone in depth (3 h 45 min)
+
+Subtractive and additive EQ, resonance hunting, body, presence and air, saturation types, exciters and parallel chains.
+
+*Interactive:* The tone bench: C-EQ with the live spectrum and a vowel-coloured spectrogram behind it, and C-RACK saturators with a harmonic readout. Code measures band levels, resonant peaks across notes, added harmonics and level matching; the learner decides what sounds better.
+
+- **VOCAL.12.01 Cut first, then boost** (15 min) — Removing what is in the way often does more than adding what seems missing; cut narrow, boost wide.  
+  *First:* MIX.5.07, VOCAL.3.02. *Does:* read. *Status:* sourced  
+  *Interaction:* C-EQ + C-ABX: fix a dull vocal by boosting and then by cutting; compare at matched loudness.  
+  *Sources:* Owsinski 2013, 'Method 1: Equalize for Definition', pdf pp. 106-107; Owsinski 2013, 'EQ Techniques', pdf p. 116
+- **VOCAL.12.02 Hunting resonances** (20 min) — Loop a harsh note, sweep a narrow band, and notch the ring that stands out.  
+  *First:* MIX.5.08, MIX.5.09. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ + C-SPECTRUM: find two resonances; code checks your notch frequencies against the measured peaks.  
+  *Sources:* Senior 2011, pdf pp. 188-189, 227; Owsinski 2013, pdf p. 116
+- **VOCAL.12.03 Not every peak is a problem** (20 min) — Formants move with vowels and notes; cut only peaks that stay put across notes, or the words go dull.  
+  *First:* VOCAL.12.02, VOCAL.7.03. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-ABX: code marks peaks that stay fixed and peaks that move; cut one of each and hear the difference.  
+  *Sources:* Senior 2011, pdf pp. 190, 227
+- **VOCAL.12.04 Body, chest and nose** (15 min) — Low mids give weight, too much is muddy; a nasal or boxy band sits higher. Find each in this voice.  
+  *First:* VOCAL.12.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ: adjust body and nasal bands to match a reference spectrum; code measures the difference.  
+  *Sources:* Owsinski 2013, pdf p. 120; Snoman 2009, ch. 19 'Mixing', 'Vocals', pdf pp. 406-407
+- **VOCAL.12.05 Presence without harshness** (20 min) — A lift where consonants live brings a voice forward; push too far and it hurts on loud notes.  
+  *First:* VOCAL.12.04, VOCAL.3.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-EQ + C-METER: add presence; code measures sharpness and flags when it passes a set limit.  
+  *Sources:* Owsinski 2013, pdf p. 120; Fastl and Zwicker 2007, ch. 9 'Sharpness and Sensory Pleasantness', pp. 239-243
+- **VOCAL.12.06 Air above the S** (20 min) — A high shelf above the sibilance band adds openness; de-ess first or the shelf lifts the S sounds too.  
+  *First:* VOCAL.12.05, VOCAL.11.08. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ + C-SPECTRO: add air before and after de-essing; code compares S peaks.  
+  *Sources:* Senior 2011, pdf p. 225; Owsinski 2013, pdf p. 120
+- **VOCAL.12.07 EQ before or after compression** (20 min) — EQ before the compressor changes what it reacts to; EQ after shapes the result. Many chains use both.  
+  *First:* FX.10.06, VOCAL.11.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ + C-COMP: swap the order on a boomy vocal; code measures gain reduction and low-end level both ways.  
+  *Sources:* Senior 2011, 'What Order Should I Put EQ and Dynamics Processors?', pdf p. 191
+- **VOCAL.12.08 Saturation types: tape, valve and clipper** (15 min) — Gentle valve or tape curves add mostly low harmonics and soften peaks; a clipper is harder and brighter. Each thickens a voice differently.  
+  *First:* FX.3.15, FX.3.05, VOCAL.3.07. *Does:* lab. *Status:* partly  
+  *Interaction:* C-RACK + C-SPECTRUM: drive a sine and then a vocal through three saturators; code shows the added harmonics and you name each blind.  
+  *Sources:* Senior 2011, pdf pp. 203-205; Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 175, 181
+- **VOCAL.12.09 Saturation for small speakers** (20 min) — Added harmonics help a voice read on phones and laptops; send it in parallel and blend to taste.  
+  *First:* VOCAL.12.08, MIX.12.09. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-RACK + C-METER: blend parallel saturation; code checks level matching and compares on a small-speaker model.  
+  *Sources:* Senior 2011, pdf pp. 203-205
+- **VOCAL.12.10 Exciters: making new top end** (20 min) — An exciter creates high harmonics instead of boosting what is there, useful on a dull recording; it brings S sounds up too.  
+  *First:* VOCAL.12.06. *Does:* daw. *Status:* partly  
+  *Interaction:* C-RACK + C-SPECTRO: brighten a dull vocal with EQ and with an exciter; code measures new energy above 8 kHz and the S peaks.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf p. 181; Senior 2011, pdf p. 228
+- **VOCAL.12.11 Parallel chains: a clean lead and a dirty twin** (25 min) — Keep the main vocal clean and blend a heavily compressed or driven copy under it for weight and edge.  
+  *First:* FX.10.07, VOCAL.12.09. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-MIXER + C-RACK: build two parallel paths; code checks phase alignment and level.  
+  *Sources:* Senior 2011, pdf p. 205; Owsinski 2013, pdf p. 266
+- **VOCAL.12.12 Checkpoint: name the tone move** (15 min) — Hear which EQ or saturation move was made on a voice.  
+  *First:* VOCAL.12.03, VOCAL.12.06, VOCAL.12.08. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX: twelve clips (cut, boost, air, notch, valve, clip); code scores.  
+  *Sources:* Owsinski 2013, pdf pp. 106-120; Senior 2011, pdf pp. 188-205
+
+### VOCAL.13 Space in depth (4 h 20 min)
+
+Designing sends, reverb types by genre, delays, throws, ducking, pre-delay and decay to tempo, automating space and keeping it all mono-safe.
+
+*Interactive:* The send rack: a vocal with four return tracks in C-MIXER, each with its own reverb or delay, ducking and EQ, plus a tempo calculator for times. Code measures tail lengths, timing against the tempo, ducking depth, S level in the returns and mono loss; the learner judges the depth and feel against a reference.
+
+- **VOCAL.13.01 Designing a vocal's sends** (15 min) — Give each effect one job (blend, size, tone or sustain) on its own return, rather than one reverb doing everything.  
+  *First:* MIX.8.02, VOCAL.4.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-MIXER + C-QUIZ: assign four returns their jobs and set them; code checks routing and levels.  
+  *Sources:* Senior 2011, pdf pp. 243-244; Owsinski 2013, pdf p. 139
+- **VOCAL.13.02 Reverb types for vocals, by genre** (10 min) — Plates, rooms, halls and springs each suit different styles; a vocal reverb that differs from the band's helps the voice stand out.  
+  *First:* FX.5.02. *Does:* read. *Status:* partly  
+  *Interaction:* C-ABX + C-QUIZ: hear one vocal in six spaces and match each to a style; code checks.  
+  *Sources:* Senior 2011, 'Reverb Designs: A Brief Field Guide', pdf p. 245; Snoman 2009, ch. 7 'Recording Vocals', pdf p. 181; Owsinski 2013, pdf p. 266
+- **VOCAL.13.03 Pre-delay and decay set to the tempo** (20 min) — Time pre-delay and decay to the beat so the reverb breathes with the song and clears before the next phrase.  
+  *First:* VOCAL.4.02, FX.5.09. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE + C-METER: set both from the tempo; code measures the tail against the gap between phrases.  
+  *Sources:* Senior 2011, pdf pp. 254, 263-264; Snoman 2009, ch. 7 'Recording Vocals', pdf p. 181
+- **VOCAL.13.04 EQ on the reverb return** (15 min) — Cut lows and some highs from the reverb so it supports the voice without mud or hiss.  
+  *First:* FX.5.23. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ: shape a vocal reverb return; code measures low-end and top-end energy in the return.  
+  *Sources:* Owsinski 2013, pdf pp. 145-146; Senior 2011, pdf pp. 249, 252
+- **VOCAL.13.05 Slapback and short delays for presence** (25 min) — A single short echo, or two very short ones panned apart, can make a dry voice bigger without pushing it back.  
+  *First:* FX.4.10. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-MIXER + C-ABX: add slap and a short stereo pair; code measures times and checks the dry voice stays loudest.  
+  *Sources:* Owsinski 2013, pdf p. 131; Owsinski 2013, pdf p. 266
+- **VOCAL.13.06 Stereo delays that move** (25 min) — A straight note on one side and a dotted or triplet on the other adds motion and depth around a centred voice.  
+  *First:* FX.4.07, FX.4.06. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID + C-MIXER: set a two-sided delay; code checks the times against the tempo.  
+  *Sources:* Owsinski 2013, pdf p. 131
+- **VOCAL.13.07 Throws: automate the send, not the effect** (15 min) — Automate the send level so only chosen words echo or bloom, and ride returns where they get lost.  
+  *First:* VOCAL.4.03, DAW.17.06. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE: throw four words to delay and two to reverb; code checks the sends open only on those words.  
+  *Sources:* Owsinski 2013, pdf pp. 139, 209; Senior 2011, pdf p. 261
+- **VOCAL.13.08 Ducked sends in depth** (20 min) — Key the effect return from the dry voice so echoes and reverb dip under the words and swell in the gaps.  
+  *First:* VOCAL.4.06, MIX.7.11. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-COMP + C-METER: set ducking depth and release; code measures the return level during and between phrases.  
+  *Sources:* Senior 2011, 'Ducking', pdf pp. 232-233
+- **VOCAL.13.09 Space that changes with the song** (25 min) — Keep sparse verses drier and closer, open the space in choruses, and ride effects at section changes.  
+  *First:* VOCAL.13.07, MIX.10.09. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-ARRANGE + C-CURVE: automate send levels by section; code checks each section's wet level matches your plan.  
+  *Sources:* Owsinski 2013, pdf p. 139; Senior 2011, pdf p. 296
+- **VOCAL.13.10 Mono safety for vocal effects** (10 min) — Wide delays, chorus and pitch-shifted widening can thin or vanish in mono; check and adjust while listening in mono.  
+  *First:* MIX.9.10, FX.7.09. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER: fold the vocal and its effects to mono; code measures level and spectral loss, and you fix the worst effect.  
+  *Sources:* Senior 2011, pdf pp. 277-278; Senior 2011, pdf pp. 49-50
+- **VOCAL.13.11 Special spaces: gated, reverse and frozen** (20 min) — Gated, reversed and frozen reverbs make a statement; use them on chosen words, not the whole vocal.  
+  *First:* FX.5.21, VOCAL.5.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-ARRANGE: place one gated, one reverse and one frozen effect; code checks each is on its target word.  
+  *Sources:* Senior 2011, 'Special Effect Reverbs', pdf p. 256; Snoman 2009, ch. 7 'Recording Vocals', pdf p. 357; Snoman 2009, ch. 22 'Remixing and Sample Clearance', pdf p. 478
+- **VOCAL.13.12 Checkpoint: a vocal send rack** (60 min) — Build and save a four-return vocal space rack and use it on a whole song section.  
+  *First:* VOCAL.13.03, VOCAL.13.08, VOCAL.13.10. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT: code checks routing, times against tempo, ducking, de-essed sends and mono loss; the learner compares depth with a reference.  
+  *Sources:* Senior 2011, pdf pp. 243-264; Owsinski 2013, pdf pp. 128-146
+
+### VOCAL.14 Stacks and backing vocals (4 h 40 min)
+
+Doubles, triples, harmonies, octaves, whispers and ad-libs, and how to pan, bus, glue and de-ess a stack.
+
+*Interactive:* The stack mixer: a lead and up to twelve stack tracks in C-MIXER with a stereo picture showing where each sits, plus timing and tuning readouts against the lead. Code checks timing, cents, pan positions, bus routing, summed sibilance and mono balance.
+
+- **VOCAL.14.01 What a stack is for** (10 min) — Several voices singing the same rhythm act as one part: they add size, width or support without competing with the lead.  
+  *First:* VOCAL.4.04. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: sort the parts of three arrangements into elements; code checks.  
+  *Sources:* Owsinski 2013, pdf p. 73
+- **VOCAL.14.02 Doubles: tight, loose and fake** (15 min) — A real double adds natural variation; a copy shifted a few cents and a few milliseconds adds thickness; a modulated short delay fakes one.  
+  *First:* VOCAL.8.12, VOCAL.9.11. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX: real, copied and fake doubles at matched level; code measures timing and detune and you rank them blind.  
+  *Sources:* Owsinski 2013, pdf pp. 131, 142; Snoman 2009, ch. 7 'Recording Vocals', 'Vocal Effects', pdf p. 181
+- **VOCAL.14.03 Triples and quads: panning the stack** (25 min) — Pan pairs of doubles left and right and keep the lead alone in the centre; wider for choruses, narrower for verses.  
+  *First:* VOCAL.14.02, MIX.4.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-MIXER + C-METER: pan four doubles; code checks balance left and right and that the centre holds the lead.  
+  *Sources:* Senior 2011, pdf pp. 272-273; Owsinski 2013, pdf p. 144
+- **VOCAL.14.04 Harmonies: level, tone and blend** (25 min) — Harmonies usually sit below the lead in level and brightness so they support rather than compete.  
+  *First:* VOCAL.2.05, VOCAL.14.01. *Does:* daw. *Status:* partly  
+  *Interaction:* C-MIXER + C-EQ: blend two harmonies; code measures their level and brightness against the lead.  
+  *Sources:* Owsinski 2013, pdf pp. 73, 144
+- **VOCAL.14.05 Octaves above and below** (25 min) — An octave under adds weight and darkness; an octave over adds shine. Sung or shifted, keep them low in the blend.  
+  *First:* VOCAL.14.04, FX.8.11. *Does:* daw. *Status:* partly  
+  *Interaction:* C-MIXER + C-SPECTRUM: add an octave below and above; code checks level and formant handling.  
+  *Sources:* Senior 2011, 'Pitch-Shifting for Density', pdf p. 206
+- **VOCAL.14.06 Whispers and spoken layers** (25 min) — A whispered double under a lead adds closeness and hiss; it needs its own EQ and de-essing.  
+  *First:* VOCAL.8.13. *Does:* daw. *Status:* partly  
+  *Interaction:* C-MIXER + C-SPECTRO: blend a whisper track; code measures its S peaks and level against the lead.  
+  *Sources:* Senior 2011, pdf p. 98
+- **VOCAL.14.07 Placing and treating ad-libs** (25 min) — Ad-libs fill gaps, sit to the sides or behind, and often get their own effects so they never mask the lead.  
+  *First:* VOCAL.8.13, VOCAL.13.07. *Does:* daw. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-MIXER: place five ad-libs; code checks none overlaps a lead word and their pan and level.  
+  *Sources:* Senior 2011, pdf pp. 96-98
+- **VOCAL.14.08 Busses for the stack** (25 min) — Route doubles, harmonies and ad-libs to their own busses so each family can be balanced and processed together.  
+  *First:* DAW.13.05, MIX.10.06. *Does:* daw. *Status:* partly  
+  *Interaction:* C-MIXER + C-FLOW: build three stack busses; code checks routing and that no track is sent twice.  
+  *Sources:* Senior 2011, pdf p. 98; Owsinski 2013, pdf p. 119
+- **VOCAL.14.09 Glue: one compressor and one space** (25 min) — Light bus compression and a shared reverb make many voices sound like one group.  
+  *First:* VOCAL.14.08, MIX.10.01. *Does:* daw. *Status:* partly  
+  *Interaction:* C-COMP + C-MIXER: glue a stack bus; code measures gain reduction (target 1-3 dB) and shared send levels.  
+  *Sources:* Owsinski 2013, pdf pp. 170-171; Senior 2011, pdf pp. 243-244
+- **VOCAL.14.10 De-essing a stack** (20 min) — S sounds from many voices pile up and smear; de-ess the bus, or cut the S from all but one part.  
+  *First:* VOCAL.14.08, VOCAL.11.08. *Does:* daw. *Status:* partly  
+  *Interaction:* C-SPECTRO + C-COMP: code measures summed S peaks of the stack before and after.  
+  *Sources:* Senior 2011, pdf pp. 225-228
+- **VOCAL.14.11 Project: a stacked chorus** (60 min) — Record or build a full chorus stack around a lead and mix it so it is big, centred and clear.  
+  *First:* VOCAL.14.03, VOCAL.14.05, VOCAL.14.09, VOCAL.14.10. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: code checks timing, tuning, pan, bus routing, summed sibilance and mono balance; the learner compares with a reference chorus.  
+  *Sources:* Owsinski 2013, pdf pp. 73, 131-144; Senior 2011, pdf pp. 272-282
+
+### VOCAL.15 Sound-design vocals (5 h 35 min)
+
+The voice as raw material: vocoder in depth, formant synthesis, vocal basses and growls, voices in wavetables, granular, spectral freeze, reverse, glitch, playable chops and textures for psychedelic bass music.
+
+*Interactive:* The voice workshop: C-RECIPE steps that start from a plain vocal phrase and add one transformation at a time, with C-GRAIN, C-RACK and C-SPECTRO views. Code measures what it can (pitch, formant movement, density, timing on the grid); whether the result is good is the learner's call, with a target sound to compare.
+
+- **VOCAL.15.01 Vocoder in depth: bands, range and depth** (20 min, then about 10 minutes a day until it passes) — More bands give clearer words; band range, bandwidth and depth shape the tone; compress the voice first so the carrier speaks evenly.  
+  *First:* VOCAL.5.01, DAW.26.13. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-RACK + C-PIANO: vocode one phrase with 8, 20 and 40 bands; code checks band settings and you rate word clarity.  
+  *Sources:* Ableton Live 11 Manual, §24.45 'Vocoder', pp. 512-515; Snoman 2009, ch. 7 'Vocoders', pdf pp. 183-184
+- **VOCAL.15.02 Carriers that work** (20 min) — Bright, sustained carriers like saws and noise give the vocoder something to shape; a dull or gappy carrier gives mumbling.  
+  *First:* VOCAL.15.01. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-RACK + C-SPECTRUM: try four carriers; code measures carrier brightness and you rank intelligibility.  
+  *Sources:* Ableton Live 11 Manual, §24.45 'Vocoder', p. 513; Puckette 2006, §9.4.2 'Timbre stamping (classical vocoder)', p. 278; Snoman 2009, ch. 7 'Vocoders', pdf p. 184
+- **VOCAL.15.03 Getting the consonants through** (20 min) — S and T sounds have little pitch, so a vocoder loses them; mix in noise or the dry consonants to keep words readable.  
+  *First:* VOCAL.15.01, VOCAL.7.04. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RACK + C-ABX: add noise to the carrier; code measures high-band energy on S sounds and you test word clarity.  
+  *Sources:* Snoman 2009, ch. 7 'Vocoders', pdf p. 183; Ableton Live 11 Manual, §24.45 'Vocoder', p. 513
+- **VOCAL.15.04 Formant synthesis: a voice from filters** (20 min) — Stack a few resonant peaks at vowel positions on a buzzy source and you get a synthetic vowel; move them and it talks.  
+  *First:* METHODS.7.08, MODEL.8.21. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-RACK + C-SPECTRUM: build 'ah', 'ee' and 'oo' from three filters; code checks the peaks against the vowel table.  
+  *Sources:* Roads 2001, Microsound, ch. 4, 'Particle-Based Formant Synthesis; FOF Synthesis', pp. 163-165; Peterson and Barney 1952, 'Table of averages of fundamental and formant frequencies', pp. 183
+- **VOCAL.15.05 Growls and talking basses from vowels** (25 min) — Sweep formant filters between vowels on a driven bass to make it speak or growl.  
+  *First:* VOCAL.15.04, VOCAL.5.10, DESIGN.10.04. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE + C-SPECTRUM: make a bass say 'yeah' and 'wow'; code checks the formant path.  
+  *Sources:* Farnell 2010, '52 Mammals: The Vocal Tract; Human Vowels', pp. 581-585
+- **VOCAL.15.06 Vocal basses: a voice pitched down and driven** (25 min, then about 10 minutes a day until it passes) — Drop a sung or growled note two octaves, add drive and filtering, and play it as a bass.  
+  *First:* SAMPLE.5.03, VOCAL.2.06. *Does:* daw. *Status:* partly  
+  *Interaction:* C-RECIPE + C-PIANO: make a playable vocal bass; code checks pitch tracking across an octave and low-end level.  
+  *Sources:* Snoman 2009, ch. 7 'Pitched Vocals', pdf p. 182
+- **VOCAL.15.07 A voice inside a wavetable** (20 min) — Load a sung vowel sweep as a wavetable and scan it, so the synth morphs through vowels.  
+  *First:* SERUM.17.12, VOCAL.5.09. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE: record 'ah-ee-oo', import it and sweep the position; code checks the frames and key tracking.  
+  *Sources:* Ableton Live 11 Manual, §26.10 'Wavetable' (loading samples as wavetables), p. 638; Puckette 2006, 'Designer spectra', pp. 147-148
+- **VOCAL.15.08 Granular voices in depth** (15 min) — Position, grain size, spray and pitch turn a phrase into clouds, drones or stuttering fragments.  
+  *First:* GRAIN.3.21, VOCAL.5.07. *Does:* synth. *Status:* partly  
+  *Interaction:* C-GRAIN: make three textures from one phrase; code measures grain size, density and pitch spread.  
+  *Sources:* Roads 2001, Microsound, ch. 5, 'Granulation', pp. 187-192
+- **VOCAL.15.09 Spectral freeze and blur** (20 min, then about 10 minutes a day until it passes) — Hold one moment of a voice's spectrum, or smear it over time, to make pads and ghostly vowels.  
+  *First:* DAW.26.10, VOCAL.5.06. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-PIANO: freeze three vowels and play them as chords; code checks each freeze point sits on a vowel.  
+  *Sources:* Ableton Live 11 Manual, §24.40 'Spectral Time', pp. 499-503; Roads 2001, Microsound, ch. 6, Table 6.1 'Typical spectrum operations', p. 264
+- **VOCAL.15.10 Reverse vocals: words, tails and swells** (20 min) — Reverse whole words for strangeness, or reverse only the reverb so it rises into the word.  
+  *First:* VOCAL.5.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-ARRANGE: place a reversed word and a reverse swell; code checks the swell ends on the onset.  
+  *Sources:* Snoman 2009, ch. 17 'Ambient/Chill Out', pdf p. 357; Snoman 2009, ch. 22 'Remixing and Sample Clearance', pdf p. 478; Snoman 2009, ch. 6 'Sample reversing', p. 146
+- **VOCAL.15.11 Glitch edits on words** (15 min) — Repeat, gate, re-pitch and cut syllables in time to turn a line into a rhythm part.  
+  *First:* VOCAL.5.08, FX.9.04. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: build a two-bar vocal glitch fill; code checks slices land on the grid and the line still starts on the beat.  
+  *Sources:* Ableton Live 11 Manual, §24.4 'Beat Repeat', pp. 396-397; Research Report 2026, glitch-hop (AI-written, unchecked), pdf p. 10
+- **VOCAL.15.12 Chops played as an instrument** (20 min, then about 10 minutes a day until it passes) — Slice a phrase across the keys and play new melodies and chords with it.  
+  *First:* SAMPLE.6.05, DAW.27. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-PIANO + C-ROLL: play a new four-bar hook from chops; code checks timing and that notes stay in key.  
+  *Sources:* Ableton Live 11 Manual, §26.8 'Simpler', Slicing Playback Mode, p. 613; Snoman 2009, ch. 22 'Remixing and Sample Clearance', pdf p. 477; Snoman 2009, ch. 13 'UK Garage', pdf p. 289
+- **VOCAL.15.13 Voice, machine or creature** (20 min) — Ring modulation, frequency shifting and big formant moves push a voice out of human; the words can survive or vanish.  
+  *First:* DESIGN.10.15, FX.8.09. *Does:* daw. *Status:* partly  
+  *Interaction:* C-RACK + C-ABX: make three non-human versions of one line; code measures pitch and formant change and you rate how readable each is.  
+  *Sources:* Ableton Live 11 Manual, §24.38 'Shifter' (Freq and Ring modes), pp. 490-494 (the maker's account of its own device)
+- **VOCAL.15.14 Vocal textures for psychedelic bass music** (60 min) — Layer grains, freezes, reversed tails and filtered fragments into textures that move under and around a beat.  
+  *First:* DESIGN.11.15, VOCAL.15.08, VOCAL.15.09. *Does:* project. *Status:* partly  
+  *Interaction:* C-RECIPE + C-ARRANGE: build a 16-bar texture from one phrase; code checks it is in key and in time and measures its movement; you judge the mood.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 5 'Sound Transformation', pdf pp. 139-148; Roads 2015, ch. 4 'Creating Sound Materials', pdf p. 110
+- **VOCAL.15.15 Checkpoint: name the transformation** (15 min) — Hear which tool turned a voice into each sound.  
+  *First:* VOCAL.15.02, VOCAL.15.09, VOCAL.15.11. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX: twelve clips (vocoder, formant, granular, freeze, reverse, ring, chop); code scores.  
+  *Sources:* Ableton Live 11 Manual, pp. 490-515; Roads 2001, Microsound, pp. 187-192, 264
+
+### VOCAL.16 Genre vocal sounds (3 h 45 min)
+
+How vocals are usually recorded and treated in hip-hop, trap, dub, jungle and drum and bass, glitch-hop, ambient, psychedelic bass music and dance pop.
+
+*Interactive:* The genre bench: one dry vocal and a beat per style, with a C-RECIPE that adds the usual treatments step by step and a reference clip to compare. Code checks measurable traits (level against the beat, brightness, wetness, tuning speed, delay timing); style is judged by ear.
+
+- **VOCAL.16.01 Hip-hop and rap vocals: close, dry and present** (25 min) — Rap is often recorded close on a dynamic or condenser, lightly compressed on the way in, and kept dry and loud against the beat.  
+  *First:* GENRE.8, VOCAL.8.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-RECIPE + C-METER: process a rap verse; code measures level against the beat, wet level and word spread.  
+  *Sources:* Snoman 2009, ch. 15 'Hip-Hop (Rap)', pdf pp. 322-323; Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 175-176
+- **VOCAL.16.02 Trap vocals: hard tune, stacks and ad-libs** (30 min) — Audible fast tuning, tight doubles and many ad-libs with their own effects are common traits of the style.  
+  *First:* GENRE.16, VOCAL.10.09, VOCAL.14.07. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-RECIPE + C-MIXER: build a trap hook with tuned lead, doubles and three ad-lib lanes; code checks retune speed, timing and pan.  
+- **VOCAL.16.03 Dub vocal treatments: drops, echoes and springs** (25 min) — Dub mixes drop the vocal out and send fragments into tape echo and spring reverb as part of the performance.  
+  *First:* STUDIO.2.09, VOCAL.13.07. *Does:* daw. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-CURVE: perform a dub of a vocal with mutes and throws; code checks the throws are tempo-timed.  
+  *Sources:* Snoman 2009, ch. 15, pdf p. 312; Hockman 2013, 'Ragga Jungle', pdf p. 74; Owsinski 2013, pdf p. 266
+- **VOCAL.16.04 Jungle and drum and bass: ragga samples and short phrases** (25 min) — Jungle and drum and bass usually use short vocal snippets or MC samples, often pitched up and spring-reverbed, rather than full songs.  
+  *First:* GENRE.10.16, VOCAL.15.12. *Does:* daw. *Status:* partly  
+  *Interaction:* C-RECIPE + C-GRID: cut and treat three vocal snippets for a 170 BPM beat; code checks pitch shift, timing and reverb.  
+  *Sources:* Snoman 2009, ch. 18 'Drum 'n' Bass', 'Vocals and Sound FX', pdf pp. 374-375; Hockman 2013, pdf pp. 66-67, 74-75
+- **VOCAL.16.05 Glitch-hop vocal edits** (25 min) — Cut-up, stuttered and heavily pitch-shifted vocal fragments are listed as traits of glitch-based styles.  
+  *First:* STUDIO.15.05, VOCAL.15.11. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID + C-RECIPE: edit a vocal into a glitch-hop phrase; code checks grid timing and pitch moves.  
+  *Sources:* Research Report 2026, glitch-hop (AI-written, unchecked), pdf pp. 3, 10
+- **VOCAL.16.06 Ambient and chill-out vocal pads** (25 min) — Light compression, long spaces, reversed reverbs and frozen vowels turn a voice into atmosphere.  
+  *First:* STUDIO.8.04, VOCAL.15.09. *Does:* daw. *Status:* partly  
+  *Interaction:* C-RECIPE + C-METER: make a vocal pad bed; code measures wet level, dynamic range and key.  
+  *Sources:* Snoman 2009, ch. 17 'Ambient/Chill Out', pdf p. 357
+- **VOCAL.16.07 Psydub and psychedelic bass: voices as texture** (30 min) — Spoken fragments, heavy echo and transformed vocal textures sit inside the music rather than on top of it.  
+  *First:* STUDIO.16.09, VOCAL.15.14. *Does:* daw. *Status:* partly  
+  *Interaction:* C-RECIPE + C-ARRANGE: place three treated voice fragments in a psydub loop; code checks timing and level against the bass.  
+  *Sources:* Roads 2015, ch. 4 'Creating Sound Materials', pdf p. 110; Roads 2015, Composing Electronic Music, ch. 5 'Sound Transformation', pdf pp. 139-148
+- **VOCAL.16.08 Dance pop and house leads: bright and up front** (25 min) — Very close recording, firm compression and a bright, often slightly sped-up vocal is a common dance treatment.  
+  *First:* VOCAL.11.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-RECIPE + C-METER: process a house topline; code measures brightness, word spread and level against the kick.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 175, 181; Snoman 2009, ch. 19 'Mixing', pdf pp. 406-407
+- **VOCAL.16.09 Checkpoint: which genre treatment?** (15 min) — Hear a vocal and say which style's treatment it has, and why.  
+  *First:* VOCAL.16.01, VOCAL.16.03, VOCAL.16.04, VOCAL.16.06. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX + C-QUIZ: eight clips; code scores the genre and one named trait per clip.  
+  *Sources:* Snoman 2009, pdf pp. 175-181, 322-323, 357, 374-375
+
+### VOCAL.17 Ear training for vocals (2 h 35 min)
+
+Listening drills on real voices: sibilance, compression, tuning, reverb type and pre-delay, distortion, EQ and doubles.
+
+*Interactive:* The vocal ear gym: C-ABX drills with staircase difficulty on real vocal phrases, so each learner finds their own threshold; results go to C-REVIEW for spaced practice. Code sets every difference and scores every answer.
+
+- **VOCAL.17.01 Hear sibilance: how much is too much** (15 min) — Find the smallest change in S level you can hear and learn where 'crisp' turns into 'harsh'.  
+  *First:* EAR.1.20, VOCAL.11.09. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX: staircase test on de-esser depth; code finds your threshold in dB.  
+  *Sources:* Fastl and Zwicker 2007, ch. 9 'Sharpness and Sensory Pleasantness', pp. 239-243; Owsinski 2013, pdf pp. 178-179
+- **VOCAL.17.02 Hear how much compression** (15 min) — Tell 2, 5 and 10 dB of gain reduction apart on a voice at matched loudness.  
+  *First:* EAR.2.10. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX: level-matched pairs; code scores and tightens the gap as you improve.  
+  *Sources:* Owsinski 2013, 'What's the Right Amount of Compression?', pdf p. 164; Senior 2011, pdf p. 160
+- **VOCAL.17.03 Hear attack and release on a voice** (15 min) — Hear consonants dulled by a fast attack and words pumping from a fast release.  
+  *First:* EAR.2.09, VOCAL.17.02. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX: fast or slow attack, fast or slow release; code scores.  
+  *Sources:* Owsinski 2013, pdf pp. 168-169
+- **VOCAL.17.04 Hear how much tuning** (15 min) — Hear small amounts of correction: flattened vibrato, fast transitions and the edge of audible tuning.  
+  *First:* VOCAL.2.07, EAR.7.02. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX: staircase on correction strength; code finds your threshold.  
+  *Sources:* Senior 2011, pdf pp. 111-115
+- **VOCAL.17.05 Hear the retune speed** (15 min) — Put three speeds of real-time correction in order by ear.  
+  *First:* VOCAL.17.04. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX + C-QUIZ: put-in-order drill; code scores.  
+  *Sources:* Senior 2011, pdf pp. 113-115
+- **VOCAL.17.06 Hear the reverb type on a voice** (15 min) — Name plate, room, hall, spring and chamber on a vocal.  
+  *First:* EAR.4.08, VOCAL.4.07. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX: ten clips; code scores.  
+  *Sources:* Senior 2011, pdf p. 245
+- **VOCAL.17.07 Hear pre-delay on a voice** (15 min) — Estimate a vocal reverb's pre-delay to within 20 ms.  
+  *First:* EAR.4.10. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX: name the pre-delay of ten clips; code scores the error in ms.  
+  *Sources:* Senior 2011, pdf p. 254
+- **VOCAL.17.08 Hear distortion on a voice** (15 min) — Name tape, valve, clipper, bit-crush and amp distortion on a vocal, from barely there to obvious.  
+  *First:* EAR.3.06, VOCAL.12.08. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX: staircase on drive amount, then naming; code scores.  
+  *Sources:* Senior 2011, pdf pp. 203-205
+- **VOCAL.17.09 Hear EQ moves on a voice** (20 min) — Name a boost or cut in the body, nose, presence or air band of a vocal.  
+  *First:* EAR.1.19, VOCAL.12.05. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX + C-EQ: hear a move, then find it on the EQ; code scores band and direction.  
+  *Sources:* Owsinski 2013, pdf p. 120
+- **VOCAL.17.10 Checkpoint: a vocal chain by ear** (15 min) — Listen to a processed vocal and write down its chain: dynamics, EQ, saturation, tuning and space.  
+  *First:* VOCAL.17.01, VOCAL.17.03, VOCAL.17.05, VOCAL.17.07, VOCAL.17.08, VOCAL.17.09. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ABX + C-QUIZ: three vocals; code scores each named setting within a tolerance.  
+  *Sources:* Senior 2011, pdf pp. 111-115, 203-254; Owsinski 2013, pdf pp. 120-179
+
+### VOCAL.18 Referencing, translation and the master (2 h 50 min)
+
+Comparing vocals with references, checking them on small speakers and in mono, delivering vocal-up and vocal-down versions, and what mastering does to a vocal.
+
+*Interactive:* The reference desk: your mix and a reference side by side at matched loudness (C-METER), with instant switching, spectrum comparison and a small-speaker and mono preview, and a C-MASTER chain to hear the vocal after mastering. Code matches loudness and measures differences; the learner decides what to change.
+
+- **VOCAL.18.01 Choosing vocal references** (10 min) — Pick references with a similar voice, style and arrangement, and listen to the vocal specifically: level, brightness, space and dynamics.  
+  *First:* MIX.12.02. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: choose three references for a brief and say what each is for; a checklist the learner completes.  
+  *Sources:* Senior 2011, pdf pp. 76-82; Senior 2011, pdf pp. 287-288
+- **VOCAL.18.02 Level-matched vocal comparisons** (20 min) — Louder sounds better, so match loudness before judging any vocal change or reference.  
+  *First:* MIX.12.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-ABX: compare a vocal before and after a chain, unmatched then matched; code shows how the preference changes.  
+  *Sources:* Senior 2011, pdf p. 289
+- **VOCAL.18.03 How loud is the vocal against the beat?** (10 min) — Pop vocals sit on top; in many dance styles the voice sits behind the rhythm. Measure where your references put it.  
+  *First:* VOCAL.18.02. *Does:* lab. *Status:* partly  
+  *Interaction:* C-METER: measure vocal-to-beat level in three references and match one; code compares.  
+  *Sources:* Snoman 2009, ch. 19 'Mixing', 'Vocals', pdf p. 406; Senior 2011, pdf pp. 303-304
+- **VOCAL.18.04 Small speakers, earbuds and mono** (15 min) — A vocal that is right on monitors can vanish or bite on a phone; check on small speakers and in mono before calling it done.  
+  *First:* MIX.12.09, VOCAL.13.10. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-ROOM: preview on a phone model and in mono; code measures vocal level change and you fix one issue.  
+  *Sources:* Senior 2011, pdf pp. 46-50
+- **VOCAL.18.05 Vocal-up, vocal-down and stems** (15 min) — Deliver alternate mixes with the vocal a little up and down, and stems, so the vocal level can be fixed later without a remix.  
+  *First:* MIX.10.13. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-STUDIO: export vocal-up, vocal-down and stems; code checks the level differences and that stems sum to the mix.  
+  *Sources:* Owsinski 2013, 'Alternative Mixes', 'Stems', pdf pp. 224-226; Owsinski 2008, The Mastering Engineer's Handbook, pdf p. 65; Katz 2002, 'Vocal Up and Vocal Down Mixes', pdf p. 143
+- **VOCAL.18.06 The vocal through a mastering chain** (20 min) — Limiting and bright mastering EQ can push S sounds up and the vocal down; leave room for both in the mix.  
+  *First:* MASTER.6.03, VOCAL.11.10. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-MASTER + C-SPECTRO: master a mix lightly and hard; code measures S peaks and vocal-to-beat level after each.  
+  *Sources:* Owsinski 2008, The Mastering Engineer's Handbook, 'De-Essers', pdf p. 47; Owsinski 2008, The Mastering Engineer's Handbook, pdf p. 54; Katz 2002, 'Sibilance Controllers (De-Essers)', pdf p. 152
+- **VOCAL.18.07 Mid/side fixes for a vocal in a finished mix** (20 min) — A centred vocal lives mostly in the mid channel, so mid-only EQ or compression can lift or tame it in a stereo mix.  
+  *First:* FX.7.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ + C-METER: raise a buried vocal in a stereo file with mid EQ; code measures the change in the vocal band and the sides.  
+  *Sources:* Katz 2002, pdf pp. 144-145
+- **VOCAL.18.08 Checkpoint: does the vocal translate?** (60 min) — Check one finished vocal mix against references, on small speakers, in mono and after mastering, and fix what fails.  
+  *First:* VOCAL.18.04, VOCAL.18.06. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT: code runs the level, mono, small-speaker and post-master checks; the learner writes and ticks a fix list.  
+  *Sources:* Senior 2011, pdf pp. 46-50, 287-289; Owsinski 2008, The Mastering Engineer's Handbook, pdf p. 47
+
+### VOCAL.19 Mastery (11 h 15 min)
+
+Expert-level vocal production: rebuilding reference vocal sounds from dry takes, a personal chain library and template, a full song's vocal production, and critique.
+
+*Interactive:* The vocal studio: the full built-in DAW (C-STUDIO) with a dry multitrack vocal session, references, C-MATCH scoring against target sounds and a project checklist. Code scores spectral, dynamic and spatial distance to targets and runs technical checks; taste is judged by the learner and, where possible, by other listeners.
+
+- **VOCAL.19.01 Analyse a reference vocal** (15 min) — Describe a finished vocal in numbers and words: spectrum, dynamics, tuning, doubles, space and effects.  
+  *First:* VOCAL.17.10, VOCAL.18.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-SPECTRO + C-METER: measure a reference vocal and fill in an analysis sheet; code checks the measurable entries.  
+  *Sources:* Senior 2011, pdf pp. 287-289
+- **VOCAL.19.02 Rebuild a reference vocal sound from a dry take** (90 min) — Process a dry vocal until it matches a reference vocal's tone, dynamics and space as closely as you can.  
+  *First:* VOCAL.19.01, VOCAL.11.14, VOCAL.12.12, VOCAL.13.12. *Does:* project. *Status:* partly  
+  *Interaction:* C-MATCH + C-ABX: code scores spectral, dynamic and reverb-tail distance to the target; a blind test checks whether listeners can tell them apart.  
+  *Sources:* Senior 2011, pdf pp. 214-264; Owsinski 2013, pdf pp. 120-179
+- **VOCAL.19.03 Rebuild a second sound in another genre** (90 min) — Repeat the rebuild for a contrasting style, including its effects and stack.  
+  *First:* VOCAL.19.02, VOCAL.16.09. *Does:* project. *Status:* partly  
+  *Interaction:* C-MATCH + C-ABX: as before, plus stack and effect checks.  
+  *Sources:* Senior 2011, pdf pp. 214-264; Snoman 2009, pdf pp. 175-185
+- **VOCAL.19.04 Your vocal chain library** (60 min) — Save tested chains for lead, stack, ad-libs and effects, each with notes on when to use it.  
+  *First:* VOCAL.5.11, VOCAL.19.02. *Does:* project. *Status:* partly  
+  *Interaction:* C-RACK + C-REVIEW: save five racks with notes; code checks each loads and processes a test phrase without clipping.  
+  *Sources:* Senior 2011, pdf p. 84
+- **VOCAL.19.05 A vocal template session** (60 min) — Build a session with named tracks, busses, sends and chains so every new vocal starts organised.  
+  *First:* VOCAL.19.04, VOCAL.14.08. *Does:* project. *Status:* sourced  
+  *Interaction:* C-STUDIO: build and save the template; code checks routing, names and that nothing is sent twice.  
+  *Sources:* Senior 2011, pdf pp. 93-95
+- **VOCAL.19.06 Produce a vocal session start to finish** (90 min) — Run a full recording session: set-up, cue mix, takes, doubles, ad-libs, punch-ins and notes.  
+  *First:* VOCAL.8.14, VOCAL.9.12, VOCAL.10.12. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: code checks the recorded material (levels, noise, bleed, take count); the learner logs the session against a checklist.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 168-179
+- **VOCAL.19.07 A full song's vocal production** (60 min) — Take one song's vocals from raw takes to a finished mix: edit, tune, process, stack, space, ride and check translation.  
+  *First:* VOCAL.19.06, VOCAL.14.11, VOCAL.18.08. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: code runs every technical check from units 9-18; references and peers judge the result.  
+  *Sources:* Senior 2011, pdf pp. 97-127, 303-304; Owsinski 2013, pdf pp. 168-209
+- **VOCAL.19.08 Timed challenge: a vocal in one hour** (60 min) — Use your template and library to take a raw vocal to a good, translating result in one hour.  
+  *First:* VOCAL.19.05. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: a timer, the technical checks, and a blind comparison with your slow version.  
+  *Sources:* Senior 2011, pdf pp. 116-117
+- **VOCAL.19.09 Critique and revise** (60 min) — Listen to your finished vocal after a break, write a snag list, and revise in order of importance.  
+  *First:* VOCAL.19.07. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT + C-REVIEW: code re-runs the checks on the revision; the learner ticks the snag list.  
+  *Sources:* Senior 2011, pdf pp. 296-298; Owsinski 2013, pdf pp. 187-188
+- **VOCAL.19.10 Final checkpoint: the vocal producer's exam** (90 min) — Record, edit, tune, process and deliver a vocal to a brief, then pass the listening exam.  
+  *First:* VOCAL.19.03, VOCAL.19.07, VOCAL.17.10. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-ABX: all technical checks, a reference comparison and a ten-question blind listening test.  
+  *Sources:* Senior 2011, pdf pp. 97-304; Owsinski 2013, pdf pp. 106-226; Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 168-185
 
 **Gaps in VOCAL:**
 
-- No book on vocal production in the folder; the mixing books (Senior, Owsinski) and Snoman's recording chapter cover the basics. Suggested: Senior, 'Recording Secrets for the Small Studio' (2014), and a vocal-production book such as Owsinski, 'The Recording Engineer's Handbook'.
-- Saturation on vocals (VOCAL.3.07): nothing in the folder.
-- Page numbers are PDF pages (pdf p.), not printed pages; check against the printed books.
+- Recording: the folder has only Snoman's vocal chapter on microphones. Polar patterns, mic choice and placement need a recording text, e.g. Eargle, 'The Microphone Book' (2nd ed., 2004); Huber and Runstein, 'Modern Recording Techniques'; Owsinski, 'The Recording Engineer's Handbook'; Senior, 'Recording Secrets for the Small Studio' (2014).
+- Spectral repair (VOCAL.9.08) and mouth clicks: no text covers spectral editors. A maker's manual for a spectral repair tool (e.g. the iZotope RX documentation, the maker's view) would fill it.
+- Note-by-note tuning (VOCAL.10): Senior and Owsinski cover the principles only. The Celemony Melodyne and Antares Auto-Tune manuals (makers' views) would cover drift, vibrato and transition tools.
+- Voice science for singers: Howard and Angus and Moore cover the basics; Sundberg, 'The Science of the Singing Voice' (1987) would deepen VOCAL.7.
+- De-essing, dynamic EQ and vocal chains in more depth: Izhaki, 'Mixing Audio: Concepts, Practices and Tools' would add a second mixing view.
+- Genre vocal treatments: no text on trap vocals (VOCAL.16.02); dub, jungle, glitch-hop and psychedelic-bass vocal lessons rest on brief mentions in Snoman, Hockman and an unchecked AI-written report. A history or production text on dub and sound-system culture, and interviews with rap and trap vocal engineers, are needed.
+- Cook 1990 is a scan without a text layer; VOCAL.7.09 cites a section known only from its contents page.
+- Page numbers marked 'pdf p.' are PDF pages, not printed pages; check against the printed books.
 
 ## MASTER · Mastering
 
@@ -23604,6 +26210,935 @@ Half-time drums, hi-hat rolls and the 808 as kick and bass.
 - Harmony and melody per genre: nothing in the folder describes them; every harmony lesson teaches general tools and asks the learner to check references.
 - Signature sounds per genre depend on the DECON track (not yet written); until it exists those requirements do not resolve.
 - Trap (STUDIO.18): no source in the folder for the style's traits; lessons lean on general drum, 808 and mixing lessons until a text is added.
+
+## HISTORY · Music history beyond electronic music
+
+*About 49 hours.* A producer's history of the world's music outside electronic dance music: what each tradition offers in rhythm, harmony, timbre, form, technology and ideas, with hands-on lessons that bring each idea into the DAW, the synth or the keys.
+
+### HISTORY.1 How to listen historically (1 h 25 min)
+
+What a producer's history of music is for, how such histories are written, and whose music they leave out.
+
+*Interactive:* A listening log beside a world map and a timeline. The learner pins each piece they hear to a place and a date, tags what it offers a producer (rhythm, harmony, timbre, form, technology, idea) and names the source for each tag; code checks that every tag has a source and flags tags that rest only on the learner's guess.
+
+- **HISTORY.1.01 Why a producer needs music history** (10 min) — Electronic music inherits centuries of musical thinking, and any tradition's scales, rhythms and forms are open to it. This track looks at each tradition for what a producer can hear and use.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: read the card on what electronic music shares with older music, then sort ten statements into 'shared with older music' and 'new with the medium'; code checks against the card.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 1, 'Commonalities between electronic music and traditional music', pp. 7-9
+- **HISTORY.1.02 Whose histories get told** (10 min) — Music teaching has long centred one narrow European practice, and 20th-century Western art music often flattened other modal systems; histories are choices, not the whole story.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: read two short cards and say which traditions each source admits it leaves out; code checks the answers against the cards.  
+  *Sources:* Huron 2016, Voice Leading, 'Scene Setting', 'Why the Baroque Canon?', pp. 179-183; Gotham et al 2022, Open Music Theory, 'Diatonic Modes', p. 678
+- **HISTORY.1.03 Three ways music is kept: memory, notation, recording** (10 min) — Some music lives in players' memories, some on paper, some on records; each way keeps different things and loses others.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-TIMELINE: place oral teaching, rhythmic notation and the first recordings on one line; code checks the dates the sources give.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144; Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Electronic Music in the Twentieth Century', p. 3
+- **HISTORY.1.04 Reading dates and claims with care** (10 min) — Tell a source that measured or witnessed something from one that repeats a story, and note when sources disagree about a date or a first.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-QUIZ: sort ten claims about 'the first' record, instrument or style into 'source shows evidence' and 'source repeats a story'; code scores against tags written from the cited texts.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.1.05 Words that travel badly** (10 min) — Labels like 'exotic', 'primitive' and 'world music' carry old judgements; this course names traditions by place, people and their own terms.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: rewrite five loaded descriptions in plain terms; code checks that the listed loaded words are gone and the tradition's own term is used.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Analyzing with Modes, Scales, and Collections', p. 693; No document in the folder covers this yet
+- **HISTORY.1.06 Listen like a historian** (10 min) — Keep a listening log: what you hear, when and where it was made, what a producer could take from it, and where you read that.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* partly  
+  *Interaction:* C-TIMELINE + C-READ: log three pieces with place, date, one usable idea and a source; code checks that every field is filled and each date has a source.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 12, 'Listen and learn', pp. 370-372
+- **HISTORY.1.07 Borrowing, quoting and credit** (10 min) — Sampling a record, quoting a tune and taking a rhythm from another tradition are different acts; each needs a different kind of credit or clearance.  
+  *First:* SAMPLE.7.05. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-QUIZ: sort six borrowing cases into 'needs clearance', 'needs credit' and 'free to use with thanks'; code checks against the course's rules, and says plainly that the law part comes from SAMPLE.7.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.1.08 Checkpoint: how histories are made** (15 min) — Show that you can tell a sourced claim from a story and name what a tradition offers a producer.  
+  *First:* HISTORY.1.02, HISTORY.1.04, HISTORY.1.06. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-QUIZ: mixed questions from the unit, scored by code.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 1, 'Commonalities between electronic music and traditional music', pp. 7-9; Huron 2016, Voice Leading, 'Scene Setting', 'Why the Baroque Canon?', pp. 179-183
+
+### HISTORY.2 Medieval chant and early polyphony (1 h 50 min)
+
+Single-line chant, the church modes, the first added voices and the arrival of written rhythm.
+
+*Interactive:* A mode wheel and a drone. The learner picks a church mode, hears its final held as a drone and plays a line over it on the keys; code shows final, tenor and range, and checks that the line stays in the mode. A second panel adds a voice above the chant so the learner hears early polyphony being built one voice at a time.
+
+- **HISTORY.2.01 Chant: one line, sung** (10 min) — Medieval church chant is a single unaccompanied melody; its pitch world was organised into modes.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-ABX: read the card, then tell one line from two lines by ear; code scores the answers.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-675; No document in the folder covers this yet
+- **HISTORY.2.02 The church modes: final, tenor and range** (10 min) — Each church mode is defined by its white-note collection, its final, a tenor and a range; authentic and plagal versions differ in range.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-STAFF + C-QUIZ: match each mode to its final and tenor on the staff; code checks against the source's table.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-675
+- **HISTORY.2.03 Play the modes over a drone** (15 min, then about 10 minutes a day until it passes) — Hear Dorian, Phrygian, Lydian and Mixolydian by playing each over its final held as a drone.  
+  *First:* THEORY.3. *Does:* piano. *Status:* sourced  
+  *Interaction:* C-PIANO: play each mode up and down over a drone of its final; code scores the notes and shows which ones give each mode its colour.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-675
+- **HISTORY.2.04 The first added voice** (10 min) — Early polyphony added a second voice to chant, at first moving with it or holding a drone under it.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-READ + C-ABX: hear a chant alone, with a held drone and with a parallel voice; say which is which; code scores the answers.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.2.05 Notre Dame polyphony and the long view** (10 min) — The polyphony of the Notre Dame school is one of many part-writing practices with its own rules, not a rough draft of later music.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-TIMELINE: place Notre Dame polyphony, Renaissance and Baroque part-writing on the line; code checks the order against the source.  
+  *Sources:* Huron 2016, Voice Leading, 'Scene Setting', 'Why the Baroque Canon?', pp. 179-183; No document in the folder covers this yet
+- **HISTORY.2.06 Writing rhythm down** (10 min) — In the 13th century rhythmic notation had only two durations, long and short; more values came in the late 14th century, as did notated tempi in the Ars Nova.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-QUIZ: put the two-value system, the Ars Nova and the first mechanical clocks in order; code checks against the source.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144
+- **HISTORY.2.07 Repeating rhythm cycles in medieval music** (10 min) — Some 14th-century pieces repeat a fixed rhythm pattern against a repeating pitch pattern of a different length, a loop idea centuries old.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-GRID: set a 5-step rhythm against a 7-note pitch cycle and count how many steps pass before they line up; code checks the count.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.2.08 A modal line over a drone in the DAW** (20 min) — Write a slow modal melody over a sustained final and hear how a drone and one line can carry a whole piece.  
+  *First:* HISTORY.2.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-ROLL + C-STUDIO: write eight bars in a chosen mode over a held final; code checks that every note is in the mode and the line ends on the final.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-675
+- **HISTORY.2.09 Checkpoint: modes and early polyphony** (15 min) — Name the mode by ear and on the staff, and place the unit's milestones in order.  
+  *First:* HISTORY.2.02, HISTORY.2.06. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-TIMELINE: name modes by ear and order the dates; scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-675; Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144
+
+### HISTORY.3 The Renaissance (1 h 35 min)
+
+Imitative vocal polyphony and the first music to use space on purpose.
+
+*Interactive:* A score lane with voices entering one after another, panned across the stereo field. The learner moves voices in time and space and hears imitation and divided choirs; code checks entry spacing and shows how far apart the groups sit.
+
+- **HISTORY.3.01 Imitation: voices entering in turn** (15 min) — In 16th-century choral music two or more parts often enter one after another with the same melody; this is a forerunner of the fugue.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-STAFF + C-ABX: see and hear a point of imitation; mark where each voice enters; code checks the entries.  
+  *Sources:* Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', p. 248
+- **HISTORY.3.02 Palestrina's style as a teaching model** (10 min) — Writing in the manner of 16th-century choral music, especially Palestrina's, has long been a core exercise in theory teaching.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: read the card and answer three questions; scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', p. 248
+- **HISTORY.3.03 Melodic habits in 16th-century style** (10 min) — Steps and small leaps are common; rising minor sixths appear often, descending sixths almost never, and sevenths and tritones are avoided.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-STAFF: mark the forbidden leaps in four short lines; code checks each mark against the rules.  
+  *Sources:* Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', pp. 250-254
+- **HISTORY.3.04 Renaissance and Baroque rules differ** (10 min) — Rules for part-writing changed between periods; for example, Renaissance practice was far more relaxed about voices crossing than Baroque practice.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ: say which period each of five rules belongs to; code checks against the source.  
+  *Sources:* Huron 2016, Voice Leading, 'Scene Setting', 'Why the Baroque Canon?', p. 180
+- **HISTORY.3.05 Space as composition: Venice** (10 min) — The earliest published works that use space as part of the music date from the 1500s, with separated organs and choirs at St Mark's in Venice.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-READ: place the Venice works on the timeline and pin them on a map; code checks date and place.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242
+- **HISTORY.3.06 Antiphony in the stereo field** (25 min) — Split a short call-and-answer between two groups panned left and right, as divided choirs did in a building.  
+  *First:* HISTORY.3.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-STUDIO + C-MIXER: pan two groups apart and alternate phrases; code checks the panning and that phrases alternate.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242
+- **HISTORY.3.07 Checkpoint: the Renaissance** (15 min) — Spot imitation by ear, apply two melodic rules and explain the Venice spatial works.  
+  *First:* HISTORY.3.01, HISTORY.3.03, HISTORY.3.05. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ: mixed listening and rule questions, scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', p. 248; Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', pp. 250-254; Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242
+
+### HISTORY.4 The Baroque (2 h 15 min)
+
+The bar line and the clock, the continuo bass, the ground bass and counterpoint: Baroque loops a producer can use today.
+
+*Interactive:* A continuo bench: a looping bass line on the piano roll with chords and upper parts that can be swapped in and out. The learner builds variations over a fixed ground and code checks that the bass never changes while the parts above do, then shows how many different harmonisations were used.
+
+- **HISTORY.4.01 Clockwork time and the bar line** (10 min) — Pendulum clocks and Newton's absolute time coincide with the generation of Bach and Handel, when time signatures, bar lines and tempo marks became common practice.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE: place pendulum clocks, Newton's 1687 book, and the birth of Bach, Handel and Scarlatti around 1685; code checks against the source.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144
+- **HISTORY.4.02 The continuo: a bass and its figures** (10 min) — Baroque music is often built on a bass line with figures that tell a keyboard player which chords to fill in; the bass carries the groove and the harmony.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-STAFF + C-CHORD: read a figured bass and build the chords it asks for; code checks the notes.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Inversion and Figured Bass', pp. 176-180; No document in the folder covers this yet
+- **HISTORY.4.03 Ground bass, ostinato, chaconne, passacaglia** (10 min) — An ostinato is any repeating pattern; a ground bass is a repeating bass line; the chaconne and passacaglia are triple-time kinds of ground.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-ABX: hear four examples and name the term that fits best; code checks against the definitions.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 262-263
+- **HISTORY.4.04 Variety over a fixed bass** (10 min) — Over a repeating ground, variety comes from new harmonies, imitation in the upper parts and changing where the phrase seams fall.  
+  *First:* HISTORY.4.03. *Does:* read. *Status:* sourced  
+  *Interaction:* C-ROLL: watch a Purcell ground with its upper parts lit up; mark where the harmony changes over the same bass note; code checks the marks.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 263-267
+- **HISTORY.4.05 Write a ground bass and three variations** (20 min, then about 10 minutes a day until it passes) — Write a four-bar repeating bass, then three different upper parts over it, as a Baroque ground and a modern loop both do.  
+  *First:* HISTORY.4.04. *Does:* piano. *Status:* sourced  
+  *Interaction:* C-PIANO + C-ROLL: record a ground, then three variations above it; code checks that the bass repeats exactly and that each variation differs.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 263-267
+- **HISTORY.4.06 Fugue as a historical form** (15 min) — The high Baroque fugal exposition brings in a subject in each voice in turn, answered at the fifth.  
+  *First:* THEORY.8.12. *Does:* read. *Status:* sourced  
+  *Interaction:* C-STAFF + C-ABX: follow the entries of a fugal exposition and mark each one; code checks the marks.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'High Baroque Fugal Exposition', pp. 255-261
+- **HISTORY.4.07 Fux and the Gradus, 1725** (10 min) — Fux's 'Steps to Parnassus' (1725) set out species counterpoint, a method composers have used from the 18th century to now.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-QUIZ: place the Gradus on the line and name the five species; code checks the answers.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Introduction to Species Counterpoint', p. 203
+- **HISTORY.4.08 Why the Baroque canon is still taught** (10 min) — One study argues that late Baroque part-writing matches what research shows about hearing separate lines in a dense scene, which may be why it stays in teaching.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: read the argument and its limits, then answer three questions; code scores them.  
+  *Sources:* Huron 2016, Voice Leading, 'Scene Setting', 'Why the Baroque Canon?', pp. 179-183
+- **HISTORY.4.09 Organ trio sonatas: one voice, one colour** (10 min) — In the Baroque organ trio sonata each of three voices is given its own stop, an early case of giving each part its own timbre.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-ABX: hear three lines in one timbre and in three timbres; say which is easier to follow; the app records the answer and explains what the source says.  
+  *Sources:* Huron 2016, Voice Leading, 'Types of Part-Writing', p. 115
+- **HISTORY.4.10 Tuning and the Well-Tempered Clavier** (15 min, then about 10 minutes a day until it passes) — Bach's 1722 collection is a landmark for playing in every key; how consonant an interval sounds depends on context, tuning and timbre.  
+  *First:* THEORY.13.10. *Does:* read. *Status:* partly  
+  *Interaction:* C-ABX + C-PIANO: hear one chord in two tunings and say which beats more; code checks against the tuning maths.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203; No document in the folder covers this yet
+- **HISTORY.4.11 Checkpoint: the Baroque** (15 min) — Name the ground-bass terms, find the fugue entries and place the unit's dates.  
+  *First:* HISTORY.4.03, HISTORY.4.06, HISTORY.4.07. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ: mixed questions, scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 262-263; Gotham et al 2022, Open Music Theory, 'High Baroque Fugal Exposition', pp. 255-261; Gotham et al 2022, Open Music Theory, 'Introduction to Species Counterpoint', p. 203
+
+### HISTORY.5 Classical and Romantic (2 h 50 min)
+
+Stock phrases, form as a plan of keys, harmony stretched by chromaticism, and the orchestra as a mixing desk.
+
+*Interactive:* A form lane: a sonata movement and a dance track laid side by side on the arrangement view, with key areas coloured. The learner labels sections and code checks the labels; an orchestration panel lets the learner hear what doubling and colour changes do.
+
+- **HISTORY.5.01 Galant schemas: stock phrases of the 18th century** (15 min, then about 10 minutes a day until it passes) — 18th-century composers built music from shared stock patterns of bass and melody, much as producers share chord loops.  
+  *First:* THEORY.8.15. *Does:* read. *Status:* sourced  
+  *Interaction:* C-PIANO + C-ABX: play two schemas and spot them in short excerpts; code checks the answers.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Galant Schemas', pp. 268-273
+- **HISTORY.5.02 Sonata form as a plan of keys** (15 min) — Sonata form sets out themes in two key areas, develops them, then brings both back in the home key.  
+  *First:* THEORY.9.12. *Does:* read. *Status:* sourced  
+  *Interaction:* C-ARRANGE: label exposition, development and recapitulation on a waveform and colour the key areas; code checks the labels.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Sonata Form', pp. 359-367
+- **HISTORY.5.03 Rondo: a refrain that keeps coming back** (15 min) — A rondo returns to one main theme between contrasting episodes, a shape close to a hook-based track.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-ARRANGE: label the refrain and episodes of a rondo, then of a dance track; code checks both.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Rondo', pp. 368-373
+- **HISTORY.5.04 Rhythm in the classical era** (10 min) — In the classical era rhythm was ruled by harmony and melody; one study found composers used mostly two durations in a 2:1 ratio.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ: read the finding and say what it does and does not show; code checks the answers.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147
+- **HISTORY.5.05 Harmony stretched: chromaticism** (10 min) — Through the 19th century composers used more and more chromatic chords; one telling of history leads from there to atonality.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-CHORD + C-READ: build three chromatic chords and read the card on how the story of 'ever more chromaticism' is told; code checks the chords.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Chromaticism', pp. 458-520; Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', pp. 742-743
+- **HISTORY.5.06 Offstage orchestras and spatial writing** (10 min) — Mozart wrote for separated orchestras; Berlioz (1837) and Mahler (1895) placed groups offstage; Ives used three spatially separate groups around 1906.  
+  *First:* HISTORY.3.05. *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE: place the four works on the line; code checks the dates.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242
+- **HISTORY.5.07 The orchestra as a mixing desk** (20 min) — Orchestration decides what plays at once and what follows what, much like arranging and mixing parts in a track.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-MIXER + C-ABX: solo and combine orchestral sections in a short passage; say which combination the score uses; code checks.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Core Principles of Orchestration', pp. 747-753
+- **HISTORY.5.08 Lay a classical form beside a dance track** (60 min) — Compare a sonata or rondo with a dance track's intro, build, drop and break, and say what each form does with return and contrast.  
+  *First:* HISTORY.5.02, HISTORY.5.03. *Does:* project. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-PROJECT: lay both forms on one timeline and label matching functions; code checks the labels exist; the learner judges the comparison.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Sonata Form', pp. 359-367; Gotham et al 2022, Open Music Theory, 'Rondo', pp. 368-373
+- **HISTORY.5.09 Checkpoint: Classical and Romantic** (15 min) — Label forms, name schemas and place the spatial works in time.  
+  *First:* HISTORY.5.02, HISTORY.5.06. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ: mixed questions, scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Sonata Form', pp. 359-367; Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242
+
+### HISTORY.6 The 20th century I: colour and rhythm (2 h 25 min)
+
+Debussy's colour harmony, Stravinsky's shifting bars, Varèse's percussion and Cowell's link between rhythm and pitch.
+
+*Interactive:* A colour-harmony keyboard and a meter grid. The keyboard lights up whole-tone, octatonic and pentatonic collections and Messiaen's modes; the grid lets the learner chain bars of 2/16, 3/16 and 5/16 as in the Rite of Spring. A rhythm-to-pitch slider speeds a pattern up until it becomes a tone.
+
+- **HISTORY.6.01 Debussy and the blurred pulse** (10 min) — Around 1900-1913 the so-called Impressionists loosened the steady grid of meter with overlapping textures, vague phrase edges and swelling tempo.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-ABX + C-READ: hear a steady-pulse passage and a blurred one; say which is which; code scores it and shows the source.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147
+- **HISTORY.6.02 Whole-tone colour** (20 min, then about 10 minutes a day until it passes) — The whole-tone scale has no clear home note; there are only two of them, and Debussy's 'Voiles' (1909) is the textbook example.  
+  *First:* THEORY.14.09. *Does:* piano. *Status:* sourced  
+  *Interaction:* C-PIANO + C-CHORD: play both whole-tone collections and build chords from them; code checks the notes.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Collections', pp. 680-682; Gotham et al 2022, Open Music Theory, 'Analyzing with Modes, Scales, and Collections', p. 693
+- **HISTORY.6.03 Saving a new sound for late in a piece** (15 min) — Holding a new colour back until near the end can be striking; the antique cymbals in Debussy's Prélude à l'après-midi d'un faune are the classic case.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-ARRANGE: place a new sound in a 3-minute sketch and see where it lands on the energy curve; code checks it enters in the last quarter.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Core Principles of Orchestration', p. 751
+- **HISTORY.6.04 Stravinsky: freeing rhythm from the bar line** (10 min, then about 10 minutes a day until it passes) — The Rite of Spring (1913) changes time signature bar by bar, for example 2/16, 3/16, 2/8, 5/16, and moves a repeating motive to different places in the bar.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-GRID + C-TAP: tap along with a chain of changing bars; code scores timing against each bar's length.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147
+- **HISTORY.6.05 Pandiatonic and octatonic sound** (15 min, then about 10 minutes a day until it passes) — Stravinsky often wrote pandiatonic passages, using all seven notes of a scale without a strong home note; the octatonic scale alternates whole and half steps.  
+  *First:* THEORY.14.10. *Does:* piano. *Status:* sourced  
+  *Interaction:* C-PIANO: play an octatonic scale and a pandiatonic cluster; code checks the notes.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Collections', p. 681; Gotham et al 2022, Open Music Theory, 'Collections', pp. 680-682
+- **HISTORY.6.06 Messiaen's modes of limited transposition** (15 min, then about 10 minutes a day until it passes) — Messiaen used scales that repeat themselves after only a few transpositions; the whole-tone and octatonic scales are two of them.  
+  *First:* HISTORY.6.05. *Does:* piano. *Status:* sourced  
+  *Interaction:* C-PIANO + C-QUIZ: transpose a mode until it repeats and count the steps; code checks the count.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Collections', pp. 685-686
+- **HISTORY.6.07 Varèse: rhythm cells and percussion** (10 min) — Varèse built music from repeated rhythm cells and used many percussion instruments; Ionisation (1931) is for 13 players on 37 instruments.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-GRID: build three rhythm cells of different lengths that meet only now and then, then line them up at once; code checks when they coincide.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'The process of rhythm in Varèse's music', pp. 147-149
+- **HISTORY.6.08 Cowell: rhythm sped up becomes pitch** (15 min) — In 1930 Henry Cowell described rhythm and pitch as one continuum: speed a pulse up far enough and it becomes a tone.  
+  *First:* GRAIN.2.11. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-RACK + C-SPECTRUM: speed a click pattern from 2 Hz to 200 Hz and mark where you first hear pitch; code records the point and shows the spectrum.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'The rhythmic continuum', pp. 149-151
+- **HISTORY.6.09 Changing meters in the DAW** (20 min) — Program a phrase that runs through bars of 2/16, 3/16 and 5/16, and loop it under a straight 4/4 hat.  
+  *First:* HISTORY.6.04. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID + C-STUDIO: set bar lengths and fill them; code checks the bar lengths and total steps.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147
+- **HISTORY.6.10 Checkpoint: colour and rhythm** (15 min) — Name collections by ear, place the works in time and explain the rhythm-pitch continuum.  
+  *First:* HISTORY.6.02, HISTORY.6.04, HISTORY.6.08. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ: mixed questions, scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Collections', pp. 680-682; Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147; Roads 2015, Composing Electronic Music, ch. 6, 'The rhythmic continuum', pp. 149-151
+
+### HISTORY.7 The 20th century II: systems, noise and chance (3 h 15 min)
+
+Twelve-tone and total serialism, the art of noises, Cage's chance music, and recorded sound as material.
+
+*Interactive:* A rules-and-chance bench. One side runs a tone row through its forms; the other rolls dice to choose sounds, lengths and gaps. A third panel is a tape bench where clips can be reversed, looped and sped up. Code checks row operations and logs every chance decision so the learner can see the process.
+
+- **HISTORY.7.01 Twelve tones: Schoenberg, Hauer, Eimert** (10 min) — Schoenberg is linked with the twelve-tone method, but Hauer and Eimert reached the idea around the same time; Hauer published a theory of it in 1926.  
+  *First:* THEORY.14.14. *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-QUIZ: place the three names and Hauer's 1926 book on the line; code checks against the source.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', p. 744
+- **HISTORY.7.02 Total serialism, about 1930-1952** (10 min) — Serial ordering spread from pitch to rhythm, dynamics and articulation: Crawford Seeger around 1930, then Babbitt, Messiaen, Stockhausen and Boulez between 1947 and 1952.  
+  *First:* HISTORY.7.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE: order the five works; code checks the dates.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', p. 744
+- **HISTORY.7.03 Is serialism neutral?** (10 min) — The serial story carries claims of a new order and some ugly boasts; the method has also served many composers with very different aims.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: read both sides and answer three questions; code scores them.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', pp. 742-743
+- **HISTORY.7.04 Tone rows that sound tonal** (10 min, then about 10 minutes a day until it passes) — Some composers wrote rows built from triads and fifths; Hale Smith's Evocation is said to have an affinity with jazz.  
+  *First:* HISTORY.7.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-PIANO: play a row built from triads; code checks the notes and shows the triads inside it.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', pp. 743-744
+- **HISTORY.7.05 The art of noises** (10 min) — In the early 1900s the Italian Futurists called for music made of noise and built noise instruments; Russolo sorted noises into six families.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-ABX: sort twelve recorded noises into Russolo's six families; the app shows the source's table and says the sorting is the learner's judgement.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 4, 'The role of noise in music', pp. 98-100
+- **HISTORY.7.06 Cage: percussion, prepared piano and found objects** (10 min) — From the late 1930s Cage wrote for percussion ensemble with prepared piano, tin cans, brake drums and other objects; Water Walk (1959) is scored for household things and a timeline.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-READ: place the percussion works and Water Walk on the line; code checks the dates.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147; Roads 2015, Composing Electronic Music, ch. 4, 'The open universe of sound', pp. 66-68
+- **HISTORY.7.07 Chance operations** (10 min) — Cage let chance procedures decide details of a piece; in Imaginary Landscape No. 4 (1951) the sound depends on whatever twelve radios pick up.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-GRID + C-QUIZ: roll dice to set step, sound and length for an 8-step pattern; code logs each roll so the process can be traced.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 5, 'Control regimes for transformation', pp. 125-128; Roads 2015, Composing Electronic Music, ch. 9, 'Indeterminacy', p. 295
+- **HISTORY.7.08 Musique concrète, 1948** (15 min) — In 1948 Pierre Schaeffer made a study from recorded railway sounds, the first piece he called musique concrète; work with Pierre Henry followed.  
+  *First:* METHODS.8.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-ABX: place the 1948 study on the line and tell a concrète sound from a synthesised one; code scores both.  
+  *Sources:* Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Musique Concrète', pp. 3-5; Roads 2015, Composing Electronic Music, ch. 4, 'Concrète sound material', p. 80
+- **HISTORY.7.09 Locked grooves, tape loops and the phonogène** (10 min) — Schaeffer made loops by cutting into discs, tape then allowed splicing, and his engineer built machines to change pitch and length and to echo.  
+  *First:* HISTORY.7.08. *Does:* read. *Status:* sourced  
+  *Interaction:* C-STUDIO: loop, reverse and speed up a clip three ways; code checks that each change was made.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 4, 'Tools, materials, and organization intertwine: case in point, the liberation of time', p. 71
+- **HISTORY.7.10 Tape music in New York** (10 min) — In the early 1950s Ussachevsky and Luening worked with tape speed, reversal and splicing on recorded instruments, and gave a well-known concert of it.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-QUIZ: place the New York tape music beside the Paris work; code checks the order.  
+  *Sources:* Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Tape-Based Composition', p. 5
+- **HISTORY.7.11 Acousmatic and reduced listening** (15 min) — Acousmatic means hearing a sound without seeing its source; reduced listening means hearing a sound for its own qualities, not for what made it.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX: hear five sounds and describe each first by cause, then by shape and colour only; code checks that no cause words appear in the second set.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 1, 'The situation of electronic music', pp. 3-7; Roads 2015, Composing Electronic Music, ch. 4, 'The acousmatic school', pp. 84-86
+- **HISTORY.7.12 A one-minute concrète study** (60 min) — Record household sounds, then cut, loop, reverse and change their speed to make a one-minute piece in which the sources are hard to recognise.  
+  *First:* HISTORY.7.09, HISTORY.7.11. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-STUDIO: brief and checklist; code checks length, number of edits and that only recorded sources are used; the learner judges the result.  
+  *Sources:* Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Musique Concrète', pp. 3-5; Roads 2015, Composing Electronic Music, ch. 4, 'Concrète sound material', p. 80
+- **HISTORY.7.13 Checkpoint: systems, noise and chance** (15 min) — Place the key works in time and explain row, chance and concrète methods.  
+  *First:* HISTORY.7.02, HISTORY.7.07, HISTORY.7.08. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ: mixed questions, scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', p. 744; Roads 2015, Composing Electronic Music, ch. 9, 'Indeterminacy', p. 295; Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Musique Concrète', pp. 3-5
+
+### HISTORY.8 Minimalism, drones and spectralism (2 h 35 min)
+
+Loops, phasing and slow process; the long drone; and timbre treated as harmony.
+
+*Interactive:* A phasing lab: two copies of one loop, one running a hair faster, with a circle that shows their offset. The learner hears the patterns that emerge and stops the loops when they realign; code shows the offset in milliseconds. A spectrum panel turns a bell's partials into a chord.
+
+- **HISTORY.8.01 Loops in the foreground: 1965** (10 min) — In minimalist tape music loops take the foreground; Steve Reich's It's Gonna Rain (1965) is the textbook case of loops drifting out of phase.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-READ: place the 1965 piece on the line; code checks the date.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156
+- **HISTORY.8.02 Phasing: one loop against itself** (15 min) — Two copies of a loop at slightly different speeds drift apart and back, making new patterns from the same material.  
+  *First:* HISTORY.8.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-STUDIO + C-SCOPE: run two copies of a one-bar loop, one 0.5% faster, and mark when they line up again; code checks the predicted time.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156
+- **HISTORY.8.03 Phase two loops in the DAW** (15 min) — Build a short vocal or percussion loop, duplicate it, nudge one copy a little later each repeat and hear patterns appear.  
+  *First:* HISTORY.8.02. *Does:* daw. *Status:* partly  
+  *Interaction:* C-STUDIO: offset the copy by a fixed step per repeat; code checks the offsets and the return to unison.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156
+- **HISTORY.8.04 Pattern music: Riley and Glass** (15 min) — Riley's In C (1964) and Glass's additive process built pieces from short repeated patterns that grow and shift.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE + C-ABX: hear a pattern grow by added notes; say when it changed; code scores the answer.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.8.05 Additive process on the piano roll** (15 min) — Start with a two-note cell and add one note per repeat until a full phrase appears.  
+  *First:* HISTORY.8.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-ROLL: build an additive sequence; code checks that each repeat adds exactly one note.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.8.06 Serial, spectral and minimal are all about intervals** (10 min) — One composer-author argues that serial, spectral and minimalist theories all still organise music by intervals, unlike music built from sound shapes.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: read the argument and give one example and one counter-example; the app records the answers and shows the source.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 2, 'Intervals versus morphologies', pp. 23-25
+- **HISTORY.8.07 The long drone** (15 min) — Electronic composers took up the old Hindustani practice of a continuous pitch as a centre of gravity; Indian classical music can unfold over a drone for a whole work.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-RACK + C-ABX: hold a drone for two minutes while a line moves above it; then hear the same line without it; record which feels anchored.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a center of gravity', pp. 206-207; Roads 2015, Composing Electronic Music, ch. 6, 'Extending the timescales of rhythm', pp. 172-173
+- **HISTORY.8.08 Spectralism and Grisey's time** (15 min) — Roads ties the spectral school to the continuum between rhythm and tone; its founding member Grisey laid out a scale of rhythm from smooth drones to unpredictable events.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-ARRANGE: place five rhythm types on Grisey's line from order to disorder; code checks the order.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'The rhythmic continuum', pp. 149-151; Roads 2015, Composing Electronic Music, ch. 6, 'Grisey's critique of abstract rhythm', pp. 151-152
+- **HISTORY.8.09 Timbre as harmony** (10 min) — Spectral composers built chords and scales from the partials of real sounds, often outside 12-note equal temperament.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-SPECTRUM + C-CHORD: analyse a bell, pick its five strongest partials and play them as a chord; code checks the frequencies.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Collections', p. 687; Gotham et al 2022, Open Music Theory, 'Subtle Color Changes', p. 758
+- **HISTORY.8.10 Build a chord from a spectrum** (20 min) — Take the partials of a recorded sound and voice them as a pad, keeping the original frequencies rather than rounding to the keyboard.  
+  *First:* HISTORY.8.09, METHODS.3. *Does:* synth. *Status:* partly  
+  *Interaction:* C-SPECTRUM + C-RACK: load partial frequencies into an additive patch; code checks each oscillator against the analysis within 5 cents.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Collections', p. 687
+- **HISTORY.8.11 Checkpoint: minimalism and spectralism** (15 min) — Explain phasing, additive process and spectral harmony and place the works in time.  
+  *First:* HISTORY.8.02, HISTORY.8.07, HISTORY.8.09. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-QUIZ: mixed questions, scored by code.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156; Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a center of gravity', pp. 206-207; Gotham et al 2022, Open Music Theory, 'Collections', p. 687
+
+### HISTORY.9 Blues and gospel (1 h 55 min)
+
+Where the blues came from, its form, its scale and its call-and-response, and the church music beside it.
+
+*Interactive:* A 12-bar board on the keys: the learner plays the changes while a call-and-response melody prompts them, and code scores the chords and the timing. A map and timeline show where the blues and gospel styles grew.
+
+- **HISTORY.9.01 Where the blues came from** (10 min) — The earliest blues songs date from the late 1800s; the blues grew from African American field hollers and work songs and kept traits of West African music.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-READ: place field hollers, work songs and the first blues on the line; code checks the order.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Blues Harmony', p. 568
+- **HISTORY.9.02 Blues and jazz have different roots** (10 min) — Jazz players often play the blues, but the blues has its own origins; jazz grew first in New Orleans from African, Caribbean and European sources.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ: sort statements into 'blues' and 'jazz' origins; code checks against the source.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Blues Harmony', p. 568
+- **HISTORY.9.03 The 12-bar blues** (15 min) — In a standard 12-bar blues every chord is a dominant seventh, and a dominant seventh can act as tonic, dominant or subdominant.  
+  *First:* THEORY.11.14. *Does:* read. *Status:* sourced  
+  *Interaction:* C-CHORD + C-ABX: hear a 12-bar and mark where the chords change; code checks the bar numbers.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Blues Harmony', pp. 568-570
+- **HISTORY.9.04 AAB lyrics and call-and-response** (15 min) — Blues verses often state a line, repeat it and answer it with a third; the sung line is a call and the instrument fills the response.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-ARRANGE: mark call and response in a 12-bar; code checks the bars.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', p. 574
+- **HISTORY.9.05 The blues scale** (15 min, then about 10 minutes a day until it passes) — The blues scale generalises blues melody for beginning improvisers; blues melodies bend notes between the scale's steps.  
+  *First:* PIANO.14.03. *Does:* piano. *Status:* sourced  
+  *Interaction:* C-PIANO: play the blues scale over a 12-bar; code checks the notes and shows where they clash or fit.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', pp. 574-576
+- **HISTORY.9.06 Play a 12-bar blues on the keys** (15 min, then about 10 minutes a day until it passes) — Play the 12-bar changes with a shuffle feel, then answer a sung call with a short fill.  
+  *First:* PIANO.14.01. *Does:* piano. *Status:* sourced  
+  *Interaction:* C-PIANO: play the changes with the backing; code scores chords and timing.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Blues Harmony', pp. 568-570; Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', p. 574
+- **HISTORY.9.07 Gospel: the church and the choir** (10 min) — Gospel music grew in Black churches with call-and-response between leader and choir, rich harmony and organ and piano; it fed soul and R&B.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-READ + C-ABX: tell leader from choir in a call-and-response passage; code scores it.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.9.08 Electric blues and the amplified band** (10 min) — Amplified guitar and a small electric band changed the blues' sound and fed rock and roll.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-ABX: hear an acoustic and an electric guitar; name what changed in the spectrum; code checks against the analysis.  
+  *Sources:* Fletcher and Rossing 1991, §9.11 'Electric Guitars', pp. 226-228; No document in the folder covers this yet
+- **HISTORY.9.09 Checkpoint: blues and gospel** (15 min, then about 10 minutes a day until it passes) — Explain the blues' roots and form and play the changes.  
+  *First:* HISTORY.9.01, HISTORY.9.03, HISTORY.9.04. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-PIANO: mixed questions and a short played check, scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Blues Harmony', p. 568; Gotham et al 2022, Open Music Theory, 'Blues Harmony', pp. 568-570; Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', p. 574
+
+### HISTORY.10 Jazz (2 h 30 min)
+
+From New Orleans through swing, bebop, modal, free and fusion: swing feel, extended harmony and improvisation.
+
+*Interactive:* A jazz timeline joined to a swing grid and a voicing keyboard. The learner places styles in order, sets a swing ratio and comps a ii-V-I with shell voicings; code checks dates, the ratio and the chord notes.
+
+- **HISTORY.10.01 New Orleans** (10 min) — Jazz grew first in New Orleans from African, Caribbean and European influences.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-READ: pin New Orleans on the map and place early jazz on the line; code checks the place.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Blues Harmony', p. 568
+- **HISTORY.10.02 Collective improvisation** (10 min) — Early New Orleans bands improvised together, each front-line instrument with its own role around the tune.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-ABX: hear three lines together and pick out each one; code scores the answers.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.10.03 Swing feel** (15 min, then about 10 minutes a day until it passes) — Swing turns even eighths into long-short pairs; the exact ratio changes with tempo and player.  
+  *First:* RHYTHM.5.02. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-GRID + C-TAP: set a swing ratio and tap along; code scores timing against the swung grid.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Swing Rhythms', pp. 526-529
+- **HISTORY.10.04 The big-band era** (15 min) — In the swing era large bands played arranged music for dancing, with sections of brass, reeds and rhythm.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-MIXER: solo the sections of a big-band arrangement; say which section has the tune; code checks.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.10.05 Bebop and the ii-V-I** (20 min, then about 10 minutes a day until it passes) — Bebop and swing are the two styles most jazz theory teaching starts from; the ii-V-I is the core progression.  
+  *First:* THEORY.11.08. *Does:* piano. *Status:* partly  
+  *Interaction:* C-PIANO + C-CHORD: play ii-V-I in three keys; code checks the voicings.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Jazz', pp. 524-525; No document in the folder covers this yet
+- **HISTORY.10.06 Quartal harmony enters jazz** (20 min, then about 10 minutes a day until it passes) — Chords built in fourths, heard as dissonant in the 1930s, were accepted into common jazz practice in the 1950s.  
+  *First:* nothing (a place to start). *Does:* piano. *Status:* sourced  
+  *Interaction:* C-CHORD + C-PIANO: stack fourths and voice a ii-V-I in fourths; code checks the intervals.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203
+- **HISTORY.10.07 Modal jazz and chord-scales** (10 min, then about 10 minutes a day until it passes) — Chord-scale theory pairs each chord with a scale for improvising; modal jazz stays on one mode for long stretches.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-PIANO: improvise over a two-chord modal vamp; code checks how many notes fall in the chosen mode.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Chord-Scale Theory', pp. 562-567; No document in the folder covers this yet
+- **HISTORY.10.08 Free jazz** (10 min) — From around 1960 some players dropped fixed chord changes and steady meter.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-ABX: tell a free passage from a fixed-changes passage; code scores it.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.10.09 Fusion and jazz-funk** (10 min) — Around 1970 jazz players took up electric instruments and funk and rock grooves.  
+  *First:* GENRE.3.05. *Does:* read. *Status:* partly  
+  *Interaction:* C-TIMELINE: link fusion and jazz-funk to the funk family tree in GENRE; code checks the links.  
+  *Sources:* Câmara 2016, '1.4 History', pp. 3-9; No document in the folder covers this yet
+- **HISTORY.10.10 Comp a ii-V-I with shell voicings** (15 min, then about 10 minutes a day until it passes) — Play root, third and seventh in the left hand and comp a swung rhythm under a melody.  
+  *First:* PIANO.14.05. *Does:* piano. *Status:* partly  
+  *Interaction:* C-PIANO: comp along with a swing backing; code scores the voicings and timing.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Chord-Scale Theory', pp. 562-567; Gotham et al 2022, Open Music Theory, 'Swing Rhythms', pp. 526-529
+- **HISTORY.10.11 Checkpoint: jazz** (15 min, then about 10 minutes a day until it passes) — Order the styles, set swing by ear and play a ii-V-I.  
+  *First:* HISTORY.10.03, HISTORY.10.06. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-QUIZ + C-PIANO: mixed questions and a played check, scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Swing Rhythms', pp. 526-529; Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203
+
+### HISTORY.11 Soul, R&B, rock and the studio era (2 h 25 min)
+
+The backbeat, the electric guitar, artificial reverb, multitrack tape and the studio used as an instrument.
+
+*Interactive:* A period studio: a four-track tape recorder, an echo chamber, a spring and a plate. The learner records four parts, bounces them down and adds each reverb in turn; code checks the routing and shows the reverb times. A timeline places each device by date.
+
+- **HISTORY.11.01 Rhythm and blues and soul** (10 min) — R&B and soul grew from blues and gospel into dance and chart music; studios with house bands shaped their sound.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE: place R&B and soul between gospel and funk; code checks the links.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.11.02 The backbeat** (15 min) — Most pop drumbeats accent beats two and four on the snare; this backbeat is the core of rock and much else.  
+  *First:* nothing (a place to start). *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: program a rock beat with a backbeat and a syncopated kick; code checks the snare on 2 and 4.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Drumbeats', pp. 1187-1192
+- **HISTORY.11.03 The electric guitar** (10 min) — In an electric guitar body vibration matters little, so notes sustain long; magnetic pickups sense the steel strings, and pickups near the bridge favour higher harmonics.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: switch between neck and bridge pickups on one note; code labels which harmonics grow.  
+  *Sources:* Fletcher and Rossing 1991, §9.11 'Electric Guitars', pp. 226-228
+- **HISTORY.11.04 Echo chambers, springs and plates** (15 min) — Early records used real echo chambers, such as one built at Abbey Road in 1931; spring reverbs date to the 1940s and the EMT plate to the 1950s.  
+  *First:* FX.5. *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-ABX: place the three devices by date and tell them apart by ear; code scores both.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in electronic music', pp. 242-243
+- **HISTORY.11.05 Mixing was born in radio and film** (10 min) — Radio engineers built the first mixing desks; Fantasia (1940) was recorded on eight film tracks and mixed down afterwards.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-QUIZ: place early radio desks and Fantasia on the line; code checks the dates.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373
+- **HISTORY.11.06 Multitrack tape and overdubbing** (10 min) — Mono tape recorders went on sale in 1948, two- and four-track machines appeared in the late 1950s, and 24-track machines in the 1970s; separate tracks allowed overdubbing.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE: place each tape format; code checks the dates.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373
+- **HISTORY.11.07 Four tracks and a tape collage** (10 min) — Sgt. Pepper's was made on four-track machines, and one of its songs used tape of steam organs cut up and reassembled at random.  
+  *First:* HISTORY.11.06. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: read the account and say which earlier technique it borrowed; code checks the answer.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373; Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Musique Concrète', pp. 3-5
+- **HISTORY.11.08 Cut and shuffle a clip** (15 min) — Cut a recording into short pieces, shuffle them at random and join them up so the source is hard to recognise.  
+  *First:* HISTORY.11.07, SAMPLE.1. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-STUDIO: slice a clip into 20 pieces and shuffle; code checks the number and order of slices.  
+  *Sources:* Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Musique Concrète', pp. 3-5
+- **HISTORY.11.09 Bounce four tracks to one** (25 min) — Record four parts, then mix them to one track to free space, as four-track studios did; once bounced the balance cannot be changed.  
+  *First:* HISTORY.11.06. *Does:* daw. *Status:* partly  
+  *Interaction:* C-STUDIO + C-MIXER: bounce four parts to one and add a fifth; code checks the routing and track count.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373
+- **HISTORY.11.10 The studio as an instrument** (10 min) — From the 1960s producers and engineers used the studio itself to make sounds no band could play live.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-READ + C-QUIZ: match five studio techniques to the device that made them possible; code checks.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.11.11 Checkpoint: the studio era** (15 min) — Place the devices in time, explain overdubbing and program a backbeat.  
+  *First:* HISTORY.11.02, HISTORY.11.04, HISTORY.11.06. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-GRID: mixed questions and a short beat check, scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Drumbeats', pp. 1187-1192; Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in electronic music', pp. 242-243; Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373
+
+### HISTORY.12 Jamaica: ska, rocksteady and reggae (1 h 25 min)
+
+Sound systems, dub plates, the offbeat skank and the one drop; dub itself is in GENRE.
+
+*Interactive:* A sound-system timeline beside a drum grid. The learner places ska, rocksteady, reggae and dub in order, then programs the offbeat skank and the one drop; code checks the order and the hit positions.
+
+- **HISTORY.12.01 Sound systems and dub plates** (10 min) — One production manual traces the DJ side of hip-hop to 1950s Jamaica, where DJs experimented with records, and describes one-off acetates called dub plates from 1968.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-TIMELINE + C-READ: place the sound systems and dub plates on the line; code checks the dates against the source.  
+  *Sources:* Snoman 2009, Dance Music Manual, ch. 15 'Hip-Hop (Rap)', pp. 295-297
+- **HISTORY.12.02 Ska** (10 min) — Ska is fast Jamaican dance music with guitar and piano chopping on the offbeats.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-GRID: put chords on every offbeat over a walking bass; code checks the hits.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.12.03 Rocksteady** (10 min) — Rocksteady slowed the beat and gave the bass more room.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-ABX: tell a ska groove from a rocksteady groove by tempo and bass; code scores it.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.12.04 Reggae and the one drop** (15 min) — In the one drop the kick and snare land together on beat three; reggae keeps the offbeat skank above it.  
+  *First:* RHYTHM.11.08. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-GRID: program a one drop with a skank; code checks the kick and snare on three and the skank on the offbeats.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.12.05 Toasting** (10 min) — Jamaican DJs talked in rhyme over records; one account links this to the first rapping in New York in the 1970s.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-TIMELINE: link toasting to early hip-hop in GENRE.8; code checks the link.  
+  *Sources:* Snoman 2009, Dance Music Manual, ch. 15 'Hip-Hop (Rap)', pp. 295-297
+- **HISTORY.12.06 Riddims: one backing, many songs** (15 min) — In Jamaican practice one backing track, a riddim, can carry many different songs.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: put two different vocal toplines on one riddim; code checks both line up with its bars.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.12.07 Checkpoint: Jamaica** (15 min) — Order the styles and program the skank and one drop.  
+  *First:* HISTORY.12.01, HISTORY.12.04. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-QUIZ + C-GRID: mixed questions and a beat check, scored by code.  
+  *Sources:* Snoman 2009, Dance Music Manual, ch. 15 'Hip-Hop (Rap)', pp. 295-297
+
+### HISTORY.13 Latin America and the Caribbean (2 h 30 min)
+
+Tresillo and clave, son and salsa, samba and bossa nova, the steel pan and dembow.
+
+*Interactive:* A clave grid with conga, bongo and timbale lanes and a map of Cuba, Puerto Rico, New York, Brazil and Trinidad. The learner programs clave in 3-2 and 2-3, adds parts that fit it, and pins each style; code checks the clave and flags parts that fight it.
+
+- **HISTORY.13.01 Tresillo: 3+3+2** (20 min) — The tresillo divides a span into three near-equal parts, 3+3+2; it comes from African and Cuban traditions and is more common in pop than true triplets.  
+  *First:* RHYTHM.9.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID + C-ABX: program a tresillo and tell it from a triplet by ear; code checks the steps and scores the answers.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Rhythm and Meter in Pop Music', pp. 581-582
+- **HISTORY.13.02 Clave** (10 min) — Son clave is a two-bar pattern of five strokes played as 3-2 or 2-3; the other parts are arranged around it.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-GRID: program son clave in 3-2 and 2-3; code checks the five steps.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.13.03 Program a clave-led groove** (20 min) — Lay conga, bass and piano parts that sit with the clave rather than against it.  
+  *First:* HISTORY.13.02. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-GRID + C-STUDIO: add three parts to a clave; code flags hits that cross the clave's direction for the learner to judge.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.13.04 Conga, bongos and timbales** (20 min) — The conga grew from an African drum; it has an open tone, a slap and a bass tone; bongos are the highest-pitched; timbales began as small kettle drums.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-ABX: tell the conga's open tone, slap and bass tone apart; code checks against the source's spectra.  
+  *Sources:* Fletcher and Rossing 1991, §18.17 'Latin American Drums', pp. 528-530
+- **HISTORY.13.05 Son and the montuno** (10 min) — Cuban son joins Spanish song and guitar with African rhythm; its repeating montuno section is a loop.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-ROLL: play a two-bar piano montuno; code checks the pattern repeats.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.13.06 Mambo and salsa in New York** (10 min) — Mambo big bands and later salsa carried Cuban and Puerto Rican music into New York's clubs and labels.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE: place mambo and salsa; code checks the order.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.13.07 Samba** (10 min) — Samba is a Brazilian dance music with a dense percussion ensemble and a strong second beat.  
+  *First:* RHYTHM.11.06. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-GRID: layer surdo, tamborim and shaker; code checks the surdo accent.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.13.08 Bossa nova** (10 min, then about 10 minutes a day until it passes) — Bossa nova slowed samba's rhythm onto a quiet guitar and joined it to jazz chords.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-PIANO + C-GRID: play a bossa guitar rhythm with extended chords; code checks the pattern.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.13.09 The steel pan** (10 min) — Steel drums began in Trinidad around 1940, first as rhythm on cans and brake drums after a ban on bamboo bands; tuned pans followed after the Second World War.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-SPECTRUM: place the steel pan's start and look at a pan note's partials; code checks the date.  
+  *Sources:* Fletcher and Rossing 1991, §20.14 'Steel Drums', pp. 569-570
+- **HISTORY.13.10 Dembow** (15 min) — The dembow beat puts a kick on every beat and a snare on the last two parts of a tresillo; it drives reggaeton and dancehall.  
+  *First:* HISTORY.13.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: program dembow; code checks the kick and snare steps.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Drumbeats', p. 1195
+- **HISTORY.13.11 Checkpoint: Latin America and the Caribbean** (15 min) — Program tresillo and dembow, name the drums and place the styles.  
+  *First:* HISTORY.13.01, HISTORY.13.04, HISTORY.13.10. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-GRID: mixed questions and a beat check, scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Rhythm and Meter in Pop Music', pp. 581-582; Fletcher and Rossing 1991, §18.17 'Latin American Drums', pp. 528-530; Gotham et al 2022, Open Music Theory, 'Drumbeats', p. 1195
+
+### HISTORY.14 West and Central Africa, and Afrobeat (1 h 55 min)
+
+Polyrhythm, timelines and interlocking parts, and the bands that joined them to jazz and funk.
+
+*Interactive:* A 12-pulse circle: a bell timeline runs round the rim and other parts are added as rings inside. The learner builds 4-against-3 and interlocking parts and code shows where each ring lines up with the bell. A map pins styles and places.
+
+- **HISTORY.14.01 Polyrhythm defined** (10 min) — In a study of sub-Saharan African music, Arom defined polyrhythm as layered patterns that share a common time unit.  
+  *First:* RHYTHM.9.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-GRID: layer patterns of 2, 3 and 4 over a shared pulse; code checks that they share the unit.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Polyrhythmic grids and gravitational fields', pp. 173-176
+- **HISTORY.14.02 Rhythm first** (10 min) — In some Central African music rhythm is primary, while European church and conservatory music put pitch first.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: read the card and answer two questions; code scores them.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a compositional determinant', pp. 235-237
+- **HISTORY.14.03 Timelines: the bell pattern** (10 min, then about 10 minutes a day until it passes) — A short repeating bell pattern can act as the reference that every other part is placed against.  
+  *First:* RHYTHM.11.03. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-GRID + C-TAP: tap the bell pattern on a 12-pulse circle; code scores timing.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.14.04 Build a 12-pulse groove** (15 min) — Run a bell timeline on 12 pulses and add parts in fours and threes so the groove can be felt two ways.  
+  *First:* HISTORY.14.01, HISTORY.14.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: add a 4-beat and a 3-beat layer to a 12-pulse bell; code checks the layer lengths.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Polyrhythmic grids and gravitational fields', pp. 173-176; No document in the folder covers this yet
+- **HISTORY.14.05 Interlocking parts** (10 min) — Several players can each play a simple part that only makes the full pattern when combined.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* needs-source  
+  *Interaction:* C-GRID: split one melody between two players' parts; code checks that together they play every note once.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.14.06 Talking drums and speech** (10 min) — Some drums copy the rise and fall of spoken tonal languages.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-SPECTRUM: watch a pressure drum's pitch bend on a spectrogram; code labels the glide.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.14.07 Plucked patterns: mbira and kora** (10 min) — Thumb pianos and harps play repeating, overlapping patterns that combine into more than the player's two hands seem to play.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-ROLL: build an mbira-like pattern from two hands' lines; code checks the overlap.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.14.08 Highlife** (10 min) — Highlife joined West African rhythm with brass, guitar and dance-band music.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE: place highlife before Afrobeat; code checks the order.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.14.09 Afrobeat** (15 min) — Afrobeat from Lagos in the 1970s joined highlife, jazz and funk into long grooves with interlocking guitars and horns; Fela Kuti led its best-known band.  
+  *First:* RHYTHM.11.07. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-GRID + C-MIXER: solo each layer of an Afrobeat groove and count the moving parts; code checks the count.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.14.10 Checkpoint: Africa** (15 min) — Explain polyrhythm and timelines and build a 12-pulse groove.  
+  *First:* HISTORY.14.01, HISTORY.14.02, HISTORY.14.04. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-QUIZ + C-GRID: mixed questions and a groove check, scored by code.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Polyrhythmic grids and gravitational fields', pp. 173-176; Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a compositional determinant', pp. 235-237
+
+### HISTORY.15 Indian classical music (2 h 45 min)
+
+Rag, drone and the instruments that carry them; tal is taught in RHYTHM.10.
+
+*Interactive:* A tanpura drone with a raga-like scale keyboard above it. The learner tunes the drone, plays a scale over it and watches glides drawn as curves; code checks the drone tuning and shows each note's distance from Sa in cents.
+
+- **HISTORY.15.01 A rag performance** (10 min) — A North Indian rag performance often starts slowly over a tanpura drone, stressing Sa; the melody glides and swoops more than it steps.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-ABX: read the account and hear a slow opening over a drone; mark where Sa is stressed; the app shows the source.  
+  *Sources:* Clayton 2000, '1.1 A rag performance', pp. 1-3
+- **HISTORY.15.02 The tanpura** (10 min) — The tanpura is a four-string drone instrument; a thread under the strings makes them buzz against the bridge.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: hear a tanpura with and without the buzz and see the extra partials; code labels them.  
+  *Sources:* Fletcher and Rossing 1991, §9.14 'Other Plucked String Instruments', pp. 230-232
+- **HISTORY.15.03 Sa, Pa and the drone** (15 min, then about 10 minutes a day until it passes) — Sa, Pa and sometimes Ni sound through the drone, which makes a dense cloud of harmonics that the melody grows from.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-RACK + C-PIANO: tune a drone to Sa and Pa and play Sa over it; code checks the drone's tuning.  
+  *Sources:* Clayton 2000, '1.1 A rag performance', pp. 1-3
+- **HISTORY.15.04 Rag: more than a scale** (10 min) — A rag, like a maqam, is more than a set of notes: it has characteristic phrases, ornaments and rules for use.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-QUIZ: sort statements into 'true of a scale' and 'true of a rag'; code checks against the sources.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Diatonic Modes', p. 678; Clayton 2000, '1.1 A rag performance', pp. 1-3
+- **HISTORY.15.05 Melody as gesture** (10 min) — In rag music melody is heard as a sequence of glides and gestures, not just a line of pitches.  
+  *First:* HISTORY.15.01. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-VOICE: sing or hum a glide from Sa to Pa; code draws your pitch curve and measures the glide.  
+  *Sources:* Clayton 2000, '1.1 A rag performance', pp. 1-3
+- **HISTORY.15.06 The sitar** (10 min) — The sitar has main strings and eleven sympathetic strings tuned to the rag's notes; its high curved frets allow bends and glides.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: hear a note with and without sympathetic strings; code shows the added ringing partials.  
+  *Sources:* Fletcher and Rossing 1991, §9.14 'Other Plucked String Instruments', pp. 230-232
+- **HISTORY.15.07 Drums with harmonic overtones** (10 min) — Raman and Kumar showed in 1920 that the loaded drumhead of an Indian drum gives harmonic overtones, unlike most drums.  
+  *First:* MODEL.6. *Does:* read. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-QUIZ: compare a tabla spectrum with a tom spectrum and mark the harmonic one; code checks.  
+  *Sources:* Raman and Kumar 1920, 'Musical Drums with Harmonic Overtones', Nature, p. 500; Fletcher and Rossing 1991, §18.14 'Indian Drums', pp. 520-525
+- **HISTORY.15.08 An old system of rhythm** (10 min) — One author dates the Indian tal, a pattern of hand claps, from about 2000 BC and calls it perhaps the earliest systematic rhythm theory.  
+  *First:* RHYTHM.10.01. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: read the claim, see who makes it and say what kind of evidence would confirm it; code checks the answers.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144
+- **HISTORY.15.09 Alap: before the beat** (15 min) — A rag performance can open with an unmetred alap, then a pulsed jor, before the drum and tal come in.  
+  *First:* RHYTHM.10.18. *Does:* read. *Status:* sourced  
+  *Interaction:* C-ARRANGE: mark alap, jor and the metred section on a performance's timeline; code checks the marks.  
+  *Sources:* Clayton 2000, '7.2 Alap and jor', pp. 95-106
+- **HISTORY.15.10 Getting faster through a performance** (20 min, then about 10 minutes a day until it passes) — Rag performances often speed up from section to section, building intensity toward the end.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-TAP + C-ARRANGE: tap the beat at three points in a performance; code plots the tempo curve.  
+  *Sources:* Clayton 2000, '7.3.2 Acceleration', pp. 108-111
+- **HISTORY.15.11 A drone and a rag-like scale** (20 min, then about 10 minutes a day until it passes) — Build a drone, choose a seven-note scale with a clear Sa and Pa, and improvise slowly with glides, naming it as rag-like, not as a real rag.  
+  *First:* HISTORY.15.03, HISTORY.15.05. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RACK + C-PIANO: play a slow line over your drone; code checks the scale and the drone tuning; the learner judges the mood.  
+  *Sources:* Clayton 2000, '1.1 A rag performance', pp. 1-3; No document in the folder covers this yet
+- **HISTORY.15.12 Karnatak music in the south** (10 min) — South India has its own classical tradition, with its own ragas, talas and instruments.  
+  *First:* RHYTHM.11.09. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE + C-READ: pin Karnatak and Hindustani music on the map; code checks the regions.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.15.13 Checkpoint: Indian classical music** (15 min) — Explain drone, rag and the instruments, and tune a drone.  
+  *First:* HISTORY.15.01, HISTORY.15.02, HISTORY.15.07. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-RACK: mixed questions and a drone check, scored by code.  
+  *Sources:* Clayton 2000, '1.1 A rag performance', pp. 1-3; Fletcher and Rossing 1991, §9.14 'Other Plucked String Instruments', pp. 230-232; Raman and Kumar 1920, 'Musical Drums with Harmonic Overtones', Nature, p. 500
+
+### HISTORY.16 Indonesian gamelan (2 h 5 min)
+
+Bronze metallophones with inharmonic partials, paired tuning that beats, and parts that lock together.
+
+*Interactive:* A gamelan bench: bars drawn with their measured partials, a pair of instruments that can be detuned against each other, and a gong cycle. The learner builds an inharmonic bell, sets the beat rate between a pair, and places gong strokes; code checks partial ratios, beat rate and cycle positions.
+
+- **HISTORY.16.01 What a gamelan is** (10 min) — Gamelan is the word for an Indonesian ensemble; its main melodic instruments are bronze bars over bamboo resonators, and its drummer sets the tempo.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-TIMELINE: pin Java and Bali on the map and match instruments to roles; code checks the matches.  
+  *Sources:* Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553; Fletcher and Rossing 1991, §18.16 'Indonesian Drums', pp. 527-528
+- **HISTORY.16.02 Inharmonic bars** (10 min) — The partials of a measured jegogan bar sit at about 2.7, 5.2, 8.4 and 12.2 times the lowest, not at whole-number multiples.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: compare a jegogan bar's partials with a string's; code labels the ratios.  
+  *Sources:* Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553
+- **HISTORY.16.03 Slendro and pelog** (10 min, then about 10 minutes a day until it passes) — Balinese and Javanese tuning systems such as slendro and pelog are modes in their own right, not versions of Western scales.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-PIANO + C-READ: hear a slendro-type tuning against the nearest 12-note notes; code shows the cents gaps.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Diatonic Modes', p. 678; Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553
+- **HISTORY.16.04 Paired tuning that beats** (20 min) — Gamelan instruments are often played in pairs, one tuned a little sharp, so that their notes beat.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-RACK + C-ABX: detune a pair of bells and match a target beat rate; code measures the beat rate.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203
+- **HISTORY.16.05 Gong cycles** (10 min) — Gongs of different sizes mark points in a repeating cycle, nesting shorter cycles in longer ones.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-GRID: mark a 16-beat cycle with a big gong at the end and smaller gongs inside; code checks the positions.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.16.06 Interlocking figuration** (10 min) — Two players split a fast line, each playing the notes the other leaves out.  
+  *First:* HISTORY.14.05. *Does:* lab. *Status:* needs-source  
+  *Interaction:* C-ROLL: split a 16th-note line between two parts; code checks they never overlap and never leave a gap.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.16.07 Build a gamelan-like inharmonic bell** (20 min) — Use additive or FM synthesis to set partials at the measured bar ratios, with fast-decaying upper partials.  
+  *First:* HISTORY.16.02, MODEL.5.06. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-RACK + C-MATCH: set partial ratios and decays to match a target bar; code measures how close the spectrum is.  
+  *Sources:* Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553
+- **HISTORY.16.08 Shimmer from a detuned pair** (20 min) — Layer two of your bells, one slightly sharp, and set the beat rate to suit a track's tempo.  
+  *First:* HISTORY.16.04, HISTORY.16.07. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RACK + C-METER: tune the pair so the beat rate equals a note value at the track tempo; code checks the rate.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203
+- **HISTORY.16.09 Checkpoint: gamelan** (15 min) — Explain inharmonic bars and paired tuning, and build a bell.  
+  *First:* HISTORY.16.02, HISTORY.16.04. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-MATCH: mixed questions and a sound-match check, scored by code.  
+  *Sources:* Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553; Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203
+
+### HISTORY.17 The Middle East, Central Asia and East Asia (2 h 30 min)
+
+Maqam and microtones, the oud, Chinese bells and five-note scales, and Japanese instruments.
+
+*Interactive:* A tuning wheel that shows any scale in cents against the 12-note grid, plus an instrument shelf of oud, koto, shakuhachi, taiko and Chinese bells with their measured spectra. The learner tunes a scale and hears each instrument; code checks cents values and labels partials.
+
+- **HISTORY.17.01 Maqam: a mode with a path** (10 min) — Arabic maqam and Turkish makam, like rag, are modes with characteristic phrases and rules, not just scales.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-QUIZ: say which features belong to a maqam and which to a bare scale; code checks.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Diatonic Modes', p. 678; No document in the folder covers this yet
+- **HISTORY.17.02 Notes between the keys** (20 min, then about 10 minutes a day until it passes) — Some maqam intervals fall between the 12 piano notes, such as a third between minor and major.  
+  *First:* THEORY.13.11. *Does:* synth. *Status:* needs-source  
+  *Interaction:* C-RACK + C-PIANO: retune one note by 50 cents and play a phrase; code checks the tuning.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.17.03 The oud** (10 min) — The oud of the Arab world shares an ancestor with the European lute.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-SPECTRUM: hear an oud note and see its spectrum; the app shows the source.  
+  *Sources:* Fletcher and Rossing 1991, §9.14 'Other Plucked String Instruments', pp. 230-232
+- **HISTORY.17.04 Arabic rhythm cycles** (10 min) — Arabic music names rhythmic cycles of low and high strokes, taught in RHYTHM.11.  
+  *First:* RHYTHM.11.10. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-GRID: load a named cycle and play along; code scores timing.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.17.05 Chinese two-tone bells** (20 min) — A set of 65 bronze bells found in 1978 in the tomb of Marquis Yi gives two strike notes per bell, most often about a minor third apart.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-ABX: strike a modelled bell at its two points and name the interval; code checks.  
+  *Sources:* Fletcher and Rossing 1991, §21.13 'Ancient Chinese Two-Tone Bells', pp. 600-601
+- **HISTORY.17.06 Five notes and five elements** (10 min) — An ancient Chinese text compared the five tones of the old Chinese scale with five elements; such number ideas were common in old music theory.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: read the card and answer two questions; code scores them.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203
+- **HISTORY.17.07 The pentatonic around the world** (15 min, then about 10 minutes a day until it passes) — The five-note pentatonic is found across the globe; Chen Yi's percussion concerto sets a pentatonic tune against atonal brass.  
+  *First:* THEORY.14.09. *Does:* piano. *Status:* sourced  
+  *Interaction:* C-PIANO: play the five pentatonic rotations; code checks the notes.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Collections', pp. 681-682
+- **HISTORY.17.08 The koto** (10 min) — The Japanese koto is a long zither with 13 silk strings over high movable bridges; the source calls it a close relative of the Chinese ch'in.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: hear a koto note and see its decay; code labels the partials.  
+  *Sources:* Fletcher and Rossing 1991, §11.1 'The Koto', pp. 287-289
+- **HISTORY.17.09 The shakuhachi** (20 min) — The shakuhachi is an end-blown bamboo flute with five finger holes, suited to Japanese pentatonic music; lip and blowing changes and forked fingerings give the other notes their own colour.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-ABX: compare a plain-fingered and a lip-bent shakuhachi note; code shows the pitch and spectrum differences.  
+  *Sources:* Fletcher and Rossing 1991, §16.7 'Simple Flute-Type Instruments', pp. 448-449
+- **HISTORY.17.10 Taiko** (10 min) — The large o-daiko is struck with padded beaters and its modes are not harmonic, so its pitch is indefinite.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: compare an o-daiko with a tabla; code labels which is harmonic.  
+  *Sources:* Fletcher and Rossing 1991, §18.15 'Japanese Drums', pp. 525-527
+- **HISTORY.17.11 Checkpoint: Middle East and East Asia** (15 min) — Explain maqam and the instruments, and tune a scale in cents.  
+  *First:* HISTORY.17.01, HISTORY.17.05, HISTORY.17.08. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-QUIZ: mixed questions, scored by code.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Diatonic Modes', p. 678; Fletcher and Rossing 1991, §21.13 'Ancient Chinese Two-Tone Bells', pp. 600-601; Fletcher and Rossing 1991, §11.1 'The Koto', pp. 287-289
+
+### HISTORY.18 Folk and drone traditions worldwide (1 h 40 min)
+
+Drones, heterophony, uneven bars and overtone singing: folk ideas a producer can use.
+
+*Interactive:* A drone-and-chanter rack with a heterophony panel. The learner builds a drone with a melody above it and then several slightly different copies of one tune; code checks the drone tuning and shows where the copies differ.
+
+- **HISTORY.18.01 Drone plus melody: the bagpipe** (20 min) — A Highland bagpipe has three drone pipes and a melody chanter, yet listeners usually hear one instrument.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-RACK + C-ABX: build a drone and chanter patch and say whether you hear one source or several; the app records the answer and shows the source.  
+  *Sources:* Huron 2016, Voice Leading, 'Hierarchical Streams', pp. 163-164
+- **HISTORY.18.02 The didjeridu** (15 min) — The didjeridu is a hollowed tree trunk 1 to 2 m long; its drone sits near 60 Hz and is played rhythmically.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-RACK: look at a didjeridu drone, then make a 60 Hz rhythmic drone on the synth; code checks the fundamental.  
+  *Sources:* Fletcher and Rossing 1991, §14.1 'Historical Development of Brass Instruments', p. 365
+- **HISTORY.18.03 Heterophony** (10 min) — Heterophony is several players performing different versions of one line at once; it is rare in Western music.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ROLL: make three slightly different copies of one tune and play them together; code shows where they differ.  
+  *Sources:* Huron 2016, Voice Leading, 'Types of Part-Writing', p. 103
+- **HISTORY.18.04 Uneven bars in folk dance** (15 min, then about 10 minutes a day until it passes) — Balkan folk music uses bars with a prime number of pulses, grouped into long and short beats.  
+  *First:* RHYTHM.11.04. *Does:* lab. *Status:* needs-source  
+  *Interaction:* C-GRID + C-TAP: tap a 7-pulse bar grouped 2+2+3; code scores timing.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.18.05 Overtone singing** (15 min) — In throat and overtone singing one singer holds a drone and picks out single harmonics above it as a melody.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* needs-source  
+  *Interaction:* C-VOICE + C-SPECTRUM: hum a low note and try to boost one harmonic; code shows which harmonic is strongest.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.18.06 Collecting folk song** (10 min) — Recording machines let collectors save folk music, and also changed what was kept.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE: place early field recording on the line; code checks the order.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.18.07 Checkpoint: folk and drone** (15 min) — Explain drone, heterophony and uneven bars, and build a drone patch.  
+  *First:* HISTORY.18.01, HISTORY.18.03. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-RACK: mixed questions and a patch check, scored by code.  
+  *Sources:* Huron 2016, Voice Leading, 'Hierarchical Streams', pp. 163-164; Huron 2016, Voice Leading, 'Types of Part-Writing', p. 103
+
+### HISTORY.19 A history of recording technology (2 h)
+
+From cylinders and discs through radio, the loudspeaker and tape to sampling: how recording changed what music is.
+
+*Interactive:* A media bench: the same clip played through a modelled cylinder, a 78, a radio, tape and a digital file, with a spectrum below. A timeline holds each machine. The learner places them and hears the bandwidth and noise change; code checks dates and shows the measured bandwidth.
+
+- **HISTORY.19.01 Cylinders and discs** (10 min) — Edison's cylinders and Berliner's discs were the first formats for selling recorded music; at first they only captured performances.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE: place the cylinder and the disc; code checks the order.  
+  *Sources:* Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Electronic Music in the Twentieth Century', p. 3
+- **HISTORY.19.02 Sound without a visible source** (10 min) — Records and radio brought acousmatic listening, hearing without seeing the source, into the home.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: read the card and answer two questions; code scores them.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 1, 'The situation of electronic music', pp. 3-7
+- **HISTORY.19.03 The Telharmonium, 1906** (10 min) — Cahill's Telharmonium (1906) mixed many sine waves electrically and offered 36 keys per octave.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE + C-RACK: place it on the line and add sines to hear what summing does; code checks the date.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and the early history of electronic music', pp. 204-206; Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373
+- **HISTORY.19.04 Theremin, Ondes Martenot, Trautonium** (10 min) — The theremin gave continuous pitch, the Ondes Martenot (1928) added a ribbon to a keyboard, and the Trautonium (1934) made subharmonics.  
+  *First:* METHODS.8.02. *Does:* read. *Status:* sourced  
+  *Interaction:* C-RACK: play a glide, then add subharmonics at 1/2, 1/3, 1/4 of a note; code checks the frequencies.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and the early history of electronic music', pp. 204-206
+- **HISTORY.19.05 The loudspeaker** (10 min) — The loudspeaker of the 1920s let sound be projected anywhere, but composers only used it as art from the 1950s.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* sourced  
+  *Interaction:* C-TIMELINE: place the loudspeaker and the first spatial electronic works; code checks the dates.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in electronic music', pp. 242-243
+- **HISTORY.19.06 Recording on tape** (10 min) — Tape could be cut, spliced, reversed and changed in speed; this opened tape music in Paris and New York.  
+  *First:* HISTORY.7.09. *Does:* read. *Status:* sourced  
+  *Interaction:* C-STUDIO: reverse, splice and vary the speed of a clip; code checks each edit.  
+  *Sources:* Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Tape-Based Composition', p. 5; Roads 2015, Composing Electronic Music, ch. 4, 'Tools, materials, and organization intertwine: case in point, the liberation of time', p. 71
+- **HISTORY.19.07 Tape-replay keyboards and early samplers** (10 min) — Keyboards that played tapes came before digital samplers, which arrived from 1979; this story is told in GENRE.  
+  *First:* GENRE.2.01. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE: link tape keyboards to samplers in GENRE.2; code checks the links.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.19.08 Record lengths shaped songs** (15 min) — The playing time of each format, from early discs to the LP and the 12-inch single, shaped how long pieces were.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE + C-ARRANGE: place formats with their lengths and fit a track to each; code checks the fit.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.19.09 Hear the old media** (20 min) — Play one clip through modelled cylinder, 78, tape and digital chains and hear how bandwidth and noise change.  
+  *First:* nothing (a place to start). *Does:* lab. *Status:* needs-source  
+  *Interaction:* C-ABX + C-SPECTRUM: put four versions in date order by ear; code checks the order and shows each bandwidth.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.19.10 Checkpoint: recording technology** (15 min) — Place the machines in time and explain what each one made possible.  
+  *First:* HISTORY.19.01, HISTORY.19.03, HISTORY.19.06. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-TIMELINE: mixed questions and a timeline check, scored by code.  
+  *Sources:* Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Electronic Music in the Twentieth Century', p. 3; Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and the early history of electronic music', pp. 204-206; Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373
+
+### HISTORY.20 Projects across the traditions (7 h 30 min)
+
+Longer pieces that take one idea from outside electronic music and use it in a track, with honest credit.
+
+*Interactive:* Project briefs with checklists. Code checks what it can (tempo, loop lengths, tuning, the presence of a credits note with sources); the learner judges the music and writes what was borrowed and from where.
+
+- **HISTORY.20.01 Write the credits first** (90 min) — Before borrowing, write down the tradition, the idea, the people and recordings it comes from and the sources you read.  
+  *First:* HISTORY.1.07. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT: fill a credits card; code checks every field is filled and each claim has a source.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.20.02 A ground-bass breakbeat track** (60 min) — Build a track on a repeating Baroque-style ground under a breakbeat, varying the parts above it.  
+  *First:* HISTORY.4.05. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-STUDIO: code checks that the ground repeats exactly and that at least four variations occur; the learner judges the result.  
+  *Sources:* Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 263-267
+- **HISTORY.20.03 Phase music for the dance floor** (60 min) — Build a track where two copies of a loop drift out of phase over a steady kick.  
+  *First:* HISTORY.8.03. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-STUDIO: code checks the offsets and the kick; the learner judges the groove.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156
+- **HISTORY.20.04 A gamelan-tuned downtempo sketch** (60 min) — Write a psydub or downtempo sketch whose lead and pads use your inharmonic bells and a beating pair.  
+  *First:* HISTORY.16.08. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-STUDIO: code checks the bell partial ratios and beat rate; the learner judges the mix.  
+  *Sources:* Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553; Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203
+- **HISTORY.20.05 A clave or tal under glitch-hop** (60 min) — Run a clave or a tal cycle under a glitch-hop beat and mark where it lines up with the bar.  
+  *First:* HISTORY.13.03, RHYTHM.10.01. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-PROJECT + C-GRID: code checks the cycle lengths and marks the coincidences; the learner judges the feel.  
+  *Sources:* No document in the folder covers this yet
+- **HISTORY.20.06 Capstone: a track built on a borrowed idea** (120 min) — Finish a track built on one idea from outside electronic music, with a credits note naming the tradition, the people and the sources.  
+  *First:* HISTORY.20.01. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: brief and checklist; code checks length, loudness, clipping and that the credits note is complete; the learner judges the music.  
+  *Sources:* Roads 2015, Composing Electronic Music, ch. 1, 'Commonalities between electronic music and traditional music', pp. 7-9
+
+**Gaps in HISTORY:**
+
+- Western art music (HISTORY.2-7): a survey history would fill the many needs-source lessons and check the dates taken from theory and composition books; Burkholder, Grout and Palisca, 'A History of Western Music', or Taruskin, 'The Oxford History of Western Music'.
+- 20th-century music, minimalism and experimental music (HISTORY.6-8): Ross, 'The Rest Is Noise'; Nyman, 'Experimental Music: Cage and Beyond' (Riley, Reich, Glass, Cage); Toop, 'Ocean of Sound' (drone and ambient threads).
+- Electronic and tape history behind HISTORY.7 and HISTORY.19: Holmes, 'Electronic and Experimental Music'; Chadabe, 'Electric Sound'.
+- Blues, gospel and jazz (HISTORY.9-10): Gioia, 'The History of Jazz' for New Orleans to fusion; nothing in the folder covers gospel, free jazz or the big-band era.
+- Soul, R&B, rock and the studio era (HISTORY.11): Milner, 'Perfecting Sound Forever' for the studio as instrument and multitrack practice.
+- Jamaica (HISTORY.12): Veal, 'Dub' for sound systems, ska, rocksteady, reggae and riddims; Snoman's short account is a production manual's view and needs checking.
+- Latin America, the Caribbean and Africa (HISTORY.13-14): Titon (ed.), 'Worlds of Music' for clave, son, samba and West African timelines; Agawu, 'The African Imagination in Music' for timelines, polyrhythm and the debate around them; nothing in the folder covers clave, highlife or Afrobeat.
+- Indian, Indonesian, Middle Eastern and East Asian music (HISTORY.15-17): Wade, 'Thinking Musically' and Titon (ed.), 'Worlds of Music' for rag, maqam, gamelan cycles and interlocking parts; Clayton covers North Indian performance and time but not rag theory in depth.
+- Folk and drone traditions (HISTORY.18) and how recording shaped music (HISTORY.19): Katz, 'Capturing Sound' for record lengths, field recording and the effect of recording on performance; Milner, 'Perfecting Sound Forever'.
+- How to listen and how histories are written (HISTORY.1): Wade, 'Thinking Musically' and Titon (ed.), 'Worlds of Music' on whose music gets studied and how.
 
 ## BUSINESS · Releasing and working with others
 

@@ -4,11 +4,12 @@ The working list for the owner and the assistant. Tick a box when a thing is don
 (https://claude.ai/artifact/7sHF6r2vvBuxa8DSkcfcPz); keep the two in step. `docs/HANDOFF.md` has the background.
 
 ## The syllabus (10 Dec 2026)
-- [x] Full syllabus in `docs/syllabus/`: 5,129 lessons in 25 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
-- [x] Time estimate on every lesson (`minutes`, from `estimate.py`): about 1,601 hours for one pass; owner to correct any that feel wrong
+- [x] Full syllabus in `docs/syllabus/`: 5,811 lessons in 28 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
+- [x] Time estimate on every lesson (`minutes`, from `estimate.py`): about 1,842 hours for one pass; owner to correct any that feel wrong
 - [x] Compared with Berklee's two electronic music degrees (`docs/syllabus/BERKLEE_COMPARISON.md`): 14 things we could add (modular, MIDI, code-built tools, sound for picture, recording, vocals, live performance, three genres, capstone, career...), and what only a college can give
 - [x] Added from the Berklee review (11 Dec 2026, owner's picks): VOCAL track (vocal production, 6 units, 46 lessons), trap (GENRE.16 history, STUDIO.18 studio), DESIGN.13 ambient textures and soundscapes, PIANO.18 the MIDI keyboard as a controller
-- [ ] Owner: decide on the rest: an AI-tools unit, a music-and-the-mind unit (needs the brain-claims rule relaxed to "only what a study measured, with the source"), a scoring course, a game-audio course (PROC.9 exists), a DSP/modular-patching track; sound for picture and live performance were declined for now
+- [x] Added 11 Dec (owner's request): VOCAL deepened to 199 lessons (expert level), M4L Max for Live course (164), DSP patching track (172), HISTORY music beyond electronic (193); checked reading list in docs/syllabus/READING_LIST.md
+- [ ] Owner: decide on the rest: an AI-tools unit, a music-and-the-mind unit (needs the brain-claims rule relaxed to "only what a study measured, with the source"), a scoring course, a game-audio course (PROC.9 exists); sound for picture and live performance were declined for now
 - [ ] Literature: a trap history text (GENRE.16 and STUDIO.18 are unsourced) and a vocal-production book
 - [ ] Owner and assistant go through it track by track (cut, merge, reorder) before building from it
 - [ ] Owner: download the Serum presets for the 74 DECON recipes (kept private)

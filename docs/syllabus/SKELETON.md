@@ -186,3 +186,17 @@ BUSINESS.4 Working with other people
 
 ## Units added 11 Dec 2026
 DESIGN.13 Ambient textures and soundscapes · PIANO.18 Your MIDI keyboard as a controller · GENRE.16 Trap · STUDIO.18 Trap
+
+## Tracks added 11 Dec 2026 (owner's request)
+
+### DSP — DSP: building sound from blocks
+DSP.1 The patcher: blocks, cables and signals · DSP.2 Numbers that make sound: the phasor and its children · DSP.3 Shaping the wave with maths · DSP.4 Phase tricks: bending the ramp · DSP.5 Modulation from blocks · DSP.6 Delays as building blocks · DSP.7 Filters from scratch · DSP.8 Dynamics from blocks · DSP.9 Space: reverbs from blocks · DSP.10 Pitch and time · DSP.11 Spectral: working on the frequencies · DSP.12 Physical models from blocks · DSP.13 Chaos and feedback as sound design · DSP.14 Voices, polyphony and performance · DSP.15 Bass-music patches from blocks · DSP.16 Translating patches to other environments · DSP.17 Projects and capstones
+
+### M4L — Max for Live: building your own devices (done in Live Suite)
+M4L.1 Getting started with Max for Live · M4L.2 Max messages: Pd ideas in Max · M4L.3 MIDI devices · M4L.4 MSP: audio in Max · M4L.5 Building instruments · M4L.6 Interface and parameters · M4L.7 Modulators · M4L.8 The Live API · M4L.9 JavaScript in Max · M4L.10 gen~: one sample at a time · M4L.11 Polishing and sharing · M4L.12 Projects and capstones
+
+### HISTORY — Music history beyond electronic music
+HISTORY.1 How to listen historically · HISTORY.2 Medieval chant and early polyphony · HISTORY.3 The Renaissance · HISTORY.4 The Baroque · HISTORY.5 Classical and Romantic · HISTORY.6 The 20th century I: colour and rhythm · HISTORY.7 The 20th century II: systems, noise and chance · HISTORY.8 Minimalism, drones and spectralism · HISTORY.9 Blues and gospel · HISTORY.10 Jazz · HISTORY.11 Soul, R&B, rock and the studio era · HISTORY.12 Jamaica: ska, rocksteady and reggae · HISTORY.13 Latin America and the Caribbean · HISTORY.14 West and Central Africa, and Afrobeat · HISTORY.15 Indian classical music · HISTORY.16 Indonesian gamelan · HISTORY.17 The Middle East, Central Asia and East Asia · HISTORY.18 Folk and drone traditions worldwide · HISTORY.19 A history of recording technology · HISTORY.20 Projects across the traditions
+
+### VOCAL units added 11 Dec 2026
+VOCAL.7 The voice as a sound source · VOCAL.8 Recording in depth · VOCAL.9 Editing like a pro · VOCAL.10 Tuning in depth · VOCAL.11 Dynamics in depth · VOCAL.12 Tone in depth · VOCAL.13 Space in depth · VOCAL.14 Stacks and backing vocals · VOCAL.15 Sound-design vocals · VOCAL.16 Genre vocal sounds · VOCAL.17 Ear training for vocals · VOCAL.18 Referencing, translation and the master · VOCAL.19 Mastery

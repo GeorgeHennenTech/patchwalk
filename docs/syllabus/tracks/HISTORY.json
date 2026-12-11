@@ -1,0 +1,2997 @@
+{
+ "track": "HISTORY",
+ "title": "Music history beyond electronic music",
+ "summary": "A producer's history of the world's music outside electronic dance music: what each tradition offers in rhythm, harmony, timbre, form, technology and ideas, with hands-on lessons that bring each idea into the DAW, the synth or the keys.",
+ "units": [
+  {
+   "id": "HISTORY.1",
+   "title": "How to listen historically",
+   "summary": "What a producer's history of music is for, how such histories are written, and whose music they leave out.",
+   "interactive": "A listening log beside a world map and a timeline. The learner pins each piece they hear to a place and a date, tags what it offers a producer (rhythm, harmony, timbre, form, technology, idea) and names the source for each tag; code checks that every tag has a source and flags tags that rest only on the learner's guess.",
+   "lessons": [
+    {
+     "id": "HISTORY.1.01",
+     "title": "Why a producer needs music history",
+     "teaches": "Electronic music inherits centuries of musical thinking, and any tradition's scales, rhythms and forms are open to it. This track looks at each tradition for what a producer can hear and use.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 1, 'Commonalities between electronic music and traditional music', pp. 7-9"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the card on what electronic music shares with older music, then sort ten statements into 'shared with older music' and 'new with the medium'; code checks against the card.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.1.02",
+     "title": "Whose histories get told",
+     "teaches": "Music teaching has long centred one narrow European practice, and 20th-century Western art music often flattened other modal systems; histories are choices, not the whole story.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Huron 2016, Voice Leading, 'Scene Setting', 'Why the Baroque Canon?', pp. 179-183",
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', p. 678"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: read two short cards and say which traditions each source admits it leaves out; code checks the answers against the cards.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.1.03",
+     "title": "Three ways music is kept: memory, notation, recording",
+     "teaches": "Some music lives in players' memories, some on paper, some on records; each way keeps different things and loses others.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144",
+      "Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Electronic Music in the Twentieth Century', p. 3"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: place oral teaching, rhythmic notation and the first recordings on one line; code checks the dates the sources give.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.1.04",
+     "title": "Reading dates and claims with care",
+     "teaches": "Tell a source that measured or witnessed something from one that repeats a story, and note when sources disagree about a date or a first.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: sort ten claims about 'the first' record, instrument or style into 'source shows evidence' and 'source repeats a story'; code scores against tags written from the cited texts.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.1.05",
+     "title": "Words that travel badly",
+     "teaches": "Labels like 'exotic', 'primitive' and 'world music' carry old judgements; this course names traditions by place, people and their own terms.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Analyzing with Modes, Scales, and Collections', p. 693",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: rewrite five loaded descriptions in plain terms; code checks that the listed loaded words are gone and the tradition's own term is used.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.1.06",
+     "title": "Listen like a historian",
+     "teaches": "Keep a listening log: what you hear, when and where it was made, what a producer could take from it, and where you read that.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Listen and learn', pp. 370-372"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-READ: log three pieces with place, date, one usable idea and a source; code checks that every field is filled and each date has a source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.1.07",
+     "title": "Borrowing, quoting and credit",
+     "teaches": "Sampling a record, quoting a tune and taking a rhythm from another tradition are different acts; each needs a different kind of credit or clearance.",
+     "does": "read",
+     "requires": [
+      "SAMPLE.7.05"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-QUIZ: sort six borrowing cases into 'needs clearance', 'needs credit' and 'free to use with thanks'; code checks against the course's rules, and says plainly that the law part comes from SAMPLE.7.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.1.08",
+     "title": "Checkpoint: how histories are made",
+     "teaches": "Show that you can tell a sourced claim from a story and name what a tradition offers a producer.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.1.02",
+      "HISTORY.1.04",
+      "HISTORY.1.06"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 1, 'Commonalities between electronic music and traditional music', pp. 7-9",
+      "Huron 2016, Voice Leading, 'Scene Setting', 'Why the Baroque Canon?', pp. 179-183"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: mixed questions from the unit, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.2",
+   "title": "Medieval chant and early polyphony",
+   "summary": "Single-line chant, the church modes, the first added voices and the arrival of written rhythm.",
+   "interactive": "A mode wheel and a drone. The learner picks a church mode, hears its final held as a drone and plays a line over it on the keys; code shows final, tenor and range, and checks that the line stays in the mode. A second panel adds a voice above the chant so the learner hears early polyphony being built one voice at a time.",
+   "lessons": [
+    {
+     "id": "HISTORY.2.01",
+     "title": "Chant: one line, sung",
+     "teaches": "Medieval church chant is a single unaccompanied melody; its pitch world was organised into modes.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-675",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-ABX: read the card, then tell one line from two lines by ear; code scores the answers.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.2.02",
+     "title": "The church modes: final, tenor and range",
+     "teaches": "Each church mode is defined by its white-note collection, its final, a tenor and a range; authentic and plagal versions differ in range.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-675"
+     ],
+     "status": "sourced",
+     "interaction": "C-STAFF + C-QUIZ: match each mode to its final and tenor on the staff; code checks against the source's table.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.2.03",
+     "title": "Play the modes over a drone",
+     "teaches": "Hear Dorian, Phrygian, Lydian and Mixolydian by playing each over its final held as a drone.",
+     "does": "piano",
+     "requires": [
+      "THEORY.3"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-675"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO: play each mode up and down over a drone of its final; code scores the notes and shows which ones give each mode its colour.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.2.04",
+     "title": "The first added voice",
+     "teaches": "Early polyphony added a second voice to chant, at first moving with it or holding a drone under it.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ + C-ABX: hear a chant alone, with a held drone and with a parallel voice; say which is which; code scores the answers.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.2.05",
+     "title": "Notre Dame polyphony and the long view",
+     "teaches": "The polyphony of the Notre Dame school is one of many part-writing practices with its own rules, not a rough draft of later music.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Huron 2016, Voice Leading, 'Scene Setting', 'Why the Baroque Canon?', pp. 179-183",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: place Notre Dame polyphony, Renaissance and Baroque part-writing on the line; code checks the order against the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.2.06",
+     "title": "Writing rhythm down",
+     "teaches": "In the 13th century rhythmic notation had only two durations, long and short; more values came in the late 14th century, as did notated tempi in the Ars Nova.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: put the two-value system, the Ars Nova and the first mechanical clocks in order; code checks against the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.2.07",
+     "title": "Repeating rhythm cycles in medieval music",
+     "teaches": "Some 14th-century pieces repeat a fixed rhythm pattern against a repeating pitch pattern of a different length, a loop idea centuries old.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: set a 5-step rhythm against a 7-note pitch cycle and count how many steps pass before they line up; code checks the count.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.2.08",
+     "title": "A modal line over a drone in the DAW",
+     "teaches": "Write a slow modal melody over a sustained final and hear how a drone and one line can carry a whole piece.",
+     "does": "daw",
+     "requires": [
+      "HISTORY.2.03"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-675"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL + C-STUDIO: write eight bars in a chosen mode over a held final; code checks that every note is in the mode and the line ends on the final.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.2.09",
+     "title": "Checkpoint: modes and early polyphony",
+     "teaches": "Name the mode by ear and on the staff, and place the unit's milestones in order.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.2.02",
+      "HISTORY.2.06"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', pp. 673-675",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-TIMELINE: name modes by ear and order the dates; scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.3",
+   "title": "The Renaissance",
+   "summary": "Imitative vocal polyphony and the first music to use space on purpose.",
+   "interactive": "A score lane with voices entering one after another, panned across the stereo field. The learner moves voices in time and space and hears imitation and divided choirs; code checks entry spacing and shows how far apart the groups sit.",
+   "lessons": [
+    {
+     "id": "HISTORY.3.01",
+     "title": "Imitation: voices entering in turn",
+     "teaches": "In 16th-century choral music two or more parts often enter one after another with the same melody; this is a forerunner of the fugue.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', p. 248"
+     ],
+     "status": "sourced",
+     "interaction": "C-STAFF + C-ABX: see and hear a point of imitation; mark where each voice enters; code checks the entries.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.3.02",
+     "title": "Palestrina's style as a teaching model",
+     "teaches": "Writing in the manner of 16th-century choral music, especially Palestrina's, has long been a core exercise in theory teaching.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', p. 248"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the card and answer three questions; scored by code.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.3.03",
+     "title": "Melodic habits in 16th-century style",
+     "teaches": "Steps and small leaps are common; rising minor sixths appear often, descending sixths almost never, and sevenths and tritones are avoided.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', pp. 250-254"
+     ],
+     "status": "sourced",
+     "interaction": "C-STAFF: mark the forbidden leaps in four short lines; code checks each mark against the rules.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.3.04",
+     "title": "Renaissance and Baroque rules differ",
+     "teaches": "Rules for part-writing changed between periods; for example, Renaissance practice was far more relaxed about voices crossing than Baroque practice.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Huron 2016, Voice Leading, 'Scene Setting', 'Why the Baroque Canon?', p. 180"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: say which period each of five rules belongs to; code checks against the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.3.05",
+     "title": "Space as composition: Venice",
+     "teaches": "The earliest published works that use space as part of the music date from the 1500s, with separated organs and choirs at St Mark's in Venice.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-READ: place the Venice works on the timeline and pin them on a map; code checks date and place.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.3.06",
+     "title": "Antiphony in the stereo field",
+     "teaches": "Split a short call-and-answer between two groups panned left and right, as divided choirs did in a building.",
+     "does": "daw",
+     "requires": [
+      "HISTORY.3.05"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO + C-MIXER: pan two groups apart and alternate phrases; code checks the panning and that phrases alternate.",
+     "minutes": 25
+    },
+    {
+     "id": "HISTORY.3.07",
+     "title": "Checkpoint: the Renaissance",
+     "teaches": "Spot imitation by ear, apply two melodic rules and explain the Venice spatial works.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.3.01",
+      "HISTORY.3.03",
+      "HISTORY.3.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', p. 248",
+      "Gotham et al 2022, Open Music Theory, '16th-Century Contrapuntal Style', pp. 250-254",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: mixed listening and rule questions, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.4",
+   "title": "The Baroque",
+   "summary": "The bar line and the clock, the continuo bass, the ground bass and counterpoint: Baroque loops a producer can use today.",
+   "interactive": "A continuo bench: a looping bass line on the piano roll with chords and upper parts that can be swapped in and out. The learner builds variations over a fixed ground and code checks that the bass never changes while the parts above do, then shows how many different harmonisations were used.",
+   "lessons": [
+    {
+     "id": "HISTORY.4.01",
+     "title": "Clockwork time and the bar line",
+     "teaches": "Pendulum clocks and Newton's absolute time coincide with the generation of Bach and Handel, when time signatures, bar lines and tempo marks became common practice.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: place pendulum clocks, Newton's 1687 book, and the birth of Bach, Handel and Scarlatti around 1685; code checks against the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.4.02",
+     "title": "The continuo: a bass and its figures",
+     "teaches": "Baroque music is often built on a bass line with figures that tell a keyboard player which chords to fill in; the bass carries the groove and the harmony.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Inversion and Figured Bass', pp. 176-180",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-STAFF + C-CHORD: read a figured bass and build the chords it asks for; code checks the notes.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.4.03",
+     "title": "Ground bass, ostinato, chaconne, passacaglia",
+     "teaches": "An ostinato is any repeating pattern; a ground bass is a repeating bass line; the chaconne and passacaglia are triple-time kinds of ground.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 262-263"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: hear four examples and name the term that fits best; code checks against the definitions.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.4.04",
+     "title": "Variety over a fixed bass",
+     "teaches": "Over a repeating ground, variety comes from new harmonies, imitation in the upper parts and changing where the phrase seams fall.",
+     "does": "read",
+     "requires": [
+      "HISTORY.4.03"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 263-267"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: watch a Purcell ground with its upper parts lit up; mark where the harmony changes over the same bass note; code checks the marks.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.4.05",
+     "title": "Write a ground bass and three variations",
+     "teaches": "Write a four-bar repeating bass, then three different upper parts over it, as a Baroque ground and a modern loop both do.",
+     "does": "piano",
+     "requires": [
+      "HISTORY.4.04"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 263-267"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO + C-ROLL: record a ground, then three variations above it; code checks that the bass repeats exactly and that each variation differs.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.4.06",
+     "title": "Fugue as a historical form",
+     "teaches": "The high Baroque fugal exposition brings in a subject in each voice in turn, answered at the fifth.",
+     "does": "read",
+     "requires": [
+      "THEORY.8.12"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'High Baroque Fugal Exposition', pp. 255-261"
+     ],
+     "status": "sourced",
+     "interaction": "C-STAFF + C-ABX: follow the entries of a fugal exposition and mark each one; code checks the marks.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.4.07",
+     "title": "Fux and the Gradus, 1725",
+     "teaches": "Fux's 'Steps to Parnassus' (1725) set out species counterpoint, a method composers have used from the 18th century to now.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Introduction to Species Counterpoint', p. 203"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the Gradus on the line and name the five species; code checks the answers.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.4.08",
+     "title": "Why the Baroque canon is still taught",
+     "teaches": "One study argues that late Baroque part-writing matches what research shows about hearing separate lines in a dense scene, which may be why it stays in teaching.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Huron 2016, Voice Leading, 'Scene Setting', 'Why the Baroque Canon?', pp. 179-183"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the argument and its limits, then answer three questions; code scores them.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.4.09",
+     "title": "Organ trio sonatas: one voice, one colour",
+     "teaches": "In the Baroque organ trio sonata each of three voices is given its own stop, an early case of giving each part its own timbre.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Huron 2016, Voice Leading, 'Types of Part-Writing', p. 115"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: hear three lines in one timbre and in three timbres; say which is easier to follow; the app records the answer and explains what the source says.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.4.10",
+     "title": "Tuning and the Well-Tempered Clavier",
+     "teaches": "Bach's 1722 collection is a landmark for playing in every key; how consonant an interval sounds depends on context, tuning and timbre.",
+     "does": "read",
+     "requires": [
+      "THEORY.13.10"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-PIANO: hear one chord in two tunings and say which beats more; code checks against the tuning maths.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.4.11",
+     "title": "Checkpoint: the Baroque",
+     "teaches": "Name the ground-bass terms, find the fugue entries and place the unit's dates.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.4.03",
+      "HISTORY.4.06",
+      "HISTORY.4.07"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 262-263",
+      "Gotham et al 2022, Open Music Theory, 'High Baroque Fugal Exposition', pp. 255-261",
+      "Gotham et al 2022, Open Music Theory, 'Introduction to Species Counterpoint', p. 203"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: mixed questions, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.5",
+   "title": "Classical and Romantic",
+   "summary": "Stock phrases, form as a plan of keys, harmony stretched by chromaticism, and the orchestra as a mixing desk.",
+   "interactive": "A form lane: a sonata movement and a dance track laid side by side on the arrangement view, with key areas coloured. The learner labels sections and code checks the labels; an orchestration panel lets the learner hear what doubling and colour changes do.",
+   "lessons": [
+    {
+     "id": "HISTORY.5.01",
+     "title": "Galant schemas: stock phrases of the 18th century",
+     "teaches": "18th-century composers built music from shared stock patterns of bass and melody, much as producers share chord loops.",
+     "does": "read",
+     "requires": [
+      "THEORY.8.15"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Galant Schemas', pp. 268-273"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO + C-ABX: play two schemas and spot them in short excerpts; code checks the answers.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.5.02",
+     "title": "Sonata form as a plan of keys",
+     "teaches": "Sonata form sets out themes in two key areas, develops them, then brings both back in the home key.",
+     "does": "read",
+     "requires": [
+      "THEORY.9.12"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Sonata Form', pp. 359-367"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: label exposition, development and recapitulation on a waveform and colour the key areas; code checks the labels.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.5.03",
+     "title": "Rondo: a refrain that keeps coming back",
+     "teaches": "A rondo returns to one main theme between contrasting episodes, a shape close to a hook-based track.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Rondo', pp. 368-373"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: label the refrain and episodes of a rondo, then of a dance track; code checks both.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.5.04",
+     "title": "Rhythm in the classical era",
+     "teaches": "In the classical era rhythm was ruled by harmony and melody; one study found composers used mostly two durations in a 2:1 ratio.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: read the finding and say what it does and does not show; code checks the answers.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.5.05",
+     "title": "Harmony stretched: chromaticism",
+     "teaches": "Through the 19th century composers used more and more chromatic chords; one telling of history leads from there to atonality.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Chromaticism', pp. 458-520",
+      "Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', pp. 742-743"
+     ],
+     "status": "partly",
+     "interaction": "C-CHORD + C-READ: build three chromatic chords and read the card on how the story of 'ever more chromaticism' is told; code checks the chords.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.5.06",
+     "title": "Offstage orchestras and spatial writing",
+     "teaches": "Mozart wrote for separated orchestras; Berlioz (1837) and Mahler (1895) placed groups offstage; Ives used three spatially separate groups around 1906.",
+     "does": "read",
+     "requires": [
+      "HISTORY.3.05"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: place the four works on the line; code checks the dates.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.5.07",
+     "title": "The orchestra as a mixing desk",
+     "teaches": "Orchestration decides what plays at once and what follows what, much like arranging and mixing parts in a track.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Core Principles of Orchestration', pp. 747-753"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-ABX: solo and combine orchestral sections in a short passage; say which combination the score uses; code checks.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.5.08",
+     "title": "Lay a classical form beside a dance track",
+     "teaches": "Compare a sonata or rondo with a dance track's intro, build, drop and break, and say what each form does with return and contrast.",
+     "does": "project",
+     "requires": [
+      "HISTORY.5.02",
+      "HISTORY.5.03"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Sonata Form', pp. 359-367",
+      "Gotham et al 2022, Open Music Theory, 'Rondo', pp. 368-373"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-PROJECT: lay both forms on one timeline and label matching functions; code checks the labels exist; the learner judges the comparison.",
+     "minutes": 60
+    },
+    {
+     "id": "HISTORY.5.09",
+     "title": "Checkpoint: Classical and Romantic",
+     "teaches": "Label forms, name schemas and place the spatial works in time.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.5.02",
+      "HISTORY.5.06"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Sonata Form', pp. 359-367",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in instrumental/vocal music', pp. 241-242"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: mixed questions, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.6",
+   "title": "The 20th century I: colour and rhythm",
+   "summary": "Debussy's colour harmony, Stravinsky's shifting bars, Varèse's percussion and Cowell's link between rhythm and pitch.",
+   "interactive": "A colour-harmony keyboard and a meter grid. The keyboard lights up whole-tone, octatonic and pentatonic collections and Messiaen's modes; the grid lets the learner chain bars of 2/16, 3/16 and 5/16 as in the Rite of Spring. A rhythm-to-pitch slider speeds a pattern up until it becomes a tone.",
+   "lessons": [
+    {
+     "id": "HISTORY.6.01",
+     "title": "Debussy and the blurred pulse",
+     "teaches": "Around 1900-1913 the so-called Impressionists loosened the steady grid of meter with overlapping textures, vague phrase edges and swelling tempo.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-READ: hear a steady-pulse passage and a blurred one; say which is which; code scores it and shows the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.6.02",
+     "title": "Whole-tone colour",
+     "teaches": "The whole-tone scale has no clear home note; there are only two of them, and Debussy's 'Voiles' (1909) is the textbook example.",
+     "does": "piano",
+     "requires": [
+      "THEORY.14.09"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Collections', pp. 680-682",
+      "Gotham et al 2022, Open Music Theory, 'Analyzing with Modes, Scales, and Collections', p. 693"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO + C-CHORD: play both whole-tone collections and build chords from them; code checks the notes.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.6.03",
+     "title": "Saving a new sound for late in a piece",
+     "teaches": "Holding a new colour back until near the end can be striking; the antique cymbals in Debussy's Prélude à l'après-midi d'un faune are the classic case.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Core Principles of Orchestration', p. 751"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: place a new sound in a 3-minute sketch and see where it lands on the energy curve; code checks it enters in the last quarter.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.6.04",
+     "title": "Stravinsky: freeing rhythm from the bar line",
+     "teaches": "The Rite of Spring (1913) changes time signature bar by bar, for example 2/16, 3/16, 2/8, 5/16, and moves a repeating motive to different places in the bar.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-TAP: tap along with a chain of changing bars; code scores timing against each bar's length.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.6.05",
+     "title": "Pandiatonic and octatonic sound",
+     "teaches": "Stravinsky often wrote pandiatonic passages, using all seven notes of a scale without a strong home note; the octatonic scale alternates whole and half steps.",
+     "does": "piano",
+     "requires": [
+      "THEORY.14.10"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Collections', p. 681",
+      "Gotham et al 2022, Open Music Theory, 'Collections', pp. 680-682"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO: play an octatonic scale and a pandiatonic cluster; code checks the notes.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.6.06",
+     "title": "Messiaen's modes of limited transposition",
+     "teaches": "Messiaen used scales that repeat themselves after only a few transpositions; the whole-tone and octatonic scales are two of them.",
+     "does": "piano",
+     "requires": [
+      "HISTORY.6.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Collections', pp. 685-686"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO + C-QUIZ: transpose a mode until it repeats and count the steps; code checks the count.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.6.07",
+     "title": "Varèse: rhythm cells and percussion",
+     "teaches": "Varèse built music from repeated rhythm cells and used many percussion instruments; Ionisation (1931) is for 13 players on 37 instruments.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The process of rhythm in Varèse's music', pp. 147-149"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: build three rhythm cells of different lengths that meet only now and then, then line them up at once; code checks when they coincide.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.6.08",
+     "title": "Cowell: rhythm sped up becomes pitch",
+     "teaches": "In 1930 Henry Cowell described rhythm and pitch as one continuum: speed a pulse up far enough and it becomes a tone.",
+     "does": "lab",
+     "requires": [
+      "GRAIN.2.11"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The rhythmic continuum', pp. 149-151"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: speed a click pattern from 2 Hz to 200 Hz and mark where you first hear pitch; code records the point and shows the spectrum.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.6.09",
+     "title": "Changing meters in the DAW",
+     "teaches": "Program a phrase that runs through bars of 2/16, 3/16 and 5/16, and loop it under a straight 4/4 hat.",
+     "does": "daw",
+     "requires": [
+      "HISTORY.6.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID + C-STUDIO: set bar lengths and fill them; code checks the bar lengths and total steps.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.6.10",
+     "title": "Checkpoint: colour and rhythm",
+     "teaches": "Name collections by ear, place the works in time and explain the rhythm-pitch continuum.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.6.02",
+      "HISTORY.6.04",
+      "HISTORY.6.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Collections', pp. 680-682",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The rhythmic continuum', pp. 149-151"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: mixed questions, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.7",
+   "title": "The 20th century II: systems, noise and chance",
+   "summary": "Twelve-tone and total serialism, the art of noises, Cage's chance music, and recorded sound as material.",
+   "interactive": "A rules-and-chance bench. One side runs a tone row through its forms; the other rolls dice to choose sounds, lengths and gaps. A third panel is a tape bench where clips can be reversed, looped and sped up. Code checks row operations and logs every chance decision so the learner can see the process.",
+   "lessons": [
+    {
+     "id": "HISTORY.7.01",
+     "title": "Twelve tones: Schoenberg, Hauer, Eimert",
+     "teaches": "Schoenberg is linked with the twelve-tone method, but Hauer and Eimert reached the idea around the same time; Hauer published a theory of it in 1926.",
+     "does": "read",
+     "requires": [
+      "THEORY.14.14"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', p. 744"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the three names and Hauer's 1926 book on the line; code checks against the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.7.02",
+     "title": "Total serialism, about 1930-1952",
+     "teaches": "Serial ordering spread from pitch to rhythm, dynamics and articulation: Crawford Seeger around 1930, then Babbitt, Messiaen, Stockhausen and Boulez between 1947 and 1952.",
+     "does": "read",
+     "requires": [
+      "HISTORY.7.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', p. 744"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: order the five works; code checks the dates.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.7.03",
+     "title": "Is serialism neutral?",
+     "teaches": "The serial story carries claims of a new order and some ugly boasts; the method has also served many composers with very different aims.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', pp. 742-743"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read both sides and answer three questions; code scores them.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.7.04",
+     "title": "Tone rows that sound tonal",
+     "teaches": "Some composers wrote rows built from triads and fifths; Hale Smith's Evocation is said to have an affinity with jazz.",
+     "does": "read",
+     "requires": [
+      "HISTORY.7.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', pp. 743-744"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO: play a row built from triads; code checks the notes and shows the triads inside it.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.7.05",
+     "title": "The art of noises",
+     "teaches": "In the early 1900s the Italian Futurists called for music made of noise and built noise instruments; Russolo sorted noises into six families.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 4, 'The role of noise in music', pp. 98-100"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-ABX: sort twelve recorded noises into Russolo's six families; the app shows the source's table and says the sorting is the learner's judgement.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.7.06",
+     "title": "Cage: percussion, prepared piano and found objects",
+     "teaches": "From the late 1930s Cage wrote for percussion ensemble with prepared piano, tin cans, brake drums and other objects; Water Walk (1959) is scored for household things and a timeline.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Emergence of a new concept of musical time', pp. 146-147",
+      "Roads 2015, Composing Electronic Music, ch. 4, 'The open universe of sound', pp. 66-68"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-READ: place the percussion works and Water Walk on the line; code checks the dates.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.7.07",
+     "title": "Chance operations",
+     "teaches": "Cage let chance procedures decide details of a piece; in Imaginary Landscape No. 4 (1951) the sound depends on whatever twelve radios pick up.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 5, 'Control regimes for transformation', pp. 125-128",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Indeterminacy', p. 295"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: roll dice to set step, sound and length for an 8-step pattern; code logs each roll so the process can be traced.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.7.08",
+     "title": "Musique concrète, 1948",
+     "teaches": "In 1948 Pierre Schaeffer made a study from recorded railway sounds, the first piece he called musique concrète; work with Pierre Henry followed.",
+     "does": "read",
+     "requires": [
+      "METHODS.8.01"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Musique Concrète', pp. 3-5",
+      "Roads 2015, Composing Electronic Music, ch. 4, 'Concrète sound material', p. 80"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: place the 1948 study on the line and tell a concrète sound from a synthesised one; code scores both.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.7.09",
+     "title": "Locked grooves, tape loops and the phonogène",
+     "teaches": "Schaeffer made loops by cutting into discs, tape then allowed splicing, and his engineer built machines to change pitch and length and to echo.",
+     "does": "read",
+     "requires": [
+      "HISTORY.7.08"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 4, 'Tools, materials, and organization intertwine: case in point, the liberation of time', p. 71"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: loop, reverse and speed up a clip three ways; code checks that each change was made.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.7.10",
+     "title": "Tape music in New York",
+     "teaches": "In the early 1950s Ussachevsky and Luening worked with tape speed, reversal and splicing on recorded instruments, and gave a well-known concert of it.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Tape-Based Composition', p. 5"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place the New York tape music beside the Paris work; code checks the order.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.7.11",
+     "title": "Acousmatic and reduced listening",
+     "teaches": "Acousmatic means hearing a sound without seeing its source; reduced listening means hearing a sound for its own qualities, not for what made it.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 1, 'The situation of electronic music', pp. 3-7",
+      "Roads 2015, Composing Electronic Music, ch. 4, 'The acousmatic school', pp. 84-86"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: hear five sounds and describe each first by cause, then by shape and colour only; code checks that no cause words appear in the second set.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.7.12",
+     "title": "A one-minute concrète study",
+     "teaches": "Record household sounds, then cut, loop, reverse and change their speed to make a one-minute piece in which the sources are hard to recognise.",
+     "does": "project",
+     "requires": [
+      "HISTORY.7.09",
+      "HISTORY.7.11"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Musique Concrète', pp. 3-5",
+      "Roads 2015, Composing Electronic Music, ch. 4, 'Concrète sound material', p. 80"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-STUDIO: brief and checklist; code checks length, number of edits and that only recorded sources are used; the learner judges the result.",
+     "minutes": 60
+    },
+    {
+     "id": "HISTORY.7.13",
+     "title": "Checkpoint: systems, noise and chance",
+     "teaches": "Place the key works in time and explain row, chance and concrète methods.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.7.02",
+      "HISTORY.7.07",
+      "HISTORY.7.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'History and Context of Serialism', p. 744",
+      "Roads 2015, Composing Electronic Music, ch. 9, 'Indeterminacy', p. 295",
+      "Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Musique Concrète', pp. 3-5"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: mixed questions, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.8",
+   "title": "Minimalism, drones and spectralism",
+   "summary": "Loops, phasing and slow process; the long drone; and timbre treated as harmony.",
+   "interactive": "A phasing lab: two copies of one loop, one running a hair faster, with a circle that shows their offset. The learner hears the patterns that emerge and stops the loops when they realign; code shows the offset in milliseconds. A spectrum panel turns a bell's partials into a chord.",
+   "lessons": [
+    {
+     "id": "HISTORY.8.01",
+     "title": "Loops in the foreground: 1965",
+     "teaches": "In minimalist tape music loops take the foreground; Steve Reich's It's Gonna Rain (1965) is the textbook case of loops drifting out of phase.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-READ: place the 1965 piece on the line; code checks the date.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.8.02",
+     "title": "Phasing: one loop against itself",
+     "teaches": "Two copies of a loop at slightly different speeds drift apart and back, making new patterns from the same material.",
+     "does": "lab",
+     "requires": [
+      "HISTORY.8.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO + C-SCOPE: run two copies of a one-bar loop, one 0.5% faster, and mark when they line up again; code checks the predicted time.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.8.03",
+     "title": "Phase two loops in the DAW",
+     "teaches": "Build a short vocal or percussion loop, duplicate it, nudge one copy a little later each repeat and hear patterns appear.",
+     "does": "daw",
+     "requires": [
+      "HISTORY.8.02"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO: offset the copy by a fixed step per repeat; code checks the offsets and the return to unison.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.8.04",
+     "title": "Pattern music: Riley and Glass",
+     "teaches": "Riley's In C (1964) and Glass's additive process built pieces from short repeated patterns that grow and shift.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ABX: hear a pattern grow by added notes; say when it changed; code scores the answer.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.8.05",
+     "title": "Additive process on the piano roll",
+     "teaches": "Start with a two-note cell and add one note per repeat until a full phrase appears.",
+     "does": "daw",
+     "requires": [
+      "HISTORY.8.04"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ROLL: build an additive sequence; code checks that each repeat adds exactly one note.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.8.06",
+     "title": "Serial, spectral and minimal are all about intervals",
+     "teaches": "One composer-author argues that serial, spectral and minimalist theories all still organise music by intervals, unlike music built from sound shapes.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 2, 'Intervals versus morphologies', pp. 23-25"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the argument and give one example and one counter-example; the app records the answers and shows the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.8.07",
+     "title": "The long drone",
+     "teaches": "Electronic composers took up the old Hindustani practice of a continuous pitch as a centre of gravity; Indian classical music can unfold over a drone for a whole work.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a center of gravity', pp. 206-207",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Extending the timescales of rhythm', pp. 172-173"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ABX: hold a drone for two minutes while a line moves above it; then hear the same line without it; record which feels anchored.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.8.08",
+     "title": "Spectralism and Grisey's time",
+     "teaches": "Roads ties the spectral school to the continuum between rhythm and tone; its founding member Grisey laid out a scale of rhythm from smooth drones to unpredictable events.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The rhythmic continuum', pp. 149-151",
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Grisey's critique of abstract rhythm', pp. 151-152"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ARRANGE: place five rhythm types on Grisey's line from order to disorder; code checks the order.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.8.09",
+     "title": "Timbre as harmony",
+     "teaches": "Spectral composers built chords and scales from the partials of real sounds, often outside 12-note equal temperament.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Collections', p. 687",
+      "Gotham et al 2022, Open Music Theory, 'Subtle Color Changes', p. 758"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM + C-CHORD: analyse a bell, pick its five strongest partials and play them as a chord; code checks the frequencies.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.8.10",
+     "title": "Build a chord from a spectrum",
+     "teaches": "Take the partials of a recorded sound and voice them as a pad, keeping the original frequencies rather than rounding to the keyboard.",
+     "does": "synth",
+     "requires": [
+      "HISTORY.8.09",
+      "METHODS.3"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Collections', p. 687"
+     ],
+     "status": "partly",
+     "interaction": "C-SPECTRUM + C-RACK: load partial frequencies into an additive patch; code checks each oscillator against the analysis within 5 cents.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.8.11",
+     "title": "Checkpoint: minimalism and spectralism",
+     "teaches": "Explain phasing, additive process and spectral harmony and place the works in time.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.8.02",
+      "HISTORY.8.07",
+      "HISTORY.8.09"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a center of gravity', pp. 206-207",
+      "Gotham et al 2022, Open Music Theory, 'Collections', p. 687"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: mixed questions, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.9",
+   "title": "Blues and gospel",
+   "summary": "Where the blues came from, its form, its scale and its call-and-response, and the church music beside it.",
+   "interactive": "A 12-bar board on the keys: the learner plays the changes while a call-and-response melody prompts them, and code scores the chords and the timing. A map and timeline show where the blues and gospel styles grew.",
+   "lessons": [
+    {
+     "id": "HISTORY.9.01",
+     "title": "Where the blues came from",
+     "teaches": "The earliest blues songs date from the late 1800s; the blues grew from African American field hollers and work songs and kept traits of West African music.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Harmony', p. 568"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-READ: place field hollers, work songs and the first blues on the line; code checks the order.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.9.02",
+     "title": "Blues and jazz have different roots",
+     "teaches": "Jazz players often play the blues, but the blues has its own origins; jazz grew first in New Orleans from African, Caribbean and European sources.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Harmony', p. 568"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort statements into 'blues' and 'jazz' origins; code checks against the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.9.03",
+     "title": "The 12-bar blues",
+     "teaches": "In a standard 12-bar blues every chord is a dominant seventh, and a dominant seventh can act as tonic, dominant or subdominant.",
+     "does": "read",
+     "requires": [
+      "THEORY.11.14"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Harmony', pp. 568-570"
+     ],
+     "status": "sourced",
+     "interaction": "C-CHORD + C-ABX: hear a 12-bar and mark where the chords change; code checks the bar numbers.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.9.04",
+     "title": "AAB lyrics and call-and-response",
+     "teaches": "Blues verses often state a line, repeat it and answer it with a third; the sung line is a call and the instrument fills the response.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', p. 574"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: mark call and response in a 12-bar; code checks the bars.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.9.05",
+     "title": "The blues scale",
+     "teaches": "The blues scale generalises blues melody for beginning improvisers; blues melodies bend notes between the scale's steps.",
+     "does": "piano",
+     "requires": [
+      "PIANO.14.03"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', pp. 574-576"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO: play the blues scale over a 12-bar; code checks the notes and shows where they clash or fit.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.9.06",
+     "title": "Play a 12-bar blues on the keys",
+     "teaches": "Play the 12-bar changes with a shuffle feel, then answer a sung call with a short fill.",
+     "does": "piano",
+     "requires": [
+      "PIANO.14.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Harmony', pp. 568-570",
+      "Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', p. 574"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO: play the changes with the backing; code scores chords and timing.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.9.07",
+     "title": "Gospel: the church and the choir",
+     "teaches": "Gospel music grew in Black churches with call-and-response between leader and choir, rich harmony and organ and piano; it fed soul and R&B.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ + C-ABX: tell leader from choir in a call-and-response passage; code scores it.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.9.08",
+     "title": "Electric blues and the amplified band",
+     "teaches": "Amplified guitar and a small electric band changed the blues' sound and fed rock and roll.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §9.11 'Electric Guitars', pp. 226-228",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX: hear an acoustic and an electric guitar; name what changed in the spectrum; code checks against the analysis.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.9.09",
+     "title": "Checkpoint: blues and gospel",
+     "teaches": "Explain the blues' roots and form and play the changes.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.9.01",
+      "HISTORY.9.03",
+      "HISTORY.9.04"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Harmony', p. 568",
+      "Gotham et al 2022, Open Music Theory, 'Blues Harmony', pp. 568-570",
+      "Gotham et al 2022, Open Music Theory, 'Blues Melodies and the Blues Scale', p. 574"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-PIANO: mixed questions and a short played check, scored by code.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.10",
+   "title": "Jazz",
+   "summary": "From New Orleans through swing, bebop, modal, free and fusion: swing feel, extended harmony and improvisation.",
+   "interactive": "A jazz timeline joined to a swing grid and a voicing keyboard. The learner places styles in order, sets a swing ratio and comps a ii-V-I with shell voicings; code checks dates, the ratio and the chord notes.",
+   "lessons": [
+    {
+     "id": "HISTORY.10.01",
+     "title": "New Orleans",
+     "teaches": "Jazz grew first in New Orleans from African, Caribbean and European influences.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Blues Harmony', p. 568"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-READ: pin New Orleans on the map and place early jazz on the line; code checks the place.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.10.02",
+     "title": "Collective improvisation",
+     "teaches": "Early New Orleans bands improvised together, each front-line instrument with its own role around the tune.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ABX: hear three lines together and pick out each one; code scores the answers.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.10.03",
+     "title": "Swing feel",
+     "teaches": "Swing turns even eighths into long-short pairs; the exact ratio changes with tempo and player.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.5.02"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Swing Rhythms', pp. 526-529"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-TAP: set a swing ratio and tap along; code scores timing against the swung grid.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.10.04",
+     "title": "The big-band era",
+     "teaches": "In the swing era large bands played arranged music for dancing, with sections of brass, reeds and rhythm.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-MIXER: solo the sections of a big-band arrangement; say which section has the tune; code checks.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.10.05",
+     "title": "Bebop and the ii-V-I",
+     "teaches": "Bebop and swing are the two styles most jazz theory teaching starts from; the ii-V-I is the core progression.",
+     "does": "piano",
+     "requires": [
+      "THEORY.11.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Jazz', pp. 524-525",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-PIANO + C-CHORD: play ii-V-I in three keys; code checks the voicings.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.10.06",
+     "title": "Quartal harmony enters jazz",
+     "teaches": "Chords built in fourths, heard as dissonant in the 1930s, were accepted into common jazz practice in the 1950s.",
+     "does": "piano",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203"
+     ],
+     "status": "sourced",
+     "interaction": "C-CHORD + C-PIANO: stack fourths and voice a ii-V-I in fourths; code checks the intervals.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.10.07",
+     "title": "Modal jazz and chord-scales",
+     "teaches": "Chord-scale theory pairs each chord with a scale for improvising; modal jazz stays on one mode for long stretches.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Chord-Scale Theory', pp. 562-567",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-PIANO: improvise over a two-chord modal vamp; code checks how many notes fall in the chosen mode.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.10.08",
+     "title": "Free jazz",
+     "teaches": "From around 1960 some players dropped fixed chord changes and steady meter.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ABX: tell a free passage from a fixed-changes passage; code scores it.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.10.09",
+     "title": "Fusion and jazz-funk",
+     "teaches": "Around 1970 jazz players took up electric instruments and funk and rock grooves.",
+     "does": "read",
+     "requires": [
+      "GENRE.3.05"
+     ],
+     "sources": [
+      "Câmara 2016, '1.4 History', pp. 3-9",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: link fusion and jazz-funk to the funk family tree in GENRE; code checks the links.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.10.10",
+     "title": "Comp a ii-V-I with shell voicings",
+     "teaches": "Play root, third and seventh in the left hand and comp a swung rhythm under a melody.",
+     "does": "piano",
+     "requires": [
+      "PIANO.14.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Chord-Scale Theory', pp. 562-567",
+      "Gotham et al 2022, Open Music Theory, 'Swing Rhythms', pp. 526-529"
+     ],
+     "status": "partly",
+     "interaction": "C-PIANO: comp along with a swing backing; code scores the voicings and timing.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.10.11",
+     "title": "Checkpoint: jazz",
+     "teaches": "Order the styles, set swing by ear and play a ii-V-I.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.10.03",
+      "HISTORY.10.06"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Swing Rhythms', pp. 526-529",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ + C-PIANO: mixed questions and a played check, scored by code.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.11",
+   "title": "Soul, R&B, rock and the studio era",
+   "summary": "The backbeat, the electric guitar, artificial reverb, multitrack tape and the studio used as an instrument.",
+   "interactive": "A period studio: a four-track tape recorder, an echo chamber, a spring and a plate. The learner records four parts, bounces them down and adds each reverb in turn; code checks the routing and shows the reverb times. A timeline places each device by date.",
+   "lessons": [
+    {
+     "id": "HISTORY.11.01",
+     "title": "Rhythm and blues and soul",
+     "teaches": "R&B and soul grew from blues and gospel into dance and chart music; studios with house bands shaped their sound.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE: place R&B and soul between gospel and funk; code checks the links.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.11.02",
+     "title": "The backbeat",
+     "teaches": "Most pop drumbeats accent beats two and four on the snare; this backbeat is the core of rock and much else.",
+     "does": "daw",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Drumbeats', pp. 1187-1192"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program a rock beat with a backbeat and a syncopated kick; code checks the snare on 2 and 4.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.11.03",
+     "title": "The electric guitar",
+     "teaches": "In an electric guitar body vibration matters little, so notes sustain long; magnetic pickups sense the steel strings, and pickups near the bridge favour higher harmonics.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §9.11 'Electric Guitars', pp. 226-228"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: switch between neck and bridge pickups on one note; code labels which harmonics grow.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.11.04",
+     "title": "Echo chambers, springs and plates",
+     "teaches": "Early records used real echo chambers, such as one built at Abbey Road in 1931; spring reverbs date to the 1940s and the EMT plate to the 1950s.",
+     "does": "read",
+     "requires": [
+      "FX.5"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in electronic music', pp. 242-243"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-ABX: place the three devices by date and tell them apart by ear; code scores both.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.11.05",
+     "title": "Mixing was born in radio and film",
+     "teaches": "Radio engineers built the first mixing desks; Fantasia (1940) was recorded on eight film tracks and mixed down afterwards.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-QUIZ: place early radio desks and Fantasia on the line; code checks the dates.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.11.06",
+     "title": "Multitrack tape and overdubbing",
+     "teaches": "Mono tape recorders went on sale in 1948, two- and four-track machines appeared in the late 1950s, and 24-track machines in the 1970s; separate tracks allowed overdubbing.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: place each tape format; code checks the dates.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.11.07",
+     "title": "Four tracks and a tape collage",
+     "teaches": "Sgt. Pepper's was made on four-track machines, and one of its songs used tape of steam organs cut up and reassembled at random.",
+     "does": "read",
+     "requires": [
+      "HISTORY.11.06"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373",
+      "Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Musique Concrète', pp. 3-5"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the account and say which earlier technique it borrowed; code checks the answer.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.11.08",
+     "title": "Cut and shuffle a clip",
+     "teaches": "Cut a recording into short pieces, shuffle them at random and join them up so the source is hard to recognise.",
+     "does": "daw",
+     "requires": [
+      "HISTORY.11.07",
+      "SAMPLE.1"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Musique Concrète', pp. 3-5"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: slice a clip into 20 pieces and shuffle; code checks the number and order of slices.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.11.09",
+     "title": "Bounce four tracks to one",
+     "teaches": "Record four parts, then mix them to one track to free space, as four-track studios did; once bounced the balance cannot be changed.",
+     "does": "daw",
+     "requires": [
+      "HISTORY.11.06"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO + C-MIXER: bounce four parts to one and add a fifth; code checks the routing and track count.",
+     "minutes": 25
+    },
+    {
+     "id": "HISTORY.11.10",
+     "title": "The studio as an instrument",
+     "teaches": "From the 1960s producers and engineers used the studio itself to make sounds no band could play live.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: match five studio techniques to the device that made them possible; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.11.11",
+     "title": "Checkpoint: the studio era",
+     "teaches": "Place the devices in time, explain overdubbing and program a backbeat.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.11.02",
+      "HISTORY.11.04",
+      "HISTORY.11.06"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Drumbeats', pp. 1187-1192",
+      "Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in electronic music', pp. 242-243",
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-GRID: mixed questions and a short beat check, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.12",
+   "title": "Jamaica: ska, rocksteady and reggae",
+   "summary": "Sound systems, dub plates, the offbeat skank and the one drop; dub itself is in GENRE.",
+   "interactive": "A sound-system timeline beside a drum grid. The learner places ska, rocksteady, reggae and dub in order, then programs the offbeat skank and the one drop; code checks the order and the hit positions.",
+   "lessons": [
+    {
+     "id": "HISTORY.12.01",
+     "title": "Sound systems and dub plates",
+     "teaches": "One production manual traces the DJ side of hip-hop to 1950s Jamaica, where DJs experimented with records, and describes one-off acetates called dub plates from 1968.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, Dance Music Manual, ch. 15 'Hip-Hop (Rap)', pp. 295-297"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE + C-READ: place the sound systems and dub plates on the line; code checks the dates against the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.12.02",
+     "title": "Ska",
+     "teaches": "Ska is fast Jamaican dance music with guitar and piano chopping on the offbeats.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: put chords on every offbeat over a walking bass; code checks the hits.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.12.03",
+     "title": "Rocksteady",
+     "teaches": "Rocksteady slowed the beat and gave the bass more room.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ABX: tell a ska groove from a rocksteady groove by tempo and bass; code scores it.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.12.04",
+     "title": "Reggae and the one drop",
+     "teaches": "In the one drop the kick and snare land together on beat three; reggae keeps the offbeat skank above it.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.11.08"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: program a one drop with a skank; code checks the kick and snare on three and the skank on the offbeats.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.12.05",
+     "title": "Toasting",
+     "teaches": "Jamaican DJs talked in rhyme over records; one account links this to the first rapping in New York in the 1970s.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, Dance Music Manual, ch. 15 'Hip-Hop (Rap)', pp. 295-297"
+     ],
+     "status": "partly",
+     "interaction": "C-TIMELINE: link toasting to early hip-hop in GENRE.8; code checks the link.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.12.06",
+     "title": "Riddims: one backing, many songs",
+     "teaches": "In Jamaican practice one backing track, a riddim, can carry many different songs.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: put two different vocal toplines on one riddim; code checks both line up with its bars.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.12.07",
+     "title": "Checkpoint: Jamaica",
+     "teaches": "Order the styles and program the skank and one drop.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.12.01",
+      "HISTORY.12.04"
+     ],
+     "sources": [
+      "Snoman 2009, Dance Music Manual, ch. 15 'Hip-Hop (Rap)', pp. 295-297"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ + C-GRID: mixed questions and a beat check, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.13",
+   "title": "Latin America and the Caribbean",
+   "summary": "Tresillo and clave, son and salsa, samba and bossa nova, the steel pan and dembow.",
+   "interactive": "A clave grid with conga, bongo and timbale lanes and a map of Cuba, Puerto Rico, New York, Brazil and Trinidad. The learner programs clave in 3-2 and 2-3, adds parts that fit it, and pins each style; code checks the clave and flags parts that fight it.",
+   "lessons": [
+    {
+     "id": "HISTORY.13.01",
+     "title": "Tresillo: 3+3+2",
+     "teaches": "The tresillo divides a span into three near-equal parts, 3+3+2; it comes from African and Cuban traditions and is more common in pop than true triplets.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.9.02"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Rhythm and Meter in Pop Music', pp. 581-582"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-ABX: program a tresillo and tell it from a triplet by ear; code checks the steps and scores the answers.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.13.02",
+     "title": "Clave",
+     "teaches": "Son clave is a two-bar pattern of five strokes played as 3-2 or 2-3; the other parts are arranged around it.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: program son clave in 3-2 and 2-3; code checks the five steps.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.13.03",
+     "title": "Program a clave-led groove",
+     "teaches": "Lay conga, bass and piano parts that sit with the clave rather than against it.",
+     "does": "daw",
+     "requires": [
+      "HISTORY.13.02"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-STUDIO: add three parts to a clave; code flags hits that cross the clave's direction for the learner to judge.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.13.04",
+     "title": "Conga, bongos and timbales",
+     "teaches": "The conga grew from an African drum; it has an open tone, a slap and a bass tone; bongos are the highest-pitched; timbales began as small kettle drums.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §18.17 'Latin American Drums', pp. 528-530"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: tell the conga's open tone, slap and bass tone apart; code checks against the source's spectra.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.13.05",
+     "title": "Son and the montuno",
+     "teaches": "Cuban son joins Spanish song and guitar with African rhythm; its repeating montuno section is a loop.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ROLL: play a two-bar piano montuno; code checks the pattern repeats.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.13.06",
+     "title": "Mambo and salsa in New York",
+     "teaches": "Mambo big bands and later salsa carried Cuban and Puerto Rican music into New York's clubs and labels.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE: place mambo and salsa; code checks the order.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.13.07",
+     "title": "Samba",
+     "teaches": "Samba is a Brazilian dance music with a dense percussion ensemble and a strong second beat.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.11.06"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: layer surdo, tamborim and shaker; code checks the surdo accent.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.13.08",
+     "title": "Bossa nova",
+     "teaches": "Bossa nova slowed samba's rhythm onto a quiet guitar and joined it to jazz chords.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-PIANO + C-GRID: play a bossa guitar rhythm with extended chords; code checks the pattern.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.13.09",
+     "title": "The steel pan",
+     "teaches": "Steel drums began in Trinidad around 1940, first as rhythm on cans and brake drums after a ban on bamboo bands; tuned pans followed after the Second World War.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §20.14 'Steel Drums', pp. 569-570"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-SPECTRUM: place the steel pan's start and look at a pan note's partials; code checks the date.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.13.10",
+     "title": "Dembow",
+     "teaches": "The dembow beat puts a kick on every beat and a snare on the last two parts of a tresillo; it drives reggaeton and dancehall.",
+     "does": "daw",
+     "requires": [
+      "HISTORY.13.01"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Drumbeats', p. 1195"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: program dembow; code checks the kick and snare steps.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.13.11",
+     "title": "Checkpoint: Latin America and the Caribbean",
+     "teaches": "Program tresillo and dembow, name the drums and place the styles.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.13.01",
+      "HISTORY.13.04",
+      "HISTORY.13.10"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Rhythm and Meter in Pop Music', pp. 581-582",
+      "Fletcher and Rossing 1991, §18.17 'Latin American Drums', pp. 528-530",
+      "Gotham et al 2022, Open Music Theory, 'Drumbeats', p. 1195"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-GRID: mixed questions and a beat check, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.14",
+   "title": "West and Central Africa, and Afrobeat",
+   "summary": "Polyrhythm, timelines and interlocking parts, and the bands that joined them to jazz and funk.",
+   "interactive": "A 12-pulse circle: a bell timeline runs round the rim and other parts are added as rings inside. The learner builds 4-against-3 and interlocking parts and code shows where each ring lines up with the bell. A map pins styles and places.",
+   "lessons": [
+    {
+     "id": "HISTORY.14.01",
+     "title": "Polyrhythm defined",
+     "teaches": "In a study of sub-Saharan African music, Arom defined polyrhythm as layered patterns that share a common time unit.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.9.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Polyrhythmic grids and gravitational fields', pp. 173-176"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: layer patterns of 2, 3 and 4 over a shared pulse; code checks that they share the unit.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.14.02",
+     "title": "Rhythm first",
+     "teaches": "In some Central African music rhythm is primary, while European church and conservatory music put pitch first.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a compositional determinant', pp. 235-237"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the card and answer two questions; code scores them.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.14.03",
+     "title": "Timelines: the bell pattern",
+     "teaches": "A short repeating bell pattern can act as the reference that every other part is placed against.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.11.03"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-TAP: tap the bell pattern on a 12-pulse circle; code scores timing.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.14.04",
+     "title": "Build a 12-pulse groove",
+     "teaches": "Run a bell timeline on 12 pulses and add parts in fours and threes so the groove can be felt two ways.",
+     "does": "daw",
+     "requires": [
+      "HISTORY.14.01",
+      "HISTORY.14.03"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Polyrhythmic grids and gravitational fields', pp. 173-176",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: add a 4-beat and a 3-beat layer to a 12-pulse bell; code checks the layer lengths.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.14.05",
+     "title": "Interlocking parts",
+     "teaches": "Several players can each play a simple part that only makes the full pattern when combined.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: split one melody between two players' parts; code checks that together they play every note once.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.14.06",
+     "title": "Talking drums and speech",
+     "teaches": "Some drums copy the rise and fall of spoken tonal languages.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-SPECTRUM: watch a pressure drum's pitch bend on a spectrogram; code labels the glide.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.14.07",
+     "title": "Plucked patterns: mbira and kora",
+     "teaches": "Thumb pianos and harps play repeating, overlapping patterns that combine into more than the player's two hands seem to play.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ROLL: build an mbira-like pattern from two hands' lines; code checks the overlap.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.14.08",
+     "title": "Highlife",
+     "teaches": "Highlife joined West African rhythm with brass, guitar and dance-band music.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE: place highlife before Afrobeat; code checks the order.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.14.09",
+     "title": "Afrobeat",
+     "teaches": "Afrobeat from Lagos in the 1970s joined highlife, jazz and funk into long grooves with interlocking guitars and horns; Fela Kuti led its best-known band.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.11.07"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-MIXER: solo each layer of an Afrobeat groove and count the moving parts; code checks the count.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.14.10",
+     "title": "Checkpoint: Africa",
+     "teaches": "Explain polyrhythm and timelines and build a 12-pulse groove.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.14.01",
+      "HISTORY.14.02",
+      "HISTORY.14.04"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Polyrhythmic grids and gravitational fields', pp. 173-176",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch as a compositional determinant', pp. 235-237"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ + C-GRID: mixed questions and a groove check, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.15",
+   "title": "Indian classical music",
+   "summary": "Rag, drone and the instruments that carry them; tal is taught in RHYTHM.10.",
+   "interactive": "A tanpura drone with a raga-like scale keyboard above it. The learner tunes the drone, plays a scale over it and watches glides drawn as curves; code checks the drone tuning and shows each note's distance from Sa in cents.",
+   "lessons": [
+    {
+     "id": "HISTORY.15.01",
+     "title": "A rag performance",
+     "teaches": "A North Indian rag performance often starts slowly over a tanpura drone, stressing Sa; the melody glides and swoops more than it steps.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Clayton 2000, '1.1 A rag performance', pp. 1-3"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ABX: read the account and hear a slow opening over a drone; mark where Sa is stressed; the app shows the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.15.02",
+     "title": "The tanpura",
+     "teaches": "The tanpura is a four-string drone instrument; a thread under the strings makes them buzz against the bridge.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §9.14 'Other Plucked String Instruments', pp. 230-232"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: hear a tanpura with and without the buzz and see the extra partials; code labels them.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.15.03",
+     "title": "Sa, Pa and the drone",
+     "teaches": "Sa, Pa and sometimes Ni sound through the drone, which makes a dense cloud of harmonics that the melody grows from.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Clayton 2000, '1.1 A rag performance', pp. 1-3"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: tune a drone to Sa and Pa and play Sa over it; code checks the drone's tuning.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.15.04",
+     "title": "Rag: more than a scale",
+     "teaches": "A rag, like a maqam, is more than a set of notes: it has characteristic phrases, ornaments and rules for use.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', p. 678",
+      "Clayton 2000, '1.1 A rag performance', pp. 1-3"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: sort statements into 'true of a scale' and 'true of a rag'; code checks against the sources.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.15.05",
+     "title": "Melody as gesture",
+     "teaches": "In rag music melody is heard as a sequence of glides and gestures, not just a line of pitches.",
+     "does": "lab",
+     "requires": [
+      "HISTORY.15.01"
+     ],
+     "sources": [
+      "Clayton 2000, '1.1 A rag performance', pp. 1-3"
+     ],
+     "status": "sourced",
+     "interaction": "C-VOICE: sing or hum a glide from Sa to Pa; code draws your pitch curve and measures the glide.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.15.06",
+     "title": "The sitar",
+     "teaches": "The sitar has main strings and eleven sympathetic strings tuned to the rag's notes; its high curved frets allow bends and glides.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §9.14 'Other Plucked String Instruments', pp. 230-232"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: hear a note with and without sympathetic strings; code shows the added ringing partials.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.15.07",
+     "title": "Drums with harmonic overtones",
+     "teaches": "Raman and Kumar showed in 1920 that the loaded drumhead of an Indian drum gives harmonic overtones, unlike most drums.",
+     "does": "read",
+     "requires": [
+      "MODEL.6"
+     ],
+     "sources": [
+      "Raman and Kumar 1920, 'Musical Drums with Harmonic Overtones', Nature, p. 500",
+      "Fletcher and Rossing 1991, §18.14 'Indian Drums', pp. 520-525"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-QUIZ: compare a tabla spectrum with a tom spectrum and mark the harmonic one; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.15.08",
+     "title": "An old system of rhythm",
+     "teaches": "One author dates the Indian tal, a pattern of hand claps, from about 2000 BC and calls it perhaps the earliest systematic rhythm theory.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'The evolution of rhythmic theory', pp. 143-144"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: read the claim, see who makes it and say what kind of evidence would confirm it; code checks the answers.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.15.09",
+     "title": "Alap: before the beat",
+     "teaches": "A rag performance can open with an unmetred alap, then a pulsed jor, before the drum and tal come in.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.10.18"
+     ],
+     "sources": [
+      "Clayton 2000, '7.2 Alap and jor', pp. 95-106"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: mark alap, jor and the metred section on a performance's timeline; code checks the marks.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.15.10",
+     "title": "Getting faster through a performance",
+     "teaches": "Rag performances often speed up from section to section, building intensity toward the end.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Clayton 2000, '7.3.2 Acceleration', pp. 108-111"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP + C-ARRANGE: tap the beat at three points in a performance; code plots the tempo curve.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.15.11",
+     "title": "A drone and a rag-like scale",
+     "teaches": "Build a drone, choose a seven-note scale with a clear Sa and Pa, and improvise slowly with glides, naming it as rag-like, not as a real rag.",
+     "does": "synth",
+     "requires": [
+      "HISTORY.15.03",
+      "HISTORY.15.05"
+     ],
+     "sources": [
+      "Clayton 2000, '1.1 A rag performance', pp. 1-3",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-PIANO: play a slow line over your drone; code checks the scale and the drone tuning; the learner judges the mood.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.15.12",
+     "title": "Karnatak music in the south",
+     "teaches": "South India has its own classical tradition, with its own ragas, talas and instruments.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.11.09"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-READ: pin Karnatak and Hindustani music on the map; code checks the regions.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.15.13",
+     "title": "Checkpoint: Indian classical music",
+     "teaches": "Explain drone, rag and the instruments, and tune a drone.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.15.01",
+      "HISTORY.15.02",
+      "HISTORY.15.07"
+     ],
+     "sources": [
+      "Clayton 2000, '1.1 A rag performance', pp. 1-3",
+      "Fletcher and Rossing 1991, §9.14 'Other Plucked String Instruments', pp. 230-232",
+      "Raman and Kumar 1920, 'Musical Drums with Harmonic Overtones', Nature, p. 500"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-RACK: mixed questions and a drone check, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.16",
+   "title": "Indonesian gamelan",
+   "summary": "Bronze metallophones with inharmonic partials, paired tuning that beats, and parts that lock together.",
+   "interactive": "A gamelan bench: bars drawn with their measured partials, a pair of instruments that can be detuned against each other, and a gong cycle. The learner builds an inharmonic bell, sets the beat rate between a pair, and places gong strokes; code checks partial ratios, beat rate and cycle positions.",
+   "lessons": [
+    {
+     "id": "HISTORY.16.01",
+     "title": "What a gamelan is",
+     "teaches": "Gamelan is the word for an Indonesian ensemble; its main melodic instruments are bronze bars over bamboo resonators, and its drummer sets the tempo.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553",
+      "Fletcher and Rossing 1991, §18.16 'Indonesian Drums', pp. 527-528"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-TIMELINE: pin Java and Bali on the map and match instruments to roles; code checks the matches.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.16.02",
+     "title": "Inharmonic bars",
+     "teaches": "The partials of a measured jegogan bar sit at about 2.7, 5.2, 8.4 and 12.2 times the lowest, not at whole-number multiples.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: compare a jegogan bar's partials with a string's; code labels the ratios.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.16.03",
+     "title": "Slendro and pelog",
+     "teaches": "Balinese and Javanese tuning systems such as slendro and pelog are modes in their own right, not versions of Western scales.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', p. 678",
+      "Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553"
+     ],
+     "status": "partly",
+     "interaction": "C-PIANO + C-READ: hear a slendro-type tuning against the nearest 12-note notes; code shows the cents gaps.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.16.04",
+     "title": "Paired tuning that beats",
+     "teaches": "Gamelan instruments are often played in pairs, one tuned a little sharp, so that their notes beat.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ABX: detune a pair of bells and match a target beat rate; code measures the beat rate.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.16.05",
+     "title": "Gong cycles",
+     "teaches": "Gongs of different sizes mark points in a repeating cycle, nesting shorter cycles in longer ones.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: mark a 16-beat cycle with a big gong at the end and smaller gongs inside; code checks the positions.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.16.06",
+     "title": "Interlocking figuration",
+     "teaches": "Two players split a fast line, each playing the notes the other leaves out.",
+     "does": "lab",
+     "requires": [
+      "HISTORY.14.05"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ROLL: split a 16th-note line between two parts; code checks they never overlap and never leave a gap.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.16.07",
+     "title": "Build a gamelan-like inharmonic bell",
+     "teaches": "Use additive or FM synthesis to set partials at the measured bar ratios, with fast-decaying upper partials.",
+     "does": "synth",
+     "requires": [
+      "HISTORY.16.02",
+      "MODEL.5.06"
+     ],
+     "sources": [
+      "Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-MATCH: set partial ratios and decays to match a target bar; code measures how close the spectrum is.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.16.08",
+     "title": "Shimmer from a detuned pair",
+     "teaches": "Layer two of your bells, one slightly sharp, and set the beat rate to suit a track's tempo.",
+     "does": "synth",
+     "requires": [
+      "HISTORY.16.04",
+      "HISTORY.16.07"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-METER: tune the pair so the beat rate equals a note value at the track tempo; code checks the rate.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.16.09",
+     "title": "Checkpoint: gamelan",
+     "teaches": "Explain inharmonic bars and paired tuning, and build a bell.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.16.02",
+      "HISTORY.16.04"
+     ],
+     "sources": [
+      "Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-MATCH: mixed questions and a sound-match check, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.17",
+   "title": "The Middle East, Central Asia and East Asia",
+   "summary": "Maqam and microtones, the oud, Chinese bells and five-note scales, and Japanese instruments.",
+   "interactive": "A tuning wheel that shows any scale in cents against the 12-note grid, plus an instrument shelf of oud, koto, shakuhachi, taiko and Chinese bells with their measured spectra. The learner tunes a scale and hears each instrument; code checks cents values and labels partials.",
+   "lessons": [
+    {
+     "id": "HISTORY.17.01",
+     "title": "Maqam: a mode with a path",
+     "teaches": "Arabic maqam and Turkish makam, like rag, are modes with characteristic phrases and rules, not just scales.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', p. 678",
+      "No document in the folder covers this yet"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: say which features belong to a maqam and which to a bare scale; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.17.02",
+     "title": "Notes between the keys",
+     "teaches": "Some maqam intervals fall between the 12 piano notes, such as a third between minor and major.",
+     "does": "synth",
+     "requires": [
+      "THEORY.13.11"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-PIANO: retune one note by 50 cents and play a phrase; code checks the tuning.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.17.03",
+     "title": "The oud",
+     "teaches": "The oud of the Arab world shares an ancestor with the European lute.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §9.14 'Other Plucked String Instruments', pp. 230-232"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-SPECTRUM: hear an oud note and see its spectrum; the app shows the source.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.17.04",
+     "title": "Arabic rhythm cycles",
+     "teaches": "Arabic music names rhythmic cycles of low and high strokes, taught in RHYTHM.11.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.11.10"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID: load a named cycle and play along; code scores timing.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.17.05",
+     "title": "Chinese two-tone bells",
+     "teaches": "A set of 65 bronze bells found in 1978 in the tomb of Marquis Yi gives two strike notes per bell, most often about a minor third apart.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §21.13 'Ancient Chinese Two-Tone Bells', pp. 600-601"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-ABX: strike a modelled bell at its two points and name the interval; code checks.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.17.06",
+     "title": "Five notes and five elements",
+     "teaches": "An ancient Chinese text compared the five tones of the old Chinese scale with five elements; such number ideas were common in old music theory.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the card and answer two questions; code scores them.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.17.07",
+     "title": "The pentatonic around the world",
+     "teaches": "The five-note pentatonic is found across the globe; Chen Yi's percussion concerto sets a pentatonic tune against atonal brass.",
+     "does": "piano",
+     "requires": [
+      "THEORY.14.09"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Collections', pp. 681-682"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO: play the five pentatonic rotations; code checks the notes.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.17.08",
+     "title": "The koto",
+     "teaches": "The Japanese koto is a long zither with 13 silk strings over high movable bridges; the source calls it a close relative of the Chinese ch'in.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §11.1 'The Koto', pp. 287-289"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: hear a koto note and see its decay; code labels the partials.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.17.09",
+     "title": "The shakuhachi",
+     "teaches": "The shakuhachi is an end-blown bamboo flute with five finger holes, suited to Japanese pentatonic music; lip and blowing changes and forked fingerings give the other notes their own colour.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §16.7 'Simple Flute-Type Instruments', pp. 448-449"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-ABX: compare a plain-fingered and a lip-bent shakuhachi note; code shows the pitch and spectrum differences.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.17.10",
+     "title": "Taiko",
+     "teaches": "The large o-daiko is struck with padded beaters and its modes are not harmonic, so its pitch is indefinite.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §18.15 'Japanese Drums', pp. 525-527"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: compare an o-daiko with a tabla; code labels which is harmonic.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.17.11",
+     "title": "Checkpoint: Middle East and East Asia",
+     "teaches": "Explain maqam and the instruments, and tune a scale in cents.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.17.01",
+      "HISTORY.17.05",
+      "HISTORY.17.08"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Diatonic Modes', p. 678",
+      "Fletcher and Rossing 1991, §21.13 'Ancient Chinese Two-Tone Bells', pp. 600-601",
+      "Fletcher and Rossing 1991, §11.1 'The Koto', pp. 287-289"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: mixed questions, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.18",
+   "title": "Folk and drone traditions worldwide",
+   "summary": "Drones, heterophony, uneven bars and overtone singing: folk ideas a producer can use.",
+   "interactive": "A drone-and-chanter rack with a heterophony panel. The learner builds a drone with a melody above it and then several slightly different copies of one tune; code checks the drone tuning and shows where the copies differ.",
+   "lessons": [
+    {
+     "id": "HISTORY.18.01",
+     "title": "Drone plus melody: the bagpipe",
+     "teaches": "A Highland bagpipe has three drone pipes and a melody chanter, yet listeners usually hear one instrument.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Huron 2016, Voice Leading, 'Hierarchical Streams', pp. 163-164"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ABX: build a drone and chanter patch and say whether you hear one source or several; the app records the answer and shows the source.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.18.02",
+     "title": "The didjeridu",
+     "teaches": "The didjeridu is a hollowed tree trunk 1 to 2 m long; its drone sits near 60 Hz and is played rhythmically.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Fletcher and Rossing 1991, §14.1 'Historical Development of Brass Instruments', p. 365"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + C-RACK: look at a didjeridu drone, then make a 60 Hz rhythmic drone on the synth; code checks the fundamental.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.18.03",
+     "title": "Heterophony",
+     "teaches": "Heterophony is several players performing different versions of one line at once; it is rare in Western music.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "Huron 2016, Voice Leading, 'Types of Part-Writing', p. 103"
+     ],
+     "status": "sourced",
+     "interaction": "C-ROLL: make three slightly different copies of one tune and play them together; code shows where they differ.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.18.04",
+     "title": "Uneven bars in folk dance",
+     "teaches": "Balkan folk music uses bars with a prime number of pulses, grouped into long and short beats.",
+     "does": "lab",
+     "requires": [
+      "RHYTHM.11.04"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-GRID + C-TAP: tap a 7-pulse bar grouped 2+2+3; code scores timing.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "HISTORY.18.05",
+     "title": "Overtone singing",
+     "teaches": "In throat and overtone singing one singer holds a drone and picks out single harmonics above it as a melody.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-VOICE + C-SPECTRUM: hum a low note and try to boost one harmonic; code shows which harmonic is strongest.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.18.06",
+     "title": "Collecting folk song",
+     "teaches": "Recording machines let collectors save folk music, and also changed what was kept.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE: place early field recording on the line; code checks the order.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.18.07",
+     "title": "Checkpoint: folk and drone",
+     "teaches": "Explain drone, heterophony and uneven bars, and build a drone patch.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.18.01",
+      "HISTORY.18.03"
+     ],
+     "sources": [
+      "Huron 2016, Voice Leading, 'Hierarchical Streams', pp. 163-164",
+      "Huron 2016, Voice Leading, 'Types of Part-Writing', p. 103"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-RACK: mixed questions and a patch check, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.19",
+   "title": "A history of recording technology",
+   "summary": "From cylinders and discs through radio, the loudspeaker and tape to sampling: how recording changed what music is.",
+   "interactive": "A media bench: the same clip played through a modelled cylinder, a 78, a radio, tape and a digital file, with a spectrum below. A timeline holds each machine. The learner places them and hears the bandwidth and noise change; code checks dates and shows the measured bandwidth.",
+   "lessons": [
+    {
+     "id": "HISTORY.19.01",
+     "title": "Cylinders and discs",
+     "teaches": "Edison's cylinders and Berliner's discs were the first formats for selling recorded music; at first they only captured performances.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Electronic Music in the Twentieth Century', p. 3"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: place the cylinder and the disc; code checks the order.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.19.02",
+     "title": "Sound without a visible source",
+     "teaches": "Records and radio brought acousmatic listening, hearing without seeing the source, into the home.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 1, 'The situation of electronic music', pp. 3-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: read the card and answer two questions; code scores them.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.19.03",
+     "title": "The Telharmonium, 1906",
+     "teaches": "Cahill's Telharmonium (1906) mixed many sine waves electrically and offered 36 keys per octave.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and the early history of electronic music', pp. 204-206",
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE + C-RACK: place it on the line and add sines to hear what summing does; code checks the date.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.19.04",
+     "title": "Theremin, Ondes Martenot, Trautonium",
+     "teaches": "The theremin gave continuous pitch, the Ondes Martenot (1928) added a ribbon to a keyboard, and the Trautonium (1934) made subharmonics.",
+     "does": "read",
+     "requires": [
+      "METHODS.8.02"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and the early history of electronic music', pp. 204-206"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK: play a glide, then add subharmonics at 1/2, 1/3, 1/4 of a note; code checks the frequencies.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.19.05",
+     "title": "The loudspeaker",
+     "teaches": "The loudspeaker of the 1920s let sound be projected anywhere, but composers only used it as art from the 1950s.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 8, 'History of spatialization in electronic music', pp. 242-243"
+     ],
+     "status": "sourced",
+     "interaction": "C-TIMELINE: place the loudspeaker and the first spatial electronic works; code checks the dates.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.19.06",
+     "title": "Recording on tape",
+     "teaches": "Tape could be cut, spliced, reversed and changed in speed; this opened tape music in Paris and New York.",
+     "does": "read",
+     "requires": [
+      "HISTORY.7.09"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Tape-Based Composition', p. 5",
+      "Roads 2015, Composing Electronic Music, ch. 4, 'Tools, materials, and organization intertwine: case in point, the liberation of time', p. 71"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO: reverse, splice and vary the speed of a clip; code checks each edit.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.19.07",
+     "title": "Tape-replay keyboards and early samplers",
+     "teaches": "Keyboards that played tapes came before digital samplers, which arrived from 1979; this story is told in GENRE.",
+     "does": "read",
+     "requires": [
+      "GENRE.2.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE: link tape keyboards to samplers in GENRE.2; code checks the links.",
+     "minutes": 10
+    },
+    {
+     "id": "HISTORY.19.08",
+     "title": "Record lengths shaped songs",
+     "teaches": "The playing time of each format, from early discs to the LP and the 12-inch single, shaped how long pieces were.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE + C-ARRANGE: place formats with their lengths and fit a track to each; code checks the fit.",
+     "minutes": 15
+    },
+    {
+     "id": "HISTORY.19.09",
+     "title": "Hear the old media",
+     "teaches": "Play one clip through modelled cylinder, 78, tape and digital chains and hear how bandwidth and noise change.",
+     "does": "lab",
+     "requires": [],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-ABX + C-SPECTRUM: put four versions in date order by ear; code checks the order and shows each bandwidth.",
+     "minutes": 20
+    },
+    {
+     "id": "HISTORY.19.10",
+     "title": "Checkpoint: recording technology",
+     "teaches": "Place the machines in time and explain what each one made possible.",
+     "does": "quiz",
+     "requires": [
+      "HISTORY.19.01",
+      "HISTORY.19.03",
+      "HISTORY.19.06"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, Creating Sounds from Scratch, 'Electronic Music in the Twentieth Century', p. 3",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and the early history of electronic music', pp. 204-206",
+      "Roads 2015, Composing Electronic Music, ch. 12, 'Sound mixing: historical background', pp. 372-373"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-TIMELINE: mixed questions and a timeline check, scored by code.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "HISTORY.20",
+   "title": "Projects across the traditions",
+   "summary": "Longer pieces that take one idea from outside electronic music and use it in a track, with honest credit.",
+   "interactive": "Project briefs with checklists. Code checks what it can (tempo, loop lengths, tuning, the presence of a credits note with sources); the learner judges the music and writes what was borrowed and from where.",
+   "lessons": [
+    {
+     "id": "HISTORY.20.01",
+     "title": "Write the credits first",
+     "teaches": "Before borrowing, write down the tradition, the idea, the people and recordings it comes from and the sources you read.",
+     "does": "project",
+     "requires": [
+      "HISTORY.1.07"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: fill a credits card; code checks every field is filled and each claim has a source.",
+     "minutes": 90
+    },
+    {
+     "id": "HISTORY.20.02",
+     "title": "A ground-bass breakbeat track",
+     "teaches": "Build a track on a repeating Baroque-style ground under a breakbeat, varying the parts above it.",
+     "does": "project",
+     "requires": [
+      "HISTORY.4.05"
+     ],
+     "sources": [
+      "Gotham et al 2022, Open Music Theory, 'Ground Bass', pp. 263-267"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-STUDIO: code checks that the ground repeats exactly and that at least four variations occur; the learner judges the result.",
+     "minutes": 60
+    },
+    {
+     "id": "HISTORY.20.03",
+     "title": "Phase music for the dance floor",
+     "teaches": "Build a track where two copies of a loop drift out of phase over a steady kick.",
+     "does": "project",
+     "requires": [
+      "HISTORY.8.03"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 6, 'Liberation of time from meter', pp. 152-156"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-STUDIO: code checks the offsets and the kick; the learner judges the groove.",
+     "minutes": 60
+    },
+    {
+     "id": "HISTORY.20.04",
+     "title": "A gamelan-tuned downtempo sketch",
+     "teaches": "Write a psydub or downtempo sketch whose lead and pads use your inharmonic bells and a beating pair.",
+     "does": "project",
+     "requires": [
+      "HISTORY.16.08"
+     ],
+     "sources": [
+      "Fletcher and Rossing 1991, §19.10 'Gamelan Instruments', pp. 552-553",
+      "Roads 2015, Composing Electronic Music, ch. 7, 'Pitch and timbre, consonance and dissonance', pp. 202-203"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-STUDIO: code checks the bell partial ratios and beat rate; the learner judges the mix.",
+     "minutes": 60
+    },
+    {
+     "id": "HISTORY.20.05",
+     "title": "A clave or tal under glitch-hop",
+     "teaches": "Run a clave or a tal cycle under a glitch-hop beat and mark where it lines up with the bar.",
+     "does": "project",
+     "requires": [
+      "HISTORY.13.03",
+      "RHYTHM.10.01"
+     ],
+     "sources": [
+      "No document in the folder covers this yet"
+     ],
+     "status": "needs-source",
+     "interaction": "C-PROJECT + C-GRID: code checks the cycle lengths and marks the coincidences; the learner judges the feel.",
+     "minutes": 60
+    },
+    {
+     "id": "HISTORY.20.06",
+     "title": "Capstone: a track built on a borrowed idea",
+     "teaches": "Finish a track built on one idea from outside electronic music, with a credits note naming the tradition, the people and the sources.",
+     "does": "project",
+     "requires": [
+      "HISTORY.20.01"
+     ],
+     "sources": [
+      "Roads 2015, Composing Electronic Music, ch. 1, 'Commonalities between electronic music and traditional music', pp. 7-9"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: brief and checklist; code checks length, loudness, clipping and that the credits note is complete; the learner judges the music.",
+     "minutes": 120
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Western art music (HISTORY.2-7): a survey history would fill the many needs-source lessons and check the dates taken from theory and composition books; Burkholder, Grout and Palisca, 'A History of Western Music', or Taruskin, 'The Oxford History of Western Music'.",
+  "20th-century music, minimalism and experimental music (HISTORY.6-8): Ross, 'The Rest Is Noise'; Nyman, 'Experimental Music: Cage and Beyond' (Riley, Reich, Glass, Cage); Toop, 'Ocean of Sound' (drone and ambient threads).",
+  "Electronic and tape history behind HISTORY.7 and HISTORY.19: Holmes, 'Electronic and Experimental Music'; Chadabe, 'Electric Sound'.",
+  "Blues, gospel and jazz (HISTORY.9-10): Gioia, 'The History of Jazz' for New Orleans to fusion; nothing in the folder covers gospel, free jazz or the big-band era.",
+  "Soul, R&B, rock and the studio era (HISTORY.11): Milner, 'Perfecting Sound Forever' for the studio as instrument and multitrack practice.",
+  "Jamaica (HISTORY.12): Veal, 'Dub' for sound systems, ska, rocksteady, reggae and riddims; Snoman's short account is a production manual's view and needs checking.",
+  "Latin America, the Caribbean and Africa (HISTORY.13-14): Titon (ed.), 'Worlds of Music' for clave, son, samba and West African timelines; Agawu, 'The African Imagination in Music' for timelines, polyrhythm and the debate around them; nothing in the folder covers clave, highlife or Afrobeat.",
+  "Indian, Indonesian, Middle Eastern and East Asian music (HISTORY.15-17): Wade, 'Thinking Musically' and Titon (ed.), 'Worlds of Music' for rag, maqam, gamelan cycles and interlocking parts; Clayton covers North Indian performance and time but not rag theory in depth.",
+  "Folk and drone traditions (HISTORY.18) and how recording shaped music (HISTORY.19): Katz, 'Capturing Sound' for record lengths, field recording and the effect of recording on performance; Milner, 'Perfecting Sound Forever'.",
+  "How to listen and how histories are written (HISTORY.1): Wade, 'Thinking Musically' and Titon (ed.), 'Worlds of Music' on whose music gets studied and how."
+ ]
+}

@@ -5,7 +5,7 @@ The working list for the owner and the assistant. Tick a box when a thing is don
 
 ## The syllabus (10 Dec 2026)
 - [x] Full syllabus in `docs/syllabus/`: 5,920 lessons in 28 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
-- [x] Time estimate on every lesson (`minutes`, from `estimate.py`): about 1,880 hours for one pass; owner to correct any that feel wrong
+- [x] Time estimate on every lesson (`minutes`, from `estimate.py`): about 1,900 hours for one pass; owner to correct any that feel wrong
 - [x] Compared with Berklee's two electronic music degrees (`docs/syllabus/BERKLEE_COMPARISON.md`): 14 things we could add (modular, MIDI, code-built tools, sound for picture, recording, vocals, live performance, three genres, capstone, career...), and what only a college can give
 - [x] Added from the Berklee review (11 Dec 2026, owner's picks): VOCAL track (vocal production, 6 units, 46 lessons), trap (GENRE.16 history, STUDIO.18 studio), DESIGN.13 ambient textures and soundscapes, PIANO.18 the MIDI keyboard as a controller
 - [x] Added 11 Dec (owner's request): VOCAL deepened to 199 lessons (expert level), M4L Max for Live course (164), DSP patching track (172), HISTORY music beyond electronic (193); checked reading list in docs/syllabus/READING_LIST.md

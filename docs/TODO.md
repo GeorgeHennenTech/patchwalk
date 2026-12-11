@@ -13,7 +13,7 @@ The working list for the owner and the assistant. Tick a box when a thing is don
 - [ ] Blocks, our own patcher (the Grid idea, our code): plan in docs/BLOCKS_PLAN.md; build P0 (engine spike and speed test) first. Owner to decide the name and whether the Studio instrument or the lessons come first
 - [x] Live devices pass (11 Dec 2026): DAW.33 adds External Audio Effect, Drift, Convolution Reverb and Granulator II
 - [x] Studio quick wins (11 Dec 2026): insert silence, delete time, duplicate time; a loop brace to drag with start and length fields; Cmd/Ctrl+Up/Down halve or double the loop; Cmd/Ctrl+Shift+E downloads MIDI; saved breaks, clips and starting patterns can be heard before loading. Not yet: cut and paste time, H and W fit
-- [ ] Pre-existing browser-test failures on main: organize.e2e (folder order) fails every run; clean.e2e sweep threshold (-114) fails some runs
+- [x] Browser tests green again (11 Dec 2026): folder uploads are taken in path order (organize.e2e); the sweep and warp readings take the cleanest of up to three listens (clean.e2e); the time-editing test sets its loop through the boxes
 - [ ] Owner: find the texts in docs/syllabus/LITERATURE_NEEDED.md (tier 1 first)
 - [ ] Owner: decide on the rest: an AI-tools unit, a music-and-the-mind unit (needs the brain-claims rule relaxed to "only what a study measured, with the source"), a scoring course, a game-audio course (PROC.9 exists); sound for picture and live performance were declined for now
 - [ ] Literature: a trap history text (GENRE.16 and STUDIO.18 are unsourced) and a vocal-production book

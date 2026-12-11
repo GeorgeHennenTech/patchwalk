@@ -1,10 +1,10 @@
 # Patchwalk syllabus
 
-5928 lessons in 28 tracks. 174 lessons need nothing first (places to start). Sourced: 4248, partly: 1208, needs a source: 472.
+6014 lessons in 29 tracks. 174 lessons need nothing first (places to start). Sourced: 4320, partly: 1222, needs a source: 472.
 
 Each lesson lists what must be understood first. The course is a map, not a line.
 
-Estimated time, one focused pass through every lesson: about 1,903 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
+Estimated time, one focused pass through every lesson: about 1,926 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
 
 | Track | Units | Lessons | Time |
 |---|---|---|---|
@@ -26,6 +26,7 @@ Estimated time, one focused pass through every lesson: about 1,903 hours. Lesson
 | DAW · The built-in DAW and Ableton Live 11 | 33 | 478 | 153 h |
 | SAMPLE · Sampling and audio editing | 7 | 94 | 32 h |
 | FX · Effects and signal processing (what each tool does) | 10 | 210 | 64 h |
+| RIFT · Rift: multipolar distortion in Ableton Live | 11 | 86 | 23 h |
 | ARRANGE · Composition and arrangement | 13 | 219 | 73 h |
 | MIX · Mixing (using the tools in a mix) | 14 | 252 | 80 h |
 | VOCAL · Vocal production | 19 | 199 | 77 h |
@@ -19363,6 +19364,530 @@ Where an effect sits, in what order, and how signals are split, sent and recombi
 - Aliasing caused by distortion and the use of oversampling have no page in the assigned texts (Stilson and Smith 1996 and Välimäki 2006 in the folder cover aliasing in oscillators and may stretch to it).
 - Reverse reverb, tape stop and freeze-style effects need a source beyond Puckette's delay chapter.
 - Vocoder and grain delay lessons wait for those devices to be built (STOCK_PLUGINS.md, 'Hard' list).
+
+## RIFT · Rift: multipolar distortion in Ableton Live
+
+*About 23 hours.* Learn Minimal Audio's Rift distortion plugin, used for real inside Ableton Live: presets, Play View, multi-band, the distortion engine, feedback, filter, modulation, MIDI, and six sound-design projects. Patchwalk gives the brief and drawn signal-flow diagrams, and checks the audio you bounce from Live; it never sees Rift's knobs.
+
+### RIFT.1 What Rift is and how it flows (1 h 5 min)
+
+What Rift is, why it treats the top and bottom of the wave separately, the path a sound takes through it, its two views, and how Patchwalk checks work you do in Rift.
+
+*Interactive:* Patchwalk draws Rift's signal flow as a live C-FLOW diagram and gives short reading cards and quizzes. All hands-on work happens in the real Rift on a track in Ableton Live; the learner bounces audio from Live and drops it into Patchwalk. Code cannot see Rift's knobs, only the exported audio, so it measures what it can (harmonics, level, change over time) and the learner judges the rest by ear.
+
+- **RIFT.1.01 What Rift is** (10 min) — Rift is a distortion plugin built around 30 algorithms. Two of them are blended in its waveform engine, with drive, stages, a feedback processor, filters and modulation around them. Why it matters: distortion adds harmonics, and Rift lets you control how two algorithms combine to make them.  
+  *First:* DAW.15, FX.3. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: match five Rift sections to one-line jobs; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 5; Senior 2011, 12.1 'Distortion' (opening of 'Beyond EQ'), pp. 191-193
+- **RIFT.1.02 Installing Rift and opening it in Live** (10 min) — Rift runs as a 64-bit AU, VST, VST3 or AAX plugin and needs an online login once to activate. After installing, rescan plugins in Live if Rift does not appear, then drop it on an audio track.  
+  *First:* RIFT.1.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: put the install, rescan and insert steps in order; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 3-4; Ableton Live 11 Manual, pp. 317-318
+- **RIFT.1.03 Why multipolar: two halves of the wave** (10 min) — Rift processes the positive (top) and negative (bottom) parts of a waveform separately and blends the two halves. Its makers say this often sounds clearer than plain parallel or serial chains. Why: a shaper acts on each sample's value, so the top and bottom can be bent differently.  
+  *First:* RIFT.1.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-CURVE: drag a different curve onto the top and bottom halves of a drawn sine and see the new shape; code draws the result from your curves.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 6; Puckette 2006, 5.3 'Waveshaping', pp. 126-129
+- **RIFT.1.04 The signal path: drive to output** (10 min) — Sound enters through Drive (input gain), then the distortion engine, then feedback, with the filter placed before the distortion or after the feedback, and finally Output with a limiter and dry/wet. The follower, LFO, two Curves and two macros sit in the middle and move knobs but make no sound.  
+  *First:* RIFT.1.03. *Does:* read. *Status:* sourced  
+  *Interaction:* C-FLOW + C-QUIZ: build Rift's chain from blocks, with the filter in both places it can go; code checks the order and that the modulators are not in the audio path.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 9
+- **RIFT.1.05 Play View, Advanced View and dark mode** (10 min) — Play View is the default: macros and the key distortion controls with a scope. Advanced View shows every option. Switch with the tabs at the bottom; light and dark skins are a toggle.  
+  *First:* RIFT.1.04. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: sort eight jobs into 'Play View is enough' or 'needs Advanced View'; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 7-8
+- **RIFT.1.06 How Patchwalk checks your Rift work** (15 min) — Bounce a short dry clip and the same clip through Rift from Live, at matched loudness, and drop both in. Code compares harmonics, per-band change, loudness and movement over time. It cannot see Rift's settings. Always match levels before you compare, because the louder version usually sounds better.  
+  *First:* RIFT.1.04, DAW.12, HEAR.4. *Does:* lab. *Status:* partly  
+  *Interaction:* C-METER + C-SPECTRUM: drop a dry and a Rift bounce; code reports LUFS of each, gain-matches them and shows the added harmonics. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Ableton Live 11 Manual, p. 259; Moulton 2022, 'Hearing Amplitude', p. 11; Moore 2012, ch. 10, '3A The Interpretation of Specifications', pp. 358-361
+
+### RIFT.2 Presets: packs, tags and saving (1 h)
+
+Find sounds fast in Rift's preset library by pack or by tag, try random presets safely, and save your own with tags.
+
+*Interactive:* Done in Rift inside Live. Patchwalk gives a short brief per step; the learner bounces level-matched before/after clips and code compares them. Code cannot see which preset is loaded, only the audio.
+
+- **RIFT.2.01 The pack browser and favourites** (20 min) — Click the preset name in the top bar to open the browser. In the Packs view, pick a themed pack to list its presets, and star a preset to add it to Favourites. Audition five packs on the same drum loop.  
+  *First:* RIFT.1.06. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-ABX: bounce one loop through five presets; code levels them to the same LUFS so you rank them by tone, not loudness. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 10
+- **RIFT.2.02 Random preset: save first** (10 min) — The random-preset button picks any preset from the whole library. Save your current sound before you press it, or it is gone.  
+  *First:* RIFT.2.01. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-QUIZ: three short scenarios; say when to save before randomising; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 11
+- **RIFT.2.03 The tag browser** (10 min) — Tags filter all presets at once by instrument, style, character and effect type. Click tags to add them, click a selected tag to remove it, and Clear All to start again.  
+  *First:* RIFT.2.01. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-QUIZ: given a brief (a bass, aggressive), pick which tags to select; code marks it, then you try the search in Rift.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 12
+- **RIFT.2.04 Saving your own preset** (10 min) — Use the save icon on the top bar, choose or type tags, and name the preset; it then appears under User. User presets live in a Minimal/Rift/Presets/User folder on your drive.  
+  *First:* RIFT.2.03. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-QUIZ: put the save steps in order and pick the right User folder for your system; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 13
+- **RIFT.2.05 Rift presets and Live presets** (10 min) — Rift's own presets live in Rift's library on your computer. A Live device preset or a Set stores the plugin's current state with it. Know which one you are saving so a sound is not lost between projects.  
+  *First:* RIFT.2.04, DAW.15. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-QUIZ: which save keeps a sound for every project, and which keeps it in one Set; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 13; Ableton Live 11 Manual, pp. 325-328
+
+### RIFT.3 Play View: drive, macros and the distortion engine (2 h 50 min)
+
+Every control in Play View: drive, output and the limiter, dry/wet, the two macros, the two distortion types and their shapes, stages, blend, and the two scopes.
+
+*Interactive:* Done in Rift inside Live. Patchwalk draws a code-made copy of the distortion picture (a sine bent by two curves) as a teaching aid, not a clone of Rift. The learner bounces a test tone or loop and code measures harmonics, level, crest factor and DC. Every comparison is level-matched first. Code cannot see the knobs.
+
+- **RIFT.3.01 Drive and Drive Boost** (15 min) — Drive raises the input gain so the distortion works harder. Drive Boost doubles Drive's range, but very high drive tends to make different settings sound alike. Why: the harder you hit a shaper, the more of the wave reaches its bent part.  
+  *First:* RIFT.1.06, FX.3. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-METER: bounce a sine at three Drive settings; code counts harmonics above a floor for each, after level-matching. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 15; Senior 2011, 12.1 (how hard you drive them), p. 193; Puckette 2006, 5.3 'Waveshaping', pp. 126-129
+- **RIFT.3.02 Output and the output limiter** (15 min) — Output sets gain before the limiter, to make up for Drive or to push into the limiter. The limiter is a soft-clipping glue limiter that stops output above 0 dB: Off, Purple (gentle, smoother) or Red (punchy soft clipping).  
+  *First:* RIFT.3.01. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SCOPE: bounce a drum loop with the limiter off, Purple and Red; code reports peak, true peak and crest factor for each. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 15
+- **RIFT.3.03 Clipping as a loudness tool, and its cost** (20 min) — Soft clipping can raise loudness by shaving peaks, as Rift's Red and Purple limiter modes do. Push too far and you trade punch and clarity for level. Compare clipped and unclipped versions only at matched loudness.  
+  *First:* RIFT.3.02, MASTER.6. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-ABX: clip a loop harder in three steps; code levels them to equal LUFS and shows peak-to-loudness ratio dropping; you pick where it stops sounding better.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 15; Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Clipping, Soft Clipping and Oversampled Clipping', pp. 127-128; Snoman 2009, ch. 20 'Mastering', 'Brickwall/Soft Limiting', p. 419
+- **RIFT.3.04 Dry/wet and the meters** (15 min) — Dry/Wet blends Rift's processed sound with the dry input, which is parallel distortion inside one plugin. The input meter shows level before Rift, the output meter after.  
+  *First:* RIFT.3.01. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SPECTRUM: bounce a bass at 100%, 50% and 20% wet; code shows how much fundamental is kept and how many harmonics are added in each. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 16; Senior 2011, 12.1, p. 194
+- **RIFT.3.05 The two macros** (10 min) — Each macro knob moves several settings at once, chosen by the preset's maker. Load presets and sweep both macros to hear how much one knob can change.  
+  *First:* RIFT.2.01. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: bounce a slow macro sweep over a held note; code draws the spectrogram and marks where the sound changes most; you describe the change in words.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 17
+- **RIFT.3.06 Positive and negative distortion types** (10 min) — Pick one algorithm for the top part of the waveform and another for the bottom. Play View lets you choose from all 30.  
+  *First:* RIFT.1.03. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: label which half each type acts on in a drawn waveform; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 18
+- **RIFT.3.07 The five families of algorithm** (15 min) — Waveshape gives saturation and overdrive; Wavefold gives harmonically complex folding; Noise generates noise and saturates; Bit Depth gives bright harmonics and amplitude effects; Sample Rate gives aliasing and inharmonic tones. Why: each bends the wave in a different way, so each adds a different set of harmonics.  
+  *First:* RIFT.3.06, ACOU.5. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-QUIZ: bounce a 110 Hz sine through one type from each family; code labels harmonic versus inharmonic lines and noise floor; you match each bounce to its family. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 18; Puckette 2006, 5.3 'Waveshaping', pp. 130-131; Snoman 2009, ch. 5 'Bit rates' and 'Bit depth', pp. 129-133; Snoman 2009, ch. 5 'Digital audio' (sampling rate and aliasing), pp. 127-129; Howard and Angus 2009, §1.6.2 'The spectrum of periodic sound waves', pp. 60-62
+- **RIFT.3.08 Shape and Shape Link** (10 min) — Positive and Negative Shape set the depth and style of each type; higher is always more intense. Shape Link moves both together, but not their modulation.  
+  *First:* RIFT.3.07. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: bounce one type at low, mid and high Shape; code shows the harmonic count rising. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 19
+- **RIFT.3.09 Stages: more passes, more effect** (15 min) — Stages sets how many distortion stages run. More stages give a stronger effect and cost more CPU. For heavier sounds the manual suggests more Drive and more Stages.  
+  *First:* RIFT.3.08. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-METER: bounce the same setting with few and many stages, level-matched; code compares harmonic count and spectral centroid. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 19
+- **RIFT.3.10 Blend and blend mode** (20 min) — Blend sets where one distortion ends and the other begins; left favours the positive type, right the negative. Hard mode adds the halves with an immediate cut and usually sounds brighter. Smooth mode interpolates and usually sounds warmer.  
+  *First:* RIFT.3.08. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX + C-SPECTRUM: bounce Hard and Smooth with the same types, level-matched; code compares high-frequency energy; you pick which is which by ear.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 20
+- **RIFT.3.11 Reading the two scopes** (10 min) — The distortion scope shows what drive and distortion do to a 0 dB sine, ignoring feedback, filter and output. The oscilloscope shows Rift's final output. The red line marks the blend: above it is the positive type, below it the negative.  
+  *First:* RIFT.3.10. *Does:* read. *Status:* sourced  
+  *Interaction:* C-SCOPE + C-QUIZ: Patchwalk draws three bent sines; say which shows Smooth blend and which shows a heavier negative shape; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 21
+- **RIFT.3.12 Checkpoint: Play View** (15 min) — Name what each Play View control does and predict how a bounce will change when you move it.  
+  *First:* RIFT.3.11. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-SPECTRUM: five 'what changed?' pairs (drive, stages, blend mode, limiter, dry/wet), level-matched; code marks your answers.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 14-21
+
+### RIFT.4 Multi-band: keep the effect where you want it (1 h 10 min)
+
+Split the sound into low, effect and high bands so distortion, feedback and filter work only where you want them, usually leaving the low end clean.
+
+*Interactive:* Done in Rift inside Live, in Play or Advanced View. Patchwalk draws the three bands and crossovers as a C-FLOW diagram. Code compares level-matched dry and wet bounces band by band with C-SPECTRUM; it cannot see where you set the crossovers, only what changed in each part of the spectrum.
+
+- **RIFT.4.01 Why split the bands** (10 min) — Distorting the whole bass muddies the low end. Keeping the lows clean and distorting the mids makes a bass audible on small speakers without losing weight. Rift's multi-band crossover sends any mix of distortion, feedback and filter through one effect band.  
+  *First:* RIFT.3, MIX.7, MIX.11. *Does:* read. *Status:* sourced  
+  *Interaction:* C-FLOW + C-QUIZ: draw a bass split into low, effect and high bands, and say which band should stay clean; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 22; Senior 2011, ch. 13 'Frequency-Selective Dynamics', 'Do-It-Yourself Multiband Processing', pp. 209-211; Senior 2011, ch. 3 'Low-End Damage Limitation', 'Preemptive Strikes at the Low End; Simplify the Problem', pp. 53-54; Senior 2011, ch. 12 'Beyond EQ', pp. 191-195
+- **RIFT.4.02 Turning multi-band on, module by module** (10 min) — Multi-band Active turns band processing on for the whole plugin. Separate switches send the distortion, the feedback and the filter through it. The Multi-band view button swaps the scope for the band view.  
+  *First:* RIFT.4.01. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-QUIZ: given three wanted results, choose which module switches to turn on; code marks it, then you set them in Rift.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 22-23; Rift Manual (Minimal Audio), pp. 43-44
+- **RIFT.4.03 Crossovers: where the effect band starts and stops** (10 min) — Low and High Crossover set the band edges. Set the low crossover above the bass's fundamental to keep the sub clean.  
+  *First:* RIFT.4.02. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: bounce a bass dry and wet; code measures the change below 100 Hz and in the mids, and passes when the lows change by less than 1 dB. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 24; Rift Manual (Minimal Audio), p. 45; Senior 2011, ch. 12 'Beyond EQ', 'Low-end Enhancements; Incorporating a MIDI Subsynth', pp. 195-199
+- **RIFT.4.04 Solo the effect band** (10 min) — Solo Band plays the effect band alone so you can hear exactly what the distortion is doing in it.  
+  *First:* RIFT.4.03. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: bounce the soloed band; code finds its upper and lower edges, so you can check them against where you meant to set the crossovers.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 23; Rift Manual (Minimal Audio), p. 44
+- **RIFT.4.05 Band gains and Refilter** (15 min) — Low and high band gain set the level of the untouched bands. Effect band gain makes up for level the effect adds. Refilter filters the effect band for a warmer sound.  
+  *First:* RIFT.4.03. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SPECTRUM: bounce with Refilter off and on, level-matched; code compares high-frequency energy in the effect band. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 23-24; Rift Manual (Minimal Audio), pp. 44-45
+- **RIFT.4.06 Clean lows, gritty mids on a bass** (15 min) — Put Rift on a bass, turn multi-band on for the distortion, keep the sub clean and push the mids hard. Check it stays heavy on big speakers and reads on small ones.  
+  *First:* RIFT.4.05, MIX.11. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-METER: drop dry and wet bounces; code checks the band below your crossover changed by under 1 dB, the mids gained harmonics, and the low end stays mono. You judge the tone on a small-speaker simulation.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 22-24; Senior 2011, ch. 12 'Beyond EQ', pp. 191-195; Senior 2011, ch. 18 'Stereo Enhancements', p. 264
+
+### RIFT.5 Advanced View: the distortion engine in depth (2 h 50 min)
+
+Trim, each algorithm family in depth, aliasing on purpose and by accident, lopsided waves, stereo modes, and how Rift compares with Live's own distortion devices.
+
+*Interactive:* Done in Rift's Advanced View inside Live. Patchwalk gives briefs and code-drawn curves and spectra. Code measures bounced audio: harmonic count, inharmonic (aliased) energy above a threshold, DC offset, stereo correlation and loudness. Before/after pairs are always level-matched. Code cannot see the knobs.
+
+- **RIFT.5.01 Advanced View and Trim** (10 min) — Open Advanced View with the knob tab at the bottom. Its top bar adds account info and this manual. Trim raises input gain and lowers output gain to match, so you drive harder without the result getting noticeably louder. That keeps your ears honest.  
+  *First:* RIFT.3, HEAR.4. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER: bounce three Trim settings; code reports how little the LUFS moved while harmonics rose. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 25-26; Moulton 2022, 'Hearing Amplitude', p. 11
+- **RIFT.5.02 Waveshape and wavefold** (10 min) — Waveshape types soft-clip and saturate; wavefold types fold the wave back on itself for complex harmonics. Why: clipping flattens the peaks, while folding turns them back, adding many more harmonics as drive rises.  
+  *First:* RIFT.5.01, FX.3, SYNTH.8. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: bounce a sine through one waveshape and one wavefold type at rising drive; code plots harmonic count against drive for each. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 29; Puckette 2006, 5.3 'Waveshaping', pp. 130-131; Esqueda et al 2017, 'Introduction', p. 192
+- **RIFT.5.03 Noise and bit depth types** (15 min) — Noise types generate noise and saturate. Bit depth types cut the signal's dynamic resolution, giving bright harmonics and amplitude effects. Why: fewer levels means rounding error, heard as grit.  
+  *First:* RIFT.5.02. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-SCOPE: bounce a quiet and a loud sine through a bit depth type; code shows the steps on the wave and the noise floor in each. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 29; Snoman 2009, ch. 5 'Bit rates' and 'Bit depth', pp. 129-133
+- **RIFT.5.04 Sample rate types: aliasing on purpose** (20 min) — Sample rate types reduce frequency resolution, giving aliasing and inharmonic tones. Why: frequencies above half the sample rate fold back down to pitches that do not fit the note.  
+  *First:* RIFT.5.03, SYNTH.11. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM + C-ABX: bounce a slow pitch rise through a sample rate type; code marks lines that move against the note as aliases and reports their energy above a threshold.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 29; Puckette 2006, 'The sampling theorem', pp. 59-61; Snoman 2009, ch. 5 'Digital audio' (sampling rate and aliasing), pp. 127-129
+- **RIFT.5.05 When aliasing is not wanted** (15 min) — Heavy drive on any type can add harmonics above half the sample rate, which fold back as harsh, unrelated tones, worst on high notes. Some designs oversample to avoid this. The manual does not describe an oversampling setting, so check high notes by ear and spectrum, and filter or ease off if they turn harsh.  
+  *First:* RIFT.5.04, SYNTH.8. *Does:* lab. *Status:* partly  
+  *Interaction:* C-SPECTRUM: bounce a high note with a waveshape type at rising drive; code flags inharmonic energy above a threshold and shows at which drive it appears.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 29; Snoman 2009, ch. 5 'Digital audio' (sampling rate and aliasing), pp. 127-129; Esqueda et al 2017, 'Antialiasing', pp. 195-196
+- **RIFT.5.06 Different halves, lopsided wave** (15 min) — If the positive and negative halves are bent differently, the wave becomes lopsided. That adds even harmonics, and can add a DC offset that wastes headroom. Why: a curve that is not the same on both sides makes even harmonics, and a high-pass removes the offset.  
+  *First:* RIFT.5.02, ACOU.5. *Does:* lab. *Status:* partly  
+  *Interaction:* C-SPECTRUM + C-METER: bounce a sine with matching, then different, positive and negative types; code reports odd versus even harmonic energy and DC offset for each. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 29-31; Puckette 2006, 5.3 'Waveshaping', pp. 131-132; Puckette 2006, 'One-pole, one-zero high-pass filter', p. 237
+- **RIFT.5.07 Blend in depth on the distortion scope** (15 min) — Move Blend and switch Hard and Smooth while watching the distortion scope's red line. Learn to predict the bounce's brightness from the picture.  
+  *First:* RIFT.5.06. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SCOPE + C-SPECTRUM: predict brighter or darker for four blend settings, then bounce them; code checks your predictions against high-frequency energy.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 31; Rift Manual (Minimal Audio), p. 42
+- **RIFT.5.08 Stereo modes** (15 min) — Stereo is normal. Wide inverts the multipolar processing on the right channel for mono-compatible width. Mid Side processes mid and sides separately; Mid processes only the mid; Sides processes only the sides. Distorting only the sides keeps a bass's centre clean.  
+  *First:* RIFT.5.07, MIX.11. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SPECTRUM: bounce Stereo, Wide and Sides; code reports stereo correlation and the mono sum's level for each. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 31; Senior 2011, ch. 18 'Stereo Enhancements', p. 264
+- **RIFT.5.09 Hearing how much distortion** (15 min) — Gross distortion is easy to hear; slight distortion takes practice, and how audible it is depends on the material. Train with Rift at small and large amounts on a voice, a bass and drums.  
+  *First:* RIFT.5.03, EAR.3. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX: level-matched dry and Rift bounces at shrinking Shape amounts; a staircase finds the smallest amount you can still hear on each source.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 19; Moulton 2022, 'Volume Two: Effects & Signal Processing: Hearing Distortion', p. 11; Moulton 2022, 'A/B drills reference guide', p. 25
+- **RIFT.5.10 Bright, rough or smooth** (20 min) — Hard blend, bit depth and sample rate types make a sound brighter and rougher; Smooth blend and Refilter make it warmer. Sharpness and roughness are measurable, but whether it suits the song is your call.  
+  *First:* RIFT.5.08, HEAR.7. *Does:* lab. *Status:* partly  
+  *Interaction:* C-SPECTRUM + C-ABX: bounce four settings, level-matched; code reports spectral centroid and fast-modulation energy as rough stand-ins for sharpness and roughness; you rank them by ear.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 20; Rift Manual (Minimal Audio), p. 23; Fastl and Zwicker 2007, sect. 9.1-9.2 'Dependencies of Sharpness; Model of Sharpness', pp. 239-243; Fastl and Zwicker 2007, sect. 11 'Roughness', pp. 257-264
+- **RIFT.5.11 Rift against Live's own distortion** (20 min) — Compare Rift with Live's Saturator and Redux on the same bass. Saturator bends the whole wave with one chosen curve; Redux lowers sample rate and bits. Rift splits top and bottom halves and stacks stages. Level-match every comparison.  
+  *First:* RIFT.5.04, DAW.25. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX + C-SPECTRUM: bounce the bass through each device, level-matched; code shows each spectrum; you say which you would choose and why.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 29-31; Ableton Live 11 Manual, p. 488; Ableton Live 11 Manual, pp. 478-480
+
+### RIFT.6 Feedback: resonance, echoes and safe chaos (2 h)
+
+Rift's feedback processor after the distortion: tuned and timed ranges, amount and inversion, distortion inside the loop, spread, filters, mix and pitch snap.
+
+*Interactive:* Done in Rift's Advanced View inside Live. Patchwalk draws the feedback loop as a C-FLOW diagram with the distortion inside it. Code measures bounced audio: pitched peaks for tuned ranges, echo spacing for timed ranges, stereo spread, and runaway level (peaks pinned at the limiter). Code cannot see the knobs.
+
+- **RIFT.6.01 What the feedback module does** (10 min) — After the distortion, the signal can be fed back into itself. That gives tuned resonances, stereo delays, distorted feedback and chorus-like movement. The bypass switch helps A/B and saves CPU; Stereo or Ping Pong sets how echoes move between channels.  
+  *First:* RIFT.3, DSP.13. *Does:* read. *Status:* sourced  
+  *Interaction:* C-FLOW + C-QUIZ: trace a sound round the loop and say what one more trip adds; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 32; Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189
+- **RIFT.6.02 Frequency and its ranges: tuned or timed** (10 min) — Frequency sets how often the signal feeds back. Its range picks the units: MIDI or Tune (notes), Comb (Hz), Free (milliseconds), or Sync, Norm, Trip and Dot (tempo divisions). Tuned ranges suit resonator, flanger and chorus effects; timed ranges suit delays and echoes.  
+  *First:* RIFT.6.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ: match six wanted effects to a frequency range; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 33
+- **RIFT.6.03 Comb and Tune: a resonance you can pitch** (10 min) — In Comb or Tune range, short feedback makes a comb filter that rings at a pitch. Why: a delayed copy added back reinforces one frequency and its multiples.  
+  *First:* RIFT.6.02, SYNTH.3. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: bounce noise through Tune range set to A; code finds the comb's peaks and checks they sit on A and its harmonics. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 33; Snoman 2009, 'Comb', p. 18; Puckette 2006, 'Delay networks', pp. 180-184
+- **RIFT.6.04 Free and synced echoes** (10 min) — In Free range Frequency is a delay time in milliseconds; in Sync, Norm, Trip and Dot it follows Live's tempo. Use a synced setting for echoes that sit in the groove.  
+  *First:* RIFT.6.02. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: bounce a single snare hit with a dotted echo; code measures the echo spacing against the tempo and names the division. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 33
+- **RIFT.6.05 Feedback amount, and inverting it** (10 min) — Feedback Amount sets how much signal goes round again; negative values invert the fed-back signal. That is easiest to hear with tuned frequencies, where it shifts which pitches ring.  
+  *First:* RIFT.6.03. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: bounce noise at the same tuned frequency with positive then negative amount; code shows the peaks moving between the two. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 34; Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189
+- **RIFT.6.06 Feedback Distort: the shaper in the loop** (15 min) — Feedback Distort sends the loop through the distortion engine. Each pass bends the sound again, so results change a lot with the algorithms chosen and can blow up easily.  
+  *First:* RIFT.6.05, DSP.13. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-METER: bounce a short hit with Feedback Distort off and on; code shows how long the tail lasts and whether level runs away to the limiter.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 34; Puckette 2006, 5.3 'Waveshaping', pp. 126-129; Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189
+- **RIFT.6.07 Keeping feedback under control** (15 min) — Raise the feedback high-pass to stop low-end build-up, lower the low-pass for warmth, and use Feedback Mix to balance the loop against the signal entering it. Keep the output limiter on while you explore. The Follow modulator, later, can tame it too.  
+  *First:* RIFT.6.06. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SPECTRUM: bounce a wild feedback patch before and after taming; code checks low-frequency energy fell and peaks no longer sit pinned at the ceiling. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 35; Rift Manual (Minimal Audio), p. 27; Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211
+- **RIFT.6.08 Spread: width, detune and chords** (15 min) — Feedback Spread sets different left and right frequencies. Just above or below zero gives width without moving the pitch; more spread gives chord-like tuned effects or stereo patterns in timed ranges.  
+  *First:* RIFT.6.03. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SPECTRUM: bounce small and large spread; code reports stereo correlation and the left and right peak pitches. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 34
+- **RIFT.6.09 Pitch snap: feedback in a scale** (10 min) — Pitch Snap quantises the feedback frequency to the notes you switch on, or to a preset scale. With all notes off it moves freely. Lock Scale keeps your notes when you change presets; Pitch Snap Link shares notes with the filter cutoff.  
+  *First:* RIFT.6.03. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: bounce a slow sweep of frequency with a minor scale snapped; code tracks the main peak and checks each step lands on a scale note. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 36-37
+- **RIFT.6.10 Checkpoint: feedback** (15 min) — Choose a range, amount, spread and safety setting for a given sound, and spot a runaway loop.  
+  *First:* RIFT.6.09. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-SPECTRO: five bounces (comb, synced echo, inverted, spread, runaway); name each; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 32-37
+
+### RIFT.7 The filter: before or after (1 h 25 min)
+
+Rift's filter: before the distortion or after the feedback, its three families, cutoff ranges, resonance, morph, spread, mix, amp mod and pitch snap.
+
+*Interactive:* Done in Rift's Advanced View inside Live. Patchwalk draws both routings as C-FLOW diagrams and the filter's response as a curve. Code compares level-matched bounces with C-SPECTRUM. It cannot see the knobs.
+
+- **RIFT.7.01 Pre or post: where the filter sits** (10 min) — Routing Pre puts the filter before distortion and feedback, ideal for more distorted effects. Post puts it after both, good for trimming the rich harmonics they make. The bypass switch helps A/B and saves CPU.  
+  *First:* RIFT.6.01, SYNTH.3. *Does:* read. *Status:* sourced  
+  *Interaction:* C-FLOW + C-QUIZ: place the filter for three briefs; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 38; Senior 2011, 12.1 (EQ the distortion channel), p. 194; Pejrolo and Metcalfe 2017, 'Distortion', p. 76
+- **RIFT.7.02 Hearing pre against post** (20 min) — A low-pass before distortion changes what gets bent, so the distortion makes new highs. The same low-pass after trims what came out. Why: a filter shapes whatever spectrum reaches it.  
+  *First:* RIFT.7.01. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX + C-SPECTRUM: bounce the same filter Pre and Post, level-matched; code compares energy above the cutoff; you name which is which by ear.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 38; Puckette 2006, 'Subtractive synthesis', pp. 250-251; Senior 2011, 12.1 (EQ the distortion channel), p. 194
+- **RIFT.7.03 Filter families and Morph** (10 min) — Basic types are standard 24 dB filters; Morph types glide between filter types; Peaking types use peaks and notches for formant and phaser-like effects. Morph moves between a filter's internal settings.  
+  *First:* RIFT.7.01. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: bounce noise while sweeping Morph on one Morph and one Peaking type; code shows where peaks and notches move. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 38-39
+- **RIFT.7.04 Cutoff, its ranges and resonance** (10 min) — Cutoff is set in Hz or as notes, depending on its range: MIDI, Hz or Tune. Resonance boosts the cutoff region.  
+  *First:* RIFT.7.03, SYNTH.3. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: bounce noise with Tune range set to a note and high resonance; code finds the peak and names the note. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 39; Pejrolo and Metcalfe 2017, 'Low-pass filter (resonance)', pp. 61-63
+- **RIFT.7.05 Filter spread and filter mix** (15 min) — Filter Spread moves the left and right cutoffs apart for width. Filter Mix blends the unfiltered and filtered signal.  
+  *First:* RIFT.7.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SPECTRUM: bounce spread at zero and high; code compares left and right spectra and correlation. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 39
+- **RIFT.7.06 Amp mod: harmonics from the filter** (10 min) — Filter Amp Mod adds audio-rate amplitude modulation that follows the cutoff. It makes extra harmonics that can sound like FM; with Tune or MIDI ranges they can be melodic.  
+  *First:* RIFT.7.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: bounce a sine with amp mod off and on; code finds the new sidebands and their spacing. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 40
+- **RIFT.7.07 Cutoff pitch snap** (10 min) — Snap the cutoff to chosen notes or a preset scale in MIDI and Tune ranges. Modulating cutoff with snap on makes melodies from the filter.  
+  *First:* RIFT.7.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: bounce resonant noise with a modulated, snapped cutoff; code tracks the peak and checks it lands on scale notes. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 40-41
+
+### RIFT.8 Modulation: making Rift move (1 h 25 min)
+
+Which controls can be modulated, parameter options, randomising, the modulation system's terms, assigning and depth, depth modulation, unipolar and bipolar, and the two macros.
+
+*Interactive:* Done in Rift's Advanced View inside Live. Patchwalk draws a C-FLOW map of sources and destinations. Code measures movement in the bounce over time (C-SPECTRO, level over time); it cannot see the routings, so the learner also answers short quizzes about them.
+
+- **RIFT.8.01 What can move, and parameter options** (10 min) — Any knob or slider can be modulated; pulldowns and buttons cannot. Double-click resets a control. Control-click gives Add Mod, Reset, and Lock, which keeps a value when presets change.  
+  *First:* RIFT.3, SYNTH.6. *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ: sort eight Rift controls into 'can be modulated' or 'cannot'; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 46; Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87
+- **RIFT.8.02 Randomize: smart and by module** (15 min) — Randomize makes 'intelligent' random settings: Smart (distortion, plus feedback and filter when active), or one module, or the modulators. Drive, multi-band, output and some routing and range settings are left alone, so set those first to guide it. Lock a control to protect it. Save before you press.  
+  *First:* RIFT.8.01. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-METER: pick which of ten settings randomize will leave alone; code marks it. Then bounce three randomised variations; code level-matches them for you to rank.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 47
+- **RIFT.8.03 Sources, icons and sliders: the words** (10 min) — Modulation sources in Rift are Macro 1, Macro 2, Follow, LFO, Curve 1 and Curve 2. The coloured modulator icon is dragged onto a control. A modulation slider appears beside it, and a depth indicator shows the range.  
+  *First:* RIFT.8.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ: label the icon, slider and depth indicator on a drawn knob; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 48-49
+- **RIFT.8.04 Assigning modulation and setting depth** (10 min) — Drag a source's icon onto a control, or Control-click and choose Add Mod. Drag the new slider up for positive depth, down for negative. Most controls take up to four sources.  
+  *First:* RIFT.8.03. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: assign the LFO to Shape and bounce four bars; code checks the harmonic content rises and falls in a repeating cycle. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 49-50; Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87
+- **RIFT.8.05 Depth modulation** (10 min) — A second source can control how much a primary modulator moves a control. Drag its icon onto the modulation slider, or use Add Depth Mod. The inner ring is the depth modulator; Shift-drag sets the primary amount alone.  
+  *First:* RIFT.8.04, SYNTH.6. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: let a macro scale an LFO's effect on Drive; bounce a macro sweep; code shows the cycle's size growing. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 50-51; Pejrolo and Metcalfe 2017, 'Modulation Matrix', p. 87
+- **RIFT.8.06 Unipolar or bipolar** (10 min) — By default modulation is unipolar: it moves only one way from where the control sits. Bipolar moves equally above and below. Double-click a slider to zero it; Control-click to remove it.  
+  *First:* RIFT.8.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-CURVE + C-QUIZ: Patchwalk draws a knob's path for four settings; say which is unipolar up, unipolar down, bipolar or inverted; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 52
+- **RIFT.8.07 Your own two macros** (10 min) — Assign several controls to each macro and set each depth, then rename the macros by double-clicking their labels. Aim for two knobs that each take the sound somewhere useful.  
+  *First:* RIFT.8.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: bounce a slow sweep of each macro; code shows how far the spectrum travels over each sweep; you judge if both are useful.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 53; Rift Manual (Minimal Audio), p. 17
+- **RIFT.8.08 Automating Rift's macros from Live** (10 min) — Show the macros in Live's device panel so clips and automation can move them. Then a single automation lane drives everything the macro controls.  
+  *First:* RIFT.8.07, DAW.15. *Does:* lab. *Status:* partly  
+  *Interaction:* C-SPECTRO: draw a macro automation ramp over eight bars and bounce it; code checks the sound changes steadily across the bars. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 53; Ableton Live 11 Manual, pp. 319-322
+
+### RIFT.9 Follow, LFO and Curves (2 h)
+
+Rift's three moving sources: an envelope follower that tracks the input, a morphing LFO with randomise, and two drawable Curves with a full Curve View for sequencing.
+
+*Interactive:* Done in Rift's Advanced View inside Live. Patchwalk draws LFO and Curve shapes with C-CURVE as teaching pictures. Code measures how the bounce moves over time: cycle rate against tempo, steps, and level following the input. It cannot see the modulators.
+
+- **RIFT.9.01 Follow: the input drives the knobs** (15 min) — Follow is an envelope follower. It turns the level of the sound coming into Rift into a control signal, like Live's Envelope Follower. Attack sets how fast it reacts; Release how fast it falls back. Either can sync to tempo; Envelope Gain boosts or trims it.  
+  *First:* RIFT.8.04, DAW.19.12. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SPECTRO: map Follow to Drive on a drum loop; code checks harmonics rise on each hit and fall between them. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 54; Puckette 2006, 'Envelope following', pp. 252-254; Ableton Live 11 Manual, pp. 667-668
+- **RIFT.9.02 Follow taming feedback** (15 min) — Assign Follow to the feedback amount, or to Feedback Mix, so loud input ducks the loop. Intense feedback stays under control and blooms in the gaps.  
+  *First:* RIFT.9.01, RIFT.6.07. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SPECTRO: bounce a feedback patch on drums with and without Follow; code compares tail level during hits and in gaps.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 54; Rift Manual (Minimal Audio), p. 34
+- **RIFT.9.03 LFO: rate, sync and shape** (10 min) — The LFO's Rate can sync to tempo. Shape picks sine, triangle, down ramp or square; with Shape Snap off the shapes morph smoothly between them.  
+  *First:* RIFT.8.04, SYNTH.5. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: map the LFO to cutoff, synced to quarter notes; code measures the cycle against the tempo. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 55; Pejrolo and Metcalfe 2017, 'Low-frequency oscillator', p. 68; Snoman 2009, 'Customizing sounds (sync to tempo)', pp. 83-84
+- **RIFT.9.04 LFO randomise** (10 min) — Randomize adds randomness to the LFO; each shape randomises its own way, and a new random shape comes each cycle or retrigger. Random steps, much like sample-and-hold, are a classic source of unpredictable movement.  
+  *First:* RIFT.9.03. *Does:* lab. *Status:* partly  
+  *Interaction:* C-SPECTRO: bounce eight cycles with randomise at zero and high; code measures how much each cycle differs from the last. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 56; Pejrolo and Metcalfe 2017, 'Sample-and-hold', pp. 68-69
+- **RIFT.9.05 Curves: rate, presets and random shapes** (10 min) — Two Curve modulators take custom or preset shapes for looping or one-shot movement and sequences. Rate can sync. Load and save Curve presets from the topbar. Randomize Curve makes LFO-like (smooth, linear, chaos), sequenced (steps, segments, gates) or ramp shapes.  
+  *First:* RIFT.9.03. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-QUIZ: bounce a Steps and a Gates curve on Drive; code shows the stepped pattern; you match each bounce to its curve type.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 57-58
+- **RIFT.9.06 Drawing a curve** (10 min) — Double-click to add or delete a point, drag points and lines, Shift-drag off the grid, Command- or Control-drag a segment, select several points by dragging, and Shift-click a line to straighten it.  
+  *First:* RIFT.9.05. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-CURVE: redraw a target shape in Patchwalk's practice editor with the same moves; code scores the match. Then draw it in Rift and bounce; code checks the movement repeats per bar.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 59
+- **RIFT.9.07 Curve View: grids, snap and undo** (10 min) — Curve View is the larger editor. Horizontal grids can be Standard, Triplet or Odd; the vertical grid divides the level, useful for exact values. Snap to Grid, Clear and Undo are on its topbar.  
+  *First:* RIFT.9.06. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-QUIZ: pick a horizontal grid for straight, swung-triplet and odd rhythms; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 60-62
+- **RIFT.9.08 Shape tools and slope** (10 min) — Shape tools stamp shapes onto the horizontal grid for quick sequences. Slope bends the chosen shape from straight to curved, and the slope indicator shows it.  
+  *First:* RIFT.9.07. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: stamp a one-bar sequence onto Drive and bounce two bars; code checks both bars match. Code hears only the bounced audio, never Rift's knobs.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 63-64
+- **RIFT.9.09 Rhythmic distortion from a curve** (15 min) — Modulating Drive makes rhythmic effects. Put a Gates or Steps curve, synced, on Drive and Shape so the distortion pumps with the beat.  
+  *First:* RIFT.9.08. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-METER: bounce four bars; code measures harmonic content per sixteenth and checks the pattern lines up with the tempo grid.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 9; Rift Manual (Minimal Audio), p. 58
+- **RIFT.9.10 Checkpoint: modulation** (15 min) — Name the source and route behind five moving sounds, and say how to make each one move more or less.  
+  *First:* RIFT.9.09. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-QUIZ + C-SPECTRO: five bounces (follow, synced LFO, random LFO, stepped curve, depth-modulated); code marks your answers.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 46-64
+
+### RIFT.10 Playing Rift with MIDI (55 min)
+
+Rift also listens to MIDI notes: feedback frequency and filter cutoff can follow them, and the LFO and Curves can restart on each note.
+
+*Interactive:* Done in Live with a MIDI track sending notes to Rift. Patchwalk gives the routing as a C-FLOW diagram and the notes as a C-ROLL part. Code checks the bounce's pitched peaks against the notes you wrote; it cannot see the routing itself.
+
+- **RIFT.10.01 Rift is also a MIDI effect** (10 min) — Some of Rift's features respond to MIDI notes: feedback frequency and filter cutoff in MIDI range, where the knob transposes the note by semitones, and LFO and Curve retriggering. Each DAW sends MIDI to effects its own way.  
+  *First:* RIFT.9. *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ: say which four Rift features react to notes and what each knob then does; code marks it.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 65; Rift Manual (Minimal Audio), p. 33; Rift Manual (Minimal Audio), p. 39
+- **RIFT.10.02 Sending notes to Rift in Live** (15 min) — Make a MIDI track and set its output to the track holding Rift, then pick Rift as the destination if Live lists it. Live sends one track's notes to a device on another track the same way. Write notes with Draw Mode.  
+  *First:* RIFT.10.01, DAW.12, DAW.8. *Does:* lab. *Status:* partly  
+  *Interaction:* C-FLOW + C-ROLL: draw the routing, then write a four-note part; code checks the part. Then bounce in Live; code checks a pitched peak appears for each note.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 65; Ableton Live 11 Manual, pp. 265-267; Ableton Live 11 Manual, p. 193
+- **RIFT.10.03 Feedback that plays your notes** (10 min) — Set the feedback range to MIDI so the resonance follows the notes, with Frequency as a semitone offset. Pitch Snap Link can share the scale with the cutoff.  
+  *First:* RIFT.10.02, RIFT.6.09. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: bounce noise through Rift playing a four-note part; code tracks the resonant peak and scores it against your notes.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 65; Rift Manual (Minimal Audio), p. 33; Rift Manual (Minimal Audio), p. 37
+- **RIFT.10.04 A cutoff that follows the keys** (10 min) — Set the cutoff range to MIDI so the filter tracks the notes; add Amp Mod for melodic harmonics.  
+  *First:* RIFT.10.02, RIFT.7.06. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRUM: bounce a drum loop with the cutoff following a bass line; code checks the filter peak moves with each note.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 65; Rift Manual (Minimal Audio), pp. 39-40
+- **RIFT.10.05 Retriggering the LFO and Curves** (10 min) — The LFO's MIDI retrigger can be Off (free looping), Purple (notes restart the loop) or Orange (one-shot envelope). Curves use Off, Blue (restart) or Orange (one-shot). Retriggering lines the movement up with each note.  
+  *First:* RIFT.10.02, RIFT.9.05. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: bounce a curve on Drive with retrigger off and on; code checks whether each note's movement starts the same way.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 65; Rift Manual (Minimal Audio), p. 56; Rift Manual (Minimal Audio), p. 58; Pejrolo and Metcalfe 2017, 'Sync/free/retrigger', pp. 69-70
+
+### RIFT.11 Projects: Rift in real sounds (6 h)
+
+Six sound-design projects using Rift, each tied to a genre studio: a growling mid-bass, a slow heavy mid, smashed drums, a driven 808, gritty vocals and a moving texture.
+
+*Interactive:* C-PROJECT briefs done in Rift inside Live. The learner bounces dry and processed clips. Code checks what it can (clean lows, added harmonics, movement over time, loudness, aliasing and DC) on level-matched pairs, and says plainly that it cannot see the patch or judge taste. The learner judges by ear against a reference.
+
+- **RIFT.11.01 Project: a growling mid-bass** (60 min) — Build a growling mid-bass for glitch-hop. Clean sub below the crossover, multi-band distortion in the mids, a filter and a synced curve for talk and movement, and macros to play it.  
+  *First:* RIFT.4.06, RIFT.9.08, DESIGN.2, STUDIO.15.07. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-SPECTRUM + C-SPECTRO: drop dry and Rift bounces; code checks the lows changed under 1 dB, mids gained harmonics, the sound moves in time, no DC and no strong aliasing. You judge the growl.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 22-24; Rift Manual (Minimal Audio), pp. 38-40; Rift Manual (Minimal Audio), pp. 57-58; Senior 2011, ch. 12 'Beyond EQ', 'Low-end Enhancements; Incorporating a MIDI Subsynth', pp. 195-199; Snoman 2009, ch. 4 Customizing Sounds, pp. 81-82
+- **RIFT.11.02 Project: a slow, heavy mid for early dubstep** (60 min) — Make a dark mid-bass that moves slowly over a clean sub: gentle waveshaping, a low-pass after the distortion, and a slow synced LFO on cutoff and Shape.  
+  *First:* RIFT.4.06, RIFT.9.03, STUDIO.11.07. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-SPECTRO: code checks the slow cycle matches a tempo division, the sub stays clean and loudness is level-matched to the dry; you judge the weight.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 29; Rift Manual (Minimal Audio), p. 38; Rift Manual (Minimal Audio), p. 55; Mouraviev 2024, Dancecult 16(1), pp. 55, 58; Pejrolo and Metcalfe 2017, 'Low-Frequency Oscillator; Sync/Free/Retrigger', pp. 68-70
+- **RIFT.11.03 Project: smashed drums** (60 min) — Make a break hit hard for jungle and drum and bass. Drive into Rift, use Dry/Wet for parallel crunch, Red limiter for punchy clipping, and keep the kick's low end clean with multi-band.  
+  *First:* RIFT.3.03, RIFT.4.06, STUDIO.9.13. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-METER: code compares crest factor and LUFS of dry and smashed loops, checks true peak under 0 dB and the kick's low band barely changed; you judge punch at matched loudness.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 15-16; Rift Manual (Minimal Audio), pp. 22-24; Senior 2011, 12.1, p. 194; Owsinski 2013, ch. 9 'The Dynamics Element', 'Compressing Loops', pdf p. 169; Katz 2002, ch. 10 'Dynamic Range, Part Two: Downward Processes', 'Clipping, Soft Clipping and Oversampled Clipping', pp. 127-128
+- **RIFT.11.04 Project: a driven 808 for trap** (60 min) — Add grit to an 808 so it reads on phones while the sub stays round. Distort only the effect band, use Trim to keep level honest, and check the glides stay clean.  
+  *First:* RIFT.5.01, RIFT.4.06, STUDIO.18.06. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-SPECTRUM: code checks harmonics added above the crossover, the sub's level unchanged and no aliasing on the glide; you judge it on a small-speaker simulation.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 26; Rift Manual (Minimal Audio), pp. 22-24; Snoman 2009, ch. 4 Sub-Bass, pp. 103-104; Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354; Senior 2011, ch. 12 'Beyond EQ', pp. 191-195
+- **RIFT.11.05 Project: gritty vocals** (60 min) — Give a vocal grit without losing words. Use a parallel Rift with a Pre filter, mild drive, or the Mid or Sides stereo modes, blended under the clean voice. Then push one phrase into a sound-design effect with feedback.  
+  *First:* RIFT.7.02, RIFT.5.08, VOCAL.12, VOCAL.15. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-METER + C-ABX: code level-matches dry and processed vocals and reports added harmonics and presence-band energy; you judge whether every word is still clear.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), p. 16; Rift Manual (Minimal Audio), p. 31; Rift Manual (Minimal Audio), p. 38; Senior 2011, pdf pp. 203-205; Senior 2011, pdf p. 205; Owsinski 2013, pdf p. 120; Snoman 2009, ch. 7 'Pitched Vocals', pdf p. 182
+- **RIFT.11.06 Project: a moving texture** (60 min) — Turn a plain pad or field recording into a slowly evolving texture for psydub and downtempo. Use tuned feedback with pitch snap, spread, a drawn curve, randomised LFO and Follow, kept under control by the limiter.  
+  *First:* RIFT.6.09, RIFT.9.04, DSP.13, STUDIO.16.08. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-SPECTRO: code checks the texture keeps changing over 30 seconds, stays out of runaway level and keeps its resonances on the chosen scale; you judge the mood.  
+  *In Patchwalk today:* outside: done in Rift (Minimal Audio) inside Ableton Live  
+  *Sources:* Rift Manual (Minimal Audio), pp. 34-37; Rift Manual (Minimal Audio), pp. 54-58; Pejrolo and Metcalfe 2017, 'Liquid', pp. 197; Charles 2020, Dancecult 12(1), pp. 35-38; Puckette 2006, 7.10 'Examples' (variable delay line: the flanger, with a clip inside the loop), pp. 209-211
+
+**Gaps in RIFT:**
+
+- Version: the Rift manual in the library gives no version number. Controls, preset packs and menus may differ in newer Rift releases; check the current manual on minimal.audio if something does not match.
+- The manual names the five algorithm families but not the 30 individual algorithms, the number of stages available, or any control ranges, so no lesson teaches a named algorithm or a numeric range.
+- The manual does not mention oversampling or anti-aliasing. The lesson on unwanted aliasing teaches checking by ear and spectrum instead of a Rift setting.
+- The manual does not say how to send MIDI to an effect plugin in Live (p. 65 points to the DAW manual), and the Live 11 manual describes the MIDI-track routing only for instruments (pp. 265-267). The MIDI routing lesson is 'partly' until a Live source covering MIDI to audio-effect plugins is added.
+- The manual does not say whether Rift's macros appear as host-automatable parameters; the macro automation lesson is 'partly' for that reason.
+- Skipped: system requirements detail and Windows ProgramData folder steps (p. 13), the account and tooltip buttons (p. 15), and the support page (p. 66). They are not skills.
+- Manual inconsistencies: p. 10 says to select TAGS to open the pack browser (it should read PACKS); p. 36 says feedback pitch snap affects 'KEY and TUNE modes' while p. 37 says 'MIDI and TUNE'. Lessons follow p. 37 and the general description.
+- Pages 22-24 and 43-45 (multi-band) and the distortion pages in Play and Advanced View repeat each other; lessons cite both where they apply.
+- Measurements of sharpness and roughness use spectral centroid and fast-modulation energy as stand-ins; the psychoacoustic models in the tie-in sources are not implemented.
+- Project lessons are 'partly': the genre traits come from the genre studio lessons, several of which are themselves only partly sourced.
 
 ## ARRANGE · Composition and arrangement
 

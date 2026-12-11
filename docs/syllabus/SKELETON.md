@@ -206,3 +206,6 @@ STUDIO.19 Rave hardcore, 1991-1992 · STUDIO.20 Drumfunk: the edited break · ST
 
 ## Unit added 11 Dec 2026 (Live devices pass)
 DAW.33 More devices: hardware, Drift, Convolution Reverb and Granulator II (External Audio Effect sourced from the Live 11 manual; the rest from the ideas until Ableton's chapters are in the library). The Drum Synths were already in DAW.19.
+
+## Track added 11 Dec 2026
+RIFT: the Rift distortion plugin (Minimal Audio), used in Live alongside the lessons. RIFT.1 What Rift is and how it flows · RIFT.2 Presets · RIFT.3 Play View · RIFT.4 Multi-band · RIFT.5 Advanced View distortion · RIFT.6 Feedback · RIFT.7 The filter · RIFT.8 Modulation · RIFT.9 Follow, LFO and Curves · RIFT.10 Playing Rift with MIDI · RIFT.11 Projects

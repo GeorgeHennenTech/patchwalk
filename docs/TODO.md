@@ -4,7 +4,7 @@ The working list for the owner and the assistant. Tick a box when a thing is don
 (https://claude.ai/artifact/7sHF6r2vvBuxa8DSkcfcPz); keep the two in step. `docs/HANDOFF.md` has the background.
 
 ## The syllabus (10 Dec 2026)
-- [x] Full syllabus in `docs/syllabus/`: 5,928 lessons in 28 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
+- [x] Full syllabus in `docs/syllabus/`: 6,014 lessons in 29 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
 - [x] Time estimate on every lesson (`minutes`, from `estimate.py`): about 1,900 hours for one pass; owner to correct any that feel wrong
 - [x] Compared with Berklee's two electronic music degrees (`docs/syllabus/BERKLEE_COMPARISON.md`): 14 things we could add (modular, MIDI, code-built tools, sound for picture, recording, vocals, live performance, three genres, capstone, career...), and what only a college can give
 - [x] Added from the Berklee review (11 Dec 2026, owner's picks): VOCAL track (vocal production, 6 units, 46 lessons), trap (GENRE.16 history, STUDIO.18 studio), DESIGN.13 ambient textures and soundscapes, PIANO.18 the MIDI keyboard as a controller
@@ -12,6 +12,8 @@ The working list for the owner and the assistant. Tick a box when a thing is don
 - [x] Breakbeat writing filled in (11 Dec): studios for rave hardcore, drumfunk, breakcore, big beat, Florida breaks, electro, tech-funk/acid breaks/nu-funk and breakstep (STUDIO.19-26), and a break-editing drill unit (RHYTHM.13)
 - [ ] Blocks, our own patcher (the Grid idea, our code): plan in docs/BLOCKS_PLAN.md; build P0 (engine spike and speed test) first. Owner to decide the name and whether the Studio instrument or the lessons come first
 - [x] Live devices pass (11 Dec 2026): DAW.33 adds External Audio Effect, Drift, Convolution Reverb and Granulator II
+- [x] Studio quick wins (11 Dec 2026): insert silence, delete time, duplicate time; a loop brace to drag with start and length fields; Cmd/Ctrl+Up/Down halve or double the loop; Cmd/Ctrl+Shift+E downloads MIDI; saved breaks, clips and starting patterns can be heard before loading. Not yet: cut and paste time, H and W fit
+- [ ] Pre-existing browser-test failures on main: organize.e2e (folder order) fails every run; clean.e2e sweep threshold (-114) fails some runs
 - [ ] Owner: find the texts in docs/syllabus/LITERATURE_NEEDED.md (tier 1 first)
 - [ ] Owner: decide on the rest: an AI-tools unit, a music-and-the-mind unit (needs the brain-claims rule relaxed to "only what a study measured, with the source"), a scoring course, a game-audio course (PROC.9 exists); sound for picture and live performance were declined for now
 - [ ] Literature: a trap history text (GENRE.16 and STUDIO.18 are unsourced) and a vocal-production book
@@ -197,7 +199,7 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Bioacoustics: animal signals, choruses and soundscapes
 - [ ] The ear and illusions: a listening-lab page for the hearing and illusion lessons
 - [ ] Source texts for bioacoustics and hearing (none in the library yet; the explanations wait for them)
-- [ ] Lessons on the distortion plugin Rift (Minimal Audio); its manual is in the library
+- [x] Rift track in the syllabus (11 Dec 2026): 86 lessons in 11 units, taught alongside the real plugin in Live (not cloned), checked on exported audio; tied to distortion, aliasing, feedback, filters, modulation, multiband, loudness and the bass-music studios
 - [x] Take in the literature the owner uploaded on 20 Nov 2026: seventeen documents (Chowning on FM; Rajala on infrasound; Senn 2016 and 2018 and Hove 2014 on groove, microtiming and bass timing; Hockman and Davies on breakbeats; Puckette's book; both Yamaha VL1 manuals; Karjalainen on plucked strings; Bank on piano; Dattorro on reverb; Stilson and Smith on alias-free waveforms; Szabo on the supersaw; the Buchla wavefolder paper; Raman 1920 on Indian drums; a Knowles white paper) and the Groove MIDI Dataset
 - [ ] Still to arrive from the owner's list of six papers: Frühauf, Kopiez and Platz, "Music on the timing grid"
 - [x] Library tab: a Sources shelf listing every text like a database, with a search inside them (20 Nov 2026)

@@ -3718,6 +3718,204 @@
      "minutes": 15
     }
    ]
+  },
+  {
+   "id": "STUDIO.18",
+   "title": "Trap",
+   "summary": "Half-time drums, hi-hat rolls and the 808 as kick and bass.",
+   "interactive": "The beat studio with a hi-hat roll tool and an 808 lab showing the sub's pitch and length against the kick. Code checks tempo, snare placement, roll timing and whether kick and 808 clash.",
+   "lessons": [
+    {
+     "id": "STUDIO.18.01",
+     "title": "Where it came from",
+     "teaches": "A short look back before you write.",
+     "does": "read",
+     "requires": [
+      "GENRE.16.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "STUDIO.18.02",
+     "title": "Listening map: half-time at 130 to 150",
+     "teaches": "Map tempo, feel and where the 808 plays in three references.",
+     "does": "lab",
+     "requires": [
+      "GENRE.15.01",
+      "GENRE.16.02"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.18.03",
+     "title": "Drums: kick, clap and space",
+     "teaches": "The half-time skeleton: kick, snare or clap on beat 3, lots of room.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.3.07",
+      "STUDIO.18.02"
+     ],
+     "sources": [
+      "Mouraviev 2024, Dancecult 16(1), pp. 56",
+      "Snoman 2009, ch. 18, pp. 349"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: program the skeleton; code checks the snare on beat 3 and tempo.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.18.04",
+     "title": "Drums: hi-hat rolls and triplets",
+     "teaches": "Rolls at 1/32 and triplets, with velocity and pitch moves.",
+     "does": "daw",
+     "requires": [
+      "RHYTHM.4.03",
+      "STUDIO.18.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 11, pp. 236",
+      "Snoman 2009, ch. 12, pp. 253-254"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: write a bar of hats with two rolls and a triplet burst; code checks note values and velocity shape.",
+     "minutes": 15
+    },
+    {
+     "id": "STUDIO.18.05",
+     "title": "The 808: kick and bass in one",
+     "teaches": "A tuned, long sine-based note that hits and then holds the low end.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.2.22",
+      "DESIGN.6.05"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U11",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E6.5",
+      "Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE + C-SPECTRUM: build an 808 and tune it to the key; code checks pitch and decay.",
+     "minutes": 25
+    },
+    {
+     "id": "STUDIO.18.06",
+     "title": "808 glides and drive",
+     "teaches": "Slides between notes and distortion so it reads on small speakers.",
+     "does": "synth",
+     "requires": [
+      "STUDIO.18.05",
+      "SYNTH.9",
+      "FX.3"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 4 Sub-Bass, pp. 103-104",
+      "Patchwalk plan (not a book): IMPACTS.md T4.1",
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U1 level 3"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: add glide and drive; code checks glide time and added harmonics.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.18.07",
+     "title": "Kick and 808 that don't fight",
+     "teaches": "Tune them together, or let one duck the other.",
+     "does": "daw",
+     "requires": [
+      "MIX.11",
+      "STUDIO.18.05"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 19 'Mixing', pp. 388-390"
+     ],
+     "status": "partly",
+     "interaction": "C-METER + C-SPECTRUM: fix a clash; code measures low-band overlap.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.18.08",
+     "title": "Melody: dark loops, bells and plucks",
+     "teaches": "Short minor loops that leave room for a voice.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.5",
+      "THEORY.4"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PIANO + C-ROLL: write a 4-bar loop; code checks key and note range.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "STUDIO.18.09",
+     "title": "Room for a voice",
+     "teaches": "Leave a gap in the mids for a rapper, a singer or a chop.",
+     "does": "daw",
+     "requires": [
+      "VOCAL.3.11"
+     ],
+     "sources": [
+      "Senior 2011, pdf p. 225",
+      "Owsinski 2013, pdf p. 120"
+     ],
+     "status": "partly",
+     "interaction": "C-EQ + C-SPECTRUM: carve the beat for a vocal; code measures the dip.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.18.10",
+     "title": "Arrangement: hooks, verses and drop-outs",
+     "teaches": "Change the beat by taking things away, not only adding.",
+     "does": "daw",
+     "requires": [
+      "ARRANGE.1",
+      "STUDIO.18.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-ARRANGE: lay out a 2-minute beat; code checks sections and drop-outs.",
+     "minutes": 20
+    },
+    {
+     "id": "STUDIO.18.11",
+     "title": "Write one: a full trap beat",
+     "teaches": "From empty project to a mixed beat.",
+     "does": "project",
+     "requires": [
+      "STUDIO.18.07",
+      "STUDIO.18.10"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-PROJECT: finish a beat; code checks tempo, snare placement, 808 tuning and level.",
+     "minutes": 120
+    },
+    {
+     "id": "STUDIO.18.12",
+     "title": "Make it your own: trap with your psychedelic bass sounds",
+     "teaches": "Put your own sound design on a trap skeleton.",
+     "does": "project",
+     "requires": [
+      "STUDIO.18.11",
+      "STUDIO.17.01"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-REVIEW: a blend track; code checks the trap traits are still there.",
+     "minutes": 120
+    }
+   ]
   }
  ],
  "gaps": [
@@ -3737,6 +3935,7 @@
   "STUDIO.16 Psydub: Charles 2020 covers history; needs texts on psydub production.",
   "STUDIO.17 Blending: needs a text on genre hybridity and personal style.",
   "Harmony and melody per genre: nothing in the folder describes them; every harmony lesson teaches general tools and asks the learner to check references.",
-  "Signature sounds per genre depend on the DECON track (not yet written); until it exists those requirements do not resolve."
+  "Signature sounds per genre depend on the DECON track (not yet written); until it exists those requirements do not resolve.",
+  "Trap (STUDIO.18): no source in the folder for the style's traits; lessons lean on general drum, 808 and mixing lessons until a text is added."
  ]
 }

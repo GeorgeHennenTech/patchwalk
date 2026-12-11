@@ -1,0 +1,817 @@
+{
+ "track": "VOCAL",
+ "title": "Vocal production",
+ "summary": "Taking a vocal from raw to crisp, clear and unique: recording at home, comping, tuning, the vocal chain, space, and effects that make a voice your own.",
+ "units": [
+  {
+   "id": "VOCAL.1",
+   "title": "Getting a vocal to work with",
+   "summary": "Where a vocal comes from, recording your own voice at home, and cleaning, comping and timing a take.",
+   "interactive": "The vocal desk: a waveform with take lanes, a level meter and a spectrogram. Code measures peak level, noise floor, clicks and timing against the grid.",
+   "lessons": [
+    {
+     "id": "VOCAL.1.01",
+     "title": "Where vocals come from",
+     "teaches": "Your own voice, a singer, an acapella or a sample pack: what each gives and what each costs.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 173-174",
+      "Patchwalk plan (not a book): sampling law is in SAMPLE.7"
+     ],
+     "status": "partly",
+     "interaction": "C-READ, C-QUIZ: sort six vocal sources by what you may do with them; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "VOCAL.1.02",
+     "title": "Recording your voice at home",
+     "teaches": "Distance, a pop filter and a dead corner of the room matter more than the microphone.",
+     "does": "lab",
+     "requires": [
+      "DAW.14.03",
+      "ROOM.5.14"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 173-180"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER + C-SPECTRO: record one line three ways (close, far, near a wall); code measures level, room tail and low-end boom.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.1.03",
+     "title": "Gain on the way in",
+     "teaches": "Set input level so the loudest word peaks well below the top, never clipping.",
+     "does": "lab",
+     "requires": [
+      "VOCAL.1.02",
+      "EAR.2"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 178-180"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: record a loud and a soft line; code checks no clip and peaks in the target range.",
+     "minutes": 10
+    },
+    {
+     "id": "VOCAL.1.04",
+     "title": "Cleaning breaths, clicks and noise",
+     "teaches": "Decide which breaths to keep, turn down or cut, and remove clicks and hum.",
+     "does": "daw",
+     "requires": [
+      "DAW.14.14",
+      "FX.2.23"
+     ],
+     "sources": [
+      "Senior 2011, pdf pp. 111-112",
+      "Owsinski 2013, pdf pp. 186-187"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO: find and fix every click and the loud breaths; code counts what is left.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.1.05",
+     "title": "Comping the best take",
+     "teaches": "Build one performance from the best phrases of several takes.",
+     "does": "daw",
+     "requires": [
+      "DAW.14.14"
+     ],
+     "sources": [
+      "Senior 2011, pdf pp. 118-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: comp five takes into one; code checks for gaps, clicks at the joins and level jumps.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.1.06",
+     "title": "Timing a vocal to the beat",
+     "teaches": "Nudge words that land early or late, without making the voice stiff.",
+     "does": "daw",
+     "requires": [
+      "DAW.7.06",
+      "VOCAL.1.05"
+     ],
+     "sources": [
+      "Senior 2011, pdf pp. 116-118"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: tighten four late words with warp markers; code measures each onset against the grid.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.1.07",
+     "title": "Checkpoint: a clean, comped vocal",
+     "teaches": "Record, clean, comp and time one verse.",
+     "does": "quiz",
+     "requires": [
+      "VOCAL.1.04",
+      "VOCAL.1.06"
+     ],
+     "sources": [
+      "Senior 2011, pdf pp. 111-127"
+     ],
+     "status": "sourced",
+     "interaction": "C-REVIEW: submit a verse; code checks level, clicks, joins and timing.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "VOCAL.2",
+   "title": "Tuning and pitch",
+   "summary": "Gentle correction, the hard-tuned effect, formants, harmonies and pitched voices.",
+   "interactive": "A pitch editor shows the sung line as a curve over the piano roll. Code measures cents off pitch, retune speed and formant shift.",
+   "lessons": [
+    {
+     "id": "VOCAL.2.01",
+     "title": "Why tune, and how much",
+     "teaches": "Correction you can't hear, correction you can, and when to leave a note alone.",
+     "does": "read",
+     "requires": [
+      "THEORY.4"
+     ],
+     "sources": [
+      "Senior 2011, pdf pp. 111-112",
+      "Owsinski 2013, pdf pp. 199-200"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ABX: hear untuned, lightly tuned and hard-tuned lines; code checks you can tell them apart.",
+     "minutes": 10
+    },
+    {
+     "id": "VOCAL.2.02",
+     "title": "Gentle correction",
+     "teaches": "Fix the sour notes and leave slides and vibrato natural.",
+     "does": "daw",
+     "requires": [
+      "VOCAL.2.01",
+      "FX.8.02"
+     ],
+     "sources": [
+      "Senior 2011, pdf pp. 113-115"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO + C-CURVE: correct three sour notes only; code checks they are within 15 cents and the vibrato survives.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "VOCAL.2.03",
+     "title": "Hard tune as a sound",
+     "teaches": "A very fast retune makes the steps between notes jump: an effect, not a fix.",
+     "does": "daw",
+     "requires": [
+      "VOCAL.2.02"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf pp. 199-200",
+      "Senior 2011, pdf p. 116"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE: set retune speed and a scale; code checks the steps snap within your chosen time.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.2.04",
+     "title": "Formants: keep the voice the same size",
+     "teaches": "Shift pitch without the chipmunk sound by holding the formants.",
+     "does": "daw",
+     "requires": [
+      "FX.8.05",
+      "VOCAL.2.02"
+     ],
+     "sources": [
+      "Senior 2011, pdf pp. 112-113",
+      "Owsinski 2013, pdf p. 201"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-SPECTRUM: shift a line up 5 semitones with and without formant hold; code checks the formant peaks.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.2.05",
+     "title": "Harmonies from one voice",
+     "teaches": "Make a third and a fifth above from a single line, then make them sound sung.",
+     "does": "daw",
+     "requires": [
+      "FX.8.10",
+      "THEORY.4"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf p. 201",
+      "Snoman 2009, ch. 7, pdf p. 179"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO + C-MIXER: add two harmony lines in key; code checks the intervals and that they sit lower than the lead.",
+     "minutes": 25,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "VOCAL.2.06",
+     "title": "Pitched voices: up for sweet, down for monsters",
+     "teaches": "Big pitch and formant moves turn a voice into a character.",
+     "does": "daw",
+     "requires": [
+      "SAMPLE.4.03",
+      "VOCAL.2.04"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 7 'Pitched Vocals', pdf p. 182"
+     ],
+     "status": "sourced",
+     "interaction": "C-RECIPE: make a high chipmunk hook and a low monster voice from one line; code checks the shift amounts.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.2.07",
+     "title": "Checkpoint: natural or effect?",
+     "teaches": "Hear how much tuning a line has.",
+     "does": "lab",
+     "requires": [
+      "VOCAL.2.03",
+      "VOCAL.2.04"
+     ],
+     "sources": [
+      "Senior 2011, pdf pp. 111-117"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: ten clips, say none, light or hard tune; code scores.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "VOCAL.3",
+   "title": "The crisp vocal chain",
+   "summary": "Clean low end, presence and air, compression, de-essing and saturation, in an order that works, then sitting the vocal in the beat.",
+   "interactive": "A chain rack with the vocal's spectrum before and after each device, gain-reduction meters and an S-sound meter. Code measures low-end energy, sibilance peaks, level spread and masking against the beat; whether it sounds good is the learner's call against a reference.",
+   "lessons": [
+    {
+     "id": "VOCAL.3.01",
+     "title": "What crisp means",
+     "teaches": "Clear words, a close sound, presence without harsh S sounds or thin tone.",
+     "does": "read",
+     "requires": [
+      "MIX.5.03"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf pp. 109, 120",
+      "Senior 2011, pdf p. 217"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ABX: compare a dull, a harsh and a crisp vocal; code checks your labels.",
+     "minutes": 10
+    },
+    {
+     "id": "VOCAL.3.02",
+     "title": "Clearing the low end and the mud",
+     "teaches": "High-pass under the voice and find the boxy band to cut.",
+     "does": "daw",
+     "requires": [
+      "VOCAL.3.01",
+      "MIX.5.08"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf p. 120",
+      "Senior 2011, pdf p. 191"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-SPECTRUM: set a high-pass and one cut; code checks rumble is gone and the voice's lowest note survives.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.3.03",
+     "title": "Presence and air",
+     "teaches": "Where to lift a voice so it comes forward and opens up at the top.",
+     "does": "daw",
+     "requires": [
+      "VOCAL.3.02"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf p. 109",
+      "Senior 2011, pdf p. 225"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ: add presence and air boosts; code measures the bands and warns when sibilance rises too far.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.3.04",
+     "title": "Compression: even and close",
+     "teaches": "Even out loud and soft words so every word is heard.",
+     "does": "daw",
+     "requires": [
+      "MIX.6.14",
+      "VOCAL.3.01"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf pp. 168-169",
+      "Senior 2011, pdf p. 217"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-METER: compress a verse; code measures the level spread of the words before and after.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.3.05",
+     "title": "Two compressors: catch, then smooth",
+     "teaches": "A fast one for peaks, a gentle one for tone.",
+     "does": "daw",
+     "requires": [
+      "VOCAL.3.04",
+      "FX.2.17"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf p. 169"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP: set two compressors in series; code checks each does a small, different job.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.3.06",
+     "title": "De-essing after the brightening",
+     "teaches": "Tame S and T sounds once the top end is lifted.",
+     "does": "daw",
+     "requires": [
+      "FX.2.31",
+      "SAMPLE.6.08",
+      "VOCAL.3.03"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf pp. 177-179",
+      "Senior 2011, pdf pp. 225-228"
+     ],
+     "status": "sourced",
+     "interaction": "C-COMP + C-SPECTRO: set a de-esser; code measures S peaks and checks the vowels are untouched.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.3.07",
+     "title": "Saturation for edge and density",
+     "teaches": "A little drive adds harmonics that help a voice cut through on small speakers.",
+     "does": "daw",
+     "requires": [
+      "FX.3.15",
+      "VOCAL.3.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-RACK + C-SPECTRUM: add saturation in parallel; code measures added harmonics and level match.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.3.08",
+     "title": "Parallel compression for weight",
+     "teaches": "Blend a squashed copy under the clean vocal.",
+     "does": "daw",
+     "requires": [
+      "FX.2.18",
+      "MIX.6.11",
+      "VOCAL.3.04"
+     ],
+     "sources": [
+      "Senior 2011, pdf p. 231"
+     ],
+     "status": "partly",
+     "interaction": "C-MIXER + C-COMP: blend a parallel bus; code checks the blend and the peak level.",
+     "minutes": 25
+    },
+    {
+     "id": "VOCAL.3.09",
+     "title": "The order of the chain",
+     "teaches": "Why cleanup comes first, tone and dynamics next, space last, and when to break the rule.",
+     "does": "quiz",
+     "requires": [
+      "VOCAL.3.06"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf pp. 168-169",
+      "Snoman 2009, ch. 7, pdf pp. 179-181"
+     ],
+     "status": "partly",
+     "interaction": "C-FLOW, C-QUIZ: order six devices and explain one swap; code checks.",
+     "minutes": 5
+    },
+    {
+     "id": "VOCAL.3.10",
+     "title": "Riding the level",
+     "teaches": "Automate words and phrases so nothing drops out under the beat.",
+     "does": "daw",
+     "requires": [
+      "MIX.10",
+      "VOCAL.3.04"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf p. 214"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE: draw volume rides on a verse; code checks every word lands within a target range.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.3.11",
+     "title": "Sitting the vocal in the beat",
+     "teaches": "Carve a little room in the music where the voice lives, instead of only boosting the voice.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.11",
+      "VOCAL.3.03"
+     ],
+     "sources": [
+      "Senior 2011, pdf p. 225",
+      "Owsinski 2013, pdf p. 120"
+     ],
+     "status": "partly",
+     "interaction": "C-EQ + C-SPECTRUM: dip the music under the voice; code measures masking before and after.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.3.12",
+     "title": "Checkpoint: a crisp vocal chain",
+     "teaches": "Build your full chain on a raw vocal and match a reference.",
+     "does": "project",
+     "requires": [
+      "VOCAL.3.06",
+      "VOCAL.3.09",
+      "VOCAL.3.11"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf pp. 109-179",
+      "Senior 2011, pdf pp. 217-231"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ABX + C-MATCH: process a raw vocal; code compares low end, presence, sibilance and level spread with the reference.",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "VOCAL.4",
+   "title": "Space around a vocal",
+   "summary": "Reverb, delay, doubles and width that make a vocal big without pushing it back or blurring the words.",
+   "interactive": "Send and return tracks with a depth meter and a mono check. Code measures pre-delay, tail length, delay timing and how much width survives in mono.",
+   "lessons": [
+    {
+     "id": "VOCAL.4.01",
+     "title": "A short room or a long plate",
+     "teaches": "Pick a space that suits the song and the voice.",
+     "does": "daw",
+     "requires": [
+      "MIX.8.04",
+      "VOCAL.3"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf pp. 144-145",
+      "Senior 2011, pdf pp. 252-254"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-MIXER: try three spaces on a send; code measures tail length and wet level.",
+     "minutes": 25
+    },
+    {
+     "id": "VOCAL.4.02",
+     "title": "Pre-delay keeps the words clear",
+     "teaches": "A gap before the reverb keeps the voice up front.",
+     "does": "daw",
+     "requires": [
+      "FX.5.04",
+      "VOCAL.4.01"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf p. 145"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE: set a tempo-based pre-delay; code checks the value against the tempo.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.4.03",
+     "title": "Delay throws on the last word",
+     "teaches": "Echo one word into the gap, not the whole line.",
+     "does": "daw",
+     "requires": [
+      "SAMPLE.6.09",
+      "FX.4.05"
+     ],
+     "sources": [
+      "Senior 2011, pdf p. 261"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE + C-GRID: automate a send on three end-words; code checks the throws land only there.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.4.04",
+     "title": "Doubles: real, copied and faked",
+     "teaches": "Sing it twice, or fake a double with a short, moving delay or a pitch shift.",
+     "does": "daw",
+     "requires": [
+      "FX.4.11",
+      "VOCAL.1.05"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf pp. 142, 199",
+      "Senior 2011, pdf pp. 272-273"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX + C-MIXER: compare a real double, a 1/16-note modulated delay and a pitch-shifted copy; code checks timing and detune.",
+     "minutes": 25
+    },
+    {
+     "id": "VOCAL.4.05",
+     "title": "Width without losing the centre",
+     "teaches": "Spread doubles and effects wide while the lead stays in the middle.",
+     "does": "daw",
+     "requires": [
+      "MIX.9",
+      "VOCAL.4.04"
+     ],
+     "sources": [
+      "Senior 2011, pdf pp. 278-282"
+     ],
+     "status": "partly",
+     "interaction": "C-METER: pan doubles and effects; code checks the lead is centred and the mix holds in mono.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.4.06",
+     "title": "Ducked reverb and delay",
+     "teaches": "Let the effects swell in the gaps and duck while words are sung.",
+     "does": "daw",
+     "requires": [
+      "FX.4.21",
+      "FX.2.29"
+     ],
+     "sources": [
+      "Senior 2011, pdf p. 261"
+     ],
+     "status": "partly",
+     "interaction": "C-COMP + C-MIXER: key the effect return from the dry vocal; code measures the ducking.",
+     "minutes": 25
+    },
+    {
+     "id": "VOCAL.4.07",
+     "title": "Checkpoint: name the space",
+     "teaches": "Hear which space and which delay a vocal has.",
+     "does": "lab",
+     "requires": [
+      "VOCAL.4.03",
+      "VOCAL.4.04"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf pp. 142-145"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: eight clips, name room, plate, slap, throw or double; code scores.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "VOCAL.5",
+   "title": "Making a vocal unique",
+   "summary": "Turning a voice into a sound of its own: vocoder, formant, lo-fi, distortion, reverse, freeze, grains, glitch and resampling.",
+   "interactive": "The vocal lab: the same phrase loaded into every effect, with before and after on a spectrogram. Code checks the settings the recipe asks for; which one is yours is up to the learner.",
+   "lessons": [
+    {
+     "id": "VOCAL.5.01",
+     "title": "The vocoder: a synth that talks",
+     "teaches": "Your voice shapes a synth chord, band by band.",
+     "does": "daw",
+     "requires": [
+      "DAW.26.12",
+      "FX.8.13"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 7 'Vocoders', pdf pp. 182-184"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: play chords through a vocoder with your voice as modulator; code checks band count and carrier brightness.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "VOCAL.5.02",
+     "title": "Formant shift as a character",
+     "teaches": "Move the formants alone to make a voice bigger, smaller or strange.",
+     "does": "daw",
+     "requires": [
+      "DAW.26.14",
+      "VOCAL.2.04"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf p. 201"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE: sweep formant only; code checks pitch stays put.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.5.03",
+     "title": "Telephone, radio and lo-fi",
+     "teaches": "Narrow the band and dirty it up for a voice from far away.",
+     "does": "daw",
+     "requires": [
+      "FX.3.10",
+      "MIX.5.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 7 'Vocal Effects', pdf p. 181",
+      "Owsinski 2013, pdf p. 273"
+     ],
+     "status": "sourced",
+     "interaction": "C-EQ + C-RACK: build a telephone voice; code checks the band limits and drive.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.5.04",
+     "title": "Distorted and crushed vocals",
+     "teaches": "From warm grit to wrecked: drive, fold and bit-crush on a voice.",
+     "does": "daw",
+     "requires": [
+      "FX.3",
+      "VOCAL.5.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 7 'Vocal Effects', pdf p. 181"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK + C-ABX: three levels of distortion in parallel; code checks the words still read at the lightest setting.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.5.05",
+     "title": "Reverse swells into a word",
+     "teaches": "Reverse the reverb tail so it rises into the next phrase.",
+     "does": "daw",
+     "requires": [
+      "FX.5.22",
+      "VOCAL.4.01"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 6 'Sample reversing', p. 146"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: print, reverse and place a swell; code checks it ends on the word's onset.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.5.06",
+     "title": "Freeze a word into a pad",
+     "teaches": "Hold one vowel forever and play it as a chord.",
+     "does": "synth",
+     "requires": [
+      "DAW.26.10",
+      "GRAIN.5.06"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, pp. 499-501",
+      "Roads 2001, Microsound, ch. 5, 'Granulation from Sound Files with Asynchronous Playback', pp. 188-189",
+      "Patchwalk docs/CURRICULUM.md plan item track 10, lesson 11 (outline only, not a text)",
+      "Patchwalk docs/CURRICULUM.md plan item D4.3 (outline only, not a text)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRAIN + C-PIANO: freeze a vowel and play it; code checks the freeze point is on the vowel.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "VOCAL.5.07",
+     "title": "Granular vocal clouds",
+     "teaches": "Scatter grains of a phrase into a shimmering texture.",
+     "does": "synth",
+     "requires": [
+      "SAMPLE.6.10",
+      "SERUM.5.04"
+     ],
+     "sources": [
+      "Roads 2001, 5 'Granulation', pp. 187-192",
+      "Serum 2 User Guide, pp. 85-103"
+     ],
+     "status": "partly",
+     "interaction": "C-GRAIN: make a cloud from a phrase; code measures density and grain length.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.5.08",
+     "title": "Stutters, glitches and chopped edits",
+     "teaches": "Repeat, reverse and slice syllables in time.",
+     "does": "daw",
+     "requires": [
+      "FX.9",
+      "SAMPLE.6.03"
+     ],
+     "sources": [
+      "Patchwalk plan (docs/CURRICULUM.md), 'X2. Vocals'",
+      "Hockman 2013, 3.2.3 'Segmentation', pp. 116-122"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID: chop a phrase into a stutter fill; code checks slices land on the grid.",
+     "minutes": 15
+    },
+    {
+     "id": "VOCAL.5.09",
+     "title": "A vocal resampled into a lead",
+     "teaches": "Turn a sung note into a wavetable and play it as a synth.",
+     "does": "synth",
+     "requires": [
+      "SERUM.17",
+      "VOCAL.5.02"
+     ],
+     "sources": [
+      "Farnell 2010, '52 Mammals: The Vocal Tract; Human Vowels', pp. 581-585",
+      "Puckette 2006, 'Designer spectra', pp. 147-148"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE: make a playable vocal lead from one note; code checks the wavetable and key tracking.",
+     "minutes": 20
+    },
+    {
+     "id": "VOCAL.5.10",
+     "title": "A talking bass from a voice",
+     "teaches": "Use the vocoder or formant filters to make a bass speak.",
+     "does": "synth",
+     "requires": [
+      "DAW.26.13",
+      "DESIGN.2.20"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U9",
+      "Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585"
+     ],
+     "status": "partly",
+     "interaction": "C-RECIPE + C-SPECTRUM: drive a bass with vowel shapes; code checks the formant peaks move.",
+     "minutes": 25
+    },
+    {
+     "id": "VOCAL.5.11",
+     "title": "Your vocal signature",
+     "teaches": "Build one chain of effects you would use on every track, and save it.",
+     "does": "project",
+     "requires": [
+      "VOCAL.5.01",
+      "VOCAL.5.06",
+      "VOCAL.5.08"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-RACK + C-REVIEW: save a vocal effects rack; code checks it loads and processes a test phrase.",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "VOCAL.6",
+   "title": "Vocal projects",
+   "summary": "Whole vocals from raw to finished.",
+   "interactive": "Project pages tie the units together; code checks the measurable parts and the learner judges the rest against a reference.",
+   "lessons": [
+    {
+     "id": "VOCAL.6.01",
+     "title": "Project: a hook from your own voice",
+     "teaches": "Record, clean, tune, process and place a vocal hook in a track.",
+     "does": "project",
+     "requires": [
+      "VOCAL.1",
+      "VOCAL.3",
+      "VOCAL.4.03"
+     ],
+     "sources": [
+      "Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 173-186",
+      "Senior 2011, pdf pp. 111-261"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: a finished hook in a 16-bar loop; code checks level, sibilance, timing and mono.",
+     "minutes": 60
+    },
+    {
+     "id": "VOCAL.6.02",
+     "title": "Project: one acapella, three ways",
+     "teaches": "Treat one vocal clean, effected and destroyed, in the same beat.",
+     "does": "project",
+     "requires": [
+      "VOCAL.5",
+      "VOCAL.6.01"
+     ],
+     "sources": [
+      "Owsinski 2013, pdf pp. 142-201"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-ABX: three versions in one beat; code checks each meets its brief.",
+     "minutes": 60
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "No book on vocal production in the folder; the mixing books (Senior, Owsinski) and Snoman's recording chapter cover the basics. Suggested: Senior, 'Recording Secrets for the Small Studio' (2014), and a vocal-production book such as Owsinski, 'The Recording Engineer's Handbook'.",
+  "Saturation on vocals (VOCAL.3.07): nothing in the folder.",
+  "Page numbers are PDF pages (pdf p.), not printed pages; check against the printed books."
+ ]
+}

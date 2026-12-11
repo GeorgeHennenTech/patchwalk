@@ -4179,6 +4179,128 @@
      "practice": "then about 10 minutes a day until it passes"
     }
    ]
+  },
+  {
+   "id": "PIANO.18",
+   "title": "Your MIDI keyboard as a controller",
+   "summary": "Everything on your keyboard besides the keys: what it sends, the wheels, knobs, pedal and pressure, and what to do when it stops working.",
+   "interactive": "A live MIDI monitor shows every message your keyboard sends. Code checks that the right message reaches the right control.",
+   "lessons": [
+    {
+     "id": "PIANO.18.01",
+     "title": "What your keyboard sends",
+     "teaches": "Notes, how hard you hit them, and controller numbers for every knob and wheel.",
+     "does": "read",
+     "requires": [
+      "PIANO.1.01"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, pp. 685-689"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-METER: press keys and move controls while the monitor shows the messages; quiz on what each one is.",
+     "minutes": 10
+    },
+    {
+     "id": "PIANO.18.02",
+     "title": "Bend range and the mod wheel on your own sounds",
+     "teaches": "Set how far the bend goes and send the mod wheel where you want it.",
+     "does": "synth",
+     "requires": [
+      "PIANO.16.06",
+      "SYNTH.7.28"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Pitch bend/modulation wheel', pp. 89-90",
+      "Snoman 2009, 'Low-frequency oscillator (the wheels)', pp. 24-25"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-PIANO: set a 2- and a 12-semitone bend and route the wheel; code checks both.",
+     "minutes": 20,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "PIANO.18.03",
+     "title": "Mapping knobs and faders to anything",
+     "teaches": "Assign your keyboard's knobs to filter, macros and effects.",
+     "does": "daw",
+     "requires": [
+      "DAW.19.22",
+      "PIANO.18.01"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, pp. 684-685"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK: map four controls; code checks each moves its target.",
+     "minutes": 15
+    },
+    {
+     "id": "PIANO.18.04",
+     "title": "The sustain pedal and pressure",
+     "teaches": "Use the pedal and, if your keyboard has it, aftertouch for expression.",
+     "does": "piano",
+     "requires": [
+      "PIANO.11",
+      "SYNTH.7.30"
+     ],
+     "sources": [
+      "Yamaha VL1 Getting Started manual (the maker's view), pp. 12, 40"
+     ],
+     "status": "partly",
+     "interaction": "C-PIANO: play a pad phrase with pedal and pressure; code checks both messages arrive.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "PIANO.18.05",
+     "title": "Splits, layers and key switches",
+     "teaches": "Two sounds under two hands, or a low key that changes the sound.",
+     "does": "synth",
+     "requires": [
+      "SERUM.16.04",
+      "PIANO.18.03"
+     ],
+     "sources": [
+      "Serum 2 User Guide, pp. 269-272"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO: set a bass/lead split; code checks the split point.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "PIANO.18.06",
+     "title": "When it doesn't work",
+     "teaches": "Check the cable, the port, the channel and the monitor, in that order.",
+     "does": "lab",
+     "requires": [
+      "PIANO.18.01"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, pp. 680-683"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ + C-METER: four broken setups to fix; code checks each one plays.",
+     "minutes": 10
+    },
+    {
+     "id": "PIANO.18.07",
+     "title": "Checkpoint: a performance setup",
+     "teaches": "Your keyboard ready to perform one patch with every control in use.",
+     "does": "project",
+     "requires": [
+      "PIANO.18.03",
+      "PIANO.18.04",
+      "PIANO.18.05"
+     ],
+     "sources": [],
+     "status": "partly",
+     "interaction": "C-PIANO + C-REVIEW: perform 8 bars using wheel, knobs and pedal; code checks each control was used.",
+     "minutes": 60,
+     "practice": "then about 10 minutes a day until it passes"
+    }
+   ]
   }
  ],
  "gaps": [

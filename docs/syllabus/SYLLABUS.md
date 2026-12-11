@@ -1,17 +1,17 @@
 # Patchwalk syllabus
 
-5039 lessons in 24 tracks. 67 lessons need nothing first (places to start). Sourced: 3820, partly: 858, needs a source: 361.
+5129 lessons in 25 tracks. 68 lessons need nothing first (places to start). Sourced: 3866, partly: 892, needs a source: 371.
 
 Each lesson lists what must be understood first. The course is a map, not a line.
 
-Estimated time, one focused pass through every lesson: about 1,567 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
+Estimated time, one focused pass through every lesson: about 1,601 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
 
 | Track | Units | Lessons | Time |
 |---|---|---|---|
 | ACOU · Sound and acoustics | 12 | 170 | 35 h |
 | HEAR · Hearing and psychoacoustics | 14 | 255 | 62 h |
 | EAR · Ear training | 8 | 96 | 30 h |
-| PIANO · Piano, played along on a MIDI keyboard | 17 | 237 | 75 h |
+| PIANO · Piano, played along on a MIDI keyboard | 18 | 244 | 77 h |
 | THEORY · Music theory | 16 | 334 | 91 h |
 | RHYTHM · Rhythm and drums | 12 | 227 | 59 h |
 | SYNTH · Synthesis from the ground up (the built-in synth) | 14 | 240 | 81 h |
@@ -19,18 +19,19 @@ Estimated time, one focused pass through every lesson: about 1,567 hours. Lesson
 | METHODS · Synthesis methods | 8 | 180 | 57 h |
 | MODEL · Physical modelling and how instruments make sound | 13 | 261 | 61 h |
 | GRAIN · Microsound and granular | 8 | 166 | 48 h |
-| DESIGN · Sound design | 12 | 269 | 92 h |
+| DESIGN · Sound design | 13 | 288 | 98 h |
 | PROC · Procedural audio | 11 | 221 | 68 h |
 | DAW · The built-in DAW and Ableton Live 11 | 32 | 470 | 150 h |
 | SAMPLE · Sampling and audio editing | 7 | 94 | 32 h |
 | FX · Effects and signal processing (what each tool does) | 10 | 210 | 64 h |
 | ARRANGE · Composition and arrangement | 13 | 219 | 73 h |
 | MIX · Mixing (using the tools in a mix) | 14 | 252 | 80 h |
+| VOCAL · Vocal production | 6 | 46 | 16 h |
 | MASTER · Mastering | 11 | 161 | 42 h |
 | ROOM · Rooms, monitoring and sound systems | 8 | 120 | 24 h |
-| GENRE · Genres and their history | 15 | 226 | 61 h |
+| GENRE · Genres and their history | 16 | 232 | 62 h |
 | DECON · Sound recipes: taking presets apart | 10 | 112 | 53 h |
-| STUDIO · Genre studios: write in a style | 17 | 201 | 125 h |
+| STUDIO · Genre studios: write in a style | 18 | 213 | 132 h |
 | BUSINESS · Releasing and working with others | 5 | 55 | 10 h |
 | PROJECT · Putting it together | – | later | – |
 
@@ -2365,7 +2366,7 @@ Hearing timing differences, early notes, pauses and swing.
 
 ## PIANO · Piano, played along on a MIDI keyboard
 
-*About 75 hours.* A complete play-along piano method, from finding middle C to fugues and concert pieces, with reading, chords, accompaniment, playing by ear, jazz, improvising and performing parts into the DAW. The app hears every note, so each lesson checks pitch, timing, note length, velocity and pedal; it cannot see the hands, so fingering is taught and then checked indirectly through evenness and speed.
+*About 77 hours.* A complete play-along piano method, from finding middle C to fugues and concert pieces, with reading, chords, accompaniment, playing by ear, jazz, improvising and performing parts into the DAW. The app hears every note, so each lesson checks pitch, timing, note length, velocity and pedal; it cannot see the hands, so fingering is taught and then checked indirectly through evenness and speed.
 
 ### PIANO.1 Getting set up and finding the notes (2 h 50 min)
 
@@ -3432,6 +3433,40 @@ Two- and more-voice playing, keyboard harmony, and concert pieces.
   *First:* PIANO.17.16, PIANO.17.09, PIANO.17.11, PIANO.17.14, PIANO.17.07, PIANO.15.14. *Does:* project. *Status:* needs-source  
   *Interaction:* C-PROJECT + C-PIANO: a 20-minute memorised programme; the whole performance is recorded and scored on notes, timing, voicing and pedal; interpretation you judge against references.  
   *Sources:* No piano method in the folder: needs a piano technique method
+
+### PIANO.18 Your MIDI keyboard as a controller (2 h 25 min)
+
+Everything on your keyboard besides the keys: what it sends, the wheels, knobs, pedal and pressure, and what to do when it stops working.
+
+*Interactive:* A live MIDI monitor shows every message your keyboard sends. Code checks that the right message reaches the right control.
+
+- **PIANO.18.01 What your keyboard sends** (10 min) — Notes, how hard you hit them, and controller numbers for every knob and wheel.  
+  *First:* PIANO.1.01. *Does:* read. *Status:* partly  
+  *Interaction:* C-READ + C-METER: press keys and move controls while the monitor shows the messages; quiz on what each one is.  
+  *Sources:* Ableton Live 11 Manual, pp. 685-689
+- **PIANO.18.02 Bend range and the mod wheel on your own sounds** (20 min, then about 10 minutes a day until it passes) — Set how far the bend goes and send the mod wheel where you want it.  
+  *First:* PIANO.16.06, SYNTH.7.28. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-RACK + C-PIANO: set a 2- and a 12-semitone bend and route the wheel; code checks both.  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Pitch bend/modulation wheel', pp. 89-90; Snoman 2009, 'Low-frequency oscillator (the wheels)', pp. 24-25
+- **PIANO.18.03 Mapping knobs and faders to anything** (15 min) — Assign your keyboard's knobs to filter, macros and effects.  
+  *First:* DAW.19.22, PIANO.18.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-RACK: map four controls; code checks each moves its target.  
+  *Sources:* Ableton Live 11 Manual, pp. 684-685
+- **PIANO.18.04 The sustain pedal and pressure** (15 min, then about 10 minutes a day until it passes) — Use the pedal and, if your keyboard has it, aftertouch for expression.  
+  *First:* PIANO.11, SYNTH.7.30. *Does:* piano. *Status:* partly  
+  *Interaction:* C-PIANO: play a pad phrase with pedal and pressure; code checks both messages arrive.  
+  *Sources:* Yamaha VL1 Getting Started manual (the maker's view), pp. 12, 40
+- **PIANO.18.05 Splits, layers and key switches** (15 min, then about 10 minutes a day until it passes) — Two sounds under two hands, or a low key that changes the sound.  
+  *First:* SERUM.16.04, PIANO.18.03. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-PIANO: set a bass/lead split; code checks the split point.  
+  *Sources:* Serum 2 User Guide, pp. 269-272
+- **PIANO.18.06 When it doesn't work** (10 min) — Check the cable, the port, the channel and the monitor, in that order.  
+  *First:* PIANO.18.01. *Does:* lab. *Status:* partly  
+  *Interaction:* C-QUIZ + C-METER: four broken setups to fix; code checks each one plays.  
+  *Sources:* Ableton Live 11 Manual, pp. 680-683
+- **PIANO.18.07 Checkpoint: a performance setup** (60 min, then about 10 minutes a day until it passes) — Your keyboard ready to perform one patch with every control in use.  
+  *First:* PIANO.18.03, PIANO.18.04, PIANO.18.05. *Does:* project. *Status:* partly  
+  *Interaction:* C-PIANO + C-REVIEW: perform 8 bars using wheel, knobs and pedal; code checks each control was used.  
 
 **Gaps in PIANO:**
 
@@ -11128,7 +11163,7 @@ The facts about sound that a composer of electronic music leans on, read from a 
 
 ## DESIGN · Sound design
 
-*About 92 hours.* Designing sounds on purpose: listening and planning, then basses, leads, pads, keys, drums, impacts, nature, machines, creatures and psychedelic textures, ending in resampling and a personal palette.
+*About 98 hours.* Designing sounds on purpose: listening and planning, then basses, leads, pads, keys, drums, impacts, nature, machines, creatures and psychedelic textures, ending in resampling and a personal palette.
 
 ### DESIGN.1 Method: listen, describe, plan (8 h 10 min)
 
@@ -12289,6 +12324,89 @@ Bouncing and processing again, recreating sounds, choosing and keeping a persona
   *First:* DESIGN.12.15, DESIGN.12.04, DESIGN.11, DESIGN.7, DESIGN.6. *Does:* project. *Status:* partly  
   *Interaction:* C-PROJECT + C-STUDIO: design a full palette for one track; code checks every slot is filled, tuned and below clipping. Whether it fits is your call.  
   *Sources:* Patchwalk plan (not a book): CURRICULUM.md track E, E9; Patchwalk plan (not a book): CURRICULUM.md track U, U1-U28
+
+### DESIGN.13 Ambient textures and soundscapes (6 h 45 min)
+
+Sound you live in rather than notes you follow: noise beds, drones, field recordings, grains, frozen spectra, huge spaces and change too slow to notice.
+
+*Interactive:* The texture lab: a slowly scrolling spectrogram, a layer mixer and a 'repeat detector'. Code measures how much the sound changes over minutes, stereo width, low-end build-up and whether a loop can be heard; whether it moves you is left to the learner.
+
+- **DESIGN.13.01 What a texture is** (10 min) — A texture is judged by density, movement and grain, not by melody.  
+  *First:* DESIGN.4.01. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ, C-ABX: sort six sounds into note, texture or both; code checks.  
+  *Sources:* Roads 2015, pdf pp. 214-220
+- **DESIGN.13.02 Listening to textures** (10 min) — Describe a texture by how dense it is, how it moves and what it is made of.  
+  *First:* DESIGN.13.01, DESIGN.1. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO: mark density and movement on three references; code compares with the measured change.  
+  *Sources:* Roads 2015, pdf pp. 216-217
+- **DESIGN.13.03 Noise beds that breathe** (20 min) — Filtered noise with slow movement as the floor of a soundscape.  
+  *First:* DESIGN.4.23. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-RACK + C-SPECTRO: build a noise bed; code measures filter movement and stereo width.  
+  *Sources:* Roads 2015, ch. 4 'Creating sound materials', 'Colored noises', pp. 102-104; Patchwalk plan (not a book): CURRICULUM.md track E, E4.4
+- **DESIGN.13.04 Drones that keep changing** (20 min) — One held note whose tone never sits still.  
+  *First:* DESIGN.4.20. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-RACK + C-CURVE: make a drone; code checks the spectrum changes over two minutes.  
+  *Sources:* Patchwalk plan (not a book): CURRICULUM.md track U, U19; Patchwalk plan (not a book): CURRICULUM.md track E, E4.2
+- **DESIGN.13.05 Modulation slower than a bar** (15 min) — LFOs and envelopes measured in minutes, not beats.  
+  *First:* SYNTH.5, DESIGN.13.04. *Does:* synth. *Status:* partly  
+  *Interaction:* C-CURVE: set three slow modulators at unrelated rates; code checks the rates and that the pattern doesn't repeat for a minute.  
+  *Sources:* Patchwalk plan (not a book): CURRICULUM.md track U, U19; Patchwalk plan (not a book): CURRICULUM.md track E, E4.2
+- **DESIGN.13.06 Field recordings as raw material** (15 min) — Record or find real places and objects and use them as layers.  
+  *First:* SAMPLE.1, DESIGN.13.02. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-SPECTRO + C-METER: trim and clean a field recording; code checks noise floor and loop points.  
+  *Sources:* Roads 2015, pdf pp. 111-112, 287
+- **DESIGN.13.07 Granular clouds from a recording** (15 min) — Turn a field recording into a cloud you can pitch and stretch.  
+  *First:* GRAIN.3.23, SERUM.5.13, DESIGN.13.06. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-GRAIN: make a cloud; code measures density and grain size.  
+  *Sources:* Roads 2001, Microsound, ch. 3, 'Parameters of Granular Synthesis', pp. 99-107; Roads 2001, Microsound, ch. 5, 'Granulation from Sound Files with Asynchronous Playback', pp. 188-189; Patchwalk docs/CURRICULUM.md plan item D4.2 (outline only, not a text); Serum 2 User Guide, pp. 85-103
+- **DESIGN.13.08 Spectral freeze and smear** (15 min) — Hold or smear the spectrum of a sound into a still texture.  
+  *First:* DAW.26.10, SERUM.6.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRO: freeze and smear a phrase; code checks the frozen spectrum holds.  
+  *Sources:* Ableton Live 11 Manual, pp. 499-501; Serum 2 User Guide, pp. 116-117
+- **DESIGN.13.09 Reverb as an instrument** (15 min) — Huge tails, frozen reverb and shimmer used as the sound itself.  
+  *First:* FX.5.19, DESIGN.13.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-RACK: build a 100%-wet texture from a single note; code measures tail length and pitch content.  
+  *Sources:* Puckette 2006, 7.6.1 'Controlling reverberators', pp. 196-197; Snoman 2009, chill-out chapter, pdf pp. 346-348
+- **DESIGN.13.10 Delay feedback textures** (20 min) — Feedback loops with filters and pitch inside them that build and decay.  
+  *First:* FX.4.22. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-RACK + C-METER: build a feedback texture that never runs away; code checks the peak level stays safe.  
+  *Sources:* Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-186; Patchwalk plan (docs/CURRICULUM.md), 'One delay, many effects', row 19
+- **DESIGN.13.11 Tuning a texture to the key** (20 min) — Resonators and spectral resonators pull noise toward the notes of the track.  
+  *First:* DAW.26.05, DAW.26.08. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-RACK + C-SPECTRUM: tune a noise texture to a chord; code checks the peaks match the chord's notes.  
+  *Sources:* Ableton Live 11 Manual, pp. 481-482; Ableton Live 11 Manual, pp. 495-498
+- **DESIGN.13.12 Layers: low, mid, high and air** (25 min) — Build a texture from layers that each own a range.  
+  *First:* DESIGN.4.16, DESIGN.13.07. *Does:* synth. *Status:* sourced  
+  *Interaction:* C-MIXER + C-SPECTRUM: four layers; code checks each owns its band and the low end stays clean.  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Ambient and Cinematic; Working on the Second Layer; Effects and Final Touches', pp. 279-290
+- **DESIGN.13.13 Slow movement in space** (20 min) — Pan, width and distance that drift over time.  
+  *First:* MIX.9, DESIGN.13.12. *Does:* daw. *Status:* partly  
+  *Interaction:* C-CURVE + C-METER: automate width and pan over two minutes; code checks mono safety.  
+  *Sources:* Senior 2011, ch. 18 'Stereo Enhancements', pp. 261-262; Senior 2011, ch. 18 'Stereo Enhancements', 'Cut to the Chase', pp. 270-271
+- **DESIGN.13.14 Randomness that never loops** (15 min) — Random and unrelated modulation so a texture never repeats.  
+  *First:* SYNTH.7.39, DESIGN.13.05. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RACK: add random sources; the repeat detector checks five minutes for an audible loop.  
+  *Sources:* Yamaha VL1 Owners Manual Part 2 (the maker's view), pp. 37, 87, 136, 142
+- **DESIGN.13.15 Resample, then process again** (15 min) — Print a texture to audio and treat that as a new source.  
+  *First:* DESIGN.12, DESIGN.13.08. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-RACK: three rounds of resampling; code checks each round is printed and processed.  
+  *Sources:* Patchwalk plan (not a book): CURRICULUM.md X6 Resampling
+- **DESIGN.13.16 Keeping a texture out of the way** (20 min) — A background texture leaves room for drums, bass and voice.  
+  *First:* MIX.5.11, DESIGN.13.12. *Does:* daw. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM: carve the texture under a beat; code measures masking.  
+  *Sources:* Owsinski 2013, ch. 7 'The Frequency Element', 'Method 3: Juggling Frequencies', pdf pp. 109-111; Snoman 2009, ch. 19 'Mixing', pp. 385-386
+- **DESIGN.13.17 Stillness and change** (15 min) — How long a sound can stay the same before the listener leaves, and how to pace change.  
+  *First:* DESIGN.13.02. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-ARRANGE: mark where a 3-minute texture changes; code reports the gaps between changes.  
+  *Sources:* Roads 2015, pdf pp. 67, 154
+- **DESIGN.13.18 Checkpoint: five textures from one source** (60 min) — Make five different textures from one recording.  
+  *First:* DESIGN.13.07, DESIGN.13.08, DESIGN.13.09, DESIGN.13.15. *Does:* project. *Status:* sourced  
+  *Interaction:* C-REVIEW: five textures; code checks they differ in spectrum and movement.  
+  *Sources:* Roads 2015, pdf pp. 214-220
+- **DESIGN.13.19 Project: a three-minute soundscape** (60 min) — A full ambient piece built only from textures.  
+  *First:* DESIGN.13.17, DESIGN.13.18, STUDIO.8.04. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT: three minutes; code checks length, no audible loop, level and mono safety.  
+  *Sources:* Roads 2015, pdf pp. 214-220; Pejrolo and Metcalfe 2017, 'Ambient and Cinematic; Working on the Second Layer; Effects and Final Touches', pp. 279-290
 
 **Gaps in DESIGN:**
 
@@ -19343,6 +19461,240 @@ How mixing grew up, and methods described by working engineers, each taught as o
 - Immersive and spatial mixing (Dolby Atmos, binaural): absent from the 2011-2013 books. Needs a current immersive-mixing text.
 - Mixing a vocal is covered only in passing; X2 vocals in the old plan still needs a vocal-mixing source.
 
+## VOCAL · Vocal production
+
+*About 16 hours.* Taking a vocal from raw to crisp, clear and unique: recording at home, comping, tuning, the vocal chain, space, and effects that make a voice your own.
+
+### VOCAL.1 Getting a vocal to work with (1 h 40 min)
+
+Where a vocal comes from, recording your own voice at home, and cleaning, comping and timing a take.
+
+*Interactive:* The vocal desk: a waveform with take lanes, a level meter and a spectrogram. Code measures peak level, noise floor, clicks and timing against the grid.
+
+- **VOCAL.1.01 Where vocals come from** (10 min) — Your own voice, a singer, an acapella or a sample pack: what each gives and what each costs.  
+  *First:* nothing (a place to start). *Does:* read. *Status:* partly  
+  *Interaction:* C-READ, C-QUIZ: sort six vocal sources by what you may do with them; code checks.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 173-174; Patchwalk plan (not a book): sampling law is in SAMPLE.7
+- **VOCAL.1.02 Recording your voice at home** (15 min) — Distance, a pop filter and a dead corner of the room matter more than the microphone.  
+  *First:* DAW.14.03, ROOM.5.14. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER + C-SPECTRO: record one line three ways (close, far, near a wall); code measures level, room tail and low-end boom.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 173-180
+- **VOCAL.1.03 Gain on the way in** (10 min) — Set input level so the loudest word peaks well below the top, never clipping.  
+  *First:* VOCAL.1.02, EAR.2. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-METER: record a loud and a soft line; code checks no clip and peaks in the target range.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 178-180
+- **VOCAL.1.04 Cleaning breaths, clicks and noise** (15 min) — Decide which breaths to keep, turn down or cut, and remove clicks and hum.  
+  *First:* DAW.14.14, FX.2.23. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-SPECTRO: find and fix every click and the loud breaths; code counts what is left.  
+  *Sources:* Senior 2011, pdf pp. 111-112; Owsinski 2013, pdf pp. 186-187
+- **VOCAL.1.05 Comping the best take** (20 min) — Build one performance from the best phrases of several takes.  
+  *First:* DAW.14.14. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-ARRANGE: comp five takes into one; code checks for gaps, clicks at the joins and level jumps.  
+  *Sources:* Senior 2011, pdf pp. 118-127
+- **VOCAL.1.06 Timing a vocal to the beat** (15 min) — Nudge words that land early or late, without making the voice stiff.  
+  *First:* DAW.7.06, VOCAL.1.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-GRID: tighten four late words with warp markers; code measures each onset against the grid.  
+  *Sources:* Senior 2011, pdf pp. 116-118
+- **VOCAL.1.07 Checkpoint: a clean, comped vocal** (15 min) — Record, clean, comp and time one verse.  
+  *First:* VOCAL.1.04, VOCAL.1.06. *Does:* quiz. *Status:* sourced  
+  *Interaction:* C-REVIEW: submit a verse; code checks level, clicks, joins and timing.  
+  *Sources:* Senior 2011, pdf pp. 111-127
+
+### VOCAL.2 Tuning and pitch (2 h 5 min)
+
+Gentle correction, the hard-tuned effect, formants, harmonies and pitched voices.
+
+*Interactive:* A pitch editor shows the sung line as a curve over the piano roll. Code measures cents off pitch, retune speed and formant shift.
+
+- **VOCAL.2.01 Why tune, and how much** (10 min) — Correction you can't hear, correction you can, and when to leave a note alone.  
+  *First:* THEORY.4. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ, C-ABX: hear untuned, lightly tuned and hard-tuned lines; code checks you can tell them apart.  
+  *Sources:* Senior 2011, pdf pp. 111-112; Owsinski 2013, pdf pp. 199-200
+- **VOCAL.2.02 Gentle correction** (20 min, then about 10 minutes a day until it passes) — Fix the sour notes and leave slides and vibrato natural.  
+  *First:* VOCAL.2.01, FX.8.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-PIANO + C-CURVE: correct three sour notes only; code checks they are within 15 cents and the vibrato survives.  
+  *Sources:* Senior 2011, pdf pp. 113-115
+- **VOCAL.2.03 Hard tune as a sound** (15 min) — A very fast retune makes the steps between notes jump: an effect, not a fix.  
+  *First:* VOCAL.2.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE: set retune speed and a scale; code checks the steps snap within your chosen time.  
+  *Sources:* Owsinski 2013, pdf pp. 199-200; Senior 2011, pdf p. 116
+- **VOCAL.2.04 Formants: keep the voice the same size** (20 min) — Shift pitch without the chipmunk sound by holding the formants.  
+  *First:* FX.8.05, VOCAL.2.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-ABX + C-SPECTRUM: shift a line up 5 semitones with and without formant hold; code checks the formant peaks.  
+  *Sources:* Senior 2011, pdf pp. 112-113; Owsinski 2013, pdf p. 201
+- **VOCAL.2.05 Harmonies from one voice** (25 min, then about 10 minutes a day until it passes) — Make a third and a fifth above from a single line, then make them sound sung.  
+  *First:* FX.8.10, THEORY.4. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-PIANO + C-MIXER: add two harmony lines in key; code checks the intervals and that they sit lower than the lead.  
+  *Sources:* Owsinski 2013, pdf p. 201; Snoman 2009, ch. 7, pdf p. 179
+- **VOCAL.2.06 Pitched voices: up for sweet, down for monsters** (20 min) — Big pitch and formant moves turn a voice into a character.  
+  *First:* SAMPLE.4.03, VOCAL.2.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-RECIPE: make a high chipmunk hook and a low monster voice from one line; code checks the shift amounts.  
+  *Sources:* Snoman 2009, ch. 7 'Pitched Vocals', pdf p. 182
+- **VOCAL.2.07 Checkpoint: natural or effect?** (15 min) — Hear how much tuning a line has.  
+  *First:* VOCAL.2.03, VOCAL.2.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX: ten clips, say none, light or hard tune; code scores.  
+  *Sources:* Senior 2011, pdf pp. 111-117
+
+### VOCAL.3 The crisp vocal chain (4 h 5 min)
+
+Clean low end, presence and air, compression, de-essing and saturation, in an order that works, then sitting the vocal in the beat.
+
+*Interactive:* A chain rack with the vocal's spectrum before and after each device, gain-reduction meters and an S-sound meter. Code measures low-end energy, sibilance peaks, level spread and masking against the beat; whether it sounds good is the learner's call against a reference.
+
+- **VOCAL.3.01 What crisp means** (10 min) — Clear words, a close sound, presence without harsh S sounds or thin tone.  
+  *First:* MIX.5.03. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ, C-ABX: compare a dull, a harsh and a crisp vocal; code checks your labels.  
+  *Sources:* Owsinski 2013, pdf pp. 109, 120; Senior 2011, pdf p. 217
+- **VOCAL.3.02 Clearing the low end and the mud** (20 min) — High-pass under the voice and find the boxy band to cut.  
+  *First:* VOCAL.3.01, MIX.5.08. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ + C-SPECTRUM: set a high-pass and one cut; code checks rumble is gone and the voice's lowest note survives.  
+  *Sources:* Owsinski 2013, pdf p. 120; Senior 2011, pdf p. 191
+- **VOCAL.3.03 Presence and air** (15 min) — Where to lift a voice so it comes forward and opens up at the top.  
+  *First:* VOCAL.3.02. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ: add presence and air boosts; code measures the bands and warns when sibilance rises too far.  
+  *Sources:* Owsinski 2013, pdf p. 109; Senior 2011, pdf p. 225
+- **VOCAL.3.04 Compression: even and close** (20 min) — Even out loud and soft words so every word is heard.  
+  *First:* MIX.6.14, VOCAL.3.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-COMP + C-METER: compress a verse; code measures the level spread of the words before and after.  
+  *Sources:* Owsinski 2013, pdf pp. 168-169; Senior 2011, pdf p. 217
+- **VOCAL.3.05 Two compressors: catch, then smooth** (15 min) — A fast one for peaks, a gentle one for tone.  
+  *First:* VOCAL.3.04, FX.2.17. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-COMP: set two compressors in series; code checks each does a small, different job.  
+  *Sources:* Owsinski 2013, pdf p. 169
+- **VOCAL.3.06 De-essing after the brightening** (20 min) — Tame S and T sounds once the top end is lifted.  
+  *First:* FX.2.31, SAMPLE.6.08, VOCAL.3.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-COMP + C-SPECTRO: set a de-esser; code measures S peaks and checks the vowels are untouched.  
+  *Sources:* Owsinski 2013, pdf pp. 177-179; Senior 2011, pdf pp. 225-228
+- **VOCAL.3.07 Saturation for edge and density** (20 min) — A little drive adds harmonics that help a voice cut through on small speakers.  
+  *First:* FX.3.15, VOCAL.3.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-RACK + C-SPECTRUM: add saturation in parallel; code measures added harmonics and level match.  
+- **VOCAL.3.08 Parallel compression for weight** (25 min) — Blend a squashed copy under the clean vocal.  
+  *First:* FX.2.18, MIX.6.11, VOCAL.3.04. *Does:* daw. *Status:* partly  
+  *Interaction:* C-MIXER + C-COMP: blend a parallel bus; code checks the blend and the peak level.  
+  *Sources:* Senior 2011, pdf p. 231
+- **VOCAL.3.09 The order of the chain** (5 min) — Why cleanup comes first, tone and dynamics next, space last, and when to break the rule.  
+  *First:* VOCAL.3.06. *Does:* quiz. *Status:* partly  
+  *Interaction:* C-FLOW, C-QUIZ: order six devices and explain one swap; code checks.  
+  *Sources:* Owsinski 2013, pdf pp. 168-169; Snoman 2009, ch. 7, pdf pp. 179-181
+- **VOCAL.3.10 Riding the level** (15 min) — Automate words and phrases so nothing drops out under the beat.  
+  *First:* MIX.10, VOCAL.3.04. *Does:* daw. *Status:* partly  
+  *Interaction:* C-CURVE: draw volume rides on a verse; code checks every word lands within a target range.  
+  *Sources:* Owsinski 2013, pdf p. 214
+- **VOCAL.3.11 Sitting the vocal in the beat** (20 min) — Carve a little room in the music where the voice lives, instead of only boosting the voice.  
+  *First:* MIX.5.11, VOCAL.3.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM: dip the music under the voice; code measures masking before and after.  
+  *Sources:* Senior 2011, pdf p. 225; Owsinski 2013, pdf p. 120
+- **VOCAL.3.12 Checkpoint: a crisp vocal chain** (60 min) — Build your full chain on a raw vocal and match a reference.  
+  *First:* VOCAL.3.06, VOCAL.3.09, VOCAL.3.11. *Does:* project. *Status:* sourced  
+  *Interaction:* C-RACK + C-ABX + C-MATCH: process a raw vocal; code compares low end, presence, sibilance and level spread with the reference.  
+  *Sources:* Owsinski 2013, pdf pp. 109-179; Senior 2011, pdf pp. 217-231
+
+### VOCAL.4 Space around a vocal (2 h 20 min)
+
+Reverb, delay, doubles and width that make a vocal big without pushing it back or blurring the words.
+
+*Interactive:* Send and return tracks with a depth meter and a mono check. Code measures pre-delay, tail length, delay timing and how much width survives in mono.
+
+- **VOCAL.4.01 A short room or a long plate** (25 min) — Pick a space that suits the song and the voice.  
+  *First:* MIX.8.04, VOCAL.3. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-ABX + C-MIXER: try three spaces on a send; code measures tail length and wet level.  
+  *Sources:* Owsinski 2013, pdf pp. 144-145; Senior 2011, pdf pp. 252-254
+- **VOCAL.4.02 Pre-delay keeps the words clear** (15 min) — A gap before the reverb keeps the voice up front.  
+  *First:* FX.5.04, VOCAL.4.01. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE: set a tempo-based pre-delay; code checks the value against the tempo.  
+  *Sources:* Owsinski 2013, pdf p. 145
+- **VOCAL.4.03 Delay throws on the last word** (20 min) — Echo one word into the gap, not the whole line.  
+  *First:* SAMPLE.6.09, FX.4.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE + C-GRID: automate a send on three end-words; code checks the throws land only there.  
+  *Sources:* Senior 2011, pdf p. 261
+- **VOCAL.4.04 Doubles: real, copied and faked** (25 min) — Sing it twice, or fake a double with a short, moving delay or a pitch shift.  
+  *First:* FX.4.11, VOCAL.1.05. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-ABX + C-MIXER: compare a real double, a 1/16-note modulated delay and a pitch-shifted copy; code checks timing and detune.  
+  *Sources:* Owsinski 2013, pdf pp. 142, 199; Senior 2011, pdf pp. 272-273
+- **VOCAL.4.05 Width without losing the centre** (15 min) — Spread doubles and effects wide while the lead stays in the middle.  
+  *First:* MIX.9, VOCAL.4.04. *Does:* daw. *Status:* partly  
+  *Interaction:* C-METER: pan doubles and effects; code checks the lead is centred and the mix holds in mono.  
+  *Sources:* Senior 2011, pdf pp. 278-282
+- **VOCAL.4.06 Ducked reverb and delay** (25 min) — Let the effects swell in the gaps and duck while words are sung.  
+  *First:* FX.4.21, FX.2.29. *Does:* daw. *Status:* partly  
+  *Interaction:* C-COMP + C-MIXER: key the effect return from the dry vocal; code measures the ducking.  
+  *Sources:* Senior 2011, pdf p. 261
+- **VOCAL.4.07 Checkpoint: name the space** (15 min) — Hear which space and which delay a vocal has.  
+  *First:* VOCAL.4.03, VOCAL.4.04. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-ABX: eight clips, name room, plate, slap, throw or double; code scores.  
+  *Sources:* Owsinski 2013, pdf pp. 142-145
+
+### VOCAL.5 Making a vocal unique (4 h 10 min)
+
+Turning a voice into a sound of its own: vocoder, formant, lo-fi, distortion, reverse, freeze, grains, glitch and resampling.
+
+*Interactive:* The vocal lab: the same phrase loaded into every effect, with before and after on a spectrogram. Code checks the settings the recipe asks for; which one is yours is up to the learner.
+
+- **VOCAL.5.01 The vocoder: a synth that talks** (20 min, then about 10 minutes a day until it passes) — Your voice shapes a synth chord, band by band.  
+  *First:* DAW.26.12, FX.8.13. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-RACK + C-PIANO: play chords through a vocoder with your voice as modulator; code checks band count and carrier brightness.  
+  *Sources:* Snoman 2009, ch. 7 'Vocoders', pdf pp. 182-184
+- **VOCAL.5.02 Formant shift as a character** (15 min) — Move the formants alone to make a voice bigger, smaller or strange.  
+  *First:* DAW.26.14, VOCAL.2.04. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-CURVE: sweep formant only; code checks pitch stays put.  
+  *Sources:* Owsinski 2013, pdf p. 201
+- **VOCAL.5.03 Telephone, radio and lo-fi** (20 min) — Narrow the band and dirty it up for a voice from far away.  
+  *First:* FX.3.10, MIX.5.03. *Does:* daw. *Status:* sourced  
+  *Interaction:* C-EQ + C-RACK: build a telephone voice; code checks the band limits and drive.  
+  *Sources:* Snoman 2009, ch. 7 'Vocal Effects', pdf p. 181; Owsinski 2013, pdf p. 273
+- **VOCAL.5.04 Distorted and crushed vocals** (20 min) — From warm grit to wrecked: drive, fold and bit-crush on a voice.  
+  *First:* FX.3, VOCAL.5.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-RACK + C-ABX: three levels of distortion in parallel; code checks the words still read at the lightest setting.  
+  *Sources:* Snoman 2009, ch. 7 'Vocal Effects', pdf p. 181
+- **VOCAL.5.05 Reverse swells into a word** (20 min) — Reverse the reverb tail so it rises into the next phrase.  
+  *First:* FX.5.22, VOCAL.4.01. *Does:* daw. *Status:* partly  
+  *Interaction:* C-ARRANGE: print, reverse and place a swell; code checks it ends on the word's onset.  
+  *Sources:* Snoman 2009, ch. 6 'Sample reversing', p. 146
+- **VOCAL.5.06 Freeze a word into a pad** (20 min, then about 10 minutes a day until it passes) — Hold one vowel forever and play it as a chord.  
+  *First:* DAW.26.10, GRAIN.5.06. *Does:* synth. *Status:* partly  
+  *Interaction:* C-GRAIN + C-PIANO: freeze a vowel and play it; code checks the freeze point is on the vowel.  
+  *Sources:* Ableton Live 11 Manual, pp. 499-501; Roads 2001, Microsound, ch. 5, 'Granulation from Sound Files with Asynchronous Playback', pp. 188-189; Patchwalk docs/CURRICULUM.md plan item track 10, lesson 11 (outline only, not a text); Patchwalk docs/CURRICULUM.md plan item D4.3 (outline only, not a text)
+- **VOCAL.5.07 Granular vocal clouds** (15 min) — Scatter grains of a phrase into a shimmering texture.  
+  *First:* SAMPLE.6.10, SERUM.5.04. *Does:* synth. *Status:* partly  
+  *Interaction:* C-GRAIN: make a cloud from a phrase; code measures density and grain length.  
+  *Sources:* Roads 2001, 5 'Granulation', pp. 187-192; Serum 2 User Guide, pp. 85-103
+- **VOCAL.5.08 Stutters, glitches and chopped edits** (15 min) — Repeat, reverse and slice syllables in time.  
+  *First:* FX.9, SAMPLE.6.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: chop a phrase into a stutter fill; code checks slices land on the grid.  
+  *Sources:* Patchwalk plan (docs/CURRICULUM.md), 'X2. Vocals'; Hockman 2013, 3.2.3 'Segmentation', pp. 116-122
+- **VOCAL.5.09 A vocal resampled into a lead** (20 min) — Turn a sung note into a wavetable and play it as a synth.  
+  *First:* SERUM.17, VOCAL.5.02. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE: make a playable vocal lead from one note; code checks the wavetable and key tracking.  
+  *Sources:* Farnell 2010, '52 Mammals: The Vocal Tract; Human Vowels', pp. 581-585; Puckette 2006, 'Designer spectra', pp. 147-148
+- **VOCAL.5.10 A talking bass from a voice** (25 min) — Use the vocoder or formant filters to make a bass speak.  
+  *First:* DAW.26.13, DESIGN.2.20. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE + C-SPECTRUM: drive a bass with vowel shapes; code checks the formant peaks move.  
+  *Sources:* Patchwalk plan (not a book): CURRICULUM.md track U, U9; Farnell 2010, '52 Mammals: Human Vowels', pp. 584-585
+- **VOCAL.5.11 Your vocal signature** (60 min) — Build one chain of effects you would use on every track, and save it.  
+  *First:* VOCAL.5.01, VOCAL.5.06, VOCAL.5.08. *Does:* project. *Status:* partly  
+  *Interaction:* C-RACK + C-REVIEW: save a vocal effects rack; code checks it loads and processes a test phrase.  
+
+### VOCAL.6 Vocal projects (2 h)
+
+Whole vocals from raw to finished.
+
+*Interactive:* Project pages tie the units together; code checks the measurable parts and the learner judges the rest against a reference.
+
+- **VOCAL.6.01 Project: a hook from your own voice** (60 min) — Record, clean, tune, process and place a vocal hook in a track.  
+  *First:* VOCAL.1, VOCAL.3, VOCAL.4.03. *Does:* project. *Status:* sourced  
+  *Interaction:* C-PROJECT: a finished hook in a 16-bar loop; code checks level, sibilance, timing and mono.  
+  *Sources:* Snoman 2009, ch. 7 'Recording Vocals', pdf pp. 173-186; Senior 2011, pdf pp. 111-261
+- **VOCAL.6.02 Project: one acapella, three ways** (60 min) — Treat one vocal clean, effected and destroyed, in the same beat.  
+  *First:* VOCAL.5, VOCAL.6.01. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-ABX: three versions in one beat; code checks each meets its brief.  
+  *Sources:* Owsinski 2013, pdf pp. 142-201
+
+**Gaps in VOCAL:**
+
+- No book on vocal production in the folder; the mixing books (Senior, Owsinski) and Snoman's recording chapter cover the basics. Suggested: Senior, 'Recording Secrets for the Small Studio' (2014), and a vocal-production book such as Owsinski, 'The Recording Engineer's Handbook'.
+- Saturation on vocals (VOCAL.3.07): nothing in the folder.
+- Page numbers are PDF pages (pdf p.), not printed pages; check against the printed books.
+
 ## MASTER · Mastering
 
 *About 42 hours.* What mastering does, how to hear and measure a finished mix, and how EQ, dynamics, limiting, sequencing and delivery turn mixes into a release. The books date from 2002 and 2008, so every place where streaming, loudness normalisation or current formats have changed the practice is marked as a gap.
@@ -20627,7 +20979,7 @@ Large halls, listening rooms and other spaces: what makes them good for speech o
 
 ## GENRE · Genres and their history
 
-*About 61 hours.* Where the learner's styles came from, who did what and when, how genre names get made and argued over, and how to write in a style without copying a record. Every fact carries its source and how sure it is.
+*About 62 hours.* Where the learner's styles came from, who did what and when, how genre names get made and argued over, and how to write in a style without copying a record. Every fact carries its source and how sure it is.
 
 ### GENRE.1 How genres form and get named (2 h 25 min)
 
@@ -21638,6 +21990,31 @@ One eight-step method, then guided sketches in the learner's styles, written for
   *Interaction:* C-PROJECT + C-STUDIO: write a full track using your lineage map and list every borrowed idea; code checks structure, loudness and that each idea is named.  
   *Sources:* Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-11; Research Report 2026, glitch-hop (AI-written, unchecked), pp. 6-7
 
+### GENRE.16 Trap (1 h 5 min)
+
+From Atlanta rap beats in the 2000s to a worldwide sound.
+
+*Interactive:* A timeline and listening maps, as in the other history units. Every fact waits for a source.
+
+- **GENRE.16.01 Atlanta, the 2000s: where the name came from** (10 min) — How Southern rap gave the style its name and its first records.  
+  *First:* GENRE.8. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE, C-QUIZ: order the events; code checks.  
+- **GENRE.16.02 The drum machine at the heart** (10 min) — Deep, long kicks that double as the bass, and sharp claps and snares.  
+  *First:* GENRE.8.07. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-READ + C-SPECTRO: see a long 808 note on a spectrogram; quiz.  
+- **GENRE.16.03 Hi-hat rolls and triplets** (10 min) — Fast hat rolls, triplet bursts and pitch ramps as the style's signature.  
+  *First:* RHYTHM.4.03. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-GRID: look at three roll patterns; quiz.  
+- **GENRE.16.04 From rap beats to festival trap, around 2012** (10 min) — How electronic producers took the drums and built drops on them.  
+  *First:* GENRE.16.01. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE: order the events; code checks.  
+- **GENRE.16.05 Trap's spread and offshoots** (10 min) — Where the sound went next and what the newer styles kept and changed.  
+  *First:* GENRE.16.04. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-READ, C-QUIZ: match offshoots to their traits; code checks.  
+- **GENRE.16.06 Checkpoint: trap's history** (15 min) — The timeline and the traits.  
+  *First:* GENRE.16.05. *Does:* quiz. *Status:* needs-source  
+  *Interaction:* C-QUIZ + C-TIMELINE: code scores.  
+
 **Gaps in GENRE:**
 
 - Both 'Research Report 2026' documents (glitch-hop; Tipper's influences) are AI-written. Every fact taken from them is marked 'partly' and must be checked against primary sources (artist sites, label discographies, interviews, the academic works they list) before it is taught.
@@ -21649,6 +22026,7 @@ One eight-step method, then guided sketches in the learner's styles, written for
 - Harmony, melody and signature sounds per style (GENRE.15 template steps 4-5): nothing in the folder describes them reliably.
 - Tipper: no interview or primary document in the folder. Never state how he made a sound or what he intended; teach influence links only as documented, inferred or unknown.
 - Glitch history (GENRE.12): the AI report names Cascone 2000 and other academic works; those should be added to the folder.
+- Trap (GENRE.16): no text in the folder. Needs a history of Southern hip-hop and trap (for example a scholarly article or a book on Atlanta rap) before any fact is taught.
 
 ## DECON · Sound recipes: taking presets apart
 
@@ -22239,7 +22617,7 @@ The capstone: rebuild a sound from a recording with no preset to read, using the
 
 ## STUDIO · Genre studios: write in a style
 
-*About 125 hours.* One studio per genre, each running from history and a listening map through drums, bass, signature sounds, harmony, arrangement and mix to a finished track and a variation of the learner's own; it ends with blending genres into a personal sound.
+*About 132 hours.* One studio per genre, each running from history and a listening map through drums, bass, signature sounds, harmony, arrangement and mix to a finished track and a variation of the learner's own; it ends with blending genres into a personal sound.
 
 ### STUDIO.1 Funk and breaks foundations (6 h 15 min)
 
@@ -23156,6 +23534,56 @@ Genres as tags to combine, a palette of your own and capstone projects.
   *Interaction:* C-QUIZ: name where each idea came from and how well it is sourced; code checks each element has a source label.  
   *Sources:* Research Report 2026, Tipper's influences (AI-written, unchecked), pp. 1-11; Research Report 2026, glitch-hop (AI-written, unchecked), pp. 1-11
 
+### STUDIO.18 Trap (7 h 5 min)
+
+Half-time drums, hi-hat rolls and the 808 as kick and bass.
+
+*Interactive:* The beat studio with a hi-hat roll tool and an 808 lab showing the sub's pitch and length against the kick. Code checks tempo, snare placement, roll timing and whether kick and 808 clash.
+
+- **STUDIO.18.01 Where it came from** (10 min) — A short look back before you write.  
+  *First:* GENRE.16.01. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-TIMELINE: order the events; code checks.  
+- **STUDIO.18.02 Listening map: half-time at 130 to 150** (20 min, then about 10 minutes a day until it passes) — Map tempo, feel and where the 808 plays in three references.  
+  *First:* GENRE.15.01, GENRE.16.02. *Does:* lab. *Status:* partly  
+  *Interaction:* C-ARRANGE + C-TAP: tap the tempo and mark sections; code checks.  
+  *Sources:* Snoman 2009, ch. 11-18, pp. 235, 253, 273, 284, 299, 315, 331, 349
+- **STUDIO.18.03 Drums: kick, clap and space** (15 min) — The half-time skeleton: kick, snare or clap on beat 3, lots of room.  
+  *First:* RHYTHM.3.07, STUDIO.18.02. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: program the skeleton; code checks the snare on beat 3 and tempo.  
+  *Sources:* Mouraviev 2024, Dancecult 16(1), pp. 56; Snoman 2009, ch. 18, pp. 349
+- **STUDIO.18.04 Drums: hi-hat rolls and triplets** (15 min) — Rolls at 1/32 and triplets, with velocity and pitch moves.  
+  *First:* RHYTHM.4.03, STUDIO.18.03. *Does:* daw. *Status:* partly  
+  *Interaction:* C-GRID: write a bar of hats with two rolls and a triplet burst; code checks note values and velocity shape.  
+  *Sources:* Snoman 2009, ch. 11, pp. 236; Snoman 2009, ch. 12, pp. 253-254
+- **STUDIO.18.05 The 808: kick and bass in one** (25 min) — A tuned, long sine-based note that hits and then holds the low end.  
+  *First:* DESIGN.2.22, DESIGN.6.05. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE + C-SPECTRUM: build an 808 and tune it to the key; code checks pitch and decay.  
+  *Sources:* Patchwalk plan (not a book): CURRICULUM.md track U, U11; Patchwalk plan (not a book): CURRICULUM.md track E, E6.5; Snoman 2009, ch. 18 The Bass (lengthening a kick into a bass), pp. 353-354
+- **STUDIO.18.06 808 glides and drive** (20 min) — Slides between notes and distortion so it reads on small speakers.  
+  *First:* STUDIO.18.05, SYNTH.9, FX.3. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RECIPE: add glide and drive; code checks glide time and added harmonics.  
+  *Sources:* Snoman 2009, ch. 4 Sub-Bass, pp. 103-104; Patchwalk plan (not a book): IMPACTS.md T4.1; Patchwalk plan (not a book): CURRICULUM.md track U, U1 level 3
+- **STUDIO.18.07 Kick and 808 that don't fight** (20 min) — Tune them together, or let one duck the other.  
+  *First:* MIX.11, STUDIO.18.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-METER + C-SPECTRUM: fix a clash; code measures low-band overlap.  
+  *Sources:* Snoman 2009, ch. 19 'Mixing', pp. 388-390
+- **STUDIO.18.08 Melody: dark loops, bells and plucks** (20 min, then about 10 minutes a day until it passes) — Short minor loops that leave room for a voice.  
+  *First:* DESIGN.5, THEORY.4. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-PIANO + C-ROLL: write a 4-bar loop; code checks key and note range.  
+- **STUDIO.18.09 Room for a voice** (20 min) — Leave a gap in the mids for a rapper, a singer or a chop.  
+  *First:* VOCAL.3.11. *Does:* daw. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM: carve the beat for a vocal; code measures the dip.  
+  *Sources:* Senior 2011, pdf p. 225; Owsinski 2013, pdf p. 120
+- **STUDIO.18.10 Arrangement: hooks, verses and drop-outs** (20 min) — Change the beat by taking things away, not only adding.  
+  *First:* ARRANGE.1, STUDIO.18.04. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-ARRANGE: lay out a 2-minute beat; code checks sections and drop-outs.  
+- **STUDIO.18.11 Write one: a full trap beat** (120 min) — From empty project to a mixed beat.  
+  *First:* STUDIO.18.07, STUDIO.18.10. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: finish a beat; code checks tempo, snare placement, 808 tuning and level.  
+- **STUDIO.18.12 Make it your own: trap with your psychedelic bass sounds** (120 min) — Put your own sound design on a trap skeleton.  
+  *First:* STUDIO.18.11, STUDIO.17.01. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT + C-REVIEW: a blend track; code checks the trap traits are still there.  
+
 **Gaps in STUDIO:**
 
 - STUDIO.1 Funk: Câmara and Hockman cover the drums; funk bass lines, harmony and signature sounds need a funk musicology text or method book.
@@ -23175,6 +23603,7 @@ Genres as tags to combine, a palette of your own and capstone projects.
 - STUDIO.17 Blending: needs a text on genre hybridity and personal style.
 - Harmony and melody per genre: nothing in the folder describes them; every harmony lesson teaches general tools and asks the learner to check references.
 - Signature sounds per genre depend on the DECON track (not yet written); until it exists those requirements do not resolve.
+- Trap (STUDIO.18): no source in the folder for the style's traits; lessons lean on general drum, 808 and mixing lessons until a text is added.
 
 ## BUSINESS · Releasing and working with others
 

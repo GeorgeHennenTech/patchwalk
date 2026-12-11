@@ -56,3 +56,24 @@ Limits of this comparison:
 - EPD course pages: https://college.berklee.edu/node/2270401 (EP-220), /node/2270406 (EP-223), /node/2270411 (EP-225), /node/2270426 (EP-320), /node/2270431 (EP-321), /node/2270436 (EP-322), /node/2270471 (EP-341), /node/2270496 (EP-381), /node/2270506 (EP-401), /node/2270536 (EP-491), /node/2272681 (LMSC-208), /node/2272686 (LMSC-209), /node/2447111 (LMSC-261)
 - Berklee Online degree: https://online.berklee.edu/music-degrees/electronic-music-production-and-sound-design
 - Berklee Online courses: music-production-101, producing-music-with-logic, sound-design-for-the-electronic-musician, sampling-and-audio-production, mixing-and-mastering-for-the-electronic-musician, composing-and-producing-electronic-music-1 and -2, max-programming-introduction-to-procedural-music, creative-digital-signal-processing-dsp-for-music-and-visuals, keyboard-for-the-electronic-musician, ableton-live-fundamentals, electronic-music-production-and-sound-design-capstone (all under https://online.berklee.edu/courses/)
+
+## The owner's choices (11 Dec 2026)
+
+| Gap | Decision | Where |
+|---|---|---|
+| Vocal production | Added | New track VOCAL: recording at home, comping, tuning, the crisp vocal chain, space, making a vocal unique, projects (46 lessons) |
+| Trap | Added | GENRE.16 (history) and STUDIO.18 (studio); both wait for a source text |
+| Ambient textures | Added, as asked | DESIGN.13 Ambient textures and soundscapes (19 lessons), on top of DESIGN.4 and STUDIO.8 |
+| Keyboard as a controller | Correction: already taught (PIANO.16.06, SYNTH.7.26-30, DAW.19.19-24, SERUM.16) | Added PIANO.18, a short unit on the owner's own keyboard and MIDI basics; a full MIDI course was judged unnecessary |
+| Impact sound effects | Already taught | DESIGN.7 (23 lessons), DECON.7, PROC.8 |
+| Game sound | Partly taught | PROC.9 Sound for games; a fuller course is undecided |
+| Sound for picture, live performance | Declined for now | |
+| AI tools, music and the mind, scoring, DSP patching, wider history, building tools in code | Undecided | See below |
+
+### What Berklee's AI courses teach (researched 11 Dec 2026)
+
+- **AI in Music: Composition, Production, and Analysis** (Berklee Online, 12 weeks): how music is represented for AI; machine learning and audio features; music information retrieval (beat, chord, key, melody, audio-to-MIDI, stem separation); AI mixing and mastering; generative AI (Markov chains, text-to-MIDI, text-to-music, diffusion, voice conversion); ethics, copyright and voice rights. Tools: Moises, iZotope Neutron, AIVA, Suno, Roex, Audimee, Colab and Librosa. https://online.berklee.edu/courses/ai-in-music-composition-production-and-analysis
+- **AI for Music and Audio** (4 weeks): the same topics, shorter. https://online.berklee.edu/courses/ai-for-music-and-audio
+- **AI for Songwriters** (4 weeks): prompting, AI audio, AI vocals and voice cloning, the industry. https://online.berklee.edu/courses/ai-for-songwriters
+- Campus: Machine Learning for Musicians (MTEC-345), Emerging Audio Technologies (MTI-622, Valencia), Bots and Beats (SW-303).
+- None is required for either electronic degree; the AI course is an elective in the online degree.

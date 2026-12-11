@@ -4379,6 +4379,330 @@
     }
    ],
    "interactive": "The resampling lab shows the built-in DAW with a bounce button, a clip view and a generation list where each bounce is drawn as a card with its spectrum. The learner bounces, re-pitches, processes and recreates sounds, then builds a small library and a full palette. Code checks bounce settings, pitch and length changes, spectrum matches against presets and library tags. Taste and whether a palette fits a track stay with the learner, with a reference track to compare."
+  },
+  {
+   "id": "DESIGN.13",
+   "title": "Ambient textures and soundscapes",
+   "summary": "Sound you live in rather than notes you follow: noise beds, drones, field recordings, grains, frozen spectra, huge spaces and change too slow to notice.",
+   "interactive": "The texture lab: a slowly scrolling spectrogram, a layer mixer and a 'repeat detector'. Code measures how much the sound changes over minutes, stereo width, low-end build-up and whether a loop can be heard; whether it moves you is left to the learner.",
+   "lessons": [
+    {
+     "id": "DESIGN.13.01",
+     "title": "What a texture is",
+     "teaches": "A texture is judged by density, movement and grain, not by melody.",
+     "does": "read",
+     "requires": [
+      "DESIGN.4.01"
+     ],
+     "sources": [
+      "Roads 2015, pdf pp. 214-220"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ, C-ABX: sort six sounds into note, texture or both; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "DESIGN.13.02",
+     "title": "Listening to textures",
+     "teaches": "Describe a texture by how dense it is, how it moves and what it is made of.",
+     "does": "lab",
+     "requires": [
+      "DESIGN.13.01",
+      "DESIGN.1"
+     ],
+     "sources": [
+      "Roads 2015, pdf pp. 216-217"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO: mark density and movement on three references; code compares with the measured change.",
+     "minutes": 10
+    },
+    {
+     "id": "DESIGN.13.03",
+     "title": "Noise beds that breathe",
+     "teaches": "Filtered noise with slow movement as the floor of a soundscape.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.23"
+     ],
+     "sources": [
+      "Roads 2015, ch. 4 'Creating sound materials', 'Colored noises', pp. 102-104",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E4.4"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRO: build a noise bed; code measures filter movement and stereo width.",
+     "minutes": 20
+    },
+    {
+     "id": "DESIGN.13.04",
+     "title": "Drones that keep changing",
+     "teaches": "One held note whose tone never sits still.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.20"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U19",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E4.2"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-CURVE: make a drone; code checks the spectrum changes over two minutes.",
+     "minutes": 20
+    },
+    {
+     "id": "DESIGN.13.05",
+     "title": "Modulation slower than a bar",
+     "teaches": "LFOs and envelopes measured in minutes, not beats.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.5",
+      "DESIGN.13.04"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md track U, U19",
+      "Patchwalk plan (not a book): CURRICULUM.md track E, E4.2"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE: set three slow modulators at unrelated rates; code checks the rates and that the pattern doesn't repeat for a minute.",
+     "minutes": 15
+    },
+    {
+     "id": "DESIGN.13.06",
+     "title": "Field recordings as raw material",
+     "teaches": "Record or find real places and objects and use them as layers.",
+     "does": "lab",
+     "requires": [
+      "SAMPLE.1",
+      "DESIGN.13.02"
+     ],
+     "sources": [
+      "Roads 2015, pdf pp. 111-112, 287"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO + C-METER: trim and clean a field recording; code checks noise floor and loop points.",
+     "minutes": 15
+    },
+    {
+     "id": "DESIGN.13.07",
+     "title": "Granular clouds from a recording",
+     "teaches": "Turn a field recording into a cloud you can pitch and stretch.",
+     "does": "synth",
+     "requires": [
+      "GRAIN.3.23",
+      "SERUM.5.13",
+      "DESIGN.13.06"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Parameters of Granular Synthesis', pp. 99-107",
+      "Roads 2001, Microsound, ch. 5, 'Granulation from Sound Files with Asynchronous Playback', pp. 188-189",
+      "Patchwalk docs/CURRICULUM.md plan item D4.2 (outline only, not a text)",
+      "Serum 2 User Guide, pp. 85-103"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN: make a cloud; code measures density and grain size.",
+     "minutes": 15
+    },
+    {
+     "id": "DESIGN.13.08",
+     "title": "Spectral freeze and smear",
+     "teaches": "Hold or smear the spectrum of a sound into a still texture.",
+     "does": "daw",
+     "requires": [
+      "DAW.26.10",
+      "SERUM.6.05"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, pp. 499-501",
+      "Serum 2 User Guide, pp. 116-117"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO: freeze and smear a phrase; code checks the frozen spectrum holds.",
+     "minutes": 15
+    },
+    {
+     "id": "DESIGN.13.09",
+     "title": "Reverb as an instrument",
+     "teaches": "Huge tails, frozen reverb and shimmer used as the sound itself.",
+     "does": "daw",
+     "requires": [
+      "FX.5.19",
+      "DESIGN.13.03"
+     ],
+     "sources": [
+      "Puckette 2006, 7.6.1 'Controlling reverberators', pp. 196-197",
+      "Snoman 2009, chill-out chapter, pdf pp. 346-348"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK: build a 100%-wet texture from a single note; code measures tail length and pitch content.",
+     "minutes": 15
+    },
+    {
+     "id": "DESIGN.13.10",
+     "title": "Delay feedback textures",
+     "teaches": "Feedback loops with filters and pitch inside them that build and decay.",
+     "does": "daw",
+     "requires": [
+      "FX.4.22"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-186",
+      "Patchwalk plan (docs/CURRICULUM.md), 'One delay, many effects', row 19"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-METER: build a feedback texture that never runs away; code checks the peak level stays safe.",
+     "minutes": 20
+    },
+    {
+     "id": "DESIGN.13.11",
+     "title": "Tuning a texture to the key",
+     "teaches": "Resonators and spectral resonators pull noise toward the notes of the track.",
+     "does": "daw",
+     "requires": [
+      "DAW.26.05",
+      "DAW.26.08"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, pp. 481-482",
+      "Ableton Live 11 Manual, pp. 495-498"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: tune a noise texture to a chord; code checks the peaks match the chord's notes.",
+     "minutes": 20
+    },
+    {
+     "id": "DESIGN.13.12",
+     "title": "Layers: low, mid, high and air",
+     "teaches": "Build a texture from layers that each own a range.",
+     "does": "synth",
+     "requires": [
+      "DESIGN.4.16",
+      "DESIGN.13.07"
+     ],
+     "sources": [
+      "Pejrolo and Metcalfe 2017, 'Ambient and Cinematic; Working on the Second Layer; Effects and Final Touches', pp. 279-290"
+     ],
+     "status": "sourced",
+     "interaction": "C-MIXER + C-SPECTRUM: four layers; code checks each owns its band and the low end stays clean.",
+     "minutes": 25
+    },
+    {
+     "id": "DESIGN.13.13",
+     "title": "Slow movement in space",
+     "teaches": "Pan, width and distance that drift over time.",
+     "does": "daw",
+     "requires": [
+      "MIX.9",
+      "DESIGN.13.12"
+     ],
+     "sources": [
+      "Senior 2011, ch. 18 'Stereo Enhancements', pp. 261-262",
+      "Senior 2011, ch. 18 'Stereo Enhancements', 'Cut to the Chase', pp. 270-271"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE + C-METER: automate width and pan over two minutes; code checks mono safety.",
+     "minutes": 20
+    },
+    {
+     "id": "DESIGN.13.14",
+     "title": "Randomness that never loops",
+     "teaches": "Random and unrelated modulation so a texture never repeats.",
+     "does": "synth",
+     "requires": [
+      "SYNTH.7.39",
+      "DESIGN.13.05"
+     ],
+     "sources": [
+      "Yamaha VL1 Owners Manual Part 2 (the maker's view), pp. 37, 87, 136, 142"
+     ],
+     "status": "partly",
+     "interaction": "C-RACK: add random sources; the repeat detector checks five minutes for an audible loop.",
+     "minutes": 15
+    },
+    {
+     "id": "DESIGN.13.15",
+     "title": "Resample, then process again",
+     "teaches": "Print a texture to audio and treat that as a new source.",
+     "does": "daw",
+     "requires": [
+      "DESIGN.12",
+      "DESIGN.13.08"
+     ],
+     "sources": [
+      "Patchwalk plan (not a book): CURRICULUM.md X6 Resampling"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK: three rounds of resampling; code checks each round is printed and processed.",
+     "minutes": 15
+    },
+    {
+     "id": "DESIGN.13.16",
+     "title": "Keeping a texture out of the way",
+     "teaches": "A background texture leaves room for drums, bass and voice.",
+     "does": "daw",
+     "requires": [
+      "MIX.5.11",
+      "DESIGN.13.12"
+     ],
+     "sources": [
+      "Owsinski 2013, ch. 7 'The Frequency Element', 'Method 3: Juggling Frequencies', pdf pp. 109-111",
+      "Snoman 2009, ch. 19 'Mixing', pp. 385-386"
+     ],
+     "status": "partly",
+     "interaction": "C-EQ + C-SPECTRUM: carve the texture under a beat; code measures masking.",
+     "minutes": 20
+    },
+    {
+     "id": "DESIGN.13.17",
+     "title": "Stillness and change",
+     "teaches": "How long a sound can stay the same before the listener leaves, and how to pace change.",
+     "does": "read",
+     "requires": [
+      "DESIGN.13.02"
+     ],
+     "sources": [
+      "Roads 2015, pdf pp. 67, 154"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-ARRANGE: mark where a 3-minute texture changes; code reports the gaps between changes.",
+     "minutes": 15
+    },
+    {
+     "id": "DESIGN.13.18",
+     "title": "Checkpoint: five textures from one source",
+     "teaches": "Make five different textures from one recording.",
+     "does": "project",
+     "requires": [
+      "DESIGN.13.07",
+      "DESIGN.13.08",
+      "DESIGN.13.09",
+      "DESIGN.13.15"
+     ],
+     "sources": [
+      "Roads 2015, pdf pp. 214-220"
+     ],
+     "status": "sourced",
+     "interaction": "C-REVIEW: five textures; code checks they differ in spectrum and movement.",
+     "minutes": 60
+    },
+    {
+     "id": "DESIGN.13.19",
+     "title": "Project: a three-minute soundscape",
+     "teaches": "A full ambient piece built only from textures.",
+     "does": "project",
+     "requires": [
+      "DESIGN.13.17",
+      "DESIGN.13.18",
+      "STUDIO.8.04"
+     ],
+     "sources": [
+      "Roads 2015, pdf pp. 214-220",
+      "Pejrolo and Metcalfe 2017, 'Ambient and Cinematic; Working on the Second Layer; Effects and Final Touches', pp. 279-290"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: three minutes; code checks length, no audible loop, level and mono safety.",
+     "minutes": 60
+    }
+   ]
   }
  ],
  "gaps": [

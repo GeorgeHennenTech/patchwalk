@@ -12,7 +12,7 @@ from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ORDER = ["ACOU", "HEAR", "EAR", "PIANO", "THEORY", "RHYTHM", "SYNTH", "SERUM", "METHODS", "MODEL", "GRAIN", "DESIGN",
-         "PROC", "DAW", "SAMPLE", "FX", "ARRANGE", "MIX", "MASTER", "ROOM", "GENRE", "DECON", "STUDIO", "BUSINESS"]
+         "PROC", "DAW", "SAMPLE", "FX", "ARRANGE", "MIX", "VOCAL", "MASTER", "ROOM", "GENRE", "DECON", "STUDIO", "BUSINESS"]
 # nav headings: the first track of each group starts a heading
 GROUPS = {"ACOU": "Sound and ears", "PIANO": "Notes, chords and rhythm", "SYNTH": "Making sounds",
           "DAW": "Making tracks", "ROOM": "Rooms and systems",

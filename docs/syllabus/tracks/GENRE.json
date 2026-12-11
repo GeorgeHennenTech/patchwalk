@@ -3613,6 +3613,92 @@
      "minutes": 120
     }
    ]
+  },
+  {
+   "id": "GENRE.16",
+   "title": "Trap",
+   "summary": "From Atlanta rap beats in the 2000s to a worldwide sound.",
+   "interactive": "A timeline and listening maps, as in the other history units. Every fact waits for a source.",
+   "lessons": [
+    {
+     "id": "GENRE.16.01",
+     "title": "Atlanta, the 2000s: where the name came from",
+     "teaches": "How Southern rap gave the style its name and its first records.",
+     "does": "read",
+     "requires": [
+      "GENRE.8"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE, C-QUIZ: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "GENRE.16.02",
+     "title": "The drum machine at the heart",
+     "teaches": "Deep, long kicks that double as the bass, and sharp claps and snares.",
+     "does": "read",
+     "requires": [
+      "GENRE.8.07"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ + C-SPECTRO: see a long 808 note on a spectrogram; quiz.",
+     "minutes": 10
+    },
+    {
+     "id": "GENRE.16.03",
+     "title": "Hi-hat rolls and triplets",
+     "teaches": "Fast hat rolls, triplet bursts and pitch ramps as the style's signature.",
+     "does": "read",
+     "requires": [
+      "RHYTHM.4.03"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-GRID: look at three roll patterns; quiz.",
+     "minutes": 10
+    },
+    {
+     "id": "GENRE.16.04",
+     "title": "From rap beats to festival trap, around 2012",
+     "teaches": "How electronic producers took the drums and built drops on them.",
+     "does": "read",
+     "requires": [
+      "GENRE.16.01"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-TIMELINE: order the events; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "GENRE.16.05",
+     "title": "Trap's spread and offshoots",
+     "teaches": "Where the sound went next and what the newer styles kept and changed.",
+     "does": "read",
+     "requires": [
+      "GENRE.16.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ, C-QUIZ: match offshoots to their traits; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "GENRE.16.06",
+     "title": "Checkpoint: trap's history",
+     "teaches": "The timeline and the traits.",
+     "does": "quiz",
+     "requires": [
+      "GENRE.16.05"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-QUIZ + C-TIMELINE: code scores.",
+     "minutes": 15
+    }
+   ]
   }
  ],
  "gaps": [
@@ -3624,6 +3710,7 @@
   "Dub reggae history: only a footnote in Charles 2020. Needs Veal 2007 'Dub' or a similar book.",
   "Harmony, melody and signature sounds per style (GENRE.15 template steps 4-5): nothing in the folder describes them reliably.",
   "Tipper: no interview or primary document in the folder. Never state how he made a sound or what he intended; teach influence links only as documented, inferred or unknown.",
-  "Glitch history (GENRE.12): the AI report names Cascone 2000 and other academic works; those should be added to the folder."
+  "Glitch history (GENRE.12): the AI report names Cascone 2000 and other academic works; those should be added to the folder.",
+  "Trap (GENRE.16): no text in the folder. Needs a history of Southern hip-hop and trap (for example a scholarly article or a book on Atlanta rap) before any fact is taught."
  ]
 }

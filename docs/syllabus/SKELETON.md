@@ -158,6 +158,10 @@ MIX.6 Compression in a mix · MIX.7 Multiband, sidechain and beyond · MIX.8 Rev
 MIX.9 Width · MIX.10 Automation and the mix buss · MIX.11 Low end for bass music · MIX.12 References and translation ·
 MIX.13 Making a mix interesting, and finishing it
 
+### VOCAL — Vocal production (added 11 Dec 2026)
+VOCAL.1 Getting a vocal to work with · VOCAL.2 Tuning and pitch · VOCAL.3 The crisp vocal chain · VOCAL.4 Space around a vocal ·
+VOCAL.5 Making a vocal unique · VOCAL.6 Vocal projects
+
 ### MASTER — Mastering
 MASTER.1 What mastering is · MASTER.2 Monitoring and metering · MASTER.3 Digital audio for mastering ·
 MASTER.4 EQ in mastering · MASTER.5 Dynamics in mastering · MASTER.6 Loudness and limiting ·
@@ -179,3 +183,6 @@ BUSINESS.4 Working with other people
 - **DAW — the built-in DAW and Ableton Live 11**: written 10 Dec 2026 from the Ableton Live 11 manual (32 units). Each lesson has an `app` field: matches / differs / not built yet / unknown.
 - **SERUM — the built-in synth and Serum 2**: written 10 Dec 2026 from the Serum 2 User Guide (20 units), with the same `app` field.
 - **PROJECT — putting it together**: milestone projects that pull tracks together (W1 to W10 in the old plan).
+
+## Units added 11 Dec 2026
+DESIGN.13 Ambient textures and soundscapes · PIANO.18 Your MIDI keyboard as a controller · GENRE.16 Trap · STUDIO.18 Trap

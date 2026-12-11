@@ -337,7 +337,7 @@ export default function DawView() {
     const asked = window.prompt(`${sounds.length} sound file${sounds.length === 1 ? "" : "s"} found. To take only some, type words their file or folder names must carry, with commas between (for example: JC, RL). Leave it empty to take them all.`, "");
     if (asked === null) return;
     const want = asked.split(",").map((x) => x.trim()).filter(Boolean), path = (f: File) => (f as File & { webkitRelativePath?: string }).webkitRelativePath || f.name;
-    const take = sounds.filter((f) => pathHas(path(f), want));
+    const take = sounds.filter((f) => pathHas(path(f), want)).sort((a, b) => path(a).localeCompare(path(b)));   // in the order of their paths, whatever order the computer lists them in
     if (!take.length) { setNote(`None of the ${sounds.length} sound files carries ${want.map((x) => `“${x}”`).join(" or ")} in its name or folders.`); return; }
     const had = new Set(samples.map((x) => x.id)), filing: Record<string, string[]> = {};
     let have = samples.length, fresh = 0, again = 0, bad = 0, full = 0;

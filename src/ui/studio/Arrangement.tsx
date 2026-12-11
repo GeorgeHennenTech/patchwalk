@@ -154,7 +154,7 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
           {bars.map((b) => <button key={b} style={{ gridColumn: `span ${Q}` }} className={`arr-bar-n${step >= 0 && Math.floor(step / STEPS_PER_BAR) === b ? " now" : ""}`} onClick={() => onSeek?.(b)} onDoubleClick={() => onMarker?.(b)} onContextMenu={(e) => { e.preventDefault(); onMarker?.(b); }} title={`Click: play from bar ${b + 1}. Right-click or double-click: name this place.`} aria-label={`Play from bar ${b + 1}`}>{b + 1}{song.markers?.some((m) => m.bar === b) && <span className="arr-mark">{song.markers.find((m) => m.bar === b)!.name}</span>}</button>)}
           {(brace ?? loop) && (() => { const b = brace ?? loop!, end = Math.min(song.bars, b.start + b.bars);
             // drag the middle to move it, an end to change its length; it snaps to beats
-            const drag = (e: React.PointerEvent<HTMLDivElement>, part: "move" | "start" | "end") => {
+            const drag = (e: React.PointerEvent<HTMLElement>, part: "move" | "start" | "end") => {
               if (!onBrace || e.button !== 0) return; e.preventDefault(); e.stopPropagation();
               const width = (e.currentTarget.closest(".arr-bars") as HTMLElement).getBoundingClientRect().width, x0 = e.clientX, from = { start: b.start, bars: Math.min(b.bars, song.bars - b.start) };
               const snap = (v: number) => Math.round(v / BEAT) * BEAT;

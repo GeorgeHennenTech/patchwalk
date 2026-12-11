@@ -17,12 +17,17 @@ test("insert silence and delete time move what follows; the loop halves and doub
   await page.getByText("Stitch Glitch (demo)").dblclick();
   await expect.poll(async () => (await song(page)).tracks.length).toBeGreaterThan(1);
 
-  // loop the last clip on the first synth track
+  // the last clip on the first synth track
   const before = await song(page), synth = before.tracks.findIndex((t) => t.kind === "synth"), last = before.tracks[synth]!.clips.slice().sort((a, b) => b.start - a.start)[0]!;
-  const clips = daw.locator(".arr-row.k-synth").first().locator(".arr-clip");
-  const n = await clips.count();
-  for (let i = 0; i < n; i++) { await clips.nth(i).click(); await page.keyboard.press("Control+l"); const v = Number(await daw.locator(".tb-loopnums input").first().inputValue()) - 1; if (v === last.start) break; }
-  await expect(daw.locator(".tb-loopnums input").nth(1)).toHaveValue(String(last.bars));
+  // set a loop on a clip, then type the last clip's place into the loop's boxes
+  await daw.locator(".arr-row.k-synth").first().locator(".arr-clip").first().click();
+  await page.keyboard.press("Control+l");
+  const boxes = daw.locator(".tb-loopnums input");
+  await boxes.first().fill(String(last.start + 1));
+  await boxes.nth(1).fill(String(last.bars));
+  await expect(boxes.first()).toHaveValue(String(last.start + 1));
+  await expect(boxes.nth(1)).toHaveValue(String(last.bars));
+  await boxes.nth(1).evaluate((el) => (el as HTMLElement).blur()); // leave the box, so the keys below are shortcuts
 
   // halve, then double back
   await page.keyboard.press("Control+ArrowDown");

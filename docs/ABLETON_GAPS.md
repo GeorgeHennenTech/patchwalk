@@ -24,9 +24,8 @@ Live, cited from the manual. Every feature ticked below needs a lesson.
 - [x] Count-in when Record starts the song (17 Nov); a choice of none, 1, 2 or 4 bars, and an Overdub switch: off, recording replaces what the clip held (18 Nov) (p.290, 296)
 - [x] Click a bar number to play from there; Shift+Space plays on from the bar where it stopped (p.115-116)
 - [x] Locators: name a bar by right-clicking its number, click to play from it (17 Nov); jump to the one before and after (18 Nov) (p.117-119)
-- [ ] Browser: search box, hear a drum or sample before loading it (DONE 17 Nov); hear a break or sound before loading (not yet) (p.76-78)
-- [ ] Shortcuts: F1-F8 track on/off (DONE 17 Nov), Ctrl/Cmd+Up/Down halve or double the loop, Ctrl/Cmd+I insert silence,
-      A show automation, H and W fit, Ctrl/Cmd+Alt+T return track, Ctrl/Cmd+Shift+E export MIDI (p.845-856)
+- [x] Browser: search box, hear a drum or sample before loading it (17 Nov); hear a saved break, a saved clip or a starting pattern before loading it, rendered alone twice through (11 Dec 2026) (p.76-78)
+- [ ] Shortcuts: F1-F8 track on/off (17 Nov); A automation, Ctrl/Cmd+Alt+T return track (built earlier); Ctrl/Cmd+Up/Down halve or double the loop, Ctrl/Cmd+I insert silence, Ctrl/Cmd+Shift+E export MIDI (11 Dec 2026). Not yet: H and W fit (p.845-856)
 - [x] Note Echo note effect (p.676)
 - [x] Sidechain on Gate and Glue compressor (17 Nov); Auto filter and Multiband (18 Nov)
       (p.393, 442, 445, 467)
@@ -43,7 +42,7 @@ Live, cited from the manual. Every feature ticked below needs a lesson.
       (p.558-560, 657-665)
 - [x] Automation that moves with its clip, with a lock switch (p.365)
 - [x] Automation: record knob moves, lanes on returns and the master, ready-made shapes, curved segments (Alt-drag), automated controls marked, and "Back to automation" after touching one (all built by 18 Nov; not yet: marks on the synth's own knobs) (p.353-365)
-- [ ] Loop brace you drag, with numeric start and length; cut, duplicate and delete time (p.121-129)
+- [x] Loop brace you drag (middle moves it, ends resize it, snapping to beats), with start and length fields; insert silence, delete time and duplicate time on the loop's stretch (11 Dec 2026). Not yet: cut time and paste time (p.121-129)
 
 ### 3. Bigger pieces
 - [ ] Device presets and hot-swap (p.312-314)

@@ -715,6 +715,10 @@ tr.dim td { opacity: 0.6; }
 .daw2 .arr-return-note { color: #1c1c1c; }
 .daw2 .arr-now { background: #111; } .daw2 .arr-cut { border-color: #111; }
 .daw2 .arr-loop { background: #d9d9d9; border: 1px solid #222; opacity: 0.85; }
+.arr-loop.drag { height: 9px; cursor: grab; touch-action: none; }
+.arr-loop.off { opacity: 0.35; }
+.arr-loop-h { position: absolute; top: 0; bottom: 0; width: 7px; cursor: ew-resize; }
+.arr-loop-h.l { left: -3px; } .arr-loop-h.r { right: -3px; }
 .daw2 .arr-mark { border-radius: 0; }
 .daw2 .arr-stereo { color: #222; }
 .daw2 .arr-zoom button { border-radius: 0; }
@@ -852,3 +856,7 @@ tr.dim td { opacity: 0.6; }
 .daw2 .roll-menu button:hover:not(:disabled) { background: #b3d7e6; }
 .daw2 .roll-menu button:disabled { color: #888; cursor: default; }
 .daw2 .roll-menu kbd { font: inherit; color: #555; }
+
+.tb-loopnums { display: inline-flex; gap: 4px; align-items: center; font-size: 12px; }
+.tb-loopnums label { display: inline-flex; gap: 3px; align-items: center; }
+.tb-loopnums input { width: 48px; }

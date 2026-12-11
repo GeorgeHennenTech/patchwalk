@@ -42,7 +42,9 @@ test("browser, loop, keys and the piano roll follow Live", async ({ page }) => {
   await clips.nth(1).click();
   expect((await daw.locator(".arr-loop").boundingBox())!.x).toBeCloseTo(loopBox!.x, 0);
   await daw.getByRole("button", { name: "Loop", exact: true }).click();
-  await expect(daw.locator(".arr-loop")).toHaveCount(0);
+  // switched off, the brace stays where it was, drawn faint, ready to switch on again
+  await expect(daw.locator(".arr-loop:not(.off)")).toHaveCount(0);
+  await expect(daw.locator(".arr-loop.off")).toHaveCount(1);
 
   // left and right nudge the selected clip by a beat
   const before = await song(page), id = await clips.nth(1).getAttribute("aria-label");

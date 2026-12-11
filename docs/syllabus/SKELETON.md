@@ -203,3 +203,6 @@ VOCAL.7 The voice as a sound source · VOCAL.8 Recording in depth · VOCAL.9 Edi
 
 ## Units added 11 Dec 2026 (breakbeat pass)
 STUDIO.19 Rave hardcore, 1991-1992 · STUDIO.20 Drumfunk: the edited break · STUDIO.21 Breakcore and drill 'n' bass · STUDIO.22 Big beat · STUDIO.23 Florida breaks · STUDIO.24 Electro · STUDIO.25 Tech-funk, acid breaks and nu-funk · STUDIO.26 Breakstep · RHYTHM.13 Break editing at speed
+
+## Unit added 11 Dec 2026 (Live devices pass)
+DAW.33 More devices: hardware, Drift, Convolution Reverb and Granulator II (External Audio Effect sourced from the Live 11 manual; the rest from the ideas until Ableton's chapters are in the library). The Drum Synths were already in DAW.19.

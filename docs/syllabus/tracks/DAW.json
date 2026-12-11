@@ -8351,6 +8351,152 @@
      "minutes": 60
     }
    ]
+  },
+  {
+   "id": "DAW.33",
+   "title": "More devices: hardware, Drift, Convolution Reverb and Granulator II",
+   "summary": "The Live devices the rest of the track leaves out: External Audio Effect for hardware, Drift (Live 11.3), and the Suite devices Convolution Reverb and Granulator II.",
+   "interactive": "Done in Ableton Live; Patchwalk gives the brief, the diagrams and the checks on exported audio. External Audio Effect is taught from the manual; Drift, Convolution Reverb and Granulator II use the grain and reverb tracks for the ideas until their Ableton manual chapters are in the library.",
+   "lessons": [
+    {
+     "id": "DAW.33.01",
+     "title": "External Audio Effect: a hardware box in the chain",
+     "teaches": "External Audio Effect sends the track's sound out of chosen outputs on your audio interface to a hardware effect and brings it back in on chosen inputs. Set the send and return Gain so nothing clips, use Dry/Wet at 100% on a return track, and Invert if the returned signal cancels the dry one.",
+     "does": "read",
+     "requires": [
+      "DAW.12",
+      "DAW.15"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, p. 434"
+     ],
+     "status": "sourced",
+     "interaction": "C-FLOW + C-QUIZ: wire out to a hardware box and back; code checks Audio To and Audio From point at different, matching ports.",
+     "app": "outside: done in Ableton Live with hardware",
+     "minutes": 10
+    },
+    {
+     "id": "DAW.33.02",
+     "title": "External Audio Effect: latency in milliseconds or samples",
+     "teaches": "Hardware adds delay Live cannot detect, so set Hardware Latency by hand: in samples for a digital connection (it stays right when the sample rate changes), in milliseconds for an analog one. The slider is off if Delay Compensation is off.",
+     "does": "read",
+     "requires": [
+      "DAW.33.01",
+      "DAW.15.13"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, pp. 434-435"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: three setups (digital, analog, analog fine-tuned); choose samples or milliseconds for each; code marks the answers.",
+     "app": "outside: done in Ableton Live with hardware",
+     "minutes": 10
+    },
+    {
+     "id": "DAW.33.03",
+     "title": "Drift: a simple synth for quick sounds",
+     "teaches": "Drift is the small subtractive synth added to Live in version 11.3: two oscillators and noise into one filter and an amp, with envelopes and LFO modulation. Map each part onto the subtractive chain you already know from Analog.",
+     "does": "read",
+     "requires": [
+      "DAW.29.01",
+      "DAW.29.05"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: label Drift's sections on its layout and match each to Analog's; code marks the labels.",
+     "app": "outside: done in Ableton Live 11.3 or later; the owner's Live 11 manual (version 11.0) does not cover this device; needs Ableton's own manual chapter for it (free on ableton.com)",
+     "minutes": 10
+    },
+    {
+     "id": "DAW.33.04",
+     "title": "Drift: a bass and a lead from scratch",
+     "teaches": "Build a sub bass and a bright lead in Drift from its starting preset, one section at a time, and set the voice variation so held chords move slightly without going out of tune.",
+     "does": "daw",
+     "requires": [
+      "DAW.33.03",
+      "SYNTH.2"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-PROJECT: render both sounds; code checks the bass's energy sits under 100 Hz and the lead is brighter; you judge them.",
+     "app": "outside: done in Ableton Live 11.3 or later; the owner's Live 11 manual (version 11.0) does not cover this device; needs Ableton's own manual chapter for it (free on ableton.com)",
+     "minutes": 20
+    },
+    {
+     "id": "DAW.33.05",
+     "title": "Convolution Reverb: real spaces from impulse responses",
+     "teaches": "Convolution Reverb (a Suite device) places a sound in a recorded space by convolving it with an impulse response. Choose an impulse, set the dry/wet and pre-delay, and load your own recordings, the same idea as Hybrid Reverb's convolution engine.",
+     "does": "daw",
+     "requires": [
+      "DAW.24.13",
+      "FX.5.20"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, p. 450",
+      "Roads 2001, Microsound, ch. 5, 'Convolution of Microsounds', pp. 209-210"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO + C-SPECTRUM: put a snare in a hall, then in a small room; code compares the decay times.",
+     "app": "outside: done in Ableton Live Suite; the device's own controls need its Ableton manual chapter",
+     "minutes": 20
+    },
+    {
+     "id": "DAW.33.06",
+     "title": "Convolution Reverb: impulses as an instrument",
+     "teaches": "Load something that is not a room as the impulse (a cymbal, a chord, a vocal) and hear one sound filtered by the other: convolution as cross-filtering, not only reverb.",
+     "does": "daw",
+     "requires": [
+      "DAW.33.05",
+      "GRAIN.5.17"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 5, 'Fast and Instant Convolution', pp. 215-216",
+      "Roads 2001, Microsound, ch. 5, 'Musical Significance of Convolution', p. 216"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO + C-SPECTRUM: convolve a drum loop with a sustained chord; code checks the result's spectrum takes the chord's peaks.",
+     "app": "outside: done in Ableton Live Suite",
+     "minutes": 20
+    },
+    {
+     "id": "DAW.33.07",
+     "title": "Granulator II: grains from your own sample",
+     "teaches": "Granulator II (a Suite instrument) plays a loaded sample as a stream of short grains. Position picks where in the file they come from, grain size and density shape the texture, and spray scatters the position. These are the granular parameters you met in the grain track.",
+     "does": "daw",
+     "requires": [
+      "DAW.27.01",
+      "GRAIN.3.21",
+      "GRAIN.5.05"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 3, 'Parameters of Granular Synthesis', pp. 99-107",
+      "Roads 2001, Microsound, ch. 5, 'Granulation from Sound Files with Asynchronous Playback', pp. 188-189"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO: freeze one moment of a vocal into a pad; code checks the output keeps sounding after the note starts and the level stays safe.",
+     "app": "outside: done in Ableton Live Suite; the device's own controls need its Ableton manual chapter",
+     "minutes": 20
+    },
+    {
+     "id": "DAW.33.08",
+     "title": "Project: an ambient bed from one recording",
+     "teaches": "Turn one field recording or vocal phrase into a slow ambient bed: Granulator II for the texture, Convolution Reverb for the space, and Drift for a low drone in the same key.",
+     "does": "project",
+     "requires": [
+      "DAW.33.04",
+      "DAW.33.06",
+      "DAW.33.07",
+      "DESIGN.13"
+     ],
+     "sources": [
+      "Roads 2001, Microsound, ch. 7, 'Microsound as a Foreground/Background Texture', p. 316"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: a 90-second bed exported from Live; code checks length, key of the drone and headroom; you judge the mood.",
+     "app": "outside: done in Ableton Live Suite 11.3 or later",
+     "minutes": 60
+    }
+   ]
   }
  ],
  "gaps": [
@@ -8383,6 +8529,7 @@
   "Live 11's manual has no Drift instrument; Drum Rack basics are in the Racks chapter (DAW.16, pp. 342-345), not this one.",
   "The Studio has no Analog, Operator, Sampler, Collision, Electric or Tension yet (ABLETON_GAPS.md: Collision, Electric and Tension are on hold by the owner's decision; the multisample instrument and four-operator FM synth are listed gaps). Those lessons are marked 'not built yet' and need the device or a stand-in before they can run in the Studio.",
   "Simpler gaps behind 'not built yet': the Studio sampler has no loop crossfade or zero-crossing snap, no warp (it changes speed with pitch), and no filter, envelopes or LFO of its own (ABLETON_GAPS.md). External Instrument cannot be built in a browser.",
-  "Interaction lines that measure Spread, unison and stereo width assume a stereo correlation reading in C-METER."
+  "Interaction lines that measure Spread, unison and stereo width assume a stereo correlation reading in C-METER.",
+  "DAW.33 (11 Dec 2026): Drift, Convolution Reverb and Granulator II are not in the owner's Live 11.0 manual. Their lessons are sourced from the ideas only; add Ableton's chapters for them (free on ableton.com) to source the controls. Surround Panner and CV Tools are left out on purpose (surround mixing and hardware modular)."
  ]
 }

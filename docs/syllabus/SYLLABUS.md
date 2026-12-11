@@ -1,10 +1,10 @@
 # Patchwalk syllabus
 
-5920 lessons in 28 tracks. 174 lessons need nothing first (places to start). Sourced: 4246, partly: 1204, needs a source: 470.
+5928 lessons in 28 tracks. 174 lessons need nothing first (places to start). Sourced: 4248, partly: 1208, needs a source: 472.
 
 Each lesson lists what must be understood first. The course is a map, not a line.
 
-Estimated time, one focused pass through every lesson: about 1,900 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
+Estimated time, one focused pass through every lesson: about 1,903 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
 
 | Track | Units | Lessons | Time |
 |---|---|---|---|
@@ -23,7 +23,7 @@ Estimated time, one focused pass through every lesson: about 1,900 hours. Lesson
 | PROC · Procedural audio | 11 | 221 | 68 h |
 | DSP · DSP: building sound from blocks | 17 | 172 | 76 h |
 | M4L · Max for Live: building your own devices | 12 | 164 | 56 h |
-| DAW · The built-in DAW and Ableton Live 11 | 32 | 470 | 150 h |
+| DAW · The built-in DAW and Ableton Live 11 | 33 | 478 | 153 h |
 | SAMPLE · Sampling and audio editing | 7 | 94 | 32 h |
 | FX · Effects and signal processing (what each tool does) | 10 | 210 | 64 h |
 | ARRANGE · Composition and arrangement | 13 | 219 | 73 h |
@@ -15351,7 +15351,7 @@ Bring everything together in finished devices: a generative melody device, an ef
 
 ## DAW · The built-in DAW and Ableton Live 11
 
-*About 150 hours.* Every feature of Ableton Live 11, taught in the app's own Studio where it exists and in Ableton where it doesn't yet: views, clips, warping, MIDI, routing, mixing, recording, racks, automation, and every stock effect and instrument. Each lesson says how Patchwalk's Studio compares today.
+*About 153 hours.* Every feature of Ableton Live 11, taught in the app's own Studio where it exists and in Ableton where it doesn't yet: views, clips, warping, MIDI, routing, mixing, recording, racks, automation, and every stock effect and instrument. Each lesson says how Patchwalk's Studio compares today.
 
 ### DAW.1 Welcome and first steps (1 h 10 min)
 
@@ -17927,6 +17927,51 @@ Capstone projects that pull the whole DAW track together, each done in the Studi
   *In Patchwalk today:* differs: done with what the Studio has, finished in Ableton  
   *Sources:* Ableton Live 11 Manual, pp. 85-89; Ableton Live 11 Manual, pp. 113-379
 
+### DAW.33 More devices: hardware, Drift, Convolution Reverb and Granulator II (2 h 50 min)
+
+The Live devices the rest of the track leaves out: External Audio Effect for hardware, Drift (Live 11.3), and the Suite devices Convolution Reverb and Granulator II.
+
+*Interactive:* Done in Ableton Live; Patchwalk gives the brief, the diagrams and the checks on exported audio. External Audio Effect is taught from the manual; Drift, Convolution Reverb and Granulator II use the grain and reverb tracks for the ideas until their Ableton manual chapters are in the library.
+
+- **DAW.33.01 External Audio Effect: a hardware box in the chain** (10 min) — External Audio Effect sends the track's sound out of chosen outputs on your audio interface to a hardware effect and brings it back in on chosen inputs. Set the send and return Gain so nothing clips, use Dry/Wet at 100% on a return track, and Invert if the returned signal cancels the dry one.  
+  *First:* DAW.12, DAW.15. *Does:* read. *Status:* sourced  
+  *Interaction:* C-FLOW + C-QUIZ: wire out to a hardware box and back; code checks Audio To and Audio From point at different, matching ports.  
+  *In Patchwalk today:* outside: done in Ableton Live with hardware  
+  *Sources:* Ableton Live 11 Manual, p. 434
+- **DAW.33.02 External Audio Effect: latency in milliseconds or samples** (10 min) — Hardware adds delay Live cannot detect, so set Hardware Latency by hand: in samples for a digital connection (it stays right when the sample rate changes), in milliseconds for an analog one. The slider is off if Delay Compensation is off.  
+  *First:* DAW.33.01, DAW.15.13. *Does:* read. *Status:* sourced  
+  *Interaction:* C-QUIZ: three setups (digital, analog, analog fine-tuned); choose samples or milliseconds for each; code marks the answers.  
+  *In Patchwalk today:* outside: done in Ableton Live with hardware  
+  *Sources:* Ableton Live 11 Manual, pp. 434-435
+- **DAW.33.03 Drift: a simple synth for quick sounds** (10 min) — Drift is the small subtractive synth added to Live in version 11.3: two oscillators and noise into one filter and an amp, with envelopes and LFO modulation. Map each part onto the subtractive chain you already know from Analog.  
+  *First:* DAW.29.01, DAW.29.05. *Does:* read. *Status:* needs-source  
+  *Interaction:* C-READ + C-QUIZ: label Drift's sections on its layout and match each to Analog's; code marks the labels.  
+  *In Patchwalk today:* outside: done in Ableton Live 11.3 or later; the owner's Live 11 manual (version 11.0) does not cover this device; needs Ableton's own manual chapter for it (free on ableton.com)  
+- **DAW.33.04 Drift: a bass and a lead from scratch** (20 min) — Build a sub bass and a bright lead in Drift from its starting preset, one section at a time, and set the voice variation so held chords move slightly without going out of tune.  
+  *First:* DAW.33.03, SYNTH.2. *Does:* daw. *Status:* needs-source  
+  *Interaction:* C-PROJECT: render both sounds; code checks the bass's energy sits under 100 Hz and the lead is brighter; you judge them.  
+  *In Patchwalk today:* outside: done in Ableton Live 11.3 or later; the owner's Live 11 manual (version 11.0) does not cover this device; needs Ableton's own manual chapter for it (free on ableton.com)  
+- **DAW.33.05 Convolution Reverb: real spaces from impulse responses** (20 min) — Convolution Reverb (a Suite device) places a sound in a recorded space by convolving it with an impulse response. Choose an impulse, set the dry/wet and pre-delay, and load your own recordings, the same idea as Hybrid Reverb's convolution engine.  
+  *First:* DAW.24.13, FX.5.20. *Does:* daw. *Status:* partly  
+  *Interaction:* C-STUDIO + C-SPECTRUM: put a snare in a hall, then in a small room; code compares the decay times.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite; the device's own controls need its Ableton manual chapter  
+  *Sources:* Ableton Live 11 Manual, p. 450; Roads 2001, Microsound, ch. 5, 'Convolution of Microsounds', pp. 209-210
+- **DAW.33.06 Convolution Reverb: impulses as an instrument** (20 min) — Load something that is not a room as the impulse (a cymbal, a chord, a vocal) and hear one sound filtered by the other: convolution as cross-filtering, not only reverb.  
+  *First:* DAW.33.05, GRAIN.5.17. *Does:* daw. *Status:* partly  
+  *Interaction:* C-STUDIO + C-SPECTRUM: convolve a drum loop with a sustained chord; code checks the result's spectrum takes the chord's peaks.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite  
+  *Sources:* Roads 2001, Microsound, ch. 5, 'Fast and Instant Convolution', pp. 215-216; Roads 2001, Microsound, ch. 5, 'Musical Significance of Convolution', p. 216
+- **DAW.33.07 Granulator II: grains from your own sample** (20 min) — Granulator II (a Suite instrument) plays a loaded sample as a stream of short grains. Position picks where in the file they come from, grain size and density shape the texture, and spray scatters the position. These are the granular parameters you met in the grain track.  
+  *First:* DAW.27.01, GRAIN.3.21, GRAIN.5.05. *Does:* daw. *Status:* partly  
+  *Interaction:* C-STUDIO: freeze one moment of a vocal into a pad; code checks the output keeps sounding after the note starts and the level stays safe.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite; the device's own controls need its Ableton manual chapter  
+  *Sources:* Roads 2001, Microsound, ch. 3, 'Parameters of Granular Synthesis', pp. 99-107; Roads 2001, Microsound, ch. 5, 'Granulation from Sound Files with Asynchronous Playback', pp. 188-189
+- **DAW.33.08 Project: an ambient bed from one recording** (60 min) — Turn one field recording or vocal phrase into a slow ambient bed: Granulator II for the texture, Convolution Reverb for the space, and Drift for a low drone in the same key.  
+  *First:* DAW.33.04, DAW.33.06, DAW.33.07, DESIGN.13. *Does:* project. *Status:* partly  
+  *Interaction:* C-PROJECT: a 90-second bed exported from Live; code checks length, key of the drone and headroom; you judge the mood.  
+  *In Patchwalk today:* outside: done in Ableton Live Suite 11.3 or later  
+  *Sources:* Roads 2001, Microsound, ch. 7, 'Microsound as a Foreground/Background Texture', p. 316
+
 **Gaps in DAW:**
 
 - DAW.1 skipped: Chapter 3, Authorizing Live (pp. 45-48), licensing only.
@@ -17959,6 +18004,7 @@ Capstone projects that pull the whole DAW track together, each done in the Studi
 - The Studio has no Analog, Operator, Sampler, Collision, Electric or Tension yet (ABLETON_GAPS.md: Collision, Electric and Tension are on hold by the owner's decision; the multisample instrument and four-operator FM synth are listed gaps). Those lessons are marked 'not built yet' and need the device or a stand-in before they can run in the Studio.
 - Simpler gaps behind 'not built yet': the Studio sampler has no loop crossfade or zero-crossing snap, no warp (it changes speed with pitch), and no filter, envelopes or LFO of its own (ABLETON_GAPS.md). External Instrument cannot be built in a browser.
 - Interaction lines that measure Spread, unison and stereo width assume a stereo correlation reading in C-METER.
+- DAW.33 (11 Dec 2026): Drift, Convolution Reverb and Granulator II are not in the owner's Live 11.0 manual. Their lessons are sourced from the ideas only; add Ableton's chapters for them (free on ableton.com) to source the controls. Surround Panner and CV Tools are left out on purpose (surround mixing and hardware modular).
 
 ## SAMPLE · Sampling and audio editing
 

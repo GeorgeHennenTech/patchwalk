@@ -4,13 +4,14 @@ The working list for the owner and the assistant. Tick a box when a thing is don
 (https://claude.ai/artifact/7sHF6r2vvBuxa8DSkcfcPz); keep the two in step. `docs/HANDOFF.md` has the background.
 
 ## The syllabus (10 Dec 2026)
-- [x] Full syllabus in `docs/syllabus/`: 5,920 lessons in 28 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
+- [x] Full syllabus in `docs/syllabus/`: 5,928 lessons in 28 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
 - [x] Time estimate on every lesson (`minutes`, from `estimate.py`): about 1,900 hours for one pass; owner to correct any that feel wrong
 - [x] Compared with Berklee's two electronic music degrees (`docs/syllabus/BERKLEE_COMPARISON.md`): 14 things we could add (modular, MIDI, code-built tools, sound for picture, recording, vocals, live performance, three genres, capstone, career...), and what only a college can give
 - [x] Added from the Berklee review (11 Dec 2026, owner's picks): VOCAL track (vocal production, 6 units, 46 lessons), trap (GENRE.16 history, STUDIO.18 studio), DESIGN.13 ambient textures and soundscapes, PIANO.18 the MIDI keyboard as a controller
 - [x] Added 11 Dec (owner's request): VOCAL deepened to 199 lessons (expert level), M4L Max for Live course (164), DSP patching track (172), HISTORY music beyond electronic (193); checked reading list in docs/syllabus/READING_LIST.md
 - [x] Breakbeat writing filled in (11 Dec): studios for rave hardcore, drumfunk, breakcore, big beat, Florida breaks, electro, tech-funk/acid breaks/nu-funk and breakstep (STUDIO.19-26), and a break-editing drill unit (RHYTHM.13)
 - [ ] Blocks, our own patcher (the Grid idea, our code): plan in docs/BLOCKS_PLAN.md; build P0 (engine spike and speed test) first. Owner to decide the name and whether the Studio instrument or the lessons come first
+- [x] Live devices pass (11 Dec 2026): DAW.33 adds External Audio Effect, Drift, Convolution Reverb and Granulator II
 - [ ] Owner: find the texts in docs/syllabus/LITERATURE_NEEDED.md (tier 1 first)
 - [ ] Owner: decide on the rest: an AI-tools unit, a music-and-the-mind unit (needs the brain-claims rule relaxed to "only what a study measured, with the source"), a scoring course, a game-audio course (PROC.9 exists); sound for picture and live performance were declined for now
 - [ ] Literature: a trap history text (GENRE.16 and STUDIO.18 are unsourced) and a vocal-production book

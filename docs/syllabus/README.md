@@ -1,6 +1,6 @@
 # The full syllabus (10 Dec 2026)
 
-The owner asked to plan the whole course before building more of it. This folder is that plan: **5,920 lessons in 28 tracks**, each with a short description, its prerequisites, its sources and pages, how well the library covers it, and how it works on screen. It replaces `docs/CURRICULUM.md` as the course map; the older plans (`CURRICULUM.md`, `COURSE_PLAN.md`, `SERUM_EXTRAS.md`, `PHYSICAL_MODELING.md`, `IMPACTS.md`, `BIOACOUSTICS.md`) were read into it and stay as background.
+The owner asked to plan the whole course before building more of it. This folder is that plan: **5,928 lessons in 28 tracks**, each with a short description, its prerequisites, its sources and pages, how well the library covers it, and how it works on screen. It replaces `docs/CURRICULUM.md` as the course map; the older plans (`CURRICULUM.md`, `COURSE_PLAN.md`, `SERUM_EXTRAS.md`, `PHYSICAL_MODELING.md`, `IMPACTS.md`, `BIOACOUSTICS.md`) were read into it and stay as background.
 
 It was written in a local session on the owner's Mac from the library texts in their "Free Downloads" folder (about 60 documents) plus the Ableton Live 11 manual and the Serum 2 User Guide. **This folder is now the master copy**; the Mac copy is older.
 

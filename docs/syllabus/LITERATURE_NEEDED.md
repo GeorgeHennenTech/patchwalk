@@ -47,6 +47,7 @@ Everything the syllabus still lacks, gathered from every track's `gaps` list and
 
 - ITU-R BS.1770 and EBU R128 (loudness standards), plus streaming services' delivery specs: MASTER, MIX.
 - Ableton Live 12 manual: MIDI Tools and newer API features (M4L, DAW).
+- Ableton's manual chapters for Drift, Convolution Reverb and Granulator II (free on ableton.com): the controls in DAW.33.
 - Pure Data manual (Puckette's online documentation): PROC object names.
 - REW (Room EQ Wizard) documentation: ROOM measurement lessons.
 - Melodyne, Auto-Tune and iZotope RX manuals (makers' views): VOCAL tuning and spectral repair.

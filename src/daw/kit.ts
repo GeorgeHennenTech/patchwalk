@@ -31,6 +31,14 @@ export class Kit {
   has(id: string): boolean { return this.buffers.has(id); }
   /** The decoded sound of a stored file, for the sampler; nothing when it is not loaded. */
   buffer(id: string): AudioBuffer | undefined { return this.buffers.get(id); }
+  /** The same sound backwards, worked out once and kept. */
+  reversed(id: string): AudioBuffer | undefined {
+    const b = this.buffers.get(id); if (!b) return undefined;
+    let r = this.backwards.get(b);
+    if (!r) { r = this.ctx.createBuffer(b.numberOfChannels, b.length, b.sampleRate); for (let c = 0; c < b.numberOfChannels; c++) r.getChannelData(c).set(Float32Array.from(b.getChannelData(c)).reverse()); this.backwards.set(b, r); }
+    return r;
+  }
+  private backwards = new WeakMap<AudioBuffer, AudioBuffer>();
   forget(id: string): void { this.buffers.delete(id); }
   /** A sound file's length in seconds, or 0 when it is not loaded. */
   seconds(id: string): number { return this.buffers.get(id)?.duration ?? 0; }

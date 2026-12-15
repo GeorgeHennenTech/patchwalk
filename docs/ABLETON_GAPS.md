@@ -32,20 +32,34 @@ Live, cited from the manual. Every feature ticked below needs a lesson.
 - [x] Utility: bass mono, left-only / right-only / swapped, DC filter; Saturator: soft clip and colour (18 Nov) (p.489, 509-510)
 - [x] Effects on the master (p.281)
 
-### 1b. Quick wins, round 2 (audit 15 Dec 2026; each S unless marked)
-Things that make the Studio smoother to use day to day, in suggested order:
-- [ ] Follow: the arrangement scrolls with the play position (a switch, on by default); H and W fit the song to the height and width (p.113, 852)
-- [ ] Grid keys: Cmd+1 and Cmd+2 narrow and widen the grid, Cmd+3 triplets, Cmd+4 snap off (p.128, 854)
-- [ ] Clip names and colours; track colours (right-click; F2 renames) (p.156)
-- [ ] Capture: keep what was just played on the keys, even with Record off (p.299). M
-- [ ] Quantize amount (50-100%) and quantize settings on the page (p.203)
-- [ ] Draw a velocity ramp across selected notes; Fold to rows that hold notes (p.197, 204)
-- [ ] Synth knobs move on screen while automated, with the automated mark (p.355)
-- [ ] Hear a rack or a saved song before loading it (p.77)
-- [ ] Cut time and paste time, to finish the time-editing set (p.128)
-- [ ] Solo on return tracks; a CPU load meter (p.284, 820)
-- [ ] Raise the limits: more than 8 effects a track, more than 4 automation lanes (our own limits)
-- [ ] Audio clips: reverse, fade in and out at the clip edges (p.166-171). M
+### 1b. Quick wins, round 2 (built 15 Dec 2026)
+- [x] Follow switch; W fits the width (H, fit to height, not built: rows have one height)
+- [x] Grid keys Cmd+1-4, and Alt+1-4 where the browser keeps Cmd+number for tabs (p.128, 854)
+- [x] Clip names and colours, track colours, by right-click (p.156)
+- [x] Capture, Cmd+Shift+C: synth tracks only, at the song's tempo; drums not captured (p.299)
+- [x] Quantize amount (p.203); velocity ramps by Shift+drag (p.204). Fold was already there
+- [x] Hear a rack, and the first 8 bars of a saved song (p.77)
+- [x] Cut time and paste time, Cmd+Shift+X and V (p.128)
+- [x] Solo on return tracks (p.284)
+- [x] Limits: 16 effects a track, 16 automation lanes, 1,024 points a lane
+- [x] Audio clips: reverse, fade in and out
+- [ ] Synth knobs moving on screen while automated (p.355)
+- [ ] A CPU load meter (p.820)
+
+### 1c. Automation against Live 11 (compared 15 Dec 2026)
+Level with Live: curves, Lock Envelopes, automation that follows clips, lanes on returns and the master, override and back. Upgrades, in suggested order:
+- [ ] 1. Recording writes over the old line instead of mixing with it (p.356). S
+- [ ] 2. Thin recorded points; a Simplify command (p.363-364). S
+- [ ] 3. Smooth automation in exported files: it now moves once per sixteenth. S
+- [ ] 4. Draw mode in lanes: grid-wide steps, Alt for freehand (p.359-360). S-M
+- [ ] 5. Shapes fit the loop bar; inverse saw and ADSR; ramps join their neighbours (p.364-365). S
+- [ ] 6. Typed values, re-enable one lane, an Automation Arm button (p.353-361). S
+- [ ] 7. Select part of a lane: copy, paste to another control, move, stretch (p.361-366). M
+- [ ] 8. LFO, envelope follower and shaper devices that move any knob (p.667-670). M
+- [ ] 9. Points finer than a sixteenth (p.361). M
+- [ ] 10. Automate switches, menus, drum pads and note effects (p.353, 358). M
+- [ ] 11. Tempo automation (p.366). L
+- [ ] 12. Clip envelopes with their own loop length (p.367-378). L
 
  (M to L each)
 - [x] Grid sizes with triplets, notes off the sixteenth grid, Quantize (built 17 Nov; not yet: snap off, a quantize amount in the page, Ctrl/Cmd+1 to 4)

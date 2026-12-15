@@ -2,7 +2,7 @@
 // mixer controls at the right-hand end of its lane (where Ableton's Arrangement View keeps them).
 import { Fragment, useEffect, useRef, useState } from "react";
 import { STEPS_PER_BAR } from "../../daw/drums";
-import { audioRate, faderText, BEAT, CLIP_BARS, MASTER_START, placeName, clipAt, placeClip, removeReturn, setAuto, setReturn, setSend, setTrack, soloOnly, removeTrack, moveTrack, type Clip, type Song, type Track } from "../../daw/song";
+import { COLORS, audioRate, faderText, BEAT, CLIP_BARS, MASTER_START, placeName, clipAt, placeClip, removeReturn, setAuto, setReturn, setSend, setTrack, soloOnly, removeTrack, moveTrack, type Clip, type Song, type Track } from "../../daw/song";
 import { SHAPES, drawShape, type Shape, MAX_LANES, addLane, bendPoint, lanePath, overKey, dropPoint, fromUnit, movePoint, putPoint, removeLane, retargetLane, targetsOf, type AutoLane, type AutoTarget } from "../../daw/automation";
 
 /** A colour for each track, by its place in the list. */
@@ -19,7 +19,7 @@ function ClipPicture({ track, clip, peaksOf, bpm }: { track: Track; clip: Clip; 
     // the stretch of the file this clip plays, drawn as its shape
     const peaks = peaksOf?.(clip.sample) ?? [], n = peaks.length; if (!n) return <svg aria-hidden="true" />;
     const rate = audioRate(clip, bpm), a = (clip.offset / clip.seconds) * n, span = ((clip.bars * (240 / bpm) * rate) / clip.seconds) * n, cols = Math.max(8, Math.min(240, Math.round(clip.bars * 24)));
-    return <svg viewBox={`0 0 ${cols} 40`} preserveAspectRatio="none" aria-hidden="true">{Array.from({ length: cols }, (_, i) => { const at = a + (i / cols) * span; if (at >= n) return null; const p = peaks[Math.floor(at)] ?? 0; return <rect key={i} x={i} y={20 - p * 19} width={0.85} height={Math.max(0.5, p * 38)} />; })}</svg>;
+    return <svg viewBox={`0 0 ${cols} 40`} preserveAspectRatio="none" aria-hidden="true">{Array.from({ length: cols }, (_, i) => { const at = a + (i / cols) * span; if (at >= n) return null; const p = peaks[clip.reverse ? n - 1 - Math.floor(at) : Math.floor(at)] ?? 0; return <rect key={i} x={i} y={20 - p * 19} width={0.85} height={Math.max(0.5, p * 38)} />; })}</svg>;
   }
   if (track.kind === "drums" && "hits" in clip) {
     const rows = track.pads.length;
@@ -32,7 +32,7 @@ function ClipPicture({ track, clip, peaksOf, bpm }: { track: Track; clip: Clip; 
 
 const shownValue = (t: AutoTarget, v: number) => { const x = fromUnit(t, v); return t.id === "pan" ? (x === 0 ? "centre" : `${Math.abs(x)} ${x < 0 ? "left" : "right"}`) : t.unit === "Hz" && x >= 1000 ? `${Number((x / 1000).toFixed(2))} kHz` : `${x}${t.unit ? ` ${t.unit}` : ""}`; };
 /** Widths of a bar, in pixels; 0 fits the song to the window. The side column's width, for following the play line. */
-const ZOOMS = [0, 70, 120, 200, 320], ZOOM_KEY = "patchwalk.zoom.v1", SIDE = 330;
+const ZOOMS = [0, 70, 120, 200, 320], ZOOM_KEY = "patchwalk.zoom.v1", FOLLOW_KEY = "patchwalk.follow.v1", SIDE = 330;
 /**
  * One automation lane: a line along the song. Click an empty place to add a point, drag a point to move it
  * (sideways only as far as its neighbours), double-click a point to remove it.
@@ -124,6 +124,9 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
   const [zoom, setZoomState] = useState(() => { try { const z = Number(localStorage.getItem(ZOOM_KEY)); return ZOOMS.includes(z) ? z : 0; } catch { return 0; } });
   const setZoom = (dir: number) => setZoomState((z) => { const next = ZOOMS[Math.min(ZOOMS.length - 1, Math.max(0, ZOOMS.indexOf(z) + dir))]!; try { localStorage.setItem(ZOOM_KEY, String(next)); } catch { /* not remembered */ } return next; });
   const box = useRef<HTMLDivElement>(null);
+  // Follow (Live p. 113): zoomed in, the view scrolls with the play line; switch it off to stay on one part while it plays
+  const [follow, setFollowState] = useState(() => { try { return localStorage.getItem(FOLLOW_KEY) !== "0"; } catch { return true; } });
+  const setFollow = (on: boolean) => { setFollowState(on); try { localStorage.setItem(FOLLOW_KEY, on ? "1" : "0"); } catch { /* not remembered */ } };
   const fit = () => { setZoomState(0); try { localStorage.setItem(ZOOM_KEY, "0"); } catch { /* not remembered */ } };
   const free = useRef(lettersFree); free.current = lettersFree;
   // Automation mode (A): show the lanes of every track that has automation (or of the selected track when none has), or hide them all
@@ -137,7 +140,7 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
   }, []);
   // zoomed in, the window follows the play line
   const bar = step >= 0 ? Math.floor(step / STEPS_PER_BAR) : -1;
-  useEffect(() => { const el = box.current; if (!el || !zoom || bar < 0) return; const x = bar * zoom, seen = el.clientWidth - SIDE - (song.returns.length ? 80 : 0); if (x < el.scrollLeft || x + zoom > el.scrollLeft + seen) el.scrollLeft = Math.max(0, x - zoom); }, [bar, zoom]);
+  useEffect(() => { const el = box.current; if (!el || !zoom || !follow || bar < 0) return; const x = bar * zoom, seen = el.clientWidth - SIDE - (song.returns.length ? 80 : 0); if (x < el.scrollLeft || x + zoom > el.scrollLeft + seen) el.scrollLeft = Math.max(0, x - zoom); }, [bar, zoom, follow]);
   const pickedClip = song.tracks.find((t) => t.id === picked.track)?.clips.find((c) => c.id === picked.clip);
   const span = pickedClip ? { from: pickedClip.start * STEPS_PER_BAR, length: pickedClip.bars * STEPS_PER_BAR, name: `the selected clip (from ${placeName(pickedClip.start)})` } : { from: 0, length: song.bars * STEPS_PER_BAR, name: "the whole song" };
   // automation for a return track or the master: the A button and the lanes under the row
@@ -175,12 +178,12 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
           <button onClick={() => onJump?.(-1)} disabled={!song.markers?.length} aria-label="To the marker before" title="Jump to the marker before this place">|◀</button>
           <button onClick={() => { if (mark !== undefined) onMarker?.(Math.floor(mark)); else onMarker?.(Math.max(0, bar)); }} aria-label="Set a marker" title="Set: name the bar where the time marker (or the song) is">Set</button>
           <button onClick={() => onJump?.(1)} disabled={!song.markers?.length} aria-label="To the marker after" title="Jump to the marker after this place">▶|</button>
-          <span className="arr-zoom"><button onClick={() => setZoom(-1)} disabled={zoom === ZOOMS[0]} aria-label="Zoom out" title="Zoom out (-)">−</button><button onClick={() => setZoom(1)} disabled={zoom === ZOOMS[ZOOMS.length - 1]} aria-label="Zoom in" title="Zoom in (+)">+</button></span>
+          <span className="arr-zoom"><button className={`arr-follow${follow ? " on" : ""}`} onClick={() => setFollow(!follow)} aria-pressed={follow} title="Follow: when zoomed in, the view scrolls with the play line">Follow</button><button onClick={() => setZoom(-1)} disabled={zoom === ZOOMS[0]} aria-label="Zoom out" title="Zoom out (-)">−</button><button onClick={() => setZoom(1)} disabled={zoom === ZOOMS[ZOOMS.length - 1]} aria-label="Zoom in" title="Zoom in (+)">+</button></span>
         </div>
       </div>
       {song.tracks.map((t, ti) => { const lt = live?.tracks[ti]?.id === t.id ? live.tracks[ti]! : t; return (
         <Fragment key={t.id}>
-        <div className={`arr-row k-${t.kind}${picked.track === t.id ? " picked" : ""}${t.mute ? " muted" : ""}`} style={{ ["--tc" as string]: TRACK_COLORS[ti % TRACK_COLORS.length] }}>
+        <div className={`arr-row k-${t.kind}${picked.track === t.id ? " picked" : ""}${t.mute ? " muted" : ""}`} style={{ ["--tc" as string]: t.color !== undefined ? COLORS[t.color] : TRACK_COLORS[ti % TRACK_COLORS.length] }}>
           <div className="arr-bars" style={cols} ref={(el) => { if (el) rows.current.set(t.id, el); else rows.current.delete(t.id); }} onMouseDown={(e) => { if (picked.track !== t.id || picked.clip) onPick(t.id); onMarkAt?.(barAt(e.currentTarget, e.clientX, true)); }}
             onContextMenu={(e) => { e.preventDefault(); onMenu?.({ x: e.clientX, y: e.clientY }, t.id, "lane", barAt(e.currentTarget, e.clientX, true)); }}
             onDragOver={(e) => { if (e.dataTransfer.types.includes(DRAG_PART)) { e.preventDefault(); e.dataTransfer.dropEffect = "copy"; } }}
@@ -189,10 +192,10 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
               const slot = (at: number, wide: number) => <button key={at} className={`arr-slot${b % 4 === 0 ? " four" : ""}${wide < Q ? " part" : ""}`} style={{ gridColumn: `${at * Q + 1} / span ${wide}`, gridRow: 1 }} onDoubleClick={() => onAdd(t.id, at)} onKeyDown={(e) => { if (e.key === "Enter") onAdd(t.id, at); }} aria-label={`Add a clip to ${t.name} at ${placeName(at)}`} title={t.kind === "audio" ? "An audio track: double-click a sound under Samples in the browser to put it here" : "Double-click to add a clip here"} />;
               return whole ? [slot(b, Q)] : beats.filter((q) => !clipAt(t, b + q * BEAT)).map((q) => slot(b + q * BEAT, 1)); })}
             {t.clips.map((c) => (
-              <button key={c.id} className={`arr-clip${picked.track === t.id && (picked.clip === c.id || also.includes(c.id)) ? " picked" : ""}${c.off ? " off" : ""}${ghost?.clip === c.id ? " moving" : ""}`} style={{ gridColumn: `${c.start * Q + 1} / span ${c.bars * Q}`, gridRow: 1 }} onDoubleClick={() => onOpen?.("clip")} title="Drag to move it (hold Alt to copy). Drag its right edge to change its length. It moves a beat at a time. A click on its name strip puts the time marker at its start; a click lower down, where you clicked. Double-click to see what is in it."
+              <button key={c.id} className={`arr-clip${picked.track === t.id && (picked.clip === c.id || also.includes(c.id)) ? " picked" : ""}${c.off ? " off" : ""}${ghost?.clip === c.id ? " moving" : ""}`} style={{ gridColumn: `${c.start * Q + 1} / span ${c.bars * Q}`, gridRow: 1, ...((c.color ?? t.color) !== undefined ? { "--clipc": COLORS[(c.color ?? t.color)!] } as React.CSSProperties : {}) }} onDoubleClick={() => onOpen?.("clip")} title="Drag to move it (hold Alt to copy). Drag its right edge to change its length. It moves a beat at a time. A click on its name strip puts the time marker at its start; a click lower down, where you clicked. Double-click to see what is in it."
                 onContextMenu={(e) => { e.preventDefault(); e.stopPropagation(); const lane = rows.current.get(t.id); onMenu?.({ x: e.clientX, y: e.clientY }, t.id, "clip", lane ? barAt(lane, e.clientX, true) : c.start); }}
                 onMouseDown={(e) => { e.stopPropagation(); if (!(e.button === 2 && picked.track === t.id && (picked.clip === c.id || also.includes(c.id)))) onPick(t.id, c.id, e.button !== 2 && (e.shiftKey || e.ctrlKey || e.metaKey)); const lane = rows.current.get(t.id); if ((e.target as HTMLElement).closest(".arr-clip-name")) onMarkAt?.(c.start); else if (lane) onMarkAt?.(barAt(lane, e.clientX, true)); if (e.button === 0 && !e.shiftKey && !e.ctrlKey && !e.metaKey) { const r = e.currentTarget.getBoundingClientRect(); drag.current = { from: t.id, clip: c, x: e.clientX, y: e.clientY, grab: Math.min(c.bars - BEAT, Math.floor((e.clientX - r.left) / (r.width / (c.bars * Q))) / Q), moved: false, size: e.clientX > r.right - 8 }; } }} aria-pressed={picked.track === t.id && (picked.clip === c.id || also.includes(c.id))} aria-label={`${t.name} clip at ${placeName(c.start)}, ${c.bars} bar${c.bars === 1 ? "" : "s"}${c.off ? ", switched off" : ""}`}>
-                <span className="arr-clip-name">{"sample" in c ? c.label : t.name}</span>
+                <span className="arr-clip-name">{c.name ?? ("sample" in c ? c.label : t.name)}</span>
                 <ClipPicture track={t} clip={c} peaksOf={peaksOf} bpm={song.bpm} />
                 <span className="arr-grip" aria-hidden="true" />
               </button>
@@ -234,6 +237,7 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
           <div className="arr-side" onMouseDown={() => onBack?.(r.id)}>
             <input type="text" className="arr-name" value={r.name} maxLength={24} aria-label="Return track name" onChange={(e) => onChange((s) => setReturn(s, r.id, { name: e.target.value }))} onKeyDown={(e) => { if (e.key === "Enter" || e.key === "Escape") (e.target as HTMLInputElement).blur(); }} />
             <button className={`trk-on${r.mute ? "" : " on"}`} aria-pressed={!r.mute} aria-label={`${r.name} on`} title="Return track on or off" onClick={() => onChange((s) => setReturn(s, r.id, { mute: !r.mute }))}>{r.id === "ra" ? "A" : "B"}</button>
+            <button className={`trk-solo${r.solo ? " on" : ""}`} aria-pressed={!!r.solo} aria-label={`Solo ${r.name}`} title="Solo: hear only what comes back through this return. The tracks go on sending to it." onClick={() => onChange((s) => setReturn(s, r.id, { solo: !r.solo }))}>S</button>
             <span className="arr-mix">
               <input type="range" className={`arr-level${lanesOff(r.id, "level", r.auto)}`} min={0} max={100} value={r.level} aria-label={`${r.name} level`} title={`Level: ${faderText(r.level)} (double-click for 0 dB)`} onChange={(e) => onChange((s) => setReturn(s, r.id, { level: Number(e.target.value) }))} onDoubleClick={() => onChange((s) => setReturn(s, r.id, { level: 80 }))} />
               {levelOf && <LevelBar read={() => levelOf(r.id)} />}

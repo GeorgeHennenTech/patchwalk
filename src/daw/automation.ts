@@ -11,7 +11,7 @@ export interface AutoPoint { at: number; v: number; /** how the line from this p
 export const bent = (t: number, c = 0): number => (c === 0 ? t : c > 0 ? t ** (1 + 3 * c) : 1 - (1 - t) ** (1 - 3 * c));
 export interface AutoLane { target: string; points: AutoPoint[] }
 export interface AutoTarget { id: string; label: string; min: number; max: number; step: number; unit?: string; log?: boolean; /** the heading it is listed under */ group: string }
-export const MAX_LANES = 4, MAX_POINTS = 64;
+export const MAX_LANES = 16, MAX_POINTS = 1024;
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 type Auto = { level: number; pan: number; devices: Device[]; auto?: AutoLane[]; patch?: object; sampler?: object; /** the master: its level is the song's volume and it has no pan */ master?: boolean };
 /** The sampler's knobs a lane can move (`m:<knob>`). */

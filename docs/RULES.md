@@ -21,7 +21,8 @@ The same idea holds for the synth and Serum: Serum's arrangement and control nam
 - Say what was tested and what was not. Never call something verified that was only run with a stand-in.
 - Lessons and guide answers state only what a text in the library says, with pages. General knowledge is marked as unsourced.
 - Never say what a sound does to the brain or body beyond what a study measured.
-- Never say how an artist makes their sounds. No artist names in the app (history lessons wait for the owner's yes).
+- Never say how an artist makes their sounds. History lessons may name people, clubs, labels and records for what they did and when (owner's yes, 15 Dec 2026); nowhere else claims an artist's method.
+- Music and the mind (owner, 15 Dec 2026): brain and mind claims only as what a study measured, with the source (who, what, how sure); myths are called myths.
 - If something cannot be interpreted, say so. Never invent an explanation.
 
 ## 3. Other people's property

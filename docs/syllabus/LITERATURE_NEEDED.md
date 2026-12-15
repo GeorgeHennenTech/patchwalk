@@ -76,3 +76,8 @@ Everything the syllabus still lacks, gathered from every track's `gaps` list and
 ## Already in the library (no need to find)
 
 Some older To-Do entries list books that are now here: Everest and Pohlmann, Farnell, Roads (*Microsound*), Fletcher and Rossing, Moore, Senior, Katz, Owsinski, Open Music Theory and Frühauf et al. Bregman and Cook 2002 are only partial copies (Tier 3).
+
+## For MIND (added 15 Dec 2026)
+- Huron, *Sweet Anticipation* (MIT 2006): get first; expectation and the drop.
+- Margulis, *On Repeat* (OUP 2014); Levitin, *This Is Your Brain on Music* (2006); Koelsch, *Brain and Music* (2012); *Oxford Handbook of Music Psychology*, 2nd ed.
+- Full texts (only abstracts read): Cheung et al. 2019 (Current Biology), Janata et al. 2012, Matthews et al. 2020, Garcia-Argibay et al. 2019.

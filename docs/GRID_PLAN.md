@@ -1,8 +1,8 @@
-# Blocks: a patcher for building sound from small blocks (plan, 11 Dec 2026)
+# The grid: a patcher for building sound from small blocks (plan, 11 Dec 2026; named 15 Dec)
 
 The owner asked for Patchwalk's own version of Bitwig's Grid, the way the Studio follows Ableton and the synth follows Serum. This is the plan. Nothing is built yet.
 
-**Working name: Blocks.** It is not called "Grid": that is Bitwig's product name, the same rule as no "Serum" in our names. The owner can rename it.
+**Name: "the grid"** (owner's choice, 15 Dec 2026). Bitwig's product is called "The Grid", so the name is fine for this private app; if Patchwalk is ever sold, rename it before release (the same reason there is no "Serum" in our names). Our code, module names and look stay our own.
 
 ## What it is
 
@@ -10,8 +10,8 @@ A screen where you place small modules (an oscillator, a filter, a delay, a bit 
 
 It is used in three places:
 
-1. **Studio instrument.** A synth track can play a Blocks patch instead of the synth, the same way it can play the sampler today (`SynthTrack.sampler`; Blocks adds `SynthTrack.blocks`).
-2. **Studio effect.** A "Blocks FX" device in any track's device chain, with the track's sound coming in.
+1. **Studio instrument.** A synth track can play a grid patch instead of the synth, the same way it can play the sampler today (`SynthTrack.sampler`; the grid adds `SynthTrack.grid`).
+2. **Studio effect.** A "Grid FX" device in any track's device chain, with the track's sound coming in.
 3. **Lesson patcher (C-PATCH).** The 172 DSP lessons, the Max for Live course's patching basics and the procedural-audio (PROC) lessons open a patch, ask you to build or change it, and check the result.
 
 **Ideas taken from Bitwig's Grid, in our own code and with our own names and look:**
@@ -25,12 +25,12 @@ It is used in three places:
 
 ## How it fits the code we have
 
-- **The pattern already exists.** `src/daw/dsp.ts` holds sample-by-sample effects as plain TypeScript, `tests/dsp.test.ts` tests that exact code, and `dsp.worklet.ts` runs it on the audio thread. Blocks follows the same pattern in a new folder `src/blocks/`:
+- **The pattern already exists.** `src/daw/dsp.ts` holds sample-by-sample effects as plain TypeScript, `tests/dsp.test.ts` tests that exact code, and `dsp.worklet.ts` runs it on the audio thread. The grid follows the same pattern in a new folder `src/blocks/`:
   - `patch.ts`: the patch file (modules, settings, positions, cables), checked with zod and versioned.
   - `modules.ts`: each module's inputs, outputs, settings and its per-sample step.
   - `compile.ts`: turns a patch into a fixed running order. Each loop is cut by a one-sample delay, and the cable that was cut is reported so the screen can mark it.
   - `engine.ts`: runs the order for each voice, 128 samples at a time, with no allocation while running.
-  - `blocks.worklet.ts`: the audio-thread wrapper, like `dsp.worklet.ts`.
+  - `grid.worklet.ts`: the audio-thread wrapper, like `dsp.worklet.ts`.
 - **Voices.** Each held note gets its own copy of the per-voice part of the patch (1 to 16 voices). Modules marked "shared" (a global LFO, an effect at the end) run once. Note input comes from the Studio's MIDI path (`src/daw/midi.ts`) and the existing keyboard handling.
 - **Speed.** A worklet gets about 2.7 ms for every 128 samples. The first step (P0) measures how many modules times voices fit. If running the list one module at a time is too slow, the compiler writes the patch out as one generated function (no content security rules block this today). A WebAssembly engine is a later option, written by us.
 - **Hearing safety.** These are always on and cannot be switched off:
@@ -106,7 +106,7 @@ Diagrams are drawn by code, as in the rest of the app.
 | P0 | Engine spike: patch format, compiler, 6 modules, worklet, speed test | We know how many modules × voices fit, and whether to generate code | Nothing yet |
 | P1 | Core engine and about 25 modules, with tests for every module against textbook results (pitch, filter curves, delay times) | `npm run check` passes and every module has a measured test | Lesson renderer |
 | P2 | The canvas editor: place, cable, knobs, probes, undo, save | A patch can be built by hand and heard from the keyboard | DSP.1, DSP.2 |
-| P3 | In the Studio: Blocks instrument, Blocks FX, macros and automation, presets | A Studio song plays a Blocks track and a Blocks effect, saved and exported | DSP.3-8 hands-on |
+| P3 | In the Studio: the grid as an instrument, Grid FX, macros and automation, presets | A Studio song plays a grid track and a Grid FX effect, saved and exported | DSP.3-8 hands-on |
 | P4 | The rest of the first module set and the safety layer finished | All about 45 modules, runaway and NaN guards tested | DSP.9-10, 13-15 |
 | P5 | C-PATCH lesson checks, and the first DSP units written as real lessons | DSP units 1-3 playable end to end | The DSP track opens |
 | P6 | Later sets: space, pitch and time, spectral, physical models, notes mode | Each set with its tests | DSP.11-12, DSP.16, M4L patching basics, PROC lessons in the browser |
@@ -115,7 +115,7 @@ Diagrams are drawn by code, as in the rest of the app.
 
 ## Decisions for the owner
 
-1. **The name:** "Blocks", or another.
+1. ~~The name~~: decided, "the grid" (15 Dec 2026).
 2. **What comes first after P2:** the Studio instrument (P3) or the lessons (P5). The plan puts the Studio first, so you can make sounds with it straight away.
 3. **The voice limit:** 16 is suggested, with fewer on slow computers.
 4. **Should the M4L course's MIDI unit move into Patchwalk once notes mode exists?** It is done in Live Suite today.

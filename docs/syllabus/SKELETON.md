@@ -209,3 +209,6 @@ DAW.33 More devices: hardware, Drift, Convolution Reverb and Granulator II (Exte
 
 ## Track added 11 Dec 2026
 RIFT: the Rift distortion plugin (Minimal Audio), used in Live alongside the lessons. RIFT.1 What Rift is and how it flows · RIFT.2 Presets · RIFT.3 Play View · RIFT.4 Multi-band · RIFT.5 Advanced View distortion · RIFT.6 Feedback · RIFT.7 The filter · RIFT.8 Modulation · RIFT.9 Follow, LFO and Curves · RIFT.10 Playing Rift with MIDI · RIFT.11 Projects
+
+## Track added 15 Dec 2026
+MIND: music and the mind (owner's choice; only what a study measured, with the source). MIND.1 Reading a music study · MIND.2 Expectation and surprise · MIND.3 Groove and the urge to move · MIND.4 Bass, low frequencies and the body · MIND.5 Repetition and loops · MIND.6 Chills and reward · MIND.7 Emotion: what gets measured · MIND.8 Roughness and harsh sounds · MIND.9 Earworms and musical memory · MIND.10 Myths and weak evidence · MIND.11 Applying it to your tracks

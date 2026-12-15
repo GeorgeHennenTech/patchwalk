@@ -11,7 +11,7 @@ import glob, html, json, os, re, sys
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ORDER = ["ACOU", "HEAR", "EAR", "PIANO", "THEORY", "RHYTHM", "SYNTH", "SERUM", "METHODS", "MODEL", "GRAIN", "DESIGN",
+ORDER = ["ACOU", "HEAR", "MIND", "EAR", "PIANO", "THEORY", "RHYTHM", "SYNTH", "SERUM", "METHODS", "MODEL", "GRAIN", "DESIGN",
          "PROC", "DSP", "M4L", "DAW", "SAMPLE", "FX", "RIFT", "ARRANGE", "MIX", "VOCAL", "MASTER", "ROOM", "GENRE", "DECON", "STUDIO", "HISTORY", "BUSINESS"]
 # nav headings: the first track of each group starts a heading
 GROUPS = {"ACOU": "Sound and ears", "PIANO": "Notes, chords and rhythm", "SYNTH": "Making sounds",

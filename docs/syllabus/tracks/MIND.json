@@ -1,0 +1,1707 @@
+{
+ "track": "MIND",
+ "title": "Music and the mind",
+ "summary": "What studies have measured about how listeners respond to music: expectation, groove, bass and the body, repetition, chills, emotion, rough sounds and earworms, each read for who was tested, what was measured and how sure it is. It ends by checking popular myths and using the findings, carefully, in your own tracks.",
+ "units": [
+  {
+   "id": "MIND.1",
+   "title": "Reading a music study",
+   "summary": "What music-and-the-mind research measures, and how to read one study: who was tested, what was measured, what was found, and how sure it is.",
+   "interactive": "Every study in this track comes as a study card (C-READ): who was measured, how many, what was measured, what was found, and whether anyone has repeated it. Simple bar and dot charts drawn from the paper's own numbers sit beside each card. Quizzes (C-QUIZ) ask the learner to sort statements into 'measured', 'found' and 'claimed'; code checks the sort against the card. Nothing in the track measures the learner's brain or body.",
+   "lessons": [
+    {
+     "id": "MIND.1.01",
+     "title": "What this track is about",
+     "teaches": "Music-and-the-mind research tests how listeners respond to sound: ratings, taps, movement, sweat, heart rate and brain scans. This track reads those studies for what they measured, and ties each one back to choices in your own tracks.",
+     "does": "read",
+     "requires": [
+      "HEAR.1"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Introduction', pp. 1-2",
+      "Senn et al 2018, 'Introduction', pp. 2-3"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: match five kinds of measure (rating, tap, movement, skin response, brain scan) to an example study; code checks each match.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.1.02",
+     "title": "Measured, found, claimed",
+     "teaches": "Every study has three layers: what was measured, what was found, and what the authors suggest it means. Witek and colleagues write that some of their own readings 'require further study'; keep the layers apart.",
+     "does": "read",
+     "requires": [
+      "MIND.1.01"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Discussion', pp. 7-8",
+      "Senn et al 2018, 'Discussion', pp. 23-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort ten sentences from two groove papers into measured, found or suggested; code checks the sort.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.1.03",
+     "title": "Who was measured, and how many",
+     "teaches": "Sample sizes in this track range from 8 people in a brain-scan study to 665 in an online groove survey. Small samples can still be useful, but a finding from 8 chill-prone students is not a fact about everyone.",
+     "does": "quiz",
+     "requires": [
+      "MIND.1.02"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Online Methods'",
+      "Senn et al 2018, 'Abstract', p. 1",
+      "Witek et al 2014, 'Method', pp. 3",
+      "Matthews et al. 2019, PLOS ONE, 'Methods'",
+      "Hove et al 2014, participants, pp. 5-6",
+      "Rajala et al 2022, abstract and participants, pp. 2-3"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + chart: drag eight study cards onto a bar chart by number of people; code checks the order and shows who each group was (students, music majors, web volunteers).",
+     "minutes": 5
+    },
+    {
+     "id": "MIND.1.04",
+     "title": "Ratings, taps, bodies and brains",
+     "teaches": "Four kinds of measure: what people say (ratings), what they do (taps, movement), what their body does (heart rate, skin conductance) and what a scanner sees. Each answers a different question, and none reads a feeling directly.",
+     "does": "read",
+     "requires": [
+      "MIND.1.03"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Method', pp. 3",
+      "Hove et al 2014, tapping experiment, pp. 2, 5-6",
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), main text and Figure 1",
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: for four studies, pick which kind of measure was used and what it can and cannot tell you; code checks each pick.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.1.05",
+     "title": "Lab, web survey or dance floor",
+     "teaches": "Where a study runs changes what it can say. A web survey reaches hundreds but cannot control headphones; a scanner controls everything but the music is heard lying still; a concert is real but happens once.",
+     "does": "read",
+     "requires": [
+      "MIND.1.04"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Method', pp. 3",
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Online Methods'",
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), main text and Figure 1"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: place three studies on a chart of control versus real-life setting; code checks the placement and lists one trade-off for each.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.1.06",
+     "title": "How much does it explain?",
+     "teaches": "A significant effect can be tiny. In 248 drum patterns, syncopation explained about 1% of the spread in groove ratings, while whether the listener liked the style explained about 12%.",
+     "does": "quiz",
+     "requires": [
+      "MIND.1.03"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Abstract', p. 1",
+      "Senn et al 2018, 'Style bias and familiarity', pp. 16, 23-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + chart: predict which of five factors explained most of the groove ratings, then see the R-squared bars from the paper; code scores the prediction.",
+     "minutes": 5
+    },
+    {
+     "id": "MIND.1.07",
+     "title": "Once is a lead, not a law",
+     "teaches": "A result found once needs repeating. Witek's inverted U for syncopation was not found again when the same group measured real movement in 2017, while a 2019 study with chords did find it for rhythm.",
+     "does": "read",
+     "requires": [
+      "MIND.1.06"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Introduction', pp. 2-3",
+      "Matthews et al. 2019, PLOS ONE, 'Results'",
+      "Ingendoh et al. 2023, PLOS ONE, 'Results; Discussion; Conclusion'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: mark each of four findings as 'found once', 'repeated' or 'repeated with mixed results'; code checks each mark.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.1.08",
+     "title": "A link is not a cause, and a bright spot is not a feeling",
+     "teaches": "Correlations do not show causes, and brain activity in a region does not prove a feeling. Studies that change one thing on purpose (a sub on or off, a rhythm more or less syncopated) say more about cause than ones that only compare.",
+     "does": "read",
+     "requires": [
+      "MIND.1.07",
+      "RHYTHM.6.11"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Discussion', pp. 23-27",
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Results'",
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), main text and Figure 1"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: for six study designs, say whether they can show cause; code checks each answer and names the design feature that decides it.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.1.09",
+     "title": "Checkpoint: read a study card",
+     "teaches": "Read an unseen study card and say who was measured, what was measured, what was found, and how sure it is.",
+     "does": "quiz",
+     "requires": [
+      "MIND.1.08",
+      "MIND.1.05"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Method', pp. 3",
+      "Witek et al 2014, 'Results', pp. 6-7",
+      "Senn et al 2018, 'Abstract', p. 1",
+      "Senn et al 2018, 'Discussion', pp. 23-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: fill the four boxes of a study card from a short summary; code checks numbers and the 'how sure' rating.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "MIND.2",
+   "title": "Expectation and surprise",
+   "summary": "What studies found about prediction in listening: surprise in chords, the build-up before a peak, and syncopation as a broken expectation, tied to builds and drops.",
+   "interactive": "Predict-then-hear experiments: the learner hears a loop or chord run stop, predicts what comes next on a piano roll or button row (C-ROLL, C-QUIZ), then hears it and rates how surprising and how pleasing it was. Code records predictions and ratings and draws them on a chart; it measures nothing in the body. An arrangement view (C-ARRANGE) lets the learner mark where they expect a drop before hearing it.",
+   "lessons": [
+    {
+     "id": "MIND.2.01",
+     "title": "Listening as prediction",
+     "teaches": "Several groove and pleasure papers explain their results with prediction: listeners build expectations and respond when they are met or broken. That is the authors' interpretation, not something they measured directly.",
+     "does": "read",
+     "requires": [
+      "MIND.1.02"
+     ],
+     "sources": [
+      "Matthews et al. 2019, PLOS ONE, 'Discussion'",
+      "Witek et al 2014, 'Discussion', pp. 7-8"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: find the sentence where each paper moves from result to explanation; code checks the choice.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.2.02",
+     "title": "Uncertainty and surprise in chords",
+     "teaches": "In one study, chords from Billboard songs were scored for how uncertain the listener should be and how surprising each chord was. Ratings were highest for surprising chords in a predictable context, or expected chords in an unclear one.",
+     "does": "read",
+     "requires": [
+      "MIND.2.01"
+     ],
+     "sources": [
+      "Cheung et al. 2019, Current Biology, abstract (full text not read)"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + chart: a code-drawn grid of uncertainty against surprise with the two high-pleasure corners marked; C-QUIZ asks which corner a described chord falls in.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.2.03",
+     "title": "Predict the next chord",
+     "teaches": "Hear a short chord run stop, pick what you expect next, then rate the real chord for surprise and pleasure. Your own grid shows where your favourite moments fall.",
+     "does": "lab",
+     "requires": [
+      "MIND.2.02"
+     ],
+     "sources": [
+      "Cheung et al. 2019, Current Biology, abstract (full text not read)"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL + C-QUIZ: predict the next chord from four options, then rate surprise and pleasure; code logs your answers on the uncertainty-surprise grid. It scores only whether you predicted the chord, not how you felt.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.2.04",
+     "title": "The wait before the peak",
+     "teaches": "In the chills study, brain activity in the 15 seconds before a reported chill differed from activity at the chill itself: the caudate was more active while waiting, the nucleus accumbens at the peak. Eight people were scanned.",
+     "does": "read",
+     "requires": [
+      "MIND.2.01"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Results'",
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Online Methods'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + chart: a timeline drawn from the paper shows the 15-second anticipation window before each chill; C-QUIZ asks which region was linked to which phase and how many people were scanned.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.2.05",
+     "title": "Delay before resolution: the authors' guess",
+     "teaches": "The chills paper suggests that musicians raise interest by delaying an expected resolution. That idea is in the discussion, not tested in the study.",
+     "does": "read",
+     "requires": [
+      "MIND.2.04"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Discussion'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: decide whether three statements about delay were measured or suggested in the paper; code checks each.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.2.06",
+     "title": "Builds and drops as expectation",
+     "teaches": "A build sets up an expected return of the groove. Read the drop through the studies above, and note that no study here tested a dance-music drop directly.",
+     "does": "read",
+     "requires": [
+      "MIND.2.05",
+      "ARRANGE.3.01"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Discussion'",
+      "Cheung et al. 2019, Current Biology, abstract (full text not read)"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE + C-QUIZ: on a drawn energy curve, mark where expectation should peak and where it resolves; code checks your marks against the build's sections, not against any brain data.",
+     "minutes": 15
+    },
+    {
+     "id": "MIND.2.07",
+     "title": "Mark where you expect the drop",
+     "teaches": "Listen to three builds with the drop hidden and click when you expect it. Then hear the real drop and rate how satisfying the timing felt.",
+     "does": "lab",
+     "requires": [
+      "MIND.2.06"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Discussion'"
+     ],
+     "status": "partly",
+     "interaction": "C-ARRANGE: click your expected drop point on three hidden builds; code reports how many beats early or late you were and logs your rating of the real drop.",
+     "minutes": 15
+    },
+    {
+     "id": "MIND.2.08",
+     "title": "Huron's model of expectation",
+     "teaches": "A full account of musical expectation, its phases and how surprise turns into pleasure or tension, waits for Huron's Sweet Anticipation.",
+     "does": "read",
+     "requires": [
+      "MIND.2.06"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: put the phases of expectation in order; code checks the order once the source is in.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.2.09",
+     "title": "Syncopation as a broken expectation",
+     "teaches": "Groove papers describe syncopation as a shift of weight from strong to weak beats that breaks a metric expectation. Too little and nothing is broken; too much and the meter is lost, which is their account of the inverted U.",
+     "does": "read",
+     "requires": [
+      "MIND.2.01",
+      "RHYTHM.6.03"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Discussion', pp. 7-8",
+      "Matthews et al. 2019, PLOS ONE, 'Introduction'",
+      "Matthews et al. 2019, PLOS ONE, 'Discussion'"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-QUIZ: hear one beat at low, medium and high syncopation and say where you lose the downbeat; code logs your answer and shows the syncopation index of each.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.2.10",
+     "title": "Checkpoint: expectation",
+     "teaches": "Questions on what the expectation studies measured, how many people they tested, and which claims are interpretation.",
+     "does": "quiz",
+     "requires": [
+      "MIND.2.03",
+      "MIND.2.07",
+      "MIND.2.09"
+     ],
+     "sources": [
+      "Cheung et al. 2019, Current Biology, abstract (full text not read)",
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Results'",
+      "Witek et al 2014, 'Discussion', pp. 7-8"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: mixed questions on measured versus suggested and on sample sizes; code checks each answer.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "MIND.3",
+   "title": "Groove and the urge to move",
+   "summary": "What groove studies found about syncopation, harmony, tempo, microtiming and the listener, read for numbers and limits and applied to your beats.",
+   "interactive": "The learner rates beats themselves: a drum grid (C-GRID) plays patterns at set syncopation levels, tempos and timing looseness, and the learner rates 'want to move' and 'pleasure' on the same 1-5 scales the studies used. Code draws the learner's ratings as a curve next to the published group means and says plainly that one listener is not a study.",
+   "lessons": [
+    {
+     "id": "MIND.3.01",
+     "title": "Groove as the studies define it",
+     "teaches": "In these studies groove means a pleasurable urge to move to music, measured by asking people to rate it. It is a rating, not a measurement of movement.",
+     "does": "read",
+     "requires": [
+      "MIND.1.04",
+      "RHYTHM.6"
+     ],
+     "sources": [
+      "Senn et al 2016, 'Abstract; Introduction', p. 1",
+      "Matthews et al. 2019, PLOS ONE, 'Introduction'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: pick the definition each paper uses and how it was measured; code checks each pick.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.3.02",
+     "title": "Medium syncopation rated highest",
+     "teaches": "66 web volunteers rated 50 funk-style drum breaks. Breaks with medium syncopation got the highest 'want to move' and 'pleasure' ratings; low and high got less. The two ratings were almost the same thing (r = 0.96).",
+     "does": "read",
+     "requires": [
+      "MIND.3.01"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Method', pp. 3",
+      "Witek et al 2014, 'Results', pp. 6-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + chart: dot chart of mean ratings at low, medium and high syncopation from the paper; C-QUIZ asks for the sample size and the shape.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.3.03",
+     "title": "Rate the breaks yourself",
+     "teaches": "Rate nine breaks for wanting to move and pleasure, then see your curve beside the published one.",
+     "does": "lab",
+     "requires": [
+      "MIND.3.02"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Method', pp. 3",
+      "Witek et al 2014, 'Results', pp. 6-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: rate nine breaks at three syncopation levels on 1-5 scales; code draws your curve next to the study's means and labels it 'one listener'.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.3.04",
+     "title": "A second test: claves and chords",
+     "teaches": "201 online listeners rated 54 one-bar piano patterns at 96 BPM. Medium-complexity rhythms (son and rumba clave) were rated highest again. For chords, only the most dissonant ones were rated lower.",
+     "does": "read",
+     "requires": [
+      "MIND.3.02"
+     ],
+     "sources": [
+      "Matthews et al. 2019, PLOS ONE, 'Methods'",
+      "Matthews et al. 2019, PLOS ONE, 'Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + chart: three-by-three grid of rhythm and chord complexity with the paper's rating pattern; C-QUIZ asks which cell rated highest.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.3.05",
+     "title": "Chords work through pleasure",
+     "teaches": "In that study, rhythm affected the urge to move directly, while the chord effect on moving went through pleasure. Dissonant chords flattened the rhythm effect on pleasure.",
+     "does": "read",
+     "requires": [
+      "MIND.3.04"
+     ],
+     "sources": [
+      "Matthews et al. 2019, PLOS ONE, 'Results'",
+      "Matthews et al. 2019, PLOS ONE, 'Discussion'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: put arrows on a drawn path diagram (rhythm, chords, pleasure, wanting to move); code checks it against the paper's model.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.3.06",
+     "title": "Where the inverted U did not show",
+     "teaches": "Across 248 real pop and funk drum patterns rated by 665 people, syncopation went with slightly higher groove ratings in a straight line, not a U. A 2017 movement study did not find the U either. Treat the U as possible, not settled.",
+     "does": "read",
+     "requires": [
+      "MIND.3.04",
+      "MIND.1.07"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Introduction', pp. 2-3",
+      "Senn et al 2018, 'Syncopation and event density', p. 21"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + chart: compare the straight line and the U drawn from the two papers; code checks you can say which study found which.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.3.07",
+     "title": "Is there a best tempo?",
+     "teaches": "35 Japanese music students gave drum breaks the most groove at about 100-120 BPM. In the 248-pattern study, tempo had almost no effect and no best tempo showed. Results depend on what was played and who listened.",
+     "does": "read",
+     "requires": [
+      "MIND.3.06",
+      "RHYTHM.1.11"
+     ],
+     "sources": [
+      "Etani et al. 2018, Frontiers in Psychology, 'Abstract; Methods; Results'",
+      "Senn et al 2018, 'Tempo', pp. 12, 20-21"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + chart: rate one break at six tempos from 60 to 200 BPM; code draws your curve beside both studies' results and labels it 'one listener'.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.3.08",
+     "title": "Microtiming: not needed, not harmful",
+     "teaches": "160 listeners rated swing and funk performances with timing deviations scaled from none to exaggerated. Fully quantized and as-played were rated equally high; only exaggerated timing lowered groove.",
+     "does": "read",
+     "requires": [
+      "MIND.3.01",
+      "RHYTHM.5.11"
+     ],
+     "sources": [
+      "Senn et al 2016, 'Abstract; Introduction', p. 1",
+      "Senn et al 2016, 'Results', pp. 8-10"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: hear one groove quantized, as played and exaggerated; rate each, then see the study's pattern; code logs your ratings.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.3.09",
+     "title": "Dancers and musicians rate differently",
+     "teaches": "People who dance more rated breaks higher in Witek's study. Trained musicians showed a stronger inverted U in the clave study, and stronger syncopation effects in the 248-pattern study.",
+     "does": "read",
+     "requires": [
+      "MIND.3.06"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Results', pp. 6-7",
+      "Matthews et al. 2019, PLOS ONE, 'Results'",
+      "Senn et al 2018, 'Musicians', pp. 22-23, 26"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match three listener groups to what changed in their ratings; code checks each match.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.3.10",
+     "title": "Taste outweighed structure",
+     "teaches": "In the 248-pattern study, liking the style explained about 12% of groove ratings, and familiarity about 5%, far more than any rhythm feature. Your listeners' taste matters as much as your pattern.",
+     "does": "read",
+     "requires": [
+      "MIND.3.06",
+      "RHYTHM.6.09"
+     ],
+     "sources": [
+      "Senn et al 2018, 'Abstract', p. 1",
+      "Senn et al 2018, 'Style bias and familiarity', pp. 16, 23-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + chart: rank five factors by effect size, then see the bars; code scores the ranking.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.3.11",
+     "title": "Checkpoint: groove findings",
+     "teaches": "Questions on each groove study's sample, measure, result and whether it has been repeated.",
+     "does": "quiz",
+     "requires": [
+      "MIND.3.03",
+      "MIND.3.05",
+      "MIND.3.07",
+      "MIND.3.08",
+      "MIND.3.10"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Results', pp. 6-7",
+      "Matthews et al. 2019, PLOS ONE, 'Results'",
+      "Senn et al 2018, 'Abstract', p. 1",
+      "Senn et al 2016, 'Abstract; Introduction', p. 1",
+      "Etani et al. 2018, Frontiers in Psychology, 'Abstract; Methods; Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: fill study cards for four groove papers; code checks numbers and findings.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "MIND.4",
+   "title": "Bass, low frequencies and the body",
+   "summary": "What studies measured about bass and timing, very low frequencies and dancing, and feeling low sound, with their sample sizes and limits.",
+   "interactive": "Charts drawn from each paper's numbers (tap shift in milliseconds, movement with sub on and off, threshold spread between listeners) sit beside short listening labs at a capped, safe level. The learner can hear a two-note flam with the low or high note early and tap along (C-TAP); code reports their own tap shift. No lab plays loud low tones, and the app reports no body effects beyond what the studies measured.",
+   "lessons": [
+    {
+     "id": "MIND.4.01",
+     "title": "The timing study behind 'bass keeps time'",
+     "teaches": "17 people had EEG recorded while two tones played together and one came 50 ms early. The brain's mismatch response was larger when the low tone was early. This is one lab study of simple tones.",
+     "does": "read",
+     "requires": [
+      "HEAR.5.14"
+     ],
+     "sources": [
+      "Hove et al 2014, 'Abstract; introduction', pp. 1-2",
+      "Hove et al 2014, participants, pp. 5-6"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + chart: bar chart of the response size for early low versus early high tones; C-QUIZ asks what was measured and how many people.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.4.02",
+     "title": "Taps follow the low note: by how much?",
+     "teaches": "18 tappers shifted their next tap about 14 ms after an early low tone and about 11 ms after an early high one. A real but small difference.",
+     "does": "lab",
+     "requires": [
+      "MIND.4.01",
+      "HEAR.5.15"
+     ],
+     "sources": [
+      "Hove et al 2014, tapping experiment, pp. 2, 5-6"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: tap along to a two-tone pulse with occasional early notes; code measures your tap shift after low and high deviants and shows it beside 14 and 11 ms.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "MIND.4.03",
+     "title": "The concert where the sub was switched",
+     "teaches": "At one electronic music concert, very-low-frequency speakers (8-37 Hz) were switched on and off every 2.5 minutes for 55 minutes. 43 audience members in motion-capture headbands moved on average 11.8% more with them on.",
+     "does": "read",
+     "requires": [
+      "MIND.4.01",
+      "HEAR.10"
+     ],
+     "sources": [
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), main text and Figure 1"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + chart: an on-off timeline with movement bars drawn from the paper; C-QUIZ asks for the frequency range, the switching rate and the size of the change.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.4.04",
+     "title": "Could they hear it?",
+     "teaches": "17 new people tried to tell concert clips with and without the very low frequencies apart and scored at chance (about 50%). The authors suggest touch or balance senses, but did not test that.",
+     "does": "read",
+     "requires": [
+      "MIND.4.03"
+     ],
+     "sources": [
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), main text and Figure 1",
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), discussion of thresholds and mechanism"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort five statements into 'measured' and 'suggested by the authors'; code checks the sort.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.4.05",
+     "title": "What the concert study does not show",
+     "teaches": "One concert, one duo, one room with special speakers, not yet repeated. It does not show that sub-bass makes people feel anything, or that it works on headphones or a home system.",
+     "does": "read",
+     "requires": [
+      "MIND.4.04",
+      "MIND.1.07"
+     ],
+     "sources": [
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), discussion of thresholds and mechanism"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: tick which of eight claims the study supports; code checks each and explains why the rest go too far.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.4.06",
+     "title": "Feeling low sound in the lab",
+     "teaches": "In a lab study of 19 people, ear pressure, vibration and headache were reported for loud tones both below and above 20 Hz. Body sensations are not special to infrasound.",
+     "does": "read",
+     "requires": [
+      "HEAR.10.15"
+     ],
+     "sources": [
+      "Rajala et al 2022, abstract and participants, pp. 2-3",
+      "Rajala et al 2022, other sensations, pp. 2, 9-13"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort reported sensations by frequency range from the paper's table; code checks each.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.4.07",
+     "title": "Your sub is not their sub",
+     "teaches": "Hearing thresholds for very low tones varied by up to 20 dB between people, so a tone one person cannot hear can be loud for another.",
+     "does": "read",
+     "requires": [
+      "MIND.4.06",
+      "HEAR.10.09"
+     ],
+     "sources": [
+      "Rajala et al 2022, individual thresholds, pp. 9, 11, 13",
+      "Rajala et al 2022, method and limitations, pp. 2-3, 13"
+     ],
+     "status": "sourced",
+     "interaction": "Chart + C-QUIZ: a spread of individual thresholds drawn from the paper; predict whether a given sub level is heard by most, some or few; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.4.08",
+     "title": "Tight low, loose top",
+     "teaches": "Apply the timing study: keep kick and bass tight to the grid and let hats and percussion move, then judge by ear whether the beat holds. The study suggests the idea; it did not test a full mix.",
+     "does": "lab",
+     "requires": [
+      "MIND.4.02",
+      "RHYTHM.5.20"
+     ],
+     "sources": [
+      "Hove et al 2014, discussion, pp. 1, 3",
+      "Senn et al 2016, 'Results', pp. 8-10"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID: nudge low and high parts separately and rate how steady the beat feels; code logs the offsets in ms and your ratings.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.4.09",
+     "title": "Checkpoint: bass and the body",
+     "teaches": "Questions on the timing, concert and infrasound studies: who, how many, what was measured, and what they do not show.",
+     "does": "quiz",
+     "requires": [
+      "MIND.4.05",
+      "MIND.4.07",
+      "MIND.4.08"
+     ],
+     "sources": [
+      "Hove et al 2014, tapping experiment, pp. 2, 5-6",
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), main text and Figure 1",
+      "Rajala et al 2022, other sensations, pp. 2, 9-13"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: fill study cards and spot two overclaims; code checks each answer.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "MIND.5",
+   "title": "Repetition and loops",
+   "summary": "What studies and theory say about repetition: the speech-to-song illusion, engagement across repeats, and hearing one loop several ways.",
+   "interactive": "Loop labs: the learner records or picks a short phrase and loops it (C-STUDIO, C-SCOPE), reporting with a slider when it starts to sound like song. A second lab loops a dance pattern and asks the learner to tap where the accent seems to fall as they shift attention (C-TAP). Code logs the learner's reports and repeat counts; it does not claim to measure attention.",
+   "lessons": [
+    {
+     "id": "MIND.5.01",
+     "title": "Music repeats more than speech",
+     "teaches": "Repetition is found in music in every known culture and is much more common in music than in speech. Margulis argues this is a key to how music works on us; it is an argument, not an experiment.",
+     "does": "read",
+     "requires": [
+      "MIND.1.02",
+      "THEORY.7.04"
+     ],
+     "sources": [
+      "Margulis 2013, Frontiers in Psychology, 'Music's repetitiveness is special'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: say which statements in the paper are evidence and which are argument; code checks each.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.5.02",
+     "title": "Speech turns into song",
+     "teaches": "Repeat a short spoken phrase ten times and many listeners start to hear it as sung. In one study of 24 English speakers, this happened whether repeats were evenly spaced or not, and more for hard-to-pronounce languages.",
+     "does": "lab",
+     "requires": [
+      "MIND.5.01"
+     ],
+     "sources": [
+      "Margulis et al. 2015, Frontiers in Psychology, 'Materials and Methods; Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-STUDIO + slider: loop a spoken phrase ten times and move a speech-to-song slider after the first and last; code logs the change and draws it beside the study's result.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.5.03",
+     "title": "Do people stay engaged across repeats?",
+     "teaches": "In 40 listeners, the similarity of brain responses across people (used as a stand-in for engagement) dropped over three repeats of music in a familiar style, but not for an unfamiliar style. The link to engagement is proposed, not proven.",
+     "does": "read",
+     "requires": [
+      "MIND.5.01",
+      "MIND.1.08"
+     ],
+     "sources": [
+      "Madsen et al. 2019, Scientific Reports, 'Method; Results'",
+      "Madsen et al. 2019, Scientific Reports, 'Discussion'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + chart: lines for familiar and unfamiliar styles over three repeats, drawn from the paper; C-QUIZ asks what was measured and what it stands in for.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.5.04",
+     "title": "One loop, several hearings",
+     "teaches": "A simple repeating pattern can be heard with its accent in different places. Butler describes a loop where the accent seems to move as you focus on another part. This is a theorist's analysis, not a listening test.",
+     "does": "lab",
+     "requires": [
+      "MIND.5.01",
+      "RHYTHM.6.15"
+     ],
+     "sources": [
+      "Butler 2001, 'Turning the beat around', paras 16-18",
+      "Butler 2001, 'Turning the beat around', paras 37-39"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRID + C-TAP: loop a kick with a three-note synth figure and tap where the accent falls while focusing on each part; code logs your taps.",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "MIND.5.05",
+     "title": "The repetition puzzle in groove",
+     "teaches": "Expectation accounts say surprise fades with repeats, yet groove music repeats the same syncopations. Witek suggests the pleasure may come from the body taking part. That is a proposal.",
+     "does": "read",
+     "requires": [
+      "MIND.5.03",
+      "MIND.2.09"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Discussion', pp. 7-8"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: say which part of the argument is a finding and which is a proposal; code checks each.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.5.06",
+     "title": "Margulis on repeated listening",
+     "teaches": "The book-length account of why we repeat music and how repetition changes hearing waits for Margulis, On Repeat (2014).",
+     "does": "read",
+     "requires": [
+      "MIND.5.05"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: questions on repetition and familiarity once the book is in; code checks each.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.5.07",
+     "title": "A loop that lasts 64 bars",
+     "teaches": "Loop eight bars of your own beat for 64 bars and note the bar where your attention drops. Then add one small change every eight bars and listen again.",
+     "does": "lab",
+     "requires": [
+      "MIND.5.04",
+      "ARRANGE.4.05"
+     ],
+     "sources": [
+      "Madsen et al. 2019, Scientific Reports, 'Discussion'",
+      "Butler 2001, 'Turning the beat around', paras 37-39"
+     ],
+     "status": "partly",
+     "interaction": "C-STUDIO: press a button when your attention drifts on two versions of the loop; code logs the bar numbers and compares the versions. It measures your button presses, not your attention.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.5.08",
+     "title": "Checkpoint: repetition",
+     "teaches": "Questions on the speech-to-song study, the repeat study and Butler's analysis: who, what, and how sure.",
+     "does": "quiz",
+     "requires": [
+      "MIND.5.02",
+      "MIND.5.05",
+      "MIND.5.07"
+     ],
+     "sources": [
+      "Margulis et al. 2015, Frontiers in Psychology, 'Materials and Methods; Results'",
+      "Madsen et al. 2019, Scientific Reports, 'Method; Results'",
+      "Butler 2001, 'Turning the beat around', paras 16-18"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: fill three study cards; code checks each.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "MIND.6",
+   "title": "Chills and reward",
+   "summary": "What studies measured about chills (frisson): who gets them, what the body does, the dopamine study's small sample, and how chills differ from tears.",
+   "interactive": "Chart-led reading cards draw each paper's numbers (chills per excerpt, the correlation between chill intensity and pleasure, heart rate and skin changes). In one lab the learner plays their own chosen track and presses a key when a chill happens (C-ARRANGE marker); code logs the times and shows them on the track's waveform and section map. The app says plainly it records key presses only.",
+   "lessons": [
+    {
+     "id": "MIND.6.01",
+     "title": "What a chill is in the lab",
+     "teaches": "Researchers use chills (shivers, goosebumps) as a marker of peak pleasure because they come with measurable body changes: faster heart rate and breathing, more skin conductance.",
+     "does": "read",
+     "requires": [
+      "MIND.1.04"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, introduction",
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Results'",
+      "Mori and Iwanaga 2017, Scientific Reports, 'Abstract; Methods; Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: tick which body changes were measured during chills; code checks each.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.6.02",
+     "title": "The dopamine study: who was in it",
+     "teaches": "217 people answered an advert; after five rounds of screening for reliable chills, 10 were picked and 8 made the final group, aged 19-24, each with their own chosen music. Results apply to strong chill-getters.",
+     "does": "read",
+     "requires": [
+      "MIND.6.01",
+      "MIND.1.03"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Online Methods'"
+     ],
+     "status": "sourced",
+     "interaction": "Chart + C-QUIZ: a funnel from 217 to 8 drawn from the methods; answer what that means for who the results apply to; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.6.03",
+     "title": "Waiting and peak in different places",
+     "teaches": "PET scans showed dopamine release in the striatum during pleasurable music compared with neutral music. fMRI linked the caudate to the 15 seconds before a chill and the nucleus accumbens to the chill itself.",
+     "does": "read",
+     "requires": [
+      "MIND.6.02",
+      "MIND.2.04"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + chart: a timeline with anticipation and peak windows; C-QUIZ asks which method showed which result.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.6.04",
+     "title": "Chart the chill numbers",
+     "teaches": "Listeners reported about three chills per excerpt in the scanner, and chill intensity and pleasure ratings were strongly linked (r = 0.71).",
+     "does": "quiz",
+     "requires": [
+      "MIND.6.03"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + chart: predict the correlation and chills per excerpt, then see the paper's values; code scores the predictions.",
+     "minutes": 5
+    },
+    {
+     "id": "MIND.6.05",
+     "title": "Chills and tears are different",
+     "teaches": "In 66 Japanese listeners with self-chosen songs, chills came with rising skin conductance and arousal, while tears came with slower breathing. Both were rated pleasurable; chill songs felt happy and sad, tear songs sad.",
+     "does": "read",
+     "requires": [
+      "MIND.6.01"
+     ],
+     "sources": [
+      "Mori and Iwanaga 2017, Scientific Reports, 'Abstract; Methods; Results'",
+      "Mori and Iwanaga 2017, Scientific Reports, 'Discussion'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + chart: side-by-side body measures for chills and tears from the paper; C-QUIZ asks which measure separated them.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.6.06",
+     "title": "Mark your own chills",
+     "teaches": "Play a track you know gives you chills and press a key at each one. Then look at what the music was doing at those moments: a return, a new layer, a drop, a held note.",
+     "does": "lab",
+     "requires": [
+      "MIND.6.05"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Online Methods'",
+      "Mori and Iwanaga 2017, Scientific Reports, 'Abstract; Methods; Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-ARRANGE: press a key at each chill; code marks the times on the waveform and section map and logs them. It records key presses only, not your body.",
+     "minutes": 15
+    },
+    {
+     "id": "MIND.6.07",
+     "title": "'Music is a dopamine hit': check the claim",
+     "teaches": "The study shows dopamine release in 8 chill-prone listeners to their own favourite music. It does not show that any track releases dopamine in any listener, or that a production trick does.",
+     "does": "quiz",
+     "requires": [
+      "MIND.6.04",
+      "MIND.1.08"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Online Methods'",
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Results'",
+      "Cheung et al. 2019, Current Biology, abstract (full text not read)"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: rate six popular claims as supported, partly supported or not supported by the study; code checks each and gives the reason.",
+     "minutes": 5
+    },
+    {
+     "id": "MIND.6.08",
+     "title": "What sets off chills, across studies",
+     "teaches": "Which musical events most often go with chills, across many studies, waits for a review source (the Oxford Handbook of Music Psychology or Huron).",
+     "does": "read",
+     "requires": [
+      "MIND.6.06"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: match musical events to how often they went with chills, once the source is in; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.6.09",
+     "title": "Checkpoint: chills",
+     "teaches": "Questions on the chills and tears studies: who, how many, what the body did, and which claims go too far.",
+     "does": "quiz",
+     "requires": [
+      "MIND.6.07"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Online Methods'",
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Results'",
+      "Mori and Iwanaga 2017, Scientific Reports, 'Abstract; Methods; Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: fill two study cards and flag overclaims; code checks each answer.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "MIND.7",
+   "title": "Emotion in music: what gets measured",
+   "summary": "How studies measure emotion in music: perceived versus felt, arousal and valence, and which musical cues listeners use to hear emotion.",
+   "interactive": "A cue mixer: the learner takes a short loop and changes mode, tempo, register, loudness, articulation and timbre one at a time (C-RACK, C-ROLL), then labels the emotion they hear (happy, sad, peaceful, scary). Code logs the settings and labels and draws them beside the published cue ranking. It never says what the learner 'should' feel.",
+   "lessons": [
+    {
+     "id": "MIND.7.01",
+     "title": "Heard in the music or felt in you",
+     "teaches": "Some studies ask what emotion the music expresses (perceived); others ask what the listener feels (felt). The six-cue study measured perceived emotion; the chills and tears study measured felt responses.",
+     "does": "read",
+     "requires": [
+      "MIND.1.04"
+     ],
+     "sources": [
+      "Eerola et al. 2013, Frontiers in Psychology, 'Abstract; Method'",
+      "Mori and Iwanaga 2017, Scientific Reports, 'Abstract; Methods; Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort eight questions from studies into perceived or felt; code checks each.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.7.02",
+     "title": "Arousal and valence",
+     "teaches": "Two common scales: how energised (arousal) and how pleasant (valence). The chills and tears study used pleasure ratings and body measures of arousal; a fuller account waits for Koelsch's Brain and Music.",
+     "does": "read",
+     "requires": [
+      "MIND.7.01"
+     ],
+     "sources": [
+      "Mori and Iwanaga 2017, Scientific Reports, 'Abstract; Methods; Results'"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ + chart: place eight described sounds on an arousal-valence grid; code checks against the descriptions, and says the grid is a model, not a measurement.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.7.03",
+     "title": "Six cues, one study",
+     "teaches": "46 listeners rated 200 versions of four short pieces in which mode, tempo, register, loudness, articulation and timbre were changed. Mode mattered most overall, then tempo and register, but the order changed between emotions.",
+     "does": "read",
+     "requires": [
+      "MIND.7.01"
+     ],
+     "sources": [
+      "Eerola et al. 2013, Frontiers in Psychology, 'Abstract; Method'",
+      "Eerola et al. 2013, Frontiers in Psychology, 'Results; Discussion'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + chart: bars of cue importance from the paper; C-QUIZ asks which cue led and how many listeners took part.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.7.04",
+     "title": "Cues add up",
+     "teaches": "The cues mostly added together in a straight line, explaining 77-89% of the ratings, with almost no interactions between them.",
+     "does": "lab",
+     "requires": [
+      "MIND.7.03"
+     ],
+     "sources": [
+      "Eerola et al. 2013, Frontiers in Psychology, 'Results; Discussion'"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-ROLL: change one cue at a time on a loop and label the emotion you hear; code logs your labels next to the paper's cue directions.",
+     "minutes": 15
+    },
+    {
+     "id": "MIND.7.05",
+     "title": "Sad music that feels good",
+     "teaches": "Tears to music came with sadness and pleasure at once in the 66-listener study. Sad does not mean unpleasant.",
+     "does": "read",
+     "requires": [
+      "MIND.7.01",
+      "MIND.6.05"
+     ],
+     "sources": [
+      "Mori and Iwanaga 2017, Scientific Reports, 'Abstract; Methods; Results'",
+      "Mori and Iwanaga 2017, Scientific Reports, 'Discussion'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: say which ratings went together for tear-inducing songs; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.7.06",
+     "title": "Loudness and arousal",
+     "teaches": "Louder versions were heard as more energetic in the cue study, and body arousal rose during chills. Match loudness before comparing versions so level does not decide for you.",
+     "does": "read",
+     "requires": [
+      "MIND.7.03",
+      "HEAR.4.14"
+     ],
+     "sources": [
+      "Eerola et al. 2013, Frontiers in Psychology, 'Results; Discussion'",
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Results'"
+     ],
+     "status": "partly",
+     "interaction": "C-METER + C-ABX: rate two versions of a loop for energy, first unmatched and then loudness-matched; code shows the level gap and logs both ratings.",
+     "minutes": 15
+    },
+    {
+     "id": "MIND.7.07",
+     "title": "Cues in your own styles",
+     "teaches": "List the cues that set the mood in a psydub track and a glitch-hop track: tempo, register, mode, articulation, timbre. The study used short non-dance pieces, so treat the cue order as a starting guess.",
+     "does": "lab",
+     "requires": [
+      "MIND.7.04",
+      "GENRE.14"
+     ],
+     "sources": [
+      "Eerola et al. 2013, Frontiers in Psychology, 'Abstract; Method'",
+      "Eerola et al. 2013, Frontiers in Psychology, 'Results; Discussion'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ + C-SPECTRUM: tag the cue settings of two reference tracks; code checks tempo and register from the audio and logs your other tags.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.7.08",
+     "title": "Theories of how music moves us",
+     "teaches": "Accounts of the routes by which music produces emotion (reflexes, expectation, memories, contagion and more) wait for Koelsch, Brain and Music, or the Oxford Handbook.",
+     "does": "read",
+     "requires": [
+      "MIND.7.02"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: match examples to routes, once the source is in; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.7.09",
+     "title": "Checkpoint: emotion",
+     "teaches": "Questions on perceived versus felt, the six cues and the chills and tears results.",
+     "does": "quiz",
+     "requires": [
+      "MIND.7.05",
+      "MIND.7.06",
+      "MIND.7.07"
+     ],
+     "sources": [
+      "Eerola et al. 2013, Frontiers in Psychology, 'Results; Discussion'",
+      "Mori and Iwanaga 2017, Scientific Reports, 'Abstract; Methods; Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: mixed questions; code checks each.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "MIND.8",
+   "title": "Roughness and harsh sounds",
+   "summary": "What studies found about rough sounds: screams and alarms use fast amplitude wobble at about 30-150 Hz, and very dissonant chords lowered groove ratings.",
+   "interactive": "A roughness lab builds on the timbre unit: the learner adds amplitude modulation at a chosen rate to a voice, alarm or bass (C-RACK, C-SPECTRUM) and rates how rough and how alarming it sounds. Code draws the modulation rate on a band showing where the studies put screams and alarms, and logs the learner's ratings; it reports no brain response.",
+   "lessons": [
+    {
+     "id": "MIND.8.01",
+     "title": "Roughness, with a number",
+     "teaches": "Roughness comes from fast loudness wobble. In one study, screams clustered at wobble rates of about 30-150 Hz, a range that ordinary speech hardly uses.",
+     "does": "read",
+     "requires": [
+      "HEAR.7.14"
+     ],
+     "sources": [
+      "Arnal et al. 2015, Current Biology, abstract",
+      "Arnal et al. 2015, Current Biology, 'Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM + chart: a modulation map with speech and screams drawn from the paper; C-QUIZ asks which range screams fall in.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.8.02",
+     "title": "Rougher screams, more fear",
+     "teaches": "20 listeners rated screams as more fearful than neutral voices; filtering out the roughness lowered fear ratings, and adding it to neutral voices raised them. 11 listeners' fear ratings rose with roughness.",
+     "does": "read",
+     "requires": [
+      "MIND.8.01"
+     ],
+     "sources": [
+      "Arnal et al. 2015, Current Biology, 'Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + chart: bars for scream, filtered scream, neutral and roughened neutral; C-QUIZ asks what was changed and what was rated.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.8.03",
+     "title": "Alarms are rough too",
+     "teaches": "Buzzers, horns and sirens used the same rough range, musical instrument sounds did not, and 13 listeners rated roughened sounds as more alarming.",
+     "does": "read",
+     "requires": [
+      "MIND.8.02"
+     ],
+     "sources": [
+      "Arnal et al. 2015, Current Biology, 'Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort ten sounds by whether they fall in the rough range; code checks against measured modulation rates.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.8.04",
+     "title": "Rough sounds were found faster",
+     "teaches": "21 listeners located screams faster and more accurately than normal voices, and 16 people in a scanner showed amygdala responses tuned to the rough range. The study measured these responses, not feelings.",
+     "does": "read",
+     "requires": [
+      "MIND.8.03"
+     ],
+     "sources": [
+      "Arnal et al. 2015, Current Biology, 'Results'",
+      "Arnal et al. 2015, Current Biology, 'Results' (amygdala section)"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: say what each experiment measured and how many took part; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.8.05",
+     "title": "Rough chords and groove",
+     "teaches": "In the clave study, the most dissonant chords (with a flat-nine clash, highest measured roughness) were rated lower for pleasure and moving, and weakened the rhythm effect.",
+     "does": "read",
+     "requires": [
+      "MIND.8.01",
+      "MIND.3.05"
+     ],
+     "sources": [
+      "Matthews et al. 2019, PLOS ONE, 'Methods'",
+      "Matthews et al. 2019, PLOS ONE, 'Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-CHORD + C-QUIZ: hear the three chord levels with their roughness values; say which lowered groove ratings; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.8.06",
+     "title": "Lab: roughness on a bass",
+     "teaches": "Add amplitude wobble to a bass at rates from 5 to 200 Hz and rate how rough and how aggressive it sounds. Whether that is good in a track is your call; the studies only say listeners hear it as alarm-like.",
+     "does": "lab",
+     "requires": [
+      "MIND.8.04",
+      "DECON.9"
+     ],
+     "sources": [
+      "Arnal et al. 2015, Current Biology, 'Results'",
+      "Arnal et al. 2015, Current Biology, abstract"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK + C-SPECTRUM: sweep the wobble rate on a bass and rate roughness and aggression; code marks your ratings on the rate axis beside the study's 30-150 Hz band.",
+     "minutes": 15
+    },
+    {
+     "id": "MIND.8.07",
+     "title": "Checkpoint: roughness",
+     "teaches": "Questions on the scream and alarm experiments and the chord study.",
+     "does": "quiz",
+     "requires": [
+      "MIND.8.05",
+      "MIND.8.06"
+     ],
+     "sources": [
+      "Arnal et al. 2015, Current Biology, 'Results'",
+      "Matthews et al. 2019, PLOS ONE, 'Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: fill a study card for each and pick the rough sounds from a list; code checks.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "MIND.9",
+   "title": "Earworms and musical memory",
+   "summary": "What a review of 47 studies found about earworms: how common and how long, which song features show up, how accurately tempo is remembered, and what stops them.",
+   "interactive": "Earworm labs use tapping (C-TAP): the learner taps the tempo of a tune stuck in their head and code compares it with the recorded track's tempo, as one study method did. A short diary log records when earworms start and what they are. Code reports tempo error in percent and keeps the diary in the browser.",
+   "lessons": [
+    {
+     "id": "MIND.9.01",
+     "title": "What an earworm is",
+     "teaches": "An earworm is music that plays in your head without trying, usually a short fragment that repeats. A 2020 review found 47 studies; over 90% of people surveyed report one at least weekly.",
+     "does": "read",
+     "requires": [
+      "MIND.1.03"
+     ],
+     "sources": [
+      "Liikkanen and Jakubowski 2020, Psychonomic Bulletin & Review, 'Phenomenology'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: questions on the definition and how common earworms are; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.9.02",
+     "title": "How long and how accurate",
+     "teaches": "Single episodes timed in a lab lasted under 10 seconds on average. Tapped earworm tempos were within about 15% of the recording.",
+     "does": "read",
+     "requires": [
+      "MIND.9.01"
+     ],
+     "sources": [
+      "Liikkanen and Jakubowski 2020, Psychonomic Bulletin & Review, 'Phenomenology'"
+     ],
+     "status": "sourced",
+     "interaction": "Chart + C-QUIZ: predict the tempo error, then see the published spread; code scores the guess.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.9.03",
+     "title": "Tap your earworm's tempo",
+     "teaches": "Next time a tune is stuck, tap its beat, then find the recording and compare tempos.",
+     "does": "lab",
+     "requires": [
+      "MIND.9.02"
+     ],
+     "sources": [
+      "Liikkanen and Jakubowski 2020, Psychonomic Bulletin & Review, 'Phenomenology'"
+     ],
+     "status": "sourced",
+     "interaction": "C-TAP: tap the beat of a stuck tune; code computes your tempo and, once you enter the track's tempo, the error in percent beside the 15% figure.",
+     "minutes": 10,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "MIND.9.04",
+     "title": "Four features that keep showing up",
+     "teaches": "Across studies, earworms tend to be familiar, liked, from the chorus and with lyrics. Melodies with a common overall shape but some unusual interval steps were more likely to stick.",
+     "does": "read",
+     "requires": [
+      "MIND.9.01"
+     ],
+     "sources": [
+      "Liikkanen and Jakubowski 2020, Psychonomic Bulletin & Review, 'Musical features of INMI'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: tick the features linked to earworms; code checks and notes that the melody-shape finding has the least evidence.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.9.05",
+     "title": "What starts and stops them",
+     "teaches": "Recent hearing primes the same song. Moving and singing along made earworms more likely in one study, while chewing gum made them less likely.",
+     "does": "read",
+     "requires": [
+      "MIND.9.04"
+     ],
+     "sources": [
+      "Liikkanen and Jakubowski 2020, Psychonomic Bulletin & Review, 'Dynamics' (induction and countermeasures)"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: sort actions into 'more likely' and 'less likely' to bring earworms; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.9.06",
+     "title": "A hook with a memorable shape",
+     "teaches": "Write a four-bar lead with a common overall contour and one unusual leap, then log whether it comes back to you the next day. Your log is a diary, not a test.",
+     "does": "lab",
+     "requires": [
+      "MIND.9.04",
+      "ARRANGE.6.19"
+     ],
+     "sources": [
+      "Liikkanen and Jakubowski 2020, Psychonomic Bulletin & Review, 'Musical features of INMI'"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL: write the hook; code checks the contour and marks the largest leap; a next-day prompt asks whether it played in your head.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.9.07",
+     "title": "Musical memory, more widely",
+     "teaches": "How musical memory works beyond earworms waits for Levitin, This Is Your Brain on Music.",
+     "does": "read",
+     "requires": [
+      "MIND.9.05"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-READ + C-QUIZ: questions once the source is in; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.9.08",
+     "title": "Checkpoint: earworms",
+     "teaches": "Questions on how common earworms are, their features and what stops them.",
+     "does": "quiz",
+     "requires": [
+      "MIND.9.03",
+      "MIND.9.05",
+      "MIND.9.06"
+     ],
+     "sources": [
+      "Liikkanen and Jakubowski 2020, Psychonomic Bulletin & Review, 'Phenomenology'",
+      "Liikkanen and Jakubowski 2020, Psychonomic Bulletin & Review, 'Musical features of INMI'",
+      "Liikkanen and Jakubowski 2020, Psychonomic Bulletin & Review, 'Dynamics' (induction and countermeasures)"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: mixed questions; code checks each.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "MIND.10",
+   "title": "Myths and weak evidence",
+   "summary": "Popular claims checked against reviews: the Mozart effect, binaural beats for focus or brainwaves, and 432 Hz tuning.",
+   "interactive": "Each myth gets an evidence ladder: a chart drawn by code that places each cited study by size and design (pilot, randomised trial, review) with its result. Blind listening tests (C-ABX) let the learner check whether they can even tell 432 from 440 Hz or a binaural beat from a plain tone; code scores against chance. The app never claims any of these change the brain.",
+   "lessons": [
+    {
+     "id": "MIND.10.01",
+     "title": "How a myth grows",
+     "teaches": "A 2023 meta-analysis names three drivers of the Mozart myth: trusted names, studies too small to be reliable, and missing data. The same pattern shows up in other music claims.",
+     "does": "read",
+     "requires": [
+      "MIND.1.07"
+     ],
+     "sources": [
+      "Oberleiter and Pietschnig 2023, Scientific Reports, abstract and 'Results'"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: match the three drivers to examples; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.10.02",
+     "title": "The Mozart effect",
+     "teaches": "The original claim was a short-lived boost on spatial tasks after hearing a Mozart sonata. Later work traced it to small studies and measurement bias; claims about making children smarter went further still. The popular version is a myth.",
+     "does": "read",
+     "requires": [
+      "MIND.10.01"
+     ],
+     "sources": [
+      "Oberleiter and Pietschnig 2023, Scientific Reports, 'Introduction'"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort claims into 'original study', 'later evidence' and 'popular myth'; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.10.03",
+     "title": "Mozart and epilepsy: reviews disagree",
+     "teaches": "A 2020 meta-analysis reported fewer seizures and discharges with music. A preregistered 2023 one with 8 studies (207 people) found trivial-to-small, likely inflated effects. Treat it as unproven.",
+     "does": "read",
+     "requires": [
+      "MIND.10.02"
+     ],
+     "sources": [
+      "Sesso and Sicca 2020, Clinical Neurophysiology, abstract (full text not read)",
+      "Oberleiter and Pietschnig 2023, Scientific Reports, abstract and 'Results'"
+     ],
+     "status": "partly",
+     "interaction": "Chart + C-QUIZ: the two reviews side by side with study counts; answer which used preregistration and bias checks; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.10.04",
+     "title": "Binaural beats: what they are",
+     "teaches": "Two slightly different tones, one in each ear, produce a beat heard at the difference. The claim is that the brain then oscillates at that rate. That claim is what the reviews test.",
+     "does": "read",
+     "requires": [
+      "DESIGN.11.06",
+      "HEAR.8.16"
+     ],
+     "sources": [
+      "Ingendoh et al. 2023, PLOS ONE, 'Introduction'"
+     ],
+     "status": "sourced",
+     "interaction": "C-RACK: build a binaural beat and a plain beat; C-QUIZ asks what is a sound fact and what is a brain claim; code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.10.05",
+     "title": "Binaural beats and brainwaves: 14 studies",
+     "teaches": "A 2023 systematic review found 14 usable EEG studies: 5 fit the brainwave claim, 8 did not, 1 was mixed, and the methods varied too much to combine. The authors call the question unsettled.",
+     "does": "read",
+     "requires": [
+      "MIND.10.04"
+     ],
+     "sources": [
+      "Ingendoh et al. 2023, PLOS ONE, 'Results; Discussion; Conclusion'"
+     ],
+     "status": "sourced",
+     "interaction": "Chart + C-QUIZ: a bar of 5, 8 and 1; predict it first, then answer what 'too varied to combine' means; code scores.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.10.06",
+     "title": "Binaural beats and focus: mixed results",
+     "teaches": "A 2019 meta-analysis of 22 studies reported a medium average effect on memory, attention, anxiety and pain. A later three-experiment study found evidence against better sustained attention. Evidence for focus is inconclusive.",
+     "does": "read",
+     "requires": [
+      "MIND.10.05"
+     ],
+     "sources": [
+      "Garcia-Argibay et al. 2019, Psychological Research, abstract (full text not read)",
+      "Robison et al. 2022, Psychological Research, abstract (full text not read)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: say why a meta-analysis and a later careful test can disagree (small studies, publication bias, different tasks); code checks.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.10.07",
+     "title": "432 Hz: what the studies are",
+     "teaches": "Studies of 432 Hz tuning are small pilots and clinic trials (28 to 42 people) with mixed results: in a dental trial both tunings lowered anxiety about equally, and in kickboxers 440 Hz did better. No good evidence shows 432 Hz has special effects.",
+     "does": "read",
+     "requires": [
+      "MIND.10.01",
+      "HEAR.6.01"
+     ],
+     "sources": [
+      "Calamassi and Pomponi 2019, Explore, abstract (full text not read)",
+      "Aravena et al. 2020, Journal of Applied Oral Science, abstract",
+      "Jebabli et al. 2025, PeerJ, abstract"
+     ],
+     "status": "partly",
+     "interaction": "Evidence-ladder chart + C-QUIZ: place each study by size and design; code checks the placement.",
+     "minutes": 10
+    },
+    {
+     "id": "MIND.10.08",
+     "title": "Can you even hear 432 versus 440?",
+     "teaches": "The two tunings differ by about a third of a semitone. Hear the same loop at both, loudness-matched and blind, and see if you can tell them apart.",
+     "does": "lab",
+     "requires": [
+      "MIND.10.07"
+     ],
+     "sources": [
+      "Calamassi and Pomponi 2019, Explore, abstract (full text not read)"
+     ],
+     "status": "partly",
+     "interaction": "C-ABX + C-METER: blind trials of one loop at 432 and 440 Hz tuning, loudness-matched; code scores your answers against chance.",
+     "minutes": 20
+    },
+    {
+     "id": "MIND.10.09",
+     "title": "Checkpoint: check a claim",
+     "teaches": "Given a new music-and-brain claim, find the study type, size and whether reviews support it.",
+     "does": "quiz",
+     "requires": [
+      "MIND.10.03",
+      "MIND.10.06",
+      "MIND.10.08"
+     ],
+     "sources": [
+      "Oberleiter and Pietschnig 2023, Scientific Reports, abstract and 'Results'",
+      "Ingendoh et al. 2023, PLOS ONE, 'Results; Discussion; Conclusion'",
+      "Garcia-Argibay et al. 2019, Psychological Research, abstract (full text not read)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: three new claims to rate on the evidence ladder; code checks each rating against the rules taught in the unit.",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "MIND.11",
+   "title": "Applying it to your tracks",
+   "summary": "Projects that use the studies as starting points for your own music, with honest notes on what each study can and cannot promise.",
+   "interactive": "Project briefs (C-PROJECT) inside the Studio (C-STUDIO): each lists the production idea, the study it comes from, the checks code can run (tempo, syncopation index, timing offsets, loudness match, section positions) and what only the learner or their listeners can judge. Listener tests use the blind rating bench (C-ABX) with the same 1-5 scales as the studies; code adds up ratings and shows how few listeners it had.",
+   "lessons": [
+    {
+     "id": "MIND.11.01",
+     "title": "A drop built on expectation",
+     "teaches": "Write a 32-bar build that sets up a clear expectation, delay its resolution by one or two bars, and compare it with an on-time version. The studies suggest delay can raise interest; your ears and listeners decide.",
+     "does": "project",
+     "requires": [
+      "MIND.2.07",
+      "ARRANGE.3.16"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Discussion'",
+      "Cheung et al. 2019, Current Biology, abstract (full text not read)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-ARRANGE: code checks bar counts, section positions and that both versions are loudness-matched; you and up to five listeners rate both blind.",
+     "minutes": 60
+    },
+    {
+     "id": "MIND.11.02",
+     "title": "Test a groove with listeners",
+     "teaches": "Make three versions of one beat at low, medium and high syncopation and have a few listeners rate 'want to move' and 'pleasure' blind on 1-5 scales, as the studies did. A handful of friends is a sketch, not a study.",
+     "does": "project",
+     "requires": [
+      "MIND.3.11",
+      "MIX.12.08"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Method', pp. 3",
+      "Matthews et al. 2019, PLOS ONE, 'Methods'"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-ABX: code computes each version's syncopation index, randomises order, collects ratings and draws the means with the number of listeners shown.",
+     "minutes": 60
+    },
+    {
+     "id": "MIND.11.03",
+     "title": "A glitch-hop syncopation sweep",
+     "teaches": "Take a glitch-hop beat and push the kick and snare from on-beat to heavily syncopated in steps. Rate each step yourself and keep the one where the downbeat still holds.",
+     "does": "project",
+     "requires": [
+      "MIND.3.03",
+      "STUDIO.15"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Results', pp. 6-7",
+      "Matthews et al. 2019, PLOS ONE, 'Results'",
+      "Senn et al 2018, 'Syncopation and event density', p. 21"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-GRID: code computes the syncopation index at each step and logs your ratings on a curve.",
+     "minutes": 60
+    },
+    {
+     "id": "MIND.11.04",
+     "title": "Tight low, loose top in a break",
+     "teaches": "In a breakbeat track, keep kick and bass on the grid and let ghost snares, hats and percussion move by a few milliseconds. Compare with everything quantized and everything loose.",
+     "does": "project",
+     "requires": [
+      "MIND.4.08",
+      "STUDIO.13"
+     ],
+     "sources": [
+      "Hove et al 2014, discussion, pp. 1, 3",
+      "Senn et al 2016, 'Results', pp. 8-10"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-GRID: code measures timing offsets per part in ms; you rate the three versions blind.",
+     "minutes": 60
+    },
+    {
+     "id": "MIND.11.05",
+     "title": "Sub on, sub off",
+     "teaches": "On a psydub track, make versions with and without the sub layer, loudness-matched, and play both on your best system and on headphones. The concert study used special speakers in a room; this is not a repeat of it.",
+     "does": "project",
+     "requires": [
+      "MIND.4.05",
+      "MIX.11",
+      "STUDIO.16"
+     ],
+     "sources": [
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), main text and Figure 1",
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), discussion of thresholds and mechanism",
+      "Rajala et al 2022, individual thresholds, pp. 9, 11, 13"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT + C-METER: code checks the loudness match and the sub's level below 40 Hz; you log how each version feels on each system.",
+     "minutes": 60
+    },
+    {
+     "id": "MIND.11.06",
+     "title": "A loop that survives repetition",
+     "teaches": "Build an 8-bar loop that holds attention for 64 bars with small changes every 8 bars, using what you logged in the repetition lab.",
+     "does": "project",
+     "requires": [
+      "MIND.5.07",
+      "ARRANGE.4.17"
+     ],
+     "sources": [
+      "Madsen et al. 2019, Scientific Reports, 'Discussion'",
+      "Butler 2001, 'Turning the beat around', paras 37-39"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-STUDIO: code counts changes per 8 bars and repeats your attention-drift test; you judge whether it holds.",
+     "minutes": 60
+    },
+    {
+     "id": "MIND.11.07",
+     "title": "Write your evidence notes",
+     "teaches": "For three choices in a finished track, write the study behind it, how many people it tested, and what it cannot promise about your listeners.",
+     "does": "project",
+     "requires": [
+      "MIND.10.09"
+     ],
+     "sources": [
+      "Witek et al 2014, 'Results', pp. 6-7",
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), discussion of thresholds and mechanism",
+      "Senn et al 2018, 'Style bias and familiarity', pp. 16, 23-27"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: a note template per choice; code checks every note names a study, a sample size and one limit.",
+     "minutes": 90
+    },
+    {
+     "id": "MIND.11.08",
+     "title": "Capstone: one track, three tested ideas",
+     "teaches": "Finish a track in your style that uses one expectation idea, one groove idea and one bass or repetition idea, each tested with a small blind listener check and written up honestly.",
+     "does": "project",
+     "requires": [
+      "MIND.11.01",
+      "MIND.11.02",
+      "MIND.11.05",
+      "MIND.11.06",
+      "MIND.11.07",
+      "ARRANGE.10.14"
+     ],
+     "sources": [
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Discussion'",
+      "Witek et al 2014, 'Results', pp. 6-7",
+      "Cameron et al. 2022, Current Biology (authors' preprint, PsyArXiv), main text and Figure 1",
+      "Madsen et al. 2019, Scientific Reports, 'Discussion'"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT + C-STUDIO: code runs the tempo, section, loudness and timing checks and collects listener ratings; you judge the result.",
+     "minutes": 120
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "Rule for this track (owner decision, 15 Dec 2026): brain and mind claims appear only as what a study measured, with the source, sample and how sure it is. No lesson promises a listener response, and no interactive claims to measure the learner's brain or body.",
+  "Books not yet in the library: Huron, Sweet Anticipation (2006) for expectation (needed by the 'Huron's model of expectation' lesson, and would fill out the builds, drops and chills lessons); Margulis, On Repeat (2014) for repetition; Levitin, This Is Your Brain on Music (2006) for musical memory; Koelsch, Brain and Music (2012) for emotion theories and arousal; the Oxford Handbook of Music Psychology (2nd ed.) for chill triggers, emotion routes and an overview of the field. Lessons that need them are 'needs-source' or 'partly'; no page numbers are cited from them.",
+  "Read as abstract only (full text paywalled or not fetched): Cheung et al. 2019 (uncertainty and surprise), Garcia-Argibay et al. 2019 (binaural beats meta-analysis), Robison et al. 2022 (binaural beats and attention), Sesso and Sicca 2020 (Mozart and epilepsy), Calamassi and Pomponi 2019, Aravena et al. 2020 and Jebabli et al. 2025 (432 Hz). Lessons resting on these are 'partly'. The full texts would let the app chart their numbers properly.",
+  "Cameron et al. 2022 is cited from the authors' PsyArXiv preprint (osf.io/qrgzt), not the journal page; numbers should be checked against the Current Biology version.",
+  "Salimpoor et al. 2011 is read from the authors' copy; section names are given because the copy has no page numbers in the text layer.",
+  "Butler 2001 is a music-theory analysis, not a listening experiment; lessons say so. Margulis 2013 is an argument paper, not an experiment.",
+  "Not covered for lack of an open text: Janata et al. 2012 (groove and sensorimotor coupling) and Matthews et al. 2020 (groove in the brain, fMRI). Both would strengthen the groove unit.",
+  "None of the open papers addresses a dance-music drop directly; the drop lessons apply findings from chord and chill studies and say so.",
+  "The six new papers most used here (Matthews 2019, Arnal 2015, Mori and Iwanaga 2017, Eerola et al. 2013, Liikkanen and Jakubowski 2020, Ingendoh et al. 2023) are open access but not yet in library/; adding them would let other tracks cite them with page numbers."
+ ]
+}

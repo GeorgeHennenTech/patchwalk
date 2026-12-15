@@ -32,7 +32,22 @@ Live, cited from the manual. Every feature ticked below needs a lesson.
 - [x] Utility: bass mono, left-only / right-only / swapped, DC filter; Saturator: soft clip and colour (18 Nov) (p.489, 509-510)
 - [x] Effects on the master (p.281)
 
-### 2. The biggest limits today (M to L each)
+### 1b. Quick wins, round 2 (audit 15 Dec 2026; each S unless marked)
+Things that make the Studio smoother to use day to day, in suggested order:
+- [ ] Follow: the arrangement scrolls with the play position (a switch, on by default); H and W fit the song to the height and width (p.113, 852)
+- [ ] Grid keys: Cmd+1 and Cmd+2 narrow and widen the grid, Cmd+3 triplets, Cmd+4 snap off (p.128, 854)
+- [ ] Clip names and colours; track colours (right-click; F2 renames) (p.156)
+- [ ] Capture: keep what was just played on the keys, even with Record off (p.299). M
+- [ ] Quantize amount (50-100%) and quantize settings on the page (p.203)
+- [ ] Draw a velocity ramp across selected notes; Fold to rows that hold notes (p.197, 204)
+- [ ] Synth knobs move on screen while automated, with the automated mark (p.355)
+- [ ] Hear a rack or a saved song before loading it (p.77)
+- [ ] Cut time and paste time, to finish the time-editing set (p.128)
+- [ ] Solo on return tracks; a CPU load meter (p.284, 820)
+- [ ] Raise the limits: more than 8 effects a track, more than 4 automation lanes (our own limits)
+- [ ] Audio clips: reverse, fade in and out at the clip edges (p.166-171). M
+
+ (M to L each)
 - [x] Grid sizes with triplets, notes off the sixteenth grid, Quantize (built 17 Nov; not yet: snap off, a quantize amount in the page, Ctrl/Cmd+1 to 4)
       (p.128, 200-203)
 - [x] Clips of any length placed anywhere, split anywhere (built 18 Nov: clips start and end on any beat, Ctrl/Cmd+E cuts at the time marker; not yet: off the beat) (p.123, 128-130)

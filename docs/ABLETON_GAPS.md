@@ -61,7 +61,7 @@ Level with Live: curves, Lock Envelopes, automation that follows clips, lanes on
 - [ ] 11. Tempo automation (p.366). L
 - [ ] 12. Clip envelopes with their own loop length (p.367-378). L
 
- (M to L each)
+### 2. The biggest limits today (M to L each)
 - [x] Grid sizes with triplets, notes off the sixteenth grid, Quantize (built 17 Nov; not yet: snap off, a quantize amount in the page, Ctrl/Cmd+1 to 4)
       (p.128, 200-203)
 - [x] Clips of any length placed anywhere, split anywhere (built 18 Nov: clips start and end on any beat, Ctrl/Cmd+E cuts at the time marker; not yet: off the beat) (p.123, 128-130)

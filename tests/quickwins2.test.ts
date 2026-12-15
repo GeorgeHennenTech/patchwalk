@@ -92,7 +92,7 @@ describe("audio clips", () => {
     expect(fadeLine(4, 4, 0, 4, 4)).toEqual([[0, 0], [2, 1], [4, 0]]);
   });
   it("keeps reverse and fades with the song, and gives each end of a cut its own fade", () => {
-    const t = addTrack(newSong(), "audio")!, id = t.song.tracks.at(-1)!.id, a = addAudioClip(t.song, id, { id: "h1", name: "x", seconds: 4 }, 0)!;
+    const t = addTrack(newSong(), "audio"), id = t.tracks.at(-1)!.id, a = addAudioClip(t, id, { id: "h1", name: "x", seconds: 4 }, 0)!;
     const s = kept(setAudioClip(a.song, id, a.clip, { reverse: true, fadeIn: 1, fadeOut: 0.5 })), c = clipOf(trackOf(s, id), a.clip) as AudioClip;
     expect(c).toMatchObject({ reverse: true, fadeIn: 1, fadeOut: 0.5 });
     const e = songEvents(s, 0, 1).find((x) => x.kind === "audio"); expect(e).toMatchObject({ reverse: true }); expect((e as { fade?: unknown[] }).fade![0]).toEqual([0, 0]);
@@ -108,7 +108,7 @@ describe("hearing and soloing", () => {
     expect(songOpening({ ...newSong(), bars: 32 }).bars).toBe(8);
   });
   it("keeps a soloed return with the song", () => {
-    const s = addReturn(newSong())!, whole = (("song" in (s as object) ? (s as unknown as { song: Song }).song : s) as Song), id = whole.returns[0]!.id;
+    const whole = addReturn(newSong()), id = whole.returns[0]!.id;
     expect(kept(setReturn(whole, id, { solo: true })).returns[0]!.solo).toBe(true);
   });
 });

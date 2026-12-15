@@ -493,7 +493,7 @@ export default function DawView() {
     cutTime: () => {
       const span: Span | undefined = loopAt ?? (clip ? { start: clip.start, bars: clip.bars } : undefined), got = span && copyTime(song, span);
       if (!span || !got) { setNote(`Choose the stretch of time first: set a loop (${MOD}+L on a clip), or select a clip.`); return; }
-      timeBoard.current = got; studio.mark(); change((x) => deleteTime(x, span));
+      timeBoard.current = got; studio.mark(); change((x) => deleteTime(x, span)); setMark(span.start);   // so pasting straight away puts it back
       setNote(`Cut ${lengthName(span.bars)} from ${placeName(span.start)}. Click where it should go, then press ${MOD}+Shift+V.`);
     },
     pasteTime: () => {

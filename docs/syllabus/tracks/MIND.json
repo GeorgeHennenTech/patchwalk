@@ -115,7 +115,7 @@
     {
      "id": "MIND.1.07",
      "title": "Once is a lead, not a law",
-     "teaches": "A result found once needs repeating. Witek's inverted U for syncopation was not found again when the same group measured real movement in 2017, while a 2019 study with chords did find it for rhythm.",
+     "teaches": "A result found once needs repeating. The inverted U for rhythm was found again with chords in 2019 and with nine short rhythms in 2022, but not in a 2017 study of real movement. Ask what was repeated, and with what music.",
      "does": "read",
      "requires": [
       "MIND.1.06"
@@ -123,9 +123,10 @@
      "sources": [
       "Senn et al 2018, 'Introduction', pp. 2-3",
       "Matthews et al. 2019, PLOS ONE, 'Results'",
-      "Ingendoh et al. 2023, PLOS ONE, 'Results; Discussion; Conclusion'"
+      "Ingendoh et al. 2023, PLOS ONE, 'Results; Discussion; Conclusion'",
+      "Stupacher et al. 2022, PLOS ONE, abstract (full text not read)"
      ],
-     "status": "sourced",
+     "status": "partly",
      "interaction": "C-READ + C-QUIZ: mark each of four findings as 'found once', 'repeated' or 'repeated with mixed results'; code checks each mark.",
      "minutes": 10
     },
@@ -193,13 +194,14 @@
     {
      "id": "MIND.2.02",
      "title": "Uncertainty and surprise in chords",
-     "teaches": "In one study, chords from Billboard songs were scored for how uncertain the listener should be and how surprising each chord was. Ratings were highest for surprising chords in a predictable context, or expected chords in an unclear one.",
+     "teaches": "In one study, chords from Billboard songs were rated highest when surprising in a predictable context, or expected in an unclear one. A separate study of 43 people, then 27 more, also found the middle ground of predictability liked best.",
      "does": "read",
      "requires": [
       "MIND.2.01"
      ],
      "sources": [
-      "Cheung et al. 2019, Current Biology, abstract (full text not read)"
+      "Cheung et al. 2019, Current Biology, abstract (full text not read)",
+      "Gold et al. 2019, Journal of Neuroscience, abstract (full text not read)"
      ],
      "status": "partly",
      "interaction": "C-READ + chart: a code-drawn grid of uncertainty against surprise with the two high-pleasure corners marked; C-QUIZ asks which corner a described chord falls in.",
@@ -254,7 +256,7 @@
     {
      "id": "MIND.2.06",
      "title": "Builds and drops as expectation",
-     "teaches": "A build sets up an expected return of the groove. Read the drop through the studies above, and note that no study here tested a dance-music drop directly.",
+     "teaches": "24 people heard four dance tracks with a breakdown, build and drop, and one without. Skin conductance (a sign of body arousal) rose more at the drop than in the rest of the break. A small lab study: it shows a response, not a recipe.",
      "does": "read",
      "requires": [
       "MIND.2.05",
@@ -262,7 +264,8 @@
      ],
      "sources": [
       "Salimpoor et al. 2011, Nature Neuroscience, 'Discussion'",
-      "Cheung et al. 2019, Current Biology, abstract (full text not read)"
+      "Cheung et al. 2019, Current Biology, abstract (full text not read)",
+      "Solberg and Dibben 2019, Music Perception, abstract (full text not read)"
      ],
      "status": "partly",
      "interaction": "C-ARRANGE + C-QUIZ: on a drawn energy curve, mark where expectation should peak and where it resolves; code checks your marks against the build's sections, not against any brain data.",
@@ -277,7 +280,8 @@
       "MIND.2.06"
      ],
      "sources": [
-      "Salimpoor et al. 2011, Nature Neuroscience, 'Discussion'"
+      "Salimpoor et al. 2011, Nature Neuroscience, 'Discussion'",
+      "Solberg and Dibben 2019, Music Perception, abstract (full text not read)"
      ],
      "status": "partly",
      "interaction": "C-ARRANGE: click your expected drop point on three hidden builds; code reports how many beats early or late you were and logs your rating of the real drop.",
@@ -425,7 +429,7 @@
     {
      "id": "MIND.3.06",
      "title": "Where the inverted U did not show",
-     "teaches": "Across 248 real pop and funk drum patterns rated by 665 people, syncopation went with slightly higher groove ratings in a straight line, not a U. A 2017 movement study did not find the U either. Treat the U as possible, not settled.",
+     "teaches": "Across 248 real pop and funk drum patterns rated by 665 people, syncopation went with slightly higher groove in a straight line, not a U. The U has been repeated with short test rhythms. It may depend on the music used.",
      "does": "read",
      "requires": [
       "MIND.3.04",
@@ -433,9 +437,10 @@
      ],
      "sources": [
       "Senn et al 2018, 'Introduction', pp. 2-3",
-      "Senn et al 2018, 'Syncopation and event density', p. 21"
+      "Senn et al 2018, 'Syncopation and event density', p. 21",
+      "Stupacher et al. 2022, PLOS ONE, abstract (full text not read)"
      ],
-     "status": "sourced",
+     "status": "partly",
      "interaction": "C-QUIZ + chart: compare the straight line and the U drawn from the two papers; code checks you can say which study found which.",
      "minutes": 10
     },
@@ -459,7 +464,7 @@
     {
      "id": "MIND.3.08",
      "title": "Microtiming: not needed, not harmful",
-     "teaches": "160 listeners rated swing and funk performances with timing deviations scaled from none to exaggerated. Fully quantized and as-played were rated equally high; only exaggerated timing lowered groove.",
+     "teaches": "160 listeners rated swing and funk with timing deviations from none to exaggerated. Quantized and as-played rated equally high. A later paper found listeners disliked irregular timing within the drums, while shifting bass against drums had no effect.",
      "does": "read",
      "requires": [
       "MIND.3.01",
@@ -467,9 +472,10 @@
      ],
      "sources": [
       "Senn et al 2016, 'Abstract; Introduction', p. 1",
-      "Senn et al 2016, 'Results', pp. 8-10"
+      "Senn et al 2016, 'Results', pp. 8-10",
+      "Senn et al. 2017, Frontiers in Psychology, abstract (full text not read)"
      ],
-     "status": "sourced",
+     "status": "partly",
      "interaction": "C-GRID: hear one groove quantized, as played and exaggerated; rate each, then see the study's pattern; code logs your ratings.",
      "minutes": 10
     },
@@ -654,8 +660,8 @@
     },
     {
      "id": "MIND.4.08",
-     "title": "Tight low, loose top",
-     "teaches": "Apply the timing study: keep kick and bass tight to the grid and let hats and percussion move, then judge by ear whether the beat holds. The study suggests the idea; it did not test a full mix.",
+     "title": "Tight low, loose top: try it",
+     "teaches": "Two studies point different ways: low notes held the beat best in one, but listeners in another disliked irregular timing within the drums. Make a tight version and a loose-top version, then judge by ear. Neither study tested a full mix.",
      "does": "lab",
      "requires": [
       "MIND.4.02",
@@ -663,9 +669,10 @@
      ],
      "sources": [
       "Hove et al 2014, discussion, pp. 1, 3",
-      "Senn et al 2016, 'Results', pp. 8-10"
+      "Senn et al 2016, 'Results', pp. 8-10",
+      "Senn et al. 2017, Frontiers in Psychology, abstract (full text not read)"
      ],
-     "status": "sourced",
+     "status": "partly",
      "interaction": "C-GRID: nudge low and high parts separately and rate how steady the beat feels; code logs the offsets in ms and your ratings.",
      "minutes": 10
     },
@@ -934,7 +941,7 @@
     {
      "id": "MIND.6.07",
      "title": "'Music is a dopamine hit': check the claim",
-     "teaches": "The study shows dopamine release in 8 chill-prone listeners to their own favourite music. It does not show that any track releases dopamine in any listener, or that a production trick does.",
+     "teaches": "Salimpoor measured dopamine release in 8 chill-prone people. In a 2019 drug trial, 27 people enjoyed music more on a drug that raises dopamine and less on one that blocks it. That shows dopamine plays a part, not that a track or trick gives a 'hit'.",
      "does": "quiz",
      "requires": [
       "MIND.6.04",
@@ -943,9 +950,10 @@
      "sources": [
       "Salimpoor et al. 2011, Nature Neuroscience, 'Online Methods'",
       "Salimpoor et al. 2011, Nature Neuroscience, 'Results'",
-      "Cheung et al. 2019, Current Biology, abstract (full text not read)"
+      "Cheung et al. 2019, Current Biology, abstract (full text not read)",
+      "Ferreri et al. 2019, PNAS, abstract (full text not read)"
      ],
-     "status": "sourced",
+     "status": "partly",
      "interaction": "C-QUIZ: rate six popular claims as supported, partly supported or not supported by the study; code checks each and gives the reason.",
      "minutes": 5
     },
@@ -1556,7 +1564,8 @@
      ],
      "sources": [
       "Salimpoor et al. 2011, Nature Neuroscience, 'Discussion'",
-      "Cheung et al. 2019, Current Biology, abstract (full text not read)"
+      "Cheung et al. 2019, Current Biology, abstract (full text not read)",
+      "Solberg and Dibben 2019, Music Perception, abstract (full text not read)"
      ],
      "status": "partly",
      "interaction": "C-PROJECT + C-ARRANGE: code checks bar counts, section positions and that both versions are loudness-matched; you and up to five listeners rate both blind.",
@@ -1600,7 +1609,7 @@
     {
      "id": "MIND.11.04",
      "title": "Tight low, loose top in a break",
-     "teaches": "In a breakbeat track, keep kick and bass on the grid and let ghost snares, hats and percussion move by a few milliseconds. Compare with everything quantized and everything loose.",
+     "teaches": "In a breakbeat track, compare three versions: all quantized, kick and bass tight with loose hats and ghost snares, and everything loose. Studies disagree on whether loose drums help, so treat this as a test, not a rule.",
      "does": "project",
      "requires": [
       "MIND.4.08",
@@ -1608,9 +1617,10 @@
      ],
      "sources": [
       "Hove et al 2014, discussion, pp. 1, 3",
-      "Senn et al 2016, 'Results', pp. 8-10"
+      "Senn et al 2016, 'Results', pp. 8-10",
+      "Senn et al. 2017, Frontiers in Psychology, abstract (full text not read)"
      ],
-     "status": "sourced",
+     "status": "partly",
      "interaction": "C-PROJECT + C-GRID: code measures timing offsets per part in ms; you rate the three versions blind.",
      "minutes": 60
     },
@@ -1700,8 +1710,8 @@
   "Cameron et al. 2022 is cited from the authors' PsyArXiv preprint (osf.io/qrgzt), not the journal page; numbers should be checked against the Current Biology version.",
   "Salimpoor et al. 2011 is read from the authors' copy; section names are given because the copy has no page numbers in the text layer.",
   "Butler 2001 is a music-theory analysis, not a listening experiment; lessons say so. Margulis 2013 is an argument paper, not an experiment.",
-  "Not covered for lack of an open text: Janata et al. 2012 (groove and sensorimotor coupling) and Matthews et al. 2020 (groove in the brain, fMRI). Both would strengthen the groove unit.",
-  "None of the open papers addresses a dance-music drop directly; the drop lessons apply findings from chord and chill studies and say so.",
-  "The six new papers most used here (Matthews 2019, Arnal 2015, Mori and Iwanaga 2017, Eerola et al. 2013, Liikkanen and Jakubowski 2020, Ingendoh et al. 2023) are open access but not yet in library/; adding them would let other tracks cite them with page numbers."
+  "The six new papers most used here (Matthews 2019, Arnal 2015, Mori and Iwanaga 2017, Eerola et al. 2013, Liikkanen and Jakubowski 2020, Ingendoh et al. 2023) are open access but not yet in library/; adding them would let other tracks cite them with page numbers.",
+  "Added 15 Dec 2026 from abstracts only: Solberg and Dibben 2019 (the dance-music drop), Senn et al. 2017 (microtiming), Gold et al. 2019 (predictability), Ferreri et al. 2019 (dopamine), Stupacher et al. 2022 (inverted U). All have free full texts; read them to raise these lessons to 'sourced'.",
+  "Free copies are reported for Janata et al. 2012 and Matthews et al. 2020 (groove) and de Fleurian and Pearce 2021 (a review of 167 chills reports, which would source the chills-triggers lesson). Not read yet. See READING_LIST.md."
  ]
 }

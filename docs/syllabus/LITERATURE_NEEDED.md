@@ -81,3 +81,4 @@ Some older To-Do entries list books that are now here: Everest and Pohlmann, Far
 - Huron, *Sweet Anticipation* (MIT 2006): get first; expectation and the drop.
 - Margulis, *On Repeat* (OUP 2014); Levitin, *This Is Your Brain on Music* (2006); Koelsch, *Brain and Music* (2012); *Oxford Handbook of Music Psychology*, 2nd ed.
 - Full texts (only abstracts read): Cheung et al. 2019 (Current Biology), Janata et al. 2012, Matthews et al. 2020, Garcia-Argibay et al. 2019.
+- Added 15 Dec 2026: Tan, Pfordresher and Harré, *Psychology of Music: From Sound to Significance* (best single textbook); Juslin, *Musical Emotions Explained*; Zatorre, *From Perception to Pleasure*; Snyder, *Music and Memory*. Free papers are in READING_LIST.md.

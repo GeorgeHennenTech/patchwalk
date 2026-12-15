@@ -35,6 +35,20 @@ Each item was checked against a publisher, library or repository record. "Free" 
 - Ingendoh et al. 2023, *PLOS ONE*, systematic review of binaural beats (inconclusive). Free: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10198548/ ; for balance, Garcia-Argibay et al. 2019 meta-analysis
 - 432 Hz: no peer-reviewed debunk found
 
+### Added 15 Dec 2026 (research pass; a helper confirmed each exists, full texts mostly not read yet)
+Read first, in this order:
+- Solberg and Dibben 2019, *Music Perception* 36(4): the break, build and drop in dance music. Free: https://eprints.whiterose.ac.uk/145911/
+- de Fleurian and Pearce 2021, *Psychological Bulletin* 147(9): review of 167 chills reports. Free: https://qmro.qmul.ac.uk/xmlui/handle/123456789/75159
+- Ferreri et al. 2019, *PNAS* 116(9): dopamine drugs and musical pleasure. Free: PMC6397525
+- Senn et al. 2017, *Frontiers in Psychology* 8:1709: microtiming. Free: PMC5643849
+- Gold et al. 2019, *J. Neuroscience* 39(47): predictability and liking. Free: PMC6867811
+- Stupacher et al. 2022, *PLOS ONE* 17(5): the inverted U again. Free: PMC9119456
+- Solberg and Jensenius 2019, *Musicae Scientiae* 23(1): dancers moving around a drop. Free preprint: https://duo.uio.no/handle/10852/59846
+- Matthews et al. 2020, *NeuroImage* 214 (reported free) and Janata et al. 2012, *J. Exp. Psych: General* 141(1): groove
+- Hove et al. 2020, *J. Exp. Psych: General* 149(6): feeling the bass through the body. Paywalled.
+Also useful: Van Dyck et al. 2013 (bass drum level and dancing), Wesolowski and Hofmann 2016 (groove in EDM, PMC5087899), Burger et al. 2013 (motion capture, PMC3624091), Dean et al. 2011 (loudness and arousal, PMC3080387), McDermott et al. 2010 (consonance, PMC2885564), Jakubowski et al. 2017 (earworms), Sala and Gobet 2020 (music lessons and IQ, PMC7683441), Cheah et al. 2022 (background music and focus), Turrell et al. 2025 (tension through EDM builds, https://kar.kent.ac.uk/106400).
+Books: Tan, Pfordresher and Harré, *Psychology of Music* (best single textbook); Juslin, *Musical Emotions Explained* (2019); Zatorre, *From Perception to Pleasure*; Snyder, *Music and Memory* (2000); London, *Hearing in Time* (2012); Jasen, *Low End Theory* (2016; bass culture, not experiments).
+
 ## DSP (fills DSP)
 - Reiss and McPherson, *Audio Effects* (CRC 2014). (get first)
 - Julius O. Smith's four free books: https://ccrma.stanford.edu/~jos/

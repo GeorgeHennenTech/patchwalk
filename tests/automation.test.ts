@@ -46,7 +46,7 @@ describe("automation", () => {
     expect(addLane(lanes, track)).toBe(lanes);                                                          // nothing left to automate on a track with no effects
     expect(retargetLane(lanes, 1, "level")).toBe(lanes);                                                // two lanes cannot move the same setting
     expect(removeLane(lanes, 0).map((l) => l.target)).toEqual(["pan"]);
-    let many = [] as typeof lanes; const fx = { devices: setDeviceParam(addDevice([], "eq8"), "d1", "b1gain", 3) }; for (let i = 0; i < 9; i++) many = addLane(many, fx); expect(many).toHaveLength(MAX_LANES);
+    let many = [] as typeof lanes; const fx = { devices: setDeviceParam(addDevice([], "eq8"), "d1", "b1gain", 3) }; for (let i = 0; i < MAX_LANES + 5; i++) many = addLane(many, fx); expect(many).toHaveLength(MAX_LANES);
   });
   it("is kept with the song and made safe", () => {
     const song = setAuto(newSong(), "t1", [{ target: "pan", points: [{ at: 4, v: 0.25 }, { at: 60, v: 1 }] }]);

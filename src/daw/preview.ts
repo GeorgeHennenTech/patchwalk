@@ -22,3 +22,14 @@ export function previewSong(h: Hearable, pads?: Pad[], patch?: SynthState): Song
   for (const at of [0, long]) { const made = placePart(s, only.id, h.kind, h.clips, at); if ("why" in made) return at === 0 ? undefined : { ...s, bars: long }; s = made.song; }
   return { ...s, bars: 2 * long };
 }
+
+/** Every pad of a rack struck once, in order, an eighth note apart. */
+export function rackSong(pads: Pad[]): Song | undefined {
+  if (!pads.length) return undefined;
+  const base = newSong("Preview"), drums = base.tracks.find((t) => t.kind === "drums")!, bars = Math.max(1, Math.ceil((pads.length * 2) / 16));
+  const only = { ...drums, pads: pads.map((p) => ({ ...p, mute: false, solo: false })), clips: [] } as Track;
+  const made = placePart({ ...base, swing: 0, tracks: [only] }, only.id, "drums", [{ at: 0, bars, rows: pads.map((_, i) => Array.from({ length: bars * 16 }, (_x, n) => (n === i * 2 ? 2 : 0))) }], 0);
+  return "why" in made ? undefined : { ...made.song, bars };
+}
+/** The opening of a saved song: its first eight bars, or all of it when it is shorter. */
+export const songOpening = (s: Song): Song => ({ ...s, bars: Math.min(s.bars, 8) });

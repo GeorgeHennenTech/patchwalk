@@ -5,7 +5,7 @@
 // notes, click a note to remove it. Every MIDI note is there (C-2 to G8; note 60 is C3, as in Ableton).
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { STEPS_PER_BAR } from "../../daw/drums";
-import { MIN_NOTE, snapStep, inKey, noteKey, setChance, setVelocity, shiftNotes, stretchNotes, type NoteEv, type SynthClip } from "../../daw/song";
+import { MIN_NOTE, snapStep, inKey, noteKey, lineVelocity, setChance, setVelocity, shiftNotes, stretchNotes, type NoteEv, type SynthClip } from "../../daw/song";
 
 const TOP = 127, BOTTOM = 0, ROW = 15, COL = 26, LANE = 58;
 const NAMES = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"];
@@ -74,8 +74,11 @@ export function PianoRoll({ clip, onNotes, onHear, step, sel, onSel, draw, scale
   const lastVel = useRef(100);
   // the lane under the notes shows loudness or chance: chance is how often a note plays, 100% being always
   const [laneOf, setLaneOf] = useState<"vel" | "chance">("vel");
+  // Shift and drag: a straight line of velocities from where the drag began (a ramp), redrawn from the notes as they were
+  const ramp = useRef<{ at: number; v: number; was: NoteEv[] } | undefined>(undefined);
   const setLane = (e: { clientX: number; clientY: number }) => {
     const r = lane.current!.getBoundingClientRect(), pos = (e.clientX - r.left) / COL, part = Math.min(1, Math.max(0, 1 - (e.clientY - r.top - 4) / (LANE - 8))), v = Math.round(127 * Math.max(0.008, part));
+    if (ramp.current) { onNotes(lineVelocity(ramp.current.was, sel, ramp.current, { at: pos, v })); return; }
     const here = notes.current.filter((n) => pos >= n.start - 0.15 && pos < n.start + Math.min(1, Math.max(0.35, n.length)));
     if (!here.length) return;
     const keys = here.some((n) => sel.has(noteKey(n))) ? new Set(sel) : new Set(here.map(noteKey)), next = laneOf === "chance" ? setChance(notes.current, keys, Math.round(part * 20) * 5) : setVelocity(notes.current, keys, v);
@@ -83,7 +86,7 @@ export function PianoRoll({ clip, onNotes, onHear, step, sel, onSel, draw, scale
     if (next.some((n, i) => n !== notes.current[i])) onNotes(next);
   };
   useEffect(() => {
-    const move = (e: MouseEvent) => { if (laning.current) setLane(e); }, up = () => { laning.current = false; };
+    const move = (e: MouseEvent) => { if (laning.current) setLane(e); }, up = () => { laning.current = false; ramp.current = undefined; };
     window.addEventListener("mousemove", move); window.addEventListener("mouseup", up);
     return () => { window.removeEventListener("mousemove", move); window.removeEventListener("mouseup", up); };
   });
@@ -122,8 +125,8 @@ export function PianoRoll({ clip, onNotes, onHear, step, sel, onSel, draw, scale
         </div>
       </div>
       <div className={`roll-vel ${laneOf}`} style={{ width: 52 + steps * COL, height: LANE }}>
-        <button className="roll-vel-name" onClick={() => setLaneOf(laneOf === "vel" ? "chance" : "vel")} title={laneOf === "vel" ? "How hard each note is played. Drag a stem up or down. Click here to set each note's chance of playing instead." : "How often each note plays: a full stem is every time, half a stem is about every other time round. Click here to go back to velocity."}>{laneOf === "vel" ? "Velocity" : "Chance"}</button>
-        <div className="roll-vel-area" ref={lane} style={{ width: steps * COL, backgroundSize: `${COL * 4}px 100%` }} onMouseDown={(e) => { e.preventDefault(); laning.current = true; setLane(e); }} role="group" aria-label="How hard each note is played">
+        <button className="roll-vel-name" onClick={() => setLaneOf(laneOf === "vel" ? "chance" : "vel")} title={laneOf === "vel" ? "How hard each note is played. Drag a stem up or down; hold Shift and drag across for a ramp. Click here to set each note's chance of playing instead." : "How often each note plays: a full stem is every time, half a stem is about every other time round. Click here to go back to velocity."}>{laneOf === "vel" ? "Velocity" : "Chance"}</button>
+        <div className="roll-vel-area" ref={lane} style={{ width: steps * COL, backgroundSize: `${COL * 4}px 100%` }} onMouseDown={(e) => { e.preventDefault(); laning.current = true; if (e.shiftKey && laneOf === "vel") { const r = lane.current!.getBoundingClientRect(); ramp.current = { at: (e.clientX - r.left) / COL, v: Math.round(127 * Math.min(1, Math.max(0.008, 1 - (e.clientY - r.top - 4) / (LANE - 8)))), was: notes.current }; return; } setLane(e); }} role="group" aria-label="How hard each note is played">
           {clip.notes.map((n) => <i key={noteKey(n)} className={sel.has(noteKey(n)) ? "picked" : ""} style={{ left: n.start * COL + 4, height: 4 + (LANE - 8) * (laneOf === "chance" ? (n.chance ?? 100) / 100 : n.velocity / 127) }} title={laneOf === "chance" ? `${noteName(n.note)}: plays ${n.chance ?? 100}% of the time` : `${noteName(n.note)}: ${n.velocity} of 127`} />)}
         </div>
       </div>

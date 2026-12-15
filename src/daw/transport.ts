@@ -70,18 +70,23 @@ export class Transport {
   /** Bring the audio in line with the song: a gain per track, a synth per synth track, levels, mutes and sounds. */
   /** Automation lanes switched off for now: a control was moved by hand, and it stays where it was put until the learner asks for the automation back. */
   autoOff: ReadonlySet<string> = new Set();
+  /** each strip's own way to the master, after its sends are taken */
+  private dry = new Map<string, GainNode>();
   sync(): void {
     if (!this.ctx) return;
     // while the song plays, automated settings are where their lanes put them at this moment
     const ctx = this.ctx, song = this.place >= 0 ? automate(this.read(), this.place, this.autoOff) : this.read(), on = audibleOf(song.tracks), t = ctx.currentTime;
     this.master!.gain.setTargetAtTime(masterGain(song.volume), t, 0.015);
+    // a soloed return is heard alone: the tracks still play and still send to it, but their own way to the master is shut
+    const soloed = song.returns.some((r) => r.solo);
     // every track and every return track has the same strip: input -> effects -> level -> pan -> master
-    const strips: { id: string; level: number; pan: number; devices: Device[]; heard: boolean }[] = [{ id: MASTER, level: 80, pan: 0, devices: song.masterFx ?? [], heard: true }, ...song.tracks.map((x, i) => ({ id: x.id, level: x.level, pan: x.pan, devices: x.devices, heard: on[i]! })), ...song.returns.map((x) => ({ id: x.id, level: x.level, pan: x.pan, devices: x.devices, heard: !x.mute }))];
-    for (const strip of strips) if (!this.outs.has(strip.id)) { const out = ctx.createGain(), pan = ctx.createStereoPanner(), tap = ctx.createAnalyser(); out.gain.value = 0; tap.fftSize = 1024; out.connect(pan); pan.connect(strip.id === MASTER ? this.master! : this.ins.get(MASTER)!); pan.connect(tap);   // every strip plays into the master's effects; the master's own strip (made first) plays into the master volume
+    const strips: { id: string; level: number; pan: number; devices: Device[]; heard: boolean }[] = [{ id: MASTER, level: 80, pan: 0, devices: song.masterFx ?? [], heard: true }, ...song.tracks.map((x, i) => ({ id: x.id, level: x.level, pan: x.pan, devices: x.devices, heard: on[i]! })), ...song.returns.map((x) => ({ id: x.id, level: x.level, pan: x.pan, devices: x.devices, heard: soloed ? !!x.solo : !x.mute }))];
+    for (const strip of strips) if (!this.outs.has(strip.id)) { const out = ctx.createGain(), pan = ctx.createStereoPanner(), tap = ctx.createAnalyser(); out.gain.value = 0; tap.fftSize = 1024; out.connect(pan); const dry = ctx.createGain(); pan.connect(dry); dry.connect(strip.id === MASTER ? this.master! : this.ins.get(MASTER)!); this.dry.set(strip.id, dry); pan.connect(tap);   // every strip plays into the master's effects; the master's own strip (made first) plays into the master volume
       this.outs.set(strip.id, out); this.pans.set(strip.id, pan); this.taps.set(strip.id, tap); this.ins.set(strip.id, ctx.createGain()); }
     for (const strip of strips) {
       const out = this.outs.get(strip.id)!, input = this.ins.get(strip.id)!;
       out.gain.setTargetAtTime(strip.heard ? faderGain(strip.level) : 0, t, 0.015);
+      this.dry.get(strip.id)?.gain.setTargetAtTime(soloed && song.tracks.some((x) => x.id === strip.id && !x.solo) ? 0 : 1, t, 0.015);
       this.pans.get(strip.id)?.pan.setTargetAtTime(strip.pan / 100, t, 0.015);
       // The effects: wired again only when a device is added, removed or moved, or told to listen to a different
       // track; a setting is changed in place. "~": some devices are still loading and are passed by until they are.
@@ -118,7 +123,7 @@ export class Transport {
       if (strips.some((x) => x.id === id)) continue;
       const e = this.engines.get(id);
       if (e) { e.engine.stopScheduled(); e.engine.dispose(); this.engines.delete(id); this.gates.get(id)?.disconnect(); this.gates.delete(id); }
-      out.disconnect(); this.pans.get(id)?.disconnect(); this.pans.delete(id); this.taps.delete(id); this.outs.delete(id); this.ins.get(id)?.disconnect(); this.ins.delete(id); this.chains.get(id)?.live.forEach((l) => l.dispose()); this.chains.delete(id);
+      out.disconnect(); this.pans.get(id)?.disconnect(); this.pans.delete(id); this.dry.get(id)?.disconnect(); this.dry.delete(id); this.taps.delete(id); this.outs.delete(id); this.ins.get(id)?.disconnect(); this.ins.delete(id); this.chains.get(id)?.live.forEach((l) => l.dispose()); this.chains.delete(id);
     }
   }
   /** Make sure sound can be made (call from a click or a key press). */
@@ -201,13 +206,17 @@ export class Transport {
   /** The sound files of audio clips that are playing or about to: stopped when the song stops. */
   private audio = new Set<AudioBufferSourceNode>();
   /** Play a stretch of an audio clip's sound file. */
-  private playAudio(e: { track: string; sample: string; offset: number; seconds: number; rate: number; gain: number }, at: number): void {
-    const ctx = this.ctx!, buffer = this.kit!.buffer(e.sample), to = this.ins.get(e.track);
+  private playAudio(e: { track: string; sample: string; offset: number; seconds: number; rate: number; gain: number; reverse?: boolean; fade?: [number, number][] }, at: number): void {
+    const ctx = this.ctx!, buffer = e.reverse ? this.kit!.reversed(e.sample) : this.kit!.buffer(e.sample), to = this.ins.get(e.track);
     if (!buffer || !to || e.offset >= buffer.duration) return;
     const src = ctx.createBufferSource(), g = ctx.createGain(), start = Math.max(at, ctx.currentTime), end = start + e.seconds, edge = Math.min(0.004, e.seconds / 4);
     src.buffer = buffer; src.playbackRate.value = e.rate;
     // a few milliseconds of fade at each end, so a cut in the middle of a sound does not click
-    g.gain.setValueAtTime(e.offset > 0.001 ? 0 : e.gain, start); g.gain.linearRampToValueAtTime(e.gain, start + edge); g.gain.setValueAtTime(e.gain, end - edge); g.gain.linearRampToValueAtTime(0, end);
+    const line = e.fade ?? [[0, 1], [e.seconds, 1]] as [number, number][];
+    const level = (x: number) => { const n = line.findIndex((p) => p[0] >= x); if (n <= 0) return e.gain * line[n < 0 ? line.length - 1 : 0]![1]; const [x0, v0] = line[n - 1]!, [x1, v1] = line[n]!; return e.gain * (v0 + ((v1 - v0) * (x - x0)) / Math.max(1e-9, x1 - x0)); };
+    g.gain.setValueAtTime(e.offset > 0.001 ? 0 : level(0), start); g.gain.linearRampToValueAtTime(level(edge), start + edge);
+    for (const [x] of line) if (x > edge && x < e.seconds - edge) g.gain.linearRampToValueAtTime(level(x), start + x);
+    g.gain.linearRampToValueAtTime(level(e.seconds - edge), end - edge); g.gain.linearRampToValueAtTime(0, end);
     src.connect(g).connect(to); src.start(start, e.offset); src.stop(end + 0.01);
     this.audio.add(src); src.onended = () => { this.audio.delete(src); g.disconnect(); };
   }

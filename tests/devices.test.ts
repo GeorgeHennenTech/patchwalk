@@ -22,7 +22,7 @@ describe("a track's chain of effects", () => {
     expect(chainShape(moveDevice(chain, "d1", 1))).not.toBe(shape);       // a move does
     expect(moveDevice(chain, "d1", -1)).toBe(chain);
     expect(removeDevice(chain, "d1").map((d) => d.id)).toEqual(["d2"]);
-    for (let i = 0; i < 12; i++) chain = addDevice(chain, "utility");
+    for (let i = 0; i < MAX_DEVICES + 4; i++) chain = addDevice(chain, "utility");
     expect(chain).toHaveLength(MAX_DEVICES);
     expect(new Set(chain.map((d) => d.id)).size).toBe(MAX_DEVICES);
   });

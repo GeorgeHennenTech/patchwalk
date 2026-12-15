@@ -2,7 +2,7 @@
 // duplicate time. A stretch of the song is cut out or pushed along, and everything in it goes with it:
 // clips (cut where the stretch begins and ends), automation, and named places. Plain data; no sound.
 import { SONG_BARS, snapBar, splitClip, type Clip, type Song, type Track } from "./song";
-import { valueAt, type AutoLane } from "./automation";
+import { MAX_LANES, MAX_POINTS, valueAt, type AutoLane } from "./automation";
 import { freeId } from "./drums";
 
 const S = 16; // steps in a bar
@@ -40,6 +40,14 @@ const withLanes = (s: Song, f: (l: AutoLane[] | undefined) => AutoLane[] | undef
 const lengthFor = (bars: number): number | undefined => SONG_BARS.find((b) => b >= bars - 1e-9);
 const lastEnd = (s: Song) => Math.max(0, ...s.tracks.flatMap((t) => t.clips.map((c) => c.start + c.bars)));
 
+const noRoom = `There is no room: a song is ${SONG_BARS.at(-1)} bars at most, and the clips would run past its end.`;
+/** The song made long enough for `n` more bars put in at `at`, or undefined when no length is. */
+function roomFor(s: Song, at: number, n: number): Song | undefined {
+  const later = s.tracks.some((t) => t.clips.some((c) => c.start + c.bars > at + 1e-9));
+  const bars = lengthFor(Math.max(s.bars, at + n, later ? lastEnd(s) + n : 0));
+  return bars === undefined ? undefined : bars === s.bars ? s : { ...s, bars };
+}
+
 /** Insert silence: `span.bars` of empty time at `span.start`; what was there and after moves later. The song grows to fit when it can. */
 export function insertTime(s: Song, span: Span): { song: Song } | { why: string } {
   const at = snapBar(span.start), n = snapBar(span.bars);
@@ -47,7 +55,7 @@ export function insertTime(s: Song, span: Span): { song: Song } | { why: string 
   let out = cutAt(s, at);
   out = { ...out, tracks: out.tracks.map((t) => ({ ...t, clips: t.clips.map((c) => (c.start >= at - 1e-9 ? { ...c, start: c.start + n } : c)) }) as Track) };
   const bars = lengthFor(Math.max(s.bars, lastEnd(out)));
-  if (bars === undefined) return { why: `There is no room: a song is ${SONG_BARS.at(-1)} bars at most, and the clips would run past its end.` };
+  if (bars === undefined) return { why: noRoom };
   out = withLanes({ ...out, bars }, (l) => shiftLanes(l, at * S, n * S, bars * S));
   if (out.markers) out = { ...out, markers: out.markers.map((m) => (m.bar >= at ? { ...m, bar: m.bar + n } : m)).filter((m) => m.bar < bars) };
   return { song: out };
@@ -68,7 +76,9 @@ export function deleteTime(s: Song, span: Span): Song {
 export function duplicateTime(s: Song, span: Span): { song: Song } | { why: string } {
   const at = snapBar(span.start), n = Math.min(snapBar(span.bars), s.bars - at);
   if (n <= 0 || at < 0) return { why: "Choose a stretch of the song first." };
-  const edged = cutAt(cutAt(s, at), at + n);
+  const room = roomFor(s, at + n, n);
+  if (!room) return { why: noRoom };
+  const edged = cutAt(cutAt(room, at), at + n);
   const made = insertTime(edged, { start: at + n, bars: n });
   if ("why" in made) return made;
   let out = made.song;
@@ -90,4 +100,54 @@ export function duplicateTime(s: Song, span: Span): { song: Song } | { why: stri
 export function resizeLoop(loop: Span, songBars: number, factor: 0.5 | 2): Span {
   const bars = Math.min(Math.max(0.25, snapBar(loop.bars * factor)), songBars - loop.start);
   return { start: loop.start, bars: bars > 0 ? bars : loop.bars };
+}
+
+/** A stretch of time taken out of a song: what each track played and how its automation moved, counted from the stretch's start. */
+export interface TimeCopy { bars: number; clips: Record<string, Clip[]>; /** by track or return id, or "master" */ lanes: Record<string, AutoLane[]> }
+
+/** What the stretch holds, for pasting later. */
+export function copyTime(s: Song, span: Span): TimeCopy | undefined {
+  const at = snapBar(span.start), n = Math.min(snapBar(span.bars), s.bars - at);
+  if (n <= 0 || at < 0) return undefined;
+  const cut = cutAt(cutAt(s, at), at + n), clips: TimeCopy["clips"] = {}, lanes: TimeCopy["lanes"] = {};
+  const take = (id: string, from: AutoLane[] | undefined) => {
+    const got = (from ?? []).map((l) => ({ ...l, points: l.points.filter((p) => p.at >= at * S && p.at < (at + n) * S).map((p) => ({ ...p, at: p.at - at * S })) })).filter((l) => l.points.length);
+    if (got.length) lanes[id] = got;
+  };
+  for (const t of cut.tracks) {
+    const inside = (t.clips as Clip[]).filter((c) => c.start >= at - 1e-9 && c.start + c.bars <= at + n + 1e-9);
+    if (inside.length) clips[t.id] = inside.map((c) => ({ ...c, start: c.start - at }));
+    take(t.id, t.auto);
+  }
+  for (const r of cut.returns) take(r.id, r.auto);
+  take("master", cut.masterAuto);
+  return { bars: n, clips, lanes };
+}
+
+/** Paste time: the stretch goes in at `bar` and what was there moves later. A track that has gone since is left out. */
+export function pasteTime(s: Song, copy: TimeCopy, bar: number): { song: Song } | { why: string } {
+  const at = snapBar(bar), room = roomFor(s, at, copy.bars);
+  if (!room) return { why: noRoom };
+  const made = insertTime(room, { start: at, bars: copy.bars });
+  if ("why" in made) return made;
+  const lay = (id: string, have: AutoLane[] | undefined): AutoLane[] | undefined => {
+    const got = copy.lanes[id]; if (!got) return have;
+    const out = [...(have ?? [])];
+    for (const l of got) {
+      const points = l.points.map((p) => ({ ...p, at: p.at + at * S })), i = out.findIndex((x) => x.target === l.target);
+      if (i >= 0) out[i] = { ...out[i]!, points: [...out[i]!.points, ...points].sort((a, b) => a.at - b.at).slice(0, MAX_POINTS) };
+      else if (out.length < MAX_LANES) out.push({ ...l, points });
+    }
+    return out;
+  };
+  const song = made.song, master = lay("master", song.masterAuto);
+  return { song: {
+    ...song,
+    tracks: song.tracks.map((t) => {
+      const ids = t.clips.map((c) => c.id), put = (copy.clips[t.id] ?? []).filter((c) => ("hits" in c ? "drums" : "notes" in c ? "synth" : "audio") === t.kind).map((c) => { const id = freeId(ids, "c"); ids.push(id); return { ...c, id, start: c.start + at }; });
+      return { ...t, clips: [...t.clips, ...put], auto: lay(t.id, t.auto) ?? [] } as Track;
+    }),
+    returns: song.returns.map((r) => { const auto = lay(r.id, r.auto); return auto ? { ...r, auto } : r; }),
+    ...(master ? { masterAuto: master } : {}),
+  } };
 }

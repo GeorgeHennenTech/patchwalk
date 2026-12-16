@@ -892,7 +892,8 @@ tr.dim td { opacity: 0.6; }
 .daw2 .auto-type { position: absolute; z-index: 5; width: 84px; padding: 1px 4px; font-size: 11.5px; background: #fff; color: #1a1a1c; border: 1px solid #ffb347; border-radius: 2px; } .daw2 .auto-type.bad { border-color: #e02a1c; box-shadow: 0 0 0 1px #e02a1c; }
 .daw2 .auto-now { position: absolute; top: 0; bottom: 0; width: 1px; background: #ffb347; pointer-events: none; }
 .daw2 .auto-back { flex: none; font-size: 11px; padding: 1px 6px; background: #f0483a; color: #fff; }
-.daw2 .tb-num.automated input { color: #ff8a7d; } .daw2 .tb-num.automated.off input { color: inherit; }
+.daw2 .tb-num.automated input { color: #b3160a; font-weight: 700; width: 68px; } .daw2 .tb-num.automated.off input { color: #555; }
+.daw2 .arr-auto .auto-target { min-width: 84px; }
 .daw2 .clip-lines { margin-top: 8px; display: grid; gap: 4px; } .daw2 .clip-lines > header { display: flex; gap: 8px; align-items: center; font-size: 12px; } .daw2 .clip-lines > header select { font-size: 11.5px; max-width: 220px; }
 .daw2 .clip-line { display: flex; gap: 8px; } .daw2 .clip-line-area { flex: 1; min-width: 0; height: 84px; position: relative; background: #232326; overflow: hidden; }
 .daw2 .clip-line-side { flex: none; width: 250px; display: flex; flex-wrap: wrap; gap: 4px 6px; align-content: center; align-items: center; font-size: 11.5px; } .daw2 .clip-line-side .auto-target { flex: 1 0 100%; } .daw2 .clip-line-side .auto-tip { text-align: left; }

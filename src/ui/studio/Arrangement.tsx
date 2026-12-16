@@ -57,7 +57,7 @@ function AutoLaneRow({ track, lane, index, steps, cols, onLanes, onMark, span, o
       </div>
       <div className="arr-side">
         <TargetSelect targets={targets} value={lane.target} taken={(track.auto ?? []).map((l) => l.target)} label={`What this lane on ${track.name} moves`} onPick={(t) => { onMark(); onLanes(retargetLane(lanes.current, index, t, targets)); }} />
-        <span className="auto-tip">{tip || (target && pts.length ? `${pts.length} point${pts.length === 1 ? "" : "s"}` : "")}</span>
+        {(!off || tip) && <span className="auto-tip">{tip || (target && pts.length ? `${pts.length} point${pts.length === 1 ? "" : "s"}` : "")}</span>}
         <ShapeSelect label={`Draw a shape on this lane of ${track.name}`} over={over.name} count={pts.length} sel={sel} onPick={pick} />
         {off && <button className="auto-back" onClick={onEnable} aria-label={`Re-enable this lane on ${track.name}`} title="Let this line move its control again. The others that are switched off stay off.">Re-enable</button>}
         <button aria-label="Remove this lane" title="Remove this lane and its points" onClick={() => { onMark(); onLanes(removeLane(lanes.current, index)); }}>×</button>

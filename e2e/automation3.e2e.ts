@@ -64,6 +64,7 @@ test("the tempo follows its line while the song plays, and Record leaves knobs a
 test("a clip has a line of its own, with its own length, and takes it along when it is duplicated", async ({ page }) => {
   const errors = watchErrors(page), daw = await open(page), lines = daw.getByRole("region", { name: "Clip automation" });
   await daw.getByRole("tab", { name: "Clip", exact: true }).click();
+  await daw.getByRole("button", { name: "Go to clip automation" }).click(); await expect(lines).toBeInViewport();
   await lines.getByLabel("Add a clip line").selectOption("pan");
   await lines.getByLabel("Length of clip line 1").selectOption("12");
   await lines.getByLabel("Draw a shape on clip line 1").selectOption("Sine");
@@ -75,7 +76,7 @@ test("a clip has a line of its own, with its own length, and takes it along when
   await expect(lines.locator(".auto-now")).toBeVisible({ timeout: 15000 });
   for (let i = 0; i < 12; i++) { seen.add(await pan.inputValue()); await page.waitForTimeout(90); }
   expect(seen.size).toBeGreaterThan(3);
-  if (process.env.SHOTS) await page.screenshot({ path: "shots/clipline.png" });
+  if (process.env.SHOTS) { await lines.scrollIntoViewIfNeeded(); await page.screenshot({ path: "shots/clipline.png" }); }
   await daw.getByRole("button", { name: "■ Stop" }).click();
   await daw.getByRole("button", { name: "Duplicate clip" }).click();
   await expect.poll(async () => (await envs()).length).toBe(2);

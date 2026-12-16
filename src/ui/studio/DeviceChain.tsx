@@ -21,7 +21,7 @@ export const ModContext = createContext<{ linked: (target: string) => boolean; n
 function Moved({ now }: { now: () => number | undefined }) {
   const dot = useRef<SVGCircleElement>(null), get = useRef(now); get.current = now;
   useEffect(() => { let raf = 0; const tick = () => { raf = requestAnimationFrame(tick); const el = dot.current, v = get.current(); if (!el) return; el.style.opacity = v === undefined ? "0" : "1"; if (v === undefined) return; const [x, y] = polar(135 + 270 * v, 16); el.setAttribute("cx", x.toFixed(2)); el.setAttribute("cy", y.toFixed(2)); }; raf = requestAnimationFrame(tick); return () => cancelAnimationFrame(raf); }, []);
-  return <circle ref={dot} r={2.8} className="knob-moved" style={{ opacity: 0 }} />;
+  return <circle ref={dot} r={4.2} className="knob-moved" style={{ opacity: 0 }} />;
 }
 /**
  * A round knob: name above, value below. Drag up and down to turn it (Shift for fine), use the mouse wheel or

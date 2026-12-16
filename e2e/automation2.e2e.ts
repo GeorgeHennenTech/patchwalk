@@ -97,3 +97,24 @@ test("an LFO, a curve and a follower move knobs while the song plays, and the kn
   await expect.poll(async () => (await first())?.mods?.length).toBe(2);
   expect(errors).toEqual([]);
 });
+
+test("an exported file carries the modulation: an LFO on the master, and a follower that hears the drums", async ({ page }) => {
+  const errors = watchErrors(page);
+  await page.goto("/");
+  await page.getByRole("tab", { name: "Studio" }).click();
+  await expect.poll(async () => page.evaluate(() => !!localStorage.getItem("patchwalk.song.v1") || !!document.querySelector(".daw2 .arr-clip"))).toBe(true);
+  const r = await page.evaluate(async () => {
+    const at = (p: string) => import(/* @vite-ignore */ p);
+    const S = await at("/src/daw/song.ts"), M = await at("/src/daw/modulate.ts"), R = await at("/src/daw/render.ts");
+    // four on the floor on the drums, two bars, nothing else
+    let song = S.addClip(S.newSong(), "t1", 0).song ?? S.addClip(S.newSong(), "t1", 0); song = { ...song, bars: 2 };
+    song.tracks[0].clips = [{ id: "c1", start: 0, bars: 1, hits: song.tracks[0].pads.map((_: unknown, i: number) => Array.from({ length: 16 }, (_x, k) => (i === 0 && k % 4 === 0 ? 2 : 0))) }];
+    const energy = async (s: unknown) => { const { wav } = await R.renderSong(s, () => undefined), ctx = new OfflineAudioContext(2, 1, 44100), d = (await ctx.decodeAudioData(wav.buffer)).getChannelData(0), part = (a: number, b: number) => { let e = 0; for (let i = Math.round(a * 44100); i < b * 44100; i++) e += d[i]! ** 2; return Math.sqrt(e); }; return [part(0.1, 0.9), part(1.1, 1.9)]; };
+    const lfo = { ...M.addMod([], "lfo")[0], shape: 4, rate: 16, links: [{ target: "level", amount: 0.5 }] }, follow = { ...M.addMod([], "follow")[0], source: "t1", gain: 12, fall: 1000, links: [{ target: "level", amount: -0.7 }] };
+    return { plain: await energy(song), lfo: await energy(S.setMods(song, "master", [lfo])), follow: await energy(S.setMods(song, "master", [follow])) };
+  });
+  expect(r.plain[0]).toBeGreaterThan(1);
+  expect(r.lfo[0]! / r.plain[0]!).toBeGreaterThan(1.05); expect(r.lfo[1]! / r.plain[1]!).toBeLessThan(0.6);
+  expect(r.follow[0]! / r.plain[0]!).toBeLessThan(0.7);
+  expect(errors).toEqual([]);
+});

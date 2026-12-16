@@ -874,7 +874,7 @@ tr.dim td { opacity: 0.6; }
 
 /* modulators: cards under the chain of effects */
 .daw2 .mods { display: flex; gap: 6px; align-items: stretch; overflow-x: auto; padding: 6px 0 2px; }
-.daw2 .mod { flex: none; width: 290px; background: var(--s1); border: 1px solid var(--line); border-top: 2px solid #c9a2ff; border-radius: 3px; padding: 4px 8px 6px; font-size: 11.5px; } .daw2 .mod.off { opacity: 0.55; } .daw2 .mod.linking { border-color: #c9a2ff; }
+.daw2 .mod { flex: none; width: 320px; background: var(--s1); border: 1px solid var(--line); border-top: 2px solid #c9a2ff; border-radius: 3px; padding: 4px 8px 6px; font-size: 11.5px; } .daw2 .mod.off { opacity: 0.55; } .daw2 .mod.linking { border-color: #c9a2ff; }
 .daw2 .mod header { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; } .daw2 .mod header b { font-size: 12px; white-space: nowrap; }
 .daw2 .mod-on { width: 13px; height: 13px; padding: 0; border-radius: 50%; border: 1px solid var(--line); background: #55555a; } .daw2 .mod-on.on { background: #c9a2ff; }
 .daw2 .mod-now { position: relative; flex: 1; height: 6px; background: #1b1b1d; border-radius: 2px; overflow: hidden; } .daw2 .mod-now span { position: absolute; top: 0; bottom: 0; width: 0; background: #c9a2ff; }
@@ -882,7 +882,7 @@ tr.dim td { opacity: 0.6; }
 .daw2 .mod-set { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; color: var(--dim); } .daw2 .mod select { font-size: 11.5px; max-width: 130px; }
 .daw2 .mod-slide { display: flex; align-items: center; gap: 5px; width: 100%; } .daw2 .mod-slide span { width: 34px; } .daw2 .mod-slide input { flex: 1; min-width: 0; } .daw2 .mod-slide b { width: 52px; text-align: right; font-weight: 600; color: var(--ink); }
 .daw2 .mod-curve { width: 100%; } .daw2 .mod-curve .auto-area { position: relative; inset: auto; height: 64px; background: #232326; border-radius: 2px; margin-bottom: 4px; }
-.daw2 .mod-links { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 3px; } .daw2 .mod-links li { display: flex; align-items: center; gap: 4px; margin: 0; } .daw2 .mod-links li > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .daw2 .mod-links input { width: 62px; accent-color: #c9a2ff; } .daw2 .mod-links b { width: 36px; text-align: right; } .daw2 .mod-links select { width: 64px; }
+.daw2 .mod-links { list-style: none; margin: 6px 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 3px; } .daw2 .mod-links li { display: flex; min-width: 0; align-items: center; gap: 4px; margin: 0; } .daw2 .mod-links li > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .daw2 .mod-links input { width: 62px; accent-color: #c9a2ff; } .daw2 .mod-links b { width: 36px; text-align: right; } .daw2 .mod-links select { width: 84px; flex: none; } .daw2 .mod-links button { flex: none; }
 .daw2 .mod-add { display: flex; gap: 5px; margin-top: 6px; } .daw2 .mod-add button { font-size: 11.5px; } .daw2 .mod-add button.on { background: #c9a2ff; color: #1b1b1d; }
 .daw2 .mod-new { display: flex; flex-wrap: wrap; align-items: center; align-content: center; gap: 6px; padding: 2px 6px; font-size: 12px; color: var(--dim); } .daw2 .mod-new button { font-size: 11.5px; }
 .chain .knob-mod { display: inline-block; width: 6px; height: 6px; margin-left: 3px; border-radius: 50%; background: #8a4fd6; vertical-align: middle; } .chain .knob-moved { fill: #8a4fd6; stroke: #fff; stroke-width: 0.8; pointer-events: none; }

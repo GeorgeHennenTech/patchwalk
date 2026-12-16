@@ -801,4 +801,6 @@ Live: 44 built-in presets in eight folders (Acid, Sub, Reese, Wobble, Talking an
 Studio quick wins round 2 built (docs/ABLETON_GAPS.md 1b). Automation compared with Live and ranked (1c), not built. Ten MIND lessons updated from five newer studies, read as abstracts.
 
 ## 16 Dec 2026
-Automation upgrades 1 to 5 of docs/ABLETON_GAPS.md 1c are built, except joining a ramp to its neighbours. A pass of recording is a `Take` (`recordMoves`, `followTake`, `finishTake` in `src/daw/automation.ts`); it lasts from pressing a control to letting go. Bitwig's 5.3 manual was studied: docs/BITWIG_STUDY.md. Next: section copy and stretch in a lane, then modulators on any knob. Rule tests pass in CI; nobody has listened to a new export yet.
+Automation upgrades 1 to 5 of docs/ABLETON_GAPS.md 1c are built, except joining a ramp to its neighbours. A pass of recording is a `Take` (`recordMoves`, `followTake`, `finishTake` in `src/daw/automation.ts`); it lasts from pressing a control to letting go. Bitwig's 5.3 manual was studied: docs/BITWIG_STUDY.md. Rule tests pass in CI; nobody has listened to a new export yet.
+
+Later the same day, the second half: part of a lane can be selected and worked on, and modulators move any knob. `LineArea.tsx` is the one line editor (lanes and modulator curves); `lineedit.ts` holds its commands; `src/daw/modulate.ts` is the engine; `ModRack.tsx` is the panel under each chain. Modulators run only while the song plays, in exports too. Next in automation: ABLETON_GAPS.md 1c items 5, 6, 9 to 12.

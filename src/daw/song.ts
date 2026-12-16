@@ -6,6 +6,7 @@ import { clean } from "../synth/patches";
 import { addDevice, tidyDevices, type Device } from "./devices";
 import { applyNoteFx, type FxNote } from "./notefx";
 import { carryAuto, tidyAuto, type AutoLane } from "./automation";
+import { tidyMods, type Mod } from "./modulate";
 import { tidySampler, type SamplerSet } from "./sampler";
 import { SLICE_COUNTS, slicePads, BPM_MAX, BPM_MIN, STEPS_PER_BAR, STRENGTH, SWING_MAX, audibleOf, defaultPads, freeId, stepSeconds, stepTime, tidyPads, tidySteps, type Hit, type Lane, type Pad, type Pattern } from "./drums";
 
@@ -15,12 +16,12 @@ export interface NoteEv { /** MIDI note number */ note: number; /** steps from t
 interface ClipBase { id: string; /** the bar it starts on, counting from 0 */ start: number; bars: number; /** switched off: it stays on the grid and makes no sound */ off?: boolean; /** its own name, shown on the clip (else the track's) */ name?: string; /** a colour from COLORS (else the track's) */ color?: number }
 export interface DrumClip extends ClipBase { /** for each pad's id, its row of steps */ hits: Record<string, Hit[]>; /** steps in a bar when it is not 16: 12 (three to a beat) or 24 (six to a beat) */ grid?: 12 | 24 }
 export interface SynthClip extends ClipBase { notes: NoteEv[] }
-interface TrackBase { id: string; name: string; /** a colour from COLORS, used by its clips that have none of their own */ color?: number; /** 0 to 100 */ level: number; /** -100 (left) to 100 (right) */ pan: number; mute: boolean; solo: boolean; /** the effects after the instrument, in order */ devices: Device[]; /** automation: lines along the song that move this track's settings as it plays */ auto: AutoLane[]; /** how much of this track is sent to each return track, by the return's id: 0 to 100 */ sends?: Record<string, number> }
+interface TrackBase { id: string; name: string; /** a colour from COLORS, used by its clips that have none of their own */ color?: number; /** 0 to 100 */ level: number; /** -100 (left) to 100 (right) */ pan: number; mute: boolean; solo: boolean; /** the effects after the instrument, in order */ devices: Device[]; /** automation: lines along the song that move this track's settings as it plays */ auto: AutoLane[]; /** how much of this track is sent to each return track, by the return's id: 0 to 100 */ sends?: Record<string, number>; /** modulators: what moves this track's knobs by itself while the song plays */ mods?: Mod[] }
 /**
  * A return track: it has no clips and no instrument. Tracks send some of their sound to it (after their own
  * level and pan), it runs that through its effects, and the result joins the song. One reverb can then serve every track.
  */
-export interface ReturnTrack { id: string; name: string; level: number; pan: number; mute: boolean; /** heard alone: the tracks' own sound is silenced, what they send here is not */ solo?: boolean; devices: Device[]; /** automation of its level, pan and effects */ auto?: AutoLane[] }
+export interface ReturnTrack { id: string; name: string; level: number; pan: number; mute: boolean; /** heard alone: the tracks' own sound is silenced, what they send here is not */ solo?: boolean; devices: Device[]; /** automation of its level, pan and effects */ auto?: AutoLane[]; mods?: Mod[] }
 export const MAX_RETURNS = 2, RETURN_IDS = ["ra", "rb"] as const;
 /** A send's 0-to-100 as a gain: 100 sends the track at its full level, 50 a quarter of that (12 dB less). Our own choice of curve. */
 export const sendGain = (v: number) => (clamp(v, 0, 100) / 100) ** 2;
@@ -54,7 +55,7 @@ export const audioRate = (c: Pick<AudioClip, "seconds" | "tune" | "beats">, bpm:
 /** How many bars an audio clip's file lasts from its offset at the song's tempo. */
 export const audioBars = (c: Pick<AudioClip, "seconds" | "tune" | "beats" | "offset">, bpm: number): number => (Math.max(0, c.seconds - c.offset) / audioRate(c, bpm)) / ((240) / bpm);
 export const AUDIO_GAIN = { min: -24, max: 12 } as const, AUDIO_TUNE = 24;
-export interface Song { name: string; bpm: number; swing: number; /** length in bars */ bars: number; tracks: Track[]; /** the master volume, 0 to 100 */ volume: number; /** return tracks: A, then B */ returns: ReturnTrack[]; /** effects on everything, just before the master volume */ masterFx?: Device[]; /** the key the song is in: the piano roll lights these notes' rows */ scale?: { root: number; name: string }; /** named places along the song (intro, drop, break), by the bar they sit on */ markers?: { bar: number; name: string }[]; /** automation of the master volume and the master's effects */ masterAuto?: AutoLane[]; /** when true, a clip that is moved leaves its automation where it was */ lockAuto?: boolean }
+export interface Song { name: string; bpm: number; swing: number; /** length in bars */ bars: number; tracks: Track[]; /** the master volume, 0 to 100 */ volume: number; /** return tracks: A, then B */ returns: ReturnTrack[]; /** effects on everything, just before the master volume */ masterFx?: Device[]; /** the key the song is in: the piano roll lights these notes' rows */ scale?: { root: number; name: string }; /** named places along the song (intro, drop, break), by the bar they sit on */ markers?: { bar: number; name: string }[]; /** automation of the master volume and the master's effects */ masterAuto?: AutoLane[]; /** modulators of the master */ masterMods?: Mod[]; /** when true, a clip that is moved leaves its automation where it was */ lockAuto?: boolean }
 export const MASTER_START = 85;
 /** The master volume as a gain: its starting place is a little under full, to leave room when tracks add up. */
 export const masterGain = (volume: number) => 0.9 * (clamp(volume, 0, 100) / MASTER_START);
@@ -517,6 +518,7 @@ export function setClipLook(s: Song, trackId: string, clipIds: string[], look: {
   }) } as Track) };
 }
 
+const withMods = (g: unknown): { mods?: Mod[] } => { const mods = tidyMods((g as { mods?: unknown }).mods); return mods.length ? { mods } : {}; };
 export function tidySong(raw: unknown): Song | undefined {
   if (!raw || typeof raw !== "object") return undefined;
   const r = raw as Partial<Song>;
@@ -525,11 +527,12 @@ export function tidySong(raw: unknown): Song | undefined {
   const song: Song = { name: typeof r.name === "string" ? r.name.slice(0, 40) : "Song", bpm: clamp(Math.round(Number(r.bpm) || 120), BPM_MIN, BPM_MAX), swing: clamp(Math.round(Number(r.swing) || 0), 0, SWING_MAX), bars, tracks: [], returns: [], volume: r.volume === undefined ? MASTER_START : clamp(Math.round(Number(r.volume) || 0), 0, 100) };
   for (const g of Array.isArray(r.returns) ? r.returns : []) {
     if (!g || typeof g !== "object" || !(RETURN_IDS as readonly string[]).includes(g.id) || song.returns.some((x) => x.id === g.id)) continue;
-    song.returns.push({ id: g.id, name: typeof g.name === "string" ? g.name.slice(0, 24) : "Return", level: clamp(Number(g.level ?? 80) || 0, 0, 100), pan: clamp(Math.round(Number(g.pan) || 0), -100, 100), mute: g.mute === true, ...((g as { solo?: unknown }).solo === true ? { solo: true } : {}), devices: tidyDevices(g.devices), ...(tidyAuto((g as { auto?: unknown }).auto, bars * STEPS_PER_BAR).length ? { auto: tidyAuto((g as { auto?: unknown }).auto, bars * STEPS_PER_BAR) } : {}) });
+    song.returns.push({ id: g.id, name: typeof g.name === "string" ? g.name.slice(0, 24) : "Return", level: clamp(Number(g.level ?? 80) || 0, 0, 100), pan: clamp(Math.round(Number(g.pan) || 0), -100, 100), mute: g.mute === true, ...((g as { solo?: unknown }).solo === true ? { solo: true } : {}), devices: tidyDevices(g.devices), ...(tidyAuto((g as { auto?: unknown }).auto, bars * STEPS_PER_BAR).length ? { auto: tidyAuto((g as { auto?: unknown }).auto, bars * STEPS_PER_BAR) } : {}), ...withMods(g) });
   }
   song.returns.sort((a, b) => a.id.localeCompare(b.id));
   const mfx = tidyDevices((r as { masterFx?: unknown }).masterFx); if (mfx.length) song.masterFx = mfx;
   const ma = tidyAuto((r as { masterAuto?: unknown }).masterAuto, bars * STEPS_PER_BAR); if (ma.length) song.masterAuto = ma;
+  const mm = tidyMods((r as { masterMods?: unknown }).masterMods); if (mm.length) song.masterMods = mm;
   if ((r as { lockAuto?: unknown }).lockAuto === true) song.lockAuto = true;
   const marks = (r as { markers?: unknown }).markers; if (Array.isArray(marks)) { const out: { bar: number; name: string }[] = []; for (const m of marks) if (m && Number.isInteger(m.bar) && m.bar >= 0 && m.bar < bars && typeof m.name === "string" && m.name.trim() && !out.some((x) => x.bar === m.bar)) out.push({ bar: m.bar, name: m.name.trim().slice(0, 20) }); if (out.length) song.markers = out.sort((a, b) => a.bar - b.bar); }
   const sc = (r as { scale?: { root?: unknown; name?: unknown } }).scale; if (sc && typeof sc.name === "string" && Number.isInteger(sc.root) && (sc.root as number) >= 0 && (sc.root as number) < 12) song.scale = { root: sc.root as number, name: sc.name.slice(0, 30) };
@@ -537,7 +540,7 @@ export function tidySong(raw: unknown): Song | undefined {
   for (const g of Array.isArray(r.tracks) ? r.tracks.slice(0, MAX_TRACKS) : []) {
     if (!g || typeof g !== "object" || (g.kind !== "drums" && g.kind !== "synth" && (g as { kind?: unknown }).kind !== "audio")) continue;
     const id = typeof g.id === "string" && /^[\w-]{1,24}$/.test(g.id) && !song.tracks.some((t) => t.id === g.id) ? g.id : freeId(song.tracks.map((t) => t.id), "t");
-    const base = { id, name: typeof g.name === "string" ? g.name.slice(0, 24) : "Track", level: clamp(Number(g.level ?? 80) || 0, 0, 100), pan: clamp(Math.round(Number((g as { pan?: unknown }).pan) || 0), -100, 100), mute: g.mute === true, solo: g.solo === true, devices: tidyDevices(g.devices), ...(okColor((g as { color?: unknown }).color) ? { color: (g as { color: number }).color } : {}), auto: tidyAuto((g as { auto?: unknown }).auto, bars * STEPS_PER_BAR), ...(Object.keys(tidySends((g as { sends?: unknown }).sends)).length ? { sends: tidySends((g as { sends?: unknown }).sends) } : {}) };
+    const base = { id, name: typeof g.name === "string" ? g.name.slice(0, 24) : "Track", level: clamp(Number(g.level ?? 80) || 0, 0, 100), pan: clamp(Math.round(Number((g as { pan?: unknown }).pan) || 0), -100, 100), mute: g.mute === true, solo: g.solo === true, devices: tidyDevices(g.devices), ...(okColor((g as { color?: unknown }).color) ? { color: (g as { color: number }).color } : {}), auto: tidyAuto((g as { auto?: unknown }).auto, bars * STEPS_PER_BAR), ...(Object.keys(tidySends((g as { sends?: unknown }).sends)).length ? { sends: tidySends((g as { sends?: unknown }).sends) } : {}), ...withMods(g) };
     const t: Track = (g as { kind?: unknown }).kind === "audio" ? { ...base, kind: "audio", clips: [] } : g.kind === "drums" ? { ...base, kind: "drums", pads: tidyPads(g.pads).length ? tidyPads(g.pads) : defaultPads(), clips: [] } : { ...base, kind: "synth", noteFx: tidyDevices((g as { noteFx?: unknown }).noteFx, "note"), patch: { ...clean((g as SynthTrack).patch), bpm: song.bpm }, clips: [], ...(tidySampler((g as { sampler?: unknown }).sampler) ? { sampler: tidySampler((g as { sampler?: unknown }).sampler)! } : {}) };
     for (const c of Array.isArray(g.clips) ? g.clips : []) {
       if (!c || typeof c !== "object") continue;
@@ -627,3 +630,5 @@ export const setVelocity = (notes: NoteEv[], keys: ReadonlySet<string>, velocity
 
 /** Put new automation lanes on a track. */
 export const setAuto = (s: Song, trackId: string, auto: AutoLane[]): Song => withTrack(s, trackId, (t) => ({ ...t, auto } as Track));
+/** The modulators of a track, a return or the master ("master"). */
+export const setMods = (s: Song, id: string, mods: Mod[]): Song => (id === "master" ? { ...s, masterMods: mods } : s.returns.some((r) => r.id === id) ? setReturn(s, id, { mods }) : withTrack(s, id, (t) => ({ ...t, mods } as Track)));

@@ -1,5 +1,5 @@
 // A track's effects, in a row after its instrument, the way a DAW's device chain reads left to right.
-import { useEffect, useRef, useState } from "react";
+import { createContext, useContext, useEffect, useRef, useState } from "react";
 import { detectPitch, nearestNote } from "../../daw/dsp";
 import { NOTE_FX } from "../../daw/notefx";
 import { CURVES, HANDLES, noteName, DEVICES, MAX_DEVICES, addDevice, moveDevice, removeDevice, setDeviceParam, specOf, toggleDevice, type Device, type DeviceSpec, type Handle, type ParamSpec } from "../../daw/devices";
@@ -15,21 +15,29 @@ const travel = (s: ParamSpec, v: number) => Math.min(1, Math.max(0, s.log ? Math
 const fromTravel = (s: ParamSpec, t: number) => { const x = Math.min(1, Math.max(0, t)), raw = s.log ? s.min * (s.max / s.min) ** x : s.min + x * (s.max - s.min); return s.log ? raw : Math.min(s.max, Math.max(s.min, Math.round(raw / s.step) * s.step)); };
 const polar = (deg: number, r: number): [number, number] => [18 + r * Math.cos((deg * Math.PI) / 180), 18 + r * Math.sin((deg * Math.PI) / 180)];
 const arc = (from: number, to: number, r = 15) => { const [a, b] = from <= to ? [from, to] : [to, from], [x1, y1] = polar(a, r), [x2, y2] = polar(b, r); return `M${x1.toFixed(2)},${y1.toFixed(2)}A${r},${r} 0 ${b - a > 180 ? 1 : 0} 1 ${x2.toFixed(2)},${y2.toFixed(2)}`; };
+/** What the knobs of a chain need to know about modulators (see `ModRack`): which are linked, where a linked one is right now (0 to 1), and, while one is being linked, what to call when a knob is clicked. */
+export const ModContext = createContext<{ linked: (target: string) => boolean; now: (target: string) => number | undefined; pick?: (target: string) => void } | undefined>(undefined);
+/** A dot that travels round a knob to where a modulator has pushed it. It is gone while the song stands still. */
+function Moved({ now }: { now: () => number | undefined }) {
+  const dot = useRef<SVGCircleElement>(null), get = useRef(now); get.current = now;
+  useEffect(() => { let raf = 0; const tick = () => { raf = requestAnimationFrame(tick); const el = dot.current, v = get.current(); if (!el) return; el.style.opacity = v === undefined ? "0" : "1"; if (v === undefined) return; const [x, y] = polar(135 + 270 * v, 16); el.setAttribute("cx", x.toFixed(2)); el.setAttribute("cy", y.toFixed(2)); }; raf = requestAnimationFrame(tick); return () => cancelAnimationFrame(raf); }, []);
+  return <circle ref={dot} r={4.2} className="knob-moved" style={{ opacity: 0 }} />;
+}
 /**
  * A round knob: name above, value below. Drag up and down to turn it (Shift for fine), use the mouse wheel or
  * the arrow keys, double-click to put it back. A knob that goes both ways from a middle fills from the top.
  */
-export function Knob({ s, v, name, set, auto }: { /** it has automation: "on" while the line moves it, "off" while the line is switched off because it was moved by hand */ auto?: "on" | "off"; s: ParamSpec; v: number; name: string; set: (v: number) => void }) {
+export function Knob({ s, v, name, set, auto, moved, pick }: { /** a modulator moves it: where it is right now */ moved?: () => number | undefined; /** a modulator is being linked: a click links this knob instead of turning it */ pick?: () => void; /** it has automation: "on" while the line moves it, "off" while the line is switched off because it was moved by hand */ auto?: "on" | "off"; s: ParamSpec; v: number; name: string; set: (v: number) => void }) {
   const t = travel(s, v), START = 135, SWEEP = 270, angle = START + t * SWEEP, both = !s.log && s.min < 0 && s.max > 0, zero = both ? START + travel(s, 0) * SWEEP : START;
   const held = useRef<{ y: number; t: number } | null>(null), [px, py] = polar(angle, 14.5), [qx, qy] = polar(angle, 5);
   const key = (e: React.KeyboardEvent) => { const by = (e.shiftKey ? 0.1 : 0.01) * (e.key === "ArrowUp" || e.key === "ArrowRight" ? 1 : e.key === "ArrowDown" || e.key === "ArrowLeft" ? -1 : 0);
     if (by) { e.preventDefault(); e.stopPropagation(); const next = fromTravel(s, t + by); set(next === v && !s.log ? Math.min(s.max, Math.max(s.min, v + Math.sign(by) * s.step)) : next); }
     else if (e.key === "Home") { e.preventDefault(); set(s.min); } else if (e.key === "End") { e.preventDefault(); set(s.max); } else if (e.key === "Delete" || e.key === "Backspace") { e.preventDefault(); e.stopPropagation(); set(s.def); } };
   return (
-    <div className="dev-knob">
-      <span className="dev-label">{s.label}{auto && <i className={`knob-auto ${auto}`} title={auto === "on" ? "This knob has automation" : "Its automation is switched off because you moved it. “Re-enable automation” in the top bar switches it on again."} />}</span>
+    <div className={`dev-knob${pick ? " picking" : ""}`}>
+      <span className="dev-label">{s.label}{auto && <i className={`knob-auto ${auto}`} title={auto === "on" ? "This knob has automation" : "Its automation is switched off because you moved it. “Re-enable automation” in the top bar switches it on again."} />}{moved && <i className="knob-mod" title="A modulator moves this knob" />}</span>
       <svg viewBox="0 0 36 36" className="knob" role="slider" tabIndex={0} aria-label={name} aria-valuemin={s.min} aria-valuemax={s.max} aria-valuenow={v} aria-valuetext={shown(s, v)}
-        onPointerDown={(e) => { e.preventDefault(); e.currentTarget.setPointerCapture(e.pointerId); e.currentTarget.focus(); held.current = { y: e.clientY, t }; }}
+        onPointerDown={(e) => { e.preventDefault(); if (pick) { pick(); return; } e.currentTarget.setPointerCapture(e.pointerId); e.currentTarget.focus(); held.current = { y: e.clientY, t }; }}
         onPointerMove={(e) => { const h = held.current; if (h) set(fromTravel(s, h.t + (h.y - e.clientY) / (e.shiftKey ? 900 : 150))); }}
         onPointerUp={() => { held.current = null; }} onPointerCancel={() => { held.current = null; }}
         onDoubleClick={() => set(s.def)} onKeyDown={key} onWheel={(e) => set(fromTravel(s, t + (e.deltaY < 0 ? 0.02 : -0.02)))}>
@@ -37,6 +45,7 @@ export function Knob({ s, v, name, set, auto }: { /** it has automation: "on" wh
         {Math.abs(angle - zero) > 0.5 && <path d={arc(zero, angle)} className="knob-value" />}
         {both && <path d="M15.5,0.5 L20.5,0.5 L18,4 Z" className="knob-mid" />}
         <line x1={qx} y1={qy} x2={px} y2={py} className="knob-hand" />
+        {moved && <Moved now={moved} />}
       </svg>
       <span className="dev-value">{shown(s, v)}</span>
     </div>
@@ -44,7 +53,7 @@ export function Knob({ s, v, name, set, auto }: { /** it has automation: "on" wh
 }
 /** A device's settings as cells: knobs, menus, and switches (two switches share a cell, one above the other). */
 function Cells({ spec, d, set, list, marks }: { marks?: (param: string) => "on" | "off" | undefined; spec: { name: string }; d: Device; set: (id: string, v: number) => void; list: ParamSpec[] }) {
-  const cells: ParamSpec[][] = [];
+  const cells: ParamSpec[][] = [], mod = useContext(ModContext);
   for (const s of list) { const sw = s.choices?.length === 2, last = cells[cells.length - 1]; if (sw && last && last.length < 2 && last[0]!.choices?.length === 2) last.push(s); else cells.push([s]); }
   const nameOf = (s: ParamSpec) => `${spec.name} ${s.group ? `${s.group} ` : ""}${s.label}`;
   return (
@@ -52,7 +61,7 @@ function Cells({ spec, d, set, list, marks }: { marks?: (param: string) => "on" 
       {cells.map((cell) => { const s = cell[0]!, v = d.p[s.id] ?? s.def;
         if (s.choices?.length === 2) return <div key={s.id} className="dev-switches">{cell.map((x) => { const on = !!(d.p[x.id] ?? x.def); return <button key={x.id} className={`dev-sw${on ? " on" : ""}`} aria-pressed={on} aria-label={nameOf(x)} onClick={() => set(x.id, on ? 0 : 1)}>{x.label}</button>; })}</div>;
         if (s.choices) return <label key={s.id} className="dev-menu"><span className="dev-label">{s.label}</span><select value={v} aria-label={nameOf(s)} onChange={(e) => set(s.id, Number(e.target.value))}>{s.choices.map((c, i) => <option key={c} value={i}>{c}</option>)}</select></label>;
-        return <Knob key={s.id} s={s} v={v} name={nameOf(s)} auto={marks?.(s.id)} set={(x) => set(s.id, x)} />; })}
+        return <Knob key={s.id} s={s} v={v} name={nameOf(s)} auto={marks?.(s.id)} moved={mod?.linked(`d:${d.id}:${s.id}`) ? () => mod.now(`d:${d.id}:${s.id}`) : undefined} pick={mod?.pick && (() => mod.pick!(`d:${d.id}:${s.id}`))} set={(x) => set(s.id, x)} />; })}
     </div>
   );
 }

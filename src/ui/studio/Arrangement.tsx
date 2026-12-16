@@ -3,7 +3,9 @@
 import { Fragment, useEffect, useRef, useState } from "react";
 import { STEPS_PER_BAR } from "../../daw/drums";
 import { COLORS, audioRate, faderText, BEAT, CLIP_BARS, MASTER_START, placeName, clipAt, placeClip, removeReturn, setAuto, setReturn, setSend, setTrack, soloOnly, removeTrack, moveTrack, type Clip, type Song, type Track } from "../../daw/song";
-import { SHAPES, drawShape, paintLane, simplifyLane, type Shape, MAX_LANES, addLane, bendPoint, lanePath, overKey, dropPoint, fromUnit, movePoint, putPoint, removeLane, retargetLane, targetsOf, type AutoLane, type AutoTarget } from "../../daw/automation";
+import { SHAPES, drawShape, simplifyLane, type Shape, MAX_LANES, addLane, overKey, fromUnit, removeLane, retargetLane, targetsOf, type AutoLane, type AutoPoint, type AutoTarget } from "../../daw/automation";
+import { LineArea } from "./LineArea";
+import { LINE_COMMANDS, lineCommand, type LineCommand, type LineSel } from "./lineedit";
 
 /** A colour for each track, by its place in the list. */
 /** What a dragged track header carries: the track's id. */
@@ -39,34 +41,22 @@ const ZOOMS = [0, 70, 120, 200, 320], ZOOM_KEY = "patchwalk.zoom.v1", FOLLOW_KEY
  */
 type Strip = { name: string; auto?: AutoLane[]; devices: Track["devices"]; patch?: object; sampler?: object; master?: boolean; kind?: string };
 function AutoLaneRow({ track, lane, index, steps, cols, onLanes, onMark, span, off, pencil }: { /** Draw mode: the grid the pencil keeps to, in sixteenth steps; nothing when Draw is off */ pencil?: number; /** switched off for now: its control was moved by hand */ off?: boolean; /** where a ready-made shape is drawn: the loop, the selected clip's bars, or the whole song */ span: { from: number; length: number; name: string }; track: Strip; lane: AutoLane; index: number; steps: number; cols: React.CSSProperties; onLanes: (next: AutoLane[]) => void; onMark: () => void }) {
-  const area = useRef<HTMLDivElement>(null), held = useRef<number | null>(null), bend = useRef<{ i: number; y: number; c: number; up: boolean } | null>(null), lanes = useRef(track.auto ?? []); lanes.current = track.auto ?? [];
-  const [tip, setTip] = useState("");
-  /** the stroke being drawn: where the pencil was last, and how far along the lane it has been */
-  const stroke = useRef<{ at: number; v: number; from: number; to: number; free: boolean; fresh: boolean } | null>(null);
-  const paint = (e: { clientX: number; clientY: number; altKey: boolean }) => { const p = at(e), was = stroke.current, free = e.altKey || pencil === undefined, here = { at: Math.min(steps, Math.max(0, p.at)), v: Math.min(1, Math.max(0, p.v)) };
-    const fresh = was ? was.fresh : !lanes.current[index]?.points.length, r = paintLane(lanes.current, index, was ?? here, here, free ? 1 : pencil, steps, fresh); stroke.current = { ...here, from: Math.min(was?.from ?? r.from, r.from), to: Math.max(was?.to ?? r.to, r.to), free: free || !!was?.free, fresh }; lanes.current = r.lanes; onLanes(r.lanes); if (target) setTip(shownValue(target, here.v)); };
-  const targets = targetsOf(track), target = targets.find((t) => t.id === lane.target);
-  const at = (e: { clientX: number; clientY: number }) => { const r = area.current!.getBoundingClientRect(); return { at: ((e.clientX - r.left) / r.width) * steps, v: 1 - (e.clientY - r.top - 4) / (r.height - 8) }; };
-  useEffect(() => {
-    const move = (e: MouseEvent) => { if (stroke.current) { paint(e); return; } const b = bend.current; if (b) { const next = bendPoint(lanes.current, index, b.i, b.c + ((e.clientY - b.y) / 50) * (b.up ? 1 : -1), steps); if (next !== lanes.current) onLanes(next); return; } if (held.current === null) return; const p = at(e), next = movePoint(lanes.current, index, held.current, p, steps); if (next !== lanes.current) onLanes(next); if (target) setTip(shownValue(target, Math.min(1, Math.max(0, p.v)))); };
-    const up = () => { const s = stroke.current; stroke.current = null; if (s) { const next = simplifyLane(lanes.current, index, s.free ? 0.012 : 0.0005, s.from, s.to); if (next !== lanes.current) onLanes(next); } held.current = null; bend.current = null; setTip(""); };
-    window.addEventListener("mousemove", move); window.addEventListener("mouseup", up);
-    return () => { window.removeEventListener("mousemove", move); window.removeEventListener("mouseup", up); };
-  });
-  const pts = lane.points, line = lanePath(pts, steps).map(([x, v]) => `${Number(((x / steps) * 100).toFixed(3))},${Number(((1 - v) * 100).toFixed(2))}`).join(" ");
+  const lanes = useRef(track.auto ?? []); lanes.current = track.auto ?? [];
+  const [tip, setTip] = useState(""), [sel, setSel] = useState<LineSel>();
+  const targets = targetsOf(track), target = targets.find((t) => t.id === lane.target), pts = lane.points;
+  const setPoints = (points: AutoPoint[]) => { lanes.current = lanes.current.map((l, k) => (k === index ? { ...l, points } : l)); onLanes(lanes.current); };
+  /** where a ready-made shape goes: the selected part of this line, when there is one */
+  const over = sel ? { from: sel.from, length: sel.to - sel.from + 1, name: "the selected part" } : span;
+  const pick = (what: string) => { onMark();
+    if (what === "simplify") onLanes(sel ? simplifyLane(lanes.current, index, undefined, sel.from, sel.to) : simplifyLane(lanes.current, index)); else if (what === "clear") { setSel(undefined); setPoints([]); }
+    else if (what.startsWith("part:")) { const r = sel && lineCommand(what.slice(5) as LineCommand, pts, sel, steps); if (r) { setPoints(r.points); setSel(r.sel); } }
+    else onLanes(drawShape(lanes.current, index, what as Shape, over.from, over.length, steps)); };
   return (
     <div className={`arr-row arr-auto${off ? " off" : ""}`}>
       <div className="arr-bars" style={cols}>
-        <div className={`auto-area${pencil === undefined ? "" : " pencil"}`} ref={area} role="group" aria-label={`Automation of ${target?.label ?? "a setting that is gone"} on ${track.name}`} title={off ? "Switched off because you moved this control by hand. “Re-enable automation” in the top bar switches it on again." : pencil !== undefined ? "Draw mode is on: click and drag to draw the line. It keeps to the grid; hold Alt to draw freely. Press B to leave Draw mode." : "Click to add a point, drag a point to move it, double-click a point to remove it. Hold Alt and drag a line up or down to bend it (Alt and double-click: straight again)."}
-          onMouseDown={(e) => { if (e.button !== 0 || !target) return; e.preventDefault(); onMark();
-            if (pencil !== undefined) { paint(e); return; }
-            if (e.altKey) { const x = at(e).at, ps = lanes.current[index]?.points ?? []; let i = -1; ps.forEach((p, k) => { if (p.at <= x) i = k; }); if (i < 0 || i >= ps.length - 1) return; if (e.detail >= 2) { onLanes(bendPoint(lanes.current, index, i, 0, steps)); return; } bend.current = { i, y: e.clientY, c: ps[i]!.c ?? 0, up: ps[i + 1]!.v >= ps[i]!.v }; return; } const r = putPoint(lanes.current, index, at(e), steps); if (r.index >= 0) { onLanes(r.lanes); held.current = r.index; } }}>
-          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">{line && <polyline points={line} vectorEffect="non-scaling-stroke" />}</svg>
-          {pts.map((p, i) => <button key={`${p.at}`} className="auto-pt" style={{ left: `${(p.at / steps) * 100}%`, top: `calc(4px + (100% - 8px) * ${1 - p.v})` }} aria-label={`Point at bar ${Math.floor(p.at / STEPS_PER_BAR) + 1}, step ${(p.at % STEPS_PER_BAR) + 1}: ${target ? shownValue(target, p.v) : ""}`} title={target ? shownValue(target, p.v) : ""}
-            onMouseDown={(e) => { e.stopPropagation(); e.preventDefault(); if (e.detail >= 2) { onLanes(dropPoint(lanes.current, index, i)); return; } onMark(); held.current = i; }}
-            onKeyDown={(e) => { const by = e.shiftKey ? 0.1 : 0.02; if (e.altKey && (e.key === "ArrowUp" || e.key === "ArrowDown")) { e.preventDefault(); e.stopPropagation(); onLanes(bendPoint(lanes.current, index, i, (p.c ?? 0) + (e.key === "ArrowUp" ? -0.1 : 0.1), steps)); } else if (e.key === "Delete" || e.key === "Backspace") { e.stopPropagation(); onLanes(dropPoint(lanes.current, index, i)); } else if (e.key === "ArrowUp" || e.key === "ArrowDown") { e.preventDefault(); e.stopPropagation(); onLanes(movePoint(lanes.current, index, i, { at: p.at, v: p.v + (e.key === "ArrowUp" ? by : -by) }, steps)); } else if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); e.stopPropagation(); onLanes(movePoint(lanes.current, index, i, { at: p.at + (e.key === "ArrowRight" ? 1 : -1), v: p.v }, steps)); } }} />)}
-          {!pts.length && <span className="auto-empty">Click anywhere on this line to add a point</span>}
-        </div>
+        <LineArea points={pts} steps={steps} onPoints={setPoints} onMark={onMark} show={(v) => (target ? shownValue(target, v) : "")} onTip={setTip} pencil={pencil} sel={sel} onSel={setSel} off={!target} place={(at) => `bar ${Math.floor(at / STEPS_PER_BAR) + 1}, step ${(at % STEPS_PER_BAR) + 1}`}
+          label={`Automation of ${target?.label ?? "a setting that is gone"} on ${track.name}`} empty="Click anywhere on this line to add a point"
+          title={off ? "Switched off because you moved this control by hand. “Re-enable automation” in the top bar switches it on again." : pencil !== undefined ? "Draw mode is on: click and drag to draw the line. It keeps to the grid; hold Alt to draw freely. Press B to leave Draw mode." : "Click to add a point, drag a point to move it, double-click a point to remove it. Hold Alt and drag a line up or down to bend it (Alt and double-click: straight again). Hold Shift and drag to select part of the line."} />
       </div>
       <div className="arr-side">
         <select className="auto-target" value={lane.target} aria-label={`What this lane on ${track.name} moves`} onChange={(e) => onLanes(retargetLane(lanes.current, index, e.target.value))}>
@@ -74,7 +64,7 @@ function AutoLaneRow({ track, lane, index, steps, cols, onLanes, onMark, span, o
           {[...new Set(targets.map((t) => t.group))].map((g) => <optgroup key={g} label={g}>{targets.filter((t) => t.group === g).map((t) => <option key={t.id} value={t.id} disabled={t.id !== lane.target && (track.auto ?? []).some((l) => l.target === t.id)}>{t.label}</option>)}</optgroup>)}
         </select>
         <span className="auto-tip">{tip || (target && pts.length ? `${pts.length} point${pts.length === 1 ? "" : "s"}` : "")}</span>
-        <select className="auto-shape" value="" aria-label={`Draw a shape on this lane of ${track.name}`} title={`Draw a ready-made shape over ${span.name}, replacing what is drawn there. Or tidy the line: Simplify keeps its shape with fewer points.`} onChange={(e) => { if (!e.target.value) return; onMark(); if (e.target.value === "simplify") { onLanes(simplifyLane(lanes.current, index)); return; } if (e.target.value === "clear") { onLanes(lanes.current.map((l, k) => (k === index ? { ...l, points: [] } : l))); return; } onLanes(drawShape(lanes.current, index, e.target.value as Shape, span.from, span.length, steps)); }}><option value="">Shape…</option><optgroup label={`Draw over ${span.name}`}>{SHAPES.map((x) => <option key={x}>{x}</option>)}</optgroup><optgroup label="This line"><option value="simplify" disabled={pts.length < 3}>Simplify: fewer points</option><option value="clear" disabled={!pts.length}>Clear: no points</option></optgroup></select>
+        <select className="auto-shape" value="" aria-label={`Draw a shape on this lane of ${track.name}`} title={`Draw a ready-made shape over ${over.name}, replacing what is drawn there. Or tidy the line: Simplify keeps its shape with fewer points.`} onChange={(e) => { if (e.target.value) pick(e.target.value); }}><option value="">Shape…</option>{sel && <optgroup label="The selected part">{(Object.keys(LINE_COMMANDS) as LineCommand[]).map((k) => <option key={k} value={`part:${k}`}>{LINE_COMMANDS[k]}</option>)}</optgroup>}<optgroup label={`Draw over ${over.name}`}>{SHAPES.map((x) => <option key={x}>{x}</option>)}</optgroup><optgroup label="This line"><option value="simplify" disabled={pts.length < 3}>Simplify: fewer points</option><option value="clear" disabled={!pts.length}>Clear: no points</option></optgroup></select>
         <button aria-label="Remove this lane" title="Remove this lane and its points" onClick={() => { onMark(); onLanes(removeLane(lanes.current, index)); }}>×</button>
       </div>
     </div>

@@ -94,7 +94,7 @@ In plain terms: the sound, modulation, note and patching chapters are worth our 
 
 ## 4. What to borrow, in order
 
-1. **Modulators on any knob** (LFO, envelope follower, drawn curve, random) with an amount and a curve for each connection. Size M. This is also step 8 of the automation list.
+1. **Modulators on any knob** (LFO, envelope follower, drawn curve, random) with an amount and a curve for each connection. Size M. **Built 16 Dec 2026** (`src/daw/modulate.ts`).
 2. **Repeats and "which loop" on notes and drum hits.** S-M.
 3. **Automation that adds to or scales another line**, and automation inside a clip. M.
 4. **One curve editor** for automation, LFO shapes and distortion curves. M.

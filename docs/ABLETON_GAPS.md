@@ -47,15 +47,15 @@ Live, cited from the manual. Every feature ticked below needs a lesson.
 - [ ] A CPU load meter (p.820)
 
 ### 1c. Automation against Live 11 (compared 15 Dec 2026)
-Level with Live: curves, Lock Envelopes, automation that follows clips, lanes on returns and the master, override and back. Upgrades, in suggested order (1 to 4 built 16 Dec 2026):
+Level with Live: curves, Lock Envelopes, automation that follows clips, lanes on returns and the master, override and back. Upgrades, in suggested order (1 to 4, 7 and 8 built 16 Dec 2026):
 - [x] 1. Recording writes over the old line instead of mixing with it (p.356). S
 - [x] 2. Thin recorded points; a Simplify command (p.363-364). S
 - [x] 3. Smooth automation in exported files: it now moves once per sixteenth. S
 - [x] 4. Draw mode in lanes: grid-wide steps, Alt for freehand (p.359-360). S-M
 - [ ] 5. Shapes fit the loop bar; inverse saw and ADSR (both built 16 Dec 2026). Not yet: ramps join their neighbours (p.364-365). S
 - [ ] 6. Typed values, re-enable one lane, an Automation Arm button (p.353-361). S
-- [ ] 7. Select part of a lane: copy, paste to another control, move, stretch (p.361-366). M
-- [ ] 8. LFO, envelope follower and shaper devices that move any knob (p.667-670). M
+- [x] 7. Select part of a lane: copy, paste to another control, move, stretch, flip, reverse (p.361-366). M
+- [x] 8. LFO, envelope follower and shaper devices that move any knob (p.667-670): modulators, a list under each chain. Not yet: rates faster than 1/16, a free rate in Hz, moving knobs of another track. M
 - [ ] 9. Points finer than a sixteenth (p.361). M
 - [ ] 10. Automate switches, menus, drum pads and note effects (p.353, 358). M
 - [ ] 11. Tempo automation (p.366). L
@@ -76,7 +76,7 @@ Level with Live: curves, Lock Envelopes, automation that follows clips, lanes on
 ### 3. Bigger pieces
 - [ ] Device presets and hot-swap (p.312-314)
 - [ ] Groove pool: timing, random and velocity amounts per clip, and commit (p.235-240)
-- [ ] An LFO device and an envelope follower that move any knob on a track (p.667-669)
+- [x] An LFO device and an envelope follower that move any knob on a track (built 16 Dec 2026 as modulators) (p.667-669)
 - [ ] Macro knobs over a track's chain, with randomize and stored variations; then parallel chains (p.332-350)
 - [ ] Group tracks (p.278-280)
 - [ ] MIDI map mode: click a control, move a hardware knob (p.684-686)

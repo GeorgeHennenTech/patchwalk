@@ -13,7 +13,7 @@ export interface AutoLane { target: string; points: AutoPoint[] }
 export interface AutoTarget { id: string; label: string; min: number; max: number; step: number; unit?: string; log?: boolean; /** the heading it is listed under */ group: string }
 export const MAX_LANES = 16, MAX_POINTS = 1024;
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
-type Auto = { level: number; pan: number; devices: Device[]; auto?: AutoLane[]; patch?: object; sampler?: object; /** the master: its level is the song's volume and it has no pan */ master?: boolean };
+export type Strip = { level: number; pan: number; devices: Device[]; auto?: AutoLane[]; patch?: object; sampler?: object; /** the master: its level is the song's volume and it has no pan */ master?: boolean };
 /** The sampler's knobs a lane can move (`m:<knob>`). */
 const SAMPLER: AutoTarget[] = [["start", "Start", 0, 99, "%"], ["length", "Length", 1, 100, "%"], ["tune", "Tune", -24, 24, "st"], ["attack", "Fade in", 1, 2000, "ms"], ["release", "Fade out", 1, 5000, "ms"], ["level", "Level", 0, 100, ""]].map(([id, label, min, max, unit]) => ({ id: `m:${id}`, label: label as string, min: min as number, max: max as number, step: 1, unit: (unit as string) || undefined, log: unit === "ms", group: "Sampler" }));
 /**
@@ -44,10 +44,10 @@ export function valueAt(points: readonly AutoPoint[], step: number): number | un
 }
 type Lanes = { auto?: AutoLane[] };
 const drawn = (x: Lanes) => (x.auto ?? []).some((l) => l.points.length > 0);
-type WholeSong = { tracks: Auto[]; returns?: (Omit<Auto, "patch" | "sampler"> & { id: string })[]; volume?: number; masterFx?: Device[]; masterAuto?: AutoLane[] };
+type WholeSong = { tracks: Strip[]; returns?: (Omit<Strip, "patch" | "sampler"> & { id: string })[]; volume?: number; masterFx?: Device[]; masterAuto?: AutoLane[] };
 export const hasAutomation = (s: { tracks: Lanes[]; returns?: Lanes[]; masterAuto?: AutoLane[] }) => s.tracks.some(drawn) || (s.returns ?? []).some(drawn) || drawn({ auto: s.masterAuto });
 /** The master as a strip a lane can move: its level is the song's volume. */
-export const masterStrip = (s: { volume?: number; masterFx?: Device[]; masterAuto?: AutoLane[] }): Auto => ({ level: s.volume ?? 85, pan: 0, devices: s.masterFx ?? [], auto: s.masterAuto ?? [], master: true });
+export const masterStrip = (s: { volume?: number; masterFx?: Device[]; masterAuto?: AutoLane[] }): Strip => ({ level: s.volume ?? 85, pan: 0, devices: s.masterFx ?? [], auto: s.masterAuto ?? [], master: true });
 // A synth track's sound with its automated knobs moved. The last answer for each sound is kept, so that while
 // the values stand still the same object comes back and the synth is not told to change when nothing has.
 const patched = new WeakMap<object, { key: string; out: object }>();
@@ -60,16 +60,22 @@ function withKnobs(patch: object, moves: [string, number][]): object {
   return out;
 }
 /** One track with its automation applied for a place in the song. The same object when nothing is automated. */
-export function automateTrack<T extends Auto>(t: T, step: number, /** targets whose lanes are switched off for now (the control was moved by hand) */ skip?: (target: string) => boolean): T {
+export function automateTrack<T extends Strip>(t: T, step: number, /** targets whose lanes are switched off for now (the control was moved by hand) */ skip?: (target: string) => boolean): T {
   const lanes = (t.auto ?? []).filter((l) => l.points.length && !skip?.(l.target));
   if (!lanes.length) return t;
-  const targets = targetsOf(t), knobs: [string, number][] = []; let next: T = t;
-  for (const lane of lanes) { const target = targets.find((x) => x.id === lane.target), v = valueAt(lane.points, step); if (!target || v === undefined) continue; const value = fromUnit(target, v);
-    if (lane.target === "level") next = { ...next, level: value }; else if (lane.target === "pan") next = { ...next, pan: value };
-    else if (lane.target.startsWith("send:")) { const id = lane.target.slice(5), had = (next as { sends?: Record<string, number> }).sends; if (had?.[id] !== value) next = { ...next, sends: { ...had, [id]: value } }; }
-    else if (lane.target.startsWith("s:")) knobs.push([lane.target.slice(2), value]);
-    else if (lane.target.startsWith("m:")) { if (next.sampler && (next.sampler as Record<string, unknown>)[lane.target.slice(2)] !== value) next = { ...next, sampler: { ...next.sampler, [lane.target.slice(2)]: value } }; }
-    else { const [, id, param] = lane.target.split(":"); next = { ...next, devices: next.devices.map((d) => (d.id === id ? { ...d, p: { ...d.p, [param!]: value } } : d)) }; } }
+  const targets = targetsOf(t), moves: [string, number][] = [];
+  for (const lane of lanes) { const target = targets.find((x) => x.id === lane.target), v = valueAt(lane.points, step); if (target && v !== undefined) moves.push([lane.target, fromUnit(target, v)]); }
+  return placeTargets(t, moves);
+}
+/** A strip with some of its settings put at these values. */
+export function placeTargets<T extends Strip>(t: T, moves: readonly [string, number][]): T {
+  const knobs: [string, number][] = []; let next: T = t;
+  for (const [id0, value] of moves) {
+    if (id0 === "level") next = { ...next, level: value }; else if (id0 === "pan") next = { ...next, pan: value };
+    else if (id0.startsWith("send:")) { const id = id0.slice(5), had = (next as { sends?: Record<string, number> }).sends; if (had?.[id] !== value) next = { ...next, sends: { ...had, [id]: value } }; }
+    else if (id0.startsWith("s:")) knobs.push([id0.slice(2), value]);
+    else if (id0.startsWith("m:")) { if (next.sampler && (next.sampler as Record<string, unknown>)[id0.slice(2)] !== value) next = { ...next, sampler: { ...next.sampler, [id0.slice(2)]: value } }; }
+    else { const [, id, param] = id0.split(":"); next = { ...next, devices: next.devices.map((d) => (d.id === id ? { ...d, p: { ...d.p, [param!]: value } } : d)) }; } }
   if (knobs.length && t.patch) { const patch = withKnobs(t.patch, knobs); if (patch !== t.patch) next = { ...next, patch }; }
   return next;
 }
@@ -119,9 +125,9 @@ function closed(e: TakeLane): AutoPoint[] {
  * `take`, what the lane held where the pass goes over is replaced; without one, the point is just added.
  */
 export function recordMoves<S extends WholeSong>(before: S, after: S, step: number, steps: number, take?: Take): S {
-  const one = <T extends Auto>(a: T, b: T, strip: string): AutoLane[] | undefined => {
+  const one = <T extends Strip>(a: T, b: T, strip: string): AutoLane[] | undefined => {
     let lanes = b.auto ?? [], touched = false;
-    for (const t of targetsOf(b)) { const was = read(a, t.id), now = read(b, t.id); if (was === undefined || now === undefined || was === now) continue;
+    for (const t of targetsOf(b)) { const was = readTarget(a, t.id), now = readTarget(b, t.id); if (was === undefined || now === undefined || was === now) continue;
       let i = lanes.findIndex((l) => l.target === t.id); if (i < 0) { const grown = addLane(lanes, b, t.id); if (grown === lanes) { if (take) take.full = true; continue; } lanes = grown; i = lanes.length - 1; }
       if (!take) { const put = putPoint(lanes, i, { at: step, v: toUnit(t, now) }, steps); if (put.index >= 0) { lanes = put.lanes; touched = true; } continue; }
       const key = overKey(strip, t.id), had = take.lanes.get(key), set = (points: AutoPoint[]) => { lanes = lanes.map((l, k) => (k === i ? { ...l, points } : l)); };
@@ -175,18 +181,30 @@ export const overKey = (strip: string, target: string) => `${strip}|${target}`;
  */
 export function movedLanes<S extends WholeSong>(before: S, after: S): string[] {
   const out: string[] = [];
-  const one = (id: string, a: Auto | undefined, b: Auto) => { if (!a) return; for (const l of b.auto ?? []) if (l.points.length && read(a, l.target) !== read(b, l.target)) out.push(overKey(id, l.target)); };
+  const one = (id: string, a: Strip | undefined, b: Strip) => { if (!a) return; for (const l of b.auto ?? []) if (l.points.length && readTarget(a, l.target) !== readTarget(b, l.target)) out.push(overKey(id, l.target)); };
   after.tracks.forEach((b, i) => { const a = before.tracks[i], id = (b as { id?: string }).id ?? ""; if (a && (a as { id?: string }).id === id) one(id, a, b); });
   (after.returns ?? []).forEach((b) => one(b.id, (before.returns ?? []).find((x) => x.id === b.id), b));
   one("master", masterStrip(before), masterStrip(after));
   return out;
 }
 /** A strip's present value for a target, by the target's id; nothing when it has no such setting. */
-function read(t: Auto, id: string): number | undefined {
+export function readTarget(t: Strip, id: string): number | undefined {
   if (id === "level") return t.level; if (id === "pan") return t.pan;
+  if (id.startsWith("send:")) return (t as { sends?: Record<string, number> }).sends?.[id.slice(5)] ?? 0;
   if (id.startsWith("s:")) return (t.patch as Record<string, unknown> | undefined)?.[id.slice(2)] as number | undefined;
   if (id.startsWith("m:")) return (t.sampler as Record<string, unknown> | undefined)?.[id.slice(2)] as number | undefined;
   const [, dev, param] = id.split(":"), d = t.devices.find((x) => x.id === dev); return d ? d.p[param!] ?? specOf(d.kind)?.params.find((p) => p.id === param)?.def : undefined;
+}
+
+/**
+ * The effects of a track after a change made on screen. While the song plays the screen shows automated knobs
+ * where their lines have put them (`shown`), so a change to one knob comes back with all of those in it: only
+ * what differs from what was shown is the learner's, and the rest keeps the settings the song holds (`base`).
+ */
+export function handChange(base: Device[], shown: Device[], next: Device[]): Device[] {
+  if (base === shown) return next;
+  return next.map((d) => { const was = shown.find((x) => x.id === d.id), own = base.find((x) => x.id === d.id); if (!was || !own || was.kind !== d.kind) return d;
+    return { ...d, p: { ...own.p, ...Object.fromEntries(Object.entries(d.p).filter(([k, v]) => was.p[k] !== v)) } }; });
 }
 
 // ---- edits ----
@@ -241,6 +259,31 @@ export function paintLane(lanes: AutoLane[], i: number, a: { at: number; v: numb
   const from = lo * w, to = Math.min(steps, (hi + 1) * w - 1), points = fresh ? sorted([...lane.points.filter((p) => p.at < from || p.at > to), ...made]) : splicePoints(lane.points, made, from, to);
   return points.length > MAX_POINTS ? { lanes, from, to } : { lanes: lanes.map((l, k) => (k === i ? { ...l, points } : l)), from, to };
 }
+// ---- part of a line: copied, pasted, moved, stretched ----
+/** A piece of a line on its own: its length in steps, and its points counted from its start. Both ends always have a point. */
+export interface LinePiece { length: number; points: AutoPoint[] }
+export function copyPiece(points: AutoPoint[], from: number, to: number): LinePiece | undefined {
+  if (!points.length || to < from) return undefined;
+  const inside = cutAt(cutAt(points, from), to).filter((p) => p.at >= from && p.at <= to);
+  return { length: to - from, points: inside.map((p, i) => ({ at: p.at - from, v: p.v, ...(p.c && i < inside.length - 1 ? { c: p.c } : {}) })) };
+}
+/** Put a piece down with its start at a place, moved up or down by `lift`, over whatever was there. A piece that would run past the end of the song is moved back to fit. */
+export function pastePiece(points: AutoPoint[], piece: LinePiece, at: number, steps: number, lift = 0): { points: AutoPoint[]; from: number; to: number } {
+  const length = Math.min(piece.length, steps), from = clamp(Math.round(at), 0, steps - length), to = from + length;
+  const made = piece.points.filter((p) => p.at <= length).map((p) => tidyPoint({ ...p, at: p.at + from, v: p.v + lift }, steps)), out = splicePoints(points, made, from, to).filter((p) => p.at <= steps);
+  return out.length > MAX_POINTS ? { points, from, to } : { points: out, from, to };
+}
+/** Take a stretch of a line out: it runs straight across from what came before to what comes after. */
+export const cutPiece = (points: AutoPoint[], from: number, to: number, steps: number): AutoPoint[] => (points.some((p) => p.at < from || p.at > to) ? splicePoints(points, [], from, to).filter((p) => p.at <= steps) : []);
+/** A piece made longer or shorter. When two points land on one step, the first is kept, and the last point always is. */
+export function stretchPiece(piece: LinePiece, length: number): LinePiece {
+  const to = Math.max(1, Math.round(length)); if (!piece.length) return piece;
+  const out: AutoPoint[] = []; piece.points.forEach((p, i) => { const at = i === piece.points.length - 1 ? to : Math.round((p.at * to) / piece.length); const last = out[out.length - 1]; if (last && last.at >= at) { if (i === piece.points.length - 1) out[out.length - 1] = { ...p, at }; return; } out.push({ ...p, at }); });
+  return { length: to, points: out };
+}
+export const flipPiece = (piece: LinePiece): LinePiece => ({ ...piece, points: piece.points.map((p) => ({ ...p, v: Number((1 - p.v).toFixed(4)) })) });
+/** Back to front. A bend belongs to the line that leaves a point, so it goes to the point that was at the line's other end, turned round. */
+export const reversePiece = (piece: LinePiece): LinePiece => ({ ...piece, points: piece.points.map((p, i, all) => { const c = all[i - 1]?.c; return { at: piece.length - p.at, v: p.v, ...(c ? { c: -c } : {}) }; }).reverse() });
 /** Whether any lane moves its setting between two places in the song. */
 export function movesBetween(song: WholeSong, a: number, b: number): boolean {
   const any = (x: Lanes) => (x.auto ?? []).some((l) => l.points.length > 1 && valueAt(l.points, a) !== valueAt(l.points, b));

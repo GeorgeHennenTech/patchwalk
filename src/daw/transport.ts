@@ -10,6 +10,7 @@ import { newContext } from "../synth/quality";
 import { buildDevice, type LiveDevice } from "./fxnodes";
 import { faderGain, masterGain, sendGain, songEvents, type Song } from "./song";
 import { automate, hasAutomation, movesBetween } from "./automation";
+import { followStep, hasMods, modulate, modValue, type Mod } from "./modulate";
 import { playSample, type SampleVoice } from "./sampler";
 
 /** The id of the strip that holds the effects on everything. */
@@ -70,12 +71,29 @@ export class Transport {
   /** Bring the audio in line with the song: a gain per track, a synth per synth track, levels, mutes and sounds. */
   /** Automation lanes switched off for now: a control was moved by hand, and it stays where it was put until the learner asks for the automation back. */
   autoOff: ReadonlySet<string> = new Set();
+  /** Where each knob that a modulator moves is right now (0 to 1 along its travel), by `overKey`; empty while the song stands still. */
+  readonly moved = new Map<string, number>();
+  /** Taps before a track's effects and level, for followers: a follower that moves its own track's level must not hear the result. */
+  private hears = new Map<string, AnalyserNode>();
+  private follows = new Map<string, { v: number; at: number }>();
+  /** What a follower gives at this moment: how loud the track it listens to is, smoothed by its rise and fall. */
+  private follow(strip: string, m: Mod): number {
+    const ctx = this.ctx!, key = `${strip}|${m.id}`, was = this.follows.get(key), source = m.source || strip, from = this.ins.get(source);
+    if (was && was.at === ctx.currentTime) return was.v;
+    let tap = this.hears.get(source); if (!tap && from) { tap = ctx.createAnalyser(); tap.fftSize = 2048; from.connect(tap); this.hears.set(source, tap); }
+    let peak = 0; if (tap && from) { const x = new Float32Array(tap.fftSize); tap.getFloatTimeDomainData(x); for (const s of x) { const a = Math.abs(s); if (a > peak) peak = a; } }
+    const v = followStep(was?.v ?? 0, peak, m, was ? ctx.currentTime - was.at : 0.025); this.follows.set(key, { v, at: ctx.currentTime });
+    return v;
+  }
+  /** What a modulator gives right now, to be drawn: nothing while the song stands still. */
+  modNow(strip: string, m: Mod): number | undefined { return this.place < 0 || !m.on ? undefined : m.kind === "follow" ? this.follows.get(`${strip}|${m.id}`)?.v : modValue(m, this.place); }
   /** each strip's own way to the master, after its sends are taken */
   private dry = new Map<string, GainNode>();
   sync(): void {
     if (!this.ctx) return;
     // while the song plays, automated settings are where their lanes put them at this moment
-    const ctx = this.ctx, song = this.place >= 0 ? automate(this.read(), this.place, this.autoOff) : this.read(), on = audibleOf(song.tracks), t = ctx.currentTime;
+    this.moved.clear();
+    const ctx = this.ctx, song = this.place >= 0 ? modulate(automate(this.read(), this.place, this.autoOff), this.place, (strip, m) => this.follow(strip, m), this.moved) : this.read(), on = audibleOf(song.tracks), t = ctx.currentTime;
     this.master!.gain.setTargetAtTime(masterGain(song.volume), t, 0.015);
     // a soloed return is heard alone: the tracks still play and still send to it, but their own way to the master is shut
     const soloed = song.returns.some((r) => r.solo);
@@ -123,7 +141,7 @@ export class Transport {
       if (strips.some((x) => x.id === id)) continue;
       const e = this.engines.get(id);
       if (e) { e.engine.stopScheduled(); e.engine.dispose(); this.engines.delete(id); this.gates.get(id)?.disconnect(); this.gates.delete(id); }
-      out.disconnect(); this.pans.get(id)?.disconnect(); this.pans.delete(id); this.dry.get(id)?.disconnect(); this.dry.delete(id); this.taps.delete(id); this.outs.delete(id); this.ins.get(id)?.disconnect(); this.ins.delete(id); this.chains.get(id)?.live.forEach((l) => l.dispose()); this.chains.delete(id);
+      out.disconnect(); this.pans.get(id)?.disconnect(); this.pans.delete(id); this.dry.get(id)?.disconnect(); this.dry.delete(id); this.taps.delete(id); this.outs.delete(id); this.ins.get(id)?.disconnect(); this.ins.delete(id); this.hears.delete(id); this.chains.get(id)?.live.forEach((l) => l.dispose()); this.chains.delete(id);
     }
   }
   /** Make sure sound can be made (call from a click or a key press). */
@@ -169,7 +187,7 @@ export class Transport {
     await prepareDevices(ctx);
     this.began = 0.05; this.sync();
     await devicesSettled(ctx);   // a device whose inside is fetched (the pitch shifter) must be in place before the first sample
-    const steps = song.bars * 16, moving = hasAutomation(song);
+    const steps = song.bars * 16, modded = hasMods(song), moving = hasAutomation(song) || modded;
     const hand = (n: number) => { for (const e of songEvents(song, n, n + 1)) {
       const at = this.began + e.at;
       if (e.kind === "hit") this.kit!.hit(e.pad, at, e.strength, this.ins.get(e.track) ?? this.master!, e.track);
@@ -188,7 +206,7 @@ export class Transport {
     }).catch(() => undefined);
       // Between two sixteenths the automated settings are moved as often as when the song plays live (about every
       // 25 ms), where a line really moves. Once a sixteenth alone made fast sweeps step in the saved file.
-      if (moving && movesBetween(song, n, n + 1)) { const parts = Math.min(8, Math.ceil(stepSeconds(song.bpm) / 0.025));
+      if (moving && (modded || movesBetween(song, n, n + 1))) { const parts = Math.min(8, Math.ceil(stepSeconds(song.bpm) / 0.025));
         for (let k = 1; k < parts; k++) void ctx.suspend(at + (k / parts) * stepSeconds(song.bpm)).then(() => { try { this.place = n + k / parts; this.sync(); } catch (e) { console.warn(`export: automation in step ${n} could not be moved`, e); } finally { void ctx.resume(); } }).catch(() => undefined); }
     }
     const buf = await ctx.startRendering(); this.place = -1;
@@ -252,11 +270,11 @@ export class Transport {
     const song0 = this.read(), first = this.loop ? 0 : Math.max(0, Math.min(song0.bars * 16 - 1, Math.round(from)));
     const lead = Math.max(0, Math.round(countIn)) * 16 * stepSeconds(song0.bpm), t0 = this.ctx!.currentTime + 0.08;
     for (let k = 0; k < Math.round(countIn) * 4; k++) this.kit!.tick(t0 + k * 4 * stepSeconds(song0.bpm), k % 4 === 0);
-    this.began = t0 + lead - stepTime(first, song0.bpm, song0.swing); this.next = first; this.due = []; this.shown = -1;
+    this.began = t0 + lead - stepTime(first, song0.bpm, song0.swing); this.next = first; this.due = []; this.shown = -1; this.follows.clear();
     this.sync();                                                   // devices that follow the bar (beat repeat) are told where bar 1 now is
     const pump = () => {
       const ctx = this.ctx!, song = this.read();
-      if (hasAutomation(song)) { this.place = Math.max(0, this.position()); this.sync(); } else if (this.place >= 0) { this.place = -1; this.sync(); }
+      if (hasAutomation(song) || hasMods(song)) { this.place = Math.max(0, this.position()); this.sync(); } else if (this.place >= 0) { this.place = -1; this.sync(); }
       while (this.began + stepTime(this.next, song.bpm, song.swing) < ctx.currentTime + AHEAD) {
         let step = -1;
         for (const e of songEvents(song, this.next, this.next + 1, this.loop, undefined, this.next === first)) {

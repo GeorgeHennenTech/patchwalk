@@ -8,7 +8,7 @@ import { Arrangement, DRAG_PART } from "./studio/Arrangement";
 import { AudioClipPanel } from "./studio/AudioClipPanel";
 import { KITS, kitFile, kitFor, kitSlots, type DrumKit } from "../daw/kits";
 import { DrumRack } from "./studio/DrumRack";
-import { automate, handChange, masterStrip, movedLanes, overKey, recordMoves, finishTake, followTake, newTake, MAX_LANES, MAX_POINTS } from "../daw/automation";
+import { automate, handChange, masterStrip, movedLanes, overKey, recordMoves, finishTake, followTake, newTake, MAX_LANES, MAX_POINTS, type ClipEnv } from "../daw/automation";
 import { ModRack } from "./studio/ModRack";
 import { ClipLines } from "./studio/ClipLines";
 import { DRAG_DEVICE, DeviceChain } from "./studio/DeviceChain";
@@ -228,7 +228,9 @@ export default function DawView() {
   const tempoMark = song.masterAuto?.some((l) => l.target === "tempo" && l.points.length) ? (over.has(overKey("master", "tempo")) ? "off" : "on") : undefined;
   const snap = grid < 1 || grid % 1 ? grid : 1, pencil = draw ? (grid === SNAP_OFF ? 1 : grid) : undefined;   // the grid the lines of automation keep to
   /** Does this setting of a track have a line, along the song or in one of its clips, and is it on? */
-  const markOf = (id: string, target: string) => { const has = (l: { target: string; points: unknown[] }) => l.target === target && l.points.length > 0, t = id === MASTER ? { auto: song.masterAuto } : song.tracks.find((x) => x.id === id) ?? song.returns.find((x) => x.id === id); return (t?.auto ?? []).some(has) || (t && "clips" in t && t.clips.some((c) => (c.env ?? []).some(has))) ? (over.has(overKey(id, target)) ? "off" as const : "on" as const) : undefined; };
+  const markOf = (id: string, target: string): "on" | "off" | undefined => { const has = (l: { target: string; points: unknown[] }) => l.target === target && l.points.length > 0, t = song.tracks.find((x) => x.id === id);
+    const own = id === MASTER ? song.masterAuto : t ? t.auto : song.returns.find((x) => x.id === id)?.auto, clips: readonly { env?: ClipEnv[] }[] = t?.clips ?? [];
+    return (own ?? []).some(has) || clips.some((c) => (c.env ?? []).some(has)) ? (over.has(overKey(id, target)) ? "off" : "on") : undefined; };
   const liveTrack = live.tracks.find((t) => t.id === track?.id) ?? track;
   const local = clip && step >= clip.start * STEPS_PER_BAR && step < (clip.start + clip.bars) * STEPS_PER_BAR ? step - clip.start * STEPS_PER_BAR : -1;
   const steps = clip ? clip.bars * STEPS_PER_BAR : 16;

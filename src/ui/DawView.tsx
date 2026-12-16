@@ -8,7 +8,7 @@ import { Arrangement, DRAG_PART } from "./studio/Arrangement";
 import { AudioClipPanel } from "./studio/AudioClipPanel";
 import { KITS, kitFile, kitFor, kitSlots, type DrumKit } from "../daw/kits";
 import { DrumRack } from "./studio/DrumRack";
-import { automate, movedLanes, overKey, recordMoves } from "../daw/automation";
+import { automate, movedLanes, overKey, recordMoves, finishTake, followTake, newTake, MAX_LANES, MAX_POINTS } from "../daw/automation";
 import { DRAG_DEVICE, DeviceChain } from "./studio/DeviceChain";
 import { SamplerPanel } from "./studio/SamplerPanel";
 import { newSampler } from "../daw/sampler";
@@ -81,9 +81,34 @@ export default function DawView() {
   // An automated control that is moved by hand (and not being recorded) stays where it was put: its lane is
   // switched off until "Re-enable automation" is pressed, as in a DAW.
   const [over, setOver] = useState<ReadonlySet<string>>(() => new Set()), moved = useRef<string[]>([]);
-  const change: typeof studio.change = (next) => studio.change((s) => { const made = typeof next === "function" ? next(s) : next; if (made === s) return made; const at = recRef.current ? transport.position() : -1; if (at >= 0) return recordMoves(s, made, Math.round(at), made.bars * STEPS_PER_BAR); moved.current.push(...movedLanes(s, made)); return made; });
+  // A pass of recording lasts from taking hold of a control to letting go of it. While it lasts the control's own
+  // line is switched off, so the old automation does not pull against the hand.
+  const take = useRef(newTake()), holding = useRef(false), letGo = useRef(0);
+  const [taking, setTaking] = useState<ReadonlySet<string>>(() => new Set());
+  const change: typeof studio.change = (next) => {
+    studio.change((s) => { const made = typeof next === "function" ? next(s) : next; if (made === s) return made; const at = recRef.current ? transport.position() : -1; if (at >= 0) return recordMoves(s, made, Math.round(at), made.bars * STEPS_PER_BAR, take.current); moved.current.push(...movedLanes(s, made)); return made; });
+    const keys = [...take.current.lanes.keys()];
+    if (take.current.full) { take.current.full = false; setNote(`That move could not be recorded: a track holds ${MAX_LANES} automation lanes of ${MAX_POINTS} points at most. Remove a lane, or use Simplify in a lane's Shape menu.`); }
+    if (!keys.length) return;
+    setTaking((was) => (was.size === keys.length && keys.every((k) => was.has(k)) ? was : new Set(keys)));
+    window.clearTimeout(letGo.current); if (!holding.current) letGo.current = window.setTimeout(() => endTake.current(), 300);   // moved from the keyboard: there is nothing to let go of
+  };
+  const endTake = useRef(() => undefined as void);
+  endTake.current = () => {
+    window.clearTimeout(letGo.current); const keys = [...take.current.lanes.keys()]; if (!keys.length) return;
+    const at = holding.current ? transport.position() : -1;
+    studio.change((s) => finishTake(s, take.current, at, s.bars * STEPS_PER_BAR));
+    setTaking(new Set()); setOver((o) => (keys.some((k) => o.has(k)) ? new Set([...o].filter((k) => !keys.includes(k))) : o));   // a line that was just recorded is in force again
+  };
+  useEffect(() => {
+    const down = () => { holding.current = true; }, up = () => { endTake.current(); holding.current = false; };
+    window.addEventListener("pointerdown", down, true); window.addEventListener("pointerup", up, true); window.addEventListener("pointercancel", up, true);
+    return () => { window.removeEventListener("pointerdown", down, true); window.removeEventListener("pointerup", up, true); window.removeEventListener("pointercancel", up, true); window.clearTimeout(letGo.current); };
+  }, []);
+  useEffect(() => { if (step >= 0 && holding.current && take.current.lanes.size) studio.change((s) => followTake(s, take.current, step, s.bars * STEPS_PER_BAR)); }, [step, studio]);
+  const offNow = useMemo(() => (taking.size ? new Set([...over, ...taking]) : over), [over, taking]);
   useEffect(() => { if (!moved.current.length) return; const add = moved.current; moved.current = []; setOver((o) => (add.every((k) => o.has(k)) ? o : new Set([...o, ...add]))); });
-  useEffect(() => { transport.autoOff = over; transport.sync(); }, [over, transport]);
+  useEffect(() => { transport.autoOff = offNow; transport.sync(); }, [offNow, transport]);
   /** The time marker: a place in the song, in bars, set by clicking on a track's lane. A clip is cut there. */
   const [mark, setMark] = useState<number>();
   const [picked, setPicked] = useState<{ track?: string; clip?: string }>(() => ({ track: song.tracks[0]?.id, clip: song.tracks[0]?.clips[0]?.id }));
@@ -95,6 +120,7 @@ export default function DawView() {
   const [detail, setDetail] = useState(true), [chosen, setChosen] = useState("");
   const [rec, setRec] = useState(false);
   recRef.current = rec;
+  useEffect(() => { if (!rec || !playing) endTake.current(); }, [rec, playing]);
   // Recording: how many bars of clicks come first, and whether what is played is added to what the clip holds
   // (overdub) or takes its place as the song passes over it (replace).
   const [countIn, setCountInState] = useState(() => Number(remembered("patchwalk.countin.v1", ["0", "1", "2", "4"], "1")));
@@ -193,7 +219,7 @@ export default function DawView() {
   const open = (s: Song) => { if (playing) toggle(); studio.change(s); moved.current = []; setOver(new Set()); setLoopOn(false); setLoopAt(undefined); setMark(undefined); pick(s.tracks[0]?.id, s.tracks[0]?.clips[0]?.id); };
   const add = (trackId: string, bar: number) => { if (trackOf(song, trackId)?.kind === "audio") { pick(trackId); setMark(bar); setCat("Samples"); setBrowser(true); setNote("An audio track holds sound files. Double-click one under Samples and it lands at the time marker."); return; } const made = addClip(song, trackId, bar); if (made) { change(made.song); pick(trackId, made.clip); setView("clip"); } };
   // while the song plays, sliders and faders are drawn where their automation has put them
-  const live = useMemo(() => (playing && step >= 0 ? automate(song, step, over) : song), [song, playing, step, over]);
+  const live = useMemo(() => (playing && step >= 0 ? automate(song, step, offNow) : song), [song, playing, step, offNow]);
   const liveTrack = live.tracks.find((t) => t.id === track?.id) ?? track;
   const local = clip && step >= clip.start * STEPS_PER_BAR && step < (clip.start + clip.bars) * STEPS_PER_BAR ? step - clip.start * STEPS_PER_BAR : -1;
   const steps = clip ? clip.bars * STEPS_PER_BAR : 16;
@@ -671,7 +697,7 @@ export default function DawView() {
           <button className={`tb-tog${loop ? " on" : ""}`} aria-pressed={!!loop} onClick={act.loopSwitch} title={`Loop: switch the looped stretch on and off. ${MOD}+L puts the loop on the selected clip.`}>Loop</button>{loopAt && <span className="tb-loopnums"><label title="The bar the loop starts on (a quarter is one beat)">from<input type="number" min={1} max={song.bars} step={0.25} value={loopAt.start + 1} onChange={(e) => { const v = Number(e.target.value) - 1; if (Number.isFinite(v)) { const st = Math.min(Math.max(0, Math.round(v * 4) / 4), song.bars - 0.25); setLoopAt({ start: st, bars: Math.min(loopAt.bars, song.bars - st) }); } }} /></label><label title="The loop's length in bars (a quarter is one beat)">for<input type="number" min={0.25} max={song.bars} step={0.25} value={loopAt.bars} onChange={(e) => { const v = Number(e.target.value); if (Number.isFinite(v)) setLoopAt({ start: loopAt.start, bars: Math.min(Math.max(0.25, Math.round(v * 4) / 4), song.bars - loopAt.start) }); }} /></label></span>}
         </div>
         <div className="tb-group">
-          <button className={`tb-tog${draw ? " on" : ""}`} aria-pressed={draw} onClick={() => setDraw(!draw)} title="Draw mode: click and drag in the piano roll to write notes (B)">✎ Draw</button>
+          <button className={`tb-tog${draw ? " on" : ""}`} aria-pressed={draw} onClick={() => setDraw(!draw)} title="Draw mode (B): click and drag in the piano roll to write notes, or on an automation lane to draw its line. The line keeps to the grid; hold Alt to draw freely.">✎ Draw</button>
           <button className={`tb-tog${keysOn ? " on" : ""}`} aria-pressed={keysOn} onClick={() => setKeysOn(!keysOn)} title="Computer keyboard: the letter keys A to K play the selected synth track (M)">⌨ Keys</button>
           <button onClick={undo} disabled={!studio.canUndo} title={`Undo (${MOD}+Z)`} aria-label="Undo">↶</button>
           <button onClick={redo} disabled={!studio.canRedo} title={`Redo (${mac ? "Cmd+Shift+Z" : "Ctrl+Y"})`} aria-label="Redo">↷</button>
@@ -743,7 +769,7 @@ export default function DawView() {
               <button onClick={() => { studio.mark(); const next = addReturn(song); change(next); setRet(next.returns.find((r) => !song.returns.some((x) => x.id === r.id))?.id); }} disabled={song.returns.length >= MAX_RETURNS} title="A return track has no clips: tracks send some of their sound to it and it comes back through its effects, so one reverb or delay can serve every track">+ Return track</button>
             </span>
           </div>
-          <Arrangement song={song} peaksOf={peaksOf} lettersFree={() => keysOff.current} onOpen={setView} onJump={act.jump} mark={mark} onMarkAt={setMark} overridden={over} onMarker={(bar) => { const had = song.markers?.find((m) => m.bar === bar)?.name ?? ""; const name = window.prompt(had ? `Rename the marker on bar ${bar + 1}, or empty the box to remove it` : `Name this place (bar ${bar + 1}): intro, drop, break…`, had); if (name !== null) { studio.mark(); change((s) => setMarker(s, bar, name)); } }} live={live} back={back?.id} onBack={setRet} onSeek={(bar) => playFrom(bar * STEPS_PER_BAR)} onChange={change} onMark={() => studio.mark()} levelOf={(id) => transport.trackLevel(id)} masterLevel={() => { const l = transport.levels(); return Math.max(l.left, l.right) + 3; }} masterStereo={masterStereo} picked={picked} also={also} onPick={pick} onAdd={add} onPlace={(from, c, to, bar, copy) => { const made = placeClip(song, from, c, to, bar, copy); if (!made) { studio.mark(); return; }   /* a drop where it already is: the start of a length drag, its own step to undo */ studio.mark(); change(made.song); pick(made.track, made.clip); setNote(copy ? "Copied the clip." : "Moved the clip."); }} onBars={(t, c, bars) => change((s) => setClipBars(s, t, c, bars))} onDropPart={(t, bar, key) => usePart(key, t, bar, false)} onMenu={(at, t, where, bar) => setArrMenu({ ...at, track: t, where, bar })} step={step} loop={loop} brace={loopAt && loopAt.start < song.bars ? loopAt : undefined} onBrace={(b) => { setLoopAt(b); setLoopOn(true); }} renaming={renaming} />
+          <Arrangement song={song} peaksOf={peaksOf} lettersFree={() => keysOff.current} onOpen={setView} onJump={act.jump} mark={mark} onMarkAt={setMark} overridden={over} pencil={draw ? grid : undefined} onMarker={(bar) => { const had = song.markers?.find((m) => m.bar === bar)?.name ?? ""; const name = window.prompt(had ? `Rename the marker on bar ${bar + 1}, or empty the box to remove it` : `Name this place (bar ${bar + 1}): intro, drop, break…`, had); if (name !== null) { studio.mark(); change((s) => setMarker(s, bar, name)); } }} live={live} back={back?.id} onBack={setRet} onSeek={(bar) => playFrom(bar * STEPS_PER_BAR)} onChange={change} onMark={() => studio.mark()} levelOf={(id) => transport.trackLevel(id)} masterLevel={() => { const l = transport.levels(); return Math.max(l.left, l.right) + 3; }} masterStereo={masterStereo} picked={picked} also={also} onPick={pick} onAdd={add} onPlace={(from, c, to, bar, copy) => { const made = placeClip(song, from, c, to, bar, copy); if (!made) { studio.mark(); return; }   /* a drop where it already is: the start of a length drag, its own step to undo */ studio.mark(); change(made.song); pick(made.track, made.clip); setNote(copy ? "Copied the clip." : "Moved the clip."); }} onBars={(t, c, bars) => change((s) => setClipBars(s, t, c, bars))} onDropPart={(t, bar, key) => usePart(key, t, bar, false)} onMenu={(at, t, where, bar) => setArrMenu({ ...at, track: t, where, bar })} step={step} loop={loop} brace={loopAt && loopAt.start < song.bars ? loopAt : undefined} onBrace={(b) => { setLoopAt(b); setLoopOn(true); }} renaming={renaming} />
         </div>
       </div>
 

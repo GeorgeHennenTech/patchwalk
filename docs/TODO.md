@@ -16,7 +16,7 @@ The working list for the owner and the assistant. Tick a box when a thing is don
 - [x] Browser tests green again (11 Dec 2026): folder uploads are taken in path order (organize.e2e); the sweep and warp readings take the cleanest of up to three listens (clean.e2e); the time-editing test sets its loop through the boxes
 - [x] Automation upgrades, first half (16 Dec 2026): recording replaces the old line, recorded points thinned, Simplify and Clear, Draw mode in lanes, shapes over the loop, smooth exports
 - [x] Automation upgrades, second half: select, copy, move and stretch part of a lane; modulators (LFO, follower, drawn curve) on any knob (16 Dec 2026)
-- [ ] Automation, what is left (docs/ABLETON_GAPS.md 1c: 5, 6, 9 to 12): typed values, re-enable one lane, points finer than a sixteenth, switches and menus, tempo automation, clip envelopes
+- [x] Automation, the rest (docs/ABLETON_GAPS.md 1c is finished, 16 Dec 2026): typed values, re-enable one lane, the arm button, joined ramps, points finer than a sixteenth, switches and menus, drum pads, note effects, tempo automation, clip envelopes with their own length
 - [x] Bitwig manual studied (16 Dec 2026): docs/BITWIG_STUDY.md (what to borrow, what to skip, when to buy); GRID_PLAN.md corrected on feedback and sample rate
 - [ ] Read the free MIND papers in docs/syllabus/READING_LIST.md and raise those lessons from partly to sourced
 - [x] Studio quick wins, round 2 (built 15 Dec 2026; not built: moving synth knobs, CPU meter): listed in docs/ABLETON_GAPS.md section 1b (follow, grid keys, names and colours, capture, quantize amount, velocity ramps, moving knobs, hear racks and songs, cut and paste time, solo returns, higher limits, audio clip reverse and fades)
@@ -246,7 +246,7 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Studio: sends cannot be automated
 - [x] Studio: faders in dB up to +6, send automation, mix readout (average and width), more scales, odd song lengths kept (25 Nov)
 - [x] Studio: aligned with Ableton's Arrangement View: double-click loading, C3 naming and all 128 notes, 0 on notes, loop that stays, Home, solo alone, A and W keys, Control Bar order, pad 1 bottom-left (25 Nov)
-- [ ] Studio, left from the Ableton audit: Automation Arm, resize a clip from its left edge, time selection, MIDI effects and the drum rack in one device row, tempo 20 to 999 with decimals, Ctrl-drag copy on Windows
+- [ ] Studio, left from the Ableton audit: resize a clip from its left edge, time selection, MIDI effects and the drum rack in one device row, tempo 20 to 999 with decimals, Ctrl-drag copy on Windows
 - [ ] Studio, biggest gaps against the manual (see the end of docs/ABLETON_GAPS.md): audio tracks with warping, Session View, longer songs and more tracks, device presets, racks with macros
 - [x] Studio: light-grey look in the spirit of Ableton's default theme (26 Nov)
 - [x] Studio: audio tracks, first version: sound files as clips, warp by speed, gain, transpose, keep-pitch stretch (26 Nov)

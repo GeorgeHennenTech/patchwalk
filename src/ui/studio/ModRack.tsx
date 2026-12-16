@@ -2,7 +2,7 @@
 // as eight knobs. They sit under the effects; while one is being linked, a click on any knob above links it.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { SHAPES, drawShape, overKey, targetsOf, type Shape, type Strip } from "../../daw/automation";
-import { CURVE_STEPS, LFO_SHAPES, LINK_CURVES, MAX_LINKS, MAX_MODS, MOD_KINDS, MOD_NAMES, MOD_RATES, addMod, linkMod, setMod, type Mod, type ModKind } from "../../daw/modulate";
+import { CURVE_STEPS, LFO_SHAPES, LINK_CURVES, MAX_LINKS, MAX_MODS, MOD_KINDS, MOD_NAMES, MOD_RATES, addMod, canModulate, linkMod, setMod, type Mod, type ModKind } from "../../daw/modulate";
 import { ModContext } from "./DeviceChain";
 import { LineArea } from "./LineArea";
 
@@ -22,7 +22,7 @@ function Slide({ label, v, min, max, step, text, set }: { label: string; v: numb
 }
 
 export function ModRack({ id, strip, mods, tracks, onMods, onMark, read, moved, children }: { /** the track's, return's or master's id */ id: string; strip: Strip & { kind?: string }; mods: Mod[]; /** the tracks a follower can listen to */ tracks: { id: string; name: string }[]; onMods: (next: Mod[]) => void; onMark: () => void; /** what a modulator gives right now */ read: (m: Mod) => number | undefined; /** where each moved knob is right now, by `overKey` */ moved: ReadonlyMap<string, number>; /** the chain of effects whose knobs can be clicked to link them */ children: React.ReactNode }) {
-  const [linking, setLinking] = useState<string>(), targets = targetsOf(strip), groups = [...new Set(targets.map((t) => t.group))];
+  const [linking, setLinking] = useState<string>(), targets = targetsOf(strip).filter(canModulate), groups = [...new Set(targets.map((t) => t.group))];
   const latest = useRef({ mods, onMods, linking }); latest.current = { mods, onMods, linking };
   useEffect(() => { if (!linking) return; const key = (e: KeyboardEvent) => { if (e.key === "Escape") setLinking(undefined); }; window.addEventListener("keydown", key); return () => window.removeEventListener("keydown", key); }, [linking]);
   const pick = useCallback((target: string) => { const l = latest.current; if (l.linking) { onMark(); l.onMods(linkMod(l.mods, l.linking, target)); setLinking(undefined); } }, [onMark]);

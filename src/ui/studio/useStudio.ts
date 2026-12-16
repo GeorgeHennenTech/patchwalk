@@ -41,7 +41,7 @@ export function useStudio() {
   const put = useCallback((after: Song) => {
     const before = now.current;
     now.current = after;
-    if (before.bpm !== after.bpm || before.swing !== after.swing) transport.current!.retime(before);
+    if (before.bpm !== after.bpm || before.swing !== after.swing || before.masterAuto !== after.masterAuto || before.bars !== after.bars) transport.current!.retime(before);
     transport.current!.sync();
     setSong(after);
   }, []);

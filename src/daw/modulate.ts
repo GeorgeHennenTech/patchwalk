@@ -2,7 +2,7 @@
 // while the song plays. A knob's place is where it was set (or where automation has put it) plus, for every
 // modulator linked to it, the modulator's value times the link's amount. Everything here works from the place
 // in the song, so a song moves the same way every time it plays and in an exported file. `Transport` applies it.
-import { bent, placeTargets, readTarget, targetsOf, tidyPoint, toUnit, fromUnit, valueAt, masterStrip, overKey, type AutoPoint, type AutoLane, type Strip } from "./automation";
+import { bent, placeTargets, readTarget, targetsOf, tidyPoint, toUnit, fromUnit, valueAt, masterStrip, overKey, type AutoPoint, type AutoLane, type AutoTarget, type Strip } from "./automation";
 import type { Device } from "./devices";
 
 export const MOD_KINDS = ["lfo", "follow", "curve"] as const;
@@ -62,7 +62,9 @@ export function linkValue(v: number, curve = 0): number {
 export const followStep = (was: number, level: number, m: Pick<Mod, "gain" | "rise" | "fall">, seconds: number): number => { const to = clamp(level * 10 ** (m.gain / 20), 0, 1); return to + (was - to) * Math.exp(-seconds / (Math.max(1, to > was ? m.rise : m.fall) / 1000)); };
 
 type Modded = { mods?: Mod[] };
-type SongLike = { tracks: (Strip & Modded & { id?: string })[]; returns?: (Strip & Modded & { id: string })[]; volume?: number; masterFx?: Device[]; masterAuto?: AutoLane[]; masterMods?: Mod[] };
+/** What a modulator can move: anything but the tempo (the modulators themselves run by it), the settings that are read when a hit or a note starts, and the synth's own switches (each change would build its notes anew). */
+export const canModulate = (t: Pick<AutoTarget, "id" | "choices">): boolean => t.id !== "tempo" && !/^[pn]:/.test(t.id) && !(t.choices && t.id.startsWith("s:"));
+type SongLike = { bpm?: number; tracks: (Strip & Modded & { id?: string })[]; returns?: (Strip & Modded & { id: string })[]; volume?: number; masterFx?: Device[]; masterAuto?: AutoLane[]; masterMods?: Mod[] };
 const working = (mods?: Mod[]) => (mods ?? []).some((m) => m.on && m.links.some((l) => l.amount));
 export const hasMods = (s: SongLike): boolean => s.tracks.some((t) => working(t.mods)) || (s.returns ?? []).some((r) => working(r.mods)) || working(s.masterMods);
 
@@ -73,7 +75,7 @@ function modulateStrip<T extends Strip>(t: T, id: string, mods: Mod[] | undefine
   const push = new Map<string, number>();
   for (const m of mods!) { if (!m.on || !m.links.length) continue; const v = m.kind === "follow" ? hear(id, m) : modValue(m, place); for (const l of m.links) push.set(l.target, (push.get(l.target) ?? 0) + l.amount * linkValue(v, l.curve)); }
   const moves: [string, number][] = [];
-  for (const target of targetsOf(t)) { const by = push.get(target.id); if (by === undefined) continue; const was = readTarget(t, target.id); if (was === undefined) continue; const to = clamp(toUnit(target, was) + by, 0, 1); now?.set(overKey(id, target.id), to); moves.push([target.id, fromUnit(target, to)]); }
+  for (const target of targetsOf(t)) { const by = push.get(target.id); if (by === undefined || !canModulate(target)) continue; const was = readTarget(t, target.id); if (was === undefined) continue; const to = clamp(toUnit(target, was) + by, 0, 1); now?.set(overKey(id, target.id), to); moves.push([target.id, fromUnit(target, to)]); }
   return moves.length ? placeTargets(t, moves) : t;
 }
 /** The song as it stands at a place along it, with its modulators' pushes added. `now`, when given, is told where each moved knob is (0 to 1), by `overKey`. */

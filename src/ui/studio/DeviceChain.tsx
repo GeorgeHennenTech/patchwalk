@@ -56,11 +56,12 @@ function Cells({ spec, d, set, list, marks }: { marks?: (param: string) => "on" 
   const cells: ParamSpec[][] = [], mod = useContext(ModContext);
   for (const s of list) { const sw = s.choices?.length === 2, last = cells[cells.length - 1]; if (sw && last && last.length < 2 && last[0]!.choices?.length === 2) last.push(s); else cells.push([s]); }
   const nameOf = (s: ParamSpec) => `${spec.name} ${s.group ? `${s.group} ` : ""}${s.label}`;
+  const mark = (id: string) => { const m = marks?.(id); return m && <i className={`knob-auto ${m}`} title={m === "on" ? "This has automation" : "Its automation is switched off because you changed it by hand"} />; };
   return (
     <div className="dev-params">
       {cells.map((cell) => { const s = cell[0]!, v = d.p[s.id] ?? s.def;
-        if (s.choices?.length === 2) return <div key={s.id} className="dev-switches">{cell.map((x) => { const on = !!(d.p[x.id] ?? x.def); return <button key={x.id} className={`dev-sw${on ? " on" : ""}`} aria-pressed={on} aria-label={nameOf(x)} onClick={() => set(x.id, on ? 0 : 1)}>{x.label}</button>; })}</div>;
-        if (s.choices) return <label key={s.id} className="dev-menu"><span className="dev-label">{s.label}</span><select value={v} aria-label={nameOf(s)} onChange={(e) => set(s.id, Number(e.target.value))}>{s.choices.map((c, i) => <option key={c} value={i}>{c}</option>)}</select></label>;
+        if (s.choices?.length === 2) return <div key={s.id} className="dev-switches">{cell.map((x) => { const on = !!(d.p[x.id] ?? x.def); return <button key={x.id} className={`dev-sw${on ? " on" : ""}`} aria-pressed={on} aria-label={nameOf(x)} onClick={() => set(x.id, on ? 0 : 1)}>{x.label}{mark(x.id)}</button>; })}</div>;
+        if (s.choices) return <label key={s.id} className="dev-menu"><span className="dev-label">{s.label}{mark(s.id)}</span><select value={v} aria-label={nameOf(s)} onChange={(e) => set(s.id, Number(e.target.value))}>{s.choices.map((c, i) => <option key={c} value={i}>{c}</option>)}</select></label>;
         return <Knob key={s.id} s={s} v={v} name={nameOf(s)} auto={marks?.(s.id)} moved={mod?.linked(`d:${d.id}:${s.id}`) ? () => mod.now(`d:${d.id}:${s.id}`) : undefined} pick={mod?.pick && (() => mod.pick!(`d:${d.id}:${s.id}`))} set={(x) => set(s.id, x)} />; })}
     </div>
   );
@@ -196,7 +197,7 @@ export function DeviceChain({ devices, onChange, reduction, analyser, kind = "au
             <header draggable tabIndex={0} title={`${spec.about} In Ableton Live: ${spec.like}. Drag to move it; Delete removes it.`} onDragStart={(e) => { e.dataTransfer.setData(DRAG_DEVICE, `move:${d.id}`); e.dataTransfer.effectAllowed = "move"; }} onMouseDown={() => setPicked(d.id)} onFocus={() => setPicked(d.id)}
               onKeyDown={(e) => { if (e.target !== e.currentTarget) return; if (e.key === "Delete" || e.key === "Backspace") { e.preventDefault(); e.stopPropagation(); onChange(removeDevice(devices, d.id)); } else if (e.key === "0") { e.preventDefault(); e.stopPropagation(); onChange(toggleDevice(devices, d.id)); } }}>
               <button className={`dev-on${d.on ? " on" : ""}`} aria-pressed={d.on} aria-label={`${spec.name} on`} title="Switch this device on or off" onClick={() => onChange(toggleDevice(devices, d.id))} />
-              <b>{spec.name}</b>
+              <b>{spec.name}</b>{marks?.(d.id, "on") && <i className={`knob-auto ${marks(d.id, "on")}`} title="Its on and off switch has automation" />}
               {spec.note && <span className="dev-info" title={spec.note} aria-label={spec.note}>i</span>}
               <button className="dev-round" aria-label={`Move ${spec.name} earlier`} title="Earlier in the chain" disabled={i === 0} onClick={() => onChange(moveDevice(devices, d.id, -1))}>◀</button>
               <button className="dev-round" aria-label={`Move ${spec.name} later`} title="Later in the chain" disabled={i === devices.length - 1} onClick={() => onChange(moveDevice(devices, d.id, 1))}>▶</button>

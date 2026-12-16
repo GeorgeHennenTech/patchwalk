@@ -10,11 +10,11 @@ describe("automation", () => {
     expect([0, 16, 24, 32, 40, 48, 200].map((s) => valueAt(pts, s))).toEqual([0, 0, 0.5, 1, 0.75, 0.5, 0.5]);
     expect(valueAt([{ at: 8, v: 0.3 }], 100)).toBe(0.3);
   });
-  it("a track's level, its pan and every slider of its effects can be automated, but not menus or switches", () => {
+  it("a track's level, its pan and every setting of its effects can be automated, switches and menus too", () => {
     const song = setDevices(newSong(), "t1", addDevice(addDevice([], "autofilter"), "utility")), ids = targetsOf(song.tracks[0]!).map((t) => t.id);
     expect(ids.slice(0, 2)).toEqual(["level", "pan"]);
     expect(ids).toContain("d:d1:freq"); expect(ids).toContain("d:d2:gain");
-    expect(ids).not.toContain("d:d1:type"); expect(ids).not.toContain("d:d2:mono");
+    expect(ids).toContain("d:d1:type"); expect(ids).toContain("d:d2:mono"); expect(ids).toContain("d:d1:on");
   });
   it("0 to 1 becomes the setting's own value; a frequency moves in ratios", () => {
     const level = { min: 0, max: 100, step: 1 }, freq = { min: 30, max: 18000, step: 1, log: true };
@@ -111,7 +111,7 @@ describe("automation on return tracks and the master", () => {
     expect(hasAutomation(s)).toBe(true);
     const at8 = automate(s, 8);
     expect(at8.returns[0]!.level).toBe(50); expect(at8.volume).toBe(50); expect(s.volume).toBe(85);
-    expect(targetsOf(masterStrip(s)).map((t) => t.label)).toEqual(["Master volume"]);
+    expect(targetsOf(masterStrip(s)).map((t) => t.label)).toEqual(["Master volume", "Tempo"]);
     const back = tidySong(JSON.parse(JSON.stringify(s)))!;
     expect(back.masterAuto).toEqual(s.masterAuto); expect(back.returns[0]!.auto).toEqual(s.returns[0]!.auto);
   });

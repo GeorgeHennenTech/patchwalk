@@ -535,6 +535,7 @@ tr.dim td { opacity: 0.6; }
 .daw2 .auto-area polyline { fill: none; stroke: #7ec8ff; stroke-width: 1.6; }
 .daw2 .auto-pt { position: absolute; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; padding: 0; border-radius: 50%; background: #10202c; border: 2px solid #7ec8ff; cursor: grab; }
 .daw2 .auto-pt:hover, .daw2 .auto-pt:focus-visible { background: #7ec8ff; }
+.daw2 .auto-area.pencil { cursor: cell; } .daw2 .auto-area.pencil .auto-pt { pointer-events: none; opacity: 0.55; }
 .daw2 .auto-empty { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); font-size: 11px; color: var(--dim); pointer-events: none; }
 .daw2 .auto-target { flex: 1; min-width: 0; font-size: 11.5px; } .daw2 .auto-tip { flex: none; width: 74px; font-size: 11px; color: var(--dim); text-align: right; white-space: nowrap; overflow: hidden; }
 

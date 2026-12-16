@@ -14,7 +14,9 @@ The working list for the owner and the assistant. Tick a box when a thing is don
 - [x] Live devices pass (11 Dec 2026): DAW.33 adds External Audio Effect, Drift, Convolution Reverb and Granulator II
 - [x] Studio quick wins (11 Dec 2026): insert silence, delete time, duplicate time; a loop brace to drag with start and length fields; Cmd/Ctrl+Up/Down halve or double the loop; Cmd/Ctrl+Shift+E downloads MIDI; saved breaks, clips and starting patterns can be heard before loading. Not yet: cut and paste time, H and W fit
 - [x] Browser tests green again (11 Dec 2026): folder uploads are taken in path order (organize.e2e); the sweep and warp readings take the cleanest of up to three listens (clean.e2e); the time-editing test sets its loop through the boxes
-- [ ] Automation upgrades: compared with Live, ranked in docs/ABLETON_GAPS.md section 1c; awaiting the owner's go-ahead
+- [x] Automation upgrades, first half (16 Dec 2026): recording replaces the old line, recorded points thinned, Simplify and Clear, Draw mode in lanes, shapes over the loop, smooth exports
+- [ ] Automation upgrades, second half (docs/ABLETON_GAPS.md 1c, 6 to 12): select, copy and stretch part of a lane; then modulators (LFO, follower, drawn curve) on any knob, following docs/BITWIG_STUDY.md section 4
+- [x] Bitwig manual studied (16 Dec 2026): docs/BITWIG_STUDY.md (what to borrow, what to skip, when to buy); GRID_PLAN.md corrected on feedback and sample rate
 - [ ] Read the free MIND papers in docs/syllabus/READING_LIST.md and raise those lessons from partly to sourced
 - [x] Studio quick wins, round 2 (built 15 Dec 2026; not built: moving synth knobs, CPU meter): listed in docs/ABLETON_GAPS.md section 1b (follow, grid keys, names and colours, capture, quantize amount, velocity ramps, moving knobs, hear racks and songs, cut and paste time, solo returns, higher limits, audio clip reverse and fades)
 - [ ] Owner: find the texts in docs/syllabus/LITERATURE_NEEDED.md (tier 1 first)

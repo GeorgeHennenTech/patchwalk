@@ -50,7 +50,7 @@ test("waves keep their shape, the limiter holds, tables are evened out and sweep
   test.setTimeout(120_000);
   const errors = watchErrors(page);
   await openLesson(page, "Wavetables");
-  expect(await page.evaluate(() => (window as unknown as { __patchwalkEngine: E }).__patchwalkEngine.limited)).toBe(true);
+  await expect.poll(() => page.evaluate(() => (window as unknown as { __patchwalkEngine: E }).__patchwalkEngine.limited)).toBe(true);   // the limiter is fetched, so it can arrive a moment after the page
 
   // 1. shapes: with everything switched off a saw and a square come out as drawn (their flat parts used to be bent)
   const sine = await read(page, { shape: "sine" }), saw = await read(page, { shape: "saw" }), square = await read(page, { shape: "square" });

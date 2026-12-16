@@ -97,24 +97,73 @@ export function carryAuto(lanes: AutoLane[], from: number, to: number, length: n
   return changed ? out : lanes;
 }
 /**
+ * A pass of recording: one control being held and moved, from the moment it is taken hold of to the moment it
+ * is let go. `old` is the lane as it was before the pass, so that what the pass goes over is replaced and the
+ * line on either side of it stays exactly as it was.
+ */
+interface TakeLane { strip: string; target: string; old: AutoPoint[]; made: AutoPoint[]; last: number }
+export interface Take { lanes: Map<string, TakeLane>; /** something could not be written: every lane is used, or a lane holds all the points it can */ full: boolean }
+export const newTake = (): Take => ({ lanes: new Map(), full: false });
+/** How far a recorded line may be from the movement that was made, as a share of the setting's range, when it is tidied to fewer points. */
+export const RECORD_SLACK = 0.008;
+const written = (e: TakeLane) => splicePoints(e.old, e.made, e.made[0]!.at, e.last);
+/** A pass that is over: the value is held to where the control was let go, and the points it does not need are taken out. */
+function closed(e: TakeLane): AutoPoint[] {
+  const end = e.made[e.made.length - 1]!, made = e.last > end.at ? [...e.made, { at: e.last, v: end.v }] : e.made;
+  return splicePoints(e.old, thinPoints(made, RECORD_SLACK), made[0]!.at, e.last);
+}
+/**
  * Recording automation: the song was `before`, a control was moved and it is now `after`. Every setting that
  * a lane could move and that differs gets a point at this place in the song, on its lane (a new lane when
- * the track has room; when it has none, that setting is not recorded).
+ * the track has room; when it has none, that setting is not recorded and the take says it is full). With a
+ * `take`, what the lane held where the pass goes over is replaced; without one, the point is just added.
  */
-export function recordMoves<S extends WholeSong>(before: S, after: S, step: number, steps: number): S {
-  const one = <T extends Auto>(a: T, b: T): AutoLane[] | undefined => {
+export function recordMoves<S extends WholeSong>(before: S, after: S, step: number, steps: number, take?: Take): S {
+  const one = <T extends Auto>(a: T, b: T, strip: string): AutoLane[] | undefined => {
     let lanes = b.auto ?? [], touched = false;
     for (const t of targetsOf(b)) { const was = read(a, t.id), now = read(b, t.id); if (was === undefined || now === undefined || was === now) continue;
-      let i = lanes.findIndex((l) => l.target === t.id); if (i < 0) { const grown = addLane(lanes, b, t.id); if (grown === lanes) continue; lanes = grown; i = lanes.length - 1; }
-      const put = putPoint(lanes, i, { at: step, v: toUnit(t, now) }, steps); if (put.index >= 0) { lanes = put.lanes; touched = true; } }
+      let i = lanes.findIndex((l) => l.target === t.id); if (i < 0) { const grown = addLane(lanes, b, t.id); if (grown === lanes) { if (take) take.full = true; continue; } lanes = grown; i = lanes.length - 1; }
+      if (!take) { const put = putPoint(lanes, i, { at: step, v: toUnit(t, now) }, steps); if (put.index >= 0) { lanes = put.lanes; touched = true; } continue; }
+      const key = overKey(strip, t.id), had = take.lanes.get(key), set = (points: AutoPoint[]) => { lanes = lanes.map((l, k) => (k === i ? { ...l, points } : l)); };
+      if (had && step < had.last - 1) set(closed(had));   // the song has gone back to the start of its loop: that pass is over
+      const e: TakeLane = had && step >= had.last - 1 ? had : { strip, target: t.id, old: lanes[i]!.points, made: [], last: clamp(step, 0, steps) };
+      const p = tidyPoint({ at: Math.max(step, e.last), v: toUnit(t, now) }, steps), end = e.made[e.made.length - 1];
+      const made = [...e.made.filter((x) => x.at < p.at), ...(end && p.at - end.at > 1 ? [{ at: p.at - 1, v: end.v }] : []), p];   // a control that was held still stays where it was until it moves
+      const next = { ...e, made, last: p.at }, points = written(next); if (points.length > MAX_POINTS) { take.full = true; continue; }
+      take.lanes.set(key, next); set(points); touched = true; }
     return touched ? lanes : undefined;
   };
   let next = after;
-  const tracks = after.tracks.map((b, i) => { const a = before.tracks[i]; const lanes = a && (a as { id?: string }).id === (b as { id?: string }).id ? one(a, b) : undefined; return lanes ? { ...b, auto: lanes } : b; });
+  const tracks = after.tracks.map((b, i) => { const a = before.tracks[i], id = (b as { id?: string }).id; const lanes = a && (a as { id?: string }).id === id ? one(a, b, id ?? "") : undefined; return lanes ? { ...b, auto: lanes } : b; });
   if (tracks.some((t, i) => t !== after.tracks[i])) next = { ...next, tracks };
-  const returns = (after.returns ?? []).map((b) => { const a = (before.returns ?? []).find((x) => x.id === b.id); const lanes = a ? one(a, b) : undefined; return lanes ? { ...b, auto: lanes } : b; });
+  const returns = (after.returns ?? []).map((b) => { const a = (before.returns ?? []).find((x) => x.id === b.id); const lanes = a ? one(a, b, b.id) : undefined; return lanes ? { ...b, auto: lanes } : b; });
   if (returns.some((r, i) => r !== after.returns![i])) next = { ...next, returns };
-  const m = one(masterStrip(before), masterStrip(after)); if (m) next = { ...next, masterAuto: m };
+  const m = one(masterStrip(before), masterStrip(after), "master"); if (m) next = { ...next, masterAuto: m };
+  return next;
+}
+/** One lane's points put in place, wherever in the song the lane is. */
+function withPoints<S extends WholeSong>(song: S, e: TakeLane, points: AutoPoint[]): S {
+  const put = (lanes: AutoLane[] | undefined) => (lanes ?? []).map((l) => (l.target === e.target ? { ...l, points: points.slice(0, MAX_POINTS) } : l));
+  if (e.strip === "master") return { ...song, masterAuto: put(song.masterAuto) };
+  return { ...song, tracks: song.tracks.map((t) => ((t as { id?: string }).id === e.strip ? { ...t, auto: put(t.auto) } : t)), ...(song.returns ? { returns: song.returns.map((r) => (r.id === e.strip ? { ...r, auto: put(r.auto) } : r)) } : {}) };
+}
+const pointsOf = (song: WholeSong, e: TakeLane): AutoPoint[] => (e.strip === "master" ? song.masterAuto : (song.tracks.find((t) => (t as { id?: string }).id === e.strip) ?? song.returns?.find((r) => r.id === e.strip))?.auto)?.find((l) => l.target === e.target)?.points ?? [];
+/** The song has played on while a control is held: the pass reaches this far now. When a loop has gone round, the pass is written and a new one starts where the loop does. */
+export function followTake<S extends WholeSong>(song: S, take: Take, step: number, steps: number): S {
+  let next = song;
+  for (const [key, e] of take.lanes) {
+    if (step >= e.last - 1) { if (step > e.last) take.lanes.set(key, { ...e, last: Math.min(step, steps) }); continue; }
+    next = withPoints(next, e, closed(e));
+    const fresh: TakeLane = { ...e, old: pointsOf(next, e), made: [{ at: step, v: e.made[e.made.length - 1]!.v }], last: step };
+    take.lanes.set(key, fresh); next = withPoints(next, fresh, written(fresh));
+  }
+  return next;
+}
+/** The control was let go (or the song or the recording stopped): each pass is held to where the song is, when that is further on, tidied to as few points as follow the movement, and done. */
+export function finishTake<S extends WholeSong>(song: S, take: Take, step: number, steps: number): S {
+  let next = song;
+  for (const e of take.lanes.values()) next = withPoints(next, e, closed({ ...e, last: clamp(Math.round(step), e.last, Math.max(e.last, steps)) }));
+  take.lanes.clear(); take.full = false;
   return next;
 }
 /** The name of one lane of one strip (a track's id, a return's id, or "master"), for the list of lanes switched off. */
@@ -143,6 +192,60 @@ function read(t: Auto, id: string): number | undefined {
 // ---- edits ----
 const sorted = (points: AutoPoint[]) => points.slice().sort((a, b) => a.at - b.at);
 export const tidyPoint = (p: AutoPoint, steps: number): AutoPoint => ({ at: clamp(Math.round(p.at), 0, steps), v: Number(clamp(p.v, 0, 1).toFixed(4)), ...(Number.isFinite(p.c) && Math.abs(p.c!) >= 0.02 ? { c: Number(clamp(p.c!, -1, 1).toFixed(2)) } : {}) });
+/** The same line with a point of its own at a place. A bent piece that is cut there becomes short straight pieces, so its shape is kept. */
+function cutAt(points: AutoPoint[], at: number): AutoPoint[] {
+  if (!points.length || points.some((p) => p.at === at)) return points;
+  const i = points.findIndex((p) => p.at > at), a = points[i - 1], b = points[i], here = { at, v: Number(valueAt(points, at)!.toFixed(4)) };
+  if (!a || !b || !a.c) return sorted([...points, here]);
+  const places = new Set([at]); for (let k = 1; k < 8; k++) places.add(Math.round(a.at + ((b.at - a.at) * k) / 8));
+  const between = [...places].filter((x) => x > a.at && x < b.at).map((x) => ({ at: x, v: Number(valueAt(points, x)!.toFixed(4)) }));
+  return sorted([...points.slice(0, i - 1), { at: a.at, v: a.v }, ...between, ...points.slice(i)]);
+}
+/** New points over a stretch (both ends included), with the line on either side of the stretch kept exactly as it was. */
+export function splicePoints(old: AutoPoint[], made: AutoPoint[], from: number, to: number): AutoPoint[] {
+  if (!old.length) return made;
+  const cut = cutAt(from > 0 ? cutAt(old, from - 1) : old, to + 1);
+  return [...cut.filter((p) => p.at < from).map((p) => (p.at === from - 1 ? { at: p.at, v: p.v } : p)), ...made, ...cut.filter((p) => p.at > to)];
+}
+/**
+ * As few points as follow the same line to within `slack` (a share of the setting's range). The point furthest
+ * from a straight line is kept, and each side of it is looked at again, until nothing is further off than that.
+ * A piece that was bent by hand is left as it is.
+ */
+export function thinPoints(points: AutoPoint[], slack: number): AutoPoint[] {
+  if (points.length < 3) return points;
+  const keep = new Set([0, points.length - 1]); points.forEach((p, i) => { if (p.c && i < points.length - 1) { keep.add(i); keep.add(i + 1); } });
+  const fixed = [...keep].sort((a, b) => a - b), todo: [number, number][] = fixed.slice(1).map((b, i) => [fixed[i]!, b]);
+  while (todo.length) { const [a, b] = todo.pop()!, p = points[a]!, q = points[b]!; let worst = -1, far = slack + 1e-9;
+    for (let i = a + 1; i < b; i++) { const x = points[i]!, off = Math.abs(x.v - (p.v + ((q.v - p.v) * (x.at - p.at)) / (q.at - p.at))); if (off > far) { far = off; worst = i; } }
+    if (worst > 0) { keep.add(worst); todo.push([a, worst], [worst, b]); } }
+  return points.filter((_, i) => keep.has(i));
+}
+/** How far Simplify may move a line: two hundredths of the setting's range. */
+export const SIMPLIFY_SLACK = 0.02;
+/** A lane with the points it does not need taken out, over the whole song or one stretch of it. The same lanes when there is nothing to take out. */
+export function simplifyLane(lanes: AutoLane[], i: number, slack = SIMPLIFY_SLACK, from = 0, to = Infinity): AutoLane[] {
+  const lane = lanes[i]; if (!lane) return lanes;
+  const inside = lane.points.filter((p) => p.at >= from && p.at <= to), thin = thinPoints(inside, slack);
+  return thin.length === inside.length ? lanes : lanes.map((l, k) => (k === i ? { ...l, points: [...lane.points.filter((p) => p.at < from), ...thin, ...lane.points.filter((p) => p.at > to)] } : l));
+}
+/**
+ * Drawing by hand: the pointer went from one place to another, and the line follows it. With a `width` of more
+ * than one step the line is made of flat stretches that wide, as a pencil that keeps to the grid draws it; a
+ * width of one follows the hand. Gives the lanes and the stretch that was drawn on.
+ */
+export function paintLane(lanes: AutoLane[], i: number, a: { at: number; v: number }, b: { at: number; v: number }, width: number, steps: number, /** the lane was empty when the stroke began: there is no older line to go back to on either side */ fresh = false): { lanes: AutoLane[]; from: number; to: number } {
+  const lane = lanes[i], w = Math.max(1, Math.round(width)), cell = (x: number) => clamp(Math.floor(x / w), 0, Math.ceil(steps / w) - 1); if (!lane) return { lanes, from: 0, to: 0 };
+  const ca = cell(a.at), cb = cell(b.at), lo = Math.min(ca, cb), hi = Math.max(ca, cb), made: AutoPoint[] = [];
+  for (let c = lo; c <= hi; c++) { const v = ca === cb ? b.v : a.v + ((b.v - a.v) * (c - ca)) / (cb - ca), first = tidyPoint({ at: c * w, v }, steps), last = Math.min(steps, (c + 1) * w - 1); made.push(first); if (last > first.at) made.push({ at: last, v: first.v }); }
+  const from = lo * w, to = Math.min(steps, (hi + 1) * w - 1), points = fresh ? sorted([...lane.points.filter((p) => p.at < from || p.at > to), ...made]) : splicePoints(lane.points, made, from, to);
+  return points.length > MAX_POINTS ? { lanes, from, to } : { lanes: lanes.map((l, k) => (k === i ? { ...l, points } : l)), from, to };
+}
+/** Whether any lane moves its setting between two places in the song. */
+export function movesBetween(song: WholeSong, a: number, b: number): boolean {
+  const any = (x: Lanes) => (x.auto ?? []).some((l) => l.points.length > 1 && valueAt(l.points, a) !== valueAt(l.points, b));
+  return song.tracks.some(any) || (song.returns ?? []).some(any) || any({ auto: song.masterAuto });
+}
 /** Add a lane for the first setting of the track that has none yet. */
 export function addLane(lanes: AutoLane[], t: { devices: Device[]; patch?: object; sampler?: object; master?: boolean }, target?: string): AutoLane[] {
   if (lanes.length >= MAX_LANES) return lanes;
@@ -182,7 +285,7 @@ export function lanePath(points: readonly AutoPoint[], steps: number): [number, 
 }
 export const dropPoint = (lanes: AutoLane[], i: number, index: number): AutoLane[] => lanes.map((l, k) => (k === i ? { ...l, points: l.points.filter((_, j) => j !== index) } : l));
 /** Ready-made shapes that can be dropped onto a stretch of a lane. */
-export const SHAPES = ["Ramp up", "Ramp down", "Triangle", "Sine", "Square", "Saw"] as const;
+export const SHAPES = ["Ramp up", "Ramp down", "Triangle", "Sine", "Square", "Saw", "Saw up", "Attack and decay"] as const;
 export type Shape = (typeof SHAPES)[number];
 /** The points of a shape over a stretch `length` steps long starting at `from`. A sine is drawn with short straight pieces. */
 export function shapePoints(shape: Shape, from: number, length: number): AutoPoint[] {
@@ -193,6 +296,8 @@ export function shapePoints(shape: Shape, from: number, length: number): AutoPoi
     case "Triangle": return [{ at: from, v: 0 }, { at: mid, v: 1 }, { at: end, v: 0 }];
     case "Square": return [{ at: from, v: 1 }, { at: mid - 1, v: 1 }, { at: mid, v: 0 }, { at: end, v: 0 }];
     case "Saw": return [{ at: from, v: 1 }, { at: mid - 1, v: 0 }, { at: mid, v: 1 }, { at: end, v: 0 }];
+    case "Saw up": return [{ at: from, v: 0 }, { at: mid - 1, v: 1 }, { at: mid, v: 0 }, { at: end, v: 1 }];
+    case "Attack and decay": return [{ at: from, v: 0 }, { at: at(0.08), v: 1 }, { at: at(0.3), v: 0.6 }, { at: at(0.75), v: 0.6 }, { at: end, v: 0 }].filter((p, i, all) => all.findIndex((x) => x.at === p.at) === i);
     case "Sine": { const n = Math.min(16, Math.max(4, end - from)), out: AutoPoint[] = []; for (let k = 0; k <= n; k++) { const p = { at: at(k / n), v: Number((0.5 - 0.5 * Math.cos((2 * Math.PI * k) / n)).toFixed(4)) }; if (!out.some((x) => x.at === p.at)) out.push(p); } return out; }
   }
 }

@@ -52,7 +52,6 @@ Everything the syllabus still lacks, gathered from every track's `gaps` list and
 - REW (Room EQ Wizard) documentation: ROOM measurement lessons.
 - Melodyne, Auto-Tune and iZotope RX manuals (makers' views): VOCAL tuning and spectral repair.
 - Cycling '74 docs and Ableton's Max for Live Production Guidelines (save copies into the library): M4L.
-- Bitwig Grid user guide: DSP.16.
 - US Copyright Office reports on AI: a future AI unit.
 - Ingendoh et al. 2023 (binaural beats review) and Salimpoor et al. 2011: HEAR and the mind unit.
 - The 2002 Resident Advisor feature on breaks and the two 2019 retrospectives (online articles): GENRE.11, STUDIO.13.

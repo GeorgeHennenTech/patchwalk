@@ -19,7 +19,12 @@ It is used in three places:
 - cable colours by kind of signal;
 - patches are polyphonic by default;
 - oscillators are driven by a phase signal you can bend;
-- feedback cables are allowed and marked.
+- common note signals (gate, pitch, phase) connect by themselves, without a drawn cable;
+- a module can decide how long a voice stays alive (an envelope, the held note, or the sound falling silent).
+
+**Where ours differs (corrected 16 Dec 2026 from the manual, see BITWIG_STUDY.md):**
+- **Feedback.** Bitwig does not allow a direct feedback cable. A loop must pass through a delay of at least one audio block (p.503-504). Ours cuts each loop with a delay of one sample and marks the cable, because the DSP lessons (plucked strings, hand-built filters, chaos) need it. This is our own choice, not an idea of theirs, and it is the main reason the engine works sample by sample.
+- **Sample rate and stereo.** Bitwig runs every Grid signal in stereo at four times the sample rate (p.505-506). For us that would cost about eight times as much. Suggested: run at the normal rate with anti-aliased oscillators and shapers, let one patch switch to 2x or 4x, and carry stereo only where a patch uses it. P0 must measure 1x, 2x and 4x, mono and stereo, before the engine design is fixed.
 
 **Not taken:** Bitwig's module names, pictures, presets or exact module set.
 
@@ -32,7 +37,7 @@ It is used in three places:
   - `engine.ts`: runs the order for each voice, 128 samples at a time, with no allocation while running.
   - `grid.worklet.ts`: the audio-thread wrapper, like `dsp.worklet.ts`.
 - **Voices.** Each held note gets its own copy of the per-voice part of the patch (1 to 16 voices). Modules marked "shared" (a global LFO, an effect at the end) run once. Note input comes from the Studio's MIDI path (`src/daw/midi.ts`) and the existing keyboard handling.
-- **Speed.** A worklet gets about 2.7 ms for every 128 samples. The first step (P0) measures how many modules times voices fit. If running the list one module at a time is too slow, the compiler writes the patch out as one generated function (no content security rules block this today). A WebAssembly engine is a later option, written by us.
+- **Speed.** A worklet gets about 2.7 ms for every 128 samples. The first step (P0) measures how many modules times voices fit, at 1x, 2x and 4x the sample rate. If running the list one module at a time is too slow, the compiler writes the patch out as one generated function (no content security rules block this today). A WebAssembly engine is a later option, written by us.
 - **Hearing safety.** These are always on and cannot be switched off:
   - the Studio's look-ahead limiter at the output (`GUARD_CEILING_DB`, -1 dB);
   - a DC blocker;

@@ -1,6 +1,6 @@
 # Patchwalk syllabus
 
-6111 lessons in 30 tracks. 174 lessons need nothing first (places to start). Sourced: 4387, partly: 1247, needs a source: 477.
+6111 lessons in 30 tracks. 174 lessons need nothing first (places to start). Sourced: 4388, partly: 1247, needs a source: 476.
 
 Each lesson lists what must be understood first. The course is a map, not a line.
 
@@ -14838,9 +14838,10 @@ Map the blocks of this track onto Bitwig's Grid, Max gen~, Pure Data and modular
   *First:* DSP.16.01, DSP.6.01, DAW.19.05. *Does:* read. *Status:* partly  
   *Interaction:* C-READ + C-QUIZ: decide which of six patches need one-sample feedback.  
   *Sources:* Puckette 2006, 7.10 'Examples' (order of execution; block size and the shortest loop), pp. 211-214
-- **DSP.16.04 Bitwig Grid: modules and polyphony** (10 min) — The Grid has phase, shaper, delay and logic modules and runs in voices; the polyphony ideas of unit 14 apply directly.  
-  *First:* DSP.16.01, DSP.1.08. *Does:* read. *Status:* needs-source  
+- **DSP.16.04 Bitwig Grid: modules and polyphony** (10 min) — Bitwig's Grid has phase, shaper, delay and logic modules and runs in voices, so the polyphony ideas of unit 14 apply directly. Every cable carries stereo at four times the sample rate, and a feedback loop must pass through a Long Delay of at least one audio block, so patches that need one-sample feedback have to be rebuilt another way.  
+  *First:* DSP.16.01, DSP.1.08. *Does:* read. *Status:* sourced  
   *Interaction:* C-READ + C-QUIZ: map a growl patch onto Grid module types.  
+  *Sources:* Bitwig Studio User Guide 5.3, '17.2.3 Making Feedback with Long Delay' to '17.3.4 Voicing Management in The Grid', pp. 503-510
 - **DSP.16.05 Modular and VCV Rack: voltages and jacks** (10 min) — In modular, audio, control and gates are all voltages on the same kind of cable, so ranges and offsets matter more and polyphony is usually limited.  
   *First:* DSP.16.01, DSP.1.04. *Does:* read. *Status:* partly  
   *Interaction:* C-READ + C-QUIZ: convert a patch's ranges to volts per octave and gate levels.  
@@ -14906,7 +14907,6 @@ Pull the track together: a synth voice, an effect and a self-playing generative 
 - Reiss and McPherson, Audio Effects: Theory, Implementation and Application: compressor, gate, transient shaper and modulation-effect structures (DSP.6, DSP.8).
 - Pirkle, Designing Software Synthesizer Plug-Ins in C++ and Designing Audio Effect Plugins in C++: polyBLEP oscillators, voice handling, envelope design and reverb structures, read for the block diagrams (DSP.2, DSP.5, DSP.9, DSP.14).
 - Wakefield and Taylor, Generating Sound and Organizing Time (Max gen~): one-sample patching, phasor-based oscillators, chaos and feedback patches (DSP.2, DSP.4, DSP.13, DSP.16).
-- Bitwig Studio user guide, The Grid chapter (maker's view): module names and polyphony for the translation unit (DSP.16).
 - Strange, Electronic Music: Systems, Techniques and Controls: modular voltages, sequencers, sample and hold and patching practice (DSP.5, DSP.16).
 - A text on chaotic and iterated-map sound sources and no-input feedback practice; nothing in the folder covers DSP.13.05 or the no-input lessons in depth.
 - A text on MPE and per-note expression in patch design (DSP.14.07).

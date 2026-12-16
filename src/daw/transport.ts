@@ -9,7 +9,7 @@ import { chainReady, devicesSettled, prepareDevices } from "./fxnodes";
 import { newContext } from "../synth/quality";
 import { buildDevice, type LiveDevice } from "./fxnodes";
 import { faderGain, masterGain, sendGain, songEvents, type Song } from "./song";
-import { automate, hasAutomation } from "./automation";
+import { automate, hasAutomation, movesBetween } from "./automation";
 import { playSample, type SampleVoice } from "./sampler";
 
 /** The id of the strip that holds the effects on everything. */
@@ -185,7 +185,12 @@ export class Transport {
     for (let n = 0; n < steps; n++) { const at = this.began + n * stepSeconds(song.bpm); void ctx.suspend(at).then(() => {
       try { if (moving) { this.place = n; this.sync(); } for (const e of this.engines.values()) e.engine.slowStep();   // knobs that an LFO or envelope moves by code (wavetable position, warp and the like)
         if (n + 1 < steps) hand(n + 1); } catch (e) { console.warn(`export: step ${n} could not be prepared`, e); } finally { void ctx.resume(); }
-    }).catch(() => undefined); }
+    }).catch(() => undefined);
+      // Between two sixteenths the automated settings are moved as often as when the song plays live (about every
+      // 25 ms), where a line really moves. Once a sixteenth alone made fast sweeps step in the saved file.
+      if (moving && movesBetween(song, n, n + 1)) { const parts = Math.min(8, Math.ceil(stepSeconds(song.bpm) / 0.025));
+        for (let k = 1; k < parts; k++) void ctx.suspend(at + (k / parts) * stepSeconds(song.bpm)).then(() => { try { this.place = n + k / parts; this.sync(); } catch (e) { console.warn(`export: automation in step ${n} could not be moved`, e); } finally { void ctx.resume(); } }).catch(() => undefined); }
+    }
     const buf = await ctx.startRendering(); this.place = -1;
     return buf;
   }

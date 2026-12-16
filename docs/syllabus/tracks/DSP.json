@@ -3108,14 +3108,16 @@
     {
      "id": "DSP.16.04",
      "title": "Bitwig Grid: modules and polyphony",
-     "teaches": "The Grid has phase, shaper, delay and logic modules and runs in voices; the polyphony ideas of unit 14 apply directly.",
+     "teaches": "Bitwig's Grid has phase, shaper, delay and logic modules and runs in voices, so the polyphony ideas of unit 14 apply directly. Every cable carries stereo at four times the sample rate, and a feedback loop must pass through a Long Delay of at least one audio block, so patches that need one-sample feedback have to be rebuilt another way.",
      "does": "read",
      "requires": [
       "DSP.16.01",
       "DSP.1.08"
      ],
-     "sources": [],
-     "status": "needs-source",
+     "sources": [
+      "Bitwig Studio User Guide 5.3, '17.2.3 Making Feedback with Long Delay' to '17.3.4 Voicing Management in The Grid', pp. 503-510"
+     ],
+     "status": "sourced",
      "interaction": "C-READ + C-QUIZ: map a growl patch onto Grid module types.",
      "minutes": 10
     },
@@ -3340,7 +3342,6 @@
   "Reiss and McPherson, Audio Effects: Theory, Implementation and Application: compressor, gate, transient shaper and modulation-effect structures (DSP.6, DSP.8).",
   "Pirkle, Designing Software Synthesizer Plug-Ins in C++ and Designing Audio Effect Plugins in C++: polyBLEP oscillators, voice handling, envelope design and reverb structures, read for the block diagrams (DSP.2, DSP.5, DSP.9, DSP.14).",
   "Wakefield and Taylor, Generating Sound and Organizing Time (Max gen~): one-sample patching, phasor-based oscillators, chaos and feedback patches (DSP.2, DSP.4, DSP.13, DSP.16).",
-  "Bitwig Studio user guide, The Grid chapter (maker's view): module names and polyphony for the translation unit (DSP.16).",
   "Strange, Electronic Music: Systems, Techniques and Controls: modular voltages, sequencers, sample and hold and patching practice (DSP.5, DSP.16).",
   "A text on chaotic and iterated-map sound sources and no-input feedback practice; nothing in the folder covers DSP.13.05 or the no-input lessons in depth.",
   "A text on MPE and per-note expression in patch design (DSP.14.07).",

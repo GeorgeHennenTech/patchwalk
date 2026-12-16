@@ -63,6 +63,11 @@ describe("tidying and drawing", () => {
     const end = paintLane([{ target: "level", points: [] }], 0, { at: 128, v: 1 }, { at: 128, v: 1 }, 4, 128); expect(end.from).toBe(124);
     expect(splicePoints([], [{ at: 3, v: 1 }], 3, 3)).toEqual([{ at: 3, v: 1 }]);
   });
+  it("a stroke on an empty lane ends where the hand stopped", () => {
+    let lanes = [{ target: "level", points: [] as AutoPoint[] }], at = { at: 3, v: 0.1 };
+    for (let i = 1; i <= 20; i++) { const to = { at: 3 + i, v: 0.1 + i * 0.04 }; lanes = paintLane(lanes, 0, at, to, 1, 128, true).lanes; at = to; }
+    const p = lanes[0]!.points; expect(p[0]).toEqual({ at: 3, v: 0.1 }); expect(p[p.length - 1]).toEqual({ at: 23, v: 0.9 }); expect(p).toHaveLength(21);
+  });
   it("has the two new shapes, with no two points on one step even when short", () => {
     expect(shapePoints("Saw up", 0, 17)[0]).toEqual({ at: 0, v: 0 });
     for (const len of [8, 16, 64]) { const p = shapePoints("Attack and decay", 0, len); expect(new Set(p.map((x) => x.at)).size).toBe(p.length); expect(Math.max(...p.map((x) => x.v))).toBeGreaterThan(0.5); }

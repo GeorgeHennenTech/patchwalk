@@ -26,8 +26,10 @@ test("a line is drawn, simplified, shaped to the loop, and recorded over", async
   await page.mouse.move(box.x + box.width * 0.8, box.y + 6, { steps: 25 }); await page.mouse.up();
   await page.keyboard.up("Alt");
   await expect.poll(async () => (await lanes(page))[0]?.points.length ?? 0).toBeGreaterThan(1);
+  const ends = async () => { const p = (await lanes(page))[0]!.points; return p[p.length - 1]!.v - p[0]!.v; };
+  await expect.poll(ends).toBeGreaterThan(0.5);
   const drawn = (await lanes(page))[0]!.points;
-  expect(drawn.length).toBeLessThan(15); expect(drawn[drawn.length - 1]!.v).toBeGreaterThan(drawn[0]!.v + 0.5);
+  expect(drawn.length).toBeLessThan(15);
   await draw.click();
 
   // a shape goes over the loop, and Clear empties the lane

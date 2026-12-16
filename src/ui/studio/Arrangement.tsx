@@ -42,9 +42,9 @@ function AutoLaneRow({ track, lane, index, steps, cols, onLanes, onMark, span, o
   const area = useRef<HTMLDivElement>(null), held = useRef<number | null>(null), bend = useRef<{ i: number; y: number; c: number; up: boolean } | null>(null), lanes = useRef(track.auto ?? []); lanes.current = track.auto ?? [];
   const [tip, setTip] = useState("");
   /** the stroke being drawn: where the pencil was last, and how far along the lane it has been */
-  const stroke = useRef<{ at: number; v: number; from: number; to: number; free: boolean } | null>(null);
+  const stroke = useRef<{ at: number; v: number; from: number; to: number; free: boolean; fresh: boolean } | null>(null);
   const paint = (e: { clientX: number; clientY: number; altKey: boolean }) => { const p = at(e), was = stroke.current, free = e.altKey || pencil === undefined, here = { at: Math.min(steps, Math.max(0, p.at)), v: Math.min(1, Math.max(0, p.v)) };
-    const r = paintLane(lanes.current, index, was ?? here, here, free ? 1 : pencil, steps); stroke.current = { ...here, from: Math.min(was?.from ?? r.from, r.from), to: Math.max(was?.to ?? r.to, r.to), free: free || !!was?.free }; lanes.current = r.lanes; onLanes(r.lanes); if (target) setTip(shownValue(target, here.v)); };
+    const fresh = was ? was.fresh : !lanes.current[index]?.points.length, r = paintLane(lanes.current, index, was ?? here, here, free ? 1 : pencil, steps, fresh); stroke.current = { ...here, from: Math.min(was?.from ?? r.from, r.from), to: Math.max(was?.to ?? r.to, r.to), free: free || !!was?.free, fresh }; lanes.current = r.lanes; onLanes(r.lanes); if (target) setTip(shownValue(target, here.v)); };
   const targets = targetsOf(track), target = targets.find((t) => t.id === lane.target);
   const at = (e: { clientX: number; clientY: number }) => { const r = area.current!.getBoundingClientRect(); return { at: ((e.clientX - r.left) / r.width) * steps, v: 1 - (e.clientY - r.top - 4) / (r.height - 8) }; };
   useEffect(() => {

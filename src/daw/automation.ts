@@ -234,11 +234,11 @@ export function simplifyLane(lanes: AutoLane[], i: number, slack = SIMPLIFY_SLAC
  * than one step the line is made of flat stretches that wide, as a pencil that keeps to the grid draws it; a
  * width of one follows the hand. Gives the lanes and the stretch that was drawn on.
  */
-export function paintLane(lanes: AutoLane[], i: number, a: { at: number; v: number }, b: { at: number; v: number }, width: number, steps: number): { lanes: AutoLane[]; from: number; to: number } {
+export function paintLane(lanes: AutoLane[], i: number, a: { at: number; v: number }, b: { at: number; v: number }, width: number, steps: number, /** the lane was empty when the stroke began: there is no older line to go back to on either side */ fresh = false): { lanes: AutoLane[]; from: number; to: number } {
   const lane = lanes[i], w = Math.max(1, Math.round(width)), cell = (x: number) => clamp(Math.floor(x / w), 0, Math.ceil(steps / w) - 1); if (!lane) return { lanes, from: 0, to: 0 };
   const ca = cell(a.at), cb = cell(b.at), lo = Math.min(ca, cb), hi = Math.max(ca, cb), made: AutoPoint[] = [];
   for (let c = lo; c <= hi; c++) { const v = ca === cb ? b.v : a.v + ((b.v - a.v) * (c - ca)) / (cb - ca), first = tidyPoint({ at: c * w, v }, steps), last = Math.min(steps, (c + 1) * w - 1); made.push(first); if (last > first.at) made.push({ at: last, v: first.v }); }
-  const from = lo * w, to = Math.min(steps, (hi + 1) * w - 1), points = splicePoints(lane.points, made, from, to);
+  const from = lo * w, to = Math.min(steps, (hi + 1) * w - 1), points = fresh ? sorted([...lane.points.filter((p) => p.at < from || p.at > to), ...made]) : splicePoints(lane.points, made, from, to);
   return points.length > MAX_POINTS ? { lanes, from, to } : { lanes: lanes.map((l, k) => (k === i ? { ...l, points } : l)), from, to };
 }
 /** Whether any lane moves its setting between two places in the song. */

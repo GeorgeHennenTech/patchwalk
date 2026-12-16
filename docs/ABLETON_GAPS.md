@@ -47,12 +47,12 @@ Live, cited from the manual. Every feature ticked below needs a lesson.
 - [ ] A CPU load meter (p.820)
 
 ### 1c. Automation against Live 11 (compared 15 Dec 2026)
-Level with Live: curves, Lock Envelopes, automation that follows clips, lanes on returns and the master, override and back. Upgrades, in suggested order:
-- [ ] 1. Recording writes over the old line instead of mixing with it (p.356). S
-- [ ] 2. Thin recorded points; a Simplify command (p.363-364). S
-- [ ] 3. Smooth automation in exported files: it now moves once per sixteenth. S
-- [ ] 4. Draw mode in lanes: grid-wide steps, Alt for freehand (p.359-360). S-M
-- [ ] 5. Shapes fit the loop bar; inverse saw and ADSR; ramps join their neighbours (p.364-365). S
+Level with Live: curves, Lock Envelopes, automation that follows clips, lanes on returns and the master, override and back. Upgrades, in suggested order (1 to 4 built 16 Dec 2026):
+- [x] 1. Recording writes over the old line instead of mixing with it (p.356). S
+- [x] 2. Thin recorded points; a Simplify command (p.363-364). S
+- [x] 3. Smooth automation in exported files: it now moves once per sixteenth. S
+- [x] 4. Draw mode in lanes: grid-wide steps, Alt for freehand (p.359-360). S-M
+- [ ] 5. Shapes fit the loop bar; inverse saw and ADSR (both built 16 Dec 2026). Not yet: ramps join their neighbours (p.364-365). S
 - [ ] 6. Typed values, re-enable one lane, an Automation Arm button (p.353-361). S
 - [ ] 7. Select part of a lane: copy, paste to another control, move, stretch (p.361-366). M
 - [ ] 8. LFO, envelope follower and shaper devices that move any knob (p.667-670). M

@@ -2,6 +2,7 @@
 // song goes out as a .mid file and a .mid file comes back in as notes. Drum pads are written from C1 (note
 // 36) upward in pad order, which is where a drum rack in a DAW keeps its pads.
 // What a MIDI file cannot carry: sounds (the synth's settings, sound files), swing, mutes and levels.
+import { clockOf } from "./tempo";
 import { STEPS_PER_BAR, type Hit } from "./drums";
 import type { NoteEv, Song } from "./song";
 
@@ -12,7 +13,7 @@ export const hitOf = (velocity: number): Hit => (velocity <= 0 ? 0 : velocity < 
 
 export interface MidiNote { note: number; /** ticks from the start */ start: number; /** ticks */ length: number; velocity: number }
 export interface MidiTrack { name?: string; notes: MidiNote[]; /** MIDI channel 0 to 15; drums go on 9 by convention */ channel?: number }
-export interface MidiFile { ppq: number; bpm?: number; tracks: MidiTrack[] }
+export interface MidiFile { ppq: number; bpm?: number; /** tempo changes after the start: ticks and beats a minute */ tempos?: { at: number; bpm: number }[]; tracks: MidiTrack[] }
 
 const varLen = (n: number): number[] => { const out = [n & 0x7f]; for (n >>= 7; n > 0; n >>= 7) out.unshift((n & 0x7f) | 0x80); return out; };
 const u32 = (n: number) => [(n >>> 24) & 255, (n >>> 16) & 255, (n >>> 8) & 255, n & 255];
@@ -24,7 +25,9 @@ export function writeMidi(file: MidiFile): Uint8Array {
   const tracks: number[][] = [];
   const tempo: number[] = [];
   if (file.bpm) { const us = Math.round(60_000_000 / file.bpm); tempo.push(0, 0xff, 0x51, 3, (us >> 16) & 255, (us >> 8) & 255, us & 255); }
-  tempo.push(0, 0xff, 0x58, 4, 4, 2, 24, 8, 0, 0xff, 0x2f, 0);
+  tempo.push(0, 0xff, 0x58, 4, 4, 2, 24, 8);
+  let was = 0; for (const t of file.tempos ?? []) { const us = Math.round(60_000_000 / t.bpm); tempo.push(...varLen(Math.max(0, Math.round(t.at) - was)), 0xff, 0x51, 3, (us >> 16) & 255, (us >> 8) & 255, us & 255); was = Math.round(t.at); }
+  tempo.push(0, 0xff, 0x2f, 0);
   tracks.push(tempo);
   for (const t of file.tracks) {
     const ch = (t.channel ?? 0) & 15, body: number[] = [];
@@ -98,6 +101,8 @@ export const midiBars = (notes: MidiNote[], ppq: number): number => Math.max(1, 
 
 /** A whole song as a MIDI file: a track per track, clips at their bars. */
 export function songToMidi(s: Song): Uint8Array {
-  return writeMidi({ ppq: PPQ, bpm: s.bpm, tracks: s.tracks.flatMap((t) => (t.kind === "audio" ? [] : [t])).map((t) => ({ name: t.name, channel: t.kind === "drums" ? 9 : 0,
+  const clock = clockOf(s), tempos: { at: number; bpm: number }[] = [], bpm = (k: number) => Math.round(clock.bpm(k + 0.5) * 10) / 10;
+  if (clock.moving) for (let k = 1; k < s.bars * STEPS_PER_BAR; k++) if (bpm(k) !== bpm(k - 1)) tempos.push({ at: (k * PPQ) / 4, bpm: bpm(k) });
+  return writeMidi({ ppq: PPQ, bpm: clock.moving ? bpm(0) : s.bpm, tempos, tracks: s.tracks.flatMap((t) => (t.kind === "audio" ? [] : [t])).map((t) => ({ name: t.name, channel: t.kind === "drums" ? 9 : 0,
     notes: t.kind === "drums" ? t.clips.flatMap((c) => hitsToMidi(t.pads.map((p) => c.hits[p.id] ?? []), c.start * STEPS_PER_BAR, c.grid ?? 16)) : t.clips.flatMap((c) => notesToMidi(c.notes, c.start * STEPS_PER_BAR)) })) });
 }

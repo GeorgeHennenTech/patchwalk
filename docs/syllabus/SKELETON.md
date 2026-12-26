@@ -144,7 +144,7 @@ SAMPLE.5 Resampling · SAMPLE.6 Vocal chops · SAMPLE.7 Sampling and the law
 ### FX — Effects and signal processing (what each tool does)
 FX.1 EQ · FX.2 Dynamics · FX.3 Distortion and saturation · FX.4 The delay family · FX.5 Reverb ·
 FX.6 Modulation effects · FX.7 Stereo and mid/side · FX.8 Pitch and time effects · FX.9 Glitch effects ·
-FX.10 Chains, parallel processing and routing
+FX.10 Chains, parallel processing and routing · FX.11 EQ and timbre in fine detail
 
 ### ARRANGE — Composition and arrangement
 ARRANGE.1 From loop to track · ARRANGE.2 Sections and energy · ARRANGE.3 Tension, release and the drop ·

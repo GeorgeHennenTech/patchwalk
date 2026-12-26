@@ -1,10 +1,10 @@
 # Patchwalk syllabus
 
-6111 lessons in 30 tracks. 174 lessons need nothing first (places to start). Sourced: 4388, partly: 1247, needs a source: 476.
+6140 lessons in 30 tracks. 174 lessons need nothing first (places to start). Sourced: 4394, partly: 1265, needs a source: 481.
 
 Each lesson lists what must be understood first. The course is a map, not a line.
 
-Estimated time, one focused pass through every lesson: about 1,952 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
+Estimated time, one focused pass through every lesson: about 1,962 hours. Lessons you perform (piano, tapping) also need daily practice on top. Times come from estimate.py.
 
 | Track | Units | Lessons | Time |
 |---|---|---|---|
@@ -26,7 +26,7 @@ Estimated time, one focused pass through every lesson: about 1,952 hours. Lesson
 | M4L · Max for Live: building your own devices | 12 | 164 | 56 h |
 | DAW · The built-in DAW and Ableton Live 11 | 33 | 478 | 153 h |
 | SAMPLE · Sampling and audio editing | 7 | 94 | 32 h |
-| FX · Effects and signal processing (what each tool does) | 10 | 210 | 64 h |
+| FX · Effects and signal processing (what each tool does) | 11 | 239 | 74 h |
 | RIFT · Rift: multipolar distortion in Ableton Live | 11 | 86 | 23 h |
 | ARRANGE · Composition and arrangement | 13 | 219 | 73 h |
 | MIX · Mixing (using the tools in a mix) | 14 | 252 | 80 h |
@@ -18921,7 +18921,7 @@ A plain overview of copyright and clearance as they touch sampling. Not legal ad
 
 ## FX · Effects and signal processing (what each tool does)
 
-*About 64 hours.* How every effect in the built-in DAW works and what each of its controls does: EQ, dynamics, distortion, delays, reverb, modulation, stereo, pitch and time, glitch tools and the ways effects are chained and routed. Using them inside a mix is taught in MIX; here the learner takes each tool apart until nothing on its panel is a mystery.
+*About 74 hours.* How every effect in the built-in DAW works and what each of its controls does: EQ, dynamics, distortion, delays, reverb, modulation, stereo, pitch and time, glitch tools and the ways effects are chained and routed. Using them inside a mix is taught in MIX; here the learner takes each tool apart until nothing on its panel is a mystery.
 
 ### FX.1 EQ (6 h 10 min)
 
@@ -19833,6 +19833,124 @@ Where an effect sits, in what order, and how signals are split, sent and recombi
   *Interaction:* C-PROJECT, C-STUDIO: turn a saw bass into a glitch-hop bass with six devices and one line each; code checks six devices are active and the output does not clip.  
   *Sources:* Snoman 2009, ch. 3 (orders of processors), pp. 73-74; Senior 2011, 12 'Beyond EQ', pp. 191-201
 
+### FX.11 EQ and timbre in fine detail (10 h 15 min)
+
+What exact frequencies do to the character of particular sounds: fixed resonances against moving harmonics, the vowel in every narrow boost, third-octave drills sound by sound, single harmonics, and EQ on either side of distortion.
+
+*Interactive:* The main screen is the EQ (C-EQ) over a live spectrum, with the note being played and its harmonics marked as lines so the learner can see whether a band lands on a harmonic or between two. Sound-by-sound drills step one band through the third-octaves while the learner writes a word for each step, then code moves the band blind and scores the answer. Vowel lessons draw the measured vowel regions on the frequency axis. The distortion lessons load a Studio project with an EQ on each side of a Saturator.
+
+- **FX.11.01 Why one number is never the answer** (10 min) — Charts say things like 'presence lives at 5 kHz'. They are a starting point: the same boost does different things to different sounds, and to the same sound on a different note. This unit teaches how to work out what a frequency will do before you touch it.  
+  *First:* FX.1.12, EAR.1.16. *Does:* read. *Status:* sourced  
+  *Interaction:* C-READ + C-QUIZ: read three chart claims, then hear each one tried on two sounds; say where the chart held and where it failed; code checks your answers against the measured change.  
+  *Sources:* Owsinski 2013, ch. 7 'The frequency bands and what they do' (tables 7.1 and 7.2), pdf pp. 104-105; Roads 2015, ch. 12 'The art of mixing', 'Articulating spectra; The magic frequencies', pp. 379-384
+- **FX.11.02 Fixed resonances and moving harmonics** (20 min, then about 10 minutes a day until it passes) — A sound has two kinds of frequency: harmonics, which move with every note, and resonances of a body, shell or mouth, which stay where they are. Play a scale through a fixed peak and hear the peak stay while the notes pass under it.  
+  *First:* FX.11.01, HEAR.7.21, METHODS.3.09. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-EQ + C-PIANO + C-SPECTRUM: play a scale under a fixed peak and mark which lines on the spectrum moved and which stayed; code checks your marks.  
+  *Sources:* Moore 2012, ch. 9, '2B Speech Production and Speech Acoustics', pp. 317-323; Puckette 2006, 'Examples', pp. 110-111
+- **FX.11.03 Where a note's harmonics are, in hertz** (10 min) — Turn a note into numbers: its fundamental in Hz, then twice, three times and four times that. An EQ band only matters to a pitched sound if a harmonic sits inside it.  
+  *First:* FX.11.02, ACOU.5. *Does:* lab. *Status:* needs-source  
+  *Interaction:* C-SPECTRUM + C-QUIZ: for five notes, type where the first four harmonics fall and place an EQ band on one; code checks each within 3 percent.  
+- **FX.11.04 One harmonic at a time** (25 min) — On a held bass note, boost only the second harmonic, then the third, fourth and fifth, and hear what each adds: an octave, a fifth above that, two octaves, a third. Then hear why the same EQ sounds different one note higher.  
+  *First:* FX.11.03, MIX.11.05. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RACK + C-EQ + C-ABX: boost single harmonics of a held note and name which was boosted in blind trials; code checks the band against the note's harmonics.  
+  *Sources:* Katz 2002, ch. 8 'Equalization Techniques', 'Fundamental or Harmonic?', pp. 105-106; Howard and Angus 2009, sect. 5.3.1 'Critical bands and timbre', pp. 242-244
+- **FX.11.05 Odd against even harmonics** (20 min) — Cut every even harmonic of a saw and it turns hollow, like a square or a clarinet; cut the odd ones and it jumps up an octave. Balance between the two sets is a large part of a sound's character.  
+  *First:* FX.11.04, HEAR.7.02. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RACK + C-EQ + C-SPECTRUM: notch the even, then the odd harmonics of a saw; code checks the notches sit on the right harmonics and plays the before and after.  
+  *Sources:* Howard and Angus 2009, sect. 5.3.1 'Critical bands and timbre', pp. 242-244
+- **FX.11.06 An EQ band that follows the note** (20 min) — A fixed band hits a different harmonic on every note; a band tied to the keyboard hits the same harmonic every time. Build both on one bassline and hear which keeps the tone steady and which gives each note its own colour.  
+  *First:* FX.11.04, SYNTH.3.06, SYNTH.7.38. *Does:* synth. *Status:* partly  
+  *Interaction:* C-RACK + C-SPECTRUM: set a resonant peak with key tracking at zero, then full, under a bassline; code measures the level of each note's boosted harmonic and shows how even it is.  
+  *Sources:* Pejrolo and Metcalfe 2017, 'Keyboard tracking', p. 71
+- **FX.11.07 A narrow boost has a vowel** (20 min) — Sweep one narrow boost up through noise and then a saw: it passes through something like 'oo', 'oh', 'ah', 'eh' and 'ee'. Compare where you heard each with the measured peaks of spoken vowels. Hearing a vowel is the fastest way to name a frequency.  
+  *First:* FX.11.02, EAR.1.16. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-ABX: sweep a narrow boost and mark where each vowel appears; then name the vowel of a hidden boost; code shows your marks beside the vowel tables.  
+  *Sources:* Peterson and Barney 1952, 'Table of averages of fundamental and formant frequencies', pp. 183; Hillenbrand et al 1995, 'Table V and figures of average formant values', pp. 3103-3105
+- **FX.11.08 Honk, box, nasal: the words are vowels** (10 min) — The studio words for bad midrange are single resonances heard as speech sounds. Tie each word to a place and a width, and hear why two peaks read as a clear vowel while one reads only as a colour.  
+  *First:* FX.11.07, HEAR.7.05. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-EQ + C-QUIZ: build boxy, honky and nasal from one or two peaks on a plain pad, then name them blind; code checks each peak's place and width against the common mappings.  
+  *Sources:* Howard and Angus 2009, sect. 5.3.2 'Acoustic cues and timbre perception', pp. 244-253; Moulton 2022, 'The Ten Octaves of the Audio Spectrum', p. 7
+- **FX.11.09 Third-octave steps on a kick** (25 min) — Step a 9 dB boost, then a cut, through every third-octave band on a kick and write one word for what each step adds or takes away. Listen for weight, thud, the cardboard box and the click of the beater as separate places. Then check the books' frequency tables against your own notes: where they disagree, your sound is the evidence.  
+  *First:* FX.11.02, EAR.1.16. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM + C-ABX: step a third-octave band across a kick and note each step; then blind trials where code moves the band and you name it within one step.  
+  *Sources:* Owsinski 2013, ch. 7 'The frequency bands and what they do' (tables 7.1 and 7.2), pdf pp. 104-105; Snoman 2009, ch. 19 'Mixing', 'Frequency Bands', pp. 366-367, 395-397
+- **FX.11.10 Third-octave steps on a snare** (25 min) — Step a 9 dB boost, then a cut, through every third-octave band on a snare and write one word for what each step adds or takes away. Listen for body, ring, crack and the fizz of the wires; find the shell's ring and hear that it does not move when the tuning of the song does. Then check the books' frequency tables against your own notes: where they disagree, your sound is the evidence.  
+  *First:* FX.11.09. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM + C-ABX: step a third-octave band across a snare and note each step; then blind trials where code moves the band and you name it within one step.  
+  *Sources:* Owsinski 2013, ch. 7 'The frequency bands and what they do' (tables 7.1 and 7.2), pdf pp. 104-105; Snoman 2009, ch. 19 'Mixing', 'Frequency Bands', pp. 366-367, 395-397
+- **FX.11.11 Third-octave steps on hats and cymbals** (25 min) — Step a 9 dB boost, then a cut, through every third-octave band on hats and cymbals and write one word for what each step adds or takes away. Listen for clank, sizzle and air, and for how little there is below a few hundred hertz. Then check the books' frequency tables against your own notes: where they disagree, your sound is the evidence.  
+  *First:* FX.11.09. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM + C-ABX: step a third-octave band across hats and cymbals and note each step; then blind trials where code moves the band and you name it within one step.  
+  *Sources:* Owsinski 2013, ch. 7 'The frequency bands and what they do' (tables 7.1 and 7.2), pdf pp. 104-105; Snoman 2009, ch. 19 'Mixing', 'Frequency Bands', pp. 366-367, 395-397
+- **FX.11.12 Third-octave steps on a sub and a plain bass** (25 min) — Step a 9 dB boost, then a cut, through every third-octave band on a sub and a plain bass and write one word for what each step adds or takes away. Do it on a low note and again a fifth higher: every word you wrote moves with the note, because here there are only harmonics. Then check the books' frequency tables against your own notes: where they disagree, your sound is the evidence.  
+  *First:* FX.11.04, FX.11.09. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM + C-ABX: step a third-octave band across a sub and a plain bass and note each step; then blind trials where code moves the band and you name it within one step.  
+  *Sources:* Owsinski 2013, ch. 7 'The frequency bands and what they do' (tables 7.1 and 7.2), pdf pp. 104-105; Snoman 2009, ch. 19 'Mixing', 'Frequency Bands', pp. 366-367, 395-397
+- **FX.11.13 Third-octave steps on a reese and a growl bass** (25 min) — Step a 9 dB boost, then a cut, through every third-octave band on a reese and a growl bass and write one word for what each step adds or takes away. These sounds move by themselves, so a fixed band catches them on some beats and misses on others. Note which bands change the movement and which change only the tone. Then check the books' frequency tables against your own notes: where they disagree, your sound is the evidence.  
+  *First:* FX.11.12. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM + C-ABX: step a third-octave band across a reese and a growl bass and note each step; then blind trials where code moves the band and you name it within one step.  
+  *Sources:* Owsinski 2013, ch. 7 'The frequency bands and what they do' (tables 7.1 and 7.2), pdf pp. 104-105; Snoman 2009, ch. 19 'Mixing', 'Frequency Bands', pp. 366-367, 395-397
+- **FX.11.14 Third-octave steps on a pad** (25 min) — Step a 9 dB boost, then a cut, through every third-octave band on a pad and write one word for what each step adds or takes away. Chords spread harmonics everywhere, so listen for mud, warmth, the vowel of the midrange and haze. Then check the books' frequency tables against your own notes: where they disagree, your sound is the evidence.  
+  *First:* FX.11.08, FX.11.09. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM + C-ABX: step a third-octave band across a pad and note each step; then blind trials where code moves the band and you name it within one step.  
+  *Sources:* Owsinski 2013, ch. 7 'The frequency bands and what they do' (tables 7.1 and 7.2), pdf pp. 104-105; Snoman 2009, ch. 19 'Mixing', 'Frequency Bands', pp. 366-367, 395-397
+- **FX.11.15 Third-octave steps on a lead and a pluck** (25 min) — Step a 9 dB boost, then a cut, through every third-octave band on a lead and a pluck and write one word for what each step adds or takes away. Do the pluck twice: once listening to the first instant, once to the tail. The attack and the body answer to different bands. Then check the books' frequency tables against your own notes: where they disagree, your sound is the evidence.  
+  *First:* FX.11.09. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM + C-ABX: step a third-octave band across a lead and a pluck and note each step; then blind trials where code moves the band and you name it within one step.  
+  *Sources:* Owsinski 2013, ch. 7 'The frequency bands and what they do' (tables 7.1 and 7.2), pdf pp. 104-105; Snoman 2009, ch. 19 'Mixing', 'Frequency Bands', pp. 366-367, 395-397
+- **FX.11.16 Third-octave steps on a sung and a spoken voice** (25 min) — Step a 9 dB boost, then a cut, through every third-octave band on a sung and a spoken voice and write one word for what each step adds or takes away. Find chest, the vowel region, the band that makes words clear, and the hiss of an 's'. The vowel being sung decides which step bites. Then check the books' frequency tables against your own notes: where they disagree, your sound is the evidence.  
+  *First:* FX.11.08, VOCAL.7.03. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-SPECTRUM + C-ABX: step a third-octave band across a sung and a spoken voice and note each step; then blind trials where code moves the band and you name it within one step.  
+  *Sources:* Owsinski 2013, ch. 7 'The frequency bands and what they do' (tables 7.1 and 7.2), pdf pp. 104-105; Snoman 2009, ch. 19 'Mixing', 'Frequency Bands', pp. 366-367, 395-397
+- **FX.11.17 The same boost on eight sounds** (15 min) — Put one identical boost at 3 kHz on a kick, snare, hat, sub, reese, pad, pluck and voice. It adds click to one, harshness to another and nothing at all to a third. Predict each before you listen.  
+  *First:* FX.11.09, FX.11.12, FX.11.16. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-QUIZ + C-SPECTRUM: predict what one fixed boost will do to eight sounds, then hear it; code scores your predictions against the measured change in each sound.  
+  *Sources:* Roads 2015, ch. 12 'The art of mixing', 'Articulating spectra; The magic frequencies', pp. 379-384
+- **FX.11.18 Width changes the character as much as place** (20 min) — At one frequency, go from a very wide band to a very narrow one. Wide changes the tone; narrow starts to ring like a note of its own. Find the width where a boost stops sounding like the instrument.  
+  *First:* FX.11.08, FX.1.06. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-EQ + C-ABX: set the same boost at five widths and name the width blind; code checks, and shows how long each one rings after a click.  
+  *Sources:* Snoman 2009, ch. 19 'The vertical perspective' (bandwidth and non-constant Q), pp. 375-376
+- **FX.11.19 How small a move can you hear?** (15 min) — Find your own limit: the smallest broad boost and the smallest narrow one you can pick out reliably, on noise and on music. Most people hear a broad half-decibel sooner than a narrow three.  
+  *First:* FX.11.18, EAR.1.19. *Does:* lab. *Status:* needs-source  
+  *Interaction:* C-ABX: a staircase test shrinks the boost each time you are right; code reports your threshold for wide and narrow bands on two sources.  
+- **FX.11.20 Cuts have a character too** (20 min) — Notch out the resonance that gives a sound its vowel and it turns hollow or 'phasey'; cut a broad dip and it sounds distant. Learn the sound of something missing.  
+  *First:* FX.11.08, FX.11.18. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-ABX: remove a sound's main resonance with a notch, then with a broad dip; name which was used in blind trials; code checks.  
+  *Sources:* Howard and Angus 2009, sect. 5.3.2 'Acoustic cues and timbre perception', pp. 244-253
+- **FX.11.21 Level fools you: match loudness before you judge** (20 min) — A boost is also louder, and louder nearly always sounds better. Repeat three of your favourite moves with the loudness matched and see which still win.  
+  *First:* FX.11.19, MIX.5.14, HEAR.4. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-EQ + C-METER + C-ABX: compare an EQ move against bypass with loudness matched by code; say which you prefer blind; code shows how often the unmatched version fooled you.  
+  *Sources:* Senior 2011, ch. 11 'Equalizing for a Reason', 'Good EQ Habits', p. 181
+- **FX.11.22 EQ into distortion: a small boost, a large change** (20 min) — Distortion makes new harmonics out of whatever is loudest going in, so a few decibels before the drive changes the whole character, far more than the same move after it. This is how one bass turns into ten.  
+  *First:* FX.11.04, FX.3.16. *Does:* daw. *Status:* partly  
+  *Interaction:* C-STUDIO + C-SPECTRUM: put an EQ before a Saturator on a bass and try five boosts; code compares the spectra after the drive and checks you can tell which boost made which.  
+  *Sources:* Senior 2011, 12.1 (EQ the distortion channel), p. 194
+- **FX.11.23 EQ after distortion: keep the bite, lose the pain** (20 min) — Drive piles energy into the harsh band and the fizz. Find exactly what it added, by comparing before and after on the analyser, and take back only that.  
+  *First:* FX.11.22, FX.11.20. *Does:* daw. *Status:* partly  
+  *Interaction:* C-STUDIO + C-SPECTRUM: tame a driven bass with two bands after the distortion; code checks the harsh band falls by at least 4 dB while the bands around it stay within 1 dB.  
+  *Sources:* Senior 2011, 12.1 (EQ the distortion channel), p. 194
+- **FX.11.24 A peak that moves: EQ as motion** (20 min) — Automate a narrow peak across the vowel range and a static sound starts to talk; move a notch and it swirls. The fixed-resonance idea, used as an instrument.  
+  *First:* FX.11.07, FX.1.19. *Does:* daw. *Status:* partly  
+  *Interaction:* C-STUDIO + C-CURVE: draw automation for one EQ band's frequency so a held chord says 'wow' in time; code checks the peak crosses the two vowel regions on the beat.  
+  *Sources:* Puckette 2006, 8.3.9 'Time-varying coefficients', pp. 245-246
+- **FX.11.25 Tilt: the broadest move there is** (20 min) — Lean the whole spectrum a decibel or two an octave towards the top or the bottom. It changes how bright or dark a sound is without giving it a vowel, and it is often the only move a good sound needs.  
+  *First:* FX.11.18, HEAR.7.11. *Does:* lab. *Status:* partly  
+  *Interaction:* C-EQ + C-ABX: rank five tilts by brightness; code computes sharpness for each and compares the order with yours.  
+  *Sources:* Fastl and Zwicker 2007, sect. 9.1-9.2 'Dependencies of Sharpness; Model of Sharpness', pp. 239-243
+- **FX.11.26 Match a timbre with EQ alone** (20 min) — Hear a target version of a sound and get there with at most four bands. Work from broad to narrow: tilt, then the vowel, then single harmonics or rings.  
+  *First:* FX.11.17, FX.11.25. *Does:* lab. *Status:* needs-source  
+  *Interaction:* C-MATCH + C-EQ: match a hidden EQ on six sounds of rising difficulty; code scores the difference between your curve and the target in third-octave bands.  
+- **FX.11.27 What EQ cannot turn into what** (15 min) — EQ re-weights what is there. It cannot add a harmonic that is missing, change an attack, or make a sine into a saw. Try, fail, and learn to spot the cases where a different tool is needed.  
+  *First:* FX.11.26, MIX.5.20. *Does:* lab. *Status:* sourced  
+  *Interaction:* C-MATCH + C-QUIZ: attempt four matches, two of them impossible with EQ; say which and why; code checks against the spectra.  
+  *Sources:* Senior 2011, ch. 11 'Equalizing for a Reason', 'The Limits of EQ', pp. 187-188
+- **FX.11.28 Project: one sound, five characters** (60 min) — Take one bass or pad and, with EQ alone (before and after one drive stage is allowed), make five clearly different versions: dark, hollow, nasal, vowel and bright. Write down every band you used and why.  
+  *First:* FX.11.23, FX.11.24, FX.11.26. *Does:* project. *Status:* needs-source  
+  *Interaction:* C-STUDIO + C-PROJECT: five tracks from one source; code checks each differs from the others by a set distance in third-octave bands and that loudness is matched; you judge whether each fits its word.  
+- **FX.11.29 Checkpoint: say what a frequency will do** (15 min) — Twelve questions by ear and on paper: given a sound, a note and a band, say what the move will do, then hear it. Includes vowel naming, harmonic numbers, fixed against moving, and before against after drive.  
+  *First:* FX.11.17, FX.11.22, FX.11.27. *Does:* quiz. *Status:* needs-source  
+  *Interaction:* C-QUIZ + C-ABX: twelve predictions and blind trials drawn from the unit; code scores them and sends you back to the lesson behind each miss.  
+
 **Gaps in FX:**
 
 - No text in the folder explains modern glitch devices (beat repeat, stutter, tape stop): those lessons rest on the app's own device notes and Roads's micro-time transformations. A producer-level book on glitch and IDM processing would fill it.
@@ -19841,6 +19959,7 @@ Where an effect sits, in what order, and how signals are split, sent and recombi
 - Aliasing caused by distortion and the use of oversampling have no page in the assigned texts (Stilson and Smith 1996 and Välimäki 2006 in the folder cover aliasing in oscillators and may stretch to it).
 - Reverse reverb, tape stop and freeze-style effects need a source beyond Puckette's delay chapter.
 - Vocoder and grain delay lessons wait for those devices to be built (STOCK_PLUGINS.md, 'Hard' list).
+- FX.11's sound-by-sound drills rest on general frequency tables (Owsinski, Snoman, Roads); no text in the folder gives measured spectra of kicks, snares and synth basses band by band. The vowel-of-a-boost lesson is our own link from the vowel tables to EQ and needs checking by ear.
 
 ## RIFT · Rift: multipolar distortion in Ableton Live
 

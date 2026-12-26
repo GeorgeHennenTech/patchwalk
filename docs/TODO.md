@@ -4,7 +4,9 @@ The working list for the owner and the assistant. Tick a box when a thing is don
 (https://claude.ai/artifact/7sHF6r2vvBuxa8DSkcfcPz); keep the two in step. `docs/HANDOFF.md` has the background.
 
 ## The syllabus (10 Dec 2026)
-- [x] Full syllabus in `docs/syllabus/`: 6,111 lessons in 30 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
+- [x] FX.11 "EQ and timbre in fine detail" (25 Dec 2026): 29 lessons on what exact frequencies do to particular sounds
+- [ ] Owner: decide on `docs/syllabus/APP_USE.md` (three levels of app use, a four-stage Studio basics on-ramp, DAW track as reference). Then: write the on-ramp, wire `requires`, build the Studio lesson runner
+- [x] Full syllabus in `docs/syllabus/`: 6,140 lessons in 30 tracks from the library, the Ableton Live 11 manual and the Serum 2 guide, with prerequisites, sources and interactive plans
 - [x] Time estimate on every lesson (`minutes`, from `estimate.py`): about 1,900 hours for one pass; owner to correct any that feel wrong
 - [x] Compared with Berklee's two electronic music degrees (`docs/syllabus/BERKLEE_COMPARISON.md`): 14 things we could add (modular, MIDI, code-built tools, sound for picture, recording, vocals, live performance, three genres, capstone, career...), and what only a college can give
 - [x] Added from the Berklee review (11 Dec 2026, owner's picks): VOCAL track (vocal production, 6 units, 46 lessons), trap (GENRE.16 history, STUDIO.18 studio), DESIGN.13 ambient textures and soundscapes, PIANO.18 the MIDI keyboard as a controller

@@ -306,3 +306,5 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Review the 39 knowledge cards, 43 lesson scripts, 498 quiz questions and 98 "why this matters" lines (all drafts)
 - [ ] Probe presets: start with the ten most useful (the assistant has explained what to do)
 - [ ] Keep reporting how things sound and feel
+- [x] Guide pictures: 69 empty, fragment and decorative pictures taken out of five books; a "book's caption" is shown only for the Ableton manual, where captions were checked (29 Dec)
+- [ ] Look over the rest of the library's pictures on contact sheets (Ableton 738, Serum 413, Funktion-One, the papers) and drop any with no merit

@@ -107,13 +107,13 @@ export function SourceImage({ im, from, question, answer }: { im: { book: string
   const [gone, setGone] = useState(false);
   const src = `/api/image?book=${im.book}&file=${im.file}`;
   // what the book itself prints about the picture: free, asked for once per picture
-  const [about, setAbout] = useState<{ caption?: string; onPage: string[] }>();
+  const [about, setAbout] = useState<{ captioned: boolean; caption?: string; onPage: string[] }>();
   useEffect(() => {
     let live = true;
-    void fetch(`${src}&about=1`, { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : undefined)).then((a: unknown) => {
+    void fetch(`${src}&about=2`, { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : undefined)).then((a: unknown) => {
       if (!live || !a || typeof a !== "object") return;
-      const o = a as { caption?: unknown; onPage?: unknown };
-      setAbout({ ...(typeof o.caption === "string" ? { caption: o.caption } : {}), onPage: Array.isArray(o.onPage) ? o.onPage.filter((x): x is string => typeof x === "string") : [] });
+      const o = a as { captioned?: unknown; caption?: unknown; onPage?: unknown };
+      setAbout({ captioned: o.captioned === true, ...(typeof o.caption === "string" ? { caption: o.caption } : {}), onPage: Array.isArray(o.onPage) ? o.onPage.filter((x): x is string => typeof x === "string") : [] });
     }).catch(() => undefined);
     return () => { live = false; };
   }, [src]);
@@ -143,7 +143,7 @@ export function SourceImage({ im, from, question, answer }: { im: { book: string
       <figcaption>
         {about?.caption && <span className="book-caption"><b>The book’s caption:</b> {about.caption}</span>}
         {!about?.caption && !!about?.onPage.length && <span className="book-caption"><b>Captions printed on this page</b> (the book does not say which picture each belongs to): {about.onPage.join(" · ")}</span>}
-        {about && !about.caption && about.onPage.length === 0 && <span className="book-caption muted">The book prints no caption with this picture.</span>}
+        {about?.captioned && !about.caption && about.onPage.length === 0 && <span className="book-caption muted">The book prints no caption with this picture.</span>}
         <span>From {from}. Click the picture to enlarge it.</span>
       </figcaption>
       {question && !done && <p className="point-row"><button className="point-button" disabled={state === "busy"} onClick={() => void go()}>{state === "busy" ? "Looking at the picture…" : "Show me where"}</button> <span className="muted">The guide explains this picture and marks what to look at. One paid call.</span></p>}

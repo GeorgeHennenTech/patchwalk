@@ -20,7 +20,7 @@ export async function GET(request: Request): Promise<Response> {
   if (url.searchParams.get("about")) {
     try {
       const index = JSON.parse(readFileSync(join(process.cwd(), "library", "images", book, "index.json"), "utf8")) as { images: IndexedImage[] };
-      const about = aboutPicture(index.images, file);
+      const about = aboutPicture(index.images, file, book);
       return new Response(JSON.stringify(about ?? { onPage: [] }), { status: about ? 200 : 404, headers: { "content-type": "application/json", "cache-control": "private, max-age=86400", "x-robots-tag": "noindex" } });
     } catch { return text(404, "No such picture."); }
   }

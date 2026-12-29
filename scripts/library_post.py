@@ -12,6 +12,15 @@
         yet, as p<page>-1.webp, so the guide can show the figure with the page it cites. Needs pdftoppm.
         With --graphics, a page also counts when the PDF lists a sizeable picture or one-bit "stencil" on it
         that ingest_pdf.py could not keep (old manuals draw their diagrams that way).
+    python3 scripts/library_post.py drop <book-id> p005-1.webp [p005-2.webp ...]
+        Takes pictures out of a book: empty shapes, fragments of a figure, and decoration (a product render, a
+        logo) that explains nothing. The guide shows a cited page's pictures every time, so a picture with no
+        merit must not be in the library at all. Look at each picture before dropping it.
+    python3 scripts/library_post.py sheet <book-id> <out.jpg> [first] [count]
+        A contact sheet of a book's pictures (not its whole-page ones), each with its file name, for that look.
+        No automatic test tells an empty backing shape or a product render from a real screenshot reliably
+        (two were tried on 29 Dec 2026: one missed half, the other flagged dark photographs), so every new
+        book's pictures are looked over this way after ingest, and the ones with no merit dropped.
 """
 import json, os, re, subprocess, sys, tempfile
 from PIL import Image
@@ -73,9 +82,33 @@ def figures(book, offset, parts):
     size = sum(os.path.getsize(f"{folder}/{f}") for f in os.listdir(folder))
     print(f"{book}: {made} figure pages rendered, {len(idx['images'])} pictures in all, {size / 1e6:.1f} MB")
 
+def drop(book, files):
+    doc, idx = load(book)
+    gone = set(files); missing = gone - {i["file"] for i in idx["images"]}
+    if missing: sys.exit(f"not in {book}: {sorted(missing)}")
+    idx["images"] = [i for i in idx["images"] if i["file"] not in gone]
+    for f in gone: os.remove(f"library/images/{book}/{f}")
+    json.dump(idx, open(f"library/images/{book}/index.json", "w"), ensure_ascii=False, indent=0)   # the text is untouched
+    print(f"{book}: dropped {len(gone)}, {len(idx['images'])} left")
+
+def sheet(book, out, first=0, count=96, cols=8, side=150):
+    from PIL import ImageDraw
+    items = [i["file"] for i in load(book)[1]["images"] if not i.get("whole_page")][first:first + count]
+    page = Image.new("RGB", (cols * (side + 6), ((len(items) + cols - 1) // cols) * (side + 20)), (200, 60, 160))
+    pen = ImageDraw.Draw(page)
+    for n, f in enumerate(items):
+        im = Image.open(f"library/images/{book}/{f}").convert("RGBA")
+        bg = Image.new("RGBA", im.size, "white"); bg.alpha_composite(im); im = bg.convert("RGB"); im.thumbnail((side, side))
+        x, y = (n % cols) * (side + 6), (n // cols) * (side + 20)
+        page.paste(im, (x, y)); pen.text((x + 2, y + side + 3), f[:-5], fill="white")
+    page.save(out, quality=80)
+    print(f"{book}: {len(items)} pictures from {first} on {out}")
+
 if __name__ == "__main__":
     cmd, book = sys.argv[1], sys.argv[2]
     if cmd == "renumber": renumber(book, int(sys.argv[3]))
     elif cmd == "chapter": chapter(book, sys.argv[3])
+    elif cmd == "sheet": sheet(book, sys.argv[3], *[int(a) for a in sys.argv[4:6]])
+    elif cmd == "drop": drop(book, sys.argv[3:])
     elif cmd == "figures": figures(book, int(sys.argv[3]), [a for a in sys.argv[4:] if not a.startswith("--")])
     else: sys.exit(__doc__)

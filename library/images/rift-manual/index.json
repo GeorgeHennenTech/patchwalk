@@ -3,16 +3,6 @@
 "note": "Images embedded in the PDF, one file per image, named p<page>-<n>.webp. 'captions_on_page' lists short title-like lines found on the same page; they are candidates, not matched to a specific image. Private reference material: same rules as library text.",
 "images": [
 {
-"file": "p004-1.webp",
-"page": 4,
-"chapter": "Installation & Activation",
-"width": 848,
-"height": 1096,
-"captions_on_page": [
-"Now that Rift has been installed, start your DAW and open the plugin."
-]
-},
-{
 "file": "p004-2.webp",
 "page": 4,
 "chapter": "Installation & Activation",
@@ -23,44 +13,6 @@
 ]
 },
 {
-"file": "p005-1.webp",
-"page": 5,
-"chapter": "Welcome to Rift: What is Rift?",
-"width": 1396,
-"height": 1164,
-"captions_on_page": [
-"This manual should answer any questions you have about using it.",
-"ADVANCED VIEW."
-]
-},
-{
-"file": "p005-2.webp",
-"page": 5,
-"chapter": "Welcome to Rift: What is Rift?",
-"width": 1400,
-"height": 1186,
-"captions_on_page": [
-"This manual should answer any questions you have about using it.",
-"ADVANCED VIEW."
-]
-},
-{
-"file": "p006-1.webp",
-"page": 6,
-"chapter": "Welcome to Rift: Why Multipolar?",
-"width": 1324,
-"height": 892,
-"captions_on_page": []
-},
-{
-"file": "p006-2.webp",
-"page": 6,
-"chapter": "Welcome to Rift: Why Multipolar?",
-"width": 1400,
-"height": 947,
-"captions_on_page": []
-},
-{
 "file": "p007-1.webp",
 "page": 7,
 "chapter": "Welcome to Rift: Views",
@@ -69,31 +21,11 @@
 "captions_on_page": []
 },
 {
-"file": "p008-1.webp",
-"page": 8,
-"chapter": "Welcome to Rift: Dark Mode",
-"width": 1400,
-"height": 912,
-"captions_on_page": [
-"Choose between two different UI skins in Rift - LIGHT MODE and DARK MODE."
-]
-},
-{
 "file": "p008-2.webp",
 "page": 8,
 "chapter": "Welcome to Rift: Dark Mode",
 "width": 1400,
 "height": 915,
-"captions_on_page": [
-"Choose between two different UI skins in Rift - LIGHT MODE and DARK MODE."
-]
-},
-{
-"file": "p008-3.webp",
-"page": 8,
-"chapter": "Welcome to Rift: Dark Mode",
-"width": 1400,
-"height": 137,
 "captions_on_page": [
 "Choose between two different UI skins in Rift - LIGHT MODE and DARK MODE."
 ]
@@ -117,14 +49,6 @@
 "captions_on_page": []
 },
 {
-"file": "p010-3.webp",
-"page": 10,
-"chapter": "Presets: Pack Browser",
-"width": 1260,
-"height": 828,
-"captions_on_page": []
-},
-{
 "file": "p010-4.webp",
 "page": 10,
 "chapter": "Presets: Pack Browser",
@@ -141,16 +65,6 @@
 "captions_on_page": [
 "Randomly select a preset from the entire preset library.",
 "Be sure to save your current preset before randomizing."
-]
-},
-{
-"file": "p012-1.webp",
-"page": 12,
-"chapter": "Presets: Tag Browser",
-"width": 852,
-"height": 174,
-"captions_on_page": [
-"To clear all selected TAGS, choose CLEAR ALL."
 ]
 },
 {
@@ -174,16 +88,6 @@
 ]
 },
 {
-"file": "p012-5.webp",
-"page": 12,
-"chapter": "Presets: Tag Browser",
-"width": 1084,
-"height": 624,
-"captions_on_page": [
-"To clear all selected TAGS, choose CLEAR ALL."
-]
-},
-{
 "file": "p012-6.webp",
 "page": 12,
 "chapter": "Presets: Tag Browser",
@@ -199,14 +103,6 @@
 "chapter": "Presets: Saving Presets",
 "width": 424,
 "height": 196,
-"captions_on_page": []
-},
-{
-"file": "p013-3.webp",
-"page": 13,
-"chapter": "Presets: Saving Presets",
-"width": 1032,
-"height": 416,
 "captions_on_page": []
 },
 {
@@ -586,17 +482,6 @@
 "captions_on_page": []
 },
 {
-"file": "p036-1.webp",
-"page": 36,
-"chapter": "Advanced View: Feedback",
-"width": 928,
-"height": 336,
-"captions_on_page": [
-"FEEDBACK FREQUENCY will snap to the notes that are toggled ON.",
-"FEEDBACK FREQUENCY will NOT snap to the notes that are toggled OFF."
-]
-},
-{
 "file": "p036-2.webp",
 "page": 36,
 "chapter": "Advanced View: Feedback",
@@ -605,37 +490,6 @@
 "captions_on_page": [
 "FEEDBACK FREQUENCY will snap to the notes that are toggled ON.",
 "FEEDBACK FREQUENCY will NOT snap to the notes that are toggled OFF."
-]
-},
-{
-"file": "p036-4.webp",
-"page": 36,
-"chapter": "Advanced View: Feedback",
-"width": 176,
-"height": 150,
-"captions_on_page": [
-"FEEDBACK FREQUENCY will snap to the notes that are toggled ON.",
-"FEEDBACK FREQUENCY will NOT snap to the notes that are toggled OFF."
-]
-},
-{
-"file": "p037-1.webp",
-"page": 37,
-"chapter": "Advanced View: Feedback",
-"width": 164,
-"height": 136,
-"captions_on_page": [
-"Choose from a variety of useful scales for the PITCH SNAP."
-]
-},
-{
-"file": "p037-3.webp",
-"page": 37,
-"chapter": "Advanced View: Feedback",
-"width": 160,
-"height": 128,
-"captions_on_page": [
-"Choose from a variety of useful scales for the PITCH SNAP."
 ]
 },
 {
@@ -726,18 +580,6 @@
 "captions_on_page": [
 "Controls the FILTER frequency in Hz or TUNED notes.",
 "Set the amount of FILTER RESONANCE."
-]
-},
-{
-"file": "p040-2.webp",
-"page": 40,
-"chapter": "Advanced View: Filter",
-"width": 928,
-"height": 336,
-"captions_on_page": [
-"Create musical scales by selecting which notes CUTOFF will snap to.",
-"CUTOFF will snap to the notes that are toggled ON.",
-"CUTOFF will NOT snap to the notes that are toggled OFF."
 ]
 },
 {
@@ -985,20 +827,6 @@
 ]
 },
 {
-"file": "p058-1.webp",
-"page": 58,
-"chapter": "Modulation: Curve",
-"width": 172,
-"height": 124,
-"captions_on_page": [
-"OFF: Standard looping CURVE with no retriggering.",
-"BLUE: Incoming MIDI notes retrigger the looping CURVE.",
-"ORANGE: Incoming MIDI notes retrigger the CURVE as a one-shot envelope.",
-"Generate different types of modulation shapes.",
-"Try changing the CURVE’s grid sizes to adjust how the shapes are generated."
-]
-},
-{
 "file": "p059-1.webp",
 "page": 59,
 "chapter": "Modulation: Curve",
@@ -1061,50 +889,11 @@
 "captions_on_page": []
 },
 {
-"file": "p062-2.webp",
-"page": 62,
-"chapter": "Modulation: Curve View",
-"width": 164,
-"height": 140,
-"captions_on_page": [
-"Save the current CURVE shape as a user preset.",
-"Reset the current CURVE shape.",
-"TOOLS will snap to the horizontal grid, but not the vertical grid.",
-"Undo previous changes to the editor."
-]
-},
-{
-"file": "p062-3.webp",
-"page": 62,
-"chapter": "Modulation: Curve View",
-"width": 168,
-"height": 128,
-"captions_on_page": [
-"Save the current CURVE shape as a user preset.",
-"Reset the current CURVE shape.",
-"TOOLS will snap to the horizontal grid, but not the vertical grid.",
-"Undo previous changes to the editor."
-]
-},
-{
 "file": "p062-4.webp",
 "page": 62,
 "chapter": "Modulation: Curve View",
 "width": 1400,
 "height": 384,
-"captions_on_page": [
-"Save the current CURVE shape as a user preset.",
-"Reset the current CURVE shape.",
-"TOOLS will snap to the horizontal grid, but not the vertical grid.",
-"Undo previous changes to the editor."
-]
-},
-{
-"file": "p062-5.webp",
-"page": 62,
-"chapter": "Modulation: Curve View",
-"width": 164,
-"height": 126,
 "captions_on_page": [
 "Save the current CURVE shape as a user preset.",
 "Reset the current CURVE shape.",
@@ -1142,14 +931,6 @@
 "chapter": "Modulation: Curve View",
 "width": 1400,
 "height": 385,
-"captions_on_page": []
-},
-{
-"file": "p066-1.webp",
-"page": 66,
-"chapter": "Support",
-"width": 1400,
-"height": 335,
 "captions_on_page": []
 }
 ]

@@ -7,4 +7,5 @@ dist
 fixtures/local/
 test-results
 playwright-report
-
+docs/syllabus/Patchwalk Syllabus.html
+shots/

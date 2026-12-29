@@ -1,0 +1,3022 @@
+{
+ "track": "M4L",
+ "title": "Max for Live: building your own devices",
+ "summary": "From an empty patch to finished, shareable Max for Live devices: Max messages, MIDI effects, MSP audio effects, instruments, modulators, the Live API, JavaScript and gen~. Done in Ableton Live Suite; Patchwalk shows the steps, draws the patches and checks the saved devices.",
+ "units": [
+  {
+   "id": "M4L.1",
+   "title": "Getting started with Max for Live",
+   "summary": "What Max for Live is, which edition of Live it needs, and how to open, edit, save and get help on a device.",
+   "interactive": "Reading cards with drawn patches and short quizzes; each hands-on step is done in Live, then the learner uploads the saved .amxd and code checks its objects and cords.",
+   "lessons": [
+    {
+     "id": "M4L.1.01",
+     "title": "What Max for Live is",
+     "teaches": "Know that Max for Live lets you build your own instruments, audio effects and MIDI effects inside Live, and can also reach into the Live Set itself.",
+     "does": "read",
+     "requires": [
+      "DAW.19.04"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, ch. 27 'Max for Live', p. 651"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort six jobs into instrument, audio effect, MIDI effect or Live Set tool; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.1.02",
+     "title": "Which Live you need",
+     "teaches": "Know that Max for Live comes with Live Suite and is not in the Lite, Intro or Standard editions, and that an outside Max install can be pointed to in the preferences.",
+     "does": "read",
+     "requires": [],
+     "sources": [
+      "Ableton Live 11 Manual, ch. 27 'Max for Live; 27.1 Setting Up Max for Live', pp. 651-652"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: three true-or-false facts about editions and setup; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.1.03",
+     "title": "Max, MSP, gen~ and Pure Data: one family",
+     "teaches": "See that Max handles messages, MSP handles audio, gen~ works one sample at a time, and Pure Data is a close relative, so what you learned in Pd carries over.",
+     "does": "read",
+     "requires": [
+      "PROC.1.04"
+     ],
+     "sources": [
+      "Puckette 2006, 1.8 'About the Software Examples', pp. 15-16",
+      "Cycling '74, Max documentation, Gen guide, 'Gen Overview' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: match four jobs to Max, MSP, gen~ or Pd; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.1.04",
+     "title": "Opening an empty device in the editor",
+     "teaches": "Drag an empty Max Audio Effect onto a track, press Edit, and find the patcher window with plugin~ already joined to plugout~.",
+     "does": "daw",
+     "requires": [
+      "M4L.1.01",
+      "DAW.19.05"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, ch. 27 '27.3 Editing Max for Live Devices', pp. 653-654"
+     ],
+     "status": "sourced",
+     "interaction": "Patchwalk shows the steps beside a drawn default patch; the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (plugin~ to plugout~ present).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.1.05",
+     "title": "Objects, messages and patch cords",
+     "teaches": "Place an object box and a message box, join them with a patch cord, and tell an outlet from an inlet.",
+     "does": "daw",
+     "requires": [
+      "M4L.1.04",
+      "PROC.1.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Hello' (online, free; not in the folder)",
+      "Ableton Live 11 Manual, ch. 27 '27.3 Editing Max for Live Devices', p. 653"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; then build it in Max, save the .amxd and upload; code checks the same cords in the file.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.1.06",
+     "title": "Locked and unlocked",
+     "teaches": "Switch between editing a patch (unlocked) and using it (locked), and know why a click does different things in each.",
+     "does": "daw",
+     "requires": [
+      "M4L.1.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Hello' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: for five actions, say locked or unlocked; then a short build in Max; the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.1.07",
+     "title": "Saving a device and where it lives",
+     "teaches": "Save a device as an .amxd file in the User Library, and know that devices are separate files, not stored inside the Live Set.",
+     "does": "daw",
+     "requires": [
+      "M4L.1.04"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, ch. 27 '27.2 Using Max for Live Devices; 27.3 Editing', pp. 652-654"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ on save locations, then the learner uploads the saved .amxd; code checks it opens and names its device type.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.1.08",
+     "title": "The Max Console and print",
+     "teaches": "Send any message to a print object and read it in the Max Console, the first tool for finding out what a patch is doing.",
+     "does": "daw",
+     "requires": [
+      "M4L.1.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Hello' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Max Console' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: wire a number into print; code checks the cord; in Max, the learner pastes the Console line and code compares it with the expected text.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.1.09",
+     "title": "Help files and the Reference",
+     "teaches": "Open an object's help patch and its Reference page, and use them to find what each inlet and outlet expects.",
+     "does": "read",
+     "requires": [
+      "M4L.1.05"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, ch. 27 '27.5 Learning Max Programming', p. 655",
+      "Cycling '74, Max documentation, Max tutorial 'Hello' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: from a drawn help patch, name what goes into each inlet; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.1.10",
+     "title": "Max is not Pd: differences that trip you up",
+     "teaches": "Spot the differences that catch Pd users: striped audio cords, whole numbers versus decimals in number boxes and maths objects, and different object names.",
+     "does": "read",
+     "requires": [
+      "M4L.1.05",
+      "PROC.2.01"
+     ],
+     "sources": [
+      "Puckette 2006, 1.8 'About the Software Examples', pp. 15-16",
+      "Cycling '74, Max documentation, Max tutorial 'Simple Math' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: for six small patches, predict the result in Max and in Pd; code marks each.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.1.11",
+     "title": "Checkpoint: build, save and reopen",
+     "teaches": "Show you can make an empty device, add a printed message, lock it, save it and reopen it in a new Live Set.",
+     "does": "quiz",
+     "requires": [
+      "M4L.1.06",
+      "M4L.1.07",
+      "M4L.1.08"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, ch. 27 'Max for Live', pp. 651-655"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT checklist; the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (message box to print, saved in the User Library).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "M4L.2",
+   "title": "Max messages: Pd ideas in Max",
+   "summary": "The message side of Max, mapped from the Pure Data you already know: numbers, lists, order, timing, routing and reusable pieces.",
+   "interactive": "Each lesson pairs a drawn patch in Patchwalk's patch view (C-PATCH, which runs Pd-style patches in the browser) with the same patch built in Max; code checks the uploaded device's objects and cords, and a quiz checks predictions.",
+   "lessons": [
+    {
+     "id": "M4L.2.01",
+     "title": "Bangs and number boxes",
+     "teaches": "Use button and number boxes, and know that Max keeps whole numbers and decimal numbers apart unless you ask for decimals.",
+     "does": "daw",
+     "requires": [
+      "M4L.1.05",
+      "PROC.1.06"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Bang!' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max tutorial 'Numbers and Lists' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.2.02",
+     "title": "Messages, lists and $1",
+     "teaches": "Build message boxes that hold several words or numbers, and use $1 to drop an incoming number into a message.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.01",
+      "PROC.1.08"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Numbers and Lists' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: predict the output of four message boxes with $1 and $2; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.2.03",
+     "title": "Right to left: the order of events",
+     "teaches": "Know that Max sends from outlets right to left and that only the left inlet makes most objects act.",
+     "does": "lab",
+     "requires": [
+      "M4L.2.02",
+      "PROC.2.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Message Ordering' (online, free; not in the folder)",
+      "Farnell 2010, '10.1 Hot and Cold Inlets; Bad Evaluation Order', p. 165"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: fan one number to three objects and predict the order; code runs the patch and marks each prediction.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.2.04",
+     "title": "trigger: making order explicit",
+     "teaches": "Use trigger (t) to decide exactly which message goes first, instead of relying on where boxes sit on screen.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.03",
+      "PROC.2.02"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Message Ordering' (online, free; not in the folder)",
+      "Farnell 2010, '10.1 Trigger Objects; Making Cold Inlets Hot', pp. 165-166"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (a trigger feeds the cold inlet first).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.2.05",
+     "title": "metro and toggle",
+     "teaches": "Start and stop a steady stream of bangs with a toggle and a metro, and set its speed in milliseconds.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.01",
+      "PROC.2.04"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Metro and Toggle' (online, free; not in the folder)",
+      "Puckette 2006, 3.8 'Operations on control streams', pp. 74-77"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.2.06",
+     "title": "Counting steps with counter",
+     "teaches": "Count bangs from a metro round a loop of eight or sixteen steps, the heart of every sequencer.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.05"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'counter' (online, free; not in the folder)",
+      "Farnell 2010, '10.2 Metronome; A Counter Timebase', pp. 167-168"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (counter set to 0-15).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.2.07",
+     "title": "Maths and scaling",
+     "teaches": "Do sums on messages and map one range onto another with scale, such as 0-127 onto 200-5000 Hz.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.01",
+      "PROC.2.12"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Simple Math' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max tutorial 'Data Scaling' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: five scaling sums; code marks them; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.2.08",
+     "title": "random and drunk",
+     "teaches": "Make random numbers in a range, and random walks that only step a little from the last value.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Random Drawing' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'drunk' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.2.09",
+     "title": "select and route",
+     "teaches": "Pick out particular numbers with select and send messages to different places by their first word with route.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.02",
+      "PROC.2.06"
+     ],
+     "sources": [
+      "Puckette 2006, 3.9 'Control operations in Pd', pp. 77-78",
+      "Cycling '74, Max reference, 'route' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH: send six messages through route and predict each outlet; code marks it; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.2.10",
+     "title": "gate and switch",
+     "teaches": "Open and close a path for messages with gate, and choose between several inputs with switch.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.09"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Controlling Data Flow' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.2.11",
+     "title": "send and receive",
+     "teaches": "Pass messages between parts of a patch without cords, and know why names should be made private to each device.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.02",
+      "PROC.2.07"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Remote Messaging' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max for Live guide 'Symbols' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.2.12",
+     "title": "Lists: pack, unpack and zl",
+     "teaches": "Build lists from separate numbers, split them again, and use zl to measure, join, reverse or pick from a list.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.02",
+      "PROC.2.08"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'List Processing' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max tutorial 'Numbers and Lists' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: predict four zl results; code marks them; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.2.13",
+     "title": "Subpatchers",
+     "teaches": "Fold part of a patch into a p subpatcher with its own inlets and outlets to keep the main patch readable.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.11",
+      "PROC.2.20"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Encapsulation' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Patchwalk shows a messy patch and where to cut it; the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (a subpatcher with two inlets and one outlet).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.2.14",
+     "title": "Abstractions and private names",
+     "teaches": "Save a patch as an abstraction to reuse it, pass it arguments, and start names with --- so two copies of a device do not talk to each other.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.13",
+      "PROC.2.21"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Abstractions' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max for Live guide 'Symbols' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: which names leak between two devices; code marks it; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.2.15",
+     "title": "Live's clock: note values and the transport",
+     "teaches": "Set a metro in note values such as 16n so it follows Live's tempo and starts with Live's transport.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.05",
+      "DAW.2.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Timing' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max for Live guide 'Timing' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner sets metro to 16n, changes Live's tempo and uploads the .amxd plus a Console capture; code checks the metro's time format and the bang spacing at two tempos.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.2.16",
+     "title": "Checkpoint: order and flow",
+     "teaches": "Show you can predict message order, route messages and handle lists in Max.",
+     "does": "quiz",
+     "requires": [
+      "M4L.2.04",
+      "M4L.2.10",
+      "M4L.2.12"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Message Ordering' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max tutorial 'Controlling Data Flow' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max tutorial 'List Processing' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: eight drawn patches, predict each output; code scores them; C-REVIEW adds misses to the review queue.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "M4L.3",
+   "title": "MIDI devices",
+   "summary": "Build MIDI effects that change, add and invent notes: transposer, chords, scale quantiser, arpeggiator, step sequencer, chance and polyrhythm.",
+   "interactive": "Patchwalk shows the patch and a piano roll (C-ROLL) of what the device should do to a test clip; the learner records the device's output into a clip in Live and uploads the .amxd and the MIDI file; code reads both and compares notes, timing and velocities.",
+   "lessons": [
+    {
+     "id": "M4L.3.01",
+     "title": "The MIDI effect skeleton",
+     "teaches": "Open an empty Max MIDI Effect and see midiin joined to midiout, passing every MIDI message through untouched.",
+     "does": "daw",
+     "requires": [
+      "M4L.1.04",
+      "DAW.15.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Creating MIDI Effects' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: trace MIDI from midiin to midiout in a drawn patch; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.3.02",
+     "title": "Reading notes: midiparse and notein",
+     "teaches": "Split raw MIDI into pitch and velocity, and know that a note-off often arrives as a note with velocity 0.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.01",
+      "PROC.2.09"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MIDI tutorial 'Basics' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, MIDI tutorial 'Parsing' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PIANO: play three notes while the learner watches numbers change; C-QUIZ on note-off; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "M4L.3.03",
+     "title": "makenote: notes with a length",
+     "teaches": "Use makenote to send a note-on and the matching note-off a set time later.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.02"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MIDI tutorial 'Note Management' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections; the learner records the output into a clip; code checks every note has its note-off at the set length.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.04",
+     "title": "A transposer",
+     "teaches": "Shift every incoming note by a set number of semitones while keeping velocity and note-offs matched.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.02"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MIDI tutorial 'Parsing' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL shows the test clip and the target; the learner uploads the .amxd and the recorded MIDI; code checks every note moved by the set interval.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.05",
+     "title": "Velocity curves",
+     "teaches": "Reshape velocity with a drawn curve or a table so soft playing gets louder, or hard playing gets gentler.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.04",
+      "DAW.20.10"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Data Scaling' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'table' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE: draw the target curve; the learner rebuilds it in Max and uploads the recorded MIDI; code compares output velocities to the curve.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.06",
+     "title": "A chord generator",
+     "teaches": "Turn one note into a chord by adding fixed intervals, and send all the note-offs too.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.04",
+      "THEORY.5.02"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MIDI tutorial 'Note Management' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-CHORD shows the target chord; code reads the recorded MIDI and checks each note became the right triad.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.07",
+     "title": "A scale quantiser",
+     "teaches": "Snap any incoming note to the nearest note of a chosen scale and key.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.04",
+      "THEORY.3.03"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Data Collections' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'table' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL: a chromatic run goes in; code checks every recorded note is in the chosen scale and moved by no more than one semitone.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.08",
+     "title": "No stuck notes",
+     "teaches": "Keep track of which notes are held so a changed setting never leaves a note hanging, and use flush to clear them.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.03"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'flush' (online, free; not in the folder)",
+      "Puckette 2006, 4.6 'Voice tags', pp. 99-102"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: find the stuck-note bug in a drawn patch; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (flush present before midiout).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.09",
+     "title": "Arpeggiator: holding the notes",
+     "teaches": "Keep a list of the notes currently held, adding on note-on and removing on note-off.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.06",
+      "M4L.2.12",
+      "M4L.2.15"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MIDI tutorial 'Basic Sequencing' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max tutorial 'List Processing' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PIANO: hold and release notes while Patchwalk shows the expected list; the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "M4L.3.10",
+     "title": "Arpeggiator: order, rate and gate",
+     "teaches": "Step through the held notes up, down or at random, at a rate synced to Live, with a gate that sets note length.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.09",
+      "DAW.20.02"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MIDI tutorial 'Advanced Sequencing' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner records the arpeggio of a held C minor chord; code checks the note order, step time and note length.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.11",
+     "title": "A step sequencer",
+     "teaches": "Build a sixteen-step sequencer with live.step or a multislider driven by a synced counter.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.15",
+      "M4L.2.06",
+      "M4L.3.03"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MIDI tutorial 'Basic Sequencing' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'live.step' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID shows the target pattern; code reads the recorded MIDI and checks pitch and timing step by step.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.12",
+     "title": "Chance on every step",
+     "teaches": "Give each step a probability so the pattern plays a little differently each time round.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.11",
+      "DAW.8.15"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Data Structures and Probability' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner records 32 bars; code counts how often each step played and checks it is close to the set chance.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.13",
+     "title": "Weighted choices and Markov chains",
+     "teaches": "Pick the next note from a table of chances that depends on the current note, so melodies follow rules but still surprise.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.12",
+      "ARRANGE.9.04"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Data Structures and Probability' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'prob' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: read a small chance table and predict likely next notes; code compares the learner's recorded melody's note-to-note counts with the table.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.14",
+     "title": "A polyrhythm generator",
+     "teaches": "Run two or more counters of different lengths from one clock so three-against-four and other cycles line up and drift apart.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.11",
+      "RHYTHM.9.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MIDI tutorial 'Advanced Sequencing' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max tutorial 'Timing' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-GRID shows the target 3:4 grid; code checks onsets in the recorded MIDI against it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.15",
+     "title": "Evenly spread hits",
+     "teaches": "Spread a number of hits as evenly as possible over a number of steps, and rotate the pattern.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.14",
+      "RHYTHM.9.04"
+     ],
+     "sources": [],
+     "status": "needs-source",
+     "interaction": "C-GRID: choose 5 hits over 16 steps; code checks the learner's recorded pattern against the most even spacing.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.3.16",
+     "title": "MIDI Tools in Live 12",
+     "teaches": "Know that Live 12 adds Max for Live MIDI Tools that generate or transform notes in a clip, using live.miditool.in and live.miditool.out, and that Live 11 does not have them.",
+     "does": "read",
+     "requires": [
+      "M4L.3.04"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Creating MIDI Tools' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: generator or transformation, and which Live version; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.3.17",
+     "title": "Project: your own MIDI effect",
+     "teaches": "Design and build a MIDI effect that combines at least two ideas from this unit, such as a scale-locked chance arpeggiator.",
+     "does": "project",
+     "requires": [
+      "M4L.3.07",
+      "M4L.3.10",
+      "M4L.3.12"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Creating MIDI Effects' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, MIDI tutorial 'Advanced Sequencing' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections, plus a recorded clip; code checks scale, timing and stuck notes; the learner judges if it is musical.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "M4L.4",
+   "title": "MSP: audio in Max",
+   "summary": "Signals, oscillators, levels and smooth changes, then audio effects built from scratch: tremolo, ring modulator, filters, delay, safe feedback and distortion.",
+   "interactive": "Each effect is drawn and heard in Patchwalk first (C-PATCH runs a Pd-style version in the browser, with C-SCOPE and C-SPECTRUM); the learner then builds it in Max and uploads the .amxd and a short render; code checks the patch and measures the audio (level, spectrum, delay time, decay).",
+   "lessons": [
+    {
+     "id": "M4L.4.01",
+     "title": "Control rate and audio rate",
+     "teaches": "Know the difference between messages that arrive now and then and audio signals that flow every sample, and why Max keeps them apart.",
+     "does": "read",
+     "requires": [
+      "M4L.2.05",
+      "PROC.2.15"
+     ],
+     "sources": [
+      "Puckette 2006, 3.2 'Control'; 3.3 'Control streams', pp. 61-67",
+      "Cycling '74, Max documentation, MSP tutorial 'How MSP Works' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: sort ten objects into message or signal; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.4.02",
+     "title": "Signal objects and audio on",
+     "teaches": "Recognise MSP objects by the ~ in their names and their striped cords, and know that inside Live the audio is always on.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.01",
+      "M4L.1.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'Test Tone' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.4.03",
+     "title": "cycle~ and phasor~",
+     "teaches": "Make a sine with cycle~ and a rising ramp with phasor~, and set their frequencies with numbers or signals.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.02",
+      "PROC.2.17"
+     ],
+     "sources": [
+      "Puckette 2006, 1.5 'Synthesizing a sinusoid', pp. 8-10",
+      "Puckette 2006, 2.1 'The Wavetable Oscillator', pp. 29-31",
+      "Cycling '74, Max documentation, MSP tutorial 'Adjustable Oscillator' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE shows both shapes; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (pitch and shape).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.04",
+     "title": "Gain and decibels",
+     "teaches": "Turn volume up and down by multiplying, convert decibels to gain with dbtoa, and keep levels below full scale.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.03",
+      "ACOU.3.03"
+     ],
+     "sources": [
+      "Puckette 2006, 1.2 'Units of Amplitude'; 1.3 'Controlling Amplitude', pp. 4-7"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: five dB-to-gain sums; then the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (level at -12 dBFS within 0.5 dB, read with C-METER).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.05",
+     "title": "Smooth changes with line~",
+     "teaches": "Ramp a gain or frequency smoothly with line~ so knob moves do not click or crackle.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.04"
+     ],
+     "sources": [
+      "Puckette 2006, 4.3 'Continuous and discontinuous control changes', pp. 94-98",
+      "Cycling '74, Max documentation, MSP tutorial 'Adjustable Oscillator' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-ABX: hear a jumped and a ramped gain change; then the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (no clicks found at the change).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.4.06",
+     "title": "Envelopes with adsr~",
+     "teaches": "Shape each note's loudness with adsr~, started and released by note-on and note-off.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.05",
+      "SYNTH.4.01"
+     ],
+     "sources": [
+      "Puckette 2006, 4.1 'Envelope Generators'; 4.2 'Linear and Curved Amplitude Shapes', pp. 89-94",
+      "Cycling '74, Max reference, 'adsr~' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE shows the target envelope; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (attack and release times).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.07",
+     "title": "plugin~ and plugout~",
+     "teaches": "Build every audio effect between plugin~ and plugout~, and know that anything not reaching plugout~ is silent.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.02",
+      "DAW.19.05"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, ch. 27 '27.3 Editing Max for Live Devices', p. 653",
+      "Cycling '74, Max documentation, Max for Live guide 'Creating Audio Devices' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (both channels pass).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.4.08",
+     "title": "Seeing inside: meters and scopes",
+     "teaches": "Put live.meter~, scope~ and spectroscope~ inside a device to watch what the audio is doing while you patch.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.07"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'Signals and Meters' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, MSP tutorial 'Oscilloscopes and Spectroscopes' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (a meter on each channel).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.09",
+     "title": "A tremolo",
+     "teaches": "Multiply the audio by a slow wave to make a tremolo, with rate and depth controls.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.07",
+      "M4L.4.03",
+      "FX.6.09"
+     ],
+     "sources": [
+      "Puckette 2006, 5.2 'Multiplying audio signals', pp. 122-124",
+      "Cycling '74, Max documentation, MSP tutorial 'Tremolo and Ring Modulation' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER shows the target level wobble; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (wobble rate and depth).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.10",
+     "title": "A ring modulator",
+     "teaches": "Speed the tremolo's wave up into the audio range and hear new sum and difference tones appear.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.09",
+      "FX.6.12"
+     ],
+     "sources": [
+      "Puckette 2006, 5.2 'Multiplying audio signals', pp. 122-124",
+      "Cycling '74, Max documentation, MSP tutorial 'Tremolo and Ring Modulation' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: a 440 Hz sine through a 100 Hz ring modulator; code checks peaks at 340 and 540 Hz in the render.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.11",
+     "title": "A filter: svf~ and lores~",
+     "teaches": "Add a resonant low-pass filter with cutoff and resonance, and switch svf~ between low, high, band and notch.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.07",
+      "SYNTH.3.01"
+     ],
+     "sources": [
+      "Puckette 2006, 8.1 'Taxonomy of filters', pp. 224-227",
+      "Cycling '74, Max documentation, MSP tutorial 'Simple Filters' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, MSP tutorial 'Variable-type filters' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: noise through the filter; code finds the cutoff in the render within a third of an octave.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.12",
+     "title": "biquad~ and filtergraph~",
+     "teaches": "Draw a filter shape with filtergraph~ and let it set biquad~, for EQ bells, shelves and notches.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.11",
+      "FX.1.06"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3 'Designing filters', pp. 235-240",
+      "Cycling '74, Max documentation, MSP tutorial 'Variable-type filters' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: make a 6 dB bell at 1 kHz; code measures the bell in the render.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.13",
+     "title": "A delay: tapin~ and tapout~",
+     "teaches": "Write audio into a delay line with tapin~ and read it back later with tapout~, mixed with the dry sound.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.07",
+      "FX.4.02"
+     ],
+     "sources": [
+      "Puckette 2006, 7.3 'Delay networks', pp. 180-184",
+      "Cycling '74, Max documentation, MSP tutorial 'Simple Delay Lines' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE: a click in, an echo out; code measures the echo time in the render within 1 ms.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.14",
+     "title": "Feedback without blowing up",
+     "teaches": "Feed the delay back into itself below 100%, and add a limiter or soft clip in the loop so it can never run away.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.13",
+      "FX.4.04"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189",
+      "Cycling '74, Max documentation, MSP tutorial 'Delay Lines with Feedback' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE: each echo a fraction of the last; code checks the render decays and never passes 0 dBFS, even at the highest setting.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.15",
+     "title": "Delay times in note values",
+     "teaches": "Set delay times from Live's tempo in note values such as dotted eighths, so echoes stay in time when the tempo changes.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.13",
+      "M4L.2.15",
+      "FX.4.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Timing' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'tapout~' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner renders at two tempos; code checks the echo time matches a dotted eighth at each.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.16",
+     "title": "A simple distortion",
+     "teaches": "Push the signal into a curve with tanh~ or overdrive~ and hear loudness turn into new harmonics.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.07",
+      "FX.3.02"
+     ],
+     "sources": [
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-128",
+      "Cycling '74, Max documentation, MSP tutorial 'Distortion' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: a sine in; code counts the new harmonics in the render as drive rises.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.17",
+     "title": "Distortion and aliasing",
+     "teaches": "Know why hard distortion makes tones above the top of the spectrum fold back down, and how running faster inside the effect helps.",
+     "does": "read",
+     "requires": [
+      "M4L.4.16",
+      "FX.3.12"
+     ],
+     "sources": [
+      "Puckette 2006, 10.4 'Predicting and controlling foldover', pp. 307-309"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: a high sine through hard clipping, with and without oversampling; C-QUIZ: point at the folded tones; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.4.18",
+     "title": "Panning and stereo in a device",
+     "teaches": "Treat left and right separately, pan with equal-power curves, and keep mono-safe stereo.",
+     "does": "daw",
+     "requires": [
+      "M4L.4.07",
+      "FX.7.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'Simple panning' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, MSP tutorial 'Stereo panning' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-METER shows stereo correlation; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (level stays even across the pan).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.19",
+     "title": "Checkpoint: MSP basics",
+     "teaches": "Show you can read and predict small MSP patches: levels, ramps, filters and delays.",
+     "does": "quiz",
+     "requires": [
+      "M4L.4.05",
+      "M4L.4.12",
+      "M4L.4.14",
+      "M4L.4.16"
+     ],
+     "sources": [
+      "Puckette 2006, 1.2-1.3; 4.3; 7.3-7.4, pp. 4-7, 94-98, 180-189"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: eight drawn patches, predict level, pitch or echo time; code scores them.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.4.20",
+     "title": "Project: a dub delay effect",
+     "teaches": "Build a delay with filtered, softly driven feedback and synced times, ready to use on a track.",
+     "does": "project",
+     "requires": [
+      "M4L.4.14",
+      "M4L.4.15",
+      "M4L.4.11",
+      "M4L.4.16"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189",
+      "Cycling '74, Max documentation, MSP tutorial 'Delay Lines with Feedback' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (synced time, safe feedback, darker repeats); the learner judges the sound against a reference.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "M4L.5",
+   "title": "Building instruments",
+   "summary": "From one voice to many: a monophonic synth, poly~ and voice allocation, a subtractive synth, an FM synth, a sampler and a granular instrument.",
+   "interactive": "C-PIANO plays the learner's instrument from a MIDI keyboard while Patchwalk shows the patch; the learner uploads the .amxd and a render of a test clip; code checks voices, pitch, envelopes and spectrum.",
+   "lessons": [
+    {
+     "id": "M4L.5.01",
+     "title": "The instrument skeleton",
+     "teaches": "Open an empty Max Instrument: MIDI comes in, audio must leave through plugout~.",
+     "does": "daw",
+     "requires": [
+      "M4L.3.02",
+      "M4L.4.07"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Creating Devices' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, MSP tutorial 'Mapping MIDI to MSP' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.5.02",
+     "title": "A monophonic synth",
+     "teaches": "Turn note numbers into frequency with mtof, drive an oscillator, and shape it with an envelope.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.01",
+      "M4L.4.06",
+      "PROC.2.18"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'MIDI Synthesizer' (online, free; not in the folder)",
+      "Puckette 2006, 4.1 'Envelope Generators', pp. 89-92"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO plays a test line; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (pitch of each note within 5 cents).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "M4L.5.03",
+     "title": "Why one voice is not enough",
+     "teaches": "Know what polyphony means and why an instrument needs a bank of voices and a rule for which voice plays each note.",
+     "does": "read",
+     "requires": [
+      "M4L.5.02",
+      "SYNTH.9.04"
+     ],
+     "sources": [
+      "Puckette 2006, 4.4 'Polyphony'; 4.5 'Voice allocation', pp. 98-99"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: with four voices and five notes, which note is cut; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.5.04",
+     "title": "poly~: one voice in its own patch",
+     "teaches": "Put one voice in an abstraction and load several copies of it inside poly~.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.03",
+      "M4L.2.14"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'Creating Polyphonic Abstractions' (online, free; not in the folder)",
+      "Puckette 2006, 4.7 'Encapsulation in Pd', pp. 102-103"
+     ],
+     "status": "sourced",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (poly~ with 8 voices, in~ and out~ in the voice).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.05",
+     "title": "Voice allocation and stealing",
+     "teaches": "Send each note to a free voice with note messages and decide what happens when every voice is busy.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.04"
+     ],
+     "sources": [
+      "Puckette 2006, 4.5 'Voice allocation'; 4.6 'Voice tags', pp. 98-102",
+      "Cycling '74, Max documentation, MSP tutorial 'Creating Polyphonic Abstractions' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO: play a six-note chord on a four-voice instrument; code reads the render and counts sounding notes.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "M4L.5.06",
+     "title": "Muting idle voices",
+     "teaches": "Tell poly~ when a voice is finished with thispoly~ so silent voices stop using the processor.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.05"
+     ],
+     "sources": [
+      "Puckette 2006, 4.3.1 'Muting', p. 95",
+      "Cycling '74, Max reference, 'thispoly~' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (thispoly~ busy and mute messages present).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.07",
+     "title": "Subtractive synth: oscillators",
+     "teaches": "Mix two oscillators with detune into a rich source ready for filtering.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.05",
+      "SYNTH.2.06"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'Analog-style synthesis' (online, free; not in the folder)",
+      "Puckette 2006, 8.4.1 'Subtractive synthesis', pp. 250-251"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM shows the target; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (beating rate from detune).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.08",
+     "title": "Subtractive synth: filter envelope and key tracking",
+     "teaches": "Move the filter with its own envelope and let higher notes open it further.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.07",
+      "SYNTH.4.04",
+      "SYNTH.3.06"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'Subtractive synthesis' (online, free; not in the folder)",
+      "Puckette 2006, 8.4.1 'Subtractive synthesis', pp. 250-251"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: code follows brightness over each rendered note and checks it opens then settles.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.09",
+     "title": "Clean oscillators: avoiding aliasing",
+     "teaches": "Know why a raw ramp makes folded tones on high notes and use band-limited oscillators such as saw~ and rect~.",
+     "does": "read",
+     "requires": [
+      "M4L.5.07",
+      "ACOU.11.03"
+     ],
+     "sources": [
+      "Puckette 2006, 10.4 'Predicting and controlling foldover', pp. 307-312",
+      "Cycling '74, Max reference, 'saw~' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: compare phasor~ and saw~ on a high note; C-QUIZ: which one aliases; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.5.10",
+     "title": "An FM synth: carrier and modulator",
+     "teaches": "Let one oscillator wobble another's frequency fast enough to make new tones, with ratio and index controls.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.05",
+      "METHODS.2.02"
+     ],
+     "sources": [
+      "Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134",
+      "Cycling '74, Max documentation, MSP tutorial 'FM Synthesis' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: set ratio 2 and index 1; code checks the rendered sidebands.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.11",
+     "title": "FM synth: an envelope on the index",
+     "teaches": "Give the FM index its own envelope so notes start bright and grow darker.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.10",
+      "METHODS.2.11"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'FM Synthesis' (online, free; not in the folder)",
+      "Puckette 2006, 5.4 'Frequency and phase modulation', pp. 132-134"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRO: code measures brightness falling over each rendered note.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.12",
+     "title": "buffer~: holding a sample",
+     "teaches": "Load a sound file into buffer~, see it in a waveform display, and know its length in milliseconds and samples.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.01",
+      "SAMPLE.2.01"
+     ],
+     "sources": [
+      "Puckette 2006, 2.2 'Sampling', pp. 32-36",
+      "Cycling '74, Max documentation, MSP tutorial 'Record and Play Samples' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (buffer~ named with --- and a waveform view).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.13",
+     "title": "A sampler with groove~",
+     "teaches": "Play a buffer at any speed with groove~, set by the note played, with loop points and an envelope.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.12",
+      "M4L.5.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'Sample Playback with Loops' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, MSP tutorial 'MIDI Sampler' (online, free; not in the folder)",
+      "Puckette 2006, 2.3 'Enveloping samplers', pp. 36-37"
+     ],
+     "status": "sourced",
+     "interaction": "C-PIANO: play C3 and C4; code checks the rendered pitch moves an octave.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15,
+     "practice": "then about 10 minutes a day until it passes"
+    },
+    {
+     "id": "M4L.5.14",
+     "title": "Drop a sample onto the device",
+     "teaches": "Let the user drag a file from Live's browser onto the device with live.drop and load it into the buffer.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.13"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'live.drop' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Saving Parameters' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (live.drop feeds the buffer's replace message).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.15",
+     "title": "Granular: one grain",
+     "teaches": "Read a short windowed slice of a buffer from any position to make a single grain.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.12",
+      "GRAIN.3.01",
+      "PROC.3.32"
+     ],
+     "sources": [
+      "Puckette 2006, 2.3 'Enveloping samplers', pp. 36-37",
+      "Cycling '74, Max documentation, MSP tutorial 'Granular synthesis' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN draws the grain on the wave; the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (grain length and window).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.16",
+     "title": "Granular: a cloud with poly~",
+     "teaches": "Fire many overlapping grains from poly~ voices with random position, pitch and pan.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.15",
+      "M4L.5.05",
+      "GRAIN.3.21"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'Granular synthesis' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, MSP tutorial 'Creating Polyphonic Abstractions' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-GRAIN shows the target cloud; code measures grain density and spread in the render.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.17",
+     "title": "Checkpoint: instruments",
+     "teaches": "Show you can trace a note from notein through voice allocation to plugout~ and predict what each part does.",
+     "does": "quiz",
+     "requires": [
+      "M4L.5.06",
+      "M4L.5.08",
+      "M4L.5.13"
+     ],
+     "sources": [
+      "Puckette 2006, 4.4-4.6, pp. 98-102",
+      "Cycling '74, Max documentation, MSP tutorial 'Creating Polyphonic Abstractions' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: label a drawn poly~ instrument and predict four results; code scores it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.5.18",
+     "title": "Project: a playable instrument",
+     "teaches": "Finish one instrument from this unit (subtractive, FM, sampler or granular) with at least six useful controls.",
+     "does": "project",
+     "requires": [
+      "M4L.5.17"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'Subtractive synthesis' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, MSP tutorial 'FM Synthesis' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, MSP tutorial 'Granular synthesis' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (polyphony, no clicks, safe level); the learner judges the sound and playability.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "M4L.6",
+   "title": "Interface and parameters",
+   "summary": "Make a device behave like a real Live device: live.* controls, names, ranges and units, automation and mapping, saved state, presets and a tidy face.",
+   "interactive": "Patchwalk shows a mock device face and the target parameter settings; the learner uploads the .amxd and code reads each parameter's names, range, unit style, initial value and presentation position from the file.",
+   "lessons": [
+    {
+     "id": "M4L.6.01",
+     "title": "Why devices use live.* objects",
+     "teaches": "Know that live.dial and its relatives become real Live parameters that can be automated, mapped and saved, unlike plain Max controls.",
+     "does": "read",
+     "requires": [
+      "M4L.1.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'User Interfaces' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, '[live.*] Objects' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: which of six controls Live can automate; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.6.02",
+     "title": "live.dial and live.numbox",
+     "teaches": "Add a dial and a number box and wire them to an earlier patch in place of plain number boxes.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'User Interfaces' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'live.dial' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (live.dial drives the gain).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.03",
+     "title": "Menus, tabs and buttons",
+     "teaches": "Use live.menu and live.tab to choose between modes and live.text or live.toggle for switches.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.02"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'User Interfaces' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'live.menu' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (a menu picks the filter type).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.04",
+     "title": "Parameter names",
+     "teaches": "Give every control a short name for the face and a clear, unique long name for automation lanes and mapping.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.02"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Parameters' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Parameter Names' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code reads all long and short names from the .amxd and flags duplicates or default names.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.05",
+     "title": "Ranges, units and curves",
+     "teaches": "Set each control's range and unit (Hz, ms, dB, %) and an exponent so a frequency knob spends its travel where the ear needs it.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.04",
+      "ACOU.3.03"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Parameters' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Parameter Type and Unit Style' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-CURVE shows where the knob's midpoint should land; code reads range, unit and exponent from the file.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.06",
+     "title": "The Parameters window",
+     "teaches": "See and edit every parameter of a device in one table, including order and visibility.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.04"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Parameters Window' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Parameters Window' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code checks the uploaded device's parameter order matches the face from left to right.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.07",
+     "title": "Automation",
+     "teaches": "Record and draw automation for your own device's controls in Live, and choose which controls should not be automated.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.04",
+      "DAW.17.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Automation' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Automation' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner uploads the .amxd and the saved Live Set; code checks the automatable flags and that an automation lane names the long name.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.08",
+     "title": "Mapping: MIDI, Macros and Push",
+     "teaches": "Map your device's controls to a hardware knob, a Rack Macro, and know how they appear on a control surface.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.07",
+      "DAW.16.14",
+      "DAW.19.22"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'MIDI Mapping' (online, free on GitHub; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Push Support' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ on what mapping needs; code checks the mappable controls in the uploaded file have sensible ranges.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.09",
+     "title": "Saving state with the Live Set",
+     "teaches": "Choose which values are stored with the Set, set initial values, and use pattr for things that are not controls, such as a loaded sample's name.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.04"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Pattr' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Saving Parameters' (online, free on GitHub; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Initialization' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner saves a Set, reopens it and uploads the .amxd; code checks initial-value and visibility settings.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.10",
+     "title": "Presets for your device",
+     "teaches": "Save presets for a Max device in the User Library so they stay linked to the device file.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.09",
+      "DAW.15.07"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, ch. 27 '27.2 Using Max for Live Devices', pp. 652-653",
+      "Ableton, Max for Live Production Guidelines, 'Presets' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: what breaks a preset; then the learner uploads a preset file; code checks it points to the device.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.11",
+     "title": "Presentation mode",
+     "teaches": "Arrange only the controls the user needs in presentation mode, set the device to open in it, and keep within Live's device height.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.02"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Presentation Mode' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Device Width' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Patchwalk draws the target face; code reads presentation positions and checks nothing hangs off the device.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.12",
+     "title": "Colours, fonts and Live themes",
+     "teaches": "Use Live's theme colours and fonts so the device matches Live in light and dark themes.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.11"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Live Color Themes' (online, free on GitHub; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Fonts' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code checks the uploaded device uses theme colours rather than fixed colours.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.13",
+     "title": "Info text",
+     "teaches": "Write a one-line hint for each control so Live's Info View explains it.",
+     "does": "daw",
+     "requires": [
+      "M4L.6.04"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Info Text' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code checks every visible control has info text.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.6.14",
+     "title": "Project: give a device a proper face",
+     "teaches": "Take your dub delay from the MSP unit and give it named, ranged, mapped controls, presets and a tidy face.",
+     "does": "project",
+     "requires": [
+      "M4L.6.05",
+      "M4L.6.10",
+      "M4L.6.11",
+      "M4L.6.13",
+      "M4L.4.20"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Parameters' (online, free on GitHub; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Design' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: code runs every parameter and face check from this unit on the uploaded .amxd; the learner judges whether it is easy to use.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "M4L.7",
+   "title": "Modulators",
+   "summary": "Devices that move other devices' controls: an LFO that can reach any parameter, random modulators and an envelope follower.",
+   "interactive": "Patchwalk shows the modulation shape (C-CURVE) and the target control; the learner records the target's automation or a render in Live and uploads it with the .amxd; code compares the movement with the shape.",
+   "lessons": [
+    {
+     "id": "M4L.7.01",
+     "title": "How a modulator reaches another knob",
+     "teaches": "Know that a device can change another device's parameter through the Live API by its id, like the LFO device you have used.",
+     "does": "read",
+     "requires": [
+      "M4L.6.07",
+      "DAW.19.11"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Live API Overview' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'live.remote~' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: trace the path from modulator to target in a drawn diagram; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.7.02",
+     "title": "Choosing a target",
+     "teaches": "Add a Map button that lets the user click any control in Live, and keep its id so the device can reach it.",
+     "does": "daw",
+     "requires": [
+      "M4L.7.01"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'live.remote~' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max for Live guide 'Creating Live API Devices' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (a mapping id reaches the remote object).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.7.03",
+     "title": "live.remote~ or live.modulate~",
+     "teaches": "Choose between taking over a control completely and adding a wobble around where the user left it.",
+     "does": "read",
+     "requires": [
+      "M4L.7.02"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'live.remote~' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'live.modulate~' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: for four jobs, take over or modulate; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.7.04",
+     "title": "An LFO device: shapes from a ramp",
+     "teaches": "Make sine, triangle, square and saw shapes from one phasor~ and send the chosen shape to the target.",
+     "does": "daw",
+     "requires": [
+      "M4L.7.03",
+      "M4L.4.03",
+      "SYNTH.5.01"
+     ],
+     "sources": [
+      "Puckette 2006, 1.7 'Periodic Signals', pp. 12-15",
+      "Cycling '74, Max reference, 'phasor~' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE shows each target shape; code compares the target's recorded movement with the chosen shape.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.7.05",
+     "title": "Rate, depth and offset",
+     "teaches": "Sync the LFO's rate to Live's tempo and set how far and around which point it moves the target.",
+     "does": "daw",
+     "requires": [
+      "M4L.7.04",
+      "M4L.2.15",
+      "SYNTH.5.04"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Timing' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'live.modulate~' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code checks the recorded movement's period at two tempos and its depth.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.7.06",
+     "title": "Sample and hold",
+     "teaches": "Grab a new random value on every beat and hold it, for stepped random movement.",
+     "does": "daw",
+     "requires": [
+      "M4L.7.04",
+      "SYNTH.5.07"
+     ],
+     "sources": [
+      "Puckette 2006, 3.7 'Audio signals as control', pp. 71-74",
+      "Cycling '74, Max reference, 'sah~' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE shows steps; code checks the recorded target changes only on the beat.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.7.07",
+     "title": "Smoothed random",
+     "teaches": "Glide between random values with a slew so the movement wanders instead of jumping.",
+     "does": "daw",
+     "requires": [
+      "M4L.7.06"
+     ],
+     "sources": [
+      "Farnell 2010, '10.7 Last Float and Averages; Float Low Pass', pp. 182-183",
+      "Cycling '74, Max reference, 'slide~' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code measures the largest jump in the recorded movement and checks it stays under the set slew.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.7.08",
+     "title": "An envelope follower",
+     "teaches": "Turn the loudness of incoming audio into a control signal with rise and fall times and send it to any control.",
+     "does": "daw",
+     "requires": [
+      "M4L.7.03",
+      "M4L.4.07",
+      "DAW.19.12"
+     ],
+     "sources": [
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254",
+      "Cycling '74, Max documentation, MSP tutorial 'Envelope Following' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-METER: drums drive a filter; code checks the cutoff rises on each hit in the recorded automation.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.7.09",
+     "title": "Audio rate or message rate",
+     "teaches": "Know when modulation must run as audio for smooth fast movement and when messages are enough and cheaper.",
+     "does": "read",
+     "requires": [
+      "M4L.7.03"
+     ],
+     "sources": [
+      "Puckette 2006, 3.4 'Converting from audio signals to numeric control streams', pp. 67-68",
+      "Ableton, Max for Live Production Guidelines, 'CPU Load' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-QUIZ: four modulator jobs, audio or messages; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.7.10",
+     "title": "One modulator, several targets",
+     "teaches": "Send one shape to several controls, each with its own depth and direction.",
+     "does": "daw",
+     "requires": [
+      "M4L.7.05"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'live.modulate~' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code checks two recorded targets move with the same period and the set depths.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.7.11",
+     "title": "Project: a modulator for evolving bass",
+     "teaches": "Build a modulator that mixes a synced LFO, a smoothed random source and an envelope follower, to keep long bass notes moving.",
+     "does": "project",
+     "requires": [
+      "M4L.7.05",
+      "M4L.7.07",
+      "M4L.7.08",
+      "M4L.7.10",
+      "DESIGN.2.14"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'live.modulate~' (online, free; not in the folder)",
+      "Puckette 2006, 8.4.2 'Envelope following', pp. 252-254"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections, plus recorded automation; code checks each source moves the target; the learner judges the result on a bass.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "M4L.8",
+   "title": "The Live API",
+   "summary": "Reach into the Live Set: the Live Object Model, live.path, live.object and live.observer, the transport, tracks, devices, clips and their notes.",
+   "interactive": "Patchwalk draws the part of the Live Object Model each lesson uses as a tree; the learner builds the device in Live and uploads the .amxd with a Console capture; code checks the paths, properties and calls in the patch and the values printed.",
+   "lessons": [
+    {
+     "id": "M4L.8.01",
+     "title": "The Live Object Model",
+     "teaches": "See the Live Set as a tree of objects (song, tracks, clip slots, clips, devices, parameters), each with properties and functions.",
+     "does": "read",
+     "requires": [
+      "M4L.2.12",
+      "M4L.1.07"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Live API Overview' (online, free; not in the folder)",
+      "Cycling '74, Live Object Model reference, 'Song' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ: place six things on the drawn tree; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.8.02",
+     "title": "Paths and ids: live.path",
+     "teaches": "Write a path such as live_set tracks 0 and turn it into an id that other objects can use.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Creating Live API Devices' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'live.path' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: write paths for four targets; code checks them; then the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.03",
+     "title": "live.object: get, set and call",
+     "teaches": "Read a property, change it and call a function on the object an id points to.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.02"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'live.object' (online, free; not in the folder)",
+      "Cycling '74, Live Object Model reference, 'Track' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections; code checks the Console shows the track's name.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.04",
+     "title": "live.observer: listening for changes",
+     "teaches": "Follow a property so the device hears about every change without asking again and again.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.03"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'live.observer' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections; code checks the Console capture shows each change once.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.05",
+     "title": "Starting safely: live.thisdevice",
+     "teaches": "Wait for live.thisdevice before using the API, because the Set is not ready the moment the device loads.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.03"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'live.thisdevice' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Initialization' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: find the start-up bug; then code checks the uploaded patch triggers API calls from live.thisdevice.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.06",
+     "title": "Tempo and transport",
+     "teaches": "Read and follow Live's tempo and play state, and set the tempo from the device.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.04",
+      "M4L.8.05"
+     ],
+     "sources": [
+      "Cycling '74, Live Object Model reference, 'Song' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'transport' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code checks the patch observes tempo and is_playing and the Console shows the tempo change.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.07",
+     "title": "Controlling tracks",
+     "teaches": "Mute, solo, arm and change the volume of tracks from a device.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.03"
+     ],
+     "sources": [
+      "Cycling '74, Live Object Model reference, 'Track' (online, free; not in the folder)",
+      "Cycling '74, Live Object Model reference, 'MixerDevice' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (paths to mute and to mixer_device volume).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.08",
+     "title": "Devices and parameters",
+     "teaches": "List the devices on a track and read or set any of their parameters through the API.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.07",
+      "M4L.7.02"
+     ],
+     "sources": [
+      "Cycling '74, Live Object Model reference, 'Device' (online, free; not in the folder)",
+      "Cycling '74, Live Object Model reference, 'DeviceParameter' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code checks the Console capture lists the track's devices and one parameter's value.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.09",
+     "title": "Clip slots and scenes",
+     "teaches": "Fire clips and scenes, and make an empty clip in a slot.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.07"
+     ],
+     "sources": [
+      "Cycling '74, Live Object Model reference, 'ClipSlot' (online, free; not in the folder)",
+      "Cycling '74, Live Object Model reference, 'Scene' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections (fire and create_clip calls).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.10",
+     "title": "Reading a clip's notes",
+     "teaches": "Get a clip's notes as a dictionary of pitch, start, length and velocity.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.09"
+     ],
+     "sources": [
+      "Cycling '74, Live Object Model reference, 'Clip' (online, free; not in the folder)",
+      "Cycling '74, Max reference, 'dict' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-ROLL shows the test clip; code compares the learner's printed notes with it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.11",
+     "title": "Writing notes into a clip",
+     "teaches": "Add new notes to a clip and change or remove existing ones.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.10"
+     ],
+     "sources": [
+      "Cycling '74, Live Object Model reference, 'Clip' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner exports the clip as MIDI; code checks the written notes match the target.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.12",
+     "title": "Undo and not flooding Live",
+     "teaches": "Know that API changes go into Live's undo history and that changing things too often can slow Live down.",
+     "does": "read",
+     "requires": [
+      "M4L.8.11"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Undo History' (online, free on GitHub; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Playback' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: which three patterns fill the undo history; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.8.13",
+     "title": "A clip-generating tool",
+     "teaches": "Build a device that writes a new clip of notes from a scale, a rhythm and a chance setting, at the press of a button.",
+     "does": "daw",
+     "requires": [
+      "M4L.8.11",
+      "M4L.3.07",
+      "M4L.3.13"
+     ],
+     "sources": [
+      "Cycling '74, Live Object Model reference, 'Clip' (online, free; not in the folder)",
+      "Cycling '74, Live Object Model reference, 'ClipSlot' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner exports the generated clip; code checks length, scale and note count against the settings.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.8.14",
+     "title": "Checkpoint: the Live API",
+     "teaches": "Show you can write paths, choose get, set, call or observe, and start the API safely.",
+     "does": "quiz",
+     "requires": [
+      "M4L.8.06",
+      "M4L.8.08",
+      "M4L.8.12"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Live API Overview' (online, free; not in the folder)",
+      "Cycling '74, Live Object Model reference, 'Song' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: eight API jobs; code scores each path and action.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "M4L.9",
+   "title": "JavaScript in Max",
+   "summary": "When typed code is easier than boxes: the v8 and js objects, inlets and outlets, lists, timing limits and the Live API from JavaScript.",
+   "interactive": "Patchwalk shows the script beside a drawn patch and runs small tests on pasted code in the browser; the learner builds the device in Live and uploads the .amxd and the .js file; code runs the script's functions on test inputs and compares outputs.",
+   "lessons": [
+    {
+     "id": "M4L.9.01",
+     "title": "When text beats boxes",
+     "teaches": "Know the jobs JavaScript does better than patching, such as loops, tables and rules, and the jobs it must not do, such as audio.",
+     "does": "read",
+     "requires": [
+      "M4L.2.16"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, JavaScript guide, 'JavaScript Objects' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: six jobs, boxes or code; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.9.02",
+     "title": "v8 and js",
+     "teaches": "Know that v8 is the newer JavaScript object and js the older one, and that new work should use v8 where your Max has it.",
+     "does": "read",
+     "requires": [
+      "M4L.9.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, JavaScript guide, 'JavaScript Objects' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-READ + C-QUIZ; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.9.03",
+     "title": "Your first script",
+     "teaches": "Write a script with one inlet and one outlet that doubles any number it gets.",
+     "does": "daw",
+     "requires": [
+      "M4L.9.02"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Basic JavaScripting' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, JavaScript guide, 'Input' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, JavaScript guide, 'Output' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code runs the uploaded script on test numbers and checks every output.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.9.04",
+     "title": "Lists, arrays and memory",
+     "teaches": "Handle incoming lists, keep values between messages, and send lists out.",
+     "does": "daw",
+     "requires": [
+      "M4L.9.03"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, JavaScript guide, 'Special Functions' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, JavaScript guide, 'Global Code and Initialization' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code runs the uploaded script on test lists and checks the outputs.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.9.05",
+     "title": "JavaScript and timing",
+     "teaches": "Know that scripts run on Max's slower thread, so they can arrive late for tight MIDI timing, and how to keep timing in the patch instead.",
+     "does": "read",
+     "requires": [
+      "M4L.9.03",
+      "M4L.2.15"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, JavaScript guide, 'JavaScript, Threading, and Priority' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: which of four designs keeps notes in time; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.9.06",
+     "title": "Tasks and arguments",
+     "teaches": "Use a Task to repeat a function and read arguments typed into the object box.",
+     "does": "daw",
+     "requires": [
+      "M4L.9.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Tasks, Arguments, and Globals' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, JavaScript guide, 'Arguments' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code runs the script with test arguments and checks the result.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.9.07",
+     "title": "The Live API from JavaScript",
+     "teaches": "Use LiveAPI in a script to read and set the same things live.object can, in fewer boxes.",
+     "does": "daw",
+     "requires": [
+      "M4L.9.04",
+      "M4L.8.03"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, JavaScript guide, 'Available APIs' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max for Live guide 'Creating Live API Devices' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections; code checks the Console capture shows the track count.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.9.08",
+     "title": "A Markov melody in a script",
+     "teaches": "Write the chance table from the MIDI unit as a script that picks each next note.",
+     "does": "daw",
+     "requires": [
+      "M4L.9.04",
+      "M4L.3.13"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, JavaScript guide, 'Special Functions' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Max tutorial 'Data Structures and Probability' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code runs the script many times and checks the note-to-note counts follow the table.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.9.09",
+     "title": "A clip tool in a script",
+     "teaches": "Rebuild the clip-generating tool as a script that writes notes into a clip.",
+     "does": "daw",
+     "requires": [
+      "M4L.9.07",
+      "M4L.8.11"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, JavaScript guide, 'Available APIs' (online, free; not in the folder)",
+      "Cycling '74, Live Object Model reference, 'Clip' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner exports the generated clip; code checks it against the settings.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.9.10",
+     "title": "Checkpoint: boxes or code",
+     "teaches": "Show you can decide when to use a script and read a short one.",
+     "does": "quiz",
+     "requires": [
+      "M4L.9.05",
+      "M4L.9.08"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, JavaScript guide, 'JavaScript, Threading, and Priority' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: read three short scripts and predict their output; code scores them.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    }
+   ]
+  },
+  {
+   "id": "M4L.10",
+   "title": "gen~: one sample at a time",
+   "summary": "Sample-level DSP inside Max: why one-sample feedback needs gen~, and oscillators, filters, a plucked string, a waveshaper and a wavefolder built from scratch.",
+   "interactive": "Patchwalk runs a matching one-sample patch in the browser with C-SCOPE and C-SPECTRUM; the learner builds the gen~ patch in Live and uploads the .amxd and a render; code checks the gen~ operators and measures the audio.",
+   "lessons": [
+    {
+     "id": "M4L.10.01",
+     "title": "Why gen~",
+     "teaches": "Know that ordinary MSP works in blocks of samples, so a feedback loop can be no shorter than a block, while gen~ works one sample at a time.",
+     "does": "read",
+     "requires": [
+      "M4L.4.14",
+      "M4L.4.01"
+     ],
+     "sources": [
+      "Puckette 2006, 7.10 'Examples' (block size and feedback), pp. 211-213",
+      "Cycling '74, Max documentation, Gen guide, 'Gen Overview' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-READ + C-QUIZ: shortest loop delay at a 64-sample block and 44.1 kHz; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.10.02",
+     "title": "Inside gen~: in, out and operators",
+     "teaches": "Open a gen~ patcher, use in and out, and connect simple maths operators.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Gen guide, 'Gen~ Operators' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Gen guide, 'Common Operators' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PATCH: rebuild the drawn patch in Patchwalk's patch view first; code checks connections; in Max, the learner saves the .amxd device and uploads it; code reads the patch file and checks the objects and connections.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 20
+    },
+    {
+     "id": "M4L.10.03",
+     "title": "history: one sample of memory",
+     "teaches": "Use history to remember the last sample, the building block of every filter and feedback loop.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.02"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Gen guide, 'Gen Overview' (online, free; not in the folder)",
+      "Puckette 2006, 8.2.3 'Elementary recirculating filter', p. 232"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE: an impulse in, a decaying train out; code checks the render's decay rate.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.04",
+     "title": "Oscillators from scratch",
+     "teaches": "Build a ramp by adding a step each sample and wrapping, then bend it into sine and other shapes.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.03",
+      "M4L.4.03"
+     ],
+     "sources": [
+      "Puckette 2006, 2.1 'The Wavetable Oscillator', pp. 29-31",
+      "Cycling '74, Max documentation, Gen guide, 'Gen~ Operators' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: code checks the rendered pitch within 2 cents.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.05",
+     "title": "A one-pole low-pass",
+     "teaches": "Mix each new sample with the last output to make the simplest smoothing filter.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.03",
+      "SYNTH.3.01"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.1 'One-pole low-pass filter', pp. 236-237"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: noise in; code finds the cutoff in the render.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.06",
+     "title": "A resonant filter from scratch",
+     "teaches": "Build a two-pole resonant filter with two history steps and change its settings smoothly.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.05"
+     ],
+     "sources": [
+      "Puckette 2006, 8.3.4 'Band-pass filter', pp. 239-240",
+      "Puckette 2006, 8.3.9 'Time-varying coefficients', pp. 245-246"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: code measures the resonant peak's frequency and height in the render.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.07",
+     "title": "delay inside gen~",
+     "teaches": "Use delay in gen~ for feedback loops of any length, down to one sample.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.03",
+      "M4L.4.14"
+     ],
+     "sources": [
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189",
+      "Cycling '74, Max documentation, Gen guide, 'Gen Overview' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE: code checks echo time and decay in the render.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.08",
+     "title": "A plucked string",
+     "teaches": "Fill a short delay with a burst of noise and filter its feedback so it rings like a plucked string.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.07",
+      "M4L.10.05",
+      "FX.4.14"
+     ],
+     "sources": [
+      "Karplus and Strong 1983, 'Plucked-String Algorithm', pp. 43-46",
+      "Puckette 2006, 7.4 'Recirculating delay networks', pp. 184-189"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: code checks the rendered pitch matches the delay length and the note decays.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.09",
+     "title": "A waveshaper",
+     "teaches": "Send each sample through a curve such as tanh to add harmonics, with drive and output gain.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.02",
+      "METHODS.6.01"
+     ],
+     "sources": [
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-CURVE draws the curve; code counts harmonics in the render.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.10",
+     "title": "Oversampling a waveshaper",
+     "teaches": "Run the shaper at a higher rate so its new harmonics do not fold back as harsh tones.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.09",
+      "M4L.4.17"
+     ],
+     "sources": [
+      "Puckette 2006, 10.4.1 'Over-sampling', pp. 307-309"
+     ],
+     "status": "sourced",
+     "interaction": "C-SPECTRUM: code compares folded tones in renders with and without oversampling.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.11",
+     "title": "A wavefolder",
+     "teaches": "Fold the wave back on itself when it passes a limit, so more drive brings more and more harmonics.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.09",
+      "METHODS.6.15"
+     ],
+     "sources": [
+      "Esqueda et al 2017, 'Single folding cell; mixing stages', pp. 192-194",
+      "Puckette 2006, 5.3 'Waveshaping', pp. 126-132"
+     ],
+     "status": "sourced",
+     "interaction": "C-SCOPE shows the folded shape; code checks brightness rises with drive in the render.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.12",
+     "title": "Codebox and GenExpr",
+     "teaches": "Write the same filter as a few lines of GenExpr in a codebox, and know when text is clearer than boxes.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Gen guide, 'Gen Expr' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code compares renders of the boxed and the coded filter and checks they match.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.13",
+     "title": "Controls in gen~",
+     "teaches": "Bring live.dial values into gen~ as params and smooth them inside so changes do not click.",
+     "does": "daw",
+     "requires": [
+      "M4L.10.02",
+      "M4L.6.05"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Gen guide, 'Common Operators' (online, free; not in the folder)",
+      "Cycling '74, Max documentation, Gen guide, 'Gen Overview' (online, free; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (no clicks when the control jumps).",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.10.14",
+     "title": "Project: a gen~ effect for bass",
+     "teaches": "Build a bass effect in gen~ that combines a resonant filter, an oversampled shaper or folder, and a short feedback delay.",
+     "does": "project",
+     "requires": [
+      "M4L.10.06",
+      "M4L.10.10",
+      "M4L.10.11",
+      "M4L.10.13"
+     ],
+     "sources": [
+      "Puckette 2006, 5.3; 8.3; 10.4, pp. 126-132, 235-246, 307-309"
+     ],
+     "status": "sourced",
+     "interaction": "C-PROJECT: the learner saves the .amxd and uploads a short audio render; code reads the patch and measures the audio (level safe, no runaway feedback, low aliasing); the learner judges the sound on a bass line.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 60
+    }
+   ]
+  },
+  {
+   "id": "M4L.11",
+   "title": "Polishing and sharing",
+   "summary": "Make devices that are light on the processor, report their latency, freeze cleanly, survive updates and pass a final checklist before sharing.",
+   "interactive": "Reading cards and checklists in Patchwalk; the learner uploads the frozen .amxd and code reads the file for frozen dependencies, latency setting, parameter names, unused objects and Console errors captured during a test.",
+   "lessons": [
+    {
+     "id": "M4L.11.01",
+     "title": "Measuring CPU in a real Set",
+     "teaches": "Measure how much processor your device uses with several copies running among other devices, and find the costly parts.",
+     "does": "daw",
+     "requires": [
+      "M4L.5.06",
+      "DAW.21.04"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'CPU Load' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner reports CPU readings with one and eight copies; code checks the readings are given and compares them with a target.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.11.02",
+     "title": "Latency",
+     "teaches": "Tell Live how much delay your device adds so the rest of the Set can be kept in line.",
+     "does": "read",
+     "requires": [
+      "M4L.1.07",
+      "DAW.15.13"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Latency' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: which devices add latency; code checks the uploaded file's latency setting where needed.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.11.03",
+     "title": "Same sound at any sample rate",
+     "teaches": "Make delay times, filters and envelopes depend on time, not on sample counts, so the device sounds the same at 44.1 and 96 kHz.",
+     "does": "read",
+     "requires": [
+      "M4L.4.13",
+      "ACOU.11.09"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner renders at two sample rates; code checks echo time and filter cutoff match.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.11.04",
+     "title": "Freezing a device",
+     "teaches": "Freeze a device so its abstractions, samples and pictures travel inside the file.",
+     "does": "daw",
+     "requires": [
+      "M4L.1.07"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, ch. 27 '27.4 Max Dependencies', pp. 654-655",
+      "Cycling '74, Max documentation, Max for Live guide 'Freezing' (online, free; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "Code checks the uploaded file is frozen and holds every file the patch uses.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.11.05",
+     "title": "Unfreezing and keeping the source",
+     "teaches": "Keep working from the unfrozen original and only freeze copies for sharing.",
+     "does": "read",
+     "requires": [
+      "M4L.11.04"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Unfreezing' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Version Management' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: order the steps for editing a frozen device; code checks the order.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.11.06",
+     "title": "Dependencies and the Project window",
+     "teaches": "See every file a device depends on in the Project window and gather them in one place.",
+     "does": "daw",
+     "requires": [
+      "M4L.11.04",
+      "M4L.2.14"
+     ],
+     "sources": [
+      "Ableton Live 11 Manual, ch. 27 '27.4 Max Dependencies', p. 654",
+      "Ableton, Max for Live Production Guidelines, 'Project Window' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "sourced",
+     "interaction": "Code lists the dependencies in the uploaded file and checks none are missing.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.11.07",
+     "title": "Versions without breaking old Sets",
+     "teaches": "Change a device without breaking Sets that already use it: never rename long names, and add a version number for big changes.",
+     "does": "read",
+     "requires": [
+      "M4L.11.05",
+      "M4L.6.04"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Updates' (online, free on GitHub; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Version Management' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code compares two uploaded versions and flags changed long names.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    },
+    {
+     "id": "M4L.11.08",
+     "title": "Testing a device",
+     "teaches": "Test with playback starting and stopping, undo, many copies and the Console open for errors.",
+     "does": "daw",
+     "requires": [
+      "M4L.1.08",
+      "M4L.8.12"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Testing' (online, free on GitHub; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Max Console' (online, free on GitHub; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Playback' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "The learner pastes the Console after the test routine; code checks there are no errors.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.11.09",
+     "title": "A readable patch",
+     "teaches": "Tidy a patch with straight cords, comments and subpatchers so you can read it in a year.",
+     "does": "daw",
+     "requires": [
+      "M4L.2.13"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Patch Formatting' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "Code counts comments, crossing cords and unused objects in the uploaded patch.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 15
+    },
+    {
+     "id": "M4L.11.10",
+     "title": "The final checklist",
+     "teaches": "Run through the production checklist on one of your devices and fix what fails.",
+     "does": "quiz",
+     "requires": [
+      "M4L.11.01",
+      "M4L.11.02",
+      "M4L.11.03",
+      "M4L.11.06",
+      "M4L.11.07",
+      "M4L.11.08",
+      "M4L.11.09",
+      "M4L.6.13"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT checklist: code runs every file check from this unit; the learner ticks the ones only a person can judge.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 5
+    },
+    {
+     "id": "M4L.11.11",
+     "title": "Sharing a device",
+     "teaches": "Share a frozen device with a short description, version number and instructions, and know what to include.",
+     "does": "read",
+     "requires": [
+      "M4L.11.10"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Sharing' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-QUIZ: what goes with a shared device; code marks it.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 10
+    }
+   ]
+  },
+  {
+   "id": "M4L.12",
+   "title": "Projects and capstones",
+   "summary": "Bring everything together in finished devices: a generative melody device, an effect for psychedelic bass music, a modulator suite, a full instrument and a clip tool, then use them in a track.",
+   "interactive": "C-PROJECT briefs with checklists; the learner uploads frozen .amxd files, renders and MIDI; code runs the file checks, audio measurements and note checks from earlier units and says plainly what only the learner can judge.",
+   "lessons": [
+    {
+     "id": "M4L.12.01",
+     "title": "Plan a capstone device",
+     "teaches": "Write a short brief for a device: what it does, its controls, how it will be checked, and which earlier lessons it uses.",
+     "does": "project",
+     "requires": [
+      "M4L.11.10"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: a brief form; code checks every field is filled and each named lesson exists.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 120
+    },
+    {
+     "id": "M4L.12.02",
+     "title": "Capstone: a generative melody device",
+     "teaches": "Build a MIDI device that writes melodies from a scale, a chance table and a rhythm, with controls a musician can play.",
+     "does": "project",
+     "requires": [
+      "M4L.12.01",
+      "M4L.3.13",
+      "M4L.3.07",
+      "M4L.6.14"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max tutorial 'Data Structures and Probability' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: code checks scale, timing and stuck notes in recorded MIDI and the device file checks; the learner judges the melodies.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 120
+    },
+    {
+     "id": "M4L.12.03",
+     "title": "Capstone: an effect for psychedelic bass",
+     "teaches": "Build an audio effect for heavy, moving bass: filter, shaper or folder, synced feedback delay and a built-in modulator, with a safe low end.",
+     "does": "project",
+     "requires": [
+      "M4L.12.01",
+      "M4L.10.14",
+      "M4L.7.11",
+      "M4L.4.20",
+      "DESIGN.11.01"
+     ],
+     "sources": [
+      "Puckette 2006, 5.3; 7.4; 8.3, pp. 126-132, 184-189, 235-246",
+      "Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: code checks level, low-end mono, aliasing and feedback safety in renders; the learner judges the movement and character.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 120
+    },
+    {
+     "id": "M4L.12.04",
+     "title": "Capstone: a modulator suite",
+     "teaches": "Build one device with several modulation sources and several targets, each with depth and a clear display.",
+     "does": "project",
+     "requires": [
+      "M4L.12.01",
+      "M4L.7.11",
+      "M4L.6.14"
+     ],
+     "sources": [
+      "Cycling '74, Max reference, 'live.modulate~' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Modulation' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: code checks recorded movement on each target and the file checks; the learner judges how easy it is to use.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 120
+    },
+    {
+     "id": "M4L.12.05",
+     "title": "Capstone: a full instrument",
+     "teaches": "Finish a polyphonic instrument with presets, a tidy face, safe levels and low CPU.",
+     "does": "project",
+     "requires": [
+      "M4L.12.01",
+      "M4L.5.18",
+      "M4L.6.14",
+      "M4L.11.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, MSP tutorial 'Creating Polyphonic Abstractions' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: code checks polyphony, pitch, clicks, level and CPU readings; the learner judges the sound.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 120
+    },
+    {
+     "id": "M4L.12.06",
+     "title": "Capstone: a clip tool for your workflow",
+     "teaches": "Build a tool that saves you time in your own tracks, such as variations of a bass clip, by writing notes through the Live API.",
+     "does": "project",
+     "requires": [
+      "M4L.12.01",
+      "M4L.8.13",
+      "M4L.8.12"
+     ],
+     "sources": [
+      "Cycling '74, Live Object Model reference, 'Clip' (online, free; not in the folder)",
+      "Ableton, Max for Live Production Guidelines, 'Undo History' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: code checks the generated clips against the tool's settings and the undo behaviour; the learner judges how useful it is.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 120
+    },
+    {
+     "id": "M4L.12.07",
+     "title": "Use your devices in a track",
+     "teaches": "Finish a short track in which at least two of your own devices do important work, and note what you would change in them.",
+     "does": "project",
+     "requires": [
+      "M4L.12.02",
+      "M4L.12.03"
+     ],
+     "sources": [
+      "Ableton, Max for Live Production Guidelines, 'Final Checklist' (online, free on GitHub; not in the folder)"
+     ],
+     "status": "partly",
+     "interaction": "C-PROJECT: the learner uploads the track and the devices; code checks loudness and clipping and that the devices load; the learner judges the music.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 60
+    },
+    {
+     "id": "M4L.12.08",
+     "title": "Final review",
+     "teaches": "Show you still know the key ideas from every unit: order, signals, voices, parameters, the API and gen~.",
+     "does": "quiz",
+     "requires": [
+      "M4L.2.16",
+      "M4L.4.19",
+      "M4L.5.17",
+      "M4L.8.14",
+      "M4L.9.10",
+      "M4L.10.01"
+     ],
+     "sources": [
+      "Cycling '74, Max documentation, Max for Live guide 'Live API Overview' (online, free; not in the folder)",
+      "Puckette 2006, 3.2; 4.5; 7.10, pp. 61-63, 98-99, 211-213"
+     ],
+     "status": "sourced",
+     "interaction": "C-REVIEW + C-QUIZ: a mixed set of questions from every unit; code scores them and sends misses back to the review queue.",
+     "app": "outside: done in Ableton Live Suite with Max for Live",
+     "minutes": 5
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  "A book-length Max textbook in the folder: Cipriani and Giri, 'Electronic Music and Sound Design: Theory and Practice with Max' (ConTempoNet, several volumes), would source most Max and MSP lessons now resting on online Cycling '74 pages.",
+  "A gen~ text: Wakefield and Taylor, 'Generating Sound and Organizing Time: Thinking with gen~, Book 1' (Cycling '74, 2022), would source the gen~ unit beyond Puckette's theory.",
+  "Evenly spread rhythms (M4L.3.15): a text on maximally even or Euclidean rhythms (for example Toussaint's work on the geometry of musical rhythm) is not in the folder.",
+  "The Live API, JavaScript (v8) and MIDI Tools lessons rely only on Cycling '74's online reference and Ableton's online Production Guidelines; a printed or saved copy in the folder would make them 'sourced'.",
+  "The owner's manual is Live 11; MIDI Tools and some API features need Live 12. A Live 12 manual would source those lessons."
+ ]
+}

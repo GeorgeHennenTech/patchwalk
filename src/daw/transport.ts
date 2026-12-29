@@ -3,13 +3,15 @@
 // made while it plays is heard the next time that step comes round.
 import { Engine } from "../synth/engine";
 import { Kit } from "./kit";
-import { audibleOf, stepSeconds, stepTime, type Pad } from "./drums";
+import { audibleOf, stepSeconds, type Pad } from "./drums";
+import { clockOf, type Clock } from "./tempo";
 import { chainShape, type Device } from "./devices";
 import { chainReady, devicesSettled, prepareDevices } from "./fxnodes";
 import { newContext } from "../synth/quality";
 import { buildDevice, type LiveDevice } from "./fxnodes";
 import { faderGain, masterGain, sendGain, songEvents, type Song } from "./song";
-import { automate, hasAutomation } from "./automation";
+import { automate, automateEvents, hasAutomation, movesBetween } from "./automation";
+import { followStep, hasMods, modulate, modValue, type Mod } from "./modulate";
 import { playSample, type SampleVoice } from "./sampler";
 
 /** The id of the strip that holds the effects on everything. */
@@ -50,7 +52,14 @@ export class Transport {
   private shown = -1;
   /** The place in the song (in steps) that automation is read at; -1 when the song is not playing. */
   private place = -1;
-  loop?: Loop;
+  private looped?: Loop;
+  /** The looped stretch. Changing it while the song plays keeps the step being played in its place in time. */
+  get loop(): Loop | undefined { return this.looped; }
+  set loop(next: Loop | undefined) { const was = this.clock(); this.looped = next; this.anchor(was, this.read().swing); }
+  /** When each step is played, as the song, its loop and the lanes switched off now stand. */
+  private clock(song = this.read()): Clock { return clockOf(song, this.looped, this.off); }
+  /** The steps fall at other times now than `was` gives: shift the start of the run so that the next one due still comes when it was going to. */
+  private anchor(was: Clock, swing: number): void { if (!this.playing) return; const song = this.read(); this.began += was.at(this.next, swing) - this.clock(song).at(this.next, song.swing); }
   /** The metronome: a click on every beat while the song plays. */
   click = false;
   /** `given`: a context to make the sound in instead of the speakers' own (used to work a whole song out as a file). */
@@ -69,19 +78,45 @@ export class Transport {
   }
   /** Bring the audio in line with the song: a gain per track, a synth per synth track, levels, mutes and sounds. */
   /** Automation lanes switched off for now: a control was moved by hand, and it stays where it was put until the learner asks for the automation back. */
-  autoOff: ReadonlySet<string> = new Set();
+  private off: ReadonlySet<string> = new Set();
+  get autoOff(): ReadonlySet<string> { return this.off; }
+  set autoOff(next: ReadonlySet<string>) { const was = this.clock(); this.off = next; this.anchor(was, this.read().swing); }
+  /** While the tempo moves: the moment bar 1 would have begun had it always been what it is now, which is what a device that counts bars needs. */
+  private origin(bpm: number): number { const c = this.place >= 0 ? this.clock() : undefined; return c?.moving ? Math.round((this.ctx!.currentTime - c.place(this.ctx!.currentTime - this.began) * stepSeconds(bpm)) * 1e4) / 1e4 : this.began; }
+  /** Where each knob that a modulator moves is right now (0 to 1 along its travel), by `overKey`; empty while the song stands still. */
+  readonly moved = new Map<string, number>();
+  /** Taps before a track's effects and level, for followers: a follower that moves its own track's level must not hear the result. */
+  private hears = new Map<string, AnalyserNode>();
+  private follows = new Map<string, { v: number; at: number }>();
+  /** What a follower gives at this moment: how loud the track it listens to is, smoothed by its rise and fall. */
+  private follow(strip: string, m: Mod): number {
+    const ctx = this.ctx!, key = `${strip}|${m.id}`, was = this.follows.get(key), source = m.source || strip, from = this.ins.get(source);
+    if (was && was.at === ctx.currentTime) return was.v;
+    let tap = this.hears.get(source); if (!tap && from) { tap = ctx.createAnalyser(); tap.fftSize = 2048; from.connect(tap); this.hears.set(source, tap); }
+    let peak = 0; if (tap && from) { const x = new Float32Array(tap.fftSize); tap.getFloatTimeDomainData(x); for (const s of x) { const a = Math.abs(s); if (a > peak) peak = a; } }
+    const v = followStep(was?.v ?? 0, peak, m, was ? ctx.currentTime - was.at : 0.025); this.follows.set(key, { v, at: ctx.currentTime });
+    return v;
+  }
+  /** What a modulator gives right now, to be drawn: nothing while the song stands still. */
+  modNow(strip: string, m: Mod): number | undefined { return this.place < 0 || !m.on ? undefined : m.kind === "follow" ? this.follows.get(`${strip}|${m.id}`)?.v : modValue(m, this.place); }
+  /** each strip's own way to the master, after its sends are taken */
+  private dry = new Map<string, GainNode>();
   sync(): void {
     if (!this.ctx) return;
     // while the song plays, automated settings are where their lanes put them at this moment
-    const ctx = this.ctx, song = this.place >= 0 ? automate(this.read(), this.place, this.autoOff) : this.read(), on = audibleOf(song.tracks), t = ctx.currentTime;
+    this.moved.clear();
+    const ctx = this.ctx, song: Song = this.place >= 0 ? modulate(automate(this.read(), this.place, this.autoOff), this.place, (strip, m) => this.follow(strip, m), this.moved) : this.read(), on = audibleOf(song.tracks), t = ctx.currentTime, origin = this.origin(song.bpm);
     this.master!.gain.setTargetAtTime(masterGain(song.volume), t, 0.015);
+    // a soloed return is heard alone: the tracks still play and still send to it, but their own way to the master is shut
+    const soloed = song.returns.some((r) => r.solo);
     // every track and every return track has the same strip: input -> effects -> level -> pan -> master
-    const strips: { id: string; level: number; pan: number; devices: Device[]; heard: boolean }[] = [{ id: MASTER, level: 80, pan: 0, devices: song.masterFx ?? [], heard: true }, ...song.tracks.map((x, i) => ({ id: x.id, level: x.level, pan: x.pan, devices: x.devices, heard: on[i]! })), ...song.returns.map((x) => ({ id: x.id, level: x.level, pan: x.pan, devices: x.devices, heard: !x.mute }))];
-    for (const strip of strips) if (!this.outs.has(strip.id)) { const out = ctx.createGain(), pan = ctx.createStereoPanner(), tap = ctx.createAnalyser(); out.gain.value = 0; tap.fftSize = 1024; out.connect(pan); pan.connect(strip.id === MASTER ? this.master! : this.ins.get(MASTER)!); pan.connect(tap);   // every strip plays into the master's effects; the master's own strip (made first) plays into the master volume
+    const strips: { id: string; level: number; pan: number; devices: Device[]; heard: boolean }[] = [{ id: MASTER, level: 80, pan: 0, devices: song.masterFx ?? [], heard: true }, ...song.tracks.map((x, i) => ({ id: x.id, level: x.level, pan: x.pan, devices: x.devices, heard: on[i]! })), ...song.returns.map((x) => ({ id: x.id, level: x.level, pan: x.pan, devices: x.devices, heard: soloed ? !!x.solo : !x.mute }))];
+    for (const strip of strips) if (!this.outs.has(strip.id)) { const out = ctx.createGain(), pan = ctx.createStereoPanner(), tap = ctx.createAnalyser(); out.gain.value = 0; tap.fftSize = 1024; out.connect(pan); const dry = ctx.createGain(); pan.connect(dry); dry.connect(strip.id === MASTER ? this.master! : this.ins.get(MASTER)!); this.dry.set(strip.id, dry); pan.connect(tap);   // every strip plays into the master's effects; the master's own strip (made first) plays into the master volume
       this.outs.set(strip.id, out); this.pans.set(strip.id, pan); this.taps.set(strip.id, tap); this.ins.set(strip.id, ctx.createGain()); }
     for (const strip of strips) {
       const out = this.outs.get(strip.id)!, input = this.ins.get(strip.id)!;
       out.gain.setTargetAtTime(strip.heard ? faderGain(strip.level) : 0, t, 0.015);
+      this.dry.get(strip.id)?.gain.setTargetAtTime(soloed && song.tracks.some((x) => x.id === strip.id && !x.solo) ? 0 : 1, t, 0.015);
       this.pans.get(strip.id)?.pan.setTargetAtTime(strip.pan / 100, t, 0.015);
       // The effects: wired again only when a device is added, removed or moved, or told to listen to a different
       // track; a setting is changed in place. "~": some devices are still loading and are passed by until they are.
@@ -91,12 +126,12 @@ export class Transport {
         if (have0) { try { input.disconnect(have0.first); } catch { /* already apart */ } for (const [from, to, at] of have0.sides) { try { from.disconnect(to, 0, at); } catch { /* already apart */ } } have0.live.forEach((l) => l.dispose()); }
         const live = new Map<string, LiveDevice>(), sides: [AudioNode, AudioNode, number][] = [];
         let from: AudioNode = input, first: AudioNode | undefined;
-        for (const d of strip.devices) { const l = buildDevice(ctx, d, song.bpm, this.began); if (!l) continue; from.connect(l.input); first ??= l.input; from = l.output; live.set(d.id, l);
+        for (const d of strip.devices) { const l = buildDevice(ctx, d, song.bpm, origin); if (!l) continue; from.connect(l.input); first ??= l.input; from = l.output; live.set(d.id, l);
           const heard = listens(d), source = heard ? this.ins.get(heard) : undefined;       // a sidechain: the other track's sound before its effects and level
           if (l.side && source) { const at = l.sideIn ?? 1; source.connect(l.side, 0, at); sides.push([source, l.side, at]); } }
         from.connect(out);
         this.chains.set(strip.id, { shape, live, first: first ?? out, sides });
-      } else for (const d of strip.devices) have0.live.get(d.id)?.update(d, song.bpm, this.began);
+      } else for (const d of strip.devices) have0.live.get(d.id)?.update(d, song.bpm, origin);
     }
     // Sends: some of a track, after its level and pan, into a return track's input. A wire is made the first
     // time a send is turned up and taken away when its track or its return goes.
@@ -118,7 +153,7 @@ export class Transport {
       if (strips.some((x) => x.id === id)) continue;
       const e = this.engines.get(id);
       if (e) { e.engine.stopScheduled(); e.engine.dispose(); this.engines.delete(id); this.gates.get(id)?.disconnect(); this.gates.delete(id); }
-      out.disconnect(); this.pans.get(id)?.disconnect(); this.pans.delete(id); this.taps.delete(id); this.outs.delete(id); this.ins.get(id)?.disconnect(); this.ins.delete(id); this.chains.get(id)?.live.forEach((l) => l.dispose()); this.chains.delete(id);
+      out.disconnect(); this.pans.get(id)?.disconnect(); this.pans.delete(id); this.dry.get(id)?.disconnect(); this.dry.delete(id); this.taps.delete(id); this.outs.delete(id); this.ins.get(id)?.disconnect(); this.ins.delete(id); this.hears.delete(id); this.chains.get(id)?.live.forEach((l) => l.dispose()); this.chains.delete(id);
     }
   }
   /** Make sure sound can be made (call from a click or a key press). */
@@ -164,8 +199,9 @@ export class Transport {
     await prepareDevices(ctx);
     this.began = 0.05; this.sync();
     await devicesSettled(ctx);   // a device whose inside is fetched (the pitch shifter) must be in place before the first sample
-    const steps = song.bars * 16, moving = hasAutomation(song);
-    const hand = (n: number) => { for (const e of songEvents(song, n, n + 1)) {
+    const steps = song.bars * 16, modded = hasMods(song), moving = hasAutomation(song) || modded;
+    const clock = clockOf(song);
+    const hand = (n: number) => { for (const e of songEvents(automateEvents(song, n), n, n + 1, undefined, undefined, undefined, clock)) {
       const at = this.began + e.at;
       if (e.kind === "hit") this.kit!.hit(e.pad, at, e.strength, this.ins.get(e.track) ?? this.master!, e.track);
       else if (e.kind === "audio") this.playAudio(e, at);
@@ -177,10 +213,15 @@ export class Transport {
     // times as long to work out, and a 32-bar song with eight tracks did not finish in ten minutes.)
     // Whatever happens while it is paused, it must be let go, or the export would wait for ever.
     hand(0);
-    for (let n = 0; n < steps; n++) { const at = this.began + n * stepSeconds(song.bpm); void ctx.suspend(at).then(() => {
+    for (let n = 0; n < steps; n++) { const at = this.began + clock.time(n), long = clock.len(n); void ctx.suspend(at).then(() => {
       try { if (moving) { this.place = n; this.sync(); } for (const e of this.engines.values()) e.engine.slowStep();   // knobs that an LFO or envelope moves by code (wavetable position, warp and the like)
         if (n + 1 < steps) hand(n + 1); } catch (e) { console.warn(`export: step ${n} could not be prepared`, e); } finally { void ctx.resume(); }
-    }).catch(() => undefined); }
+    }).catch(() => undefined);
+      // Between two sixteenths the automated settings are moved as often as when the song plays live (about every
+      // 25 ms), where a line really moves. Once a sixteenth alone made fast sweeps step in the saved file.
+      if (moving && (modded || movesBetween(song, n, n + 1))) { const parts = Math.min(8, Math.ceil(long / 0.025));
+        for (let k = 1; k < parts; k++) void ctx.suspend(at + (k / parts) * long).then(() => { try { this.place = n + k / parts; this.sync(); } catch (e) { console.warn(`export: automation in step ${n} could not be moved`, e); } finally { void ctx.resume(); } }).catch(() => undefined); }
+    }
     const buf = await ctx.startRendering(); this.place = -1;
     return buf;
   }
@@ -201,13 +242,17 @@ export class Transport {
   /** The sound files of audio clips that are playing or about to: stopped when the song stops. */
   private audio = new Set<AudioBufferSourceNode>();
   /** Play a stretch of an audio clip's sound file. */
-  private playAudio(e: { track: string; sample: string; offset: number; seconds: number; rate: number; gain: number }, at: number): void {
-    const ctx = this.ctx!, buffer = this.kit!.buffer(e.sample), to = this.ins.get(e.track);
+  private playAudio(e: { track: string; sample: string; offset: number; seconds: number; rate: number; rates?: [number, number][]; gain: number; reverse?: boolean; fade?: [number, number][] }, at: number): void {
+    const ctx = this.ctx!, buffer = e.reverse ? this.kit!.reversed(e.sample) : this.kit!.buffer(e.sample), to = this.ins.get(e.track);
     if (!buffer || !to || e.offset >= buffer.duration) return;
     const src = ctx.createBufferSource(), g = ctx.createGain(), start = Math.max(at, ctx.currentTime), end = start + e.seconds, edge = Math.min(0.004, e.seconds / 4);
-    src.buffer = buffer; src.playbackRate.value = e.rate;
+    src.buffer = buffer; src.playbackRate.value = e.rate; for (const [x, rate] of e.rates ?? []) src.playbackRate.setValueAtTime(rate, start + x);
     // a few milliseconds of fade at each end, so a cut in the middle of a sound does not click
-    g.gain.setValueAtTime(e.offset > 0.001 ? 0 : e.gain, start); g.gain.linearRampToValueAtTime(e.gain, start + edge); g.gain.setValueAtTime(e.gain, end - edge); g.gain.linearRampToValueAtTime(0, end);
+    const line = e.fade ?? [[0, 1], [e.seconds, 1]] as [number, number][];
+    const level = (x: number) => { const n = line.findIndex((p) => p[0] >= x); if (n <= 0) return e.gain * line[n < 0 ? line.length - 1 : 0]![1]; const [x0, v0] = line[n - 1]!, [x1, v1] = line[n]!; return e.gain * (v0 + ((v1 - v0) * (x - x0)) / Math.max(1e-9, x1 - x0)); };
+    g.gain.setValueAtTime(e.offset > 0.001 ? 0 : level(0), start); g.gain.linearRampToValueAtTime(level(edge), start + edge);
+    for (const [x] of line) if (x > edge && x < e.seconds - edge) g.gain.linearRampToValueAtTime(level(x), start + x);
+    g.gain.linearRampToValueAtTime(level(e.seconds - edge), end - edge); g.gain.linearRampToValueAtTime(0, end);
     src.connect(g).connect(to); src.start(start, e.offset); src.stop(end + 0.01);
     this.audio.add(src); src.onended = () => { this.audio.delete(src); g.disconnect(); };
   }
@@ -236,36 +281,35 @@ export class Transport {
     if (this.playing) return;
     this.ready();
     const song0 = this.read(), first = this.loop ? 0 : Math.max(0, Math.min(song0.bars * 16 - 1, Math.round(from)));
-    const lead = Math.max(0, Math.round(countIn)) * 16 * stepSeconds(song0.bpm), t0 = this.ctx!.currentTime + 0.08;
-    for (let k = 0; k < Math.round(countIn) * 4; k++) this.kit!.tick(t0 + k * 4 * stepSeconds(song0.bpm), k % 4 === 0);
-    this.began = t0 + lead - stepTime(first, song0.bpm, song0.swing); this.next = first; this.due = []; this.shown = -1;
+    const clock0 = this.clock(song0), one0 = stepSeconds(clock0.bpm(this.loop ? this.loop.start * 16 : first)), lead = Math.max(0, Math.round(countIn)) * 16 * one0, t0 = this.ctx!.currentTime + 0.08;
+    for (let k = 0; k < Math.round(countIn) * 4; k++) this.kit!.tick(t0 + k * 4 * one0, k % 4 === 0);
+    this.began = t0 + lead - clock0.at(first, song0.swing); this.next = first; this.due = []; this.shown = -1; this.follows.clear();
     this.sync();                                                   // devices that follow the bar (beat repeat) are told where bar 1 now is
     const pump = () => {
-      const ctx = this.ctx!, song = this.read();
-      if (hasAutomation(song)) { this.place = Math.max(0, this.position()); this.sync(); } else if (this.place >= 0) { this.place = -1; this.sync(); }
-      while (this.began + stepTime(this.next, song.bpm, song.swing) < ctx.currentTime + AHEAD) {
-        let step = -1;
-        for (const e of songEvents(song, this.next, this.next + 1, this.loop, undefined, this.next === first)) {
+      const ctx = this.ctx!, song = this.read(), clock = this.clock(song);
+      if (hasAutomation(song) || hasMods(song)) { this.place = Math.max(0, this.position()); this.sync(); } else if (this.place >= 0) { this.place = -1; this.sync(); }
+      while (this.began + clock.at(this.next, song.swing) < ctx.currentTime + AHEAD) {
+        let step = -1; const from = (this.loop?.start ?? 0) * 16, span = (this.loop?.bars ?? song.bars) * 16, here = from + (this.next % span);
+        for (const e of songEvents(automateEvents(song, here, this.off), this.next, this.next + 1, this.loop, undefined, this.next === first, clock)) {
           const at = this.began + e.at;
           if (e.kind === "hit") this.kit!.hit(e.pad, at, e.strength, this.ins.get(e.track) ?? this.master!, e.track);
           else if (e.kind === "audio") this.playAudio(e, at);
           else this.playNote(song, e.track, e.note, at, e.seconds, e.velocity);
           step = e.step;
         }
-        if (this.click && this.next % 4 === 0) this.kit!.tick(this.began + stepTime(this.next, song.bpm, song.swing), this.next % 16 === 0);
-        if (step < 0) { const first = (this.loop?.start ?? 0) * 16, span = (this.loop?.bars ?? song.bars) * 16; step = first + (this.next % span); }
-        this.due.push({ step, at: this.began + stepTime(this.next, song.bpm, song.swing) });
+        if (this.click && this.next % 4 === 0) this.kit!.tick(this.began + clock.at(this.next, song.swing), this.next % 16 === 0);
+        if (step < 0) step = here;
+        this.due.push({ step, at: this.began + clock.at(this.next, song.swing) });
         this.next++;
       }
     };
     pump();
     this.timer = window.setInterval(pump, EVERY_MS);
   }
-  /** Tempo or swing is about to change: re-anchor so the step being played keeps its place and only the spacing after it changes. */
-  retime(before: { bpm: number; swing: number }): void {
+  /** Tempo, swing or the tempo's line is about to change: re-anchor so the step being played keeps its place and only the spacing after it changes. */
+  retime(before: Song): void {
     if (!this.playing) return;
-    const after = this.read();
-    this.began += stepTime(this.next, before.bpm, before.swing) - stepTime(this.next, after.bpm, after.swing);
+    this.anchor(this.clock(before), before.swing);
     this.sync();
   }
   stop(): void {
@@ -279,7 +323,7 @@ export class Transport {
   /** Where the song has got to, in steps and parts of a step (swing left out), or -1 when stopped. For writing down what is played. */
   position(): number {
     if (!this.playing || !this.ctx) return -1;
-    const song = this.read(), n = (this.ctx.currentTime - this.began) / stepSeconds(song.bpm);
+    const song = this.read(), n = this.clock(song).place(this.ctx.currentTime - this.began);
     if (n < 0) return -1;
     const first = (this.loop?.start ?? 0) * 16, span = (this.loop?.bars ?? song.bars) * 16;
     return first + (n % span);

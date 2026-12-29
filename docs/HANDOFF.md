@@ -186,6 +186,8 @@ could make to settle them. None have been made. Effect parameters are shown exac
 
 | File | What it holds |
 |---|---|
+| `GRID_PLAN.md` | Plan for the grid, our own patcher for building sound from small blocks (11 Dec 2026): engine in `src/grid/` on the `dsp.ts` pattern, about 45 modules, Studio instrument and effect, lesson checks, steps P0-P6. Not built. |
+| `syllabus/` | **The course map now (10 Dec 2026):** 6,140 lessons in 30 tracks (25 Dec: FX.11 added; `APP_USE.md` = where the Studio and synth are used outside their tracks, with a proposal waiting on the owner), one JSON file per track, with prerequisites, sources, coverage, interactive plans and (for DAW and SERUM) what the app lacks. `build.py` checks it and builds the page; `README.md` explains it. Supersedes `CURRICULUM.md` as the map. |
 | `COURSE_PLAN.md` | The practice synth and lesson engine: lesson anatomy, how controls appear, 77 synthesis lessons in 11 chapters, an eight-stage build order (A to H). |
 | `CURRICULUM.md` | The whole course map: 17 tracks, about 475 lessons, one line each (acoustics, psychoacoustics, synthesis, methods, sound design, effects, ear training, rhythm, theory, sampling, arrangement, genres, mixing, mastering, procedural audio, projects, Serum specifics). |
 | `SERUM_EXTRAS.md` | Track S: 50 lessons on Serum 2 itself, with manual page references. |
@@ -794,3 +796,13 @@ Live: 44 built-in presets in eight folders (Acid, Sub, Reese, Wobble, Talking an
 **Asked for by the owner and not built, in this order:** (1) in the Studio's Device view with a pad selected, a double-click on a sample fills that pad (today only in Hot-Swap; otherwise it adds a pad); (2) a "Revert to last save" button in the control bar with a typed "confirm", modelled on Clear; (3) sorting and searching the saved walkthroughs on the Ask tab; (4) a question typed while a walkthrough step is open must stay on that step as a thread (the bottom form of `WalkView` always starts a new walkthrough: that is the fault the owner hit); (5) pictures in guide answers must be explained (show the printed caption from the new endpoint in `SourceImage`; a full explanation is still the paid "Show me where").
 
 **Later on 10 Dec 2026: all five of the requests listed just above are built and live** (pad fill in Device view, Revert with a typed confirm, walkthrough sorting and search, "Ask about this step", book captions under pictures). See the CLAUDE.md entry "Five owner requests in one push". Open: the owner has not answered whether to add a downsample type to the synth's distortion (the Studio's Crusher already does it); nothing new has been heard or tried by hand.
+
+## 15 Dec 2026
+Studio quick wins round 2 built (docs/ABLETON_GAPS.md 1b). Automation compared with Live and ranked (1c), not built. Ten MIND lessons updated from five newer studies, read as abstracts.
+
+## 16 Dec 2026
+Automation upgrades 1 to 5 of docs/ABLETON_GAPS.md 1c are built, except joining a ramp to its neighbours. A pass of recording is a `Take` (`recordMoves`, `followTake`, `finishTake` in `src/daw/automation.ts`); it lasts from pressing a control to letting go. Bitwig's 5.3 manual was studied: docs/BITWIG_STUDY.md. Rule tests pass in CI; nobody has listened to a new export yet.
+
+Later the same day, the second half: part of a lane can be selected and worked on, and modulators move any knob. `LineArea.tsx` is the one line editor (lanes and modulator curves); `lineedit.ts` holds its commands; `src/daw/modulate.ts` is the engine; `ModRack.tsx` is the panel under each chain. Modulators run only while the song plays, in exports too. Next in automation: ABLETON_GAPS.md 1c items 5, 6, 9 to 12.
+
+Then automation was finished: every item of ABLETON_GAPS.md 1c is built (finer points, typed values, joined ramps, one lane back on, the arm button, switches, menus, drum pads, note effects, a tempo that moves, lines inside clips). `src/daw/tempo.ts` (`clockOf`) is the one place that turns steps into seconds. The full account is in CLAUDE.md under "Automation, finished". Rule and browser tests only: nobody has listened to it. Next for the Studio: the grid (docs/BITWIG_STUDY.md), which waits for the owner's choices.

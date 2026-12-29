@@ -1,9 +1,12 @@
 // The Arrangement: bars along the top, one lane per track, clips on the lanes, and each track's name and
 // mixer controls at the right-hand end of its lane (where Ableton's Arrangement View keeps them).
 import { Fragment, useEffect, useRef, useState } from "react";
-import { STEPS_PER_BAR } from "../../daw/drums";
-import { audioRate, faderText, BEAT, CLIP_BARS, MASTER_START, placeName, clipAt, placeClip, removeReturn, setAuto, setReturn, setSend, setTrack, soloOnly, removeTrack, moveTrack, type Clip, type Song, type Track } from "../../daw/song";
-import { SHAPES, drawShape, type Shape, MAX_LANES, addLane, bendPoint, lanePath, overKey, dropPoint, fromUnit, movePoint, putPoint, removeLane, retargetLane, targetsOf, type AutoLane, type AutoTarget } from "../../daw/automation";
+import { STEPS_PER_BAR, type Pad } from "../../daw/drums";
+import { COLORS, audioRate, faderText, BEAT, CLIP_BARS, MASTER_START, placeName, clipAt, placeClip, removeReturn, setAuto, setReturn, setSend, setTrack, soloOnly, removeTrack, moveTrack, type Clip, type Song, type Track } from "../../daw/song";
+import { MAX_LANES, addLane, fitPoints, overKey, parseValue, removeLane, retargetLane, targetsOf, valueText, type AutoLane, type AutoPoint } from "../../daw/automation";
+import { ShapeSelect, TargetSelect, shapeLine } from "./LaneTools";
+import { LineArea } from "./LineArea";
+import type { LineSel } from "./lineedit";
 
 /** A colour for each track, by its place in the list. */
 /** What a dragged track header carries: the track's id. */
@@ -19,7 +22,7 @@ function ClipPicture({ track, clip, peaksOf, bpm }: { track: Track; clip: Clip; 
     // the stretch of the file this clip plays, drawn as its shape
     const peaks = peaksOf?.(clip.sample) ?? [], n = peaks.length; if (!n) return <svg aria-hidden="true" />;
     const rate = audioRate(clip, bpm), a = (clip.offset / clip.seconds) * n, span = ((clip.bars * (240 / bpm) * rate) / clip.seconds) * n, cols = Math.max(8, Math.min(240, Math.round(clip.bars * 24)));
-    return <svg viewBox={`0 0 ${cols} 40`} preserveAspectRatio="none" aria-hidden="true">{Array.from({ length: cols }, (_, i) => { const at = a + (i / cols) * span; if (at >= n) return null; const p = peaks[Math.floor(at)] ?? 0; return <rect key={i} x={i} y={20 - p * 19} width={0.85} height={Math.max(0.5, p * 38)} />; })}</svg>;
+    return <svg viewBox={`0 0 ${cols} 40`} preserveAspectRatio="none" aria-hidden="true">{Array.from({ length: cols }, (_, i) => { const at = a + (i / cols) * span; if (at >= n) return null; const p = peaks[clip.reverse ? n - 1 - Math.floor(at) : Math.floor(at)] ?? 0; return <rect key={i} x={i} y={20 - p * 19} width={0.85} height={Math.max(0.5, p * 38)} />; })}</svg>;
   }
   if (track.kind === "drums" && "hits" in clip) {
     const rows = track.pads.length;
@@ -30,46 +33,33 @@ function ClipPicture({ track, clip, peaksOf, bpm }: { track: Track; clip: Clip; 
   return <svg viewBox={`0 0 ${steps} ${span}`} preserveAspectRatio="none" aria-hidden="true">{clip.notes.map((n) => <rect key={`${n.note}:${n.start}`} x={n.start + 0.05} y={span - (n.note - lo) - 1} width={n.length - 0.1} height={0.9} />)}</svg>;
 }
 
-const shownValue = (t: AutoTarget, v: number) => { const x = fromUnit(t, v); return t.id === "pan" ? (x === 0 ? "centre" : `${Math.abs(x)} ${x < 0 ? "left" : "right"}`) : t.unit === "Hz" && x >= 1000 ? `${Number((x / 1000).toFixed(2))} kHz` : `${x}${t.unit ? ` ${t.unit}` : ""}`; };
 /** Widths of a bar, in pixels; 0 fits the song to the window. The side column's width, for following the play line. */
-const ZOOMS = [0, 70, 120, 200, 320], ZOOM_KEY = "patchwalk.zoom.v1", SIDE = 330;
+const ZOOMS = [0, 70, 120, 200, 320], ZOOM_KEY = "patchwalk.zoom.v1", FOLLOW_KEY = "patchwalk.follow.v1", SIDE = 330;
 /**
  * One automation lane: a line along the song. Click an empty place to add a point, drag a point to move it
  * (sideways only as far as its neighbours), double-click a point to remove it.
  */
-type Strip = { name: string; auto?: AutoLane[]; devices: Track["devices"]; patch?: object; sampler?: object; master?: boolean; kind?: string };
-function AutoLaneRow({ track, lane, index, steps, cols, onLanes, onMark, span, off }: { /** switched off for now: its control was moved by hand */ off?: boolean; /** where a ready-made shape is drawn: the selected clip's bars, or the whole song */ span: { from: number; length: number; name: string }; track: Strip; lane: AutoLane; index: number; steps: number; cols: React.CSSProperties; onLanes: (next: AutoLane[]) => void; onMark: () => void }) {
-  const area = useRef<HTMLDivElement>(null), held = useRef<number | null>(null), bend = useRef<{ i: number; y: number; c: number; up: boolean } | null>(null), lanes = useRef(track.auto ?? []); lanes.current = track.auto ?? [];
-  const [tip, setTip] = useState("");
-  const targets = targetsOf(track), target = targets.find((t) => t.id === lane.target);
-  const at = (e: { clientX: number; clientY: number }) => { const r = area.current!.getBoundingClientRect(); return { at: ((e.clientX - r.left) / r.width) * steps, v: 1 - (e.clientY - r.top - 4) / (r.height - 8) }; };
-  useEffect(() => {
-    const move = (e: MouseEvent) => { const b = bend.current; if (b) { const next = bendPoint(lanes.current, index, b.i, b.c + ((e.clientY - b.y) / 50) * (b.up ? 1 : -1), steps); if (next !== lanes.current) onLanes(next); return; } if (held.current === null) return; const p = at(e), next = movePoint(lanes.current, index, held.current, p, steps); if (next !== lanes.current) onLanes(next); if (target) setTip(shownValue(target, Math.min(1, Math.max(0, p.v)))); };
-    const up = () => { held.current = null; bend.current = null; setTip(""); };
-    window.addEventListener("mousemove", move); window.addEventListener("mouseup", up);
-    return () => { window.removeEventListener("mousemove", move); window.removeEventListener("mouseup", up); };
-  });
-  const pts = lane.points, line = lanePath(pts, steps).map(([x, v]) => `${Number(((x / steps) * 100).toFixed(3))},${Number(((1 - v) * 100).toFixed(2))}`).join(" ");
+type Strip = { name: string; tempo?: number; pads?: Pad[]; noteFx?: Track["devices"]; auto?: AutoLane[]; devices: Track["devices"]; patch?: object; sampler?: object; master?: boolean; kind?: string };
+function AutoLaneRow({ track, lane, index, steps, cols, onLanes, onMark, span, off, pencil, snap, onEnable }: { /** the grid points keep to, in steps */ snap: number; /** switch this one lane on again */ onEnable: () => void; /** Draw mode: the grid the pencil keeps to, in sixteenth steps; nothing when Draw is off */ pencil?: number; /** switched off for now: its control was moved by hand */ off?: boolean; /** where a ready-made shape is drawn: the loop, the selected clip's bars, or the whole song */ span: { from: number; length: number; name: string }; track: Strip; lane: AutoLane; index: number; steps: number; cols: React.CSSProperties; onLanes: (next: AutoLane[]) => void; onMark: () => void }) {
+  const lanes = useRef(track.auto ?? []); lanes.current = track.auto ?? [];
+  const [tip, setTip] = useState(""), [sel, setSel] = useState<LineSel>();
+  const targets = targetsOf(track), target = targets.find((t) => t.id === lane.target), pts = lane.points;
+  const setPoints = (points: AutoPoint[]) => { lanes.current = lanes.current.map((l, k) => (k === index ? { ...l, points } : l)); onLanes(lanes.current); };
+  /** where a ready-made shape goes: the selected part of this line, when there is one */
+  const over = sel ? { from: sel.from, length: sel.to - sel.from + 1, name: "the selected part" } : span;
+  const pick = (what: string) => { onMark(); const r = shapeLine(what, lanes.current, index, over, steps, target, sel); if (r.lanes !== lanes.current) onLanes(r.lanes); setSel(r.sel); };
   return (
     <div className={`arr-row arr-auto${off ? " off" : ""}`}>
       <div className="arr-bars" style={cols}>
-        <div className="auto-area" ref={area} role="group" aria-label={`Automation of ${target?.label ?? "a setting that is gone"} on ${track.name}`} title={off ? "Switched off because you moved this control by hand. “Re-enable automation” in the top bar switches it on again." : "Click to add a point, drag a point to move it, double-click a point to remove it. Hold Alt and drag a line up or down to bend it (Alt and double-click: straight again)."}
-          onMouseDown={(e) => { if (e.button !== 0 || !target) return; e.preventDefault(); onMark();
-            if (e.altKey) { const x = at(e).at, ps = lanes.current[index]?.points ?? []; let i = -1; ps.forEach((p, k) => { if (p.at <= x) i = k; }); if (i < 0 || i >= ps.length - 1) return; if (e.detail >= 2) { onLanes(bendPoint(lanes.current, index, i, 0, steps)); return; } bend.current = { i, y: e.clientY, c: ps[i]!.c ?? 0, up: ps[i + 1]!.v >= ps[i]!.v }; return; } const r = putPoint(lanes.current, index, at(e), steps); if (r.index >= 0) { onLanes(r.lanes); held.current = r.index; } }}>
-          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">{line && <polyline points={line} vectorEffect="non-scaling-stroke" />}</svg>
-          {pts.map((p, i) => <button key={`${p.at}`} className="auto-pt" style={{ left: `${(p.at / steps) * 100}%`, top: `calc(4px + (100% - 8px) * ${1 - p.v})` }} aria-label={`Point at bar ${Math.floor(p.at / STEPS_PER_BAR) + 1}, step ${(p.at % STEPS_PER_BAR) + 1}: ${target ? shownValue(target, p.v) : ""}`} title={target ? shownValue(target, p.v) : ""}
-            onMouseDown={(e) => { e.stopPropagation(); e.preventDefault(); if (e.detail >= 2) { onLanes(dropPoint(lanes.current, index, i)); return; } onMark(); held.current = i; }}
-            onKeyDown={(e) => { const by = e.shiftKey ? 0.1 : 0.02; if (e.altKey && (e.key === "ArrowUp" || e.key === "ArrowDown")) { e.preventDefault(); e.stopPropagation(); onLanes(bendPoint(lanes.current, index, i, (p.c ?? 0) + (e.key === "ArrowUp" ? -0.1 : 0.1), steps)); } else if (e.key === "Delete" || e.key === "Backspace") { e.stopPropagation(); onLanes(dropPoint(lanes.current, index, i)); } else if (e.key === "ArrowUp" || e.key === "ArrowDown") { e.preventDefault(); e.stopPropagation(); onLanes(movePoint(lanes.current, index, i, { at: p.at, v: p.v + (e.key === "ArrowUp" ? by : -by) }, steps)); } else if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); e.stopPropagation(); onLanes(movePoint(lanes.current, index, i, { at: p.at + (e.key === "ArrowRight" ? 1 : -1), v: p.v }, steps)); } }} />)}
-          {!pts.length && <span className="auto-empty">Click anywhere on this line to add a point</span>}
-        </div>
+        <LineArea points={pts} steps={steps} onPoints={setPoints} onMark={onMark} show={(v) => (target ? valueText(target, v) : "")} snap={snap} fit={(p) => fitPoints(p, target)} parse={target && ((t) => parseValue(target, t))} onTip={setTip} pencil={pencil} sel={sel} onSel={setSel} off={!target} place={(at) => `bar ${Math.floor(at / STEPS_PER_BAR) + 1}, step ${Number(((at % STEPS_PER_BAR) + 1).toFixed(2))}`}
+          label={`Automation of ${target?.label ?? "a setting that is gone"} on ${track.name}`} empty="Click anywhere on this line to add a point"
+          title={off ? "Switched off because you moved this control by hand. Press Re-enable beside it to switch it on again." : pencil !== undefined ? "Draw mode is on: click and drag to draw the line. It keeps to the grid; hold Alt to draw freely. Press B to leave Draw mode." : "Click to add a point, drag a point to move it, double-click a point to remove it, right-click it to type its value. Hold Alt while dragging a point to let go of the grid. Hold Alt and drag a line up or down to bend it (Alt and double-click: straight again). Hold Shift and drag to select part of the line."} />
       </div>
       <div className="arr-side">
-        <select className="auto-target" value={lane.target} aria-label={`What this lane on ${track.name} moves`} onChange={(e) => onLanes(retargetLane(lanes.current, index, e.target.value))}>
-          {!target && <option value={lane.target}>(setting no longer there)</option>}
-          {[...new Set(targets.map((t) => t.group))].map((g) => <optgroup key={g} label={g}>{targets.filter((t) => t.group === g).map((t) => <option key={t.id} value={t.id} disabled={t.id !== lane.target && (track.auto ?? []).some((l) => l.target === t.id)}>{t.label}</option>)}</optgroup>)}
-        </select>
-        <span className="auto-tip">{tip || (target && pts.length ? `${pts.length} point${pts.length === 1 ? "" : "s"}` : "")}</span>
-        <select className="auto-shape" value="" aria-label={`Draw a shape on this lane of ${track.name}`} title={`Draw a ready-made shape over ${span.name}, replacing what is drawn there`} onChange={(e) => { if (!e.target.value) return; onMark(); onLanes(drawShape(lanes.current, index, e.target.value as Shape, span.from, span.length, steps)); }}><option value="">Shape…</option>{SHAPES.map((x) => <option key={x}>{x}</option>)}</select>
+        <TargetSelect targets={targets} value={lane.target} taken={(track.auto ?? []).map((l) => l.target)} label={`What this lane on ${track.name} moves`} onPick={(t) => { onMark(); onLanes(retargetLane(lanes.current, index, t, targets)); }} />
+        {(!off || tip) && <span className="auto-tip">{tip || (target && pts.length ? `${pts.length} point${pts.length === 1 ? "" : "s"}` : "")}</span>}
+        <ShapeSelect label={`Draw a shape on this lane of ${track.name}`} over={over.name} count={pts.length} sel={sel} onPick={pick} />
+        {off && <button className="auto-back" onClick={onEnable} aria-label={`Re-enable this lane on ${track.name}`} title="Let this line move its control again. The others that are switched off stay off.">Re-enable</button>}
         <button aria-label="Remove this lane" title="Remove this lane and its points" onClick={() => { onMark(); onLanes(removeLane(lanes.current, index)); }}>×</button>
       </div>
     </div>
@@ -96,7 +86,7 @@ function StereoRead({ read }: { read: () => { average: number; width: number; al
   return <span ref={el} className="arr-stereo" aria-label="Average level and stereo width of the mix">avg — · width —</span>;
 }
 
-export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, onMarkAt, overridden, live, back, onBack, onSeek, onMarker, onChange, levelOf, masterLevel, masterStereo, picked, also = [], onPick, onAdd, onPlace, onBars, onDropPart, onMenu, onMark = () => undefined, step, loop, renaming }: { /** a right-click: on a clip, on an empty stretch of a track (bar says where), or on a track's controls at the right */ onMenu?: (at: { x: number; y: number }, track: string, where: "clip" | "lane" | "side", bar: number) => void; /** a saved clip from the browser was dropped on a track at a bar */ onDropPart?: (track: string, bar: number, key: string) => void; /** a sound file's shape, for drawing audio clips */ peaksOf?: (sample: string) => number[]; /** true when letter keys are shortcuts (the computer keyboard is not playing notes) */ lettersFree?: () => boolean; /** a double-click on a clip or a track's name: show the Clip or the Device view */ onOpen?: (view: "clip" | "device") => void; /** to the marker before (-1) or after (1) */ onJump?: (dir: 1 | -1) => void; /** the time marker: a place in the song (in bars) where a clip can be cut, set by clicking on a track's lane */ mark?: number; onMarkAt?: (bars: number) => void; /** automation lanes switched off for now (as `overKey` names them) */ overridden?: ReadonlySet<string>; /** name, rename or remove the marker on a bar (a right-click or double-click on its number) */ onMarker?: (bar: number) => void; /** play from a bar (a click on its number) */ onSeek?: (bar: number) => void; /** the selected return track, and how to select one */ back?: string; onBack?: (id: string) => void; /** the song with automated settings where they stand right now: only the faders are drawn from it */ live?: Song; /** called before an edit that should be its own step to undo */ onMark?: () => void; /** a track's level right now, in dB */ levelOf?: (track: string) => number; /** the whole song's level right now, in dB */ masterLevel?: () => number; /** the whole mix: average level, width and how alike the two sides are */ masterStereo?: () => { average: number; width: number; alike: number }; /** a clip was dropped on a bar of a track (copy: Alt was held) */ onPlace: (fromTrack: string, clip: string, toTrack: string, bar: number, copy: boolean) => void; /** a clip's right edge was dragged to a new length */ onBars: (track: string, clip: string, bars: number) => void; song: Song; onChange: (next: Song | ((s: Song) => Song)) => void; picked: { track?: string; clip?: string }; /** more clips of the selected track, selected with Shift or Ctrl/Cmd */ also?: readonly string[]; onPick: (track: string, clip?: string, add?: boolean) => void; onAdd: (track: string, bar: number) => void; step: number; /** the looped stretch, in bars */ loop?: { start: number; bars: number }; /** the track whose name box should take the keyboard */ renaming?: string }) {
+export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, onMarkAt, overridden, onEnable, live, pencil, snap = 1, back, onBack, onSeek, onMarker, onChange, levelOf, masterLevel, masterStereo, picked, also = [], onPick, onAdd, onPlace, onBars, onDropPart, onMenu, onMark = () => undefined, step, loop, renaming, brace, onBrace }: { /** switch one lane on again, by its `overKey` */ onEnable?: (key: string) => void; /** the grid points keep to, in steps */ snap?: number; /** Draw mode: the grid, in sixteenth steps */ pencil?: number; /** the loop brace, kept even while looping is off (then drawn faint) */ brace?: { start: number; bars: number }; /** the brace was dragged: its new place and length, in bars */ onBrace?: (span: { start: number; bars: number }) => void;  /** a right-click: on a clip, on an empty stretch of a track (bar says where), or on a track's controls at the right */ onMenu?: (at: { x: number; y: number }, track: string, where: "clip" | "lane" | "side", bar: number) => void; /** a saved clip from the browser was dropped on a track at a bar */ onDropPart?: (track: string, bar: number, key: string) => void; /** a sound file's shape, for drawing audio clips */ peaksOf?: (sample: string) => number[]; /** true when letter keys are shortcuts (the computer keyboard is not playing notes) */ lettersFree?: () => boolean; /** a double-click on a clip or a track's name: show the Clip or the Device view */ onOpen?: (view: "clip" | "device") => void; /** to the marker before (-1) or after (1) */ onJump?: (dir: 1 | -1) => void; /** the time marker: a place in the song (in bars) where a clip can be cut, set by clicking on a track's lane */ mark?: number; onMarkAt?: (bars: number) => void; /** automation lanes switched off for now (as `overKey` names them) */ overridden?: ReadonlySet<string>; /** name, rename or remove the marker on a bar (a right-click or double-click on its number) */ onMarker?: (bar: number) => void; /** play from a bar (a click on its number) */ onSeek?: (bar: number) => void; /** the selected return track, and how to select one */ back?: string; onBack?: (id: string) => void; /** the song with automated settings where they stand right now: only the faders are drawn from it */ live?: Song; /** called before an edit that should be its own step to undo */ onMark?: () => void; /** a track's level right now, in dB */ levelOf?: (track: string) => number; /** the whole song's level right now, in dB */ masterLevel?: () => number; /** the whole mix: average level, width and how alike the two sides are */ masterStereo?: () => { average: number; width: number; alike: number }; /** a clip was dropped on a bar of a track (copy: Alt was held) */ onPlace: (fromTrack: string, clip: string, toTrack: string, bar: number, copy: boolean) => void; /** a clip's right edge was dragged to a new length */ onBars: (track: string, clip: string, bars: number) => void; song: Song; onChange: (next: Song | ((s: Song) => Song)) => void; picked: { track?: string; clip?: string }; /** more clips of the selected track, selected with Shift or Ctrl/Cmd */ also?: readonly string[]; onPick: (track: string, clip?: string, add?: boolean) => void; onAdd: (track: string, bar: number) => void; step: number; /** the looped stretch, in bars */ loop?: { start: number; bars: number }; /** the track whose name box should take the keyboard */ renaming?: string }) {
   const bars = Array.from({ length: song.bars }, (_, i) => i), cols = { gridTemplateColumns: `repeat(${song.bars / BEAT}, minmax(12px, 1fr))` }, Q = 1 / BEAT, beats = [0, 1, 2, 3];
   // Dragging a clip: sideways to another bar, up or down to another track of the same kind; Alt copies. Dragging
   // its right edge changes its length. Nothing moves until the pointer has gone a few pixels, so a click is a click.
@@ -124,6 +114,9 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
   const [zoom, setZoomState] = useState(() => { try { const z = Number(localStorage.getItem(ZOOM_KEY)); return ZOOMS.includes(z) ? z : 0; } catch { return 0; } });
   const setZoom = (dir: number) => setZoomState((z) => { const next = ZOOMS[Math.min(ZOOMS.length - 1, Math.max(0, ZOOMS.indexOf(z) + dir))]!; try { localStorage.setItem(ZOOM_KEY, String(next)); } catch { /* not remembered */ } return next; });
   const box = useRef<HTMLDivElement>(null);
+  // Follow (Live p. 113): zoomed in, the view scrolls with the play line; switch it off to stay on one part while it plays
+  const [follow, setFollowState] = useState(() => { try { return localStorage.getItem(FOLLOW_KEY) !== "0"; } catch { return true; } });
+  const setFollow = (on: boolean) => { setFollowState(on); try { localStorage.setItem(FOLLOW_KEY, on ? "1" : "0"); } catch { /* not remembered */ } };
   const fit = () => { setZoomState(0); try { localStorage.setItem(ZOOM_KEY, "0"); } catch { /* not remembered */ } };
   const free = useRef(lettersFree); free.current = lettersFree;
   // Automation mode (A): show the lanes of every track that has automation (or of the selected track when none has), or hide them all
@@ -137,22 +130,37 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
   }, []);
   // zoomed in, the window follows the play line
   const bar = step >= 0 ? Math.floor(step / STEPS_PER_BAR) : -1;
-  useEffect(() => { const el = box.current; if (!el || !zoom || bar < 0) return; const x = bar * zoom, seen = el.clientWidth - SIDE - (song.returns.length ? 80 : 0); if (x < el.scrollLeft || x + zoom > el.scrollLeft + seen) el.scrollLeft = Math.max(0, x - zoom); }, [bar, zoom]);
+  useEffect(() => { const el = box.current; if (!el || !zoom || !follow || bar < 0) return; const x = bar * zoom, seen = el.clientWidth - SIDE - (song.returns.length ? 80 : 0); if (x < el.scrollLeft || x + zoom > el.scrollLeft + seen) el.scrollLeft = Math.max(0, x - zoom); }, [bar, zoom, follow]);
   const pickedClip = song.tracks.find((t) => t.id === picked.track)?.clips.find((c) => c.id === picked.clip);
-  const span = pickedClip ? { from: pickedClip.start * STEPS_PER_BAR, length: pickedClip.bars * STEPS_PER_BAR, name: `the selected clip (from ${placeName(pickedClip.start)})` } : { from: 0, length: song.bars * STEPS_PER_BAR, name: "the whole song" };
+  const span = loop ? { from: loop.start * STEPS_PER_BAR, length: loop.bars * STEPS_PER_BAR, name: `the loop (from ${placeName(loop.start)})` } : pickedClip ? { from: pickedClip.start * STEPS_PER_BAR, length: pickedClip.bars * STEPS_PER_BAR, name: `the selected clip (from ${placeName(pickedClip.start)})` } : { from: 0, length: song.bars * STEPS_PER_BAR, name: "the whole song" };
   // automation for a return track or the master: the A button and the lanes under the row
   const autoButton = (id: string, strip: Strip, set: (next: AutoLane[]) => void) => <button className={`trk-auto${open.has(id) ? " on" : ""}`} aria-pressed={open.has(id)} aria-label={`Automation for ${strip.name}`} title="Show its automation: lines along the song that move its settings as it plays" onMouseDown={(e) => e.stopPropagation()} onClick={() => { setOpen((o) => { const n = new Set(o); if (n.has(id)) n.delete(id); else n.add(id); return n; }); if (!open.has(id) && !(strip.auto ?? []).length) set(addLane([], strip)); }}>A{(strip.auto ?? []).some((l) => l.points.length) ? "•" : ""}</button>;
   const lanesFor = (id: string, strip: Strip, set: (next: AutoLane[]) => void) => open.has(id) && <>
-    {(strip.auto ?? []).map((lane, li) => <AutoLaneRow off={overridden?.has(overKey(id, lane.target))} span={span} key={lane.target} track={strip} lane={lane} index={li} steps={song.bars * STEPS_PER_BAR} cols={cols} onMark={onMark} onLanes={set} />)}
+    {(strip.auto ?? []).map((lane, li) => <AutoLaneRow off={overridden?.has(overKey(id, lane.target))} span={span} pencil={pencil} snap={snap} onEnable={() => onEnable?.(overKey(id, lane.target))} key={lane.target} track={strip} lane={lane} index={li} steps={song.bars * STEPS_PER_BAR} cols={cols} onMark={onMark} onLanes={set} />)}
     {(strip.auto ?? []).length < MAX_LANES && <div className="arr-row arr-auto more"><div className="arr-bars" style={cols} /><div className="arr-side"><button onClick={() => set(addLane(strip.auto ?? [], strip))} title="Another line, for another setting">+ Automation lane</button></div></div>}
   </>;
-  const master: Strip = { name: "Master", auto: song.masterAuto, devices: song.masterFx ?? [], master: true }, setMaster = (next: AutoLane[]) => onChange((s) => ({ ...s, masterAuto: next }));
+  const master: Strip = { name: "Master", auto: song.masterAuto, devices: song.masterFx ?? [], master: true, tempo: song.bpm }, setMaster = (next: AutoLane[]) => onChange((s) => ({ ...s, masterAuto: next }));
   return (
     <div className={`arr${zoom ? " zoomed" : ""}${song.returns.length ? " sends" : ""}`} role="group" aria-label="Arrangement" ref={box} style={{ "--barsw": zoom ? `${song.bars * zoom}px` : "0px" } as React.CSSProperties}>
       <div className="arr-row arr-top">
         <div className="arr-bars" style={cols} onDoubleClick={(e) => { if (e.target === e.currentTarget) fit(); }}>
           {bars.map((b) => <button key={b} style={{ gridColumn: `span ${Q}` }} className={`arr-bar-n${step >= 0 && Math.floor(step / STEPS_PER_BAR) === b ? " now" : ""}`} onClick={() => onSeek?.(b)} onDoubleClick={() => onMarker?.(b)} onContextMenu={(e) => { e.preventDefault(); onMarker?.(b); }} title={`Click: play from bar ${b + 1}. Right-click or double-click: name this place.`} aria-label={`Play from bar ${b + 1}`}>{b + 1}{song.markers?.some((m) => m.bar === b) && <span className="arr-mark">{song.markers.find((m) => m.bar === b)!.name}</span>}</button>)}
-          {loop && <div className="arr-loop" style={{ left: `${(loop.start / song.bars) * 100}%`, width: `${(loop.bars / song.bars) * 100}%` }} title="The looped stretch" />}
+          {(brace ?? loop) && (() => { const b = brace ?? loop!, end = Math.min(song.bars, b.start + b.bars);
+            // drag the middle to move it, an end to change its length; it snaps to beats
+            const drag = (e: React.PointerEvent<HTMLElement>, part: "move" | "start" | "end") => {
+              if (!onBrace || e.button !== 0) return; e.preventDefault(); e.stopPropagation();
+              const width = (e.currentTarget.closest(".arr-bars") as HTMLElement).getBoundingClientRect().width, x0 = e.clientX, from = { start: b.start, bars: Math.min(b.bars, song.bars - b.start) };
+              const snap = (v: number) => Math.round(v / BEAT) * BEAT;
+              const move = (m: PointerEvent) => { const d = snap(((m.clientX - x0) / width) * song.bars);
+                if (part === "move") onBrace({ start: Math.min(Math.max(0, from.start + d), song.bars - from.bars), bars: from.bars });
+                else if (part === "start") { const st = Math.min(Math.max(0, from.start + d), from.start + from.bars - BEAT); onBrace({ start: st, bars: from.start + from.bars - st }); }
+                else onBrace({ start: from.start, bars: Math.min(Math.max(BEAT, from.bars + d), song.bars - from.start) }); };
+              const up = () => { window.removeEventListener("pointermove", move); window.removeEventListener("pointerup", up); };
+              window.addEventListener("pointermove", move); window.addEventListener("pointerup", up);
+            };
+            return <div className={`arr-loop${loop ? "" : " off"}${onBrace ? " drag" : ""}`} style={{ left: `${(b.start / song.bars) * 100}%`, width: `${((end - b.start) / song.bars) * 100}%` }} title={`The loop brace: ${placeName(b.start)} for ${b.bars} bar${b.bars === 1 ? "" : "s"}. Drag it to move it, drag an end to change its length.${loop ? "" : " Looping is off: the Loop button switches it on."}`} onPointerDown={(e) => drag(e, "move")}>
+              {onBrace && <><span className="arr-loop-h l" onPointerDown={(e) => drag(e, "start")} /><span className="arr-loop-h r" onPointerDown={(e) => drag(e, "end")} /></>}
+            </div>; })()}
         </div>
         <div className="arr-side arr-side-top">
           <button className={`trk-auto${open.size ? " on" : ""}`} aria-pressed={open.size > 0} onClick={() => autoAll.current()} title="Automation mode (A, when the computer keyboard is off): show or hide the automation lanes">A</button>
@@ -160,12 +168,12 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
           <button onClick={() => onJump?.(-1)} disabled={!song.markers?.length} aria-label="To the marker before" title="Jump to the marker before this place">|◀</button>
           <button onClick={() => { if (mark !== undefined) onMarker?.(Math.floor(mark)); else onMarker?.(Math.max(0, bar)); }} aria-label="Set a marker" title="Set: name the bar where the time marker (or the song) is">Set</button>
           <button onClick={() => onJump?.(1)} disabled={!song.markers?.length} aria-label="To the marker after" title="Jump to the marker after this place">▶|</button>
-          <span className="arr-zoom"><button onClick={() => setZoom(-1)} disabled={zoom === ZOOMS[0]} aria-label="Zoom out" title="Zoom out (-)">−</button><button onClick={() => setZoom(1)} disabled={zoom === ZOOMS[ZOOMS.length - 1]} aria-label="Zoom in" title="Zoom in (+)">+</button></span>
+          <span className="arr-zoom"><button className={`arr-follow${follow ? " on" : ""}`} onClick={() => setFollow(!follow)} aria-pressed={follow} title="Follow: when zoomed in, the view scrolls with the play line">Follow</button><button onClick={() => setZoom(-1)} disabled={zoom === ZOOMS[0]} aria-label="Zoom out" title="Zoom out (-)">−</button><button onClick={() => setZoom(1)} disabled={zoom === ZOOMS[ZOOMS.length - 1]} aria-label="Zoom in" title="Zoom in (+)">+</button></span>
         </div>
       </div>
       {song.tracks.map((t, ti) => { const lt = live?.tracks[ti]?.id === t.id ? live.tracks[ti]! : t; return (
         <Fragment key={t.id}>
-        <div className={`arr-row k-${t.kind}${picked.track === t.id ? " picked" : ""}${t.mute ? " muted" : ""}`} style={{ ["--tc" as string]: TRACK_COLORS[ti % TRACK_COLORS.length] }}>
+        <div className={`arr-row k-${t.kind}${picked.track === t.id ? " picked" : ""}${t.mute ? " muted" : ""}`} style={{ ["--tc" as string]: t.color !== undefined ? COLORS[t.color] : TRACK_COLORS[ti % TRACK_COLORS.length] }}>
           <div className="arr-bars" style={cols} ref={(el) => { if (el) rows.current.set(t.id, el); else rows.current.delete(t.id); }} onMouseDown={(e) => { if (picked.track !== t.id || picked.clip) onPick(t.id); onMarkAt?.(barAt(e.currentTarget, e.clientX, true)); }}
             onContextMenu={(e) => { e.preventDefault(); onMenu?.({ x: e.clientX, y: e.clientY }, t.id, "lane", barAt(e.currentTarget, e.clientX, true)); }}
             onDragOver={(e) => { if (e.dataTransfer.types.includes(DRAG_PART)) { e.preventDefault(); e.dataTransfer.dropEffect = "copy"; } }}
@@ -174,10 +182,10 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
               const slot = (at: number, wide: number) => <button key={at} className={`arr-slot${b % 4 === 0 ? " four" : ""}${wide < Q ? " part" : ""}`} style={{ gridColumn: `${at * Q + 1} / span ${wide}`, gridRow: 1 }} onDoubleClick={() => onAdd(t.id, at)} onKeyDown={(e) => { if (e.key === "Enter") onAdd(t.id, at); }} aria-label={`Add a clip to ${t.name} at ${placeName(at)}`} title={t.kind === "audio" ? "An audio track: double-click a sound under Samples in the browser to put it here" : "Double-click to add a clip here"} />;
               return whole ? [slot(b, Q)] : beats.filter((q) => !clipAt(t, b + q * BEAT)).map((q) => slot(b + q * BEAT, 1)); })}
             {t.clips.map((c) => (
-              <button key={c.id} className={`arr-clip${picked.track === t.id && (picked.clip === c.id || also.includes(c.id)) ? " picked" : ""}${c.off ? " off" : ""}${ghost?.clip === c.id ? " moving" : ""}`} style={{ gridColumn: `${c.start * Q + 1} / span ${c.bars * Q}`, gridRow: 1 }} onDoubleClick={() => onOpen?.("clip")} title="Drag to move it (hold Alt to copy). Drag its right edge to change its length. It moves a beat at a time. A click on its name strip puts the time marker at its start; a click lower down, where you clicked. Double-click to see what is in it."
+              <button key={c.id} className={`arr-clip${picked.track === t.id && (picked.clip === c.id || also.includes(c.id)) ? " picked" : ""}${c.off ? " off" : ""}${ghost?.clip === c.id ? " moving" : ""}`} style={{ gridColumn: `${c.start * Q + 1} / span ${c.bars * Q}`, gridRow: 1, ...((c.color ?? t.color) !== undefined ? { "--clipc": COLORS[(c.color ?? t.color)!] } as React.CSSProperties : {}) }} onDoubleClick={() => onOpen?.("clip")} title="Drag to move it (hold Alt to copy). Drag its right edge to change its length. It moves a beat at a time. A click on its name strip puts the time marker at its start; a click lower down, where you clicked. Double-click to see what is in it."
                 onContextMenu={(e) => { e.preventDefault(); e.stopPropagation(); const lane = rows.current.get(t.id); onMenu?.({ x: e.clientX, y: e.clientY }, t.id, "clip", lane ? barAt(lane, e.clientX, true) : c.start); }}
                 onMouseDown={(e) => { e.stopPropagation(); if (!(e.button === 2 && picked.track === t.id && (picked.clip === c.id || also.includes(c.id)))) onPick(t.id, c.id, e.button !== 2 && (e.shiftKey || e.ctrlKey || e.metaKey)); const lane = rows.current.get(t.id); if ((e.target as HTMLElement).closest(".arr-clip-name")) onMarkAt?.(c.start); else if (lane) onMarkAt?.(barAt(lane, e.clientX, true)); if (e.button === 0 && !e.shiftKey && !e.ctrlKey && !e.metaKey) { const r = e.currentTarget.getBoundingClientRect(); drag.current = { from: t.id, clip: c, x: e.clientX, y: e.clientY, grab: Math.min(c.bars - BEAT, Math.floor((e.clientX - r.left) / (r.width / (c.bars * Q))) / Q), moved: false, size: e.clientX > r.right - 8 }; } }} aria-pressed={picked.track === t.id && (picked.clip === c.id || also.includes(c.id))} aria-label={`${t.name} clip at ${placeName(c.start)}, ${c.bars} bar${c.bars === 1 ? "" : "s"}${c.off ? ", switched off" : ""}`}>
-                <span className="arr-clip-name">{"sample" in c ? c.label : t.name}</span>
+                <span className="arr-clip-name">{c.name ?? ("sample" in c ? c.label : t.name)}</span>
                 <ClipPicture track={t} clip={c} peaksOf={peaksOf} bpm={song.bpm} />
                 <span className="arr-grip" aria-hidden="true" />
               </button>
@@ -207,7 +215,7 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
           </div>
         </div>
         {open.has(t.id) && <>
-          {t.auto.map((lane, li) => <AutoLaneRow off={overridden?.has(overKey(t.id, lane.target))} span={span} key={lane.target} track={t} lane={lane} index={li} steps={song.bars * STEPS_PER_BAR} cols={cols} onMark={onMark} onLanes={(next) => onChange((s) => setAuto(s, t.id, next))} />)}
+          {t.auto.map((lane, li) => <AutoLaneRow off={overridden?.has(overKey(t.id, lane.target))} span={span} pencil={pencil} snap={snap} onEnable={() => onEnable?.(overKey(t.id, lane.target))} key={lane.target} track={t} lane={lane} index={li} steps={song.bars * STEPS_PER_BAR} cols={cols} onMark={onMark} onLanes={(next) => onChange((s) => setAuto(s, t.id, next))} />)}
           {t.auto.length < MAX_LANES && <div className="arr-row arr-auto more"><div className="arr-bars" style={cols} /><div className="arr-side"><button onClick={() => onChange((s) => setAuto(s, t.id, addLane(t.auto, t)))} title="Another line, for another setting of this track">+ Automation lane</button></div></div>}
         </>}
         </Fragment>
@@ -219,6 +227,7 @@ export function Arrangement({ song, peaksOf, lettersFree, onOpen, onJump, mark, 
           <div className="arr-side" onMouseDown={() => onBack?.(r.id)}>
             <input type="text" className="arr-name" value={r.name} maxLength={24} aria-label="Return track name" onChange={(e) => onChange((s) => setReturn(s, r.id, { name: e.target.value }))} onKeyDown={(e) => { if (e.key === "Enter" || e.key === "Escape") (e.target as HTMLInputElement).blur(); }} />
             <button className={`trk-on${r.mute ? "" : " on"}`} aria-pressed={!r.mute} aria-label={`${r.name} on`} title="Return track on or off" onClick={() => onChange((s) => setReturn(s, r.id, { mute: !r.mute }))}>{r.id === "ra" ? "A" : "B"}</button>
+            <button className={`trk-solo${r.solo ? " on" : ""}`} aria-pressed={!!r.solo} aria-label={`Solo ${r.name}`} title="Solo: hear only what comes back through this return. The tracks go on sending to it." onClick={() => onChange((s) => setReturn(s, r.id, { solo: !r.solo }))}>S</button>
             <span className="arr-mix">
               <input type="range" className={`arr-level${lanesOff(r.id, "level", r.auto)}`} min={0} max={100} value={r.level} aria-label={`${r.name} level`} title={`Level: ${faderText(r.level)} (double-click for 0 dB)`} onChange={(e) => onChange((s) => setReturn(s, r.id, { level: Number(e.target.value) }))} onDoubleClick={() => onChange((s) => setReturn(s, r.id, { level: 80 }))} />
               {levelOf && <LevelBar read={() => levelOf(r.id)} />}

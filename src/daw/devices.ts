@@ -172,7 +172,7 @@ export const DEVICES: DeviceSpec[] = [
     hz("lowcut", "Low cut", 20, 1000, 120), hz("highcut", "High cut", 1000, 20000, 8000), pct("mix", "Dry / wet", 25),
   ] },
 ];
-export const MAX_DEVICES = 8;
+export const MAX_DEVICES = 16;
 export const specOf = (kind: string): DeviceSpec | undefined => DEVICES.find((d) => d.kind === kind) ?? NOTE_FX.find((d) => d.kind === kind);
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v));
 /** A setting's value kept inside its range and on its step. */

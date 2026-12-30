@@ -14,6 +14,8 @@ export const AskRequestSchema = z.object({
   /** Earlier turns of this conversation, oldest first, so a follow-up can be understood. Never a source. */
   /** Ask anew even if this question has been answered before. */
   fresh: z.boolean().optional(),
+  /** Send the words as they are written (see stream.ts). The finished answer is the same either way. */
+  stream: z.boolean().optional(),
   history: z.array(z.object({ question: z.string().max(600), answer: z.string().max(MAX_HISTORY_ANSWER) })).max(MAX_HISTORY_TURNS).optional(),
 });
 export type AskRequest = z.infer<typeof AskRequestSchema>;
@@ -51,7 +53,7 @@ export interface ModelBlock {
   /** Indexes into the passages that were supplied, with the quoted words. */
   citations: { passageIndex: number; quote: string }[];
 }
-export type GuideModel = (args: { question: string; context?: string; passages: Passage[]; history?: AskRequest["history"] }) => Promise<ModelBlock[]>;
+export type GuideModel = (args: { question: string; context?: string; passages: Passage[]; history?: AskRequest["history"]; /** Called with each few words as they are written, when the asker wants to watch. */ onText?: (delta: string) => void }) => Promise<ModelBlock[]>;
 
 export const NOT_COVERED = "NOT_IN_LIBRARY";
 export const MIN_SCORE = 2;
@@ -75,11 +77,11 @@ Answer the learner's question using only the documents supplied with it. They ar
 - Keep what a document says apart from your own joining-up: when you draw a conclusion that no document states, begin that sentence with "My reading:".
 - Knowledge cards are drafts written for this app; a product's own manual is the authority on how that product behaves. Do not carry a statement from one product's manual over to another product: say which one you are describing when it could be unclear.`;
 
-export async function answerQuestion(req: AskRequest, hits: Hit[], model: GuideModel): Promise<AskResponse> {
+export async function answerQuestion(req: AskRequest, hits: Hit[], model: GuideModel, onText?: (delta: string) => void): Promise<AskResponse> {
   const relevant = hits.filter((h) => h.score >= MIN_SCORE);
   if (relevant.length === 0) return { covered: false, segments: [], sources: [] };
   const passages = relevant.map((h) => h.passage);
-  const blocks = await model({ question: req.question, context: req.context, passages, history: req.history });
+  const blocks = await model({ question: req.question, context: req.context, passages, history: req.history, onText });
 
   const whole = blocks.map((b) => b.text).join("").trim();
   if (!whole || whole.includes(NOT_COVERED)) return { covered: false, segments: [], sources: [] };

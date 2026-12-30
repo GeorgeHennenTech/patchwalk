@@ -47,7 +47,7 @@ export const WalkRequestSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("plan"), question: z.string().trim().min(3).max(600), fresh: z.boolean().optional() }),
   z.object({
     kind: z.literal("step"), question: z.string().trim().min(3).max(600), title: z.string().max(160), tool: z.enum(TOOLS),
-    steps: z.array(StepSchema).min(1).max(MAX_STEPS + 1), index: z.number().int().min(0).max(MAX_STEPS), fresh: z.boolean().optional(), id: z.string().regex(SHARED_ID).optional(),
+    steps: z.array(StepSchema).min(1).max(MAX_STEPS + 1), index: z.number().int().min(0).max(MAX_STEPS), fresh: z.boolean().optional(), id: z.string().regex(SHARED_ID).optional(), stream: z.boolean().optional(),
   }),
   // the shared library: every walkthrough made on the site, for everyone signed in. None of these is a paid call.
   // put a walkthrough this browser already holds into the shared library; the server takes the words from its own memory, never from the browser
@@ -174,8 +174,28 @@ export function labelBlocks(segments: AnswerSegment[]): StepBlock[] {
   return out;
 }
 
+/**
+ * A step while it is still being written, for the eye only: its paragraphs under the labels the guide gave
+ * them. Nothing is checked here (there are no citations yet), so the page marks it as a draft; the finished
+ * step replaces it and is the only thing kept.
+ */
+export function draftBlocks(draft: string): { kind: BlockKind; text: string }[] {
+  const out: { kind: BlockKind; text: string }[] = [];
+  let last: BlockKind = "synthesis";
+  for (const para of draft.split(/\n\s*\n/)) {
+    const m = TAG.exec(para);
+    // a label still being typed ("SYNTH") is held back until its colon arrives
+    if (!m && /^\s*[A-Z]{2,10}\s*:?\s*$/.test(para)) continue;
+    const kind: BlockKind = m ? KIND[m[1] as Tag] : last;
+    const text = (m ? para.slice(m[0].length) : para).trim();
+    last = kind;
+    if (text) out.push({ kind, text });
+  }
+  return out;
+}
+
 export type PlanCall = (args: { question: string; passages: Passage[] }) => Promise<PlanModel | undefined>;
-export type StepCall = (args: { prompt: string; passages: Passage[] }) => Promise<ModelBlock[]>;
+export type StepCall = (args: { prompt: string; passages: Passage[]; onText?: (delta: string) => void }) => Promise<ModelBlock[]>;
 export const WALK_MIN_SCORE = 2;
 
 export async function makePlan(question: string, hits: Hit[], call: PlanCall): Promise<Plan> {
@@ -186,12 +206,12 @@ export async function makePlan(question: string, hits: Hit[], call: PlanCall): P
   return raw ? cleanPlan(question, raw) : none;
 }
 
-export async function writeStep(prompt: string, hits: Hit[], call: StepCall): Promise<StepBody> {
+export async function writeStep(prompt: string, hits: Hit[], call: StepCall, onText?: (delta: string) => void): Promise<StepBody> {
   const relevant = hits.filter((h) => h.score >= WALK_MIN_SCORE);
   // nothing in the library for this step: say so, with no call and no guess
   if (!relevant.length) return { covered: false, blocks: [], sources: [] };
   const passages = relevant.map((h) => h.passage);
-  const blocks = await call({ prompt, passages });
+  const blocks = await call({ prompt, passages, onText });
   if (!blocks.map((b) => b.text).join("").trim()) return { covered: false, blocks: [], sources: [] };
   const { segments, sources } = cite(blocks, passages);
   const labelled = labelBlocks(segments);

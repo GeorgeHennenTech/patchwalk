@@ -3,7 +3,7 @@ import { askGuide, historyOf, type Turn } from "../guide/ask";
 import { ANSWERS, recall, remember, sameQuestionKey } from "../guide/cache";
 import { deleteChat, loadChats, saveChat, type SavedChat } from "../guide/chats";
 import type { AskResponse } from "../library/answer";
-import { Answer } from "./Answer";
+import { Answer, Draft } from "./Answer";
 import { WalkView } from "./Walkthrough";
 
 const MODE = "patchwalk.askmode.v1";
@@ -39,10 +39,12 @@ export function AskView() {
     const known = again === undefined && history.length === 0 ? recall<AskResponse>(ANSWERS, key) : undefined;
     if (known) { setTurns([...before, { question: text, outcome: { kind: "ok", answer: known }, remembered: true }]); return; }
     setTurns([...before, { question: text }]);
-    const outcome = await askGuide(text, undefined, fetch, history, again !== undefined);
+    // the words are shown as they are written; the finished answer, with its sources, replaces them
+    const at = before.length;
+    const outcome = await askGuide(text, undefined, fetch, history, again !== undefined, (d) => setTurns((t) => t.map((turn, i) => (i === at && !turn.outcome ? { ...turn, draft: (turn.draft ?? "") + d } : turn))));
     if (outcome.kind === "ok" && outcome.answer.covered && history.length === 0) remember(ANSWERS, key, outcome.answer);
     const remembered = outcome.kind === "ok" && outcome.answer.remembered === true;
-    setTurns((t) => t.map((turn, i) => (i === before.length && !turn.outcome ? { ...turn, outcome, remembered } : turn)));
+    setTurns((t) => t.map((turn, i) => (i === before.length && !turn.outcome ? { question: turn.question, outcome, remembered } : turn)));
   }
   function save() {
     const done = saveChat({ id: chatId, turns });
@@ -86,7 +88,7 @@ export function AskView() {
       {turns.map((t, i) => (
         <article key={i} className="step turn">
           <h4>{t.question}</h4>
-          {!t.outcome && <p className="muted">Looking through the library…</p>}
+          {!t.outcome && <Draft text={t.draft} />}
           {t.remembered && <p className="note">This question has been answered before, so this is the answer from then and no new call was made. <button className="link" disabled={busy} onClick={() => void ask(t.question, i)}>Ask again fresh</button></p>}
           {t.outcome && <Answer outcome={t.outcome} question={t.question} onAsk={busy || i !== turns.length - 1 ? undefined : (q) => void ask(q)} />}
         </article>

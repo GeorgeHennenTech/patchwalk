@@ -13,7 +13,7 @@ test("saved walkthroughs sort and search, a question on a step stays on the step
   await page.route("**/api/walk", async (r) => { const b = r.request().postDataJSON() as { kind: string }; if (b.kind === "plan") plans++; await r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(b.kind === "list" ? { walks: [], database: false } : { shared: 0 }) }); });
   await page.route("**/api/ask", async (r) => { asked.push(r.request().postDataJSON() as { question: string; context?: string }); await r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ covered: true, segments: [{ text: "The line sets the tempo at each bar.", sources: [1] }], sources: [{ ...source, images: [] }] }) }); });
   await page.route("**/api/image?**", async (r) => {
-    if (r.request().url().includes("about=1")) await r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ page: 275, caption: "The tempo automation lane.", onPage: [] }) });
+    if (r.request().url().includes("about=")) await r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ captioned: true, page: 275, caption: "The tempo automation lane.", onPage: [] }) });
     else await r.fulfill({ status: 200, contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300"><rect width="600" height="300" fill="#888"/></svg>' });
   });
   await page.addInitScript(([walks]) => { if (!localStorage.getItem("seeded")) { localStorage.setItem("patchwalk.walks.v1", walks!); localStorage.setItem("patchwalk.askmode.v1", "walk"); localStorage.setItem("seeded", "1"); } },

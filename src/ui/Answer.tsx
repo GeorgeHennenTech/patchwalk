@@ -4,7 +4,8 @@ import { relatedLessons } from "../course/related";
 import { askGuide, type AskOutcome } from "../guide/ask";
 import { pointAt, type PointOutcome } from "../guide/point";
 import { layoutMarks } from "../library/point";
-import { answerText, layout } from "../library/answer";
+import { answerText, layout, NOT_COVERED } from "../library/answer";
+import { draftShown } from "../library/stream";
 import { Badge } from "./Badge";
 
 /** The answer is shown as plain text, so any Markdown marks the model slips in are removed. */
@@ -20,6 +21,30 @@ function CheckYourself({ question, answer }: { question: string; answer: string 
     <div className="answer-check">
       <p><strong>Check yourself:</strong> {plain(question)}</p>
       {shown ? <p className="answer-check-a">{plain(answer)}</p> : <button className="link" onClick={() => setShown(true)}>Show the answer</button>}
+    </div>
+  );
+}
+
+/**
+ * An answer while it is still being written: the words so far, laid out as the finished answer will be,
+ * with a mark that more is coming. It has no sources yet; the finished answer takes its place.
+ */
+export function Draft({ text, waiting = "Looking through the library…" }: { text?: string; waiting?: string }) {
+  const shown = draftShown(text ?? "", NOT_COVERED);
+  if (!shown) return <p className="muted">{waiting}</p>;
+  const laid = layout([{ text: shown, sources: [] }]);
+  const blocks = [...(laid.lead ? [{ ...laid.lead, lead: true }] : []), ...laid.paragraphs.map((p) => ({ ...p, lead: false }))];
+  return (
+    <div className="answer-body drafting" aria-busy="true">
+      <div className="answer-main">
+        {blocks.map((p, k) => (
+          <div key={k} className="answer-block">
+            {p.heading && <h5 className="answer-heading">{p.heading}</h5>}
+            {p.parts.length > 0 && <p className={`answer${p.lead ? " answer-lead" : ""}`}>{p.aside && <strong>Side note: </strong>}{plain(p.parts.map((s) => s.text).join(""))}{k === blocks.length - 1 && <span className="caret" aria-hidden="true" />}</p>}
+          </div>
+        ))}
+        <p className="muted drafting-note">Still writing. Sources and pictures appear when it is finished.</p>
+      </div>
     </div>
   );
 }
@@ -166,12 +191,13 @@ export function AskBox({ context, placeholder }: { context: string; placeholder:
   const [q, setQ] = useState("");
   const [asked, setAsked] = useState<string>();
   const [outcome, setOutcome] = useState<AskOutcome>();
+  const [draft, setDraft] = useState("");
   const busy = !!asked && !outcome;
   async function go() {
     const text = q.trim();
     if (text.length < 3 || busy) return;
-    setAsked(text); setOutcome(undefined); setQ("");
-    setOutcome(await askGuide(text, context));
+    setAsked(text); setOutcome(undefined); setQ(""); setDraft("");
+    setOutcome(await askGuide(text, context, fetch, undefined, false, (d) => setDraft((was) => was + d)));
   }
   return (
     <div className="askbox">
@@ -179,7 +205,7 @@ export function AskBox({ context, placeholder }: { context: string; placeholder:
         <input value={q} onChange={(e) => setQ(e.target.value)} maxLength={600} placeholder={placeholder} aria-label="Ask the guide" />
         <button className="primary" disabled={busy || q.trim().length < 3}>{busy ? "Thinking…" : "Ask the guide"}</button>
       </form>
-      {asked && <div className="askbox-turn"><p className="muted"><strong>You asked:</strong> {asked}</p>{outcome ? <Answer outcome={outcome} question={asked} /> : <p className="muted">Looking through the library…</p>}</div>}
+      {asked && <div className="askbox-turn"><p className="muted"><strong>You asked:</strong> {asked}</p>{outcome ? <Answer outcome={outcome} question={asked} /> : <Draft text={draft} />}</div>}
     </div>
   );
 }

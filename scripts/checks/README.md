@@ -14,3 +14,9 @@ their results into the folder they are run from.
   onto a track, turns a knob, sets a menu and a switch, switches it off and on, and removes it.
 
 The paths at the top of each file are the build session's (`/home/user/patchwalk`).
+
+## The guide's words as they are written
+
+`node scripts/checks/guide-stream.mjs` starts its own copy of the site and a stand-in for Claude that writes
+slowly, asks a question and opens a walkthrough step on the real page, and checks that the draft grows on
+screen, never shows a raw label, and is replaced by the finished, cited answer. No key, no paid call.

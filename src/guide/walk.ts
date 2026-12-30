@@ -2,33 +2,36 @@
 // reaches it, and keeps walkthroughs in this browser so one that was paid for is there next time, with the
 // steps already read and the ticks already made.
 import { guideHeaders } from "./me";
+import { readStreamed } from "../library/stream";
 import type { Drawing } from "../library/draw";
 import type { Thread } from "./threads";
 import { SHARED_ID, stepForDrawing, type Plan, type PlanStep, type StepBody, type Tool } from "../library/walk";
 
 export type WalkOutcome<T> = { kind: "ok"; value: T } | { kind: "unavailable"; message: string };
 
-async function post<T>(body: unknown, fetchImpl: typeof fetch): Promise<WalkOutcome<T>> {
+async function post<T>(body: unknown, fetchImpl: typeof fetch, onText?: (delta: string) => void): Promise<WalkOutcome<T>> {
   let res: Response;
   try { res = await fetchImpl("/api/walk", { method: "POST", headers: guideHeaders(), body: JSON.stringify(body) }); } catch { return { kind: "unavailable", message: "Could not reach the guide." }; }
-  const data = (await res.json().catch(() => undefined)) as (T & { message?: string }) | undefined;
-  if (!res.ok || !data) return { kind: "unavailable", message: data?.message ?? `The guide returned an error (${res.status}).` };
+  const end = await readStreamed(res, onText), data = end?.body as (T & { message?: string }) | undefined;
+  if (!end || end.status < 200 || end.status >= 300 || !data) return { kind: "unavailable", message: data?.message ?? (end ? `The guide returned an error (${end.status}).` : "The guide's reply was cut off. Try again.") };
   return { kind: "ok", value: data };
 }
 export const planWalk = (question: string, fresh = false, fetchImpl: typeof fetch = fetch) => post<Plan>({ kind: "plan", question, ...(fresh ? { fresh: true } : {}) }, fetchImpl);
-export const walkStep = (walk: Pick<Walk, "question" | "title" | "tool" | "steps"> & { id?: string }, index: number, fresh = false, fetchImpl: typeof fetch = fetch) =>
-  post<StepBody>({ kind: "step", question: walk.question, title: walk.title, tool: walk.tool, steps: walk.steps.map(({ title, find, kind }) => ({ title, find, kind })), index, ...shared(walk.id), ...(fresh ? { fresh: true } : {}) }, fetchImpl);
+export const walkStep = (walk: Pick<Walk, "question" | "title" | "tool" | "steps"> & { id?: string }, index: number, fresh = false, fetchImpl: typeof fetch = fetch, onText?: (delta: string) => void) =>
+  post<StepBody>({ kind: "step", ...(onText ? { stream: true } : {}), question: walk.question, title: walk.title, tool: walk.tool, steps: walk.steps.map(({ title, find, kind }) => ({ title, find, kind })), index, ...shared(walk.id), ...(fresh ? { fresh: true } : {}) }, fetchImpl, onText);
 /**
  * The same step asked for twice at once (the page drew itself again, or the learner left and came straight
  * back) is one request, not two: a step is a paid call, so it must never be sent twice for nothing.
  */
-const writing = new Map<string, Promise<WalkOutcome<StepBody>>>();
-export function walkStepOnce(walk: Parameters<typeof walkStep>[0] & { id: string }, index: number, fetchImpl: typeof fetch = fetch): Promise<WalkOutcome<StepBody>> {
+const writing = new Map<string, { made: Promise<WalkOutcome<StepBody>>; draft: string; watching: Set<(draft: string) => void> }>();
+/** `onDraft` is given the step so far each time more of it is written; whoever asks second sees the same draft. */
+export function walkStepOnce(walk: Parameters<typeof walkStep>[0] & { id: string }, index: number, fetchImpl: typeof fetch = fetch, onDraft?: (draft: string) => void): Promise<WalkOutcome<StepBody>> {
   const key = `${walk.id}:${index}:${walk.steps[index]?.title ?? ""}`, going = writing.get(key);
-  if (going) return going;
-  const made = walkStep(walk, index, false, fetchImpl).finally(() => writing.delete(key));
-  writing.set(key, made);
-  return made;
+  if (going) { if (onDraft) { going.watching.add(onDraft); if (going.draft) onDraft(going.draft); } return going.made; }
+  const entry = { made: undefined as unknown as Promise<WalkOutcome<StepBody>>, draft: "", watching: new Set<(draft: string) => void>(onDraft ? [onDraft] : []) };
+  entry.made = walkStep(walk, index, false, fetchImpl, (d) => { entry.draft += d; entry.watching.forEach((w) => w(entry.draft)); }).finally(() => writing.delete(key));
+  writing.set(key, entry);
+  return entry.made;
 }
 /** A walkthrough that is in the shared library says so, so what is written for it is kept there for everyone. */
 const shared = (id: string | undefined) => (id && SHARED_ID.test(id) ? { id } : {});

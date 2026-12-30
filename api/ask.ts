@@ -10,6 +10,7 @@ import { answerKey, ownKey, recallShared, rememberShared } from "../src/store/sh
 import { libraryVersion, loadLibrary } from "./_library.js";
 import { search, type Index } from "../src/library/search.js";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
+import { streamed, type Finished } from "../src/library/stream.js";
 import { rerank, RERANK_POOL, RERANK_SYSTEM, RerankSchema } from "../src/library/rerank.js";
 
 export { loadLibrary };
@@ -62,6 +63,9 @@ export async function POST(request: Request): Promise<Response> {
   const found = search(index, `${parsed.data.question} ${(parsed.data.context ?? "").split("\n")[0]} ${before}`, RERANK_POOL);
 
   const client = pays.key ? new Anthropic({ apiKey: pays.key }) : new Anthropic();
+  // Everything from here is the paid work. It is the same whether the words are sent as they are written
+  // (the asker watches a draft, then gets the finished answer) or all at once.
+  const work = async (onText?: (delta: string) => void): Promise<Finished> => {
   // A small model reads the opening of each passage found and picks the six that fit the question best.
   // If it fails for any reason the search's own best six are used, so this can only help.
   const { hits } = await rerank(`${before ? `(Earlier question: ${before}) ` : ""}${parsed.data.question}`, found, 6, async (prompt) => {
@@ -74,8 +78,8 @@ export async function POST(request: Request): Promise<Response> {
     }, { timeout: 20_000, maxRetries: 0 });
     return picked.parsed_output?.picks ?? [];
   });
-  const model: GuideModel = async ({ question, context, passages, history }) => {
-    const response = await client.messages.create({
+  const model: GuideModel = async ({ question, context, passages, history, onText }) => {
+    const writing = client.messages.stream({
       model: MODEL,
       max_tokens: 8000,
       system: [{ type: "text", text: GUIDE_SYSTEM, cache_control: { type: "ephemeral" } }],
@@ -93,6 +97,8 @@ export async function POST(request: Request): Promise<Response> {
         ],
       }],
     });
+    if (onText) writing.on("text", onText);
+    const response = await writing.finalMessage();
     if (response.stop_reason === "refusal") throw new Error("The model declined to answer.");
     return response.content.flatMap((block) =>
       block.type === "text"
@@ -102,14 +108,18 @@ export async function POST(request: Request): Promise<Response> {
   };
 
   try {
-    const answer = await answerQuestion(parsed.data, hits, model);
+    const answer = await answerQuestion(parsed.data, hits, model, onText);
     if (sharedKey && answer.covered) await rememberShared(kv, sharedKey, answer);
-    return json(200, answer);
+    return { status: 200, body: answer };
   } catch (e) {
-    if (e instanceof Anthropic.AuthenticationError) return json(503, { error: "not-configured", message: "The server's API key was rejected." });
-    if (e instanceof Anthropic.RateLimitError) return json(429, { error: "rate-limited", message: "The guide is busy. Try again shortly." });
-    if (e instanceof Anthropic.APIError) return json(502, { error: "upstream", message: `The Claude API returned an error (${e.status ?? "no status"}).` });
+    if (e instanceof Anthropic.AuthenticationError) return { status: 503, body: { error: "not-configured", message: "The server's API key was rejected." } };
+    if (e instanceof Anthropic.RateLimitError) return { status: 429, body: { error: "rate-limited", message: "The guide is busy. Try again shortly." } };
+    if (e instanceof Anthropic.APIError) return { status: 502, body: { error: "upstream", message: `The Claude API returned an error (${e.status ?? "no status"}).` } };
     console.error(e);
-    return json(502, { error: "upstream", message: e instanceof Error ? e.message : "The guide failed." });
+    return { status: 502, body: { error: "upstream", message: e instanceof Error ? e.message : "The guide failed." } };
   }
+  };
+  if (parsed.data.stream) return streamed(work);
+  const done = await work();
+  return json(done.status, done.body);
 }

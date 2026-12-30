@@ -4,7 +4,7 @@
 // the last step is a recipe in the learner's own tool.
 import { useEffect, useRef, useState } from "react";
 import { deleteWalk, doneCount, drawStep, listShared, loadWalks, newWalk, openShared, planWalk, removeShared, saveWalk, shareLocal, walkStepOnce, type SharedList, type Walk, sortWalks, WALK_SORTS, type WalkSort } from "../guide/walk";
-import { stepText, TOOL_NAMES, type BlockKind, type StepBlock, type StepBody } from "../library/walk";
+import { draftBlocks, stepText, TOOL_NAMES, type BlockKind, type StepBlock, type StepBody } from "../library/walk";
 import { plain, SourceImage } from "./Answer";
 import { Badge } from "./Badge";
 import { DrawingView } from "./Drawing";
@@ -52,6 +52,8 @@ export function Block({ block, body, tool }: { block: StepBlock; body: StepBody;
  */
 export function WalkPlayer({ walk, keep }: { walk: Walk; keep: (w: Walk) => void }) {
   const [busy, setBusy] = useState(false);
+  // the step so far, while it is being written: shown as a draft, never kept
+  const [draft, setDraft] = useState("");
   const [note, setNote] = useState<string>();
   const [drawing, setDrawing] = useState(false);
   const asked = useRef(new Set<string>());
@@ -69,8 +71,8 @@ export function WalkPlayer({ walk, keep }: { walk: Walk; keep: (w: Walk) => void
     if (asked.current.has(key)) return;
     asked.current.add(key);
     let gone = false;
-    setBusy(true); setNote(undefined);
-    void walkStepOnce(walk, at).then((out) => {
+    setBusy(true); setNote(undefined); setDraft("");
+    void walkStepOnce(walk, at, fetch, (d) => { if (!gone) setDraft(d); }).then((out) => {
       if (gone) return;
       setBusy(false);
       if (out.kind === "unavailable") { setNote(out.message); asked.current.delete(key); return; }
@@ -109,7 +111,21 @@ export function WalkPlayer({ walk, keep }: { walk: Walk; keep: (w: Walk) => void
       <section className="walk-step" aria-live="polite" ref={stepBox}>
         <p className="walk-count">Step {walk.at + 1} of {walk.steps.length}{current.kind === "recipe" && tool ? ` · in ${tool}` : current.kind === "maths" ? " · the maths" : ""}</p>
         <h4>{current.title}</h4>
-        {!body && busy && <p className="muted">Looking through the library for this step…</p>}
+        {!body && busy && (() => {
+          const blocks = draftBlocks(draft);
+          if (!blocks.length) return <p className="muted">Looking through the library for this step…</p>;
+          return (
+            <div className="drafting" aria-busy="true">
+              {blocks.map((b, k) => (
+                <div key={k} className={`walk-block walk-${b.kind}`}>
+                  {b.kind !== "do" && <p className="walk-label"><span className="walk-tag">{b.kind === "recipe" && tool ? `In ${tool}` : LABEL[b.kind]}</span></p>}
+                  <p className="walk-words">{plain(b.text)}{k === blocks.length - 1 && <span className="caret" aria-hidden="true" />}</p>
+                </div>
+              ))}
+              <p className="muted drafting-note">Still writing. The labels are checked against the sources, and pictures added, when it is finished.</p>
+            </div>
+          );
+        })()}
         {body && body.blocks.length === 0 && <p><Badge kind="unknown">not in the library</Badge> The library has nothing for this step{current.kind === "recipe" && tool ? `: no page of the ${tool} manual matched` : ""}, so the guide will not guess.</p>}
         {body && body.blocks.length > 0 && <div data-anchor="step">{body.blocks.map((b, k) => <Block key={k} block={b} body={body} tool={current.kind === "recipe" ? tool : ""} />)}</div>}
         {body && body.sources.some((s) => s.images?.length) && (

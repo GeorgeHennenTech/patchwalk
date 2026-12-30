@@ -23,7 +23,13 @@ function devApi(): Plugin {
           res.setHeader("content-type", out.headers.get("content-type") ?? "application/json");
           const cookie = out.headers.get("set-cookie");
           if (cookie) res.setHeader("set-cookie", cookie);
-          res.end(Buffer.from(await out.arrayBuffer()));
+          // a reply that is written as it goes (the guide's words as they are written) is passed on piece by piece
+          if (out.body && (out.headers.get("content-type") ?? "").includes("ndjson")) {
+            res.setHeader("cache-control", "no-store, no-transform");
+            const reader = out.body.getReader();
+            for (;;) { const { done, value } = await reader.read(); if (done) break; res.write(value); }
+            res.end();
+          } else res.end(Buffer.from(await out.arrayBuffer()));
         } catch (e) {
           console.error(e);
           res.statusCode = 500;

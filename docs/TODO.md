@@ -182,7 +182,7 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Save the sound you built from a walkthrough's last step
 - [ ] Ask from anywhere: right-click any knob, device or word in the app for 'explain this'
 - [ ] Goal mode: say once what you are working on and every answer is slanted toward it until cleared
-- [ ] Answers appear on screen as the guide writes them, instead of all at once after a wait
+- [x] Answers appear on screen as the guide writes them, instead of all at once after a wait (30 Dec; answers, lesson ask boxes, side threads and walkthrough steps; not yet seen on the live site)
 - [ ] Later, maybe: narration of a walkthrough in the Arthur voice with the spoken sentence highlighted (costs Higgsfield credits; owner said save for later)
 
 ## Bigger builds, later

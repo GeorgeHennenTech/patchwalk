@@ -5,7 +5,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { askGuide, type Turn } from "../guide/ask";
 import { canBranch, contextFor, depthOf, dropThread, historyFor, pathTo, quoteOf, startThread, COLOURS, MAX_QUOTE, type Stem, type Thread } from "../guide/threads";
-import { Answer } from "./Answer";
+import { Answer, Draft } from "./Answer";
 
 /** The mark on an element whose text can be highlighted and asked about: "step", or "t:<thread>:<turn>". */
 const anchorOf = (stem: Stem) => ("step" in stem ? "step" : `t:${stem.thread}:${stem.turn}`);
@@ -56,6 +56,7 @@ export function Threads({ within, walkTitle, stepTitle, step, stepWords, threads
   const [active, setActive] = useState<string>();
   const [pick, setPick] = useState<{ stem: Stem; quote: string; x: number; y: number; no?: string }>();
   const [busy, setBusy] = useState<string>();
+  const [draft, setDraft] = useState("");
   const [full, setFull] = useState<string>();
   const latest = useRef(threads);
   latest.current = threads;
@@ -109,7 +110,9 @@ export function Threads({ within, walkTitle, stepTitle, step, stepWords, threads
     const put = (turn: Turn, replaceLast: boolean) => change((ts) => ts.map((t) => (t.id === id ? { ...t, turns: replaceLast ? [...t.turns.slice(0, -1), turn] : [...t.turns, turn] } : t)));
     put({ question: q }, false);
     setBusy(id);
-    const outcome = await askGuide(q, contextFor(walkTitle, stepTitle, stepWords, thread), fetch, history);
+    // the words as they are written are held here only, never with the saved walkthrough
+    setDraft("");
+    const outcome = await askGuide(q, contextFor(walkTitle, stepTitle, stepWords, thread), fetch, history, false, (d) => setDraft((was) => was + d));
     setBusy(undefined);
     put({ question: q, outcome }, true);
   }
@@ -130,7 +133,7 @@ export function Threads({ within, walkTitle, stepTitle, step, stepWords, threads
             {t.turns.map((turn, i) => (
               <div key={i} className="thread-turn">
                 <p className="thread-q">{turn.question}</p>
-                {turn.outcome ? <div data-anchor={anchorOf({ thread: t.id, turn: i })}><Answer outcome={turn.outcome} question={turn.question} /></div> : <p className="muted">Looking through the library…</p>}
+                {turn.outcome ? <div data-anchor={anchorOf({ thread: t.id, turn: i })}><Answer outcome={turn.outcome} question={turn.question} /></div> : <Draft text={busy === t.id ? draft : ""} />}
                 {children.filter((c) => c.parent!.turn === i).map(draw)}
               </div>
             ))}

@@ -11,6 +11,7 @@ import { kvFromEnv } from "../src/store/kv.js";
 import { ownKey, recallShared, rememberShared, walkKey } from "../src/store/shared.js";
 import { search, type Index } from "../src/library/search.js";
 import { makePlan, PLAN_SYSTEM, PlanModelSchema, STEP_SYSTEM, stepForDrawing, stepPrompt, stepSearch, WalkRequestSchema, writeStep, type Plan, type PlanCall, type StepBody, type StepCall } from "../src/library/walk.js";
+import { streamed, type Finished } from "../src/library/stream.js";
 import { cleanDrawing, DRAW_SYSTEM, DrawModelSchema, type Drawing } from "../src/library/draw.js";
 import { libraryVersion, loadLibrary } from "./_library.js";
 
@@ -132,10 +133,11 @@ export async function POST(request: Request): Promise<Response> {
     }
 
     const step = req.steps[req.index]!;
+    const stepReq = req;
     const key = walkKey(libraryVersion, req.question, `step ${req.index} of ${req.steps.length}: ${step.title} | ${step.find} | ${step.kind} | ${req.tool}`);
     if (!req.fresh) { const known = await recallShared<StepBody>(kv, key); if (known && Array.isArray(known.blocks) && known.blocks.length) { if (req.id) await share((store) => saveStep(store, req.id!, req.index, step, known)); return json(200, { ...known, remembered: true }); } }
-    const call: StepCall = async ({ prompt, passages }) => {
-      const response = await client.messages.create({
+    const call: StepCall = async ({ prompt, passages, onText }) => {
+      const writing = client.messages.stream({
         model: MODEL,
         max_tokens: 8000,
         system: [{ type: "text", text: STEP_SYSTEM, cache_control: { type: "ephemeral" } }],
@@ -148,6 +150,8 @@ export async function POST(request: Request): Promise<Response> {
           ],
         }],
       });
+      if (onText) writing.on("text", onText);
+      const response = await writing.finalMessage();
       if (response.stop_reason === "refusal") throw new Error("The model declined to write this step.");
       return response.content.flatMap((block) =>
         block.type === "text"
@@ -155,16 +159,30 @@ export async function POST(request: Request): Promise<Response> {
           : [],
       );
     };
-    const { query, only } = stepSearch(req.question, req, req.index);
-    const written = await writeStep(stepPrompt(req.question, req, req.index), search(index, query, STEP_PASSAGES, { only, perPage: 2 }), call);
-    if (written.blocks.length) await rememberShared(kv, key, written);
-    if (written.blocks.length && req.id) await share((store) => saveStep(store, req.id!, req.index, step, written));
-    return json(200, written);
+    // The paid work for a step, the same whether its words are sent as they are written or all at once.
+    const work = async (onText?: (delta: string) => void): Promise<Finished> => {
+      try {
+        const { query, only } = stepSearch(stepReq.question, stepReq, stepReq.index);
+        const written = await writeStep(stepPrompt(stepReq.question, stepReq, stepReq.index), search(index, query, STEP_PASSAGES, { only, perPage: 2 }), call, onText);
+        if (written.blocks.length) await rememberShared(kv, key, written);
+        if (written.blocks.length && stepReq.id) await share((store) => saveStep(store, stepReq.id!, stepReq.index, step, written));
+        return { status: 200, body: written };
+      } catch (e) { return failure(e); }
+    };
+    if (stepReq.stream) return streamed(work);
+    const done = await work();
+    return json(done.status, done.body);
   } catch (e) {
-    if (e instanceof Anthropic.AuthenticationError) return json(503, { error: "not-configured", message: "The server's API key was rejected." });
-    if (e instanceof Anthropic.RateLimitError) return json(429, { error: "rate-limited", message: "The guide is busy. Try again shortly." });
-    if (e instanceof Anthropic.APIError) return json(502, { error: "upstream", message: `The Claude API returned an error (${e.status ?? "no status"}).` });
-    console.error(e);
-    return json(502, { error: "upstream", message: e instanceof Error ? e.message : "The guide failed." });
+    const f = failure(e);
+    return json(f.status, f.body);
   }
+}
+
+/** What to tell the asker when the call to Claude fails. */
+function failure(e: unknown): Finished {
+  if (e instanceof Anthropic.AuthenticationError) return { status: 503, body: { error: "not-configured", message: "The server's API key was rejected." } };
+  if (e instanceof Anthropic.RateLimitError) return { status: 429, body: { error: "rate-limited", message: "The guide is busy. Try again shortly." } };
+  if (e instanceof Anthropic.APIError) return { status: 502, body: { error: "upstream", message: `The Claude API returned an error (${e.status ?? "no status"}).` } };
+  console.error(e);
+  return { status: 502, body: { error: "upstream", message: e instanceof Error ? e.message : "The guide failed." } };
 }

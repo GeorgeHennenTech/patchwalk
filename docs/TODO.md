@@ -161,27 +161,27 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Video walkthroughs the guide can pull up (much later; see the research note in the handoff)
 
 ### Guide and walkthrough upgrades the owner said yes to (30 Dec 2026)
-- [ ] Try it here, for every tool: a step's settings load into whatever it is about (practice synth, Studio, a device) with one click, the step ticks itself when done, and one switch flips between the lesson and the instrument without losing either
-- [ ] Before and after switch on every step that changes a sound, usable while a note holds
-- [ ] Break it on purpose: where it teaches something, a step invites pushing a setting too far to hear why the usual value is where it is
-- [ ] By-ear check at the end of a walkthrough, where the subject suits it: match a target built from the walkthrough
-- [ ] Flashcards made from a walkthrough in one click, kept with the account
-- [ ] Concept map that builds up over time: what you have learned and how it connects, gaps greyed out
-- [ ] Depth dial on any answer: shorter, simpler, deeper, without asking again
-- [ ] In everyday terms: highlight any text and get an explanation in real-world terms anyone could follow, shown in the left or right margin; one switch at the top folds all margin notes away
-- [ ] The guide remembers your tools (Serum, Ableton) and recipes default to them
-- [ ] Every sound a step describes is playable from the sentence that describes it
-- [ ] Live pictures by default: a step's picture moves as you turn the knob it is about
-- [ ] Animated signal path that lights the part of the synth a step is about
-- [ ] Hear the mistake: the common wrong setting one click away for comparison
-- [ ] The guide asks one question back when a question is vague, before spending a call
-- [ ] Common mistakes box on every recipe
-- [ ] 'Why this matters' line at the top of every walkthrough
-- [ ] Next three questions worth asking, chosen by code from the topic
-- [ ] Your own notes on a walkthrough step, kept with the walkthrough
-- [ ] Save the sound you built from a walkthrough's last step
-- [ ] Ask from anywhere: right-click any knob, device or word in the app for 'explain this'
-- [ ] Goal mode: say once what you are working on and every answer is slanted toward it until cleared
+- [ ] Try it here, for the Studio and its devices (the practice-synth half is built, 30 Dec: a step's settings are named by the guide, checked by code, loaded with one click; the step ticks itself; "Instrument only" switches between step and synth)
+- [x] Before and after switch on every step that changes a sound, usable while a note holds (30 Dec)
+- [x] Break it on purpose: where it teaches something, a step invites pushing a setting too far to hear why the usual value is where it is (30 Dec)
+- [x] By-ear check at the end of a walkthrough, where the subject suits it: match a target built from the walkthrough (30 Dec)
+- [x] Flashcards made from a walkthrough in one click, kept with the account (30 Dec)
+- [x] Concept map that builds up over time: what you have learned and how it connects, gaps greyed out (30 Dec)
+- [x] Depth dial on any answer: shorter, simpler, deeper, without asking again (30 Dec)
+- [x] In everyday terms: highlight any text and get an explanation in real-world terms anyone could follow, shown in the left or right margin; one switch at the top folds all margin notes away (30 Dec)
+- [x] The guide remembers your tools (Serum, Ableton) and recipes default to them (30 Dec)
+- [ ] Every sound a step describes is playable from the sentence that describes it (partly, 30 Dec: Before, After, mistake and too-far play from buttons on a step that has been set up; not yet from the sentence itself, nor in ordinary answers)
+- [ ] Live pictures by default (partly, 30 Dec: a step set up on the synth opens the filter curve, envelope or scope it is about, which move with the knobs; ordinary answers have none)
+- [x] Animated signal path that lights the part of the synth a step is about (30 Dec)
+- [x] Hear the mistake: the common wrong setting one click away for comparison (30 Dec)
+- [x] The guide asks one question back when a question is vague, before spending a call (30 Dec)
+- [x] Common mistakes box on every recipe (30 Dec)
+- [x] 'Why this matters' line at the top of every walkthrough (30 Dec)
+- [x] Next three questions worth asking, chosen by code from the topic (30 Dec)
+- [x] Your own notes on a walkthrough step, kept with the walkthrough (30 Dec)
+- [x] Save the sound you built from a walkthrough's last step (30 Dec)
+- [x] Ask from anywhere: right-click any knob, device or word in the app for 'explain this' (30 Dec)
+- [x] Goal mode: say once what you are working on and every answer is slanted toward it until cleared (30 Dec)
 - [x] Answers appear on screen as the guide writes them, instead of all at once after a wait (30 Dec; answers, lesson ask boxes, side threads and walkthrough steps; not yet seen on the live site)
 - [ ] Later, maybe: narration of a walkthrough in the Arthur voice with the spoken sentence highlighted (costs Higgsfield credits; owner said save for later)
 

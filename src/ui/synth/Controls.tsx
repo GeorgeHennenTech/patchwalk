@@ -179,7 +179,7 @@ function Knob({ id, synth, spot }: { id: keyof SynthState; synth: Synth; spot: b
       }}
       onPointerUp={(e) => {
         // a number box also steps with a plain click: the right half goes up, the left half down
-        if (box && drag.current && !drag.current.moved) { const r = e.currentTarget.getBoundingClientRect(); set(nudge(spec, value, e.clientX > r.left + r.width / 2 ? 1 : -1, false)); }
+        if (box && e.button === 0 && drag.current && !drag.current.moved) { const r = e.currentTarget.getBoundingClientRect(); set(nudge(spec, value, e.clientX > r.left + r.width / 2 ? 1 : -1, false)); }
         drag.current = null;
       }} onPointerCancel={() => { drag.current = null; }}>
       {!box && (

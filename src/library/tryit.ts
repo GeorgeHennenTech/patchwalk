@@ -7,7 +7,7 @@
 // Server files use ".js" import suffixes.
 import { z } from "zod";
 
-export const MAX_CATALOGUE = 40000;
+export const MAX_CATALOGUE = 90000;
 export const MAX_TRY_SETTINGS = 24;
 
 const Pair = z.object({ id: z.string().describe("a setting's id, exactly as in the catalogue"), value: z.string().describe("its value: a number as digits, or one of the setting's listed choices") });
@@ -32,7 +32,8 @@ export const TRY_SYSTEM = `You turn one step of a walkthrough into settings for 
 Rules:
 - Use only ids from the catalogue, spelled exactly. A value is a number inside the setting's range, or one of its listed choices. Never invent a setting.
 - "start" is the sound before the learner does the step (only what differs from a fresh synth: one plain saw, filter off, nothing connected). "target" is what the step asks them to change, in order. Keep both short: only what the step is about. At most ${MAX_TRY_SETTINGS} settings in each.
-- The practice synthesizer is not Serum 2 or Ableton Live. If the step is about a control of one of those, use the practice synth's nearest equivalent from the catalogue. If there is no equivalent, or the step is not about making or changing a synthesizer's sound (mixing a whole track, arranging, a menu command, a loudspeaker), set fits to false and say why in one sentence.
+- The practice synthesizer is not Serum 2 or Ableton Live. If the step is about a control of one of those, use the practice synth's nearest equivalent from the catalogue. If there is no equivalent, or the step is not about making or changing one sound with a synthesizer or an effect (mixing a whole track, arranging, a menu command, a loudspeaker), set fits to false and say why in one sentence.
+- Ids that begin "fx:" are the Studio's effects, which are separate devices placed after the synthesizer (the catalogue says which Ableton Live device each one is like). Naming any setting of an effect puts that effect on the sound: in "start" it is already on before the step, in "target" the learner switches it on and sets it. Use them when the step is about an effect or a device after the instrument (a compressor, an EQ, a delay, a saturator and so on); name only the settings the step is about, and at most three effects. If the catalogue has no "fx:" ids, there are no such devices.
 - A filter must be switched on to be heard, an oscillator must be switched on to be heard, and a source (an envelope, an LFO) does nothing until it has a destination and an amount: include those settings when the step relies on them.
 - "mistake" and "push" are optional. Give a mistake only when there is a genuinely common one for this step. Give a push only when hearing the setting go too far explains why the step's value is sensible. Leave them empty otherwise.
 - Say nothing about what a sound does to a listener's body or mind, and nothing about how any artist works.`;

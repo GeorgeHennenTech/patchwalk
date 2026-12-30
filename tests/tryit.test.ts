@@ -102,3 +102,40 @@ describe("asking back, prefs and flashcards", () => {
     expect(loadCards(s)).toHaveLength(1);
   });
 });
+
+import { FX_FRESH, FX_TRY_SPECS, fxCatalogue, fxCompare, fxDevices, fxKinds, fxValueOf } from "../src/daw/trycat";
+import { tidyDevices } from "../src/daw/devices";
+
+describe("try it here: the Studio's effects", () => {
+  const specs = { ...FX_TRY_SPECS }, fresh = { ...FX_FRESH };
+  it("lists every setting once, with a fresh value of the right kind", () => {
+    const lines = fxCatalogue().split("\n"), ids = lines.map((l) => l.split(" | ")[0]!);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(ids).toEqual(Object.keys(FX_TRY_SPECS));
+    expect(ids.some((id) => id.endsWith(":side") || id.startsWith("fx:spectrum") || id.startsWith("fx:tuner"))).toBe(false);
+    for (const id of ids) { const s = FX_TRY_SPECS[id]!, was = FX_FRESH[id]; expect(typeof was).toBe(s.kind === "toggle" ? "boolean" : s.kind === "choice" ? "string" : "number"); }
+    expect(fxCatalogue().length).toBeLessThan(60000);
+  });
+  it("checks effect settings like any other: unknown dropped, numbers held, menus by name", () => {
+    const set = cleanTry({ fits: true, title: "x", note: 60, start: [], target: [{ id: "fx:comp:threshold", value: "-500" }, { id: "fx:sat:curve", value: "fold" }, { id: "fx:utility:mono", value: "on" }, { id: "fx:made:up", value: "1" }, { id: "fx:sat:curve2", value: "Fold" }] }, specs, fresh);
+    expect(set.target).toEqual({ "fx:comp:threshold": -60, "fx:sat:curve": "Fold", "fx:utility:mono": true });
+    expect(set.dropped).toBe(2);
+  });
+  it("builds a safe chain: every device of the step is there, on only where the step has it on", () => {
+    const kinds = fxKinds(["cutoff", "fx:comp:threshold", "fx:sat:curve", "fx:comp:ratio", "fx:nope:x"]);
+    expect(kinds).toEqual(["comp", "sat"]);
+    const chain = fxDevices(kinds, { "fx:comp:threshold": -30, "fx:sat:curve": "Fold" }, new Set(["sat"]));
+    expect(chain.map((d) => [d.kind, d.on])).toEqual([["comp", false], ["sat", true]]);
+    expect(chain[0]!.p.threshold).toBe(-30);
+    expect(fxValueOf("fx:sat:curve", chain)).toBe("Fold");
+    expect(tidyDevices(chain)).toEqual(chain);
+  });
+  it("judges a knob by how far along its travel it is, and a switched-off device as not there", () => {
+    const on = fxDevices(["comp"], { "fx:comp:threshold": -30 }, new Set(["comp"]));
+    expect(fxCompare("fx:comp:threshold", on, -30)).toBe("match");
+    expect(fxCompare("fx:comp:threshold", on, -29)).toBe("match");
+    expect(fxCompare("fx:comp:threshold", on, -10)).toBe("too low");
+    expect(fxCompare("fx:comp:threshold", on, -50)).toBe("too high");
+    expect(fxCompare("fx:comp:threshold", fxDevices(["comp"], { "fx:comp:threshold": -30 }, new Set()), -30)).toBe("different");
+  });
+});

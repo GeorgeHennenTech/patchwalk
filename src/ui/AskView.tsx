@@ -100,7 +100,7 @@ export function AskView() {
           <h4>{t.question}</h4>
           {!t.outcome && <Draft text={t.draft} />}
           {t.remembered && <p className="note">This question has been answered before, so this is the answer from then and no new call was made. <button className="link" disabled={busy} onClick={() => void ask(t.question, i)}>Ask again fresh</button></p>}
-          {t.outcome && <Answer outcome={t.outcome} question={t.question} onAsk={busy || i !== turns.length - 1 ? undefined : (q) => void ask(q)} />}
+          {t.outcome && <Answer tryable outcome={t.outcome} question={t.question} onAsk={busy || i !== turns.length - 1 ? undefined : (q) => void ask(q)} />}
           {t.outcome?.kind === "ok" && t.outcome.answer.covered && i === turns.length - 1 && !busy && (
             <p className="depth-dial" role="group" aria-label="The same answer another way">The same question, answered: {STYLES.map((st) => <button key={st} onClick={() => void ask(t.question, i, st)}>{{ shorter: "Shorter", simpler: "Simpler", deeper: "Deeper" }[st]}</button>)} <span className="muted">One paid call each.</span></p>
           )}

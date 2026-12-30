@@ -15,6 +15,7 @@ import { addCards } from "../guide/cards";
 import { schedulePush } from "../guide/sync";
 import { loadPrefs, savePrefs, vague } from "../guide/prefs";
 import { synthCatalogue, TRY_SPECS } from "../synth/catalogue";
+import { fxCatalogue, FX_FRESH, FX_TRY_SPECS } from "../daw/trycat";
 import { INITIAL } from "../synth/params";
 import { stepsWithThreads } from "../guide/threads";
 
@@ -104,7 +105,7 @@ export function WalkPlayer({ walk, keep, onAsk }: { walk: Walk; keep: (w: Walk) 
     if (!current.body || trying) return;
     const id = walk.id, at = walk.at;
     setTrying(true); setNote(undefined);
-    const out = await tryStep(walk.question, current.title, current.body, synthCatalogue(), TRY_SPECS, INITIAL as unknown as Record<string, unknown>, again);
+    const out = await tryStep(walk.question, current.title, current.body, `${synthCatalogue()}\n${fxCatalogue()}`, { ...TRY_SPECS, ...FX_TRY_SPECS }, { ...(INITIAL as unknown as Record<string, unknown>), ...FX_FRESH }, again);
     setTrying(false);
     if (out.kind === "unavailable") { setNote(out.message); return; }
     put(id, at, (s) => ({ ...s, try: out.value }));

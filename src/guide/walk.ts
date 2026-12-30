@@ -8,7 +8,7 @@ import type { Thread } from "./threads";
 import { loadPrefs } from "./prefs";
 import { cleanTry, type TrySet, type TrySpec } from "../library/tryit";
 import { walkForCards, type Card } from "../library/walk";
-import { SHARED_ID, stepForDrawing, type Plan, type PlanStep, type StepBody, type Tool } from "../library/walk";
+import { MAX_DRAW_TEXT, SHARED_ID, stepForDrawing, type Plan, type PlanStep, type StepBody, type Tool } from "../library/walk";
 
 export type WalkOutcome<T> = { kind: "ok"; value: T } | { kind: "unavailable"; message: string };
 
@@ -47,8 +47,8 @@ export const drawStep = (question: string, step: string, body: StepBody, fresh =
  * "Try it here": ask the guide to name practice-synth settings for a written step. One paid call. What comes
  * back is checked against the synth's own list (`specs`, `fresh`) before it is returned; nothing unchecked is kept.
  */
-export async function tryStep(question: string, step: string, body: StepBody, catalogue: string, specs: Record<string, TrySpec | undefined>, fresh: Record<string, unknown>, again = false, fetchImpl: typeof fetch = fetch): Promise<WalkOutcome<TrySet>> {
-  const out = await post<Record<string, unknown>>({ kind: "try", question, step, text: stepForDrawing(body), catalogue, ...(again ? { fresh: true } : {}) }, fetchImpl);
+export async function tryStep(question: string, step: string, body: StepBody | string, catalogue: string, specs: Record<string, TrySpec | undefined>, fresh: Record<string, unknown>, again = false, fetchImpl: typeof fetch = fetch): Promise<WalkOutcome<TrySet>> {
+  const out = await post<Record<string, unknown>>({ kind: "try", question, step, text: typeof body === "string" ? body.slice(0, MAX_DRAW_TEXT) : stepForDrawing(body), catalogue, ...(again ? { fresh: true } : {}) }, fetchImpl);
   if (out.kind === "unavailable") return out;
   return { kind: "ok", value: { ...cleanTry(out.value, specs, fresh), ...(out.value.remembered === true ? { remembered: true } : {}) } };
 }

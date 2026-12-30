@@ -7,6 +7,7 @@ import { layoutMarks } from "../library/point";
 import { answerText, layout, NOT_COVERED } from "../library/answer";
 import { draftShown } from "../library/stream";
 import { Badge } from "./Badge";
+import { TryAnswer } from "./TryAnswer";
 
 /** The answer is shown as plain text, so any Markdown marks the model slips in are removed. */
 export const plain = (text: string) => text.replace(/\*\*|__|^#{1,6} /gm, "");
@@ -49,7 +50,7 @@ export function Draft({ text, waiting = "Looking through the library…" }: { te
   );
 }
 
-export function Answer({ outcome, question, onAsk }: { outcome: AskOutcome; question?: string; /** asks a follow-up; without it the suggestions are not offered */ onAsk?: (q: string) => void }) {
+export function Answer({ outcome, question, onAsk, tryable }: { /** offer "Try it here" under the answer (the Ask tab; not inside a lesson, which has its own synth) */ tryable?: boolean; outcome: AskOutcome; question?: string; /** asks a follow-up; without it the suggestions are not offered */ onAsk?: (q: string) => void }) {
   const open = useContext(OpenLesson);
   const lessons = question ? relatedLessons(question, LESSONS) : [];
   if (outcome.kind === "unavailable") return <p className="banner">{outcome.message}</p>;
@@ -112,6 +113,7 @@ export function Answer({ outcome, question, onAsk }: { outcome: AskOutcome; ques
           ))}
         </ol>
       </details>
+      {tryable && question && <TryAnswer question={question} text={answerText(a)} />}
       {lessons.length > 0 && (
         <p className="related"><strong>Practise this:</strong>{" "}
           {lessons.map((l, i) => <span key={l.id}>{i > 0 && " or "}<button className="link" onClick={() => open(l.id)}>{l.title}</button> <span className="muted">({placeOf(l).chapter}, lesson {placeOf(l).number})</span></span>)}

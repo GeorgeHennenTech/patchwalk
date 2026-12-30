@@ -12,6 +12,7 @@
 import { z } from "zod";
 import { cite, toParagraphs, type AnswerSegment, type AnswerSource, type ModelBlock } from "./answer.js";
 import type { Hit, Passage } from "./search.js";
+import { MAX_CATALOGUE } from "./tryit.js";
 
 export const MIN_STEPS = 2, MAX_STEPS = 7;
 /** The id of a walkthrough in the shared library. */
@@ -68,7 +69,7 @@ export const WalkRequestSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("open"), id: z.string().regex(SHARED_ID) }),
   z.object({ kind: z.literal("remove"), id: z.string().regex(SHARED_ID) }),
   // "Try it here": the step as written and the practice synth's own list of settings, so settings can be named for it
-  z.object({ kind: z.literal("try"), question: z.string().trim().min(3).max(600), step: z.string().trim().min(3).max(160), text: z.string().trim().min(10).max(MAX_DRAW_TEXT), catalogue: z.string().min(100).max(40000), fresh: z.boolean().optional() }),
+  z.object({ kind: z.literal("try"), question: z.string().trim().min(3).max(600), step: z.string().trim().min(3).max(160), text: z.string().trim().min(10).max(MAX_DRAW_TEXT), catalogue: z.string().min(100).max(MAX_CATALOGUE), fresh: z.boolean().optional() }),
   // flashcards made from the written steps of a walkthrough
   z.object({ kind: z.literal("cards"), question: z.string().trim().min(3).max(600), text: z.string().trim().min(40).max(MAX_CARDS_TEXT), fresh: z.boolean().optional() }),
   // highlighted words explained in everyday terms, for the margin

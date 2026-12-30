@@ -1007,3 +1007,7 @@ tr.dim td { opacity: 0.6; }
 .explain-panel form { display: flex; gap: 8px; padding: 8px 12px 4px; border-top: 1px solid var(--line); }
 .explain-panel form input { flex: 1; min-width: 0; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--text); font: inherit; }
 .explain-panel .explain-note { margin: 0; padding: 0 14px 8px; font-size: 11.5px; color: var(--muted); }
+
+/* Try it here: the Studio's effects after the practice synth */
+.try-fx { margin: 10px 0; }
+.try-fx > p { margin: 0 0 4px; font-size: 0.85rem; }

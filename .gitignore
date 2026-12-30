@@ -9,3 +9,4 @@ test-results
 playwright-report
 docs/syllabus/Patchwalk Syllabus.html
 shots/
+.claude/worktrees/

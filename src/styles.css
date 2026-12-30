@@ -903,3 +903,42 @@ tr.dim td { opacity: 0.6; }
 .drafting-note { font-size: 0.85rem; margin-top: 0.4rem; }
 @keyframes caret-blink { to { visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { .drafting .caret { animation: none; } }
+
+/* ---- Concept map (the "Map" tab). Drawn on a solid panel; colours come from the page's own variables so both schemes work. ---- */
+.cmap-sum { font-weight: 700; margin: 4px 0; }
+.cmap-key { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; padding: 0; margin: 8px 0 12px; font-size: 0.9rem; color: var(--muted); }
+.cmap-key li { display: inline-flex; align-items: center; gap: 6px; }
+.cmap { --cmap-dim: color-mix(in srgb, var(--text) 6%, var(--panel)); }
+.cmap-swatch { display: inline-block; width: 18px; height: 12px; border-radius: 4px; border: 1.5px solid var(--line); background: var(--cmap-dim); }
+.cmap-swatch.done { background: var(--ok); border-color: var(--ok); }
+.cmap-swatch.next { background: var(--accent-soft); border: 2px solid var(--accent); }
+.cmap-swatch.walk { width: 12px; transform: rotate(45deg); border-radius: 2px; background: var(--info-soft); border-color: var(--info); margin: 0 3px; }
+.cmap-swatch.fresh { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); border-color: var(--panel); }
+.cmap-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+.cmap-svg { display: block; max-width: none; }
+.cmap-band { fill: var(--panel); }
+.cmap-band.odd { fill: var(--cmap-dim); }
+.cmap-band-name { fill: var(--text); font-size: 12px; font-weight: 700; }
+.cmap-link { fill: none; stroke: var(--line); stroke-width: 1; opacity: 0.7; }
+.cmap-link.live { stroke: var(--ok); opacity: 0.55; }
+.cmap-link.walk { stroke: var(--info); stroke-dasharray: 3 3; }
+.cmap-svg.looking .cmap-link { opacity: 0.18; }
+.cmap-svg.looking .cmap-link.on { stroke: var(--accent); stroke-width: 2; opacity: 1; }
+.cmap-node { cursor: default; outline: none; }
+.cmap-node.lesson { cursor: pointer; }
+.cmap-node rect, .cmap-node path { stroke-width: 1.5; }
+.cmap-node text { font-size: 11px; font-weight: 700; pointer-events: none; }
+.cmap-node.gap rect, .cmap-node.gap path { fill: var(--cmap-dim); stroke: var(--line); }
+.cmap-node.gap text { fill: var(--muted); }
+.cmap-node.next rect { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 2.5; }
+.cmap-node.next text { fill: var(--text); }
+.cmap-node.done rect { fill: var(--ok); stroke: var(--ok); }
+.cmap-node.done text { fill: var(--panel); }
+.cmap-node.walk.next path { fill: var(--info-soft); stroke: var(--info); stroke-width: 2; }
+.cmap-node.walk.done path { fill: var(--info); stroke: var(--info); }
+.cmap-node.lit rect, .cmap-node.lit path { stroke: var(--accent); stroke-width: 2.5; }
+.cmap-node.at rect, .cmap-node.at path, .cmap-node:focus-visible rect, .cmap-node:focus-visible path { stroke: var(--text); stroke-width: 3; }
+.cmap-dot { fill: var(--accent); stroke: var(--panel); stroke-width: 1.5; pointer-events: none; }
+.cmap-detail { margin-top: 12px; padding: 12px 14px; min-height: 9.5em; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--text); }
+.cmap-detail h3 { margin: 0 0 2px; }
+.cmap-detail p { margin: 4px 0; }

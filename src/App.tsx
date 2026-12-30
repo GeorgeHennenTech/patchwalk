@@ -10,6 +10,7 @@ import { DriverPage } from "./ui/DriverDiagram";
 import ModelLabs from "./ui/ModelLabs";
 import DawView from "./ui/DawView";
 import RhythmView from "./ui/RhythmView";
+import ConceptMap from "./ui/ConceptMap";
 import LibraryView from "./ui/LibraryView";
 import { CompareView } from "./ui/CompareView";
 import { DisplayTable } from "./ui/DisplayTable";
@@ -73,7 +74,7 @@ function SoundType({ analysis }: { analysis: Analysis }) {
 
 export function App() {
   const [state, setState] = useState<State>({ kind: "empty" });
-  const [mode, setMode] = useState<"rebuild" | "play" | "learn" | "ask" | "walks" | "sound" | "studio" | "rhythm" | "strings" | "check">("rebuild");
+  const [mode, setMode] = useState<"rebuild" | "play" | "map" | "learn" | "ask" | "walks" | "sound" | "studio" | "rhythm" | "strings" | "check">("rebuild");
   const [tab, setTab] = useState<TabId>("lesson");
   // A lesson the guide has pointed to. The counter makes a second click on the same lesson count.
   const [wanted, setWanted] = useState<{ id: string; n: number }>();
@@ -117,6 +118,7 @@ export function App() {
         {inside && <div className="modes" role="tablist" aria-label="Mode">
           <button role="tab" aria-selected={mode === "rebuild"} className={mode === "rebuild" ? "on" : ""} onClick={() => setMode("rebuild")}>Rebuild a patch</button>
           <button role="tab" aria-selected={mode === "play"} className={mode === "play" ? "on" : ""} onClick={() => setMode("play")}>Lessons</button>
+          <button role="tab" aria-selected={mode === "map"} className={mode === "map" ? "on" : ""} onClick={() => setMode("map")}>Map</button>
           <button role="tab" aria-selected={mode === "learn"} className={mode === "learn" ? "on" : ""} onClick={() => setMode("learn")}>Serum tasks</button>
           <button role="tab" aria-selected={mode === "ask"} className={mode === "ask" ? "on" : ""} onClick={() => setMode("ask")}>Ask the guide</button>
           <button role="tab" aria-selected={mode === "walks"} className={mode === "walks" ? "on" : ""} onClick={() => setMode("walks")}>Library</button>
@@ -145,6 +147,7 @@ export function App() {
         </section>
       )}
 
+      {mode === "map" && <ConceptMap />}
       {mode === "ask" && <AskView />}
       {mode === "walks" && <LibraryView />}
       {mode === "sound" && <DriverPage />}

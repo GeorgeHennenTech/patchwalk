@@ -24,6 +24,7 @@ import { OpenLesson } from "./ui/Answer";
 import { AccountBar, DatabaseCheck, SignInGate } from "./ui/Account";
 import { session as readSession, settle, type Session } from "./guide/sync";
 import { PlayView } from "./ui/PlayView";
+import { ExplainAnywhere } from "./ui/ExplainAnywhere";
 import { SelfTest } from "./ui/SelfTest";
 
 // Knowledge cards are bundled at build time; files starting with "_" (the template) are skipped.
@@ -209,6 +210,7 @@ export function App() {
           </section>
         </>
       )}
+      <ExplainAnywhere />
       </>}
       <p className="build-stamp">Version {typeof __BUILD__ === "string" ? __BUILD__ : "unknown"}</p>
     </main>

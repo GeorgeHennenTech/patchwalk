@@ -160,6 +160,28 @@ for "Forgot password?"; a real MIDI keyboard test; how the 3D views look on thei
 - [ ] Show why the system check rejected a first attempt
 - [ ] Video walkthroughs the guide can pull up (much later; see the research note in the handoff)
 
+### Guide and walkthrough upgrades the owner said yes to (30 Dec 2026)
+- [ ] Try it here, for every tool: a step's settings load into whatever it is about (practice synth, Studio, a device) with one click, the step ticks itself when done, and one switch flips between the lesson and the instrument without losing either
+- [ ] Before and after switch on every step that changes a sound, usable while a note holds
+- [ ] Break it on purpose: where it teaches something, a step invites pushing a setting too far to hear why the usual value is where it is
+- [ ] By-ear check at the end of a walkthrough, where the subject suits it: match a target built from the walkthrough
+- [ ] Flashcards made from a walkthrough in one click, kept with the account
+- [ ] Concept map that builds up over time: what you have learned and how it connects, gaps greyed out
+- [ ] Depth dial on any answer: shorter, simpler, deeper, without asking again
+- [ ] In everyday terms: highlight any text and get an explanation in real-world terms anyone could follow, shown in the left or right margin; one switch at the top folds all margin notes away
+- [ ] The guide remembers your tools (Serum, Ableton) and recipes default to them
+- [ ] Every sound a step describes is playable from the sentence that describes it
+- [ ] Live pictures by default: a step's picture moves as you turn the knob it is about
+- [ ] Animated signal path that lights the part of the synth a step is about
+- [ ] Hear the mistake: the common wrong setting one click away for comparison
+- [ ] The guide asks one question back when a question is vague, before spending a call
+- [ ] Common mistakes box on every recipe
+- [ ] 'Why this matters' line at the top of every walkthrough
+- [ ] Next three questions worth asking, chosen by code from the topic
+- [ ] Your own notes on a walkthrough step, kept with the walkthrough
+- [ ] Save the sound you built from a walkthrough's last step
+- [ ] Ask from anywhere: right-click any knob, device or word in the app for 'explain this'
+
 ## Bigger builds, later
 - [ ] Listening lab: acoustics, psychoacoustics, ear training
 - [ ] Extended synthesis methods (FM, granular and others)

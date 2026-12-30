@@ -1,4 +1,6 @@
 // Browser side of "Ask the guide". Sends the question (and optionally what the learner is looking at).
+import { loadPrefs } from "./prefs";
+import type { Style } from "../library/answer";
 import { guideHeaders } from "./me";
 import { readStreamed } from "../library/stream";
 import { answerText, MAX_HISTORY_ANSWER, MAX_HISTORY_TURNS, type AskResponse } from "../library/answer";
@@ -10,10 +12,11 @@ export interface Turn { question: string; outcome?: AskOutcome; /** The answer s
 export const historyOf = (turns: Turn[]) => turns.filter((t) => t.outcome?.kind === "ok").slice(-MAX_HISTORY_TURNS)
   .map((t) => ({ question: t.question, answer: answerText((t.outcome as { answer: AskResponse }).answer).slice(0, MAX_HISTORY_ANSWER) }));
 
-export async function askGuide(question: string, context?: string, fetchImpl: typeof fetch = fetch, history?: { question: string; answer: string }[], fresh = false, /** given the words as they are written, to show a draft */ onText?: (delta: string) => void): Promise<AskOutcome> {
+export async function askGuide(question: string, context?: string, fetchImpl: typeof fetch = fetch, history?: { question: string; answer: string }[], fresh = false, /** given the words as they are written, to show a draft */ onText?: (delta: string) => void, /** the same question in another form */ style?: Style): Promise<AskOutcome> {
+  const goal = loadPrefs().goal;
   let res: Response;
   try {
-    res = await fetchImpl("/api/ask", { method: "POST", headers: guideHeaders(), body: JSON.stringify({ question, context, ...(history?.length ? { history } : {}), ...(fresh ? { fresh: true } : {}), ...(onText ? { stream: true } : {}) }) });
+    res = await fetchImpl("/api/ask", { method: "POST", headers: guideHeaders(), body: JSON.stringify({ question, context, ...(history?.length ? { history } : {}), ...(fresh ? { fresh: true } : {}), ...(onText ? { stream: true } : {}), ...(goal ? { goal } : {}), ...(style ? { style } : {}) }) });
   } catch {
     return { kind: "unavailable", message: "Could not reach the guide." };
   }

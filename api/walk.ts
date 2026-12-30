@@ -10,9 +10,10 @@ import { gate } from "../src/lesson/auth.js";
 import { kvFromEnv } from "../src/store/kv.js";
 import { ownKey, recallShared, rememberShared, walkKey } from "../src/store/shared.js";
 import { search, type Index } from "../src/library/search.js";
-import { makePlan, PLAN_SYSTEM, PlanModelSchema, STEP_SYSTEM, stepForDrawing, stepPrompt, stepSearch, WalkRequestSchema, writeStep, type Plan, type PlanCall, type StepBody, type StepCall } from "../src/library/walk.js";
+import { CARDS_SYSTEM, CardsModelSchema, cleanCards, makePlan, PLAIN_SYSTEM, PLAN_SYSTEM, PlanModelSchema, withPref, STEP_SYSTEM, stepForDrawing, stepPrompt, stepSearch, WalkRequestSchema, writeStep, type Plan, type PlanCall, type StepBody, type StepCall } from "../src/library/walk.js";
 import { streamed, type Finished } from "../src/library/stream.js";
 import { cleanDrawing, DRAW_SYSTEM, DrawModelSchema, type Drawing } from "../src/library/draw.js";
+import { TRY_SYSTEM, TryModelSchema } from "../src/library/tryit.js";
 import { libraryVersion, loadLibrary } from "./_library.js";
 
 const MODEL = "claude-opus-5-5";
@@ -96,7 +97,7 @@ export async function POST(request: Request): Promise<Response> {
     if (req.kind === "plan") {
       // an outline already made for this question, by anyone using the site, is given again with no new call
       const key = walkKey(libraryVersion, req.question, "plan");
-      if (!req.fresh) { const known = await recallShared<Plan>(kv, key); if (known?.covered) return json(200, { ...known, remembered: true, id: await share(async (store) => savePlan(store, req.question, known, await asker())) }); }
+      if (!req.fresh) { const known = await recallShared<Plan>(kv, key); if (known?.covered) return json(200, { ...withPref(known, req.tools), remembered: true, id: await share(async (store) => savePlan(store, req.question, known, await asker())) }); }
       const call: PlanCall = async ({ question, passages }) => {
         const response = await client.messages.parse({
           model: MODEL,
@@ -108,9 +109,61 @@ export async function POST(request: Request): Promise<Response> {
         if (response.stop_reason === "refusal") throw new Error("The model declined to plan this.");
         return response.parsed_output ?? undefined;
       };
-      const plan = await makePlan(req.question, search(index, req.question, PLAN_PASSAGES, { perPage: 1 }), call);
-      if (plan.covered) await rememberShared(kv, key, plan);
-      return json(200, plan.covered ? { ...plan, id: await share(async (store) => savePlan(store, req.question, plan, await asker())) } : plan);
+      const made = await makePlan(req.question, search(index, req.question, PLAN_PASSAGES, { perPage: 1 }), call);
+      // what is remembered and shared is the plan as planned; the learner's own tools narrow only their copy
+      const plan = withPref(made, req.tools);
+      if (made.covered) await rememberShared(kv, key, made);
+      return json(200, plan.covered ? { ...plan, id: await share(async (store) => savePlan(store, req.question, made, await asker())) } : plan);
+    }
+
+    if (req.kind === "try") {
+      // one call that only names settings of the practice synth for this step; the browser checks every one before loading it.
+      // The catalogue is part of the key, so settings named for a doctored list are never given to an honest browser.
+      const key = walkKey(libraryVersion, req.question, `try: ${req.step} | ${req.text} | ${req.catalogue}`);
+      if (!req.fresh) { const known = await recallShared<Record<string, unknown>>(kv, key); if (known && typeof known.fits === "boolean") return json(200, { ...known, remembered: true }); }
+      const response = await client.messages.parse({
+        model: MODEL,
+        max_tokens: 3000,
+        system: TRY_SYSTEM,
+        output_config: { effort: "medium", format: zodOutputFormat(TryModelSchema) },
+        messages: [{ role: "user", content: `The practice synthesizer's settings:\n${req.catalogue}\n\nThe learner asked: ${req.question}\n\nThe step: ${req.step}\n\nThe step as written:\n${req.text}` }],
+      });
+      if (response.stop_reason === "refusal") return json(502, { error: "upstream", message: "The guide declined to set this up." });
+      if (!response.parsed_output) return json(502, { error: "upstream", message: "The guide's reply could not be read. Try again." });
+      await rememberShared(kv, key, response.parsed_output);
+      return json(200, response.parsed_output);
+    }
+
+    if (req.kind === "cards") {
+      const key = walkKey(libraryVersion, req.question, `cards: ${req.text}`);
+      if (!req.fresh) { const known = await recallShared<{ cards: unknown[] }>(kv, key); if (known && Array.isArray(known.cards) && known.cards.length) return json(200, { ...known, remembered: true }); }
+      const response = await client.messages.parse({
+        model: MODEL,
+        max_tokens: 3000,
+        system: CARDS_SYSTEM,
+        output_config: { effort: "medium", format: zodOutputFormat(CardsModelSchema) },
+        messages: [{ role: "user", content: `The learner asked: ${req.question}\n\nThe walkthrough as written:\n\n${req.text}` }],
+      });
+      if (response.stop_reason === "refusal") return json(502, { error: "upstream", message: "The guide declined to write cards for this." });
+      const cards = cleanCards(response.parsed_output, (req.text.match(/^Step \d+:/gm) ?? []).length);
+      if (!cards.length) return json(502, { error: "upstream", message: "The guide's reply could not be read. Try again." });
+      await rememberShared(kv, key, { cards });
+      return json(200, { cards });
+    }
+
+    if (req.kind === "plain") {
+      // a few highlighted words in everyday terms. The guide's own comparison, never a book's, and the page says so. Not kept.
+      const response = await client.messages.create({
+        model: MODEL,
+        max_tokens: 600,
+        system: PLAIN_SYSTEM,
+        output_config: { effort: "low" },
+        messages: [{ role: "user", content: `The subject: ${req.about || "sound and music-making"}\n\nThe highlighted words: ${req.words}` }],
+      });
+      if (response.stop_reason === "refusal") return json(502, { error: "upstream", message: "The guide declined to explain this." });
+      const text = response.content.flatMap((b) => (b.type === "text" ? [b.text] : [])).join("").replace(/[*#_`]/g, "").trim().slice(0, 900);
+      if (!text) return json(502, { error: "upstream", message: "The guide's reply could not be read. Try again." });
+      return json(200, { text });
     }
 
     if (req.kind === "draw") {
@@ -134,8 +187,10 @@ export async function POST(request: Request): Promise<Response> {
 
     const step = req.steps[req.index]!;
     const stepReq = req;
-    const key = walkKey(libraryVersion, req.question, `step ${req.index} of ${req.steps.length}: ${step.title} | ${step.find} | ${step.kind} | ${req.tool}`);
-    if (!req.fresh) { const known = await recallShared<StepBody>(kv, key); if (known && Array.isArray(known.blocks) && known.blocks.length) { if (req.id) await share((store) => saveStep(store, req.id!, req.index, step, known)); return json(200, { ...known, remembered: true }); } }
+    // a step written towards the learner's own goal is theirs alone: it has its own place in memory and is not put in the shared library
+    const goal = req.goal?.trim() || undefined;
+    const key = walkKey(libraryVersion, req.question, `step ${req.index} of ${req.steps.length}: ${step.title} | ${step.find} | ${step.kind} | ${req.tool}${goal ? ` | goal: ${goal}` : ""}`);
+    if (!req.fresh) { const known = await recallShared<StepBody>(kv, key); if (known && Array.isArray(known.blocks) && known.blocks.length) { if (req.id && !goal) await share((store) => saveStep(store, req.id!, req.index, step, known)); return json(200, { ...known, remembered: true }); } }
     const call: StepCall = async ({ prompt, passages, onText }) => {
       const writing = client.messages.stream({
         model: MODEL,
@@ -163,9 +218,9 @@ export async function POST(request: Request): Promise<Response> {
     const work = async (onText?: (delta: string) => void): Promise<Finished> => {
       try {
         const { query, only } = stepSearch(stepReq.question, stepReq, stepReq.index);
-        const written = await writeStep(stepPrompt(stepReq.question, stepReq, stepReq.index), search(index, query, STEP_PASSAGES, { only, perPage: 2 }), call, onText);
+        const written = await writeStep(stepPrompt(stepReq.question, stepReq, stepReq.index, goal), search(index, query, STEP_PASSAGES, { only, perPage: 2 }), call, onText);
         if (written.blocks.length) await rememberShared(kv, key, written);
-        if (written.blocks.length && stepReq.id) await share((store) => saveStep(store, stepReq.id!, stepReq.index, step, written));
+        if (written.blocks.length && stepReq.id && !goal) await share((store) => saveStep(store, stepReq.id!, stepReq.index, step, written));
         return { status: 200, body: written };
       } catch (e) { return failure(e); }
     };

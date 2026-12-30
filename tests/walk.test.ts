@@ -40,7 +40,7 @@ describe("long pages are searched in parts", () => {
 });
 
 describe("a walkthrough's plan", () => {
-  const raw = (over: Partial<PlanModel> = {}): PlanModel => ({ covered: true, title: "  A  plucked   sound ", tool: "serum", steps: [
+  const raw = (over: Partial<PlanModel> = {}): PlanModel => ({ covered: true, why: "", title: "  A  plucked   sound ", tool: "serum", steps: [
     { title: "What a pluck is", find: "pluck decay envelope", kind: "idea" }, { title: "The filter envelope", find: "envelope filter cutoff", kind: "idea" },
   ], ...over });
   it("always ends in the learner's tool: a missing recipe is added, a misplaced one is moved to the end", () => {

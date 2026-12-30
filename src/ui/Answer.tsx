@@ -77,6 +77,7 @@ export function Answer({ outcome, question, onAsk }: { outcome: AskOutcome; ques
                   {p.parts.length > 0 && <p className="answer">{text(p)}</p>}
                 </div>
               ))}
+              {laid.mistakes && <div className="answer-mistakes"><h5>Common mistakes</h5><p className="answer">{text(laid.mistakes)}</p>{!laid.mistakes.parts.some((x) => x.sources.length) && <p className="muted">The guide’s own, not from a book.</p>}</div>}
               {laid.check && <CheckYourself key={laid.check.question} question={laid.check.question} answer={laid.check.answer} />}
               {onAsk && laid.deeper.length > 0 && (
                 <div className="answer-deeper"><strong>Go deeper:</strong> {laid.deeper.map((q) => <button key={q} onClick={() => onAsk(q)}>{plain(q)}</button>)}</div>

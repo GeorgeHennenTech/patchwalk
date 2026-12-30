@@ -5,11 +5,12 @@
 import { loadDone, saveDone } from "../course/progress";
 import { loadChats, replaceChats, type SavedChat } from "./chats";
 import { loadRecall, mergeRecall, replaceRecall, type RecallLog } from "../course/recall";
+import { loadCards, mergeCards, replaceCards, type Flash } from "./cards";
 import { loadPatches, mergePatches, replacePatches, type Patch } from "../synth/patches";
 import { currentPlayer, setCurrentPlayer } from "./me";
 
 export interface AccountInfo { id: string; name: string; email: string; createdAt: string; owner: boolean }
-export interface Remote { lessons: string[]; chats: SavedChat[]; patches?: Patch[]; recall?: RecallLog }
+export interface Remote { lessons: string[]; chats: SavedChat[]; patches?: Patch[]; recall?: RecallLog; cards?: Flash[] }
 /**
  * open: no accounts here (a developer's machine with no database). signedOut / signedIn: as they say.
  * down: accounts cannot work right now (no database on the live site, or it cannot be reached).
@@ -45,13 +46,13 @@ export function merge(a: Remote, b: Remote): Remote {
   for (const c of [...a.chats, ...b.chats]) { const had = chats.get(c.id); if (!had || had.savedAt < c.savedAt) chats.set(c.id, c); }
   return {
     lessons: [...new Set([...a.lessons, ...b.lessons])], chats: [...chats.values()].sort((x, y) => (x.savedAt < y.savedAt ? 1 : -1)),
-    patches: mergePatches(a.patches ?? [], b.patches ?? []), recall: mergeRecall(a.recall ?? {}, b.recall ?? {}),
+    patches: mergePatches(a.patches ?? [], b.patches ?? []), recall: mergeRecall(a.recall ?? {}, b.recall ?? {}), cards: mergeCards(a.cards ?? [], b.cards ?? []),
   };
 }
 
-const here = (): Remote => ({ lessons: loadDone(), chats: loadChats(), patches: loadPatches(), recall: loadRecall() });
+const here = (): Remote => ({ lessons: loadDone(), chats: loadChats(), patches: loadPatches(), recall: loadRecall(), cards: loadCards() });
 /** Put a joined copy into this browser: saved sounds and what was remembered of each lesson. */
-const keepExtras = (r: Remote) => { replacePatches(r.patches ?? []); replaceRecall(r.recall ?? {}); };
+const keepExtras = (r: Remote) => { replacePatches(r.patches ?? []); replaceRecall(r.recall ?? {}); replaceCards(r.cards ?? []); };
 const signedInHere = () => currentPlayer()?.account === true;
 /**
  * Copy this browser's lessons and chats up to the database for the signed-in person. Normally the database's
@@ -96,7 +97,7 @@ async function enter(account: AccountInfo, fetchImpl: typeof fetch): Promise<{ o
   const { ok, body } = await call(fetchImpl, undefined, "?data=1");
   if (!ok || !body?.data) return { ok: false, message: said(body, "Your saved things could not be loaded.") };
   const remote = body.data as Remote;
-  const next: Remote = keep ? merge(remote, here()) : { lessons: remote.lessons ?? [], chats: remote.chats ?? [], patches: remote.patches ?? [], recall: remote.recall ?? {} };
+  const next: Remote = keep ? merge(remote, here()) : { lessons: remote.lessons ?? [], chats: remote.chats ?? [], patches: remote.patches ?? [], recall: remote.recall ?? {}, cards: remote.cards ?? [] };
   saveDone(next.lessons); replaceChats(next.chats); keepExtras(next);
   setCurrentPlayer({ id: account.id, name: account.name, account: true });
   if (keep) await pushNow(fetchImpl, true);

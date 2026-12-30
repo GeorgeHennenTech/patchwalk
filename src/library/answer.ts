@@ -7,6 +7,17 @@ import { pageOf, type Hit, type Passage, type PassageImage } from "./search.js";
 /** How much of a conversation is sent back with a follow-up question. */
 export const MAX_HISTORY_TURNS = 4, MAX_HISTORY_ANSWER = 1500;
 
+export const STYLES = ["shorter", "simpler", "deeper"] as const;
+export type Style = (typeof STYLES)[number];
+const STYLE_NOTE: Record<Style, string> = {
+  shorter: "Answer in at most four sentences after the short answer: only what is needed to do or understand it.",
+  simpler: "Answer for someone who has never used a synthesizer: everyday words, every term explained the moment it appears, one idea per sentence.",
+  deeper: "Answer in depth: the mechanism behind it, the numbers and units the documents give, and where the documents stop.",
+};
+/** Extra lines for the model about this learner and this asking. The documents still decide what may be said. */
+export const askNotes = (req: { goal?: string; style?: Style }) =>
+  `${req.style ? `How to answer this time: ${STYLE_NOTE[req.style]}\n\n` : ""}${req.goal?.trim() ? `The learner is working towards this: "${req.goal.trim().replace(/"/g, "'")}". After answering the question, say in a sentence or two what it means for that, using only what the documents state; a value no document states is your own choice, so begin that sentence with "My reading:".\n\n` : ""}`;
+
 export const AskRequestSchema = z.object({
   question: z.string().trim().min(3).max(600),
   /** Optional: what the learner is looking at (a lesson title or step text). Never a preset file. */
@@ -16,6 +27,10 @@ export const AskRequestSchema = z.object({
   fresh: z.boolean().optional(),
   /** Send the words as they are written (see stream.ts). The finished answer is the same either way. */
   stream: z.boolean().optional(),
+  /** What the learner is working towards, in their own words: the answer leans towards it. Such an answer is theirs alone, never kept for others. */
+  goal: z.string().trim().max(200).optional(),
+  /** The same question again in another form: shorter, in simpler words, or in more depth. */
+  style: z.enum(STYLES).optional(),
   history: z.array(z.object({ question: z.string().max(600), answer: z.string().max(MAX_HISTORY_ANSWER) })).max(MAX_HISTORY_TURNS).optional(),
 });
 export type AskRequest = z.infer<typeof AskRequestSchema>;
@@ -70,6 +85,7 @@ Answer the learner's question using only the documents supplied with it. They ar
 - The question may come with a note on what the learner is looking at: a lesson step, the current settings of the practice synth, or instructions for a patch. Those are facts supplied by the app. You may refer to them to make the answer fit, but do not add to them or guess at settings they do not mention.
 - Begin with one line that starts with the words "Short answer:" and gives the answer in a single plain sentence, in a paragraph of its own. The fuller answer follows it.
 - After everything else, you may end with two more paragraphs, each on a line of its own. First: "Go deeper: " followed by up to three short follow-up questions that the supplied documents could answer, separated by " | ". Second: "Check yourself: " followed by one question whose answer is in what you have just said, then " || ", then that answer in a few words. These two lines are questions about your own answer, so they need no citation. Leave either out if you have nothing good for it.
+- When the answer gives steps to do something and there are genuinely common mistakes with them, add one paragraph that begins with the words "Common mistakes:" and gives up to three, each with how to notice it. They are your own unless a document states them. Most answers need none.
 - If something is worth knowing but is not part of doing what was asked (a related limit, a note, a tip), put it last, in a paragraph of its own that begins with the words "Side note:". Keep it out of the steps. Most answers need none.
 - The question may be a follow-up in a conversation; earlier questions and answers are then included. Use them only to understand what the learner means. They are not a source: everything you say must still come from the documents supplied with this question.
 - When the documents come from different books, bring them together into one answer, and say which book each part comes from when that matters.
@@ -158,8 +174,8 @@ function withHeading(p: AnswerParagraph): AnswerParagraph {
   return { ...p, heading: m[1]!.replace(/[.:]$/, "").trim(), parts: [{ ...first, text: rest }, ...p.parts.slice(1)].filter((x) => x.text.trim()) };
 }
 /** An answer laid out for the page: the one-line answer, the paragraphs, follow-up questions to offer, and one question to check understanding. */
-export interface AnswerLayout { lead?: AnswerParagraph; paragraphs: AnswerParagraph[]; deeper: string[]; check?: { question: string; answer: string } }
-const LEAD = /^\s*short answer:\s*/i, DEEPER = /^\s*go deeper:\s*/i, CHECK = /^\s*check yourself:\s*/i;
+export interface AnswerLayout { lead?: AnswerParagraph; paragraphs: AnswerParagraph[]; deeper: string[]; /** Common mistakes with the steps given: the guide's own unless it carries a citation. */ mistakes?: AnswerParagraph; check?: { question: string; answer: string } }
+const LEAD = /^\s*short answer:\s*/i, DEEPER = /^\s*go deeper:\s*/i, CHECK = /^\s*check yourself:\s*/i, MISTAKES = /^\s*common mistakes:\s*/i;
 /**
  * Pulls the special paragraphs out of an answer. Every one of them is optional: an answer written without
  * them is laid out exactly as before. Follow-up questions are kept only if they read as questions.
@@ -176,6 +192,9 @@ export function layout(segments: AnswerSegment[]): AnswerLayout {
     } else if (CHECK.test(whole)) {
       const [question, answer] = whole.replace(CHECK, "").split("||").map((x) => x.trim());
       if (question && answer && question.length <= 240 && answer.length <= 240) out.check = { question, answer };
+    } else if (MISTAKES.test(whole)) {
+      const parts = [{ ...p.parts[0]!, text: p.parts[0]!.text.replace(MISTAKES, "") }, ...p.parts.slice(1)].filter((x) => x.text.trim());
+      if (parts.length) out.mistakes = { ...p, parts: parts.map((x, i) => (i === 0 ? { ...x, text: x.text.charAt(0).toUpperCase() + x.text.slice(1) } : x)) };
     } else out.paragraphs.push(p);
   }
   return out;

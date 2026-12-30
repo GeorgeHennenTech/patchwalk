@@ -50,9 +50,11 @@ interface Props {
   threads: Thread[];
   /** Applies a change to the newest list of threads, so an answer that arrives late cannot undo something done meanwhile. */
   change: (fn: (threads: Thread[]) => Thread[]) => void;
+  /** Explain the highlighted words in everyday terms, in the margin. */
+  onPlain?: (quote: string) => void;
 }
 
-export function Threads({ within, walkTitle, stepTitle, step, stepWords, threads, change }: Props) {
+export function Threads({ within, walkTitle, stepTitle, step, stepWords, threads, change, onPlain }: Props) {
   const [active, setActive] = useState<string>();
   const [pick, setPick] = useState<{ stem: Stem; quote: string; x: number; y: number; no?: string }>();
   const [busy, setBusy] = useState<string>();
@@ -151,6 +153,7 @@ export function Threads({ within, walkTitle, stepTitle, step, stepWords, threads
       {pick && (
         <div className="thread-pick" style={{ left: pick.x, top: pick.y }} role="dialog" aria-label="Ask about the highlighted words">
           {pick.no ? <span>{pick.no}</span> : <button onMouseDown={(e) => e.preventDefault()} onClick={() => begin(pick.stem, pick.quote)}>Ask about this</button>}
+          {onPlain && pick.quote.length <= 600 && <button onMouseDown={(e) => e.preventDefault()} onClick={() => { onPlain(pick.quote); setPick(undefined); document.getSelection()?.removeAllRanges(); }} title="A short explanation with a comparison from ordinary life, put in the margin. One small paid call.">In everyday terms</button>}
         </div>
       )}
       {here.length > 0 && (

@@ -4,7 +4,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { payer } from "../src/store/accounts.js";
 import { gate } from "../src/lesson/auth.js";
-import { answerQuestion, AskRequestSchema, GUIDE_SYSTEM, type AskResponse, type GuideModel } from "../src/library/answer.js";
+import { askNotes, answerQuestion, AskRequestSchema, GUIDE_SYSTEM, type AskResponse, type GuideModel } from "../src/library/answer.js";
 import { kvFromEnv } from "../src/store/kv.js";
 import { answerKey, ownKey, recallShared, rememberShared } from "../src/store/shared.js";
 import { libraryVersion, loadLibrary } from "./_library.js";
@@ -53,7 +53,7 @@ export async function POST(request: Request): Promise<Response> {
   // again with no new call. A follow-up, or a question asked from inside a lesson, depends on its context
   // and is always asked. `fresh` asks anew on purpose.
   const kv = kvFromEnv();
-  const sharedKey = !parsed.data.history?.length && !parsed.data.context ? answerKey(libraryVersion, parsed.data.question) : undefined;
+  const sharedKey = !parsed.data.history?.length && !parsed.data.context && !parsed.data.goal && !parsed.data.style ? answerKey(libraryVersion, parsed.data.question) : undefined;
   if (sharedKey && !parsed.data.fresh) {
     const known = await recallShared<AskResponse>(kv, sharedKey);
     if (known?.covered) return json(200, { ...known, remembered: true });
@@ -93,7 +93,7 @@ export async function POST(request: Request): Promise<Response> {
             title: p.page ? `${p.source}, page ${p.page} (${p.section})` : `${p.source}: ${p.section}`,
             citations: { enabled: true },
           })),
-          { type: "text" as const, text: `${history?.length ? `Earlier in this conversation (context only, not a source):\n${history.map((h) => `Learner: ${h.question}\nGuide: ${h.answer}`).join("\n\n")}\n\n` : ""}${context ? `The learner is currently looking at: ${context}\n\n` : ""}Question: ${question}` },
+          { type: "text" as const, text: `${history?.length ? `Earlier in this conversation (context only, not a source):\n${history.map((h) => `Learner: ${h.question}\nGuide: ${h.answer}`).join("\n\n")}\n\n` : ""}${context ? `The learner is currently looking at: ${context}\n\n` : ""}${askNotes(parsed.data)}Question: ${question}` },
         ],
       }],
     });

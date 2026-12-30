@@ -1,3 +1,6 @@
+import { loadPrefs, vague } from "../guide/prefs";
+import { STYLES, type Style } from "../library/answer";
+import { GuideSettings } from "./GuideSettings";
 import { useState } from "react";
 import { askGuide, historyOf, type Turn } from "../guide/ask";
 import { ANSWERS, recall, remember, sameQuestionKey } from "../guide/cache";
@@ -24,25 +27,31 @@ export function AskView() {
   const [saved, setSaved] = useState<SavedChat[]>(() => loadChats());
   const [note, setNote] = useState<string>();
   const busy = turns.some((t) => !t.outcome);
+  const [ways, setWays] = useState<{ typed: string; ways: string[] }>();
 
   /**
    * Ask a question. The first question of a chat that has been answered before on this device is shown from
    * memory with no new call (a follow-up depends on the conversation, so it is always asked). `again` is the
    * position of a turn to ask afresh.
    */
-  async function ask(q: string, again?: number) {
+  async function ask(q: string, again?: number, style?: Style, sure = false) {
     const text = q.trim();
     if (text.length < 3 || busy) return;
+    // an opening question too short to answer well: offer ways to finish it before any call is paid for
+    const open = again === undefined && turns.length === 0 && !sure ? vague(text) : undefined;
+    setWays(open ? { typed: text, ways: open } : undefined);
+    if (open) return;
+    const goal = loadPrefs().goal;
     setQuestion(""); setNote(undefined);
     const before = again === undefined ? turns : turns.slice(0, again);
     const history = historyOf(before), key = sameQuestionKey(text);
-    const known = again === undefined && history.length === 0 ? recall<AskResponse>(ANSWERS, key) : undefined;
+    const known = again === undefined && history.length === 0 && !goal ? recall<AskResponse>(ANSWERS, key) : undefined;
     if (known) { setTurns([...before, { question: text, outcome: { kind: "ok", answer: known }, remembered: true }]); return; }
     setTurns([...before, { question: text }]);
     // the words are shown as they are written; the finished answer, with its sources, replaces them
     const at = before.length;
-    const outcome = await askGuide(text, undefined, fetch, history, again !== undefined, (d) => setTurns((t) => t.map((turn, i) => (i === at && !turn.outcome ? { ...turn, draft: (turn.draft ?? "") + d } : turn))));
-    if (outcome.kind === "ok" && outcome.answer.covered && history.length === 0) remember(ANSWERS, key, outcome.answer);
+    const outcome = await askGuide(text, undefined, fetch, history, again !== undefined, (d) => setTurns((t) => t.map((turn, i) => (i === at && !turn.outcome ? { ...turn, draft: (turn.draft ?? "") + d } : turn))), style);
+    if (outcome.kind === "ok" && outcome.answer.covered && history.length === 0 && !goal && !style) remember(ANSWERS, key, outcome.answer);
     const remembered = outcome.kind === "ok" && outcome.answer.remembered === true;
     setTurns((t) => t.map((turn, i) => (i === before.length && !turn.outcome ? { question: turn.question, outcome, remembered } : turn)));
   }
@@ -61,6 +70,7 @@ export function AskView() {
         <button className={mode === "answer" ? "on" : ""} aria-pressed={mode === "answer"} onClick={() => setMode("answer")}>Answer a question</button>
         <button className={mode === "walk" ? "on" : ""} aria-pressed={mode === "walk"} onClick={() => setMode("walk")}>Walk me through it</button>
       </p>
+      <GuideSettings />
       {mode === "walk" ? <WalkView question={question} setQuestion={setQuestion} /> : <>
       <p className="muted">
         Answers come from the library: the manuals, books and papers taken in so far, and this app’s knowledge cards. Every claim shows the page it came from, with that page’s pictures.
@@ -91,8 +101,18 @@ export function AskView() {
           {!t.outcome && <Draft text={t.draft} />}
           {t.remembered && <p className="note">This question has been answered before, so this is the answer from then and no new call was made. <button className="link" disabled={busy} onClick={() => void ask(t.question, i)}>Ask again fresh</button></p>}
           {t.outcome && <Answer outcome={t.outcome} question={t.question} onAsk={busy || i !== turns.length - 1 ? undefined : (q) => void ask(q)} />}
+          {t.outcome?.kind === "ok" && t.outcome.answer.covered && i === turns.length - 1 && !busy && (
+            <p className="depth-dial" role="group" aria-label="The same answer another way">The same question, answered: {STYLES.map((st) => <button key={st} onClick={() => void ask(t.question, i, st)}>{{ shorter: "Shorter", simpler: "Simpler", deeper: "Deeper" }[st]}</button>)} <span className="muted">One paid call each.</span></p>
+          )}
         </article>
       ))}
+      {ways && (
+        <div className="ask-back" role="group" aria-label="Which do you mean?">
+          <p><b>“{ways.typed}” could mean several things.</b> Pick one, so the answer is about what you want (nothing has been asked yet):</p>
+          {ways.ways.map((w) => <button key={w} onClick={() => void ask(w, undefined, undefined, true)}>{w}</button>)}
+          <button className="link" onClick={() => void ask(ways.typed, undefined, undefined, true)}>Ask it as I typed it</button>
+        </div>
+      )}
       <form onSubmit={(e) => { e.preventDefault(); void ask(question); }}>
         <input value={question} onChange={(e) => setQuestion(e.target.value)} maxLength={600} placeholder={turns.length ? "Ask a follow-up, or something new" : "Ask about synthesis, Serum 2, Ableton Live or Rift"} aria-label="Your question" />
         <button className="primary" disabled={busy || question.trim().length < 3}>{busy ? "Thinking…" : turns.length ? "Ask a follow-up" : "Ask"}</button>

@@ -5,6 +5,9 @@ import { guideHeaders } from "./me";
 import { readStreamed } from "../library/stream";
 import type { Drawing } from "../library/draw";
 import type { Thread } from "./threads";
+import { loadPrefs } from "./prefs";
+import { cleanTry, type TrySet, type TrySpec } from "../library/tryit";
+import { walkForCards, type Card } from "../library/walk";
 import { SHARED_ID, stepForDrawing, type Plan, type PlanStep, type StepBody, type Tool } from "../library/walk";
 
 export type WalkOutcome<T> = { kind: "ok"; value: T } | { kind: "unavailable"; message: string };
@@ -16,9 +19,9 @@ async function post<T>(body: unknown, fetchImpl: typeof fetch, onText?: (delta: 
   if (!end || end.status < 200 || end.status >= 300 || !data) return { kind: "unavailable", message: data?.message ?? (end ? `The guide returned an error (${end.status}).` : "The guide's reply was cut off. Try again.") };
   return { kind: "ok", value: data };
 }
-export const planWalk = (question: string, fresh = false, fetchImpl: typeof fetch = fetch) => post<Plan>({ kind: "plan", question, ...(fresh ? { fresh: true } : {}) }, fetchImpl);
-export const walkStep = (walk: Pick<Walk, "question" | "title" | "tool" | "steps"> & { id?: string }, index: number, fresh = false, fetchImpl: typeof fetch = fetch, onText?: (delta: string) => void) =>
-  post<StepBody>({ kind: "step", ...(onText ? { stream: true } : {}), question: walk.question, title: walk.title, tool: walk.tool, steps: walk.steps.map(({ title, find, kind }) => ({ title, find, kind })), index, ...shared(walk.id), ...(fresh ? { fresh: true } : {}) }, fetchImpl, onText);
+export const planWalk = (question: string, fresh = false, fetchImpl: typeof fetch = fetch) => { const tools = loadPrefs().tools; return post<Plan>({ kind: "plan", question, ...(tools !== "both" ? { tools } : {}), ...(fresh ? { fresh: true } : {}) }, fetchImpl); };
+export const walkStep = (walk: Pick<Walk, "question" | "title" | "tool" | "steps" | "own"> & { id?: string }, index: number, fresh = false, fetchImpl: typeof fetch = fetch, onText?: (delta: string) => void, goal = loadPrefs().goal) =>
+  post<StepBody>({ ...(goal ? { goal } : {}), kind: "step", ...(onText ? { stream: true } : {}), question: walk.question, title: walk.title, tool: walk.tool, steps: walk.steps.map(({ title, find, kind }) => ({ title, find, kind })), index, ...(walk.own ? {} : shared(walk.id)), ...(fresh ? { fresh: true } : {}) }, fetchImpl, onText);
 /**
  * The same step asked for twice at once (the page drew itself again, or the learner left and came straight
  * back) is one request, not two: a step is a paid call, so it must never be sent twice for nothing.
@@ -40,9 +43,28 @@ const shared = (id: string | undefined) => (id && SHARED_ID.test(id) ? { id } : 
 export const drawStep = (question: string, step: string, body: StepBody, fresh = false, fetchImpl: typeof fetch = fetch, id?: string) =>
   post<Drawing>({ kind: "draw", question, step, text: stepForDrawing(body), ...shared(id), ...(fresh ? { fresh: true } : {}) }, fetchImpl);
 
+/**
+ * "Try it here": ask the guide to name practice-synth settings for a written step. One paid call. What comes
+ * back is checked against the synth's own list (`specs`, `fresh`) before it is returned; nothing unchecked is kept.
+ */
+export async function tryStep(question: string, step: string, body: StepBody, catalogue: string, specs: Record<string, TrySpec | undefined>, fresh: Record<string, unknown>, again = false, fetchImpl: typeof fetch = fetch): Promise<WalkOutcome<TrySet>> {
+  const out = await post<Record<string, unknown>>({ kind: "try", question, step, text: stepForDrawing(body), catalogue, ...(again ? { fresh: true } : {}) }, fetchImpl);
+  if (out.kind === "unavailable") return out;
+  return { kind: "ok", value: { ...cleanTry(out.value, specs, fresh), ...(out.value.remembered === true ? { remembered: true } : {}) } };
+}
+/** Flashcards from a walkthrough's written steps. One paid call. */
+export const cardsFor = (walk: Pick<Walk, "question" | "steps">, again = false, fetchImpl: typeof fetch = fetch) =>
+  post<{ cards: Card[]; remembered?: boolean }>({ kind: "cards", question: walk.question, text: walkForCards(walk.steps), ...(again ? { fresh: true } : {}) }, fetchImpl);
+/** Highlighted words in everyday terms, for the margin. One small paid call; the guide's own comparison, never a book's. */
+export const plainWords = (words: string, about: string, fetchImpl: typeof fetch = fetch) => post<{ text: string }>({ kind: "plain", words: words.slice(0, 600), about: about.slice(0, 200) }, fetchImpl);
+
+/** A note in the margin: highlighted words explained in everyday terms. */
+export interface MarginNote { id: string; step: number; quote: string; text: string }
+export const MAX_MARGIN = 40;
+
 /** One step of a saved walkthrough: the plan's step, what the guide wrote for it once opened, and the learner's tick. */
-export interface WalkStep extends PlanStep { body?: StepBody; done?: boolean; /** The drawing chosen for this step, once asked for. */ draw?: Drawing }
-export interface Walk { id: string; question: string; title: string; tool: Tool; steps: WalkStep[]; at: number; savedAt: string; /** The learner's own side threads: questions asked about highlighted words. Kept in this browser, never shared. */ threads?: Thread[] }
+export interface WalkStep extends PlanStep { body?: StepBody; done?: boolean; /** The drawing chosen for this step, once asked for. */ draw?: Drawing; /** Settings for the practice synth, once asked for, already checked. */ try?: TrySet; /** The learner's own note on this step. */ note?: string }
+export interface Walk { id: string; question: string; title: string; tool: Tool; steps: WalkStep[]; at: number; savedAt: string; /** The learner's own side threads: questions asked about highlighted words. Kept in this browser, never shared. */ threads?: Thread[]; /** Why it is worth knowing, in one line. */ why?: string; /** Written for this learner's own tools or goal, so its steps are not put in the shared library. */ own?: boolean; /** Margin notes: highlighted words in everyday terms. The learner's own. */ margin?: MarginNote[] }
 
 const KEY = "patchwalk.walks.v1";
 export const MAX_WALKS = 30;
@@ -54,7 +76,7 @@ export function loadWalks(storage: Pick<Storage, "getItem"> | undefined = global
 }
 export function newWalk(question: string, plan: Plan, now = new Date()): Walk {
   // a walkthrough in the shared library keeps the library's id, so this browser's copy and the shared one are the same walkthrough
-  return { id: plan.id ?? `w${now.getTime().toString(36)}${Math.random().toString(36).slice(2, 6)}`, question, title: plan.title, tool: plan.tool, steps: plan.steps.map((s) => ({ ...s })), at: 0, savedAt: now.toISOString() };
+  return { id: plan.id ?? `w${now.getTime().toString(36)}${Math.random().toString(36).slice(2, 6)}`, question, title: plan.title, ...(plan.why ? { why: plan.why } : {}), tool: plan.tool, steps: plan.steps.map((s) => ({ ...s })), at: 0, savedAt: now.toISOString() };
 }
 /** Keep a walkthrough, newest first; one with the same id is replaced. Returns the new list (unchanged if the browser will not store it). */
 export function saveWalk(walk: Walk, now = new Date(), storage: Store | undefined = globalThis.localStorage): Walk[] {
@@ -92,8 +114,10 @@ export function joinShared(doc: SharedDoc, local?: Walk): Walk {
     id: doc.id, question: doc.question, title: doc.title, tool: doc.tool, savedAt: doc.updated,
     // side threads are the learner's own and hang off the steps, so they come along only while the steps are the same
     ...(sameSteps && local!.threads?.length ? { threads: local!.threads } : {}),
+    ...(sameSteps && local!.margin?.length ? { margin: local!.margin } : {}),
+    ...(local?.why ? { why: local.why } : {}),
     at: sameSteps ? Math.min(local!.at, doc.steps.length - 1) : 0,
-    steps: doc.steps.map((s, i) => { const l = sameSteps ? local!.steps[i]! : undefined; return { title: s.title, find: s.find, kind: s.kind, ...(s.body ?? l?.body ? { body: s.body ?? l!.body } : {}), ...(s.draw ?? l?.draw ? { draw: s.draw ?? l!.draw } : {}), ...(l?.done ? { done: true } : {}) }; }),
+    steps: doc.steps.map((s, i) => { const l = sameSteps ? local!.steps[i]! : undefined; return { title: s.title, find: s.find, kind: s.kind, ...(s.body ?? l?.body ? { body: s.body ?? l!.body } : {}), ...(s.draw ?? l?.draw ? { draw: s.draw ?? l!.draw } : {}), ...(l?.try ? { try: l.try } : {}), ...(l?.note ? { note: l.note } : {}), ...(l?.done ? { done: true } : {}) }; }),
   };
 }
 

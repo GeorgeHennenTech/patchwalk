@@ -903,3 +903,48 @@ tr.dim td { opacity: 0.6; }
 .drafting-note { font-size: 0.85rem; margin-top: 0.4rem; }
 @keyframes caret-blink { to { visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { .drafting .caret { animation: none; } }
+
+/* Guide upgrades (30 Dec 2026): try it here, margin notes, flashcards, goal, ask-back, depth, mistakes */
+.try { margin: 14px 0; padding: 12px 14px; border: 1px solid var(--accent); border-radius: 10px; background: var(--panel); }
+.try-full { position: fixed; inset: 0; z-index: 60; margin: 0; border-radius: 0; overflow: auto; }
+.try-head { display: block; margin-bottom: 6px; }
+.try-do { padding: 8px 10px; background: var(--accent-soft); border-radius: 8px; }
+.try-path { display: block; width: 100%; max-width: 560px; height: auto; margin: 4px 0 8px; }
+.try-path rect { fill: var(--bg); stroke: var(--line); stroke-width: 1.5; }
+.try-path text { fill: var(--muted); font-size: 12px; }
+.try-path .wire { stroke: var(--line); stroke-width: 1.5; fill: none; }
+.try-path .lit rect { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 2.5; animation: try-pulse 1.6s ease-in-out infinite; }
+.try-path .lit text { fill: var(--text); font-weight: 600; }
+.try-path .lit .wire { stroke: var(--accent); }
+@keyframes try-pulse { 50% { stroke-opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .try-path .lit rect { animation: none; } }
+.try-list { margin: 6px 0; padding-left: 22px; }
+.try-list li.had, .try-verdicts li.had { color: var(--str); }
+.try-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; }
+.try-note, .try-listen, .try-status { margin: 6px 0; }
+.try-ab { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; padding: 6px 8px; border: 1px dashed var(--line); border-radius: 8px; }
+.try-ab button.on { background: var(--accent); color: var(--panel); border-color: var(--accent); }
+.try-ear { padding: 8px 10px; border: 1px dashed var(--accent); border-radius: 8px; margin: 8px 0; }
+.walk-why { margin: 4px 0 8px; }
+.walk-mistake { border-left: 3px solid var(--err); padding-left: 10px; }
+.walk-mynote { margin: 10px 0; }
+.walk-mynote textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 6px; font: inherit; padding: 8px; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 8px; }
+.walk-margin { margin: 12px 0; display: grid; gap: 8px; }
+@media (min-width: 1500px) { .walk-step { position: relative; } .walk-margin { position: absolute; left: calc(100% + 18px); top: 40px; width: 250px; margin: 0; } }
+.margin-note { padding: 8px 10px; background: var(--panel); border: 1px dashed var(--accent); border-radius: 8px; font-size: 14px; }
+.margin-note p { margin: 4px 0; }
+.margin-quote { color: var(--muted); font-style: italic; }
+.thread-pick { display: flex; gap: 6px; }
+.flash { margin: 10px 0; padding: 8px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.flash-card { padding: 10px 0; }
+.flash-front { font-size: 17px; font-weight: 600; margin: 6px 0; }
+.flash-back { padding: 8px 10px; background: var(--accent-soft); border-radius: 8px; }
+.flash-row { display: flex; gap: 8px; }
+.guide-settings { margin: 8px 0 12px; padding: 8px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.guide-settings form { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; margin: 8px 0; }
+.guide-settings label input { display: block; min-width: min(420px, 80vw); }
+.ask-back { margin: 10px 0; padding: 10px 12px; background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.ask-back p { flex-basis: 100%; margin: 0 0 4px; }
+.depth-dial { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; }
+.answer-mistakes { margin: 10px 0; padding: 8px 12px; border-left: 3px solid var(--err); background: var(--err-soft); border-radius: 0 8px 8px 0; }
+.answer-mistakes h5 { margin: 0 0 4px; }
